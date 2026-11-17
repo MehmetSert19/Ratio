@@ -26,6 +26,9 @@ Bu klasör olduğu gibi GitHub Pages'e yüklenir. Uygulama bir kez açıldıktan
 - **Bilgisayar:** Chrome/Edge › adres çubuğundaki yükle simgesi.
 - Her cihazda Hesap ekranından (sağ üstteki kayıt noktası) **aynı hesapla** gir.
 
+## Çevrimdışı
+Kurulumda yalnız uygulama kabuğu, yazı tipleri ve ders kataloğu iner. Bir dersi ilk açtığında o dersin bütün paketleri arka planda iner (ders sayfasında “Çevrimdışı hazır”). Hepsini birden indirmek için: Hesap › Bütün dersleri çevrimdışı için indir.
+
 ## Güncellemeler
 Claude yeni paketleri üretip depoya yükler. Uygulama açıkken yeni sürümü arka planda indirir. Hesap ekranında “Şimdi yenile” düğmesi çıkar.
 
