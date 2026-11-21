@@ -13,7 +13,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.11.19-0207';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.11.21-0814';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -634,6 +634,64 @@ a.yol-ad:hover{text-decoration:underline}
 .kr-sonuc{margin:6px 0}
 .oku-say{margin-top:6px}
 @media (max-width:440px){.yol-row{grid-template-columns:30px minmax(0,1fr) auto;padding:10px}}
+/* ===== Kalemle not (Boş sayfa) — yalnız mevcut :root belirteçlerini kullanır ===== */
+.bos-yaz{margin:2px 0 12px}
+.klm-yer{margin-top:10px}
+.klm{display:flex;flex-direction:column;gap:8px;margin-top:10px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.klm.yuk .klm-sayfalar{min-height:240px;background:var(--sheet-2)}
+.klm-arac{position:sticky;top:calc(env(safe-area-inset-top,0px) + 55px);z-index:6;display:flex;align-items:center;gap:6px;flex-wrap:wrap;padding:6px;border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);box-shadow:0 6px 16px -12px rgba(0,0,0,.35)}
+.klm-g{display:flex;align-items:center;gap:2px;padding-right:6px;border-right:1px solid var(--rule-2)}
+.klm-g:last-child,.klm-sag{border-right:0;padding-right:0}
+.klm-sag{margin-left:auto;gap:6px}
+.klm-b{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:40px;min-height:40px;padding:0 8px;border:1px solid transparent;border-radius:var(--r-s);background:none;color:var(--ink-2);font-size:13.5px;font-weight:500;touch-action:manipulation}
+.klm-b:hover:not([disabled]){border-color:var(--rule)}
+.klm-b[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent)}
+.klm-b[disabled]{opacity:.35;cursor:default}
+.klm-b[aria-expanded="true"]{background:var(--sheet-2);border-color:var(--rule)}
+.klm-renk i{display:block;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.18)}
+.klm-renk[aria-pressed="true"]{background:none;border-color:var(--accent)}
+.klm-kal i{display:block;border-radius:50%;background:currentColor}
+.klm-ipucu span{font-size:12.5px;color:var(--ink-2);padding:0 6px}
+.klm-durum{font-size:12px;color:var(--ink-3);white-space:nowrap}
+@media (max-width:640px){.klm-bl{display:none}.klm-arac{gap:4px}.klm-g{padding-right:4px}.klm-b{min-width:40px;padding:0 6px}.klm-durum{display:none}}
+.klm-menu{border:1px solid var(--rule);border-radius:var(--r);background:var(--sheet);padding:10px 12px}
+.klm-menu[hidden]{display:none}
+.klm-menu-in{display:flex;flex-direction:column;gap:10px}
+.klm-satir{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0}
+.klm-et{font-size:13.5px;font-weight:600}
+.klm-seg{margin-top:0}
+.klm-tehlike{color:var(--bad)}
+.klm-onay{margin-top:0}
+.klm-sayfalar{position:relative;border-radius:var(--r-s);overflow:hidden;box-shadow:0 0 0 1px var(--rule);background:var(--sheet);touch-action:pan-x pan-y pinch-zoom;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;cursor:crosshair}
+.klm-sayfalar[data-arac="silgi"]{cursor:cell}
+.klm-sayfa{position:relative;aspect-ratio:1000/1414;width:100%}
+.klm-sayfa canvas{position:absolute;inset:0;width:100%;height:100%;display:block;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.klm-sayfa canvas.klm-canli{pointer-events:none}
+.klm-alt{gap:10px}
+body.klm-ciziyor{-webkit-user-select:none;user-select:none}
+.klm-kontrol{margin-top:12px}
+.kp3{list-style:none;padding:0;margin:0;display:flex;flex-direction:column}
+.kp3 li{display:flex;flex-direction:column;gap:8px;padding:10px 0;border-bottom:1px solid var(--rule-2)}
+.kp3 li:last-child{border-bottom:0}
+.kp3-x{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;font-size:14.5px;line-height:1.5}
+.kp3-n{font-family:var(--f-mono);font-size:12px;color:var(--ink-3);padding-top:2px}
+.kp3-s{display:flex;flex-wrap:wrap;gap:6px;padding-left:32px}
+.kp3-s .choice{min-height:40px}
+.kp3-s .kp3-2[aria-checked="true"]{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.kp3-s .kp3-1[aria-checked="true"]{background:var(--warn-soft);border-color:var(--warn);color:var(--warn)}
+.kp3-s .kp3-0[aria-checked="true"]{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.kp-b{display:flex;flex-direction:column;gap:4px;min-width:0}
+.kp-kaynak{margin-top:2px}
+.kp-kaynak summary{font-size:13px}
+.kpk{margin-top:6px;padding:8px 12px;border-left:3px solid var(--accent-line);background:var(--sheet-2);border-radius:0 var(--r-s) var(--r-s) 0;font-size:14px;line-height:1.55;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.kpk p{margin:0;color:var(--ink);font-size:14px}
+.kpk-q{font-weight:600}
+.kpk-l{padding-left:1.1em;margin:0;display:grid;gap:4px}
+.kpk-kart+.kpk-kart{border-top:1px dashed var(--rule);padding-top:8px}
+.kpk-kart,.kpk-l{width:100%;min-width:0}
+.kpk .tbl-wrap{max-width:100%}
+.box .bh .pill{white-space:normal;max-width:100%}
+@media (max-width:440px){.kp3-s{padding-left:0}}
 </style>
 <header class="top">
   <div class="top-in">
@@ -885,7 +943,7 @@ function sane(x) {
   return o;
 }
 const freshUi = () => ({ step: null, ses: null, ex: null, xs: {}, exChecked: {}, order: {}, cikTur: 'hepsi', isk: {}, unsur: {},
-  pr: 'k1', k1: 0, k2: {}, k2c: false, k4: {}, cik: null, cikShow: false, self: {}, bosSelf: {}, bosMode: null, bosIpucu: 0, k3Self: {}, k3Mode: null, k3Model: false,
+  pr: 'k1', k1: 0, k2: {}, k2c: false, k4: {}, cik: null, cikShow: false, self: {}, bosSelf: {}, bosMode: null, bosIpucu: 0, bosKp3: {}, bosKontrol: false, k3Self: {}, k3Mode: null, k3Model: false,
   photo: {}, photoUrl: {}, preSel: {}, kartSec: 'hepsi', kartYaz: false, kartListe: false, kartAcik: null, yazi: '' });
 const S = {
   st: fresh(),
@@ -1342,7 +1400,7 @@ function demoState() {
   return st;
 }
 /* ================= 9. GÖRÜNÜMLER ================= */
-function isTyping() { const a = document.activeElement; return !!a && (a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && a.type === 'text')); }
+function isTyping() { const a = document.activeElement; return kalemCiziyor() || (!!a && (a.tagName === 'TEXTAREA' || (a.tagName === 'INPUT' && a.type === 'text'))); }
 function renderSoon() { if (isTyping()) S.pendingRender = true; else render(); }
 function keyOf(el) {
   if (!el || !el.dataset) return null;
@@ -1373,6 +1431,7 @@ function render() {
   showSync();
   mermaidCiz();
   figCiz();
+  klmBagla();
   const nav = document.getElementById('steps'), cur = nav && nav.querySelector('[aria-current="step"]');
   if (cur) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2);
   restoreFocus(key);
@@ -1553,15 +1612,31 @@ function bosResult(a) {
   const d = a.detail || {}, kap = new Set(d.kap || []), kis = new Set(d.kis || []);
   const miss = PAKET.bos.kp.filter(k => !kap.has(k.id) && !kis.has(k.id)).length;
   return `<div class="card result">
-    <div class="res-top"><span class="big-score tnum">%${pct(a.score)}</span><div><p class="eyebrow">${a.mode === 'ai' ? 'Yapay zekâ karşılaştırması' : 'Öz değerlendirme'} · ${esc(relTime(a.t))}</p><p class="small muted">Kapsanan ${kap.size} · kısmen ${kis.size} · eksik ${miss}</p></div></div>
-    <ul class="kp">${PAKET.bos.kp.map(k => { const s = kap.has(k.id) ? 'ok' : kis.has(k.id) ? 'part' : 'bad'; return `<li><span class="mark ${s}" aria-label="${s === 'ok' ? 'kapsandı' : s === 'part' ? 'kısmen' : 'eksik'}">${s === 'ok' ? '✓' : s === 'part' ? '~' : '✗'}</span><span>${fmt(k.x)}</span></li>`; }).join('')}</ul>
+    <div class="res-top"><span class="big-score tnum">%${pct(a.score)}</span><div><p class="eyebrow">${a.mode === 'ai' ? 'Yapay zekâ karşılaştırması' : a.mode === 'kalem' ? 'Kalemle yazdın · öz değerlendirme' : 'Öz değerlendirme'} · ${esc(relTime(a.t))}</p><p class="small muted">Kapsanan ${kap.size} · kısmen ${kis.size} · eksik ${miss}</p></div></div>
+    <ul class="kp">${PAKET.bos.kp.map(k => { const s = kap.has(k.id) ? 'ok' : kis.has(k.id) ? 'part' : 'bad'; return `<li><span class="mark ${s}" aria-label="${s === 'ok' ? 'kapsandı' : s === 'part' ? 'kısmen' : 'eksik'}">${s === 'ok' ? '✓' : s === 'part' ? '~' : '✗'}</span><div class="kp-b"><span>${fmt(k.x)}</span>${s !== 'ok' ? kpKaynakView(k, a.mode === 'kalem' && s === 'bad') : ''}</div></li>`; }).join('')}</ul>
     ${yanBlock(d.yan)}
     ${d.gb ? `<p>${fmt(d.gb)}</p>` : ''}
     ${d.sa ? `<p class="next"><span class="pill accent">Sıradaki adım</span>${fmt(d.sa)}</p>` : ''}
     ${miss ? `<div class="row"><button class="btn pri sm" data-act="bos-cards">Eksik noktaların kartlarını öne alarak çalış</button></div>` : ''}
   </div>`;
 }
+function bosYazSeg(kip) {
+  return `<div class="seg bos-yaz" role="radiogroup" aria-label="Nasıl yazacaksın?">${[['metin', 'Klavyeyle yaz'], ['kalem', 'Kalemle yaz']].map(([v, l]) => `<button role="radio" aria-checked="${kip === v}" data-act="bos-yaz" data-v="${v}">${l}</button>`).join('')}</div>`;
+}
+function sBosKalem() {
+  const b = PAKET.bos, last = attOf(S.st, 'bos')[0], hist = attOf(S.st, 'bos').slice(1, 4);
+  return head('3', 'Boş sayfa', 'Kitap kapalı, hatırladığını kalemle yaz. Bitince “Kontrol et” ile notundaki anahtar noktalarla karşılaştır ve her birini kendin işaretle. Yazdıkların bu cihazda kalır.') +
+    `<div class="prompt-card"><p class="eyebrow">Görev · yaklaşık ${b.dk} dk</p><p class="prompt-x">${fmt(b.prompt)}</p></div>
+    ${bosYazSeg('kalem')}
+    <div class="ipucu-wrap">${bosIpucuView('')}</div>
+    <div id="klm-yer" class="klm-yer"><p class="muted small" role="status">Yazma alanı hazırlanıyor…</p></div>
+    <div class="row actions"><button class="btn pri" data-act="bos-kalem-kontrol" aria-expanded="${!!S.ui.bosKontrol}">${S.ui.bosKontrol ? 'Kontrolü kapat' : 'Kontrol et'}</button><span class="muted small">Anahtar noktaları açar; sen işaretlersin.</span></div>
+    ${S.ui.bosKontrol ? bosKalemKontrol() : ''}
+    ${last && !S.ui.bosKontrol ? bosResult(last) : ''}
+    ${hist.length ? `<ul class="hist"><li class="eyebrow">Önceki denemeler</li>${hist.map(a => `<li class="tnum">%${pct(a.score)}${a.mode === 'kalem' ? ' · kalemle' : ''}${a.ipucu ? ' · ipuçlu' : ''} · ${esc(relTime(a.t))}</li>`).join('')}</ul>` : ''}`;
+}
 function sBos() {
+  if (bosYazKip() === 'kalem') return sBosKalem();
   const b = PAKET.bos, text = S.drafts.bos || '', last = attOf(S.st, 'bos')[0];
   const self = S.ui.bosMode === 'self';
   const selfView = self ? `<div class="card result"><p class="list-h">Yazdığın metinde hangi noktalar var? İşaretle.</p>
@@ -1570,6 +1645,7 @@ function sBos() {
   const hist = attOf(S.st, 'bos').slice(1, 4);
   return head('3', 'Boş sayfa', 'Kitap kapalı, hatırladığını yaz. Takılırsan ipucu al: önce iskelet, sonra anahtar kelimeler. Sonra notunla karşılaştır; eksik kalan noktalar kart oturumunda öne alınır.') +
     `<div class="prompt-card"><p class="eyebrow">Görev · yaklaşık ${b.dk} dk</p><p class="prompt-x">${fmt(b.prompt)}</p></div>
+    ${bosYazSeg('metin')}
     <div class="ipucu-wrap">${bosIpucuView(text)}</div>
     <label class="sr" for="t-bos">Cevabın</label>
     <textarea id="t-bos" data-draft="bos" placeholder="Hatırladığın her şeyi yaz. Madde madde yazman yeterli.">${esc(text)}</textarea>
@@ -2493,25 +2569,29 @@ async function googleGiris() {
 }
 
 /* Yedek: bu cihazdaki bütün Ratio kayıtları tek dosyada */
-function yedekAl() {
+async function yedekAl() {
   const data = {};
   try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('ratio.')) data[k] = JSON.parse(localStorage.getItem(k)); } } catch (e) { /* yok */ }
   if (AKTIF && LS_STATE) data[LS_STATE] = S.st;
   data[LS_GENEL] = GENEL;
-  const metin = JSON.stringify({ app: 'ratio', v: 1, t: Date.now(), data }, null, 1);
+  let kalem = null; try { kalem = await klmDisa(); } catch (e) { kalem = null; }
+  const yedek = { app: 'ratio', v: 1, t: Date.now(), data };
+  if (kalem) yedek.kalem = kalem;
+  const metin = JSON.stringify(yedek, null, 1);
+  const ozet = Object.keys(data).length + ' kayıt' + (kalem ? ' ve ' + kalem.n + ' kalem notu' : '') + ' dışa aktarıldı.';
   const ad = 'ratio-yedek-' + new Date().toISOString().slice(0, 10) + '.json';
   if (!PWA.on && window.claude && typeof window.claude.use === 'function') {
     window.claude.use('downloads').then(d => {
       if (!d) { toast('Bu görünümde dosya indirilemiyor.'); return; }
-      return d.save({ filename: ad, data: metin }).then(() => toast(Object.keys(data).length + ' kayıt dışa aktarıldı.'), e => { if (e && e.code !== 'declined') toast('Dosya kaydedilemedi.'); });
-    });
+      return d.save({ filename: ad, data: metin }).then(() => toast(ozet), e => { if (e && e.code !== 'declined') toast('Dosya kaydedilemedi.'); });
+    }, () => toast('Bu görünümde dosya indirilemiyor.'));
     return;
   }
   const blob = new Blob([metin], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob); a.download = ad;
   document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
-  toast(Object.keys(data).length + ' kayıt dışa aktarıldı.');
+  toast(ozet);
 }
 async function yedekYukle(file) {
   let j;
@@ -2530,7 +2610,8 @@ async function yedekYukle(file) {
     if (/\.drafts$/.test(k)) { lsSet(k, Object.assign({}, v, lsGet(k) || {})); n++; continue; }
     if (k === LS_SON) continue;
   }
-  toast(n + ' kayıt birleştirildi. Konuları açtıkça hesabına da gönderilir.');
+  let kn = 0; if (j.kalem) { try { kn = await klmIce(j.kalem); } catch (e) { kn = 0; } }
+  toast(n + ' kayıt' + (kn ? ' ve ' + kn + ' kalem notu' : '') + ' birleştirildi. Konuları açtıkça hesabına da gönderilir.');
   render();
 }
 
@@ -2566,7 +2647,7 @@ function vHesap() {
     ${kur}
     ${offHesap()}
     <h2 class="h-ara">Yedek</h2>
-    <p class="small">Bu cihazdaki bütün ilerlemeyi tek dosyaya al ya da bir yedeği birleştir (hiçbir şey silinmez; aynı kartta yeni olan kalır).</p>
+    <p class="small">Bu cihazdaki bütün ilerlemeyi ve kalem notlarını tek dosyaya al ya da bir yedeği birleştir (hiçbir şey silinmez; aynı kartta yeni olan kalır). Kalem notları hesapla eşitlenmez; başka cihaza yedekle taşınır.</p>
     <div class="row"><button class="btn" data-act="yedek-al" type="button">Dışa aktar</button><label class="btn quiet">İçe aktar<input type="file" accept="application/json,.json" data-chg="yedek-yukle" hidden></label></div>
     ${PWA.on ? `<p class="small muted">Sürüm ${esc(window.RATIO_SURUM || '')}${navigator.onLine ? '' : ' · çevrimdışı'}</p>` : ''}
   </section>`;
@@ -3291,6 +3372,627 @@ function saveCikUnsur(qid) {
   S.ui.unsur[qid] = {};
   toast('Puanın kaydedildi.');
 }
+/* ================= 13b. KALEMLE NOT (Boş sayfa) =================
+   Apple Pencil / kalem / parmak / fare ile el yazısı alanı. Çizgiler vektör (x, y, basınç) olarak
+   IndexedDB'de (ratio-kalem › notlar) "<ders>-<konu>/bos" anahtarıyla saklanır; localStorage kullanılmaz.
+   Koordinatlar cihazdan bağımsızdır: sayfa genişliği 1000 birim, yüksekliği 1414 birim (A4 oranı).
+   Veri modeli eşitlemeye uygundur: her çizginin kimliği ve zamanı var; silinenler `del` mezar taşlarıyla
+   tutulur; iki kopya klmBirlestir() ile kayıpsız birleşir. */
+const KLM_W = 1000, KLM_H = 1414, KLM_SATIR = 46, KLM_SAYFA_MAX = 40;
+/* Renkler: [açık tema, koyu tema]. PNG her zaman açık temayla çıkar. */
+const KLM_RENK = { ink: ['#1A1D24', '#ECEEF2'], mavi: ['#1F4FB0', '#8FB5F7'], kirmizi: ['#B42318', '#F49A8B'], yesil: ['#1E7146', '#7FD1A5'] };
+const KLM_FOS = { sari: ['rgba(250,204,21,.42)', 'rgba(250,204,21,.34)'], yesil: ['rgba(74,222,128,.38)', 'rgba(74,222,128,.30)'], pembe: ['rgba(244,114,182,.36)', 'rgba(244,114,182,.30)'] };
+const KLM_RENK_AD = { ink: 'Siyah', mavi: 'Mavi', kirmizi: 'Kırmızı', yesil: 'Yeşil', sari: 'Sarı', pembe: 'Pembe' };
+const KLM_KAL = { kalem: [2.4, 4, 6.5], fos: [16, 24, 34] };
+const KLM_KAL_AD = ['İnce', 'Orta', 'Kalın'];
+const KLM_ZEMIN = { cizgili: 'Çizgili', kareli: 'Kareli', duz: 'Düz' };
+const KLM = {
+  dbp: null, db: false, notlar: {}, yuk: {}, key: null, root: null, sfEl: null, sf: [], io: null, ro: null, w: 0,
+  ciz: null, pan: null, undo: [], redo: [], kayT: null, durum: '', menu: false, onay: false,
+  arac: AYAR.klmArac === 'fos' || AYAR.klmArac === 'silgi' ? AYAR.klmArac : 'kalem',
+  renk: KLM_RENK[AYAR.klmRenk] ? AYAR.klmRenk : 'ink', fos: KLM_FOS[AYAR.klmFos] ? AYAR.klmFos : 'sari',
+  kal: [0, 1, 2].includes(AYAR.klmKal) ? AYAR.klmKal : 1, kalFos: [0, 1, 2].includes(AYAR.klmKalFos) ? AYAR.klmKalFos : 1
+};
+const klmAnahtar = () => AKTIF ? AKTIF + '/bos' : null;
+/* Parmak çizer mi? Kullanıcı ayarı; yoksa kalem görülmediyse evet. */
+const klmParmak = () => typeof AYAR.klmParmak === 'boolean' ? AYAR.klmParmak : !AYAR.kalemVar;
+const kalemCiziyor = () => !!(KLM.ciz || KLM.pan);
+const klmKoyu = () => { const t = document.documentElement.dataset.theme; return t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches); };
+
+/* ---------- IndexedDB ---------- */
+function klmDb() {
+  if (KLM.dbp) return KLM.dbp;
+  KLM.dbp = new Promise(res => {
+    try {
+      if (!window.indexedDB) { res(null); return; }
+      const r = indexedDB.open('ratio-kalem', 1);
+      r.onupgradeneeded = () => { try { r.result.createObjectStore('notlar'); } catch (e) { /* var */ } };
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => res(null);
+      r.onblocked = () => res(null);
+    } catch (e) { res(null); }
+  }).then(db => { KLM.db = !!db; return db; });
+  return KLM.dbp;
+}
+function klmIdb(mode, fn) {
+  return klmDb().then(db => db ? new Promise(res => {
+    try {
+      const tx = db.transaction('notlar', mode), st = tx.objectStore('notlar');
+      let out = null;
+      const q = fn(st, v => { out = v; });
+      if (q) q.onsuccess = () => { out = q.result; };
+      tx.oncomplete = () => res(out == null ? null : out);
+      tx.onerror = tx.onabort = () => res(mode === 'readwrite' ? false : null);
+    } catch (e) { res(mode === 'readwrite' ? false : null); }
+  }) : (mode === 'readwrite' ? false : null));
+}
+const klmOku = key => klmIdb('readonly', st => st.get(key));
+const klmYaz = (key, v) => klmIdb('readwrite', (st, set) => { st.put(v, key); set(true); });
+function klmHepsi() {
+  return klmIdb('readonly', (st, set) => {
+    const o = {}; set(o);
+    const c = st.openCursor();
+    c.onsuccess = () => { const cur = c.result; if (cur) { o[cur.key] = cur.value; cur.continue(); } };
+  }).then(o => o || {});
+}
+
+/* ---------- Veri modeli ---------- */
+function klmYeni(key) { return { v: 1, key, yer: 'bos', t: 0, zemin: KLM_ZEMIN[AYAR.klmZemin] ? AYAR.klmZemin : 'cizgili', sayfa: 1, s: [], del: {} }; }
+function klmTemiz(x, key) {
+  const n = klmYeni(key);
+  if (!x || typeof x !== 'object') return n;
+  n.t = +x.t || 0;
+  if (KLM_ZEMIN[x.zemin]) n.zemin = x.zemin;
+  n.sayfa = Math.max(1, Math.min(KLM_SAYFA_MAX, Math.round(+x.sayfa) || 1));
+  if (x.del && typeof x.del === 'object') for (const id in x.del) if (+x.del[id]) n.del[id] = +x.del[id];
+  n.s = arr(x.s).filter(s => s && s.id && Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v)))
+    .map(s => ({ id: String(s.id), t: +s.t || 0, r: +s.r || 0, a: s.a === 'f' ? 'f' : 'k', c: String(s.c || 'ink'), w: +s.w || 3, p: s.p }));
+  return n;
+}
+/* İki kopyanın birleşimi: çizgi, mezar taşı daha yeni değilse yaşar (son yazan kazanır). */
+function klmBirlestir(a, b) {
+  const key = (a && a.key) || (b && b.key);
+  a = klmTemiz(a, key); b = klmTemiz(b, key);
+  const o = klmYeni(key), byId = {};
+  for (const n of [a, b]) {
+    for (const id in n.del) o.del[id] = Math.max(o.del[id] || 0, n.del[id]);
+    for (const s of n.s) { const x = byId[s.id]; if (!x || (s.r || s.t) > (x.r || x.t)) byId[s.id] = s; }
+  }
+  o.s = Object.values(byId).filter(s => !(o.del[s.id] > (s.r || s.t))).sort((x, y) => x.t - y.t || (x.id < y.id ? -1 : 1));
+  o.s.forEach(s => { if (o.del[s.id]) delete o.del[s.id]; });
+  const yeni = (b.t || 0) > (a.t || 0) ? b : a;
+  o.zemin = yeni.zemin; o.sayfa = Math.max(a.sayfa, b.sayfa); o.t = Math.max(a.t, b.t);
+  return o;
+}
+const klmNot = () => KLM.key ? KLM.notlar[KLM.key] : null;
+function klmYukle(key) {
+  if (KLM.notlar[key] || KLM.yuk[key]) return KLM.yuk[key] || Promise.resolve(KLM.notlar[key]);
+  KLM.yuk[key] = klmOku(key).then(v => { KLM.notlar[key] = klmTemiz(v, key); return KLM.notlar[key]; })
+    .finally(() => { delete KLM.yuk[key]; });
+  return KLM.yuk[key];
+}
+function klmDegisti() {
+  const n = klmNot(); if (!n) return;
+  n.t = Date.now();
+  klmDurum('Kaydediliyor…');
+  clearTimeout(KLM.kayT);
+  KLM.kayT = setTimeout(klmKaydet, 500);
+}
+function klmKaydet() {
+  clearTimeout(KLM.kayT); KLM.kayT = null;
+  const n = klmNot(); if (!n) return Promise.resolve();
+  const key = KLM.key, v = JSON.parse(JSON.stringify(n));
+  return klmYaz(key, v).then(ok => { if (KLM.key === key) klmDurum(ok ? 'Kaydedildi' : 'Bu tarayıcıda kaydedilemiyor'); if (!ok && !klmKaydet.uyar) { klmKaydet.uyar = true; toast('Kalem notları bu tarayıcıda kaydedilemiyor (gizli pencere ya da site verisi kapalı).'); } });
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && KLM.kayT) klmKaydet(); });
+window.addEventListener('pagehide', () => { if (KLM.kayT) klmKaydet(); });
+
+/* ---------- Çizim ---------- */
+const klmBasinc = p => 0.42 + 1.16 * Math.max(0, Math.min(1, p));
+function klmKutu(s) {
+  if (s._b) return s._b;
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (let i = 0; i < s.p.length; i += 3) { const x = s.p[i], y = s.p[i + 1]; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+  const m = s.w * 1.6 + 2;
+  Object.defineProperty(s, '_b', { value: [x0 - m, y0 - m, x1 + m, y1 + m], enumerable: false, configurable: true });
+  return s._b;
+}
+/* Ekranda kâğıt, çizgi ve siyah mürekkep :root belirteçlerinden okunur (tema değişince kendiliğinden uyar); PNG sabit açık renklerle çıkar. */
+let KLM_TEMA = null;
+function klmTema() {
+  if (KLM_TEMA) return KLM_TEMA;
+  let cs = null; try { cs = getComputedStyle(document.documentElement); } catch (e) { cs = null; }
+  const v = (k, d) => { const x = cs && cs.getPropertyValue(k).trim(); return x || d; };
+  KLM_TEMA = { kagit: v('--sheet', '#FFFFFF'), cizgi: v('--rule', '#D8DEE7'), kenar: v('--accent-line', '#EBC2C8'), ink: v('--ink', '#1A1D24'), ayrac: v('--ink-3', '#C9D0DA') };
+  setTimeout(() => { KLM_TEMA = null; }, 0);
+  return KLM_TEMA;
+}
+const KLM_PNG = { kagit: '#FFFFFF', cizgi: '#D8DEE7', kenar: '#EBC2C8', ink: '#1A1D24', ayrac: '#C9D0DA' };
+const klmRenk = (s, koyu) => (s.a !== 'f' && (s.c === 'ink' || !KLM_RENK[s.c])) ? (koyu === 'png' ? KLM_PNG.ink : klmTema().ink)
+  : (s.a === 'f' ? (KLM_FOS[s.c] || KLM_FOS.sari) : KLM_RENK[s.c])[koyu === true ? 1 : 0];
+function klmCizgi(ctx, s, koyu) {
+  const p = s.p, n = p.length / 3, col = klmRenk(s, koyu);
+  ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  if (s.a === 'f') {
+    ctx.strokeStyle = col; ctx.lineWidth = s.w;
+    ctx.beginPath(); ctx.moveTo(p[0], p[1]);
+    if (n === 1) ctx.lineTo(p[0] + 0.01, p[1]);
+    for (let i = 1; i < n - 1; i++) ctx.quadraticCurveTo(p[i * 3], p[i * 3 + 1], (p[i * 3] + p[i * 3 + 3]) / 2, (p[i * 3 + 1] + p[i * 3 + 4]) / 2);
+    if (n > 1) ctx.lineTo(p[(n - 1) * 3], p[(n - 1) * 3 + 1]);
+    ctx.stroke();
+    return;
+  }
+  ctx.strokeStyle = col; ctx.fillStyle = col;
+  if (n === 1) { ctx.beginPath(); ctx.arc(p[0], p[1], s.w * klmBasinc(p[2]) / 2, 0, Math.PI * 2); ctx.fill(); return; }
+  for (let i = 0; i < n - 1; i++) klmParca(ctx, p, i, n, s.w);
+}
+/* i. noktadan i+1'e giden parça: orta noktalar arasında ikinci derece eğri, genişlik basınca göre. */
+function klmParca(ctx, p, i, n, w) {
+  const x = j => p[j * 3], y = j => p[j * 3 + 1];
+  const ax = i === 0 ? x(0) : (x(i - 1) + x(i)) / 2, ay = i === 0 ? y(0) : (y(i - 1) + y(i)) / 2;
+  const bx = i === n - 2 ? x(n - 1) : (x(i) + x(i + 1)) / 2, by = i === n - 2 ? y(n - 1) : (y(i) + y(i + 1)) / 2;
+  ctx.lineWidth = w * klmBasinc((p[i * 3 + 2] + p[i * 3 + 5]) / 2);
+  ctx.beginPath(); ctx.moveTo(ax, ay);
+  if (i === 0) ctx.lineTo(bx, by); else ctx.quadraticCurveTo(x(i), y(i), bx, by);
+  ctx.stroke();
+}
+function klmZeminCiz(ctx, zemin, y0, koyu) {
+  const T = koyu === 'png' ? KLM_PNG : klmTema();
+  ctx.fillStyle = T.kagit;
+  ctx.fillRect(0, y0, KLM_W, KLM_H);
+  const cizgi = T.cizgi, kenar = T.kenar;
+  ctx.lineWidth = 1.1;
+  if (zemin === 'cizgili') {
+    ctx.strokeStyle = cizgi; ctx.beginPath();
+    for (let y = y0 + KLM_SATIR * 3; y < y0 + KLM_H - KLM_SATIR / 2; y += KLM_SATIR) { ctx.moveTo(0, y); ctx.lineTo(KLM_W, y); }
+    ctx.stroke();
+    ctx.strokeStyle = kenar; ctx.beginPath(); ctx.moveTo(92, y0); ctx.lineTo(92, y0 + KLM_H); ctx.stroke();
+  } else if (zemin === 'kareli') {
+    const g = KLM_SATIR * 0.8; ctx.strokeStyle = cizgi; ctx.lineWidth = 0.9; ctx.beginPath();
+    for (let y = y0 + g; y < y0 + KLM_H; y += g) { ctx.moveTo(0, y); ctx.lineTo(KLM_W, y); }
+    for (let x = g; x < KLM_W; x += g) { ctx.moveTo(x, y0); ctx.lineTo(x, y0 + KLM_H); }
+    ctx.stroke();
+  }
+}
+/* Bir sayfayı (ya da PNG için bütün notu) çiz. */
+function klmSayfaCiz(ctx, n, i, olcek, koyu) {
+  const y0 = i * KLM_H;
+  ctx.setTransform(olcek, 0, 0, olcek, 0, -y0 * olcek);
+  klmZeminCiz(ctx, n.zemin, y0, koyu);
+  for (const s of n.s) { const b = klmKutu(s); if (b[3] < y0 || b[1] > y0 + KLM_H) continue; klmCizgi(ctx, s, koyu); }
+  if (i > 0) { ctx.fillStyle = (koyu === 'png' ? KLM_PNG : klmTema()).ayrac; ctx.fillRect(0, y0, KLM_W, 2.5); }
+}
+
+/* ---------- Görünüm: kalıcı kök öğe (render() her seferinde yerine geri takılır) ---------- */
+const KLM_IK = {
+  kalem: '<path d="M4 20l4.2-1 10.6-10.6a2.1 2.1 0 0 0-3-3L5.2 16 4 20z"/><path d="M14.5 6.5l3 3"/>',
+  fos: '<path d="M9 14l-4 4v2h5l3-3"/><path d="M8.5 13.5l7-9 4 4-9 7z"/>',
+  silgi: '<path d="M8 20h12"/><path d="M5.5 15.5l9-9a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L12 19H8.5z"/><path d="M9.5 11.5l5 5"/>',
+  geri: '<path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',
+  ileri: '<path d="M15 14l5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/>',
+  menu: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'
+};
+const klmIkon = k => `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${KLM_IK[k]}</svg>`;
+function klmAracHtml() {
+  const n = klmNot(), a = KLM.arac, koyu = klmKoyu();
+  const arac = [['kalem', 'Kalem'], ['fos', 'Fosforlu'], ['silgi', 'Silgi']].map(([k, l]) => `<button type="button" class="klm-b klm-arac-b" data-k="arac" data-v="${k}" aria-pressed="${a === k}" title="${l}">${klmIkon(k)}<span class="klm-bl">${l}</span></button>`).join('');
+  const renkler = a === 'silgi' ? '' : (a === 'fos' ? Object.keys(KLM_FOS) : Object.keys(KLM_RENK)).map(r => {
+    const on = a === 'fos' ? KLM.fos === r : KLM.renk === r, c = a === 'fos' ? KLM_FOS[r][koyu ? 1 : 0].replace(/,\.?\d+\)$/, ',1)') : (r === 'ink' ? 'var(--ink)' : KLM_RENK[r][koyu ? 1 : 0]);
+    return `<button type="button" class="klm-b klm-renk" data-k="renk" data-v="${r}" aria-pressed="${on}" aria-label="${KLM_RENK_AD[r]}" title="${KLM_RENK_AD[r]}"><i style="background:${c}"></i></button>`;
+  }).join('');
+  const ki = a === 'fos' ? KLM.kalFos : KLM.kal;
+  const kal = a === 'silgi' ? '' : [0, 1, 2].map(j => `<button type="button" class="klm-b klm-kal" data-k="kal" data-v="${j}" aria-pressed="${ki === j}" aria-label="${KLM_KAL_AD[j]}" title="${KLM_KAL_AD[j]}"><i style="width:${[5, 9, 14][j]}px;height:${[5, 9, 14][j]}px"></i></button>`).join('');
+  return `<div class="klm-g" role="group" aria-label="Araç">${arac}</div>
+    ${renkler ? `<div class="klm-g" role="group" aria-label="Renk">${renkler}</div>` : ''}
+    ${kal ? `<div class="klm-g" role="group" aria-label="Kalınlık">${kal}</div>` : '<div class="klm-g klm-ipucu"><span>Silmek için çizginin üstünden geç.</span></div>'}
+    <div class="klm-g" role="group" aria-label="Geri al ve yinele"><button type="button" class="klm-b" data-k="geri" aria-label="Geri al" title="Geri al"${KLM.undo.length ? '' : ' disabled'}>${klmIkon('geri')}</button><button type="button" class="klm-b" data-k="ileri" aria-label="Yinele" title="Yinele"${KLM.redo.length ? '' : ' disabled'}>${klmIkon('ileri')}</button></div>
+    <div class="klm-g klm-sag"><span class="klm-durum" aria-live="polite">${esc(KLM.durum)}</span><button type="button" class="klm-b" data-k="menu" aria-expanded="${KLM.menu}" aria-label="Diğer ayarlar" title="Diğer ayarlar">${klmIkon('menu')}</button></div>`
+    + (n ? '' : '');
+}
+function klmMenuHtml() {
+  const n = klmNot(); if (!n || !KLM.menu) return '';
+  const onay = KLM.onay ? `<div class="confirm klm-onay"><p>Bu konunun kalem notundaki bütün sayfalar temizlensin mi? Fikrini değiştirirsen “Geri al” ile geri getirebilirsin.</p><div class="row"><button type="button" class="btn pri sm" data-k="temizle-evet">Evet, temizle</button><button type="button" class="btn sm" data-k="temizle-hayir">Vazgeç</button></div></div>` : '';
+  return `<div class="klm-menu-in">
+    <div class="klm-satir"><span class="klm-et">Zemin</span><div class="seg klm-seg" role="radiogroup" aria-label="Zemin">${Object.keys(KLM_ZEMIN).map(z => `<button type="button" role="radio" aria-checked="${n.zemin === z}" data-k="zemin" data-v="${z}">${KLM_ZEMIN[z]}</button>`).join('')}</div></div>
+    <label class="switch klm-satir"><input type="checkbox" data-k="parmak"${klmParmak() ? ' checked' : ''}> Parmakla çiz <span class="muted small">${AYAR.kalemVar ? 'Kalem algılandı; kapalıyken parmak sayfayı kaydırır.' : 'Kapalıyken parmak sayfayı kaydırır, fare ve kalem çizer.'}</span></label>
+    <div class="row klm-satir"><button type="button" class="btn sm" data-k="png">PNG olarak indir</button><button type="button" class="btn sm quiet klm-tehlike" data-k="temizle"${n.s.length ? '' : ' disabled'}>Sayfayı temizle</button></div>
+    ${onay}</div>`;
+}
+function klmKokKur() {
+  const el = document.createElement('div');
+  el.className = 'klm';
+  el.innerHTML = `<div class="klm-arac" role="toolbar" aria-label="Kalem araçları"></div><div class="klm-menu"></div>
+    <div class="klm-sayfalar" aria-label="Kalemle yazma alanı" role="img"></div>
+    <div class="row klm-alt"><button type="button" class="btn sm" data-k="sayfa-ekle">+ Sayfa ekle</button><span class="muted small klm-say tnum"></span></div>`;
+  KLM.root = el; KLM.sfEl = el.querySelector('.klm-sayfalar');
+  el.addEventListener('click', klmTik);
+  el.addEventListener('change', e => { if (e.target.dataset.k === 'parmak') { AYAR.klmParmak = e.target.checked; ayarYaz('klmParmak', e.target.checked); klmDokunma(); } });
+  const s = KLM.sfEl;
+  s.addEventListener('pointerdown', klmBas);
+  s.addEventListener('pointermove', klmHareket);
+  s.addEventListener('pointerup', klmBirak);
+  s.addEventListener('pointercancel', klmBirak);
+  s.addEventListener('lostpointercapture', e => { if (KLM.ciz && KLM.ciz.id === e.pointerId) klmBirak(e); });
+  /* iPad Safari: kalem dokunuşu sayfayı kaydırmasın, metin seçmesin, büyüteç açmasın */
+  const stylus = e => { for (const t of e.changedTouches || []) if (t.touchType === 'stylus') return true; return false; };
+  s.addEventListener('touchstart', e => { if (stylus(e) || (klmParmak() && e.touches.length === 1)) e.preventDefault(); }, { passive: false });
+  s.addEventListener('touchmove', e => { if (stylus(e) || KLM.ciz || KLM.pan) e.preventDefault(); }, { passive: false });
+  s.addEventListener('contextmenu', e => e.preventDefault());
+  s.addEventListener('dblclick', e => e.preventDefault());
+  s.addEventListener('gesturestart', e => { if (KLM.ciz) e.preventDefault(); });
+  if (window.ResizeObserver) { KLM.ro = new ResizeObserver(() => klmBoyut()); KLM.ro.observe(s); }
+  else window.addEventListener('resize', () => klmBoyut());
+  if (window.IntersectionObserver) KLM.io = new IntersectionObserver(es => {
+    es.forEach(en => { const i = +en.target.dataset.i, p = KLM.sf[i]; if (!p || !KLM.root.isConnected) return; p.gor = en.isIntersecting; if (p.gor) klmSayfaHazir(i); else klmSayfaBirak(i); });
+  }, { rootMargin: '700px 0px' });
+  try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { KLM_TEMA = null; klmHepsiniCiz(); }); } catch (e) { /* eski tarayıcı */ }
+  try { new MutationObserver(() => { KLM_TEMA = null; if (KLM.root && KLM.root.isConnected) klmHepsiniCiz(); }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] }); } catch (e) { /* yok */ }
+  return el;
+}
+function klmDokunma() {
+  if (!KLM.sfEl) return;
+  KLM.sfEl.style.touchAction = klmParmak() ? 'none' : 'pan-x pan-y pinch-zoom';
+  KLM.sfEl.classList.toggle('parmak', klmParmak());
+  if (KLM.root) { const m = KLM.root.querySelector('.klm-menu'); if (m && KLM.menu) m.innerHTML = klmMenuHtml(); }
+}
+function klmAracCiz() {
+  if (!KLM.root) return;
+  const f = document.activeElement, fk = f && KLM.root.contains(f) && f.dataset ? [f.dataset.k, f.dataset.v] : null;
+  KLM.root.querySelector('.klm-arac').innerHTML = klmAracHtml();
+  const m = KLM.root.querySelector('.klm-menu'); m.innerHTML = klmMenuHtml(); m.hidden = !KLM.menu;
+  const n = klmNot();
+  KLM.root.querySelector('.klm-say').textContent = n ? n.sayfa + ' sayfa · ' + n.s.length + ' çizgi' : '';
+  KLM.sfEl.dataset.arac = KLM.arac;
+  if (fk && fk[0]) { const g = [...KLM.root.querySelectorAll('[data-k]')].find(x => x.dataset.k === fk[0] && (x.dataset.v || '') === (fk[1] || '')); if (g && !g.disabled) try { g.focus({ preventScroll: true }); } catch (e) { /* yok */ } }
+}
+function klmDurum(t) { KLM.durum = t; const d = KLM.root && KLM.root.querySelector('.klm-durum'); if (d) d.textContent = t; }
+/* render() sonrası: #klm-yer varsa kalıcı kök öğeyi oraya tak; konu değiştiyse notu yükle. */
+function klmBagla() {
+  const yer = document.getElementById('klm-yer');
+  if (!yer) { if (KLM.kayT) klmKaydet(); return; }
+  const key = klmAnahtar();
+  if (!KLM.root) klmKokKur();
+  if (KLM.key !== key) {
+    if (KLM.kayT) klmKaydet();
+    KLM.key = key; KLM.undo = []; KLM.redo = []; KLM.menu = false; KLM.onay = false; KLM.durum = '';
+    KLM.sf.forEach(p => { if (KLM.io) KLM.io.unobserve(p.el); }); KLM.sf = []; KLM.sfEl.innerHTML = ''; KLM.w = 0;
+    KLM.root.classList.add('yuk');
+    klmYukle(key).then(() => { if (KLM.key !== key) return; KLM.root.classList.remove('yuk'); klmSayfalar(); klmAracCiz(); klmBoyut(true); });
+  }
+  yer.replaceWith(KLM.root);
+  KLM.root.id = 'klm-yer';
+  klmDokunma(); klmAracCiz();
+  if (klmNot()) klmBoyut();
+}
+function klmSayfalar() {
+  const n = klmNot(); if (!n) return;
+  while (KLM.sf.length < n.sayfa) {
+    const i = KLM.sf.length, el = document.createElement('div');
+    el.className = 'klm-sayfa'; el.dataset.i = i;
+    const cv = document.createElement('canvas'); cv.width = 1; cv.height = 1;
+    el.appendChild(cv); KLM.sfEl.appendChild(el);
+    KLM.sf.push({ el, cv, ctx: cv.getContext('2d'), gor: !KLM.io, w: 0 });
+    if (KLM.io) KLM.io.observe(el);
+  }
+  while (KLM.sf.length > n.sayfa) { const p = KLM.sf.pop(); if (KLM.io) KLM.io.unobserve(p.el); p.el.remove(); }
+}
+function klmOlcek() { const dpr = Math.min(window.devicePixelRatio || 1, 2); return { dpr, css: KLM.sfEl.clientWidth }; }
+function klmBoyut(zorla) {
+  if (!KLM.sfEl || !KLM.sfEl.isConnected) return;
+  const w = KLM.sfEl.clientWidth;
+  if (!w || (w === KLM.w && !zorla)) return;
+  KLM.w = w;
+  KLM.sf.forEach((p, i) => { if (p.gor) klmSayfaHazir(i, true); });
+}
+function klmSayfaHazir(i, zorla) {
+  const p = KLM.sf[i], n = klmNot(); if (!p || !n || !KLM.w) return;
+  const { dpr, css } = klmOlcek(), bw = Math.round(css * dpr), bh = Math.round(css * KLM_H / KLM_W * dpr);
+  if (!zorla && p.w === bw && p.cv.height === bh) return;
+  if (p.cv.width !== bw || p.cv.height !== bh) { p.cv.width = bw; p.cv.height = bh; }
+  p.w = bw; p.olcek = bw / KLM_W;
+  klmSayfaCiz(p.ctx, n, i, p.olcek, klmKoyu());
+}
+function klmSayfaBirak(i) { const p = KLM.sf[i]; if (!p || KLM.ciz) return; p.cv.width = 1; p.cv.height = 1; p.w = 0; }
+function klmHepsiniCiz() { KLM.sf.forEach((p, i) => { if (p.gor || !KLM.io) { p.gor = true; klmSayfaHazir(i, true); } }); if (KLM.root) klmAracCiz(); }
+function klmEtkilenen(b) { const out = []; for (let i = Math.max(0, Math.floor(b[1] / KLM_H)); i <= Math.min(KLM.sf.length - 1, Math.floor(b[3] / KLM_H)); i++) out.push(i); return out; }
+function klmYenidenCiz(kutular) {
+  const set = new Set(); kutular.forEach(b => klmEtkilenen(b).forEach(i => set.add(i)));
+  set.forEach(i => { if (KLM.sf[i] && KLM.sf[i].w) klmSayfaCiz(KLM.sf[i].ctx, klmNot(), i, KLM.sf[i].olcek, klmKoyu()); });
+}
+
+/* ---------- İşaretçi olayları ---------- */
+function klmNokta(e) {
+  const r = KLM.sfEl.getBoundingClientRect(), k = KLM_W / r.width, n = klmNot();
+  return [Math.max(0, Math.min(KLM_W, (e.clientX - r.left) * k)), Math.max(0, Math.min(n.sayfa * KLM_H, (e.clientY - r.top) * k))];
+}
+function klmKalemGordu() {
+  if (AYAR.kalemVar) return;
+  ayarYaz('kalemVar', true);
+  if (typeof AYAR.klmParmak !== 'boolean') toast('Kalem algılandı: parmağın artık çizmez, sayfayı kaydırır. Ayarlardan değiştirebilirsin.');
+  klmDokunma(); klmAracCiz();
+}
+function klmBas(e) {
+  const n = klmNot(); if (!n) return;
+  if (e.pointerType === 'pen') klmKalemGordu();
+  if (e.pointerType === 'touch') {
+    if (!klmParmak()) return;                                     // avuç reddi: parmak sayfayı kaydırır
+    if (KLM.ciz && KLM.ciz.tip === 'touch' && KLM.ciz.id !== e.pointerId) {   // iki parmak: çizgiyi bırak, kaydır
+      const ilk = KLM.ciz.id; klmIptal(); KLM.pan = { y: e.clientY, bas: e.pointerId, ids: new Set([ilk, e.pointerId]) }; return;
+    }
+    if (KLM.pan) { KLM.pan.ids.add(e.pointerId); return; }
+  }
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  if (KLM.ciz) return;
+  e.preventDefault();
+  try { KLM.sfEl.setPointerCapture(e.pointerId); } catch (x) { /* yapay olay */ }
+  const silgi = KLM.arac === 'silgi' || (e.pointerType === 'pen' && (e.buttons & 32));
+  const [x, y] = klmNokta(e), pr = e.pointerType === 'pen' && e.pressure > 0 ? e.pressure : 0.5;
+  document.body.classList.add('klm-ciziyor');
+  if (silgi) { KLM.ciz = { id: e.pointerId, tip: e.pointerType, silgi: true, sil: [], son: [x, y] }; klmSil(x, y); return; }
+  const fos = KLM.arac === 'fos';
+  const s = { id: uid('k'), t: Date.now(), r: 0, a: fos ? 'f' : 'k', c: fos ? KLM.fos : KLM.renk, w: fos ? KLM_KAL.fos[KLM.kalFos] : KLM_KAL.kalem[KLM.kal], p: [r1(x), r1(y), r2(pr)] };
+  KLM.ciz = { id: e.pointerId, tip: e.pointerType, s, sx: x, sy: y, sp: pr, basinc: e.pointerType === 'pen' };
+  if (fos) klmCanliKur(Math.floor(y / KLM_H));
+  else klmNoktaCiz();
+}
+const r1 = v => Math.round(v * 10) / 10, r2 = v => Math.round(v * 100) / 100;
+function klmHareket(e) {
+  if (KLM.pan) { if (KLM.pan.bas === e.pointerId) { e.preventDefault(); window.scrollBy(0, KLM.pan.y - e.clientY); KLM.pan.y = e.clientY; } return; }
+  const c = KLM.ciz; if (!c || c.id !== e.pointerId) return;
+  e.preventDefault();
+  const evs = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : null;
+  for (const ev of (evs && evs.length ? evs : [e])) {
+    const [x, y] = klmNokta(ev);
+    if (c.silgi) { klmSilYol(c.son[0], c.son[1], x, y); c.son = [x, y]; continue; }
+    klmEkle(c, x, y, c.basinc && ev.pressure > 0 ? ev.pressure : 0.5, false);
+  }
+}
+/* Yumuşatma: konum ve basınç üstel ortalamayla süzülür; çok yakın noktalar atlanır. */
+function klmEkle(c, x, y, pr, son) {
+  const K = c.s.a === 'f' ? 0.3 : 0.38;
+  const nx = c.sx + (x - c.sx) * (1 - K), ny = c.sy + (y - c.sy) * (1 - K), np = c.sp * 0.55 + pr * 0.45;
+  const p = c.s.p, lx = p[p.length - 3], ly = p[p.length - 2];
+  const fx = son ? x : nx, fy = son ? y : ny;
+  if (!son && Math.hypot(fx - lx, fy - ly) < 0.9) return;
+  c.sx = nx; c.sy = ny; c.sp = np;
+  p.push(r1(fx), r1(fy), r2(np));
+  if (c.s.a === 'f') klmCanliCiz(); else klmNoktaCiz();
+}
+/* Kalem: son parçayı doğrudan sayfa tuvaline çiz (O(1)). Bitince ilgili sayfalar baştan çizilir. */
+function klmNoktaCiz() {
+  const c = KLM.ciz, s = c.s, p = s.p, n = p.length / 3, koyu = klmKoyu();
+  const ys = n === 1 ? [p[1]] : [p[p.length - 5], p[p.length - 2]];
+  const sayfalar = new Set(ys.map(y => Math.min(KLM.sf.length - 1, Math.floor(y / KLM_H))));
+  sayfalar.forEach(i => {
+    const sf = KLM.sf[i]; if (!sf || !sf.w) return;
+    const ctx = sf.ctx; ctx.setTransform(sf.olcek, 0, 0, sf.olcek, 0, -i * KLM_H * sf.olcek);
+    ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = ctx.fillStyle = klmRenk(s, koyu);
+    if (n === 1) { ctx.beginPath(); ctx.arc(p[0], p[1], s.w * klmBasinc(p[2]) / 2, 0, Math.PI * 2); ctx.fill(); }
+    else klmParca(ctx, p, n - 2, n, s.w);
+  });
+}
+/* Fosforlu: yarı saydam olduğu için tek yol olarak üst katmanda baştan çizilir. */
+function klmCanliKur(i) {
+  const sf = KLM.sf[Math.max(0, Math.min(KLM.sf.length - 1, i))]; if (!sf) return;
+  let cv = KLM.canli;
+  if (!cv) { cv = KLM.canli = document.createElement('canvas'); cv.className = 'klm-canli'; }
+  cv.width = sf.cv.width || 1; cv.height = sf.cv.height || 1;
+  sf.el.appendChild(cv); KLM.canliI = +sf.el.dataset.i;
+  klmCanliCiz();
+}
+function klmCanliCiz() {
+  const cv = KLM.canli, c = KLM.ciz, sf = KLM.sf[KLM.canliI]; if (!cv || !c || !sf || !sf.w) return;
+  const ctx = cv.getContext('2d');
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.setTransform(sf.olcek, 0, 0, sf.olcek, 0, -KLM.canliI * KLM_H * sf.olcek);
+  klmCizgi(ctx, c.s, klmKoyu());
+}
+function klmCanliKaldir() { if (KLM.canli) { KLM.canli.remove(); KLM.canli.width = KLM.canli.height = 1; } }
+function klmIptal() { const c = KLM.ciz; KLM.ciz = null; klmCanliKaldir(); document.body.classList.remove('klm-ciziyor'); if (c && c.s) klmYenidenCiz([klmKutu(c.s)]); }
+function klmBirak(e) {
+  if (KLM.pan) { KLM.pan.ids.delete(e.pointerId); if (KLM.pan.bas === e.pointerId || !KLM.pan.ids.size) { KLM.pan = null; klmSonra(); } return; }
+  const c = KLM.ciz; if (!c || c.id !== e.pointerId) return;
+  if (!c.silgi && e.type === 'pointerup' && e.clientX != null) { const [x, y] = klmNokta(e); const p = c.s.p; if (Math.hypot(x - p[p.length - 3], y - p[p.length - 2]) > 0.9) klmEkle(c, x, y, c.sp, true); }
+  KLM.ciz = null;
+  document.body.classList.remove('klm-ciziyor');
+  try { KLM.sfEl.releasePointerCapture(e.pointerId); } catch (x) { /* yok */ }
+  if (c.silgi) { if (c.sil.length) { KLM.undo.push({ t: 'sil', ss: c.sil }); KLM.redo = []; klmDegisti(); klmAracCiz(); } klmSonra(); return; }
+  klmCanliKaldir();
+  const n = klmNot(); n.s.push(c.s);
+  KLM.undo.push({ t: 'ekle', ss: [c.s] }); if (KLM.undo.length > 300) KLM.undo.shift(); KLM.redo = [];
+  klmYenidenCiz([klmKutu(c.s)]);
+  klmDegisti(); klmAracCiz(); klmSonra();
+}
+function klmSonra() { if (S.pendingRender && !isTyping()) setTimeout(() => { if (S.pendingRender && !isTyping()) render(); }, 0); }
+
+/* ---------- Silgi (çizgi silgisi) ---------- */
+function klmSegMesafe(px, py, ax, ay, bx, by) {
+  const dx = bx - ax, dy = by - ay, l = dx * dx + dy * dy;
+  let t = l ? ((px - ax) * dx + (py - ay) * dy) / l : 0; t = Math.max(0, Math.min(1, t));
+  return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+}
+function klmSilYol(x0, y0, x1, y1) {
+  const d = Math.hypot(x1 - x0, y1 - y0), adim = Math.max(1, Math.ceil(d / 6));
+  for (let i = 1; i <= adim; i++) klmSil(x0 + (x1 - x0) * i / adim, y0 + (y1 - y0) * i / adim);
+}
+function klmSil(x, y) {
+  const n = klmNot(), R = 9, vur = [];
+  for (const s of n.s) {
+    const b = klmKutu(s); if (x < b[0] - R || x > b[2] + R || y < b[1] - R || y > b[3] + R) continue;
+    const p = s.p, lim = R + s.w / 2;
+    if (p.length === 3) { if (Math.hypot(x - p[0], y - p[1]) <= lim) vur.push(s); continue; }
+    for (let i = 0; i < p.length - 3; i += 3) if (klmSegMesafe(x, y, p[i], p[i + 1], p[i + 3], p[i + 4]) <= lim) { vur.push(s); break; }
+  }
+  if (!vur.length) return;
+  const now = Date.now();
+  n.s = n.s.filter(s => !vur.includes(s));
+  vur.forEach(s => { n.del[s.id] = now; });
+  if (KLM.ciz && KLM.ciz.silgi) KLM.ciz.sil.push(...vur);
+  klmYenidenCiz(vur.map(klmKutu));
+}
+/* ---------- Geri al / yinele ---------- */
+function klmGeri(ileri) {
+  const from = ileri ? KLM.redo : KLM.undo, to = ileri ? KLM.undo : KLM.redo, op = from.pop();
+  if (!op) return;
+  const n = klmNot(), now = Date.now();
+  const kaldir = (op.t === 'ekle') !== !!ileri;   // ekle'yi geri al = kaldır; sil'i geri al = geri koy
+  if (kaldir) { n.s = n.s.filter(s => !op.ss.includes(s)); op.ss.forEach(s => { n.del[s.id] = now; }); }
+  else { op.ss.forEach(s => { delete n.del[s.id]; s.r = now; }); n.s = n.s.concat(op.ss).sort((a, b) => a.t - b.t); }
+  to.push(op);
+  klmYenidenCiz(op.ss.map(klmKutu));
+  klmDegisti(); klmAracCiz();
+}
+
+/* ---------- Araç çubuğu ---------- */
+function klmTik(e) {
+  const b = e.target.closest('[data-k]'); if (!b || b.disabled || b.tagName === 'INPUT') return;
+  const k = b.dataset.k, v = b.dataset.v, n = klmNot(); if (!n) return;
+  e.preventDefault();
+  if (k === 'arac') { KLM.arac = v; ayarYaz('klmArac', v); }
+  else if (k === 'renk') { if (KLM.arac === 'fos') { KLM.fos = v; ayarYaz('klmFos', v); } else { KLM.renk = v; ayarYaz('klmRenk', v); } }
+  else if (k === 'kal') { if (KLM.arac === 'fos') { KLM.kalFos = +v; ayarYaz('klmKalFos', +v); } else { KLM.kal = +v; ayarYaz('klmKal', +v); } }
+  else if (k === 'geri') return klmGeri(false);
+  else if (k === 'ileri') return klmGeri(true);
+  else if (k === 'menu') { KLM.menu = !KLM.menu; KLM.onay = false; }
+  else if (k === 'zemin') { n.zemin = v; ayarYaz('klmZemin', v); klmHepsiniCiz(); klmDegisti(); }
+  else if (k === 'png') return klmPng();
+  else if (k === 'temizle') KLM.onay = true;
+  else if (k === 'temizle-hayir') KLM.onay = false;
+  else if (k === 'temizle-evet') {
+    const ss = n.s.slice(), now = Date.now();
+    if (ss.length) { n.s = []; ss.forEach(s => { n.del[s.id] = now; }); KLM.undo.push({ t: 'sil', ss }); KLM.redo = []; }
+    KLM.onay = false; KLM.menu = false; klmHepsiniCiz(); klmDegisti(); toast('Sayfa temizlendi. Geri al ile geri getirebilirsin.');
+  } else if (k === 'sayfa-ekle') {
+    if (n.sayfa >= KLM_SAYFA_MAX) { toast('En çok ' + KLM_SAYFA_MAX + ' sayfa eklenebilir.'); return; }
+    n.sayfa++; klmSayfalar(); klmBoyut(true); klmDegisti();
+    const son = KLM.sf[KLM.sf.length - 1]; if (son) setTimeout(() => son.el.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }), 30);
+  }
+  klmAracCiz();
+}
+document.addEventListener('keydown', e => {
+  if (!KLM.root || !KLM.root.isConnected || isTyping() || !(e.ctrlKey || e.metaKey) || e.key.toLowerCase() !== 'z') return;
+  e.preventDefault(); klmGeri(e.shiftKey);
+});
+
+/* ---------- PNG ---------- */
+function klmPngBlob(n) {
+  let olcek = 1.24; const h = n.sayfa * KLM_H;
+  if (h * olcek > 16000) olcek = 16000 / h;
+  const cv = document.createElement('canvas'); cv.width = Math.round(KLM_W * olcek); cv.height = Math.round(h * olcek);
+  const ctx = cv.getContext('2d');
+  for (let i = 0; i < n.sayfa; i++) klmSayfaCiz(ctx, n, i, olcek, 'png');
+  return new Promise(res => { try { cv.toBlob(b => res(b), 'image/png'); } catch (e) { res(null); } });
+}
+async function klmPng() {
+  const n = klmNot(); if (!n) return;
+  const blob = await klmPngBlob(n);
+  if (!blob) { toast('Görüntü oluşturulamadı.'); return; }
+  const ad = 'ratio-not-' + (AKTIF || 'konu') + '-' + bugunStr() + '.png';
+  if (!PWA.on && window.claude && typeof window.claude.use === 'function') {
+    let d = null; try { d = await window.claude.use('downloads'); } catch (e) { d = null; }
+    if (d) { try { await d.save({ filename: ad, data: blob }); toast('Not PNG olarak kaydedildi.'); } catch (e) { if (!(e && e.code === 'declined')) toast('Dosya kaydedilemedi.'); } return; }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob); a.download = ad;
+  document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000);
+  toast('Not PNG olarak indirildi.');
+}
+
+/* ---------- Yedek: notlar sıkıştırılmış olarak dışa / içe ---------- */
+function b64(u8) { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += String.fromCharCode.apply(null, u8.subarray(i, i + 0x8000)); return btoa(s); }
+function unb64(s) { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+async function klmDisa() {
+  if (KLM.kayT) await klmKaydet();
+  const hepsi = await klmHepsi(), keys = Object.keys(hepsi).filter(k => hepsi[k] && arr(hepsi[k].s).length);
+  if (!keys.length) return null;
+  const o = {}; keys.forEach(k => { o[k] = hepsi[k]; });
+  const json = JSON.stringify(o);
+  if (typeof CompressionStream === 'function') {
+    try {
+      const buf = await new Response(new Blob([json]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer();
+      return { z: 'gzip', n: keys.length, d: b64(new Uint8Array(buf)) };
+    } catch (e) { /* düz */ }
+  }
+  return { z: 'yok', n: keys.length, d: o };
+}
+async function klmIce(k) {
+  if (!k || typeof k !== 'object') return 0;
+  let o = null;
+  try {
+    if (k.z === 'gzip') o = JSON.parse(await new Response(new Blob([unb64(k.d)]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+    else if (k.z === 'yok') o = k.d;
+  } catch (e) { o = null; }
+  if (!o || typeof o !== 'object') return 0;
+  let say = 0;
+  for (const key of Object.keys(o)) {
+    if (!/^[\w-]+-[\w]+\/bos$/.test(key)) continue;
+    const cur = KLM.notlar[key] || klmTemiz(await klmOku(key), key);
+    const m = klmBirlestir(cur, o[key]);
+    KLM.notlar[key] = m;
+    if (await klmYaz(key, JSON.parse(JSON.stringify(m)))) say++;
+  }
+  if (KLM.key && o[KLM.key]) { KLM.undo = []; KLM.redo = []; klmSayfalar(); klmHepsiniCiz(); }
+  return say;
+}
+
+/* ---------- Boş sayfa: kalemle değerlendirme ---------- */
+const KP3_AD = { 2: 'Yazdım', 1: 'Kısmen', 0: 'Yazmadım' };
+function bosKalemKontrol() {
+  const b = PAKET.bos, m = S.ui.bosKp3 || (S.ui.bosKp3 = {});
+  const isaret = b.kp.filter(k => m[k.id] != null).length;
+  const puan = b.kp.reduce((s, k) => s + (m[k.id] === 2 ? 1 : m[k.id] === 1 ? 0.5 : 0), 0) / b.kp.length;
+  return `<div class="card result klm-kontrol"><div><p class="list-h">Notunla karşılaştır</p><p class="muted small">Kalemle yazdığına bak ve her anahtar noktayı kendin işaretle. İşaretlemediğin nokta “yazmadım” sayılır.</p></div>
+    <ol class="kp3">${b.kp.map((k, i) => `<li><p class="kp3-x"><span class="kp3-n tnum">${i + 1}</span>${fmt(k.x)}</p><div class="kp3-s" role="radiogroup" aria-label="${esc(plainX(k.x))}">${[2, 1, 0].map(v => `<button type="button" role="radio" class="choice kp3-${v}" data-act="bos-kp3" data-k="${k.id}" data-v="${v}" aria-checked="${m[k.id] === v}">${KP3_AD[v]}</button>`).join('')}</div></li>`).join('')}</ol>
+    <div class="row"><button class="btn pri" data-act="bos-kalem-kaydet">Sonucu kaydet</button><span class="muted small tnum">${isaret}/${b.kp.length} işaretli · %${pct(puan * IPUCU_K[S.ui.bosIpucu || 0])}</span><button class="btn quiet" data-act="bos-kalem-kontrol">Kapat</button></div></div>`;
+}
+function saveBosKalem() {
+  const b = PAKET.bos, m = S.ui.bosKp3 || {};
+  const kap = b.kp.filter(k => m[k.id] === 2).map(k => k.id), kis = b.kp.filter(k => m[k.id] === 1).map(k => k.id);
+  const ipucu = S.ui.bosIpucu || 0, score = (kap.length + 0.5 * kis.length) / b.kp.length * IPUCU_K[ipucu];
+  const n = klmNot();
+  S.ui.bosKp3 = {}; S.ui.bosKontrol = false;
+  commit(st => {
+    addAtt(st, { kind: 'bos', ref: 'bos', score, ipucu, mode: 'kalem', text: '', detail: { kap, kis, yan: [], gb: '', sa: '', cizgi: n ? n.s.length : 0 } });
+    b.kp.filter(k => !kap.includes(k.id) && !kis.includes(k.id)).slice(0, 5).forEach(() => addErr(st, 'Bilgi eksikliği', 'Boş sayfa'));
+    addLog(st, 'Boş sayfa (kalemle): %' + pct(score));
+  });
+  toast('Sonuç kaydedildi.');
+}
+/* Anahtar noktanın notundaki karşılığı: kart cevapları, aynı adlı bölümün özü ya da anahtar kelimeleri içeren cümleler. */
+function kpKaynak(k) {
+  const kartlar = arr(k.cards).map(id => CARD[id]).filter(Boolean);
+  if (kartlar.length) return { html: kartlar.slice(0, 3).map(c => `<div class="kpk-kart"><p class="kpk-q">${kartOn(c)}</p>${kartArka(c)}${c.src ? `<div class="flash-src">${srcTag(c.src)}</div>` : ''}</div>`).join(''), sec: c0sec(kartlar[0]) };
+  const ad = normTr(plainX(k.x));
+  let s = PAKET.oku.find(x => normTr(x.ad) === ad);
+  if (s) {
+    const metin = s.oz.length ? s.oz : s.blocks.filter(bl => bl.t === 'p').slice(0, 2).map(bl => bl.x);
+    if (metin.length) return { html: `<ul class="kpk-l">${metin.map(x => `<li>${fmt(String(x).length > 420 ? String(x).slice(0, 420) + '…' : x)}</li>`).join('')}</ul>`, sec: s.id };
+  }
+  const kws = arr(k.kw); if (!kws.length) return s ? { html: '', sec: s.id } : null;
+  let best = null;
+  PAKET.oku.forEach(sec => { const t = secMetin(sec), h = kwHits(kws, t).filter(x => x.hit).length; if (h && (!best || h > best.h)) best = { sec, t, h }; });
+  if (!best) return null;
+  const cumle = best.t.replace(/([.!?;])\s+/g, '$1\n').split(/\n+/).map(x => x.trim()).filter(x => x.length > 12);
+  const sec2 = cumle.map(x => ({ x, h: kwHits(kws, x).filter(y => y.hit).length })).filter(x => x.h).sort((a, b) => b.h - a.h).slice(0, 3).map(x => x.x);
+  if (!sec2.length) return { html: '', sec: best.sec.id };
+  return { html: `<ul class="kpk-l">${sec2.map(x => `<li>${fmt(x.length > 360 ? x.slice(0, 360) + '…' : x)}</li>`).join('')}</ul>`, sec: best.sec.id };
+}
+const SEC_METIN = new WeakMap();
+function secMetin(sec) { let t = SEC_METIN.get(sec); if (t == null) { t = plainBlocks(sec.blocks); SEC_METIN.set(sec, t); } return t; }
+function c0sec(c) { const s = PAKET.oku.find(x => x.id === c.sec || x.no === c.sec); return s ? s.id : null; }
+function kpKaynakView(k, acik) {
+  const r = kpKaynak(k); if (!r || (!r.html && !r.sec)) return '';
+  const sec = r.sec && PAKET.oku.find(x => x.id === r.sec);
+  return `<details class="kp-kaynak"${acik ? ' open' : ''}><summary>Notundaki karşılığı</summary><div class="kpk">${r.html}${sec ? `<button class="btn sm quiet" data-act="bos-oku" data-sec="${esc(sec.id)}">Bölümü oku: ${esc(sec.no)} ${esc(sec.ad)}</button>` : ''}</div></details>`;
+}
+Object.assign(ACT, {
+  'bos-yaz': el => { ayarYaz('bosYaz', el.dataset.v === 'kalem' ? 'kalem' : 'metin'); S.ui.bosMode = null; render(); },
+  'bos-kalem-kontrol': () => { S.ui.bosKontrol = !S.ui.bosKontrol; render(); if (S.ui.bosKontrol) setTimeout(() => { const k = document.querySelector('.klm-kontrol'); if (k) k.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }, 30); },
+  'bos-kp3': el => { const m = S.ui.bosKp3 || (S.ui.bosKp3 = {}); m[el.dataset.k] = +el.dataset.v; render(); },
+  'bos-kalem-kaydet': () => saveBosKalem(),
+  'bos-oku': el => { const sec = el.dataset.sec; openStep('oku'); setTimeout(() => { const t = document.getElementById('sec-' + sec); if (t) t.scrollIntoView({ block: 'start' }); }, 60); }
+});
+const bosYazKip = () => AYAR.bosYaz === 'kalem' || AYAR.bosYaz === 'metin' ? AYAR.bosYaz : (AYAR.kalemVar ? 'kalem' : 'metin');
 /* ================= 14. BAŞLAT (bütün modüller yüklendikten sonra) ================= */
 window.addEventListener('hashchange', route);
 init().then(() => { initSync(); initAI(); });
