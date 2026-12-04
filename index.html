@@ -14,7 +14,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.04-1128';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.04-2215';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -330,7 +330,24 @@ a.node-t:hover{color:var(--accent)}
 .tbl-wrap{overflow-x:auto;max-width:calc(100vw - 32px);border:1px solid var(--rule);border-radius:var(--r-m);background:var(--sheet)}
 table{border-collapse:collapse;width:100%;font-family:var(--f-ui);font-size:14.5px;line-height:1.5}
 th,td{text-align:left;vertical-align:top;padding:10px 13px;border-bottom:1px solid var(--rule-2)}
-th{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--sheet-2);white-space:nowrap}
+th{font-size:13px;font-weight:600;color:var(--ink-2);background:var(--sheet-2)}
+/* sütun en az 80 px metin + 24 px iç boşluk; sığmazsa .tbl-wrap yatay kayar (sayfa taşmaz) */
+/* Chrome tablo hücresinde min-width uygulamaz: sıfır yükseklikli blok hücrenin en küçük içerik genişliğini 80 px yapar */
+th::before,td::before{content:"";display:block;width:80px;height:0}
+td.tnum::before,th.tnum::before,td:empty::before,th:empty::before{content:none}
+@media (max-width:560px){th,td{padding:9px 12px}}
+/* dar ekranda 4+ sütunlu tablo: her satır bir kart (ilk hücre başlık, diğerleri sütun adıyla) */
+@media (max-width:560px){
+  .tbl-wrap.yigin{overflow:visible;border:0;background:none;max-width:none}
+  .yigin table,.yigin tbody,.yigin tr,.yigin td{display:block;min-width:0}
+  .yigin td::before{content:none}
+  .yigin thead{display:none}
+  .yigin tr{border:1px solid var(--rule);border-radius:var(--r-m);background:var(--sheet);padding:4px 0;margin-bottom:10px}
+  .yigin td{border-bottom:1px solid var(--rule-2);padding:8px 14px}
+  .yigin td:last-child{border-bottom:0}
+  .yigin td:first-child{font-weight:600;font-size:15px;background:var(--sheet-2);border-radius:var(--r-m) var(--r-m) 0 0;margin-top:-4px}
+  .yigin td[data-l]:not(:first-child)::before{content:attr(data-l);display:block;width:auto;height:auto;font-size:12px;font-weight:600;color:var(--ink-2);letter-spacing:.01em;margin-bottom:1px}
+}
 td strong{font-weight:600}
 tr:last-child td{border-bottom:0}
 .tl{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 12px;margin:0;scroll-snap-type:x proximity;list-style:none}
@@ -354,7 +371,9 @@ tr:last-child td{border-bottom:0}
 .kp{list-style:none;padding:0}
 .kp li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid var(--rule-2);font-size:15px}
 .kp li:last-child{border-bottom:0}
-.kp button{all:unset;display:contents;cursor:pointer}
+/* tek ızgara öğesi: display:contents metni ve <b> parçalarını ayrı ızgara hücrelerine bölüyordu */
+.kp button{all:unset;display:block;min-width:0;cursor:pointer;border-radius:6px}
+.kp button:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
 .mark{font-size:14px;color:var(--ink-3);text-align:center;font-weight:600}
 .mark.ok{color:var(--good)} .mark.part{color:var(--warn)} .mark.bad{color:var(--bad)}
 .meter{height:8px;border-radius:4px;background:var(--rule-2);overflow:hidden;flex:1;min-width:120px}
@@ -567,7 +586,8 @@ td.c-ok{color:var(--good)} td.c-no{color:var(--bad)}
 .cik-k{display:block;font-family:var(--f-ui);font-size:13px;color:var(--ink-2);margin-bottom:2px}
 .h-ara{font-family:var(--f-head);font-size:22px;font-weight:400;margin:32px 0 10px}
 .hesap-form{display:grid;gap:12px;margin:14px 0;padding:18px}.fld{display:grid;gap:4px;font-family:var(--f-ui);font-size:14px}.fld input{font:inherit;font-size:16px;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:var(--r-s);background:var(--sheet);color:var(--ink)}
-#view{overflow-wrap:anywhere}
+/* break-word: uzun sözcük taşarsa kırılır ama en küçük içerik genişliğini düşürmez (anywhere tablo sütunlarını harf genişliğine indiriyordu) */
+#view{overflow-wrap:break-word}
 .path-grup{font-family:var(--f-ui);font-size:13px;font-weight:500;color:var(--ink-2);margin:26px 0 8px}
 .ipucu-wrap{display:flex;flex-direction:column;gap:10px;margin:12px 0}
 .iskelet{margin:0;padding:12px 16px 12px 34px;border:1px solid var(--rule);border-radius:var(--r-s);background:var(--sheet);font-size:15px;line-height:1.55;display:grid;gap:4px}
@@ -615,8 +635,9 @@ button.chip{min-height:40px;display:inline-flex;align-items:center;gap:5px}
 .ozunde{margin:12px 0 6px;padding:14px 18px 16px;border:0;border-radius:var(--r-m);background:var(--accent-soft);max-width:66ch}
 .ozunde .eyebrow{color:var(--accent);font-weight:600;margin-bottom:6px}
 .ozunde ul{padding-left:0;list-style:none;font-size:15.5px;line-height:1.55;counter-reset:oz;display:grid;gap:6px}
-.ozunde li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;counter-increment:oz}
-.ozunde li::before{content:counter(oz);font-family:var(--f-head);color:var(--accent);font-size:16px;line-height:1.45}
+/* ızgara değil: madde içindeki <strong> ile düz metin ayrı ızgara hücrelerine bölünüyordu */
+.ozunde li{position:relative;padding-left:28px;counter-increment:oz}
+.ozunde li::before{content:counter(oz);position:absolute;left:0;top:0;width:20px;font-family:var(--f-head);color:var(--accent);font-size:16px;line-height:1.45}
 .ozunde strong{box-shadow:inset 0 -.45em 0 var(--mark)}
 .hizli-bos{margin-left:0}
 .figimg figcaption{margin-bottom:8px}
@@ -792,6 +813,69 @@ body.klm-ciziyor{-webkit-user-select:none;user-select:none}
 .kpk .tbl-wrap{max-width:100%}
 .box .bh .pill{white-space:normal;max-width:100%}
 @media (max-width:440px){.kp3-s{padding-left:0}}
+/* ===== Çıkmış kartları (#ck-<ders>): tek elle kullanım; büyük çevirme alanı, altta başparmak hizasında değerlendirme ===== */
+.ck .lead{margin-bottom:16px}
+.ck-say{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 14px}
+.ck-say div{border:1px solid var(--rule);background:var(--sheet);border-radius:var(--r-m);padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.ck-say b{font-family:var(--f-head);font-weight:400;font-size:28px;line-height:1}
+.ck-say span{font-size:13px;color:var(--ink-2)}
+.ck-basla .btn.pri{flex:1 1 240px}
+.ck-fil{margin-top:22px;display:flex;flex-direction:column;gap:6px}
+.ck-fil .eyebrow{margin-top:8px}
+.ck-fil .switch{margin-left:0}
+.ck-ayar{flex-direction:column;align-items:flex-start;gap:2px;margin-top:6px}
+.ck-sonuc{margin-bottom:14px;border-color:var(--accent-line)}
+.ck-ilerleme{gap:12px;font-size:14px;color:var(--ink-2);margin:4px 0 12px}
+.ck-ilerleme .pbar{flex:1;min-width:100px}
+.ck-kart{position:relative;background:var(--sheet);border:1px solid var(--rule);border-radius:var(--r);box-shadow:0 4px 0 -1px var(--paper),0 4px 0 0 var(--rule),0 8px 0 -2px var(--paper),0 8px 0 -1px var(--rule-2);max-width:700px;transition:transform .18s ease,border-color .18s}
+.ck-kart[data-yuz="arka"]{padding:16px 18px 18px;touch-action:pan-y}
+.ck-kart[data-yon="sol"]{border-color:var(--bad)}
+.ck-kart[data-yon="sag"]{border-color:var(--good)}
+.ck-flip{all:unset;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:18px;width:100%;min-height:min(58vh,460px);padding:18px 18px 16px;cursor:pointer;border-radius:var(--r);-webkit-tap-highlight-color:transparent}
+.ck-flip:focus-visible{outline:2px solid var(--focus);outline-offset:-2px}
+.ck-flip-ic{display:flex;flex-direction:column;gap:12px}
+.ck-etiket{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0}
+.ck-etiket .pill{white-space:normal}
+.ck-konu{font-size:13px;color:var(--ink-2)}
+.ck-soru{display:block;font-family:var(--f-display);font-size:21px;line-height:1.5;margin:0}
+.ck-soru-k{font-family:var(--f-display);font-size:15.5px;line-height:1.5;color:var(--ink-q);margin:8px 0 0}
+.ck-dokun{display:block;font-size:13.5px;color:var(--ink-3);text-align:center;border-top:1px dashed var(--rule);padding-top:12px}
+.ck-olay-b{margin:0 18px 16px}
+.ck-olay{margin:0 18px 16px;padding-top:12px;border-top:1px solid var(--rule-2)}
+.ck-on-k{padding-bottom:12px;border-bottom:1px solid var(--rule)}
+.ck-arka{padding-top:6px}
+.ck-baslik{font-size:13px;font-weight:600;color:var(--accent);margin:12px 0 6px}
+.ck-cevap{margin:0;padding-left:1.35em;font-family:var(--f-display);font-size:17px;line-height:1.6;display:flex;flex-direction:column;gap:8px}
+.ck-cevap li::marker{color:var(--accent);font-family:var(--f-head)}
+.ck-hatirla{margin-top:14px;padding:11px 14px;border-radius:var(--r-m);background:var(--accent-soft)}
+.ck-hatirla .eyebrow{color:var(--accent);font-weight:600}
+.ck-hatirla p{margin:2px 0 0;font-family:var(--f-display);font-style:italic;font-size:16.5px;line-height:1.5}
+.ck-isk{display:grid;grid-template-columns:minmax(90px,max-content) minmax(0,1fr);gap:6px 14px;margin:0;font-size:15.5px;line-height:1.55}
+.ck-isk dt{font-weight:600}
+.ck-isk dd{margin:0}
+@media (max-width:420px){.ck-isk{grid-template-columns:1fr;gap:0}.ck-isk dd{margin-bottom:8px}}
+.ck-uns{margin:0;padding-left:1.15em;font-size:15.5px;line-height:1.55}
+.ck-uns li+li{margin-top:4px}
+.ck-kay{font-size:13.5px;color:var(--ink-2);margin:12px 0 4px;line-height:1.5}
+.ck-kanit{margin-top:6px}
+.ck-tam{margin-top:14px;border:1px solid var(--rule);border-radius:var(--r-m);background:var(--paper)}
+.ck-tam>summary{cursor:pointer;padding:11px 14px;min-height:44px;box-sizing:border-box;font-weight:500;font-size:15px;color:var(--accent)}
+.ck-tam>.body{padding:0 14px 14px;display:flex;flex-direction:column;gap:12px}
+.ck-kaynak{font-size:13.5px;color:var(--ink-2);margin:14px 0 0;line-height:1.55}
+.ck-kaynak .pill{margin-left:2px}
+.ck-bar{position:sticky;bottom:calc(var(--tab-h) + env(safe-area-inset-bottom,0px));z-index:5;background:var(--paper);padding:12px 0 8px;margin-top:14px;max-width:700px;display:flex;flex-direction:column;gap:8px}
+@media (min-width:900px){.ck-bar{bottom:0}}
+.ck-cevir-b{width:100%;min-height:56px}
+.ck-ana{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ck-r{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:64px;border-radius:var(--r-m);border:1.5px solid var(--line);background:var(--sheet);font-size:17px;font-weight:600}
+.ck-r small{font-size:12.5px;font-weight:400;color:var(--ink-2)}
+.ck-r.bad{border-color:var(--bad);color:var(--bad);background:var(--bad-soft)}
+.ck-r.ok{border-color:var(--good);color:var(--good);background:var(--good-soft)}
+.ck-ince{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ck-ince button{min-height:40px;border-radius:var(--r-s);border:1px solid var(--rule);background:var(--sheet);font-size:13.5px;color:var(--ink-2)}
+.ck-ipucu{font-size:12.5px;color:var(--ink-3);text-align:center;margin:0}
+.ck-alt{margin-top:6px}
+@media (prefers-reduced-motion:reduce){.ck-kart{transition:none}}
 </style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-bugun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
@@ -1012,7 +1096,8 @@ const DECAY = -0.5, FACTOR = 19 / 81;
 const clampD = d => Math.min(10, Math.max(1, d));
 const D0 = g => clampD(W[4] - (g - 3) * W[5]);
 const retr = (days, s) => s > 0 ? Math.pow(1 + FACTOR * days / s, DECAY) : 0;
-function fsrsNext(rec, g, now) {
+/* exT: sınav zamanı (aralık sınava kalan sürenin yarısını aşmaz); verilmezse etkin konunun sınavı */
+function fsrsNext(rec, g, now, exT) {
   let s, d, lapses = (rec && rec.lapses) || 0;
   const reps = ((rec && rec.reps) || 0) + 1;
   if (!rec || !rec.s) {
@@ -1028,7 +1113,7 @@ function fsrsNext(rec, g, now) {
     d = clampD(W[7] * D0(3) + (1 - W[7]) * (rec.d - W[6] * (g - 3)));
   }
   let ivl = Math.max(1, Math.round(s));
-  const ex = examTime();
+  const ex = exT !== undefined ? exT : examTime();
   if (ex) { const left = (ex - now) / DAY; if (left > 1) ivl = Math.min(ivl, Math.max(1, Math.floor(left / 2))); }
   return { s: +s.toFixed(4), d: +d.toFixed(4), last: now, due: now + ivl * DAY, ivl, reps, lapses, lastG: g, t: now };
 }
@@ -1261,8 +1346,9 @@ async function initSync() {
   DBX.db = db; DBX.uid = id;
   GS.bind('ratio-genel');
   if (DOC_ID) TS.bind(DOC_ID);
+  if (CK.ders) CKS.bind(ckDoc(CK.ders));
 }
-document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') [TS, GS].forEach(R => { if (R.ref && R.timer) R.flush(); }); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') [TS, GS, CKS].forEach(R => { if (R.ref && R.timer) R.flush(); }); });
 
 /* Konu açma: paketi yükle (önbellek), önceki konunun kaydını gönder, yeni konunun durumunu ve senkronunu kur. */
 async function loadJSON(url) {
@@ -1529,7 +1615,7 @@ function render() {
   const key = S.lastKey || keyOf(document.activeElement);
   S.lastKey = null;
   const v = S.ui.view;
-  const tab = ['ders', 'yol', 'karisik'].includes(v) ? 'dersler' : v;
+  const tab = ['ders', 'yol', 'karisik', 'ck'].includes(v) ? 'dersler' : v;
   document.querySelectorAll('[data-tab]').forEach(a => {
     if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     if (a.dataset.tab === 'konu') { a.href = AKTIF ? '#konu-' + AKTIF : '#dersler'; a.hidden = !AKTIF; }
@@ -1537,7 +1623,7 @@ function render() {
   const crs = $('.course'); if (crs) crs.textContent = PAKET ? konuAd() : 'Hukuk çalışma sistemi';
   SEMA_N = 0;
   const view = $('#view');
-  view.innerHTML = S.loading || (v === 'konu' && S.hata) ? vYukleniyor() : v === 'dersler' ? vDersler() : v === 'ders' ? vDers() : v === 'yol' ? vYol() : v === 'karisik' ? vKarisik() : v === 'hesap' ? vHesap() : v === 'gelisim' ? (PAKET ? vGelisim() : vGelisimBos()) : v === 'konu' ? (PAKET ? vKonu() : vYukleniyor()) : vBugun();
+  view.innerHTML = S.loading || (v === 'konu' && S.hata) ? vYukleniyor() : v === 'dersler' ? vDersler() : v === 'ders' ? vDers() : v === 'yol' ? vYol() : v === 'karisik' ? vKarisik() : v === 'ck' ? vCk() : v === 'hesap' ? vHesap() : v === 'gelisim' ? (PAKET ? vGelisim() : vGelisimBos()) : v === 'konu' ? (PAKET ? vKonu() : vYukleniyor()) : vBugun();
   showSync();
   mermaidCiz();
   figCiz();
@@ -1626,10 +1712,12 @@ function bugunDersler() {
 function vBugun() {
   const tarih = `<p class="bg-date">${esc(fmtDate(new Date(), { day: 'numeric', month: 'long', weekday: 'long' }))}</p>`;
   const hero = bugunHero();
-  const rows = KATALOG ? [bugunKartlar(), bugunSiradaki(hero && (hero.key || AKTIF)), bugunGenel(), bugunSoru()].filter(Boolean) : [];
-  const lis = rows.join('').split('<li').slice(1), oneriN = (rows[1] || '').split('<li').length - 1;
+  const sir = KATALOG ? bugunSiradaki(hero && (hero.key || AKTIF)) : '', ckRow = KATALOG ? bugunCk() : '';
+  const rows = KATALOG ? [bugunKartlar(), ckRow, sir, bugunGenel(), bugunSoru()].filter(Boolean) : [];
+  const lis = rows.join('').split('<li').slice(1), oneriN = sir.split('<li').length - 1;
+  const ckDk = (ckRow.match(/yaklaşık (\d+) dk/) || [0, 0])[1] * 1;
   const n = (hero ? 1 : 0) + lis.filter(r => !/Hazırlanıyor/.test(r) && !/data-son/.test(r)).length;
-  const dk = (hero ? hero.dk : 0) + bugunKartVeri().reduce((s, r) => s + Math.max(2, Math.ceil(r.n * 0.5)), 0) + (GQ.q ? 20 : 0) + oneriN * 20;
+  const dk = (hero ? hero.dk : 0) + bugunKartVeri().reduce((s, r) => s + Math.max(2, Math.ceil(r.n * 0.5)), 0) + (GQ.q ? 20 : 0) + oneriN * 20 + ckDk;
   const sin = bugunSinavlar()[0], sl = sin ? Math.ceil((sin.t - Date.now()) / DAY) : null;
   const alt = [n ? 'Yaklaşık ' + (Math.round(dk / 5) * 5 || 5) + ' dakika' : '', sin ? esc(sin.d.ad) + ' sınavına ' + (sl > 0 ? sl + ' gün' : 'bugün') : ''].filter(Boolean).join(' · ');
   const baslik = !n ? 'Bugün ne çalışmalısın?' : n <= 6 ? 'Bugün ' + SAYI_AD[n] + ' iş var.' : 'Bugün ' + n + ' iş var.';
@@ -1726,7 +1814,7 @@ function blockView(b) {
     case 'ol': return `<div class="prose"><ol>${b.items.map(i => `<li>${fmt(i)}</li>`).join('')}</ol></div>`;
     case 'quote': return `<div class="prose"><blockquote class="quote"><p>“${fmt(b.x)}”</p><cite>${fmt(b.by)}</cite></blockquote></div>`;
     case 'dl': return `<div class="prose"><dl class="dl">${b.rows.map(r => `<dt>${fmt(r[0])}</dt><dd>${fmt(r[1])}</dd>`).join('')}</dl></div>`;
-    case 'table': return `<div class="wide">${b.cap ? `<p class="tbl-cap">${esc(b.cap)}</p>` : ''}<div class="tbl-wrap"><table><thead><tr>${b.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r => `<tr>${r.map(cellView).join('')}</tr>`).join('')}</tbody></table></div></div>`;
+    case 'table': return `<div class="wide">${b.cap ? `<p class="tbl-cap">${esc(b.cap)}</p>` : ''}${tabloView(b.head, b.rows)}</div>`;
     case 'agac': return agacView(b);
     case 'akis': return akisView(b);
     case 'sema': return semaView(b);
@@ -1851,7 +1939,7 @@ const kartOn = c => c.tip === 'bosluk' ? boslukHtml(c.q, false) : fmt(c.q);
 function kartArka(c) {
   if (c.tip === 'bosluk') return `<p>${boslukHtml(c.q, true)}</p>`;
   if (c.tip === 'liste') return `<ol class="kart-liste">${c.items.map(i => `<li>${fmt(i)}</li>`).join('')}</ol>`;
-  if (c.tip === 'karsilastir') return `<div class="tbl-wrap"><table class="mini"><thead><tr>${c.kol.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${c.satir.map(r => `<tr>${r.map(cellView).join('')}</tr>`).join('')}</tbody></table></div>`;
+  if (c.tip === 'karsilastir') return tabloView(c.kol, c.satir, 'mini');
   return `<p>${fmt(c.a)}</p>${c.ek && c.ek.length ? `<dl class="kart-ek">${c.ek.map(e => `<dt>${esc(e[0])}</dt><dd>${fmt(e[1])}</dd>`).join('')}</dl>` : ''}`;
 }
 function kartDurum(c) {
@@ -2202,9 +2290,15 @@ function semaView(b) {
   return `<figure class="wide fig">${b.h ? `<figcaption>${esc(b.h)}</figcaption>` : ''}<div class="sema"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(b.alt || b.h || 'Şema')}"><defs>${mk('', 'mk')}${mk('x', 'mk x')}</defs>${edges}${nodes}</svg></div>${b.alt ? `<p class="fig-alt">${esc(b.alt)}</p>` : ''}</figure>`;
 }
 const yoklaView = b => `<details class="yokla"><summary><span class="yk-l">Kendini yokla</span><span class="yk-q">${fmt(b.q)}</span></summary><div class="yk-a">${fmt(b.a)}</div></details>`;
-function cellView(c, i) {
+function cellView(c, i, head) {
   const s = String(c), cls = s.startsWith('✓') ? ' class="c-ok"' : s.startsWith('✗') ? ' class="c-no"' : '';
-  return i === 0 ? `<td><strong>${fmt(s)}</strong></td>` : `<td${cls}>${fmt(s)}</td>`;
+  const l = head && head[i] ? ` data-l="${esc(String(head[i]).replace(/\*\*/g, ''))}"` : '';
+  return i === 0 ? `<td${l}><strong>${fmt(s)}</strong></td>` : `<td${cls}${l}>${fmt(s)}</td>`;
+}
+/* Tablo: 4+ sütunda dar ekranda satırlar kart olarak alt alta dizilir (.yigin, CSS 560 px altı) */
+function tabloView(head, rows, cls) {
+  const n = Math.max(head.length, ...rows.map(r => r.length));
+  return `<div class="tbl-wrap${n >= 4 ? ' yigin' : ''}"><table${cls ? ` class="${cls}"` : ''}><thead><tr>${head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => cellView(c, i, head)).join('')}</tr>`).join('')}</tbody></table></div>`;
 }
 function haritaView() {
   const h = PAKET.harita;
@@ -2287,7 +2381,7 @@ function vDers() {
       <div class="dy-sec-h"><h2>Yol haritası</h2><small>${y.veri ? 'çıkmış sıklığına göre' : 'ders sırasıyla'}</small></div>
       ${sira ? `<a class="dy-next" href="#konu-${sira.key}"><div><span class="kicker">Sıradaki${(+((sira.k.st || {}).c) || 0) ? ' · ' + sira.k.st.c + ' çıkmış' : ''}</span><b>${esc(sira.k.ad)}</b></div>${IC('ileri')}</a>` : `<p class="small muted" style="margin-top:8px">${d.konular.some(k => k.paket) ? 'Açık konuların hepsinde kapıyı geçtin.' : 'Bu dersin paketleri hazırlanıyor.'}</p>`}
       ${satir ? `<ul class="dy-rows">${satir}</ul>` : ''}
-      <div class="dy-more"><a class="btn" href="#yol-${d.id}">Bütün yol haritası</a><a class="btn" href="#karisik-${d.id}">Karışık tekrar (10 soru)</a>${offRozet(d.id)}</div>
+      <div class="dy-more"><a class="btn" href="#yol-${d.id}">Bütün yol haritası</a><a class="btn" href="#karisik-${d.id}">Karışık tekrar (10 soru)</a>${ckDugme(d)}${offRozet(d.id)}</div>
     </section>
     <div class="ders-ayar">
     <div class="card exam" style="margin-top:0"><label class="eyebrow" for="exam-${d.id}">Sıradaki sınavın tarihi</label>
@@ -2648,6 +2742,7 @@ async function route() {
     offDers(dId);
   } else if (h.startsWith('ders-')) { S.ui.view = 'ders'; S.ui.ders = h.slice(5); offDers(S.ui.ders); }
   else if (h.startsWith('yol-')) { S.ui.view = 'yol'; S.ui.ders = h.slice(4); }
+  else if (h.startsWith('ck-')) { S.ui.view = 'ck'; S.ui.ders = h.slice(3); if (KATALOG) ckAc(S.ui.ders); }
   else if (h.startsWith('karisik-')) { S.ui.view = 'karisik'; if (S.ui.ders !== h.slice(8) || KR.durum === 'bitti') KR.durum = null; S.ui.ders = h.slice(8); }
   else S.ui.view = ['bugun', 'dersler', 'gelisim', 'hesap'].includes(h) ? h : (h === 'yol' ? 'dersler' : 'bugun');
   if (S.ui.view !== 'gelisim') S.ui.demo = false;
@@ -2713,8 +2808,8 @@ function pwaInit() {
     PWA.auth.getRedirectResult().catch(e => { PWA.hata = authHata(e); renderSoon(); });
     PWA.auth.onAuthStateChanged(u => {
       PWA.user = u || null; PWA.durum = u ? 'girdi' : 'cikti';
-      if (u) { DBX.db = fsSarmal(fs); DBX.uid = u.uid; GS.bind('ratio-genel'); if (DOC_ID) TS.bind(DOC_ID); }
-      else { TS.stop(); GS.stop(); DBX.db = null; DBX.uid = null; TS.set('local'); GS.set('local'); }
+      if (u) { DBX.db = fsSarmal(fs); DBX.uid = u.uid; GS.bind('ratio-genel'); if (DOC_ID) TS.bind(DOC_ID); if (CK.ders) CKS.bind(ckDoc(CK.ders)); }
+      else { TS.stop(); GS.stop(); CKS.stop(); DBX.db = null; DBX.uid = null; TS.set('local'); GS.set('local'); CKS.set('local'); }
       renderSoon();
     });
   } catch (e) { PWA.durum = 'hata'; PWA.hata = 'Firebase başlatılamadı: ' + (e && e.message || e); showSync(); }
@@ -2777,6 +2872,7 @@ async function yedekYukle(file) {
       const cur = k === LS_STATE ? S.st : sane(lsGet(k));
       const m = mergeState(cur, v);
       lsSet(k, m); if (k === LS_STATE) { S.st = m; TS.schedule(0); }
+      if (k === CK.lsKey) { CK.st = sane(m); CKS.schedule(0); }
       n++; continue;
     }
     if (/\.drafts$/.test(k)) { lsSet(k, Object.assign({}, v, lsGet(k) || {})); n++; continue; }
@@ -3273,7 +3369,7 @@ function vYol() {
     <p class="lead">${y.veri ? 'Konular sınav ağırlığına göre sıralı: ağırlık = 3 × çıkmış + 2 × pratik + 0,5 × diğer soru (en çok 4). Çubuk bu ağırlığı gösterir; sağda ustalığın.' : 'Bu ders için çıkmış soru dosyası yok; sıra ders sırasıdır.'}</p>
     ${l == null ? `<div class="card exam"><label class="eyebrow" for="exam-y-${d.id}">Sınav tarihi</label><div class="row"><input type="date" id="exam-y-${d.id}" data-chg="exam" data-ders="${d.id}" value=""><span class="muted small">Girersen kalan gün burada ve Bugün ekranında görünür.</span></div></div>` : ''}
     <div class="card yol-simdi"><p class="eyebrow">Şimdi çalış</p>${oneri}
-      <div class="row" style="margin-top:10px"><a class="btn" href="#karisik-${d.id}">Karışık tekrar (10 soru)</a></div></div>
+      <div class="row" style="margin-top:10px"><a class="btn" href="#karisik-${d.id}">Karışık tekrar (10 soru)</a>${ckDugme(d)}</div></div>
     ${yontem.length ? `<div class="card"><p class="eyebrow">Çıkmışlara göre cevap yazma yöntemi</p><ol class="yontem">${yontem.map(x => `<li>${fmt(x)}</li>`).join('')}</ol></div>` : ''}
     ${notlar.length ? `<div class="box" data-k="sinav"><div class="bh"><span class="pill accent">Not</span><span>Bu ders için</span></div><ul>${notlar.map(x => `<li>${fmt(x)}</li>`).join('')}</ul></div>` : ''}
     <h2 class="path-grup">Konular · ${y.veri ? 'sınav ağırlığına göre' : 'ders sırasıyla'}</h2>
@@ -4177,6 +4273,309 @@ Object.assign(ACT, {
   'bos-oku': el => { const sec = el.dataset.sec; openStep('oku'); setTimeout(() => { const t = document.getElementById('sec-' + sec); if (t) t.scrollIntoView({ block: 'start' }); }, 60); }
 });
 const bosYazKip = () => AYAR.bosYaz === 'kalem' || AYAR.bosYaz === 'metin' ? AYAR.bosYaz : (AYAR.kalemVar ? 'kalem' : 'metin');
+/* ================= 13c. ÇIKMIŞ KARTLARI =================
+   Ders başına bir deste: o dersin cevabı olan çıkmış, pratik ve haftalık soruları (ek: deneme, son tekrar,
+   resmî cevabı olmayanlar). Ön yüz soru, arka yüz sınavda yazılacak cevap: katmandaki `ckart` varsa onun
+   maddeleri ve "akılda tut" ipucu, yoksa iskelet + unsurlar + tam cevap. FSRS kayıtları konu kayıtlarından
+   ayrı tutulur: yerelde `ratio.ck.<ders>.v1`, senkronda `ratio-ck-<ders>` belgesi (konu durumuyla aynı biçim,
+   yalnız cards ve log kullanılır; mergeState ile birleşir). Kart kimliği `<konu>:<soru>` (ör. k3_10:q2).
+   Bugün ekranı için özet: GENEL.ozet['ck~<ders>'] = { dues, n, t }. */
+const CK_TUR = ['cikmis', 'pratik', 'haftalik', 'deneme', 'sontekrar'];
+const CK_EK_RE = /cevab[ıi] değil|cevap yok/i;
+const CK_YENI = 15;
+const CK = { ders: null, lsKey: null, st: fresh(), durum: null, ek: false, items: [], ses: null, fil: { konu: 'hepsi', sinav: 'hepsi' }, olay: false, kanit: false, swipe: null };
+const CKS = syncer(() => CK.st, (remote, R) => {
+  if (!remote) return;
+  const merged = mergeState(CK.st, remote), key = stable(strip(merged));
+  if (key !== stable(strip(CK.st))) { CK.st = merged; lsSet(CK.lsKey, CK.st); ckOzet(); if (S.ui.view === 'ck' && !(CK.ses && CK.ses.cur)) renderSoon(); }
+  if (key !== stable(strip(sane(remote)))) R.schedule();
+});
+const ckDoc = d => 'ratio-ck-' + d;
+const ckEkMi = q => q.tur === 'deneme' || q.tur === 'sontekrar' || CK_EK_RE.test(q.yanitAd || '');
+const ckAyar = () => Object.assign({ karisik: true, ek: false }, AYAR.ck || {});
+function ckKaynak(q) {
+  const t = { cikmis: 'Çıkmış soru', pratik: 'Pratik', haftalik: 'Haftalık pratik', deneme: 'Deneme sınavı', sontekrar: 'Son tekrar olayı' }[q.tur] || 'Soru';
+  return q.tur === 'cikmis' && q.sinav ? t + ' · ' + q.sinav : t;
+}
+function ckCevapTur(q) {
+  const y = q.yanitAd || 'Cevap';
+  if (/sohbet|ajan/i.test(y)) return { ad: y, not: 'sohbette çözüldü, resmî cevap değil', cls: 'warn' };
+  if (CK_EK_RE.test(y)) return { ad: y, not: 'resmî cevap değil', cls: 'warn' };
+  return { ad: y, not: '', cls: '' };
+}
+
+/* Desteyi aç: kaydı yükle, senkronu bağla, paketleri yükle */
+function ckAc(dId) {
+  if (CK.ders === dId) { if (!CK.durum) ckKur(); return; }
+  CKS.stop();
+  Object.assign(CK, { ders: dId, lsKey: 'ratio.ck.' + dId + '.v1', durum: null, items: [], ses: null, fil: { konu: 'hepsi', sinav: 'hepsi' }, olay: false, kanit: false });
+  CK.st = sane(lsGet(CK.lsKey));
+  CK.ek = !!ckAyar().ek;
+  if (DBX.db) CKS.bind(ckDoc(dId));
+  ckKur();
+}
+function ckKonular(d, ek) {
+  return d.konular.filter(k => {
+    if (!k.paket) return false;
+    const s = k.st || {};
+    if (s.ck != null) return +s.ck > 0 || (ek && +s.ce > 0);
+    return (+s.c || 0) + (+s.p || 0) > 0 || (ek && +s.s > 0);
+  });
+}
+async function ckKur() {
+  const d = dersOf(CK.ders);
+  if (!d) return;
+  const dId = d.id, ek = CK.ek;
+  CK.durum = 'yukleniyor';
+  const ks = ckKonular(d, ek);
+  if (!ks.length) { CK.durum = 'bos'; if (S.ui.view === 'ck') render(); return; }
+  const res = await Promise.all(ks.map(k => loadPaket(dId + '-' + k.id).then(p => [k, p]).catch(() => null)));
+  if (CK.ders !== dId || CK.ek !== ek) return;
+  const items = [];
+  res.filter(Boolean).forEach(([k, p]) => arr(p.cikmis).forEach(q => {
+    if (!q || !q.id || !CK_TUR.includes(q.tur) || !(arr(q.yanit).length || q.ckart)) return;
+    items.push({ id: k.id + ':' + q.id, key: dId + '-' + k.id, kId: k.id, no: k.no || p.no || '', kad: k.ad || p.ad || '', q, ek: ckEkMi(q) });
+  }));
+  CK.items = items;
+  CK.durum = !res.some(Boolean) ? 'hata' : items.length ? 'hazir' : 'bos';
+  ckOzet();
+  if (S.ui.view === 'ck') render();
+}
+const ckGorunen = () => CK.items.filter(it => (CK.ek || !it.ek) && (CK.fil.konu === 'hepsi' || it.kId === CK.fil.konu) &&
+  (CK.fil.sinav === 'hepsi' || (CK.fil.sinav === '_pratik' ? it.q.tur !== 'cikmis' : it.q.sinav === CK.fil.sinav)));
+function ckCommit(mut, quiet) {
+  mut(CK.st);
+  CK.st.t = Date.now();
+  lsSet(CK.lsKey, CK.st);
+  CKS.schedule();
+  ckOzet();
+  if (!quiet) render();
+}
+function ckOzet() {
+  if (!CK.ders) return;
+  const recs = Object.values(CK.st.cards).filter(r => r && r.due);
+  if (!recs.length) return;
+  const o = { dues: recs.map(r => r.due).sort((a, b) => a - b).slice(0, 300), n: recs.length, t: CK.st.t || 0 };
+  const k = 'ck~' + CK.ders, prev = GENEL.ozet[k];
+  if (prev && stable(Object.assign({}, prev, { t: 0 })) === stable(Object.assign({}, o, { t: 0 }))) return;
+  genelCommit(g => { g.ozet[k] = o; });
+}
+
+/* Oturum: vadesi gelenler + en çok CK_YENI yeni kart; karışık sırada konular harmanlanır */
+function ckBaslat(erken) {
+  const now = Date.now(), L = ckGorunen(), cards = CK.st.cards, kar = ckAyar().karisik;
+  let ids;
+  if (erken) ids = L.filter(it => cards[it.id]).sort((a, b) => cards[a.id].due - cards[b.id].due).slice(0, 20).map(it => it.id);
+  else {
+    const due = L.filter(it => cards[it.id] && cards[it.id].due <= now).sort((a, b) => cards[a.id].due - cards[b.id].due);
+    const yeni = L.filter(it => !cards[it.id]);
+    const sira = kar ? shuffle(yeni.slice(), 'ck' + Math.random()) : yeni;
+    ids = (kar ? shuffle(due.slice(), 'ckd' + Math.random()) : due).concat(sira.slice(0, CK_YENI)).map(it => it.id);
+  }
+  if (!ids.length) { toast('Çalışılacak kart yok.'); return; }
+  CK.ses = { queue: ids.slice(1), cur: ids[0], rev: false, res: {}, done: [], total: ids.length, again: 0, hist: [], bil: 0 };
+  CK.olay = false; CK.kanit = false;
+  render(); window.scrollTo({ top: 0 });
+}
+const ckItem = id => CK.items.find(it => it.id === id);
+function ckCevir() { const s = CK.ses; if (s && s.cur && !s.rev) { s.rev = true; CK.kanit = false; render(); const k = document.querySelector('.ck-kart'); if (k && k.getBoundingClientRect().top < 0) k.scrollIntoView(); } }
+function ckRate(g) {
+  const s = CK.ses;
+  if (!s || !s.cur || !s.rev) return;
+  const id = s.cur, now = Date.now();
+  s.hist.push({ cur: id, queue: s.queue.slice(), done: s.done.slice(), again: s.again, bil: s.bil, res: JSON.parse(JSON.stringify(s.res)), rec: CK.st.cards[id] ? JSON.parse(JSON.stringify(CK.st.cards[id])) : null });
+  if (s.hist.length > 20) s.hist.shift();
+  const r = s.res[id] || (s.res[id] = { seen: 0, first: null });
+  r.seen++;
+  if (r.first === null) {
+    r.first = g; if (g >= 3) s.bil++;
+    const it = ckItem(id);
+    ckCommit(st => { st.cards[id] = fsrsNext(st.cards[id], g, now, examTimeOf(CK.ders)); }, true);
+    if (g === 1 && it) { s.again++; s.queue.splice(Math.min(s.queue.length, 3), 0, id); }
+    else s.done.push(id);
+  } else s.done.push(id);
+  s.cur = s.queue.shift() || null; s.rev = false; CK.olay = false; CK.kanit = false;
+  if (!s.cur) {
+    const d = dersOf(CK.ders);
+    ckCommit(st => addLog(st, 'Çıkmış kartları: ' + s.total + ' kart, ' + s.bil + ' tanesi ilk seferde bilindi'), true);
+    genelCommit(g2 => { g2.log[uid('l')] = { t: Date.now(), x: 'Çıkmış kartları · ' + (d ? d.ad : CK.ders) + ': ' + s.bil + '/' + s.total + ' ilk seferde' }; pruneMap(g2, 'log', 40); });
+  }
+  render();
+  const k = document.querySelector('.ck-sahne'); if (k && k.getBoundingClientRect().top < 0) k.scrollIntoView();
+}
+function ckGeri() {
+  const s = CK.ses, h = s && s.hist.pop();
+  if (!h) return;
+  Object.assign(s, { cur: h.cur, queue: h.queue, done: h.done, again: h.again, bil: h.bil, res: h.res, rev: true });
+  ckCommit(st => { if (h.rec) st.cards[h.cur] = Object.assign(h.rec, { t: Date.now() }); else delete st.cards[h.cur]; });
+  toast('Son değerlendirme geri alındı.');
+}
+
+/* ---------- görünüm ---------- */
+function ckOn(it, kucuk) {
+  const q = it.q, ck = q.ckart || {}, soru = ck.on || q.soru || q.kisa || q.etiket;
+  return `<p class="ck-etiket"><span class="pill${q.tur === 'cikmis' ? ' accent' : ''}">${esc(ckKaynak(q))}</span><span class="ck-konu">Konu ${esc(it.no)} · ${esc(it.kad)}</span></p>
+    <p class="${kucuk ? 'ck-soru-k' : 'ck-soru'}">${fmt(soru)}</p>`;
+}
+function ckOlay(it) {
+  const olay = arr(it.q.olay).filter(Boolean);
+  if (!olay.length) return '';
+  return CK.olay ? `<div class="ck-olay"><p class="eyebrow">Olay</p><div class="olay-t">${olay.map(x => `<p>${fmt(x)}</p>`).join('')}</div><button class="btn sm quiet" data-act="ck-olay">Olayı gizle</button></div>`
+    : `<button class="btn sm ck-olay-b" data-act="ck-olay">Olayı göster</button>`;
+}
+function ckArka(it) {
+  const q = it.q, ck = q.ckart, ct = ckCevapTur(q);
+  let govde;
+  if (ck) {
+    const kanitlar = arr(ck.cevap).map(m => m.kanit).concat(arr(ck.kanit)).flat().filter(x => typeof x === 'string' && x.trim());
+    govde = `<p class="ck-baslik">Sınav cevabı</p><ol class="ck-cevap">${arr(ck.cevap).map(m => `<li>${fmt(m.x)}</li>`).join('')}</ol>
+      ${ck.hatirla ? `<div class="ck-hatirla"><span class="eyebrow">Akılda tut</span><p>${fmt(ck.hatirla)}</p></div>` : ''}
+      <p class="ck-kay">Bu kart cevabı <b>${esc(ct.ad)}</b> metninden derlendi${ct.not ? ' (' + esc(ct.not) + ')' : ''}; her madde notundaki bir alıntıya dayanır.</p>
+      ${kanitlar.length ? (CK.kanit ? `<div class="ck-kanit">${kanitView(kanitlar)}</div>` : `<button class="btn sm quiet" data-act="ck-kanit">Dayanakları göster (${kanitlar.length})</button>`) : ''}`;
+  } else {
+    const isk = arr(q.iskelet).filter(x => x && (x.h || x.x)), uns = arr(q.unsurlar).filter(x => typeof x === 'string' && x.trim());
+    govde = (isk.length ? `<p class="ck-baslik">Cevap iskeleti</p><dl class="ck-isk">${isk.map(x => `<dt>${esc(x.h || '')}</dt><dd>${fmt(x.x || '')}</dd>`).join('')}</dl>` : '') +
+      (uns.length ? `<p class="ck-baslik">Puan getiren unsurlar</p><ul class="ck-uns">${uns.map(u => `<li>${fmt(u)}</li>`).join('')}</ul>` : '') +
+      (!isk.length && !uns.length ? '<p class="muted small">Bu sorunun iskeleti ve unsur listesi yok; tam cevabı oku.</p>' : '');
+  }
+  const tam = arr(q.yanit).length ? `<details class="ck-tam"${!ck && !arr(q.iskelet).length && !arr(q.unsurlar).length ? ' open' : ''}><summary>Tam cevabı aç · ${esc(ct.ad)}</summary><div class="body flat">${q.yanit.map(blockView).join('')}</div></details>` : '';
+  return `${govde}${tam}<p class="ck-kaynak"><b>Kaynak:</b> ${esc(ckKaynak(q))} · ${esc(ct.ad)}${ct.not ? ` <span class="pill ${ct.cls}">${esc(ct.not)}</span>` : ''} · <a href="#konu-${esc(it.key)}" data-ck-soru="${esc(q.id)}">soruyu konusunda aç</a></p>`;
+}
+function ckSahne() {
+  const s = CK.ses, it = ckItem(s.cur), rec = CK.st.cards[s.cur], now = Date.now();
+  if (!it) { s.cur = s.queue.shift() || null; return ckSahne(); }
+  const ilk = !s.res[s.cur];
+  const ivl = g => ilk ? ivlText(fsrsNext(rec, g, now, examTimeOf(CK.ders)).ivl) : (g >= 3 ? 'tamam' : 'yine gelir');
+  const tamam = s.done.length;
+  const bar = s.rev
+    ? `<div class="ck-bar" role="group" aria-label="Ne kadar bildin?">
+        <div class="ck-ana"><button class="ck-r bad" data-act="ck-rate" data-g="1"><span>Bilemedim</span><small>${ivl(1)}</small></button><button class="ck-r ok" data-act="ck-rate" data-g="3"><span>Bildim</span><small>${ivl(3)}</small></button></div>
+        <div class="ck-ince"><button data-act="ck-rate" data-g="2">Zorlandım · ${ivl(2)}</button><button data-act="ck-rate" data-g="4">Çok kolay · ${ivl(4)}</button></div>
+        <p class="ck-ipucu">Kartı sola kaydır: Bilemedim · sağa kaydır: Bildim</p></div>`
+    : `<div class="ck-bar"><button class="btn pri ck-cevir-b" data-act="ck-cevir">Cevabı göster</button></div>`;
+  return `<div class="ck-sahne">
+    <div class="row ck-ilerleme"><span class="tnum">${Math.min(tamam + 1, s.total)}/${s.total}</span><span class="pbar" aria-hidden="true"><i style="width:${Math.round(tamam / s.total * 100)}%"></i></span>${rec && ilk ? '<span class="pill">tekrar</span>' : ilk ? '<span class="pill accent">yeni</span>' : '<span class="pill warn">yeniden</span>'}</div>
+    <article class="ck-kart" data-yuz="${s.rev ? 'arka' : 'on'}" aria-live="polite">
+      ${s.rev ? `<div class="ck-on-k">${ckOn(it, true)}</div><div class="ck-arka">${ckArka(it)}</div>`
+        : `<button class="ck-flip" data-act="ck-cevir" aria-label="Kartı çevir: cevabı göster"><span class="ck-flip-ic">${ckOn(it).replace(/<p /g, '<span ').replace(/<\/p>/g, '</span>')}</span><span class="ck-dokun">Cevabını aklından kur, sonra çevirmek için dokun</span></button>${ckOlay(it)}`}
+    </article>
+    ${bar}
+    <div class="row ck-alt"><button class="btn quiet" data-act="ck-bitir">Oturumu bitir</button>${s.hist.length ? '<button class="btn quiet" data-act="ck-geri">↶ Son değerlendirmeyi geri al</button>' : ''}</div>
+  </div>`;
+}
+function vCk() {
+  if (!KATALOG) return vYukleniyor();
+  const d = dersOf(S.ui.ders);
+  if (!d) return `<section class="col"><p class="lead">Bu ders bulunamadı.</p><p><a href="#dersler">← Dersler</a></p></section>`;
+  if (CK.ders !== d.id) { setTimeout(() => { ckAc(d.id); }, 0); return `<section class="col"><p class="muted" role="status">Kartlar hazırlanıyor…</p></section>`; }
+  const top = `<a class="back" href="#ders-${d.id}">${IC('geri')}${esc(d.ad)}</a><p class="eyebrow">Çıkmış kartları · ${esc(d.ad)}</p><h1 class="title">Çıkmış kartları</h1>`;
+  if (!CK.durum || CK.durum === 'yukleniyor') return `<section class="col ck">${top}<p class="muted" role="status">Soruların paketleri yükleniyor…</p></section>`;
+  if (CK.durum === 'hata') return `<section class="col ck">${top}<div class="card"><p>Paketler yüklenemedi. Bağlantını kontrol edip tekrar dene.</p><div class="row" style="margin-top:12px"><button class="btn pri" data-act="ck-yeniden">Tekrar dene</button></div></div></section>`;
+  const s = CK.ses;
+  if (s && s.cur) return `<section class="col ck ck-oturum">${top.replace('<h1 class="title">Çıkmış kartları</h1>', '')}${ckSahne()}</section>`;
+  const now = Date.now(), cards = CK.st.cards, L = ckGorunen();
+  const nDue = L.filter(it => cards[it.id] && cards[it.id].due <= now).length, nYeni = L.filter(it => !cards[it.id]).length;
+  const nEk = CK.items.filter(it => it.ek).length;
+  const sonuc = s ? `<div class="card ck-sonuc"><p><strong>Oturum bitti.</strong> <span class="tnum">${s.done.length}/${s.total}</span> kart; <span class="tnum">${s.bil}</span> tanesini ilk seferde bildin${s.again ? `, <span class="tnum">${s.again}</span> tanesi oturumda yeniden geldi` : ''}.</p><div class="row" style="margin-top:10px"><button class="btn" data-act="ck-kapat">Tamam</button></div></div>` : '';
+  const konular = [...new Map(CK.items.filter(it => CK.ek || !it.ek).map(it => [it.kId, it])).values()];
+  const sinavlar = [...new Set(CK.items.filter(it => (CK.ek || !it.ek) && it.q.tur === 'cikmis' && it.q.sinav).map(it => it.q.sinav))];
+  const pratikVar = CK.items.some(it => (CK.ek || !it.ek) && it.q.tur !== 'cikmis');
+  const chip = (act, v, cur, ad) => `<button class="chip${cur === v ? ' on' : ''}" data-act="${act}" data-v="${esc(v)}" aria-pressed="${cur === v}">${esc(ad)}</button>`;
+  const ay = ckAyar();
+  const govde = CK.durum === 'bos' || !CK.items.length
+    ? `<div class="card"><p>Bu derste cevabı olan çıkmış ya da pratik sorusu yok.${nEk || CK.ek ? '' : ' Deneme, son tekrar ve resmî cevabı olmayan soruları eklemek için aşağıdaki seçeneği aç.'}</p></div>`
+    : `<div class="ck-say"><div><b class="tnum">${nDue}</b><span>vadesi gelen</span></div><div><b class="tnum">${nYeni}</b><span>yeni</span></div><div><b class="tnum">${L.length}</b><span>bu süzgeçte</span></div></div>
+      <div class="row ck-basla">${nDue + nYeni ? `<button class="btn pri" data-act="ck-basla">Oturumu başlat · ${Math.min(nDue + Math.min(nYeni, CK_YENI), 999)} kart</button>` : `<span class="muted small">Bu süzgeçte vadesi gelen kart yok.</span>`}${L.some(it => cards[it.id]) ? `<button class="btn" data-act="ck-basla" data-erken="1">Yine de tekrar et</button>` : ''}</div>`;
+  return `<section class="col ck">${top}
+    <p class="lead">Önde soru, arkada sınavda yazacağın cevap: kural, olaya uygulama, sonuç. Önce cevabı aklından kur, sonra çevir; bildiysen sağa, bilemediysen sola kaydır. Kartlar FSRS ile, konu kartlarından ayrı zamanlanır.</p>
+    ${sonuc}${govde}
+    <div class="ck-fil">
+      ${konular.length > 1 ? `<p class="eyebrow">Konu</p><div class="chips scroll" role="group" aria-label="Konuya göre süz">${chip('ck-konu', 'hepsi', CK.fil.konu, 'Bütün konular')}${konular.map(it => chip('ck-konu', it.kId, CK.fil.konu, it.no + ' ' + it.kad)).join('')}</div>` : ''}
+      ${sinavlar.length ? `<p class="eyebrow">Sınav</p><div class="chips scroll" role="group" aria-label="Sınava göre süz">${chip('ck-sinav', 'hepsi', CK.fil.sinav, 'Hepsi')}${sinavlar.map(x => chip('ck-sinav', x, CK.fil.sinav, x)).join('')}${pratikVar ? chip('ck-sinav', '_pratik', CK.fil.sinav, 'Pratikler') : ''}</div>` : ''}
+      <div class="row ck-ayar"><label class="switch"><input type="checkbox" data-chg="ck-karisik"${ay.karisik ? ' checked' : ''}> Karışık sıra (konular harmanlanır)</label>
+      <label class="switch"><input type="checkbox" data-chg="ck-ek"${CK.ek ? ' checked' : ''}> Ek sorular: deneme, son tekrar, resmî cevabı olmayanlar</label></div>
+    </div>
+  </section>`;
+}
+
+/* ---------- Bugün ve ders ekranı bağlantıları ---------- */
+function ckSayi(d) { return d.konular.reduce((s, k) => { const t = k.st || {}; return s + (!k.paket ? 0 : t.ck != null ? +t.ck || 0 : (+t.c || 0) + (+t.p || 0)); }, 0); }
+function bugunCk() {
+  if (!KATALOG) return '';
+  const now = Date.now(), sira = derslerSinavSirasi();
+  const due = sira.map(x => ({ d: x.d, n: arr((GENEL.ozet['ck~' + x.d.id] || {}).dues).filter(t => t <= now).length })).filter(x => x.n);
+  if (due.length) {
+    const top = due.slice().sort((a, b) => b.n - a.n)[0], n = due.reduce((s, x) => s + x.n, 0);
+    return bgRow(`<span class="tnum">${n > 99 ? '99+' : n}</span>`, `<a href="#ck-${top.d.id}">Vadesi gelen çıkmış kartları</a>`, esc(due.map(x => x.d.ad.replace(/ Hukuku.*$/, '')).slice(0, 3).join(', ') + ' · yaklaşık ' + Math.max(3, Math.ceil(n * 1.5)) + ' dk'));
+  }
+  /* vadesi gelen yoksa: sınavı en yakın dersin henüz görülmemiş kartları (katalogdaki sayı − görülen) */
+  const yeni = sira.map(x => { const o = GENEL.ozet['ck~' + x.d.id]; return { d: x.d, bas: !o, n: Math.max(0, ckSayi(x.d) - ((o && o.n) || 0)) }; }).find(x => x.n > 0);
+  if (!yeni) return '';
+  return bgRow(IC('kart'), `<a href="#ck-${yeni.d.id}">${yeni.bas ? 'Çıkmış kartlarına başla' : 'Yeni çıkmış kartları'} · ${esc(yeni.d.ad)}</a>`,
+    esc((yeni.bas ? yeni.n + ' kart' : 'yaklaşık ' + yeni.n + ' kart kaldı') + ': çıkmış sorular ve pratikler, arka yüzde sınav cevabı · bugün ' + Math.min(CK_YENI, yeni.n) + ' tane'));
+}
+const ckDue = dId => arr((GENEL.ozet['ck~' + dId] || {}).dues).filter(t => t <= Date.now()).length;
+function ckDugme(d, cls) {
+  const n = ckSayi(d);
+  if (!n) return '';
+  const due = ckDue(d.id);
+  return `<a class="btn${cls ? ' ' + cls : ''}" href="#ck-${d.id}">Çıkmış kartları (${due ? due + ' vadesi gelen' : n})</a>`;
+}
+
+/* ---------- eylemler ---------- */
+Object.assign(ACT, {
+  'ck-basla': el => ckBaslat(!!el.dataset.erken),
+  'ck-cevir': () => ckCevir(),
+  'ck-rate': el => ckRate(+el.dataset.g),
+  'ck-olay': () => { CK.olay = !CK.olay; render(); },
+  'ck-kanit': () => { CK.kanit = true; render(); },
+  'ck-bitir': () => { if (CK.ses) { CK.ses.cur = null; CK.ses.queue = []; } render(); },
+  'ck-kapat': () => { CK.ses = null; render(); },
+  'ck-geri': () => ckGeri(),
+  'ck-yeniden': () => { CK.durum = null; ckKur(); render(); },
+  'ck-konu': el => { CK.fil.konu = el.dataset.v; render(); },
+  'ck-sinav': el => { CK.fil.sinav = el.dataset.v; render(); }
+});
+Object.assign(CHG, {
+  'ck-karisik': el => { ayarYaz('ck', Object.assign(ckAyar(), { karisik: el.checked })); render(); },
+  'ck-ek': el => { ayarYaz('ck', Object.assign(ckAyar(), { ek: el.checked })); CK.ek = el.checked; CK.fil = { konu: 'hepsi', sinav: 'hepsi' }; ckKur(); render(); }
+});
+/* "soruyu konusunda aç": Sorular adımında o soru açılır */
+document.addEventListener('click', e => {
+  const a = e.target.closest && e.target.closest('a[data-ck-soru]');
+  if (a) S.ui.pendQ = { key: a.getAttribute('href').slice(6), q: a.dataset.ckSoru };
+}, true);
+document.addEventListener('keydown', e => {
+  if (S.ui.view !== 'ck' || !CK.ses || !CK.ses.cur || isTyping() || e.metaKey || e.ctrlKey || e.altKey) return;
+  if ((e.key === ' ' || e.key === 'Enter') && !CK.ses.rev && !(e.target.closest && e.target.closest('button,a,summary'))) { e.preventDefault(); ckCevir(); }
+  else if (CK.ses.rev && ['1', '2', '3', '4'].includes(e.key)) { e.preventDefault(); ckRate(+e.key); }
+  else if (CK.ses.rev && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); ckRate(e.key === 'ArrowLeft' ? 1 : 3); }
+});
+/* kaydırma: arka yüzde kart sola (Bilemedim) ya da sağa (Bildim) çekilir; dikey kaydırma sayfayı kaydırır */
+document.addEventListener('pointerdown', e => {
+  if (S.ui.view !== 'ck' || !CK.ses || !CK.ses.rev || e.button > 0) return;
+  const k = e.target.closest && e.target.closest('.ck-kart');
+  if (!k || e.target.closest('button,a,summary,input,.tbl-wrap,.tl')) return;
+  CK.swipe = { x: e.clientX, y: e.clientY, k, dx: 0, yatay: null, id: e.pointerId };
+}, { passive: true });
+document.addEventListener('pointermove', e => {
+  const w = CK.swipe; if (!w || e.pointerId !== w.id) return;
+  const dx = e.clientX - w.x, dy = e.clientY - w.y;
+  if (w.yatay === null && (Math.abs(dx) > 10 || Math.abs(dy) > 10)) w.yatay = Math.abs(dx) > Math.abs(dy) * 1.3;
+  if (!w.yatay) return;
+  w.dx = dx;
+  w.k.style.transform = `translateX(${dx}px) rotate(${dx / 40}deg)`;
+  w.k.dataset.yon = dx < -40 ? 'sol' : dx > 40 ? 'sag' : '';
+}, { passive: true });
+const ckSwipeBit = e => {
+  const w = CK.swipe; if (!w || (e && e.pointerId !== w.id)) return;
+  CK.swipe = null;
+  const esik = Math.min(110, w.k.offsetWidth * 0.28);
+  if (w.yatay && Math.abs(w.dx) >= esik && e && e.type === 'pointerup') { ckRate(w.dx < 0 ? 1 : 3); return; }
+  w.k.style.transform = ''; w.k.dataset.yon = '';
+};
+document.addEventListener('pointerup', ckSwipeBit);
+document.addEventListener('pointercancel', ckSwipeBit);
 /* ================= 14. BAŞLAT (bütün modüller yüklendikten sonra) ================= */
 window.addEventListener('hashchange', route);
 init().then(() => { initSync(); initAI(); });
