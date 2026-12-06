@@ -1,0 +1,11 @@
+%% tema: ratio
+flowchart TD
+  A(["Birden çok para borcu -<br>ödeme yapıldı"]):::k --> B["Borçlu hangi borcu ödediğini bildirdi mi?"]
+  B -- EVET --> C["O borca sayılır - TBK m. 101/f. 1"]:::y
+  B -- HAYIR --> D["Alacaklı makbuzda borç gösterdi mi?"]
+  D -- EVET, BORÇLU DERHAL İTİRAZ ETMEDİ --> E["Makbuzdaki borca sayılır - m. 101/f. 2"]:::y
+  D -- HAYIR VEYA DERHAL İTİRAZ --> F["TBK m. 102"]
+  F --> F1["1- Yalnız biri muaccelse ona"]:::y
+  F --> F2["2- Birden çok muaccelse ilk takip edilene"]:::y
+  F --> F3["3- Takip yoksa ilk muaccel olana; aynı anda ise orantılı"]:::y
+  F --> F4["4- Hiçbiri muaccel değilse en az güvenceli olana"]:::y

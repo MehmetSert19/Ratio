@@ -1,0 +1,13 @@
+%% tema: harita
+%% renk: #F2E6E1
+flowchart TD
+  A["Davalıdan ifa istendi"] --> B{"Karşılıklı sözleşme ve karşılık edim mi?"}
+  B -- Hayır --> B1["m. 97 yok - hapis hakkı?"]
+  B -- Evet --> C{"Önce ifa yükümlüsü kim?"}
+  C -- Davacı --> C1["Talebin şartı - re'sen red"]
+  C -- Davalı --> C2["Def'i yok - istisna veya m. 98"]
+  C -- Kimse --> D{"İki borç doğmuş, muaccel, sona ermemiş mi?"}
+  D -- Hayır --> Z["Def'i yok"]
+  D -- Evet --> E{"Davacı ifa veya uygun teklif etti mi?"}
+  E -- Evet --> Z
+  E -- Hayır --> E1["Def'i var - şimdilik kaydıyla red"]

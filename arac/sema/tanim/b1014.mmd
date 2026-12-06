@@ -1,0 +1,14 @@
+%% tema: harita
+%% renk: #EFE1E1
+flowchart TD
+  A["Edim yerine başka şey verildi"] --> B{"Taraflar anlaştı mı?"}
+  B -- Hayır --> B1["Aliud - hiç ifa yok"]
+  B -- Evet --> C{"Anlaşma ne zaman?"}
+  C -- Edim belirlenirken --> C1["Facultas alternativa"]
+  C -- İfadan önce --> C2["Borcu değiştiren sözleşme"]
+  C -- İfa sırasında --> D{"Amaç açık mı?"}
+  D -- Borç hemen sönsün --> X["Datio in solutum"]
+  D -- Belirsiz --> E{"Para borcu mu?"}
+  E -- Hayır - yazarlar --> X
+  E -- Evet --> Y["İfaya yönelik eda"]
+  D -- Paraya çevrilsin --> Y

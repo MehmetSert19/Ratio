@@ -1,0 +1,14 @@
+%% tema: ratio
+flowchart TD
+  A(["Borçlu temerrüdü - karşılıklı<br>sözleşme"]):::k --> B["TBK m. 124 hali var mı?"]
+  B -- HAYIR --> C["TBK m. 123: uygun ek süre ver"]
+  B -- EVET --> G["Süre vermeden m. 125 hakları"]
+  C --> D["Süre içinde ifa?"]
+  D -- HAYIR --> E["Süre sonunda derhal seçim"]
+  D -- EVET --> F["Borç/temerrüt sona erer"]:::y
+  E --> S1["1- İfa + gecikme tazminatı - beyan gerekmez"]:::y
+  E --> S2["2- İfadan vazgeç + olumlu zarar"]:::y
+  E --> S3["3- Sözleşmeden dön + olumsuz zarar"]
+  G --> S2
+  G --> S3
+  S3 --> S4["Sürekli ve ifasına başlanmış ilişkide: m. 126 fesih + olumlu zarar"]:::y

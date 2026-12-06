@@ -1,0 +1,14 @@
+%% tema: harita
+%% renk: #F0E1E9
+flowchart TD
+  A["Uyuşmazlık var"] --> B{"Beyanlar birbirine uygun mu?"}
+  B -- Hayır --> K["Sözleşme kurulmamış"]
+  B -- Evet --> C{"Konu sözleşmede düzenlenmiş mi?"}
+  C -- Evet --> C1["YORUM - ortak anlam"]
+  C -- Hayır --> D{"Esaslı nokta mı?"}
+  D -- Evet --> K
+  D -- Hayır --> E["TAMAMLAMA"]
+  E --> F{"Taraflar konuyu ileriye bırakıp anlaşamadı mı?"}
+  F -- Evet --> F1["Hâkim işin özelliğine göre - TBK m. 2/f.2"]
+  F -- Hayır --> F2["Yedek hukuk kuralı - örf ve âdet - işin niteliği"]
+  X["Sonradan olağanüstü<br>değişiklik"] --> Y["UYARLAMA - TBK m. 138"]

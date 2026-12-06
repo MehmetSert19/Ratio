@@ -1,0 +1,12 @@
+%% tema: harita
+%% renk: #EAE3EF
+flowchart TD
+  A["Olayda borç ilişkisi var mı?"] -- Hayır --> A1["Haksız fiil - olumlu/olumsuz ayrımı yok"]
+  A -- Evet --> B{"Sözleşme geçerli mi?"}
+  B -- Hayır - iptal, yetkisiz temsil, dönme --> C["Olumsuz zarar - güven çıkarı"]
+  C --> C1["Fark = yeni bedel - reddedilen teklif"]
+  B -- Evet --> D{"Borçlu ifa etmedi mi?"}
+  D -- Evet --> E["Olumlu zarar - ifa çıkarı"]
+  E --> E1["Fark = yeni bedel - sözleşme bedeli"]
+  C1 --> F["İkisi birlikte istenemez"]
+  E1 --> F

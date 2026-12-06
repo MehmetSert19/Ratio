@@ -1,0 +1,15 @@
+// tema: bp
+// Not: orijinaldeki üst yatay çizgi ve alttaki "SORULAR VE KİTABIN ÇÖZÜMÜ" başlığı sayfa kırpıntısıdır; aktarılmadı.
+digraph G { rankdir=LR nodesep=0.45 ranksep=0.7
+  A [@k label=≪(A)|alacaklı / satıcı≫]
+  B [@a label=≪(B)|borçlu≫]
+  C [@a label=≪(C)|borçlu≫]
+  O [@a label=≪≪Otel yönetimi≫≫]
+  A -> B [@s label="ihtarname: öneriye davet"]
+  A -> C [@s label="ihtarname: öneriye davet"]
+  A -> C [@g label="kabul (ulaştı → sözleşme kuruldu)"]
+  C -> A [@m label="1. yazı: ÖNERİ (18 ay, %55)"]
+  C -> A [@m arrowhead=tee label="2. yazı (%60): geri alma, geç kaldı"]
+  A -> O [@m label="satış önerisi + \"7 gün içinde yanıt yoksa kabul\""]
+  O -> A [@m arrowhead=none label="susma → kabul değil"]
+}

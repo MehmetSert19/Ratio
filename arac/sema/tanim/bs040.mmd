@@ -1,0 +1,13 @@
+%% tema: ratio
+flowchart TD
+  A(["Davalıdan ifa istendi"]):::k --> B["Karşılıklı sözleşme ve karşılıklı borçlar mı?"]
+  B -- HAYIR --> B1["m. 97 yok - kıyas veya hapis hakkı düşünülebilir"]:::y
+  B -- EVET --> C["Her iki borç doğmuş ve sona ermemiş mi?"]
+  C -- HAYIR --> C1["Def'iye gerek yok veya dayanak alacak yok"]:::y
+  C -- EVET --> D["Davalı önce ifa yükümlüsü mü?"]
+  D -- EVET --> D1["Def'i yok - istisna: karşı taraf ifa etmeyeceğini açıklamışsa"]:::y
+  D -- HAYIR --> E["Davalının alacağı muaccel mi?"]
+  E -- HAYIR --> E1["Def'i yok"]:::y
+  E -- EVET --> F["Davacı ifa etti veya uygun teklif etti mi?"]
+  F -- EVET --> F1["Def'i yok"]:::y
+  F -- HAYIR --> F2["Ödemezlik def'i ileri sürülebilir"]:::y

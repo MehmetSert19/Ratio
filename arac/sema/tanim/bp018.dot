@@ -1,0 +1,10 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  C [@a label=≪(C)|aracı zarar gören≫]
+  A [@a label=≪(A)|sürücü≫]
+  B [@k label=≪(B)|işleten (araç sahibi)≫]
+  E [@a label=≪(E)|yumruk iddiası≫]
+  C -> A [@m label="m.49/1"]
+  C -> B [@m label="KTK m.85/1 (müteselsil)"]
+  C -> E [@m arrowhead=tee label="tazminat davası: ceza kararındaki\nmaddi olgu bağlar → ret"]
+}

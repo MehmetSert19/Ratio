@@ -1,0 +1,9 @@
+%% tema: ratio
+flowchart LR
+  A(["Üçüncü kişi borcu ifa etti"]):::k --> B["Kanunda halefiyet hali var mı?"]
+  B -- HAYIR --> C["Borç sona erer, teminatlar düşer TBK m. 131"] --> C1["Borçluya karşı talep: iç ilişki, bağış, vekâletsiz iş görme veya sebepsiz zenginleşme"]:::y
+  B -- EVET --> D["Alacak kanun gereği üçüncü kişiye geçer"]
+  D --> D1["TBK m. 127/1: rehinli mal üzerinde ayni hak ve rehinden kurtarma"]:::y
+  D --> D2["TBK m. 127/2: borçlunun ifadan önce alacaklıya bildirimi"]:::y
+  D --> D3["Diğer haller: TBK m. 168, 85, 596/1 ve TTK"]:::y
+  D --> D4["Bağlı haklar ve öncelik hakları da geçer TBK m. 189"]:::y

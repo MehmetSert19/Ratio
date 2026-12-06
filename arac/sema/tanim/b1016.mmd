@@ -1,0 +1,11 @@
+%% tema: harita
+%% renk: #EFE1E1
+flowchart TD
+  A["Yabancı para borcu"] --> B{"Aynen ödeme kaydı var mı?"}
+  B -- Evet --> B1["Daima yabancı para; alacaklı TL isteyemez"]
+  B -- Hayır --> C{"Vadede ödeniyor mu?"}
+  C -- Evet --> C1["Borçlu seçer - döviz veya rayiçle TL - f. 2"]
+  C -- Hayır --> D["Alacaklı seçer - f. 3"]
+  D --> D1["Aynen"]
+  D --> D2["Vade günü kuru"]
+  D --> D3["Fiili ödeme günü kuru"]

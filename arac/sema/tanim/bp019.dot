@@ -1,0 +1,8 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  C [@a label=≪(C) şirketi|işveren≫]
+  A [@k label=≪≪(A)≫≫]
+  B [@a label=≪(B)|paydaş, alıcı≫]
+  C -> A [@g label="fazla prim ₺10.000\n→ m.78/1 iade + faiz"]
+  A -> B [@m label="satış kesin hükümsüz, tescil yolsuz\n→ tapu kütüğünün düzeltilmesi"]
+}

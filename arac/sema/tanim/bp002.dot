@@ -1,0 +1,10 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  A [@k label=≪(A)|malik≫]
+  B [@a label=≪(B)|alıcı / kiracı≫]
+  C [@a label=≪(C)|kiraya veren≫]
+  D [@a label=≪(D)|intifa hakkı sahibi≫]
+  A -> B [@m arrowhead=tee label="tarla satışı: adi yazılı\n→ geçersiz (m.237, TMK m.706)"]
+  A -> D [@m label="intifa: adi yazılı, bilerek\n→ TMK m.2/2 ile geçerli sayılır"]
+  B -> C [@g label="traktör kirası: noterde (iradi şekil)\nadi yazılı değişiklik → geçerli"]
+}

@@ -1,0 +1,11 @@
+%% tema: ratio
+flowchart TD
+  A(["Eski BK'da süre var mı?"]):::k
+  A -- HAYIR, TBK İLK KEZ GETİRDİ --> B["1.7.2012'de dolmuş mu?"]
+  A -- EVET --> C["Eski süre 1.7.2012'de dolmuş mu?"]
+  B -- EVET --> B1["Ek süre: 1 yıl; süre 1 yıldan kısaysa o kadar"]:::y
+  B -- HAYIR --> B2["TBK süresi 1.7.2012'den itibaren tam işler"]:::y
+  C -- EVET --> C1["Hak düşmüş / zamanaşımı dolmuş"]:::y
+  C -- HAYIR --> D["TBK süresi daha kısa mı uzun mu?"]
+  D -- KISA --> D1["Eski süre esas; ama kalan kısımdan da kısaysa 1.7.2012'den TBK süresi"]:::y
+  D -- UZUN --> D2["Eski süre işlemeye devam eder"]:::y

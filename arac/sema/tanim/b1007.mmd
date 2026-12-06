@@ -1,0 +1,18 @@
+%% tema: harita
+%% renk: #DCE6F0
+flowchart TD
+  A["Şekil eksik bir sözleşme"] --> B{"Kanun bu şekli öngörüyor mu?"}
+  B -- Hayır --> C{"İradi şekil mi - m. 17?"}
+  B -- Evet --> D{"İspat şekli mi?"}
+  C -- Evet --> E{"Sadece ispat amaçlı olduğu ispatlandı mı?"}
+  E -- Evet --> G["Sözleşme geçerli"]
+  E -- Hayır --> H["Taraflar bağlanmaz"]
+  C -- Hayır --> G
+  D -- Evet --> I["Geçerli - ispat sınırlı"]
+  D -- Hayır - geçerlilik şekli --> J["Kesin hükümsüzlük"]
+  J --> K1{"Tüketici lehine tek yanlı mı?"}
+  J --> K2{"Başka sözleşmenin şekli var mı?"}
+  J --> K3{"İddia MK m. 2/2'ye aykırı mı?"}
+  K1 -- Evet --> L1["Yalnız tüketici ileri sürer"]
+  K2 -- Evet --> L2["Tahvil - ör. satış vaadi"]
+  K3 -- Evet --> L3["Geçerliymiş gibi - ifa/tescil"]

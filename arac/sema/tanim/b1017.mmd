@@ -1,0 +1,10 @@
+%% tema: harita
+%% renk: #DFE9ED
+flowchart TD
+  A["Alacaklı ifayı istiyor"] --> B{"Vâde var mı?"}
+  B -- Hayır --> B1["TBK m. 90 - derhal muaccel, makul süre"]
+  B -- Evet --> C{"Olay kesin mi?"}
+  C -- Hayır --> C1["Koşul"]
+  C -- Evet --> D{"Vâde geldi mi? m. 91-95"}
+  D -- Evet --> D1["İfa davası açılabilir"]
+  D -- Hayır --> D2["Yalnız tespit davası; borçlu erken ifa edebilir - m. 96"]

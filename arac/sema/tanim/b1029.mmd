@@ -1,0 +1,14 @@
+%% tema: harita
+%% renk: #EFE1E1
+flowchart TD
+  A["Alacak zamanaşımına tâbi mi?"] -- Hayır --> A1["Def'i yok"]
+  A -- Evet --> B["Süre ve başlangıç - m. 146, 147, 149"]
+  B --> C{"Durma var mı? m. 153"}
+  C -- Yok --> D{"Kesilme var mı? m. 154"}
+  C -- Var --> C1["Kalan süre sonra işler"]
+  C1 --> D
+  D -- Yok --> E{"Süre doldu ve def'i ileri sürüldü mü?"}
+  D -- Var --> D1["Yeni süre - senet veya hükümde 10 yıl"]
+  D1 --> E
+  E -- Hayır --> E1["Alacak istenebilir"]
+  E -- Evet --> E2["Talep reddedilir"]

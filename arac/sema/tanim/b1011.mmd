@@ -1,0 +1,15 @@
+%% tema: harita
+%% renk: #E0EBEA
+flowchart TD
+  A{"TE TO adına işlem iradesinde mi?"}
+  A -- Hayır --> T["İşlem TE adına"]
+  T --> T1["m. 40/f.3 - TO'dan devralma - dolaylı temsil"]
+  A -- Evet --> B{"Ü'ye bildirdi mi?"}
+  B -- Hayır --> C{"Ü durumdan çıkarmalı mı?"}
+  C -- Hayır --> D{"Ü için taraf farksız mı ve resmi şekil yok mu?"}
+  D -- Hayır --> T
+  D -- Evet --> Y{"Yetki veya onay var mı?"}
+  C -- Evet --> Y
+  B -- Evet --> Y
+  Y -- Evet --> Y1["Sonuçlar TO'da"]
+  Y -- Hayır --> Y2["Kesin hükümsüz - TE Ü'nün zararını öder - m. 47"]

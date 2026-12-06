@@ -1,0 +1,13 @@
+%% tema: harita
+%% renk: #F2E6E1
+flowchart TD
+  A["Sözleşme yok ama yakın ilişki var"] --> B{"Talep tazminat mı, bedel mi?"}
+  B -- Bedel --> C["Kamuya sunulan hizmetten yararlanıldı mı?"]
+  B -- Tazminat --> D{"Zarar ne zaman?"}
+  C -- Evet --> C1["Fiili sözleşme ilişkisi - karşı görüşe dikkat"]
+  D -- Görüşmeler sırasında --> E1["Culpa in contrahendo"]
+  D -- Sözleşme bittikten sonra --> E2["Ard etki - devam eden borç"]
+  D -- Tarafın yakını zarar gördü --> E3["Üçüncü kişiyi koruyucu etki"]
+  E1 --> F["Borca aykırılık - TBK m. 112, 146, 116"]
+  E2 --> F
+  E3 --> F

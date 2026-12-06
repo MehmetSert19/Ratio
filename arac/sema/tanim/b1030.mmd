@@ -1,0 +1,30 @@
+%% tema: harita
+%% renk: #DFE3E6
+flowchart TD
+  A["Olayı oku - taraflar, edimler, tarihler"] --> B{"Sözleşme kuruldu mu?"}
+  B -- Hayır - öneri/kabul yok --> B1["Yokluk - culpa in contrahendo, sebepsiz zenginleşme"]
+  B -- Evet --> C{"Geçerli mi?"}
+  C -- Ehliyet, konu, şekil eksik --> C1["Kesin hükümsüzlük m. 27 - çevirme, MK m. 2?"]
+  C -- Yanılma, aldatma, korkutma --> C2["İptal m. 39 - 1 yıl içinde beyan"]
+  C -- Aşırı yararlanma --> C3["İptal veya oransızlığın giderilmesi m. 28 - 1/5 yıl"]
+  C -- Temsilci yetkisiz --> C4["Askıda - onay m. 46, TE sorumlu m. 47"]
+  C -- Evet geçerli --> D{"Borç gereği gibi ifa edildi mi?"}
+  D -- Evet --> D1["Borç sona erdi - m. 131 bağlı haklar düşer"]
+  D -- Hayır --> E{"Neden ifa edilmedi?"}
+  E -- Alacaklı kabul etmedi --> E1["Alacaklı temerrüdü - tevdi, satış, dönme m. 106-110"]
+  E -- İfa imkânsız --> F{"Borçlu sorumlu mu?"}
+  F -- Hayır --> F1["m. 136 - borç ve karşı edim düşer, iade"]
+  F -- Evet --> F2["m. 112 - olumlu zarar, fark teorisi"]
+  E -- Geç ifa, ifa hâlâ mümkün --> G{"Temerrüt şartları var mı?"}
+  G -- Muaccel + ihtar veya belirli vade --> G1["Gecikme tazm. m. 118, faiz m. 120, kaza m. 119"]
+  G1 --> H{"Karşılıklı sözleşme mi?"}
+  H -- Evet --> H1["Ek süre m. 123 veya m. 124 - seçim m. 125"]
+  H1 --> H2["İfa + gecikme / olumlu zarar / dönme + olumsuz zarar"]
+  E -- Kötü ifa --> K["Ayıp hükümleri veya m. 112"]
+  D1 --> S{"Sona erme veya zamanaşımı?"}
+  F1 --> S
+  F2 --> S
+  H2 --> S
+  K --> S
+  S --> S1["İbra, yenileme, takas m. 139-144"]
+  S --> S2["ZA - 10 yıl m. 146, 5 yıl m. 147 - durma, kesilme"]

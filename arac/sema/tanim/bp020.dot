@@ -1,0 +1,12 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.35
+  A [@k label=≪(A)|tekne satıcısı≫]
+  B [@a label=≪(B)|alıcı≫]
+  D [@a label=≪(D)|yüklenici≫]
+  C [@a label=≪(C)|usta tamirci≫]
+  E [@a label=≪(E)|ipotekli alacaklı≫]
+  A -> B [@m label="2015 gri tekne: ifa yerini tutan eda"]
+  A -> D [@g label="tekne paraya çevrilecek:\nifaya yönelik eda"]
+  B -> C [@g label="onarım: şahsen ifa"]
+  D -> E [@m label="₺160.000'e ₺150.000:\nkısmi ifa kabul zorunlu"]
+}

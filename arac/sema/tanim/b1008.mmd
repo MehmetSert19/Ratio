@@ -1,0 +1,10 @@
+%% tema: harita
+%% renk: #DCE6F0
+flowchart LR
+  A["Kurulmuş sözleşme"] --> B{"Tamamlayıcı unsur gerekli mi?"}
+  B -- Hayır --> H["Hüküm doğurur"]
+  B -- Evet --> C["İzin/onama - yetkisiz temsil onaması - resmi makam - geciktirici şart - eş onayı"]
+  C --> D{"Gerçekleşti mi?"}
+  D -- Evet --> H
+  D -- Bekleniyor --> E["Bağlayıcı ama askıda"]
+  D -- Gerçekleşmeyeceği kesin --> F["Kesin hükümsüz"]

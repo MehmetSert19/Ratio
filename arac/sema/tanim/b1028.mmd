@@ -1,0 +1,13 @@
+%% tema: harita
+%% renk: #E3E6F1
+flowchart TD
+  A["Takas beyanı var mı?"] -- Hayır --> A1["Takas yok"]
+  A -- Evet --> B{"Karşılıklılık veya m. 188?"}
+  B -- Yok --> Z["Takas hükümsüz"]
+  B -- Var --> C{"Aynı türden mi?"}
+  C -- Hayır --> Z
+  C -- Evet --> D{"Alacak muaccel ve istenebilir mi?"}
+  D -- Hayır - m. 139/f. 3 de yok --> Z
+  D -- Evet --> E{"Feragat veya m. 144 engeli?"}
+  E -- Var --> Z
+  E -- Yok --> E1["Azı tutarında, geriye etkili sona erme"]

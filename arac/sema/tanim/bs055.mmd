@@ -1,0 +1,9 @@
+%% tema: ratio
+flowchart TD
+  A(["Temerrütten sonra kaza ile<br>zarar"]):::k --> B["Temerrüde düşmede kusursuzluk ispatı?"]
+  B -- EVET --> X["Borçlu sorumlu değil"]:::y
+  B -- HAYIR --> C["Zamanında ifada da aynı kaza zarar verecek miydi?"]
+  C -- EVET, İSPATLANDI --> D["Alacaklı yine de zarar görmeyeceğini ispatladı mı? sigorta/satış"]
+  C -- HAYIR --> Y["Borçlu sorumlu"]:::y
+  D -- HAYIR --> X
+  D -- EVET --> Y

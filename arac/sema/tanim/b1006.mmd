@@ -1,0 +1,19 @@
+%% tema: harita
+%% renk: #F3EADB
+flowchart TD
+  A["Sakat irade iddiası"] --> B{"Maddi cebir mi?"}
+  B -- Evet --> C["Sözleşme kurulmamış"]
+  B -- Hayır --> D{"Hangi sakatlık?"}
+  D -- Korkutma --> K{"Ağır-yakın, yakına yönelik, hukuka aykırı tehdit?"}
+  K -- Hayır --> V["Sözleşme geçerli"]
+  K -- Evet --> I{"1 yıl içinde iptal beyanı?"}
+  D -- Yanılma --> E{"Esaslı mı?"}
+  E -- Hayır --> V
+  E -- Evet --> I
+  D -- Aldatma --> F{"Aldatan kim?"}
+  F -- Üçüncü kişi --> G{"Karşı taraf biliyor veya bilmeli mi?"}
+  G -- Evet --> I
+  G -- Hayır --> E
+  F -- Taraf / yardımcı --> I
+  I -- Evet --> X["Kesin hükümsüz - geriye etkili iade"]
+  I -- Hayır --> Y["Onanmış sayılır - tazminat saklı"]

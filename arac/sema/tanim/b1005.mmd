@@ -1,0 +1,16 @@
+%% tema: harita
+%% renk: #EAE3EF
+flowchart TD
+  A["Bir taraf yanıldığını iddia ediyor"] --> B{"Farklılığı biliyor muydu?"}
+  B -- Evet --> C["Zihni kayıt / latife - yanılma yok"]
+  B -- Hayır --> D{"Beyanında mı, saikinde mi yanıldı?"}
+  D -- Beyanında --> E{"Karşı taraf biliyor / bilmeli mi?"}
+  D -- Saikinde --> F{"Geleceğe ilişkin mi?"}
+  E -- Evet --> E1["Gerçek arzu esas - yanılma hükmü yok"]
+  E -- Hayır --> G{"m. 31 bentlerinden mi?"}
+  F -- Evet --> F1["Yanılma değil - TBK m. 138"]
+  F -- Hayır --> H{"m. 32 dört şartı var mı?"}
+  G -- Basit hesap --> G1["Düzeltilir - m. 31/son"]
+  G -- Evet --> X["Esaslı - iptal edilebilir"]
+  H -- Evet --> X
+  H -- Hayır --> H1["Esaslı değil - bağlı kalır"]

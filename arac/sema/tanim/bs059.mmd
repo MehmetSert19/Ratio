@@ -1,0 +1,12 @@
+%% tema: ratio
+flowchart TD
+  A(["Sonraki ifa imkânsızlığı"]):::k --> B["Borçlu sorumlu mu?"]
+  B -- EVET - KUSURLU --> C["Borç sona erer + TBK m.112 tazminat"]:::y
+  B -- HAYIR --> D["Alacaklı yüzünden mi?"]
+  D -- EVET --> E["Alacaklı yüzünden ifa edilmeme esasları"]:::y
+  D -- HAYIR --> F["Sözleşme tipi"]
+  F -- TEK TARAFA BORÇ --> G["Borç sona erer; ekonomik etki alacaklıda"]:::y
+  F -- KARŞILIKLI BORÇ --> H["Hasar kanun/sözleşmeyle alacaklıda mı?"]
+  F --> I["Her durumda bildirme ve önlem yükü - m.136/f.3"]:::y
+  H -- HAYIR --> H1["Karşı edim de düşer; alınan edim iade - m.136/f.2"]:::y
+  H -- EVET --> H2["Alacaklı karşı edimi ifa eder"]:::y

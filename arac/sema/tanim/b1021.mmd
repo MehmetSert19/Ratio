@@ -1,0 +1,14 @@
+%% tema: harita
+%% renk: #F3EADB
+flowchart TD
+  A["Yardımcı zarar verdi"] --> B{"Borçlunun onayıyla ifaya veya hakkın kullanılmasına katıldı mı?"}
+  B -- Hayır --> B1["m. 116 yok - borçlunun kendi kusuru varsa m. 112"]
+  B -- Evet --> C{"Yardımcı kullanmak izinli ve özenli mi?"}
+  C -- Hayır --> C1["Borçlunun kendi aykırılığı - m. 112"]
+  C -- Evet --> D{"Zarar borcun ihlâli mi?"}
+  D -- Hayır - sadece ifa vesilesiyle --> D1["m. 66 adam çalıştıran - kurtuluş kanıtı var"]
+  D -- Evet --> E{"Borçlu bizzat yapsaydı kusurlu sayılır mıydı?"}
+  E -- Hayır - dışsal objektif sebep --> E1["Sorumlu değil - ispat borçluda"]
+  E -- Evet --> F{"Geçerli sorumsuzluk kaydı var mı?"}
+  F -- Evet --> F1["Sorumlu değil - m. 116/f. 2"]
+  F -- Hayır --> F2["m. 116 ile kusursuz sorumlu"]

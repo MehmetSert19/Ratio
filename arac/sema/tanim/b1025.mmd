@@ -1,0 +1,10 @@
+%% tema: harita
+%% renk: #F0E1E9
+flowchart TD
+  A["Temerrütten sonra kaza ile zarar"] --> B{"Temerrüde düşmede kusursuzluk ispatlandı mı?"}
+  B -- Evet --> X["Borçlu sorumlu değil"]
+  B -- Hayır --> C{"Aynı kaza zamanında ifada da zarar verecek miydi?"}
+  C -- Evet --> D{"Alacaklı sigorta veya satış ile zarardan kaçacağını ispatladı mı?"}
+  D -- Hayır --> X
+  D -- Evet --> Y["Borçlu sorumlu"]
+  C -- Hayır --> Y

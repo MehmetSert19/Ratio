@@ -1,0 +1,8 @@
+%% tema: ratio
+flowchart TD
+  A(["Yabancı para borcu vadede<br>ödenmedi"]):::k --> B["Sözleşmede aynen ödeme şartı var mı?"]
+  B -- EVET --> C["Seçim hakkı yok; m. 4a temerrüt faizi korur"]:::y
+  B -- HAYIR --> D["Alacaklı seçer TBK m. 99/f.3"]
+  D --> D1["Aynen yabancı para"]:::y
+  D --> D2["Vade günü kuru ile TL"]:::y
+  D --> D3["Fiilî ödeme günü kuru ile TL"]:::y

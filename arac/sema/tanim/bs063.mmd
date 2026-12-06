@@ -1,0 +1,15 @@
+%% tema: ratio
+%% üst: <span style="color:#2E4A86">•</span>&nbsp; Bir sözleşmedeki <b>her alacağın ayrı ayrı</b> gözönüne alınması gerekir.
+flowchart TD
+  A(["Alacak zamanaşımına tâbi<br>mi?"]):::k
+  A -- HAYIR: AYNİ HAK TALEPLERİ, TAŞINMAZ REHNİ --> B["Zamanaşımı işlemez"]:::y
+  A -- EVET --> C["Süre hangisi? 10 yıl / 5 yıl / özel"]
+  C --> D["Başlangıç: muacceliyet m. 149"]
+  D --> E["Durma sebebi var mı? m. 153"]
+  E -- YOK --> G["Kesilme sebebi var mı? m. 154"]
+  E -- VAR --> F["Süre durur, sebep kalkınca kaldığı yerden"]
+  F --> G
+  G -- YOK --> I["Son gün geçince süre dolar m. 151"]
+  G -- VAR --> H["İşlemiş kısım silinir, yeni süre başlar"]
+  H --> I
+  I --> J["Borçlu def'i ileri sürerse talep reddedilir"]:::y

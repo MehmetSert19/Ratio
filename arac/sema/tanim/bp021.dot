@@ -1,0 +1,10 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.35
+  B [@a label=≪(B)|1 no'lu, ₺37.000≫]
+  C [@a label=<<FONT FACE="Gloock" POINT-SIZE="16">(C)</FONT><BR/><FONT POINT-SIZE="12">2 no'lu, ₺52.000<BR/>ifa güçsüzlüğü</FONT>>]
+  A [@k label=≪(A)|satıcı≫]
+  D [@a label=<<FONT FACE="Gloock" POINT-SIZE="16">(D)</FONT><BR/><FONT POINT-SIZE="12">3 ya da 4 no'lu<BR/>seçim hakkı</FONT>>]
+  B -> A [@m label="teslim talebi → ödemezlik defi (m.97)"]
+  C -> A [@g label="30 Eylül talebi → ifa güçsüzlüğü defi (m.98)"]
+  A -> D [@m label="seçim yok → alacaklı temerrüdü\ntevdi (m.107)"]
+}

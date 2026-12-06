@@ -16,11 +16,27 @@ module.exports = {
   // b10**: Konu haritaları / karar akışları — Inter, pastel sınıflar (classDef kaynağın içinde)
   harita: {
     init: {
-      theme: 'base', fontFamily: 'Inter', flowchart: { curve: 'basis', htmlLabels: true, padding: 15, useMaxWidth: false },
-      themeVariables: { fontFamily: 'Inter', fontSize: '13px', primaryColor: '#E3E7EA', primaryBorderColor: '#6B7378', primaryTextColor: '#2B2F33', lineColor: '#4E5559', edgeLabelBackground: '#FFFFFF', background: '#FFFFFF' },
+      theme: 'base', fontFamily: 'Inter', flowchart: { curve: 'basis', htmlLabels: true, useMaxWidth: false, wrappingWidth: 235 },
+      themeVariables: { fontFamily: 'Inter', fontSize: '16px', primaryColor: '#DFE3E6' },
     },
   },
-  bp: {},
+  // bp***: pratik olay şemaları (Graphviz dot). Kısaltmalar: @k koyu düğüm, @a açık düğüm, @y sarı düğüm,
+  // @s gri ok, @m lacivert ok, @g altın ok; ≪(A)|rol≫ → iki satırlı taraf etiketi; ≪≪Başlık≫≫ → tek satır Gloock.
+  bp: {
+    zemin: '#F4F6FA',
+    dotOn(m) {
+      const N = 'shape=box style="rounded,filled" penwidth=1.6 margin="0.24,0.1"';
+      m = m.replace(/@k\b/g, `${N} fillcolor="#161C2C" color="#161C2C" fontcolor="#FFFFFF"`)
+        .replace(/@a\b/g, `${N} fillcolor="#E6ECF5" color="#4A5160" fontcolor="#161C2C"`)
+        .replace(/@y\b/g, `${N} fillcolor="#F3E4B7" color="#C4923D" fontcolor="#161C2C"`)
+        .replace(/@s\b/g, 'color="#5F646B" fontcolor="#5F646B" penwidth=1.4')
+        .replace(/@m\b/g, 'color="#204682" fontcolor="#204682" penwidth=2')
+        .replace(/@g\b/g, 'color="#C4923D" fontcolor="#8A6A2A" penwidth=2')
+        .replace(/≪≪([^≫]+)≫≫/g, (x, a) => `<<FONT FACE="Gloock" POINT-SIZE="19">${a}</FONT>>`)
+        .replace(/≪([^|≫]+)\|([^≫]+)≫/g, (x, a, b) => `<<FONT FACE="Gloock" POINT-SIZE="16">${a}</FONT><BR/><FONT POINT-SIZE="12">${b}</FONT>>`);
+      return m.replace(/\{/, `{\n bgcolor="#F4F6FA" pad="0.2" fontname="Literata" node [fontname="Literata"] edge [fontname="IBM Plex Mono" fontsize=11.5 arrowsize=0.8]\n`);
+    },
+  },
   html: {},
   _css: `
 marker path{stroke-dasharray:none !important}
@@ -44,9 +60,10 @@ body.t-ratio .edgeLabel,body.t-ratio .edgeLabel p,body.t-ratio .edgeLabel span{f
 body.t-ratio .edgeLabel .labelBkg,body.t-ratio .edgeLabel div,body.t-ratio .edgeLabel p{background:${R.zemin} !important}
 body.t-ratio .edgeLabel rect{fill:${R.zemin} !important;opacity:1 !important}
 body.t-ratio .edgeLabel div,body.t-ratio .edgeLabel p,body.t-ratio .edgeLabel span{white-space:nowrap !important;max-width:none !important}
+#sahne.t-bp{background:#F4F6FA;border-top:1.5px solid #D9DEE6}
 /* harita */
-#sahne.t-harita{background:#fff;padding:6px}
-body.t-harita .nodeLabel{font-family:Inter !important;font-size:13px}
-body.t-harita .edgeLabel{font-family:Inter !important;font-size:11px}
+body.t-harita .nodeLabel,body.t-harita .edgeLabel{color:#333 !important}
+body.t-harita .node rect{rx:0;ry:0}
+#sahne.t-harita{background:#fff;padding:8px}
 `,
 };

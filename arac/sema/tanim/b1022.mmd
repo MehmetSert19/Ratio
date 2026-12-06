@@ -1,0 +1,12 @@
+%% tema: harita
+%% renk: #DCE6F0
+flowchart TD
+  A["Borç ifa edilmedi"] --> B{"Edim hâlâ cebri icra ile elde edilebilir mi?"}
+  B -- Hayır --> C{"Borçlu sorumlu mu? - kusur karinesi"}
+  C -- Hayır --> C1["TBK m. 136 - borç ve karşı alacak düşer"]
+  C -- Evet --> C2["TBK m. 112 - olumlu zarar, yazarlara göre vade beklenmez"]
+  B -- Evet --> D{"Borç muaccel mi?"}
+  D -- Hayır --> D1["Öncelenmiş aykırılık - V. başlık"]
+  D -- Evet --> E{"İfa yapıldı ama gereği gibi değil mi?"}
+  E -- Evet --> E1["Kötü ifa - ayıp hükümleri veya m. 112"]
+  E -- Hayır --> E2["Temerrüt şartlarını incele - m. 117"]

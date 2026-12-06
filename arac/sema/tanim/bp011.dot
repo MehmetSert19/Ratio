@@ -1,0 +1,10 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  C [@k label=≪(C)|(A)'nın kardeşi≫]
+  B [@a label=≪(B)|tehdit eden≫]
+  D [@a label=≪(D)|(B)'nin eşi≫]
+  A [@y label=≪(A)|balkondan düşen≫]
+  C -> B [@m label="bıçaklama: m.49/1 → m.54 + m.56/1"]
+  C -> D [@g label="ağır bedensel zarar → yansıma, m.56/2"]
+  B -> A [@m arrowhead=none label="ölüm tehdidi: fiil + aykırılık + kast var\nuygun nedensellik yok → sorumluluk yok"]
+}

@@ -1,0 +1,12 @@
+%% tema: ratio
+flowchart TD
+  A(["TE işlemi TO adına yapma<br>iradesiyle yaptı mı?"]):::k
+  A -- HAYIR --> I["İşlem TE adına - TE hak kazanır, borçlanır"]
+  A -- EVET --> B["TO adına hareket Ü'ye bildirildi mi?"]
+  B -- HAYIR --> C["Ü durumu çıkarıyor veya çıkarmalı mı?"]
+  B -- EVET --> T["Temsil sonuçları TO'da doğar - yetki varsa"]:::y
+  C -- HAYIR --> D["Ü için taraf farksız mı?"]
+  C -- EVET --> T
+  D -- HAYIR --> I
+  D -- EVET --> T
+  I --> J["TE iç ilişkiye göre TO'dan devralmayı isteyebilir - m. 40/f.3 - dolaylı temsil"]:::y

@@ -1,0 +1,10 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  B [@y label=≪(B)|komşu iş yeri≫]
+  A [@k label=≪(A)|yangın anındaki malik≫]
+  C [@a label=≪(C)|sonraki malik≫]
+  D [@a label=≪(D)|intifa hakkı sahibi<BR/>(3. soru varsayımı)≫]
+  B -> A [@m label="m.69/1 bakım eksikliği"]
+  B -> C [@m arrowhead=tee label="sonraki malik sorumlu değil"]
+  B -> D [@g label="m.69/2 yalnız bakım eksikliği\nmalikle müteselsil"]
+}

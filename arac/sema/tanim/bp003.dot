@@ -1,0 +1,12 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  B [@y label=≪(B)|eş, boşanma davacısı≫]
+  A [@k label=≪(A)|koca, mal kaçıran≫]
+  C [@a label=≪(C)|kardeş≫]
+  D [@a label=≪(D)|arkadaş≫]
+  E [@a label=≪(E)|alacağı devralan≫]
+  B -> A [@g label="kesin hükümsüzlük iddiası\n(her türlü delil)"]
+  A -> C [@m arrowhead=tee label="taşınmaz satışı ₺750.000\nmutlak + tam muvazaa"]
+  A -> D [@m arrowhead=tee label="soyut borç tanıması ₺3.000.000\nmutlak + tam muvazaa"]
+  D -> E [@s label="alacağın devri"]
+}

@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart TD
+  A(["Edim yerine başka bir şey<br>verildi"]):::k --> B["Taraflar anlaştı mı?"]
+  B -- HAYIR --> C["Aliud: hiç ifa etmeme sayılır"]:::y
+  B -- EVET --> D["Anlaşma ne zaman?"]
+  D -- İFADAN ÖNCE --> E["Borcu değiştiren sözleşme - yeni edim"]:::y
+  D -- EDİM BELİRLENİRKEN --> F["Facultas alternativa"]:::y
+  D -- İFA SIRASINDA --> G["Amaç?"]
+  G -- BORÇ HEMEN SÖNSÜN --> H["İfa yerini tutan eda - datio in solutum"]:::y
+  G -- PARAYA ÇEVRİLEREK TATMİN --> I["İfaya yönelik eda - zahlungshalber"]:::y

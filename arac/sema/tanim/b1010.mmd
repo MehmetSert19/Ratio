@@ -1,0 +1,12 @@
+%% tema: harita
+%% renk: #E0EBEA
+flowchart TD
+  A["İlanla ödül sözü - TBK m. 9"] --> B{"Edim gerçekleşti ve sunuldu mu?"}
+  B -- Evet --> B1["Ödül ödenir - ilandan habersiz olsa da"]
+  B -- Hayır --> C{"Söz veren aynı yolla döndü ya da edimi engelledi mi?"}
+  C -- Hayır --> C1["Vaad sürer"]
+  C -- Evet --> D{"İyi niyetli makul masraf var mı?"}
+  D -- Hayır --> Z["Ödeme yok"]
+  D -- Evet --> E{"Sonuca ulaşamayacağı ispatlandı mı?"}
+  E -- Evet --> Z
+  E -- Hayır --> E1["Ödül değerine kadar - masraf oranında öde"]

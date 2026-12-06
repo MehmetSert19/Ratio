@@ -1,0 +1,11 @@
+%% tema: harita
+%% renk: #E2EAE0
+flowchart TD
+  A["Alacaklı temerrüdü"] --> B{"Borç verme borcu mu?"}
+  B -- Hayır - yapma --> X["Dönme - m. 110, m. 123-125"]
+  B -- Evet --> C{"Şey tevdiye elverişli mi?"}
+  C -- Hangisi belli değil - seçimlik --> X
+  C -- Evet --> D["Hâkimin belirlediği yere tevdi - m. 107"]
+  C -- Hayır - tehlikeli, bozulur, masraflı --> E["İhtar + hâkim izni - satış, bedeli tevdi - m. 108"]
+  D --> F["Borç ve fer'i haklar sona erer"]
+  E --> F

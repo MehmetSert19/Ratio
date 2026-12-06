@@ -1,0 +1,9 @@
+%% tema: ratio
+flowchart LR
+  A(["Sözleşmeler: borç yükleme<br>açısından"]):::k --> B["Tek tarafa borç yükleyen"] --> B1["Bağışlama vaadi, kefalet"]:::y
+  A --> C["İki tarafa borç yükleyen"]
+  C --> C1["Tam iki taraflı - karşılıklı edimli"] --> C1a["Alım-satım, kira, hizmet"]:::y
+  C --> C2["Eksik iki taraflı"]
+  C2 --> C2a["Şarta bağlı borç: ücretsiz vekâlet, saklama"]:::y
+  C2 --> C2b["Teslimin sonucu borç: ödünçte iade"]:::y
+  C --> C3["Ortaklık - kendine özgü"] --> C3a["m. 97 kıyasen uygulanabilir"]:::y

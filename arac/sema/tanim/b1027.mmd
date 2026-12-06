@@ -1,0 +1,15 @@
+%% tema: harita
+%% renk: #ECE7E0
+flowchart TD
+  A["Sözleşmeden sonra ifa imkânsız"] --> B{"Borçlu sorumlu mu?"}
+  B -- Evet - kusurlu --> B1["Borç sona erer + m. 112 tazminat"]
+  B -- Hayır --> C{"Tamamen mi kısmen mi?"}
+  C -- Kısmen --> D{"Öngörülseydi sözleşme yapılmaz mıydı?"}
+  D -- Evet --> D1["Tüm borç sona erer - m. 137/f. 1"]
+  D -- Hayır --> E{"Alacaklı razı ve karşı edim bölünebilir mi?"}
+  E -- Evet --> E1["Edimler orantılı azalır - m. 137/f. 2"]
+  E -- Hayır --> T["Tam imkânsızlık hükümleri"]
+  C -- Tamamen --> T
+  T --> F{"Hasar alacaklıya yükletilmiş mi?"}
+  F -- Hayır --> F1["Karşı edim düşer, alınan iade - m. 136/f. 2"]
+  F -- Evet --> F2["Alacaklı karşı edimi öder"]

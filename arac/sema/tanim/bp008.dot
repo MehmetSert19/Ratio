@@ -1,0 +1,12 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.35
+  D [@a label=≪(D)|(B)'nin arkadaşı (2. soru)≫]
+  A [@a label=≪(A)|borçlu, baba≫]
+  B [@k label=≪(B)|alacaklı / kiracı≫]
+  C [@y label=≪(C)|oğul, işyeri maliki≫]
+  A -> B [@s label="borç"]
+  B -> C [@m label="\"kiralamazsan babana icra takibi,\ntaşınmazlarını sattırırım\" + aşırı menfaat"]
+  B -> C [@m label="kira sözleşmesi (emsalin çok altında)"]
+  D -> C [@s label="aynı tehdit üçüncü kişiden"]
+  {rank=same; D; B}
+}

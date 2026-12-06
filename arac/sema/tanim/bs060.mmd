@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart TD
+  A(["Olağanüstü, öngörülemeyen<br>olay"]):::k --> B["m.138 şartları var mı?"]
+  B -- HAYIR --> C["Pacta sunt servanda: sözleşmeye göre ifa"]:::y
+  B -- EVET --> D["1. Hâkimden uyarlama talebi"]
+  D --> E["Uyarlama mümkün mü?"]
+  E -- EVET --> F["Edim azaltma, karşı edim artırma, vade/ifa tarzı değişikliği"]:::y
+  E -- HAYIR --> G["Sürekli sözleşme ve ifaya başlanmış mı?"]
+  G -- EVET --> H["Fesih - ileriye etkili"]:::y
+  G -- HAYIR --> I["Dönme - mahkemede veya dışında"]:::y

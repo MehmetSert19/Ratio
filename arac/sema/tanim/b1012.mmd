@@ -1,0 +1,14 @@
+%% tema: harita
+%% renk: #ECE7E0
+flowchart TD
+  A["TE, TO adına Ü ile işlem yaptı"] --> B{"İşlem anında yetki var mı?"}
+  B -- Evet --> B1["TO bağlı - doğrudan temsil"]
+  B -- Hayır / sona ermiş --> C{"TE ve Ü sona ermeyi bilmiyor mu?"}
+  C -- Evet --> C1["TO bağlı - m. 45"]
+  C -- Hayır --> D{"Yetki Ü'ye bildirilmiş veya belge ibraz edilmiş, kaldırma bildirilmemiş mi?"}
+  D -- Evet --> D1["TO bağlı - m. 42/f. 3"]
+  D -- Hayır --> E{"TO onay verdi mi?"}
+  E -- Evet --> E1["Geriye etkili geçerli"]
+  E -- Ret / süre geçti --> F["Hükümsüz"]
+  F --> F1["Ü'nün olumsuz zararı TE'den - m. 47"]
+  F --> F2["Belgeyi geri almakta ihmal - TO'dan olumsuz zarar m. 44/f. 2"]

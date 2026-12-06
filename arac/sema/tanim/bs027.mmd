@@ -1,0 +1,12 @@
+%% tema: ratio
+flowchart LR
+  A(["Temsil yetkisinin sona ermesi"]):::k --> B["Durumun niteliği"]
+  A --> C["İradi sona erdirme"]
+  A --> D["Kendiliğinden sona erme"]
+  A --> E["Belge iade/tevdi borcu: TBK m. 44/f. 1"]:::y
+  B --> B1["Sürenin dolması"]:::y
+  B --> B2["Belirli işlemin yapılması"]:::y
+  C --> C1["Geri alma: tamamen"] --> T1["TBK m. 42/f. 1-2"]:::y
+  C --> C2["Sınırlama: kısmen"] --> T1
+  D --> D1["Ölüm, gaiplik, kısıtlanma, iflâs"] --> T2["TBK m. 43"]:::y
+  D --> D2["Tüzel kişiliğin sona ermesi"] --> T2

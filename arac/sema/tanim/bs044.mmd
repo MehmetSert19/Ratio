@@ -1,0 +1,12 @@
+%% tema: ratio
+flowchart TD
+  A(["Borcun ifa edilmemesi"]):::k --> B["Hiç ifa edilmeme"]
+  A --> C["Kötü ifa / gereği gibi ifa etmeme"]
+  B --> D["İfa mümkün: gecikme"]
+  B --> E["İfa imkânsız"]
+  D --> D1["İfa dâvası + cebri icra"]:::y
+  D --> D2["Temerrüt varsa: gecikme tazminatı"]
+  D2 --> D3["Karşılıklı sözleşmede: ifa yerine tazminat veya dönme"]:::y
+  E --> T["Tazminat dâvası - TBK m. 112"]:::y
+  C --> T
+  C --> C1["Miktar/nitelik/yer uygun değil: alacaklı reddedebilir"]:::y

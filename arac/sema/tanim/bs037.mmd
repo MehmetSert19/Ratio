@@ -1,0 +1,14 @@
+%% tema: ratio
+flowchart LR
+  A(["Borcun ifa zamanı"]):::k --> B["Vâde kararlaştırılmış mı?"]
+  A --> C["Olay kesin gerçekleşecek mi?"]
+  A --> D["Tayin yetkisi kimde?"]
+  B -- HAYIR --> B1["TBK m. 90: doğumu anında muaccel - dürüstlük kuralıyla makul süre"]:::y
+  B -- EVET --> B2["Kaynağı"]
+  B2 --> B2a["Taraf anlaşması / tecil"]:::y
+  B2 --> B2b["İşin niteliği"]:::y
+  B2 --> B2c["Kanun hükmü"]:::y
+  C -- EVET --> C1["Vâde - belirsiz vâde olabilir"]:::y
+  C -- HAYIR --> C2["Koşul - borcun doğumu bağlanır"]:::y
+  D -- ALACAKLI --> D1["Muacceliyet ihbarı - yenilik doğuran işlem"]:::y
+  D -- BORÇLU --> D2["Eksik borç; uygun zaman/ilk fırsat ise hâkim belirler"]:::y

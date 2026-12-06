@@ -1,0 +1,9 @@
+%% tema: ratio
+flowchart LR
+  A(["Yapma borcu ifa edilmedi"]):::k --> B["1- İfa davası + ilâmın icrası"]
+  A --> C["2- TBK m. 113/f. 1 tazminat davası"]
+  A --> D["3- Hâkim kararı olmadan işi başkasına yaptırma"]
+  B --> B1["Borçlu ifa ederse sorun yok"]:::y
+  B --> B2["İfa etmezse yeni ilâma gerek olmadan İİK m. 30 ile masraf tahsili"]:::y
+  C --> C1["Masrafların tazmini + başkasına yaptırma izni + diğer zararlar"]:::y
+  D --> D1["m. 113 değil; TBK m. 112 veya şartları varsa m. 125/f. 2 ile tazminat"]:::y

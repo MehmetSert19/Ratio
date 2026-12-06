@@ -1,0 +1,12 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  A [@a label=≪(A)|ev sahibi≫]
+  D [@a label=≪(D)|otomobil sahibi≫]
+  B [@k label=<<FONT FACE="Gloock" POINT-SIZE="16">(B)</FONT><BR/><FONT POINT-SIZE="12">duvar ustası<BR/>adam çalıştıran</FONT>>]
+  C [@a label=≪(C)|ehliyetsiz operatör≫]
+  A -> B [@s arrowhead=none label="eser sözleşmesi"]
+  A -> B [@g label="m.116 veya m.66 (yarışma)"]
+  D -> B [@m label="m.66/1 (müteselsil, m.61)"]
+  B -> C [@g label="emir ve talimat: bağımlılık"]
+  D -> C [@m label="m.49/1"]
+}

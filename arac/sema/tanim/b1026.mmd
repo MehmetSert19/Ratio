@@ -1,0 +1,16 @@
+%% tema: harita
+%% renk: #E0EBEA
+flowchart TD
+  A["Karşılıklı sözleşmede borçlu temerrüdü"] --> B{"Asli edimde mi ve tam iki taraflı mı?"}
+  B -- Hayır --> B1["Yalnız genel temerrüt sonuçları"]
+  B -- Evet --> C{"m. 124 hali var mı?"}
+  C -- Evet --> C1["Süresiz - sessizlik dönme sayılır; tazminat derhal bildirilir"]
+  C -- Hayır --> D["m. 123 - uygun ek süre ver"]
+  D --> E{"Süre içinde ifa?"}
+  E -- Evet --> E1["Borç ve temerrüt sona erer"]
+  E -- Hayır --> F{"Derhal seçim beyanı var mı?"}
+  F -- Yok --> F1["İfa + gecikme tazminatı devam"]
+  F -- Olumlu zarar --> F2["İfadan vazgeç + olumlu zarar"]
+  F -- Dönme --> G{"Sürekli ve ifasına başlanmış mı?"}
+  G -- Hayır --> G1["Dönme ex tunc + olumsuz zarar"]
+  G -- Evet --> G2["m. 126 fesih ex nunc + olumlu zarar"]

@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart TD
+  A(["Yabancı para borcu - TBK m.<br>99"]):::k --> B["Aynen ödeme kaydı var mı?"]
+  B -- EVET --> C["Borçlu yabancı parayı aynen öder; gecikse de alacaklı TL isteyemez"]:::y
+  B -- HAYIR --> D["Vadede ödendi mi?"]
+  D -- EVET / VADEDE --> E["Borçlu seçer: yabancı para veya ödeme günü rayiciyle TL - f. 2"]:::y
+  D -- HAYIR, ÖDEME GÜNÜNDE ÖDENMEDİ --> F["Alacaklı seçer - f. 3"]
+  F --> F1["Aynen yabancı para"]:::y
+  F --> F2["Vade günü rayiciyle TL"]:::y
+  F --> F3["Fiili ödeme günü rayiciyle TL"]:::y

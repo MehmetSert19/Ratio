@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart LR
+  A(["Temsil yolları"]):::k --> B["Dolaylı temsil - kendi adına, başkası hesabına"]
+  A --> C["Doğrudan temsil - başkası adına ve hesabına"]
+  B --> B1["Sonuç önce TE'de doğar"] --> B2["Temlik ve borç üstlenme ile TO'ya geçer"]:::y
+  C --> C1["Şart 1: TO adına yapma ve bildirme"]:::y
+  C --> C2["Şart 2: Temsil yetkisi"]
+  C2 --> D1["Rızai yetki - TBK m. 40 vd."]:::y
+  C2 --> D2["Kanuni yetki - veli, vasi, kayyım"]:::y
+  C2 --> D3["Organ yetkisi - tüzel kişi"]:::y

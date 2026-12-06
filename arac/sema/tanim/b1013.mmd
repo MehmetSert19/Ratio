@@ -1,0 +1,15 @@
+%% tema: harita
+%% renk: #E3E6F1
+flowchart TD
+  A["Üçüncü kişi borcu ödedi"] --> B{"İfa maksadı var mı?"}
+  B -- Hayır --> B1["Borçlunun borcu ifa edilmiş olmaz"]
+  B -- Evet --> C{"Alacaklı kabul etti mi?"}
+  C -- Hayır --> D{"Ü müteselsil borçlu, kefil veya MK m. 884 malik mi?"}
+  D -- Evet --> D1["Ret sonuçlarına katlanır - m. 106 / 593 / 107"]
+  D -- Hayır --> E{"Borçlu itiraz etti mi?"}
+  E -- Evet --> E1["Temerrüt yok"]
+  E -- Hayır --> E2["Alacaklı temerrüdü - m. 106"]
+  C -- Evet --> F{"Kanuni halefiyet hâli var mı?"}
+  F -- Evet --> F1["Alacak ve teminatlar Ü'ye geçer - m. 127, 168, 596, 189"]
+  F -- Hayır --> F2["Borç ve teminatlar sona erer - m. 131"]
+  F2 --> F3["Ü'nün talebi - iç ilişki, VİG veya sebepsiz zenginleşme"]

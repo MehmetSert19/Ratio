@@ -1,0 +1,14 @@
+%% tema: harita
+%% renk: #E2EAE0
+flowchart TD
+  A["Olayda geç kabul var"] --> B{"Kabul süresi var mı?"}
+  B -- Evet --> C{"Süre içinde ULAŞTI mı? - m. 3"}
+  B -- Hayır --> D{"Muhatap hazır mı?"}
+  C -- Hayır --> C1["Kurulmaz"]
+  C -- Evet --> C2["Kurulur"]
+  D -- Evet --> D1["Görüşme bitmeden kabul? - m. 4"]
+  D -- Hayır --> E{"Gecikme nereden?"}
+  E -- Öneri geç gitti --> E1["Geç kabul = yeni öneri - m. 5/f. 2"]
+  E -- Kabul geç ulaştı --> F{"Öneren hemen bildirdi mi?"}
+  F -- Evet --> F1["Kurulmaz"]
+  F -- Hayır --> F2["Kurulur - m. 5/f. 3"]

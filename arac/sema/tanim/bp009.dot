@@ -1,0 +1,15 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.35
+  A [@k label=≪(A)|temsil olunan≫]
+  B [@a label=≪(B)|temsilci (iyiniyetli)≫]
+  C [@a label=≪(C)|satıcı (iyiniyetli)≫]
+  D [@a label=≪(D)|eski temsilci (kötüniyetli)≫]
+  E [@a label=≪(E)|kiraya veren≫]
+  F [@a label=≪(F)|daha yüksek kira öneren≫]
+  A -> B [@s label="yetki → e-postayla geri alındı"]
+  A -> D [@s label="yetki → telefonla geri alındı"]
+  B -> C [@g label="satış: m.45 çifte iyiniyet → (A)'yı bağlar"]
+  D -> E [@m label="kira: yetkisiz temsil, askıda hükümsüz"]
+  F -> E [@s arrowhead=none label="kaçırılan fırsat = menfi zarar"]
+  {rank=same; B; D; F}
+}

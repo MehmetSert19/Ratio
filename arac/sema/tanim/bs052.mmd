@@ -1,0 +1,15 @@
+%% tema: ratio
+flowchart TD
+  A(["Borç muaccel ve ifa edilmedi<br>mi?"]):::k
+  A -- HAYIR --> Y["Temerrüt yok"]:::y
+  A -- EVET --> B["Kullanılan bir def'i var mı?"]
+  B -- EVET --> Y
+  B -- HAYIR --> C["İfa hâlâ mümkün mü?"]
+  C -- HAYIR --> C1["İmkânsızlık hükümleri: TBK m. 112 veya m. 136"]:::y
+  C -- EVET --> D["Alacaklı ifayı kabule hazır mı?"]
+  D -- HAYIR --> Y
+  D -- EVET --> E["İhtar yapıldı mı ya da ihtarsız temerrüt hali var mı?"]
+  E -- HAYIR --> Y
+  E -- EVET --> F["Borçlu temerrüdü - kusur aranmaz"]
+  F --> F1["Kusur varsa: gecikme tazminatı, m. 125 tazminatları"]:::y
+  F --> F2["Kusursuz da: temerrüt faizi, dönme hakkı"]:::y
