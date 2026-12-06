@@ -1,0 +1,11 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  B [@a label=≪(B)|vaat alacaklısı≫]
+  A [@k label=≪(A)|vaat eden≫]
+  C [@a label=≪(C)|yeni malik, alıcı≫]
+  D [@k label=≪(D)|röntgen satıcısı≫]
+  B -> A [@m label="ifa imkânsız → m.112 olumlu zarar"]
+  A -> C [@s label="satış + tescil"]
+  C -> D [@m label="kaçak elektrik yangını → m.112"]
+  C -> D [@m arrowhead=tee label="sel (3. soru): m.136 borç sona erer"]
+}

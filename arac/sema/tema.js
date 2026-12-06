@@ -21,13 +21,14 @@ module.exports = {
     },
   },
   // bp***: pratik olay şemaları (Graphviz dot). Kısaltmalar: @k koyu düğüm, @a açık düğüm, @y sarı düğüm,
-  // @s gri ok, @m lacivert ok, @g altın ok; ≪(A)|rol≫ → iki satırlı taraf etiketi; ≪≪Başlık≫≫ → tek satır Gloock.
+  // @b açık düğüm mavi kenarlı, @s gri ok, @m lacivert ok, @g altın ok; ≪(A)|rol≫ → iki satırlı taraf etiketi; ≪≪Başlık≫≫ → tek satır Gloock.
   bp: {
     zemin: '#F4F6FA',
     dotOn(m) {
       const N = 'shape=box style="rounded,filled" penwidth=1.6 margin="0.24,0.1"';
       m = m.replace(/@k\b/g, `${N} fillcolor="#161C2C" color="#161C2C" fontcolor="#FFFFFF"`)
         .replace(/@a\b/g, `${N} fillcolor="#E6ECF5" color="#4A5160" fontcolor="#161C2C"`)
+        .replace(/@b\b/g, `${N} fillcolor="#E6ECF5" color="#2E4A86" fontcolor="#161C2C"`)
         .replace(/@y\b/g, `${N} fillcolor="#F3E4B7" color="#C4923D" fontcolor="#161C2C"`)
         .replace(/@s\b/g, 'color="#5F646B" fontcolor="#5F646B" penwidth=1.4')
         .replace(/@m\b/g, 'color="#204682" fontcolor="#204682" penwidth=2')

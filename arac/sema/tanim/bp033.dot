@@ -1,0 +1,8 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.5 ranksep=0.35
+  H [@a label=≪(H)|kiraya veren≫]
+  G [@a label=≪(G)|kiracı≫]
+  J [@y label=≪(J)|katılan kiracı≫]
+  H -> G [@m arrowhead=tee label="ceza istenemez (m.165)"]
+  H -> J [@g label="₺250/gün ceza: yalnız (J)"]
+}

@@ -1,0 +1,16 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.35
+  F [@a label=≪(F)|zamanaşımlı alacak≫]
+  E [@a label=≪(E)|habersiz borçlu≫]
+  B [@a label=≪(B)|borçlu≫]
+  A [@k label=≪(A)|alacaklı≫]
+  C [@b label=≪(C)|30.01.2016≫]
+  D [@a label=≪(D)|01.02.2016≫]
+  E -> A [@g label="iyiniyetli ifa → borç söner (m.186)"]
+  B -> C [@g label="çekişme → tevdi (m.187)"]
+  A -> C [@m label="geçerli devir"]
+  A -> D [@m arrowhead=tee label="yetkisiz: geçersiz"]
+  {rank=same; F; E}
+  {rank=same; B; A}
+  F -> B [style=invis]
+}

@@ -1,0 +1,6 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  E [@k label=≪(E)|vaadettiren≫]
+  G [@a label=≪(G)|hurda alıcısı≫]
+  E -> G [@g label="hurda bedeli: eksik → (E) ibra edebilir"]
+}

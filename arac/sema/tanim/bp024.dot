@@ -1,0 +1,12 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.35
+  A [@k label=≪(A)|hasta, mudi≫]
+  B [@a label=≪(B)|ortopedist≫]
+  D [@a label=≪≪(D) Bankası≫≫]
+  C [@y label=≪(C)|hemşire≫]
+  E [@y label=≪≪banka çalışanı≫≫]
+  A -> B [@m label="m.116 (+ m.66 yarışma)"]
+  A -> D [@m label="m.116; sorumsuzluk kaydı m.116/3 ile hükümsüz"]
+  B -> C [@s label="yardımcı kişi"]
+  D -> E [@s label="yardımcı kişi"]
+}

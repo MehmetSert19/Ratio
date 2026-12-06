@@ -14,7 +14,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.06-2159';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.06-2203';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -3614,7 +3614,7 @@ function figZoom(id, from) {
   const sc = box.querySelector('.lb-sc'), img = box.querySelector('img');
   let z = 1;
   const setZ = (nz, cx, cy) => {
-    nz = Math.max(1, Math.min(6, nz));
+    nz = Math.max(1, Math.min(12, nz)); /* şemalar vektör (SVG): 12× yakınlaştırmada da keskin */
     const r = sc.getBoundingClientRect();
     const px = (cx == null ? r.width / 2 : cx - r.left), py = (cy == null ? r.height / 2 : cy - r.top);
     const fx = (sc.scrollLeft + px) / (sc.scrollWidth || 1), fy = (sc.scrollTop + py) / (sc.scrollHeight || 1);

@@ -1,0 +1,14 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.45 ranksep=0.35
+  E [@a label=≪(E)|eski ortak≫]
+  D [@a label=≪(D)|otel şirketi≫]
+  C [@a label=≪(C)|ipotek veren≫]
+  A [@k label=≪(A)|tesis işletmecisi≫]
+  B [@a label=≪(B)|alacaklı ₺535.000≫]
+  E -> A [@g label="iç üstlenme (faizsiz 10 yıl)"]
+  E -> B [@g label="yeni öneri → kabulde dış üstlenme"]
+  D -> A [@m label="ivazlı iç üstlenme"]
+  D -> B [@m arrowhead=tee label="bildirim = öneri; (E)'nin bildirimiyle\nöneriden kurtulur (m.197/2)"]
+  C -> B [@s dir=none label="ipotek: yazılı rıza yoksa düşer"]
+  {rank=same; E -> D -> C [style=invis]}
+}

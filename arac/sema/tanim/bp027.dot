@@ -1,0 +1,9 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  A [@k label=≪(A)|alacaklı ₺150.000≫]
+  B [@a label=≪(B)|müteselsil borçlu≫]
+  C [@a label=≪(C)|müteselsil borçlu≫]
+  A -> B [@g label="dava (C)'ye açılsa da zamanaşımı kesilir (m.155/1)"]
+  A -> C [@m label="tamamını isteyebilir (m.163)"]
+  B -> C [@s arrowhead=none label="iç ilişki: yarı yarıya\n(A)'yı bağlamaz"]
+}

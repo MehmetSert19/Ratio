@@ -1,0 +1,8 @@
+// tema: bp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.35
+  F [@a label=≪(F)|alt yüklenici≫]
+  E [@a label=≪(E)|yüklenici≫]
+  D [@a label=≪(D)|arsa sahibi≫]
+  F -> E [@m label="₺100.000 dönme cezası\nindirim yok"]
+  E -> D [@m arrowhead=tee label="₺2.000/gün ceza koşulu\nsözleşme adi yazılı → istenemez"]
+}
