@@ -1,0 +1,9 @@
+%% tema: ratio
+flowchart TD
+  A(["Beyanların anlamında<br>uyuşmazlık"]):::k --> B["Taraflar aynı anlamı mı verdi?"]
+  B -- EVET --> C["Ortak anlayış esas - TBK m. 19"]:::y
+  B -- HAYIR --> D["Güven teorisiyle yorum"]
+  D --> E["Yorumla beyanlar uygun mu?"]
+  E -- EVET --> F["Sözleşme kurulur"]
+  E -- HAYIR --> G["Sözleşme kurulmaz"]:::y
+  F --> H["Bu anlamı kastetmeyen taraf yanılma ile iptal edebilir"]:::y

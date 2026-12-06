@@ -1,0 +1,16 @@
+%% tema: ratio
+%% üst: <span style="color:#2E4A86">•</span>&nbsp; Bu bölümde ele alınan şartlar, bütün sözleşmeler için aranan şartlardır.
+flowchart LR
+  A(["Bütün sözleşmeler için<br>geçerlilik şartları"]):::k --> B1["1- Taraflar ehil olmalı"]:::y
+  A --> B2["2- Konu hukuka ve ahlaka aykırı olmamalı"]
+  A --> B3["3- Konu imkansız olmamalı"]:::y
+  A --> B4["4- İrade beyanları sağlıklı olmalı"]
+  B2 --> C1["Emredici kurallar"]:::y
+  B2 --> C2["Kamu düzeni"]:::y
+  B2 --> C3["Kişilik hakları"]:::y
+  B2 --> C4["Ahlak / genel adap"]:::y
+  B4 --> D1["Beyan arzuya uymuyor"]:::y
+  B4 --> D2["Arzunun oluşumu sakat"]
+  D2 --> E1["Yanılma"]:::y
+  D2 --> E2["Aldatma"]:::y
+  D2 --> E3["Korkutma"]:::y

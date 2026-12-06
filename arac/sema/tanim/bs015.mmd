@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart TD
+  A(["Sakat iradeyle kurulan<br>sözleşme<br>yanılma / aldatma / korkutma"]):::k --> B["Düzelebilir hükümsüzlük<br>sakat iradeli taraf bağlı değil"]
+  B --> C["1 yıl içinde<br>iptal beyanı?"]
+  B --> D["Açık veya örtülü onama<br>feragat"]
+  C -- EVET --> E["Kesin hükümsüzlük<br>geriye etkili"]
+  C -- HAYIR --> F["Onama varsayımı<br>sözleşme geçerli"]
+  D --> F
+  E --> G["İade: istihkak veya<br>sebepsiz zenginleşme"]:::y
+  F --> H["Tazminat hakkı saklı<br>TBK m. 39/f. 2"]:::y

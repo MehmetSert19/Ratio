@@ -1,0 +1,11 @@
+%% tema: ratio
+flowchart TD
+  A(["İlan yoluyla ödül sözü - TBK<br>m. 9/f.1"]):::k --> B["Edim gerçekleşti ve ifa olarak arz edildi mi?"]
+  B -- EVET --> C["Ödül borcu hüküm ifade eder"]:::y
+  B -- HAYIR --> D["Söz veren usulüne uygun döndü mü ya da edimi engelledi mi?"]
+  D -- HAYIR --> E["Vaad devam eder"]:::y
+  D -- EVET --> F["Sonraki edim ödüle hak kazandırmaz"]
+  F --> G["İyi niyetli makul masraflar ödenir - ödül değerini aşmamak üzere"]
+  G --> H["Masraf yapanın sonuca ulaşamayacağı ispatlandı mı?"]
+  H -- EVET --> I["Masraf ödeme yükü kalkar - m. 9/f.3"]:::y
+  H -- HAYIR --> J["Birden çok kişiye masrafları oranında dağıtım - m. 9/f.2"]:::y

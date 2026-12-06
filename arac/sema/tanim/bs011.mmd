@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart TD
+  A(["Öneri"]):::k --> B["Kabul için süre var mı?"]
+  B -- EVET --> C["Kabul süre içinde ulaşmalı - TBK m. 3"]:::y
+  B -- HAYIR --> D["Muhatap hazır mı?"]
+  D -- EVET --> E["Görüşme bitene kadar kabul - TBK m. 4"]:::y
+  D -- HAYIR --> F["Usulüne uygun yanıt beklenebilecek ana kadar - TBK m. 5/f. 1"]
+  F --> G["Gecikme var mı?"]
+  G -- ÖNERİ GEÇ GİTTİ --> H["Öneren zamanında ulaşmış sayabilir - m. 5/f. 2"]:::y
+  G -- KABUL GEÇ ULAŞTI --> I["Öneren hemen bildirmezse sözleşme kurulur - m. 5/f. 3"]:::y

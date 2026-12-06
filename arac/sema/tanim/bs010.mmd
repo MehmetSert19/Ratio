@@ -1,0 +1,9 @@
+%% tema: ratio
+flowchart TD
+  A(["Genele yönelik beyan"]):::k --> B["Malın kendisi fiyatıyla mı sergilendi?"]
+  B -- HAYIR: RESİM, FİLM, MODEL, İLAN --> C["Öneriye davet"]
+  B -- EVET, TBK M. 8/F. 2 --> D["Öneri - aksi açık ve kolay anlaşılmadıkça"]
+  X(["Dijital program, sitede<br>sergilenen"]):::k --> D
+  C --> C1["Müşterinin cevabı veya tıklaması = öneri"]
+  C1 --> C2["Satıcının onayı veya para tahsili = kabul"]:::y
+  D --> D1["Müşterinin kabulü sözleşmeyi kurar"]:::y

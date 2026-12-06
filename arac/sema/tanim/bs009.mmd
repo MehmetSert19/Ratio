@@ -1,0 +1,8 @@
+%% tema: ratio
+flowchart TD
+  A(["Öneri (icap)"]):::k --> B["Kabul var mı?"]
+  B -- HAYIR --> C["Sözleşme yok - yokluk"]:::y
+  B -- EVET, ÖNERİYE UYGUN --> D["Sözleşme kurulur"]
+  D --> E["Geçerlilik şartları tam mı?"]
+  E -- EVET --> F["Geçerli sözleşme"]:::y
+  E -- HAYIR --> G["Kesin hükümsüz (batıl)"]:::y

@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart TD
+  A(["Karşılıklı irade beyanlarının<br>yorumu"]):::k --> B["Beyanlar birbirine uygun mu?"]
+  B -- EVET --> C["Uyuşmazlık konusu sözleşmede düzenlenmiş mi?"]
+  B -- HAYIR --> K["Sözleşme kurulmamış - yorum değil tespit"]:::y
+  C -- EVET --> D["Sözleşmenin yorumlanması: ortak anlamın tespiti"]:::y
+  C -- HAYIR --> E["Esaslı nokta mı?"]
+  E -- EVET --> K
+  E -- HAYIR, İKİNCİ DERECE --> F["Sözleşmenin tamamlanması"]:::y
+  X(["Sonradan şartların değişmesi"]):::k --> Y["Sözleşmede değişiklik - uyarlama TBK m. 138"]:::y

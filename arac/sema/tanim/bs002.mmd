@@ -1,0 +1,10 @@
+%% tema: ratio
+flowchart TD
+  A(["Medeni Hukukun bir<br>alanında mesele"]):::k --> B["MK'da hüküm var mı?"]
+  B -- EVET --> C["MK hükmü uygulanır"]:::y
+  B -- HAYIR --> D["BK hükmü kurumun bünyesine uygun mu?"]
+  D -- HAYIR --> E["BK hükmü uygulanmaz"]:::y
+  D -- EVET --> F["BK hükmü uygulanır"]
+  F --> G["Açık yollama: MK m. 122"]:::y
+  F --> H["Doğrudan: aidat borcu"]:::y
+  F --> I["Kıyasen: hile ile mirasın reddi"]:::y

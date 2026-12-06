@@ -1,0 +1,13 @@
+%% tema: ratio
+flowchart TD
+  A(["Hüküm GİK mi? - TBK m. 20"]):::k
+  A -- HAYIR --> B["Genel hükümler"]:::y
+  A -- EVET --> C["Karşı taraf açıkça bilgilendirilip kabul etti mi? - m. 21/1"]
+  C -- EVET --> D["Niteliğe ve işin özelliğine yabancı mı? - m. 21/2"]
+  C -- HAYIR VE MENFAATE AYKIRI --> Y["Yazılmamış sayılır"]:::y
+  D -- EVET VE MENFAATE AYKIRI --> Y
+  D -- HAYIR --> E["Tek yanlı değiştirme yetkisi mi? - m. 24"]
+  E -- EVET --> Y
+  E -- HAYIR --> F["Dürüstlüğe aykırı ölçüde aleyhte mi? - m. 25"]
+  F -- EVET --> G["Geçersiz - içerik denetimi"]:::y
+  F -- HAYIR --> H["Geçerli; belirsizse düzenleyen aleyhine yorum - m. 23"]:::y
