@@ -14,7 +14,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.05-2120';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.06-2139';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -430,6 +430,10 @@ a.node-t:hover{color:var(--accent)}
 .box[data-k="ipucu"]{background:var(--sheet-2);border-color:transparent}
 .box[data-k="karsilastir"]{background:var(--sheet);border-color:var(--line)}
 .box[data-k="not"]{background:transparent;border-color:var(--rule)}
+/* güncel durum: 2017 sonrası Anayasa notu — yeşil zemin, belirgin kenar, her temada okunur */
+.box[data-k="guncel"]{background:var(--good-soft);border:1px solid var(--good);color:var(--ink)}
+.box[data-k="guncel"] .bh .pill{color:var(--good);text-transform:none}
+.box[data-k="guncel"] .bh .pill::before{content:"↻ ";font-weight:700}
 .tbl-wrap{overflow-x:auto;max-width:calc(100vw - 32px);border:1px solid var(--rule);border-radius:var(--r-m);background:var(--sheet)}
 table{border-collapse:collapse;width:100%;font-family:var(--f-ui);font-size:calc(14.5px*var(--ok));line-height:calc(1.5*var(--olh))}
 th,td{text-align:left;vertical-align:top;padding:10px 13px;border-bottom:1px solid var(--rule-2)}
@@ -1005,6 +1009,7 @@ body.klm-ciziyor{-webkit-user-select:none;user-select:none}
 :root[data-tema="gece"] :is(.box[data-k="neden"],.box[data-k="dikkat"],.box[data-k="hata"],.box[data-k="ipucu"],.box[data-k="onemli"]){background:var(--sheet);border-color:var(--rule)}
 :root[data-tema="gece"] .box[data-k="dikkat"]{border-color:var(--accent-line)}
 :root[data-tema="gece"] .box[data-k="hata"]{border-color:var(--bad)}
+:root[data-tema="gece"] .box[data-k="guncel"]{background:var(--sheet);border-color:var(--good)}
 :root[data-tema="gece"] :is(.ozunde,.prompt-card,.ck-hatirla,.demo-banner,.degisim){background:var(--sheet);border:1px solid var(--rule)}
 :root[data-tema="gece"] .ozunde{border-color:var(--accent-line)}
 :root[data-tema="gece"] .fb{background:var(--sheet);border:1px solid var(--rule)}
@@ -1990,8 +1995,8 @@ function sIsinma() {
 }
 
 /* ---------- 2. Oku ---------- */
-const BOX_AD = { tanim: 'Tanım', onemli: 'Önemli', dikkat: 'Dikkat', sinav: 'Sınavda', not: 'Not', kontrol: 'Kontrol', karsilastir: 'Karşılaştır', neden: 'Neden önemli', hata: 'Sık hata', ornek: 'Örnek', ipucu: 'İpucu' };
-const BOX_PILL = { dikkat: 'warn', sinav: 'accent', not: '', kontrol: 'warn', karsilastir: '', neden: 'accent', hata: 'bad', ornek: 'ok', ipucu: '' };
+const BOX_AD = { tanim: 'Tanım', onemli: 'Önemli', dikkat: 'Dikkat', sinav: 'Sınavda', not: 'Not', kontrol: 'Kontrol', karsilastir: 'Karşılaştır', neden: 'Neden önemli', hata: 'Sık hata', ornek: 'Örnek', ipucu: 'İpucu', guncel: 'Güncel durum' };
+const BOX_PILL = { dikkat: 'warn', sinav: 'accent', not: '', kontrol: 'warn', karsilastir: '', neden: 'accent', hata: 'bad', ornek: 'ok', ipucu: '', guncel: 'ok' };
 function blockView(b) {
   switch (b.t) {
     case 'p': return `<div class="prose"><p>${fmt(b.x)}</p></div>`;
@@ -3552,7 +3557,7 @@ function figZoom(id, from) {
 
 /* ---------- Oku: özünde, önem, hızlı tekrar ---------- */
 const HIZLI_T = ['fig', 'agac', 'akis', 'sema', 'timeline', 'mermaid', 'table'];
-const HIZLI_BOX = ['tanim', 'onemli', 'dikkat', 'sinav', 'karsilastir'];
+const HIZLI_BOX = ['tanim', 'onemli', 'dikkat', 'sinav', 'karsilastir', 'guncel'];
 const hizliBlok = b => HIZLI_T.includes(b.t) || (b.t === 'box' && HIZLI_BOX.includes(b.k));
 const ozView = s => s.oz.length ? `<div class="ozunde"><p class="eyebrow">Özünde</p><ul>${s.oz.map(x => `<li>${fmt(x)}</li>`).join('')}</ul></div>` : '';
 function kipSeg() {
