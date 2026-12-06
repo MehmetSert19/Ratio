@@ -14,7 +14,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.06-2139';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.06-2159';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -899,6 +899,87 @@ a.yol-ad:hover{color:var(--accent)}
 .klm-alt{gap:10px}
 body.klm-ciziyor{-webkit-user-select:none;user-select:none}
 .klm-kontrol{margin-top:14px}
+/* ===== Oku üzerine kalem (KLM araç çubuğu sınıflarını kullanır) ===== */
+#view article.sec{position:relative}
+.oki-cv{position:absolute;left:0;top:0;pointer-events:none;z-index:3}
+:root:not([data-renk="koyu"]) .oki-cv{mix-blend-mode:multiply}
+::highlight(oki-sari){background-color:rgba(250,204,21,.48)}
+::highlight(oki-yesil){background-color:rgba(74,222,128,.42)}
+::highlight(oki-pembe){background-color:rgba(244,114,182,.40)}
+::highlight(oki-mavi){background-color:rgba(96,165,250,.40)}
+::highlight(oki-turuncu){background-color:rgba(251,146,60,.44)}
+:root[data-renk="koyu"] ::highlight(oki-sari){background-color:rgba(250,204,21,.30)}
+:root[data-renk="koyu"] ::highlight(oki-yesil){background-color:rgba(74,222,128,.27)}
+:root[data-renk="koyu"] ::highlight(oki-pembe){background-color:rgba(244,114,182,.30)}
+:root[data-renk="koyu"] ::highlight(oki-mavi){background-color:rgba(96,165,250,.32)}
+:root[data-renk="koyu"] ::highlight(oki-turuncu){background-color:rgba(251,146,60,.30)}
+body.oki-acik #view article.sec[id^="sec-"]{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;cursor:crosshair;touch-action:pan-x pan-y pinch-zoom}
+body.oki-acik.oki-parmak #view article.sec[id^="sec-"]{touch-action:none}
+body.oki-acik #view article.sec button{cursor:pointer}
+body.oki-acik #view{padding-bottom:170px}
+.oki-sat{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:12px 0 4px}
+.oki-sat .btn{display:inline-flex;align-items:center;gap:6px}
+.oki-sat .btn[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.oki-bar{position:fixed;z-index:16;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(var(--tab-h) + 14px + env(safe-area-inset-bottom,0px))}
+.oki-bar[hidden]{display:none}
+.oki-bar.acik{left:50%;right:auto;transform:translateX(-50%);width:min(800px,calc(100% - 16px));display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:6px;border:1px solid var(--rule);border-radius:var(--r-m);background:var(--paper);color:var(--ink);box-shadow:0 14px 34px -14px var(--shadow)}
+.oki-fab{width:52px;height:52px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--accent);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -10px var(--shadow);touch-action:manipulation}
+.oki-bitti{margin-left:2px}
+/* ===== Olay masası (oyun pilotu) — yalnız :root belirteçleri ===== */
+.oy-kart{display:flex;align-items:center;gap:12px;margin-top:14px;text-decoration:none;color:var(--ink)}
+.oy-kart-ic{font-size:24px;line-height:1;width:44px;height:44px;flex:none;display:flex;align-items:center;justify-content:center;border-radius:50%;background:var(--accent-soft);color:var(--accent)}
+.oy-kart-m{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.oy-kart-t{font-weight:600;font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.oy-kart .ic{flex:none;color:var(--ink-3)}
+.oy-kurallar{margin:4px 0 14px;padding-left:1.2em;display:grid;gap:4px;color:var(--ink-2)}
+.oy-liste{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px}
+.oy-satir{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:12px 14px;border:1px solid var(--rule);border-radius:var(--r-m);background:var(--sheet);color:var(--ink);font:inherit;min-height:56px;touch-action:manipulation}
+.oy-satir:hover{border-color:var(--accent-line)}
+.oy-no{flex:none;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--sheet-2);color:var(--ink-2);font-size:13px}
+.oy-satir-m{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.oy-satir .pill{flex:none}
+.oy-ust{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:6px 0 10px;font-size:14.5px;color:var(--ink-2)}
+.oy-ust b{color:var(--ink)}
+.oy-can{color:var(--bad);font-size:18px;letter-spacing:2px}
+.oy-can i{font-style:normal;color:var(--rule)}
+.oy-yol{list-style:none;margin:0 0 12px;padding:0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.oy-yol li{flex:none;display:flex;align-items:center;gap:6px;padding:5px 10px 5px 5px;border-radius:99px;border:1px solid var(--rule);font-size:13px;color:var(--ink-2);white-space:nowrap}
+.oy-yol li span{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--sheet-2);font-size:12px}
+.oy-yol li.cur{border-color:var(--accent);color:var(--accent)}
+.oy-yol li.cur span{background:var(--accent);color:var(--paper)}
+.oy-yol li.ok span{background:var(--good-soft);color:var(--good)}
+.oy-yol li.bad span{background:var(--bad-soft);color:var(--bad)}
+.oy-olay summary{cursor:pointer;font-weight:600}
+.oy-olay .prose{margin-top:8px}
+.oy-soru{color:var(--ink-2)}
+.oy-adim{margin-top:12px;display:flex;flex-direction:column;gap:10px}
+.oy-s{font-size:17px;line-height:1.5;font-weight:600;margin:0}
+.oy-sec{display:grid;gap:8px}
+.oy-b{text-align:left;padding:12px 14px;min-height:52px;border:1.5px solid var(--rule);border-radius:var(--r-m);background:var(--sheet);color:var(--ink);font:inherit;font-size:15.5px;line-height:1.45;touch-action:manipulation}
+.oy-b:not([disabled]):hover{border-color:var(--accent)}
+.oy-b[disabled]{cursor:default}
+.oy-b.dogru{border-color:var(--good);background:var(--good-soft);color:var(--ink)}
+.oy-b.yanlis{border-color:var(--bad);background:var(--bad-soft);color:var(--ink)}
+.oy-b.soluk{opacity:.55}
+.oy-geri{border-radius:var(--r-m);padding:12px 14px;display:flex;flex-direction:column;gap:8px;border-left:4px solid var(--good);background:var(--sheet-2)}
+.oy-geri.bad{border-left-color:var(--bad)}
+.oy-geri p{margin:0;font-size:15px;line-height:1.55}
+.oy-h{font-weight:700}
+.oy-geri.ok .oy-h{color:var(--good)}
+.oy-geri.bad .oy-h{color:var(--bad)}
+.oy-g span{display:block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-3);margin-bottom:2px}
+.oy-skor{display:flex;flex-direction:column;gap:8px}
+.oy-skor-n{font-size:40px;font-weight:700;line-height:1;margin:0}
+.oy-skor-n small{font-size:18px;color:var(--ink-3);font-weight:500}
+.oy-yanlis{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.oy-yanlis li{border:1px solid var(--rule);border-radius:var(--r-m);padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:var(--sheet)}
+.oy-yanlis p{margin:0}
+.oy-cozum{margin-top:10px}
+.oy-cozum summary{cursor:pointer;font-weight:600}
+.oy-cozum-g{margin-top:10px}
+.oy-kaynak{margin-top:16px}
+body.oki-acik .toast{bottom:calc(var(--tab-h) + var(--oki-h,100px) + 26px + env(safe-area-inset-bottom,0px))}
+@media (max-width:440px){.oki-bar .klm-b{min-width:36px;min-height:38px;padding:0 4px}.oki-bar .klm-g{padding-right:3px}.oki-bar .klm-ipucu span{font-size:12.5px}}
 .kp3{list-style:none;padding:0;margin:0;display:flex;flex-direction:column}
 .kp3 li{display:flex;flex-direction:column;gap:8px;padding:12px 0;border-bottom:1px solid var(--rule-2)}
 .kp3 li:last-child{border-bottom:0}
@@ -1806,7 +1887,7 @@ function render() {
   const key = S.lastKey || keyOf(document.activeElement);
   S.lastKey = null;
   const v = S.ui.view;
-  const tab = ['ders', 'yol', 'karisik', 'ck'].includes(v) ? 'dersler' : v;
+  const tab = ['ders', 'yol', 'karisik', 'ck', 'oyun'].includes(v) ? 'dersler' : v;
   document.querySelectorAll('[data-tab]').forEach(a => {
     if (a.dataset.tab === tab) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     if (a.dataset.tab === 'konu') { a.href = AKTIF ? '#konu-' + AKTIF : '#dersler'; a.hidden = !AKTIF; }
@@ -1814,11 +1895,12 @@ function render() {
   const crs = $('.course'); if (crs) crs.textContent = PAKET ? konuAd() : 'Hukuk çalışma sistemi';
   SEMA_N = 0;
   const view = $('#view');
-  view.innerHTML = S.loading || (v === 'konu' && S.hata) ? vYukleniyor() : v === 'dersler' ? vDersler() : v === 'ders' ? vDers() : v === 'yol' ? vYol() : v === 'karisik' ? vKarisik() : v === 'ck' ? vCk() : v === 'hesap' ? vHesap() : v === 'gelisim' ? (PAKET ? vGelisim() : vGelisimBos()) : v === 'konu' ? (PAKET ? vKonu() : vYukleniyor()) : vBugun();
+  view.innerHTML = S.loading || (v === 'konu' && S.hata) ? vYukleniyor() : v === 'dersler' ? vDersler() : v === 'ders' ? vDers() : v === 'yol' ? vYol() : v === 'karisik' ? vKarisik() : v === 'ck' ? vCk() : v === 'oyun' ? (KATALOG ? vOyun() : vYukleniyor()) : v === 'hesap' ? vHesap() : v === 'gelisim' ? (PAKET ? vGelisim() : vGelisimBos()) : v === 'konu' ? (PAKET ? vKonu() : vYukleniyor()) : vBugun();
   showSync();
   mermaidCiz();
   figCiz();
   klmBagla();
+  okiBagla();
   const nav = document.getElementById('steps'), cur = nav && nav.querySelector('[aria-current="step"]');
   if (cur) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2);
   restoreFocus(key);
@@ -2025,14 +2107,14 @@ function sOku() {
     const bos = hizli && !blocks.length && !s.oz.length;
     return `<article class="sec${hizli ? ' hizli' : ''}" id="sec-${esc(s.id)}">
       <div class="sec-h"><span class="sec-no">${esc(s.no)}</span><div><h3>${esc(s.ad)}${s.onem === 3 ? ' <span class="pill accent onem" title="Bu bölümden sınavda soru çıkmış ya da notta sınav işareti var">Sınavda önemli</span>' : ''}</h3>${s.src.length ? `<div class="sec-srcs">${s.src.map(srcTag).join('')}</div>` : ''}</div></div>
-      ${s.soru ? `<p class="sec-soru"><span>Bu bölümün sorusu</span>${fmt(s.soru)}</p>` : ''}
-      ${ozView(s)}
-      ${bos ? '<p class="muted small hizli-bos">Bu bölümde hızlı tekrar için öz, şema ya da kutu yok. Tam notta oku.</p>' : `<div class="sec-body">${blocks.map(blockView).join('')}</div>`}
+      ${s.soru ? `<p class="sec-soru" data-bi="soru"><span>Bu bölümün sorusu</span>${fmt(s.soru)}</p>` : ''}
+      ${okiBi(ozView(s), 'oz')}
+      ${bos ? '<p class="muted small hizli-bos">Bu bölümde hızlı tekrar için öz, şema ya da kutu yok. Tam notta oku.</p>' : `<div class="sec-body">${blocks.map(b => okiBi(blockView(b), s.blocks.indexOf(b))).join('')}</div>`}
       <div class="read-toggle"><button class="btn sm${r ? '' : ' pri'}" data-act="read" data-sec="${esc(s.id)}" aria-pressed="${r}">${r ? 'Okundu ✓' : 'Okudum'}</button></div>
     </article>`;
   };
   return head('2', 'Oku', hizli ? 'Hızlı tekrar: her bölümün sorusu, özü, şemaları, tabloları ve önemli kutuları. Ayrıntı için Tam not kipine geç.' : 'Her bölüm bir soruyla ve özüyle açılır; şemalar ve tablolar ilişkileri gösterir, bölüm sonundaki “Kendini yokla” soruları okurken hatırlamayı çalıştırır. Şemaya dokununca büyür.') +
-    kipSeg() + (hizli ? '' : haritaView()) + `<p class="muted small tnum oku-say">${n}/${PAKET.oku.length} bölüm okundu</p>${PAKET.oku.map(sec).join('')}
+    kipSeg() + okiSatir() + (hizli ? '' : haritaView()) + `<p class="muted small tnum oku-say">${n}/${PAKET.oku.length} bölüm okundu</p>${PAKET.oku.map(sec).join('')}
     <div class="row" style="margin-top:18px">${S.st.steps.oku ? '<span class="pill ok">Oku adımı tamam</span>' : '<button class="btn pri" data-act="oku-done">Okumayı bitir</button>'}${hasStep('bos') ? '<button class="btn" data-act="step" data-step="bos">Boş sayfaya geç</button>' : ''}</div>`;
 }
 
@@ -2574,6 +2656,7 @@ function vDers() {
       ${satir ? `<ul class="dy-rows">${satir}</ul>` : ''}
       <div class="dy-more"><a class="btn" href="#yol-${d.id}">Bütün yol haritası</a><a class="btn" href="#karisik-${d.id}">Karışık tekrar (10 soru)</a>${ckDugme(d)}${offRozet(d.id)}</div>
     </section>
+    ${oyKart(d)}
     <div class="ders-ayar">
     <div class="card exam" style="margin-top:0"><label class="eyebrow" for="exam-${d.id}">Sıradaki sınavın tarihi</label>
       <div class="row"><input type="date" id="exam-${d.id}" data-chg="exam" data-ders="${d.id}" value="${esc(ex)}"><span class="muted small">Kart aralıkları bu tarihe göre ayarlanır; Bugün ekranı yaklaşan sınava öncelik verir.</span></div></div>
@@ -2934,6 +3017,7 @@ async function route() {
   } else if (h.startsWith('ders-')) { S.ui.view = 'ders'; S.ui.ders = h.slice(5); offDers(S.ui.ders); }
   else if (h.startsWith('yol-')) { S.ui.view = 'yol'; S.ui.ders = h.slice(4); }
   else if (h.startsWith('ck-')) { S.ui.view = 'ck'; S.ui.ders = h.slice(3); if (KATALOG) ckAc(S.ui.ders); }
+  else if (h.startsWith('oyun-')) { S.ui.view = 'oyun'; S.ui.ders = h.slice(5); oyAc(S.ui.ders); }
   else if (h.startsWith('karisik-')) { S.ui.view = 'karisik'; if (S.ui.ders !== h.slice(8) || KR.durum === 'bitti') KR.durum = null; S.ui.ders = h.slice(8); }
   else S.ui.view = ['bugun', 'dersler', 'gelisim', 'hesap'].includes(h) ? h : (h === 'yol' ? 'dersler' : 'bugun');
   if (S.ui.view !== 'gelisim') S.ui.demo = false;
@@ -3833,6 +3917,7 @@ async function offDers(dId, tumu) {
       }
     };
     await Promise.all([isci(), isci(), isci()]);
+    if (OYUN_DERS.includes(dId)) await offDosya(c, dId + '-oyun.json', false);
     OFF.hazir[dId] = st.ok;
     delete OFF.is[dId];
     offRender();
@@ -3933,8 +4018,8 @@ function saveCikUnsur(qid) {
 const KLM_W = 1000, KLM_H = 1414, KLM_SATIR = 46, KLM_SAYFA_MAX = 40;
 /* Renkler: [açık tema, koyu tema]. PNG her zaman açık temayla çıkar. */
 const KLM_RENK = { ink: ['#22201C', '#ECE8DF'], mavi: ['#1F4FB0', '#8FB5F7'], kirmizi: ['#B42318', '#F49A8B'], yesil: ['#1E7146', '#7FD1A5'] };
-const KLM_FOS = { sari: ['rgba(250,204,21,.42)', 'rgba(250,204,21,.34)'], yesil: ['rgba(74,222,128,.38)', 'rgba(74,222,128,.30)'], pembe: ['rgba(244,114,182,.36)', 'rgba(244,114,182,.30)'] };
-const KLM_RENK_AD = { ink: 'Siyah', mavi: 'Mavi', kirmizi: 'Kırmızı', yesil: 'Yeşil', sari: 'Sarı', pembe: 'Pembe' };
+const KLM_FOS = { sari: ['rgba(250,204,21,.42)', 'rgba(250,204,21,.34)'], yesil: ['rgba(74,222,128,.38)', 'rgba(74,222,128,.30)'], pembe: ['rgba(244,114,182,.36)', 'rgba(244,114,182,.30)'], mavi: ['rgba(96,165,250,.38)', 'rgba(96,165,250,.32)'], turuncu: ['rgba(251,146,60,.40)', 'rgba(251,146,60,.32)'] };
+const KLM_RENK_AD = { ink: 'Siyah', mavi: 'Mavi', kirmizi: 'Kırmızı', yesil: 'Yeşil', sari: 'Sarı', pembe: 'Pembe', turuncu: 'Turuncu' };
 const KLM_KAL = { kalem: [2.4, 4, 6.5], fos: [16, 24, 34] };
 const KLM_KAL_AD = ['İnce', 'Orta', 'Kalın'];
 const KLM_ZEMIN = { cizgili: 'Çizgili', kareli: 'Kareli', duz: 'Düz' };
@@ -3948,7 +4033,7 @@ const KLM = {
 const klmAnahtar = () => AKTIF ? AKTIF + '/bos' : null;
 /* Parmak çizer mi? Kullanıcı ayarı; yoksa kalem görülmediyse evet. */
 const klmParmak = () => typeof AYAR.klmParmak === 'boolean' ? AYAR.klmParmak : !AYAR.kalemVar;
-const kalemCiziyor = () => !!(KLM.ciz || KLM.pan);
+const kalemCiziyor = () => !!(KLM.ciz || KLM.pan || OKI.ciz || OKI.pan);
 const klmKoyu = () => document.documentElement.dataset.renk === 'koyu';
 
 /* ---------- IndexedDB ---------- */
@@ -3989,7 +4074,7 @@ function klmHepsi() {
 }
 
 /* ---------- Veri modeli ---------- */
-function klmYeni(key) { return { v: 1, key, yer: 'bos', t: 0, zemin: KLM_ZEMIN[AYAR.klmZemin] ? AYAR.klmZemin : 'cizgili', sayfa: 1, s: [], del: {} }; }
+function klmYeni(key) { return { v: 1, key, yer: /\/oku\//.test(key || '') ? 'oku' : 'bos', t: 0, zemin: KLM_ZEMIN[AYAR.klmZemin] ? AYAR.klmZemin : 'cizgili', sayfa: 1, s: [], del: {} }; }
 function klmTemiz(x, key) {
   const n = klmYeni(key);
   if (!x || typeof x !== 'object') return n;
@@ -3997,8 +4082,14 @@ function klmTemiz(x, key) {
   if (KLM_ZEMIN[x.zemin]) n.zemin = x.zemin;
   n.sayfa = Math.max(1, Math.min(KLM_SAYFA_MAX, Math.round(+x.sayfa) || 1));
   if (x.del && typeof x.del === 'object') for (const id in x.del) if (+x.del[id]) n.del[id] = +x.del[id];
-  n.s = arr(x.s).filter(s => s && s.id && Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v)))
-    .map(s => ({ id: String(s.id), t: +s.t || 0, r: +s.r || 0, a: s.a === 'f' ? 'f' : 'k', c: String(s.c || 'ink'), w: +s.w || 3, p: s.p }));
+  /* Oku işaretleri ek alan taşır: b (blok), g (metin aralığı) ya da o (bağlı karakter) / m:'k' (blok oranı). */
+  const aralik = g => Array.isArray(g) && g.length === 2 && g.every(v => Number.isInteger(v) && v >= 0) && g[1] > g[0];
+  n.s = arr(x.s).filter(s => s && s.id && ((s.b != null && aralik(s.g)) || (Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v)))))
+    .map(s => {
+      const o = { id: String(s.id), t: +s.t || 0, r: +s.r || 0, a: s.a === 'f' ? 'f' : 'k', c: String(s.c || 'ink'), w: +s.w || (s.b != null ? 0 : 3), p: Array.isArray(s.p) ? s.p : [] };
+      if (s.b != null) { o.b = String(s.b); if (aralik(s.g)) { o.g = [s.g[0], s.g[1]]; o.p = []; } else if (Number.isInteger(s.o) && s.o >= 0) o.o = s.o; else o.m = 'k'; }
+      return o;
+    });
   return n;
 }
 /* İki kopyanın birleşimi: çizgi, mezar taşı daha yeni değilse yaşar (son yazan kazanır). */
@@ -4122,11 +4213,14 @@ const KLM_IK = {
   silgi: '<path d="M8 20h12"/><path d="M5.5 15.5l9-9a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L12 19H8.5z"/><path d="M9.5 11.5l5 5"/>',
   geri: '<path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',
   ileri: '<path d="M15 14l5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/>',
+  parmak: '<path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 10V8.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 10.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7l-2.2-3.4a1.5 1.5 0 0 1 2.5-1.6L9 14"/>',
   menu: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'
 };
 const klmIkon = k => `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${KLM_IK[k]}</svg>`;
-function klmAracHtml() {
-  const n = klmNot(), a = KLM.arac, koyu = klmKoyu();
+/* o: Oku işaretleme de aynı araç çubuğunu kullanır (kendi geri al yığını ve sağ ucuyla). */
+function klmAracHtml(o) {
+  const a = KLM.arac, koyu = klmKoyu();
+  o = o || { undo: KLM.undo, redo: KLM.redo, durum: KLM.durum, sag: `<button type="button" class="klm-b" data-k="menu" aria-expanded="${KLM.menu}" aria-label="Diğer ayarlar" title="Diğer ayarlar">${klmIkon('menu')}</button>` };
   const arac = [['kalem', 'Kalem'], ['fos', 'Fosforlu'], ['silgi', 'Silgi']].map(([k, l]) => `<button type="button" class="klm-b klm-arac-b" data-k="arac" data-v="${k}" aria-pressed="${a === k}" title="${l}">${klmIkon(k)}<span class="klm-bl">${l}</span></button>`).join('');
   const renkler = a === 'silgi' ? '' : (a === 'fos' ? Object.keys(KLM_FOS) : Object.keys(KLM_RENK)).map(r => {
     const on = a === 'fos' ? KLM.fos === r : KLM.renk === r, c = a === 'fos' ? KLM_FOS[r][koyu ? 1 : 0].replace(/,\.?\d+\)$/, ',1)') : (r === 'ink' ? 'var(--ink)' : KLM_RENK[r][koyu ? 1 : 0]);
@@ -4137,9 +4231,8 @@ function klmAracHtml() {
   return `<div class="klm-g" role="group" aria-label="Araç">${arac}</div>
     ${renkler ? `<div class="klm-g" role="group" aria-label="Renk">${renkler}</div>` : ''}
     ${kal ? `<div class="klm-g" role="group" aria-label="Kalınlık">${kal}</div>` : '<div class="klm-g klm-ipucu"><span>Silmek için çizginin üstünden geç.</span></div>'}
-    <div class="klm-g" role="group" aria-label="Geri al ve yinele"><button type="button" class="klm-b" data-k="geri" aria-label="Geri al" title="Geri al"${KLM.undo.length ? '' : ' disabled'}>${klmIkon('geri')}</button><button type="button" class="klm-b" data-k="ileri" aria-label="Yinele" title="Yinele"${KLM.redo.length ? '' : ' disabled'}>${klmIkon('ileri')}</button></div>
-    <div class="klm-g klm-sag"><span class="klm-durum" aria-live="polite">${esc(KLM.durum)}</span><button type="button" class="klm-b" data-k="menu" aria-expanded="${KLM.menu}" aria-label="Diğer ayarlar" title="Diğer ayarlar">${klmIkon('menu')}</button></div>`
-    + (n ? '' : '');
+    <div class="klm-g" role="group" aria-label="Geri al ve yinele"><button type="button" class="klm-b" data-k="geri" aria-label="Geri al" title="Geri al"${o.undo.length ? '' : ' disabled'}>${klmIkon('geri')}</button><button type="button" class="klm-b" data-k="ileri" aria-label="Yinele" title="Yinele"${o.redo.length ? '' : ' disabled'}>${klmIkon('ileri')}</button></div>
+    <div class="klm-g klm-sag"><span class="klm-durum" aria-live="polite">${esc(o.durum)}</span>${o.sag}</div>`;
 }
 function klmMenuHtml() {
   const n = klmNot(); if (!n || !KLM.menu) return '';
@@ -4308,7 +4401,7 @@ function klmEkle(c, x, y, pr, son) {
   if (!son && Math.hypot(fx - lx, fy - ly) < 0.9) return;
   c.sx = nx; c.sy = ny; c.sp = np;
   p.push(r1(fx), r1(fy), r2(np));
-  if (c.s.a === 'f') klmCanliCiz(); else klmNoktaCiz();
+  if (c.cizF) c.cizF(); else if (c.s.a === 'f') klmCanliCiz(); else klmNoktaCiz();
 }
 /* Kalem: son parçayı doğrudan sayfa tuvaline çiz (O(1)). Bitince ilgili sayfalar baştan çizilir. */
 function klmNoktaCiz() {
@@ -4477,13 +4570,14 @@ async function klmIce(k) {
   if (!o || typeof o !== 'object') return 0;
   let say = 0;
   for (const key of Object.keys(o)) {
-    if (!/^[\w-]+-[\w]+\/bos$/.test(key)) continue;
+    if (!/^[\w-]+-[\w]+\/(bos|oku\/[\w.-]+)$/.test(key)) continue;
     const cur = KLM.notlar[key] || klmTemiz(await klmOku(key), key);
     const m = klmBirlestir(cur, o[key]);
     KLM.notlar[key] = m;
     if (await klmYaz(key, JSON.parse(JSON.stringify(m)))) say++;
   }
   if (KLM.key && o[KLM.key]) { KLM.undo = []; KLM.redo = []; klmSayfalar(); klmHepsiniCiz(); }
+  okiIceSonra();
   return say;
 }
 
@@ -4545,6 +4639,376 @@ Object.assign(ACT, {
   'bos-oku': el => { const sec = el.dataset.sec; openStep('oku'); setTimeout(() => { const t = document.getElementById('sec-' + sec); if (t) t.scrollIntoView({ block: 'start' }); }, 60); }
 });
 const bosYazKip = () => AYAR.bosYaz === 'kalem' || AYAR.bosYaz === 'metin' ? AYAR.bosYaz : (AYAR.kalemVar ? 'kalem' : 'metin');
+/* ================= 13b-2. OKU ÜZERİNE KALEM (Notability gibi işaretleme) =================
+   Kalem motoru KLM'dir: araç/renk/kalınlık ayarları, yumuşatma (klmEkle), basınç ve çizim (klmCizgi),
+   avuç reddi/parmak ayarı (klmParmak), IndexedDB (klmYukle/klmYaz), birleştirme ve yedek (klmDisa/klmIce).
+   Bu bölüm yalnız "çizgi nereye bağlanır" katmanıdır. Anahtar: "<ders>-<konu>/oku/<bölümId>".
+   Yeniden akışa dayanıklılık: her çizgi bölümdeki bir bloğa (data-bi: blok sırası, 'oz', 'soru') bağlanır.
+   - Metnin üstünden geçen fosforlu → blok metninde karakter aralığı g:[baş, son] (kelime sınırına yapışır).
+     CSS Custom Highlight API ile metnin ARKASINA boyanır (yoksa tuvalde dikdörtgen); yazı boyu, sütun genişliği,
+     tema, döndürme ya da cihaz değişse de aynı kelimeler boyalı kalır.
+   - Serbest kalem / fosforlu (daire, ok, alt çizgi, kenar notu) → en yakın karakterin (o) kutusuna göre em biriminde:
+     kelimeyle birlikte akar, yazı büyüyünce büyür. Metinsiz blokta (şema, görsel) blok kutusuna göre binde oran (m:'k'). */
+const OKI_KAL = { kalem: [0.1, 0.16, 0.26], fos: [0.85, 1.2, 1.6] };   // em
+const OKI = { acik: false, bar: null, secs: [], undo: [], redo: [], kirli: new Set(), kayT: null, ciz: null, pan: null, ro: null, canli: null, raf: 0, rafC: 0, harf: new WeakMap(), mut: new WeakMap(), ak: null, durum: '', ipucu: false };
+const okiAnahtar = sec => AKTIF + '/oku/' + sec;
+const okiSecId = art => art.id.slice(4);
+const okiSecler = () => [...document.querySelectorAll('#view article.sec[id^="sec-"]')];
+const okiHarfli = c => !!c && /[\p{L}\p{N}]/u.test(c);
+const okiHlVar = () => !!(window.CSS && CSS.highlights && typeof window.Highlight === 'function');
+/* blockView çıktısının ilk etiketine blok kimliği ekler (hızlı kipte süzülse de asıl sıra korunur). */
+const okiBi = (h, i) => h ? h.replace(/^\s*<([a-zA-Z][\w-]*)/, `<$1 data-bi="${i}"`) : '';
+function okiSatir() {
+  return `<div class="oki-sat"><button type="button" class="btn sm" data-act="oku-kalem" aria-pressed="${OKI.acik}">${klmIkon('fos')}<span>Kalemle işaretle</span></button><span class="muted small">Fosforlu metne yapışır; yazı boyu değişse de aynı kelimeler boyalı kalır.</span></div>`;
+}
+
+/* ---------- Blok metni: karakter konumu ↔ metin düğümü ---------- */
+function okiMetin(el) {
+  let m = OKI.harf.get(el); if (m) return m;
+  const ns = [], w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement && n.parentElement.closest('svg,.mmd,button,canvas,script,style') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  let t = '', n;
+  while ((n = w.nextNode())) { ns.push({ n, s: t.length }); t += n.data; }
+  m = { ns, t }; OKI.harf.set(el, m); return m;
+}
+function okiKonum(m, o) {
+  for (let i = m.ns.length - 1; i >= 0; i--) if (m.ns[i].s <= o) return [m.ns[i].n, Math.min(o - m.ns[i].s, m.ns[i].n.data.length)];
+  return null;
+}
+function okiAralik(el, a, b) {
+  const m = okiMetin(el), L = m.t.length; if (!L) return null;
+  a = Math.max(0, Math.min(L, a)); b = Math.max(a, Math.min(L, b)); if (a === b) return null;
+  const x = okiKonum(m, a), y = okiKonum(m, b); if (!x || !y) return null;
+  try { const r = document.createRange(); r.setStart(x[0], x[1]); r.setEnd(y[0], y[1]); return r; } catch (e) { return null; }
+}
+function okiHarfKutu(el, o) {
+  const r = okiAralik(el, o, o + 1); if (!r) return null;
+  const rs = r.getClientRects(); for (const k of rs) if (k.width || k.height) return k;
+  const k = r.getBoundingClientRect(); return k.width || k.height ? k : null;
+}
+const okiIcinde = (k, x, y, px, py) => k && x >= k.left - px && x <= k.right + px && y >= k.top - py && y <= k.bottom + py;
+function okiCaret(x, y) {
+  try {
+    if (document.caretPositionFromPoint) { const c = document.caretPositionFromPoint(x, y); if (c) return [c.offsetNode, c.offset]; }
+    else if (document.caretRangeFromPoint) { const c = document.caretRangeFromPoint(x, y); if (c) return [c.startContainer, c.startOffset]; }
+  } catch (e) { /* yok */ }
+  return null;
+}
+/* Noktanın tam üstündeki karakter (yoksa -1). Önce tarayıcının imleç API'si, olmazsa satır taraması. */
+function okiNoktaHarf(el, x, y) {
+  const m = okiMetin(el); if (!m.ns.length) return -1;
+  const c = okiCaret(x, y), j = c ? m.ns.findIndex(q => q.n === c[0]) : -1;
+  if (j >= 0) {
+    const o = m.ns[j].s + c[1];
+    for (const i of [o, o - 1]) if (i >= 0 && i < m.t.length && okiIcinde(okiHarfKutu(el, i), x, y, 1, 3)) return i;
+  }
+  const r = document.createRange();
+  for (const q of m.ns) {
+    if (!q.n.data.trim()) continue;
+    r.selectNodeContents(q.n);
+    if (![...r.getClientRects()].some(k => okiIcinde(k, x, y, 1, 3))) continue;
+    for (let i = 0; i < q.n.data.length; i++) { r.setStart(q.n, i); r.setEnd(q.n, i + 1); const k = r.getBoundingClientRect(); if (k.width && okiIcinde(k, x, y, 0.5, 3)) return q.s + i; }
+  }
+  return -1;
+}
+/* Serbest çizgi için en yakın (boş olmayan) karakter. */
+function okiYakinHarf(el, x, y) {
+  const m = okiMetin(el); if (!m.ns.length) return -1;
+  let o = okiNoktaHarf(el, x, y);
+  if (o < 0) { const c = okiCaret(x, y), j = c ? m.ns.findIndex(q => q.n === c[0]) : -1; if (j < 0) return -1; o = Math.min(m.t.length - 1, m.ns[j].s + c[1]); }
+  for (let d = 0; d < 12; d++) { if (o + d < m.t.length && /\S/.test(m.t[o + d])) return o + d; if (o - d >= 0 && /\S/.test(m.t[o - d])) return o - d; }
+  return -1;
+}
+/* o konumu iki metin düğümünün sınırıysa ve düğümlerden biri satır içi olmayan bir öğedeyse (etiket, rozet) kelime orada biter. */
+function okiSinir(m, o) {
+  const j = m.ns.findIndex(q => q.s === o); if (j <= 0) return false;
+  const a = m.ns[j - 1].n.parentElement, b = m.ns[j].n.parentElement; if (a === b) return false;
+  const satirIci = el => { try { return getComputedStyle(el).display === 'inline'; } catch (e) { return true; } };
+  return !satirIci(a) || !satirIci(b);
+}
+const okiFs = el => parseFloat(getComputedStyle(el).fontSize) || 16;
+function okiFsHarf(bl, o) { const m = okiMetin(bl), k = okiKonum(m, o); return okiFs(k && k[0].parentElement || bl); }
+function okiOrj(art) { const r = art.getBoundingClientRect(); return [r.left + art.clientLeft, r.top + art.clientTop]; }
+function okiBlok(art, x, y) {
+  const bls = [...art.querySelectorAll('[data-bi]')]; let en = null, ed = Infinity;
+  for (const b of bls) {
+    const k = b.getBoundingClientRect(); if (!k.height) continue;
+    const d = y < k.top ? k.top - y : y > k.bottom ? y - k.bottom : 0;
+    if (d === 0 && x >= k.left && x <= k.right) return { b, ic: true };
+    if (d < ed) { ed = d; en = b; }
+  }
+  return en ? { b: en, ic: false } : null;
+}
+
+/* ---------- Bağlı çizgi → ekran ---------- */
+function okiMutlak(s, bl, ox, oy) {
+  let x0, y0, sx, sy, fs;
+  if (s.o != null) { const k = okiHarfKutu(bl, s.o); if (!k) return null; fs = okiFsHarf(bl, s.o); x0 = k.left - ox; y0 = k.top - oy; sx = sy = fs; }
+  else { const k = bl.getBoundingClientRect(); if (!k.width) return null; fs = okiFs(bl); x0 = k.left - ox; y0 = k.top - oy; sx = k.width / 1000; sy = k.height / 1000; }
+  const p = s.p.slice();
+  for (let i = 0; i < p.length; i += 3) { p[i] = x0 + p[i] * sx; p[i + 1] = y0 + p[i + 1] * sy; }
+  return { a: s.a, c: s.c, w: s.w * fs, p, ref: s };
+}
+/* Çizim bitince: ekran çizgisi → bloğa bağlı kayıt(lar). Dönüş: [[anahtar, çizgi], ...] */
+function okiDonustur(art, s) {
+  const [ox, oy] = okiOrj(art), key = okiAnahtar(okiSecId(art)), t = s.t, P = [];
+  for (let i = 0; i < s.p.length; i += 3) P.push([s.p[i] + ox, s.p[i + 1] + oy]);
+  if (s.a === 'f') {
+    const adim = Math.max(1, Math.floor(P.length / 60)), hit = {}; let say = 0, top = 0;
+    for (let i = 0; i < P.length; i += adim) {
+      top++; const [x, y] = P[i], bb = okiBlok(art, x, y); if (!bb || !bb.ic) continue;
+      const o = okiNoktaHarf(bb.b, x, y); if (o < 0) continue;
+      say++; const id = bb.b.dataset.bi, h = hit[id] || (hit[id] = { bl: bb.b, a: o, b: o });
+      h.a = Math.min(h.a, o); h.b = Math.max(h.b, o);
+    }
+    if (say && say >= top * 0.5) {
+      const out = [];
+      Object.values(hit).forEach((h, j) => {
+        const m = okiMetin(h.bl), L = m.t.length; let a = h.a, b = h.b + 1;
+        while (a > 0 && okiHarfli(m.t[a - 1]) && okiHarfli(m.t[a]) && !okiSinir(m, a)) a--;
+        while (b < L && okiHarfli(m.t[b - 1]) && okiHarfli(m.t[b]) && !okiSinir(m, b)) b++;
+        while (a < b && /\s/.test(m.t[a])) a++;
+        while (b > a && /\s/.test(m.t[b - 1])) b--;
+        if (b > a) out.push([key, { id: j ? uid('o') : s.id, t, r: 0, a: 'f', c: s.c, w: 0, p: [], b: h.bl.dataset.bi, g: [a, b] }]);
+      });
+      if (out.length) return out;
+    }
+  }
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  P.forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, bb = okiBlok(art, cx, cy); if (!bb) return [];
+  const bl = bb.b, o = okiYakinHarf(bl, cx, cy), k = o >= 0 ? okiHarfKutu(bl, o) : null, p = [];
+  if (k) {
+    const fs = okiFsHarf(bl, o);
+    for (let i = 0; i < s.p.length; i += 3) p.push(Math.round((P[i / 3][0] - k.left) / fs * 1000) / 1000, Math.round((P[i / 3][1] - k.top) / fs * 1000) / 1000, s.p[i + 2]);
+    return [[key, { id: s.id, t, r: 0, a: s.a, c: s.c, w: Math.round(s.w / fs * 1000) / 1000, p, b: bl.dataset.bi, o }]];
+  }
+  const kb = bl.getBoundingClientRect(), fs = okiFs(bl);
+  for (let i = 0; i < s.p.length; i += 3) p.push(r1((P[i / 3][0] - kb.left) / kb.width * 1000), r1((P[i / 3][1] - kb.top) / Math.max(1, kb.height) * 1000), s.p[i + 2]);
+  return [[key, { id: s.id, t, r: 0, a: s.a, c: s.c, w: Math.round(s.w / fs * 1000) / 1000, p, b: bl.dataset.bi, m: 'k' }]];
+}
+
+/* ---------- Çizim ---------- */
+function okiBoyutla(cv, art) {
+  const w = art.clientWidth, h = art.clientHeight; let d = Math.min(window.devicePixelRatio || 1, 2);
+  if (w * h * d * d > 12e6) d = Math.sqrt(12e6 / Math.max(1, w * h));
+  cv.width = Math.max(1, Math.round(w * d)); cv.height = Math.max(1, Math.round(h * d));
+  cv.style.width = w + 'px'; cv.style.height = h + 'px'; cv._d = d;
+}
+function okiVurgula(hl) {
+  if (!okiHlVar()) return;
+  const by = {}; hl.forEach(([s, r]) => (by[s.c] || (by[s.c] = [])).push(r));
+  Object.keys(KLM_FOS).forEach(c => { const ad = 'oki-' + c; try { if (by[c]) CSS.highlights.set(ad, new Highlight(...by[c])); else CSS.highlights.delete(ad); } catch (e) { /* yok */ } });
+}
+function okiSecCiz(art, hl) {
+  const n = KLM.notlar[okiAnahtar(okiSecId(art))], [ox, oy] = okiOrj(art), mut = [], kut = [], api = okiHlVar();
+  if (n) for (const s of n.s) {
+    const bl = art.querySelector('[data-bi="' + s.b + '"]'); if (!bl) continue;   // hızlı kipte gizli blok
+    if (s.g) {
+      const r = okiAralik(bl, s.g[0], s.g[1]); if (!r) continue;
+      hl.push([s, r]);
+      if (!api) for (const k of r.getClientRects()) kut.push([s, k.left - ox, k.top - oy, k.width, k.height]);
+      continue;
+    }
+    const a = okiMutlak(s, bl, ox, oy); if (a) mut.push(a);
+  }
+  OKI.mut.set(art, mut);
+  let cv = art.querySelector(':scope > canvas.oki-cv:not(.oki-canli)');
+  if (!mut.length && !kut.length) { if (cv) cv.remove(); return; }
+  if (!cv) { cv = document.createElement('canvas'); cv.className = 'oki-cv'; cv.setAttribute('aria-hidden', 'true'); art.appendChild(cv); }
+  okiBoyutla(cv, art);
+  const ctx = cv.getContext('2d'), koyu = klmKoyu();
+  ctx.setTransform(cv._d, 0, 0, cv._d, 0, 0);
+  kut.forEach(([s, x, y, w, h]) => { ctx.fillStyle = klmRenk(s, koyu); ctx.fillRect(x, y - 1, w, h + 2); });
+  mut.forEach(a => klmCizgi(ctx, a, koyu));
+}
+function okiHepsiniCiz() {
+  OKI.raf = 0; OKI.harf = new WeakMap(); KLM_TEMA = null;
+  const hl = [];
+  OKI.secs.forEach(art => { if (art.isConnected) okiSecCiz(art, hl); });
+  okiVurgula(hl);
+}
+function okiPlanla() { if (!OKI.raf && !OKI.ciz) OKI.raf = requestAnimationFrame(okiHepsiniCiz); }
+function okiCanliKur(art) {
+  const cv = OKI.canli || (OKI.canli = document.createElement('canvas'));
+  cv.className = 'oki-cv oki-canli'; okiBoyutla(cv, art); art.appendChild(cv);
+}
+function okiCanliCiz() {
+  if (OKI.rafC) return;
+  OKI.rafC = requestAnimationFrame(() => {
+    OKI.rafC = 0; const c = OKI.ciz, cv = OKI.canli; if (!c || !cv || c.silgi) return;
+    const ctx = cv.getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
+    ctx.setTransform(cv._d, 0, 0, cv._d, 0, 0); klmCizgi(ctx, c.s, klmKoyu());
+  });
+}
+function okiCanliKaldir() { if (OKI.canli) { OKI.canli.remove(); OKI.canli.width = OKI.canli.height = 1; } }
+
+/* ---------- Kayıt ---------- */
+function okiKirli(key) {
+  const n = KLM.notlar[key]; if (n) n.t = Date.now();
+  OKI.kirli.add(key); okiDurum('Kaydediliyor…');
+  clearTimeout(OKI.kayT); OKI.kayT = setTimeout(okiKaydet, 500);
+}
+function okiKaydet() {
+  clearTimeout(OKI.kayT); OKI.kayT = null;
+  const ks = [...OKI.kirli]; OKI.kirli.clear();
+  return Promise.all(ks.map(k => KLM.notlar[k] ? klmYaz(k, JSON.parse(JSON.stringify(KLM.notlar[k]))) : true))
+    .then(r => { const ok = r.every(Boolean); okiDurum(ok ? 'Kaydedildi' : 'Kaydedilemedi'); if (!ok && !klmKaydet.uyar) { klmKaydet.uyar = true; toast('Kalem notları bu tarayıcıda kaydedilemiyor (gizli pencere ya da site verisi kapalı).'); } });
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && OKI.kayT) okiKaydet(); });
+window.addEventListener('pagehide', () => { if (OKI.kayT) okiKaydet(); });
+function okiIceSonra() { OKI.undo = []; OKI.redo = []; if (OKI.secs.length) okiPlanla(); }
+
+/* ---------- İşaretçi ---------- */
+const okiDugme = t => !!(t.closest && t.closest('button,a[href],input,select,textarea,summary,label'));
+const okiArt = t => OKI.acik && t && t.closest ? t.closest('#view article.sec[id^="sec-"]') : null;
+function okiBas(e) {
+  const art = okiArt(e.target); if (!art || okiDugme(e.target)) return;
+  if (e.pointerType === 'pen' && !AYAR.kalemVar) { klmKalemGordu(); okiDokunma(); }
+  if (e.pointerType === 'touch') {
+    if (!klmParmak()) return;                                       // avuç reddi: parmak kaydırır
+    if (OKI.ciz && OKI.ciz.tip === 'touch' && OKI.ciz.id !== e.pointerId) { const ilk = OKI.ciz.id; okiIptal(); OKI.pan = { y: e.clientY, bas: e.pointerId, ids: new Set([ilk, e.pointerId]) }; return; }
+    if (OKI.pan) { OKI.pan.ids.add(e.pointerId); return; }
+  }
+  if (e.pointerType === 'mouse' && e.button !== 0) return;
+  if (OKI.ciz) return;
+  e.preventDefault();
+  try { art.setPointerCapture(e.pointerId); } catch (x) { /* yapay olay */ }
+  const [ox, oy] = okiOrj(art), x = e.clientX - ox, y = e.clientY - oy;
+  const pr = e.pointerType === 'pen' && e.pressure > 0 ? e.pressure : 0.5;
+  document.body.classList.add('klm-ciziyor');
+  if (KLM.arac === 'silgi' || (e.pointerType === 'pen' && (e.buttons & 32))) { OKI.ciz = { id: e.pointerId, tip: e.pointerType, art, silgi: true, sil: [] }; okiSil(art, x, y); return; }
+  const fos = KLM.arac === 'fos', fs = okiFs(art.querySelector('.sec-body') || art);
+  const s = { id: uid('o'), t: Date.now(), r: 0, a: fos ? 'f' : 'k', c: fos ? KLM.fos : KLM.renk, w: (fos ? OKI_KAL.fos[KLM.kalFos] : OKI_KAL.kalem[KLM.kal]) * fs, p: [r1(x), r1(y), r2(pr)] };
+  OKI.ciz = { id: e.pointerId, tip: e.pointerType, art, s, sx: x, sy: y, sp: pr, basinc: e.pointerType === 'pen', cizF: okiCanliCiz };
+  okiCanliKur(art); okiCanliCiz();
+}
+function okiHareket(e) {
+  if (OKI.pan) { if (OKI.pan.bas === e.pointerId) { e.preventDefault(); window.scrollBy(0, OKI.pan.y - e.clientY); OKI.pan.y = e.clientY; } return; }
+  const c = OKI.ciz; if (!c || c.id !== e.pointerId) return;
+  e.preventDefault();
+  const [ox, oy] = okiOrj(c.art), evs = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : null;
+  for (const ev of (evs && evs.length ? evs : [e])) {
+    const x = ev.clientX - ox, y = ev.clientY - oy;
+    if (c.silgi) okiSil(c.art, x, y); else klmEkle(c, x, y, c.basinc && ev.pressure > 0 ? ev.pressure : 0.5, false);
+  }
+}
+function okiIptal() { OKI.ciz = null; okiCanliKaldir(); document.body.classList.remove('klm-ciziyor'); }
+function okiBirak(e) {
+  if (OKI.pan) { OKI.pan.ids.delete(e.pointerId); if (OKI.pan.bas === e.pointerId || !OKI.pan.ids.size) { OKI.pan = null; klmSonra(); } return; }
+  const c = OKI.ciz; if (!c || c.id !== e.pointerId) return;
+  if (!c.silgi && e.type === 'pointerup' && e.clientX != null) { const [ox, oy] = okiOrj(c.art), p = c.s.p, x = e.clientX - ox, y = e.clientY - oy; if (Math.hypot(x - p[p.length - 3], y - p[p.length - 2]) > 0.9) klmEkle(c, x, y, c.sp, true); }
+  OKI.ciz = null;
+  document.body.classList.remove('klm-ciziyor');
+  try { c.art.releasePointerCapture(e.pointerId); } catch (x) { /* yok */ }
+  if (c.silgi) { if (c.sil.length) { OKI.undo.push({ t: 'sil', ss: c.sil }); OKI.redo = []; okiBarCiz(); } klmSonra(); return; }
+  okiCanliKaldir();
+  const yeni = okiDonustur(c.art, c.s);
+  yeni.forEach(([key, s]) => { const n = KLM.notlar[key] || (KLM.notlar[key] = klmYeni(key)); n.s.push(s); okiKirli(key); });
+  if (yeni.length) { OKI.undo.push({ t: 'ekle', ss: yeni }); if (OKI.undo.length > 300) OKI.undo.shift(); OKI.redo = []; }
+  okiHepsiniCiz(); okiBarCiz(); klmSonra();
+}
+/* Silgi: serbest çizgide yola yakınlık, fosforlu aralıkta metin kutusunun içi. x, y bölüm koordinatı. */
+function okiSil(art, x, y) {
+  const key = okiAnahtar(okiSecId(art)), n = KLM.notlar[key]; if (!n) return;
+  const [ox, oy] = okiOrj(art), R = 10, vur = [];
+  (OKI.mut.get(art) || []).forEach(a => {
+    const p = a.p, lim = R + a.w / 2;
+    if (p.length === 3) { if (Math.hypot(x - p[0], y - p[1]) <= lim) vur.push(a.ref); return; }
+    for (let i = 0; i < p.length - 3; i += 3) if (klmSegMesafe(x, y, p[i], p[i + 1], p[i + 3], p[i + 4]) <= lim) { vur.push(a.ref); break; }
+  });
+  n.s.forEach(s => {
+    if (!s.g) return; const bl = art.querySelector('[data-bi="' + s.b + '"]'), r = bl && okiAralik(bl, s.g[0], s.g[1]); if (!r) return;
+    if ([...r.getClientRects()].some(k => okiIcinde(k, x + ox, y + oy, 4, 4))) vur.push(s);
+  });
+  const sil = vur.filter((s, i) => n.s.includes(s) && vur.indexOf(s) === i); if (!sil.length) return;
+  const now = Date.now();
+  n.s = n.s.filter(s => !sil.includes(s)); sil.forEach(s => { n.del[s.id] = now; });
+  if (OKI.ciz && OKI.ciz.silgi) OKI.ciz.sil.push(...sil.map(s => [key, s]));
+  okiKirli(key); okiHepsiniCiz();
+}
+function okiGeri(ileri) {
+  const from = ileri ? OKI.redo : OKI.undo, to = ileri ? OKI.undo : OKI.redo, op = from.pop(); if (!op) return;
+  const now = Date.now(), kaldir = (op.t === 'ekle') !== !!ileri;
+  op.ss.forEach(([key, s]) => {
+    const n = KLM.notlar[key]; if (!n) return;
+    if (kaldir) { n.s = n.s.filter(x => x !== s); n.del[s.id] = now; }
+    else { delete n.del[s.id]; s.r = now; n.s = n.s.concat([s]).sort((a, b) => a.t - b.t); }
+    okiKirli(key);
+  });
+  to.push(op); okiHepsiniCiz(); okiBarCiz();
+}
+document.addEventListener('pointerdown', okiBas, { passive: false });
+document.addEventListener('pointermove', okiHareket, { passive: false });
+document.addEventListener('pointerup', okiBirak);
+document.addEventListener('pointercancel', okiBirak);
+document.addEventListener('lostpointercapture', e => { if (OKI.ciz && OKI.ciz.id === e.pointerId) okiBirak(e); });
+/* iPad Safari: kalem dokunuşu kaydırmasın, metin seçmesin, büyüteç açmasın; kalem kipinde dokunma tıklamaya dönüşmesin. */
+const okiStylus = e => { for (const t of e.changedTouches || []) if (t.touchType === 'stylus') return true; return false; };
+document.addEventListener('touchstart', e => { if (okiArt(e.target) && !okiDugme(e.target) && (okiStylus(e) || (klmParmak() && e.touches.length === 1))) e.preventDefault(); }, { passive: false });
+document.addEventListener('touchmove', e => { if (OKI.ciz || OKI.pan || (okiArt(e.target) && okiStylus(e))) e.preventDefault(); }, { passive: false });
+document.addEventListener('click', e => { if (okiArt(e.target) && !okiDugme(e.target)) { e.preventDefault(); e.stopPropagation(); } }, true);
+document.addEventListener('contextmenu', e => { if (okiArt(e.target)) e.preventDefault(); });
+document.addEventListener('keydown', e => {
+  if (!OKI.acik || isTyping() || !(e.ctrlKey || e.metaKey) || e.key.toLowerCase() !== 'z') return;
+  e.preventDefault(); okiGeri(e.shiftKey);
+});
+
+/* ---------- Araç çubuğu (KLM'ninkiyle aynı; kapalıyken tek "Kalem" düğmesi) ---------- */
+function okiDurum(t) { OKI.durum = t; const d = OKI.bar && OKI.bar.querySelector('.klm-durum'); if (d) d.textContent = t; }
+function okiBarCiz() {
+  if (!OKI.bar) return;
+  const goster = OKI.secs.length > 0;
+  OKI.bar.hidden = !goster; OKI.bar.classList.toggle('acik', OKI.acik);
+  if (!goster) return;
+  OKI.bar.innerHTML = OKI.acik
+    ? klmAracHtml({ undo: OKI.undo, redo: OKI.redo, durum: OKI.durum, sag: `<button type="button" class="klm-b" data-k="parmak" aria-pressed="${klmParmak()}" aria-label="Parmakla çiz" title="${klmParmak() ? 'Parmak çizer; iki parmakla kaydır' : 'Parmak kaydırır; kalem ve fare çizer'}">${klmIkon('parmak')}</button><button type="button" class="btn pri sm oki-bitti" data-k="bitti">Bitti</button>` })
+    : `<button type="button" class="oki-fab" data-k="ac" aria-label="Kalemle işaretle" title="Kalemle işaretle">${klmIkon('fos')}</button>`;
+  if (OKI.acik) document.body.style.setProperty('--oki-h', OKI.bar.offsetHeight + 'px');
+}
+function okiTik(e) {
+  const b = e.target.closest('[data-k]'); if (!b || b.disabled) return;
+  const k = b.dataset.k, v = b.dataset.v; e.preventDefault();
+  if (k === 'arac') { KLM.arac = v; ayarYaz('klmArac', v); }
+  else if (k === 'renk') { if (KLM.arac === 'fos') { KLM.fos = v; ayarYaz('klmFos', v); } else { KLM.renk = v; ayarYaz('klmRenk', v); } }
+  else if (k === 'kal') { if (KLM.arac === 'fos') { KLM.kalFos = +v; ayarYaz('klmKalFos', +v); } else { KLM.kal = +v; ayarYaz('klmKal', +v); } }
+  else if (k === 'geri') return okiGeri(false);
+  else if (k === 'ileri') return okiGeri(true);
+  else if (k === 'parmak') { AYAR.klmParmak = !klmParmak(); ayarYaz('klmParmak', AYAR.klmParmak); okiDokunma(); toast(AYAR.klmParmak ? 'Parmakla çizim açık: iki parmakla kaydır.' : 'Parmak sayfayı kaydırır; kalem ve fare çizer.'); }
+  else if (k === 'bitti') return okiAc(false);
+  else if (k === 'ac') return okiAc(true);
+  okiBarCiz();
+}
+function okiDokunma() { document.body.classList.toggle('oki-parmak', OKI.acik && klmParmak()); }
+function okiAc(on) {
+  OKI.acik = !!on && OKI.secs.length > 0;
+  if (OKI.acik && KLM.arac === 'silgi') KLM.arac = 'fos';
+  document.body.classList.toggle('oki-acik', OKI.acik); okiDokunma();
+  document.querySelectorAll('[data-act="oku-kalem"]').forEach(b => b.setAttribute('aria-pressed', OKI.acik));
+  if (!OKI.bar) {
+    OKI.bar = document.createElement('div'); OKI.bar.className = 'oki-bar'; OKI.bar.setAttribute('role', 'toolbar'); OKI.bar.setAttribute('aria-label', 'Kalemle işaretleme');
+    OKI.bar.addEventListener('click', okiTik); document.body.appendChild(OKI.bar);
+  }
+  okiBarCiz();
+  if (!OKI.acik && OKI.kayT) okiKaydet();
+  if (OKI.acik && !OKI.ipucu) { OKI.ipucu = true; toast(klmParmak() ? 'Kalem açık. Fosforluyla metnin üstünden geç; iki parmakla kaydır.' : 'Kalem açık. Kalemle çiz, parmağınla kaydır.'); }
+}
+/* render() sonrası: bölümleri bul, notları yükle, çiz. */
+function okiBagla() {
+  if (OKI.ak !== AKTIF) { if (OKI.kayT) okiKaydet(); OKI.ak = AKTIF; OKI.undo = []; OKI.redo = []; }
+  if (OKI.ciz) okiIptal();
+  if (OKI.ro) OKI.ro.disconnect();
+  OKI.secs = okiSecler();
+  if (!OKI.secs.length) { if (OKI.acik || OKI.bar) okiAc(false); okiVurgula([]); return; }
+  const ak = AKTIF;
+  Promise.all(OKI.secs.map(a => klmYukle(okiAnahtar(okiSecId(a))))).then(() => { if (OKI.ak === ak) okiPlanla(); });
+  if (window.ResizeObserver) { if (!OKI.ro) OKI.ro = new ResizeObserver(okiPlanla); OKI.secs.forEach(a => OKI.ro.observe(a)); }
+  okiAc(OKI.acik);
+}
+window.addEventListener('resize', () => { if (OKI.secs.length) okiPlanla(); });
+try { new MutationObserver(() => { if (OKI.secs.length) { okiPlanla(); if (OKI.acik) okiBarCiz(); } }).observe(document.documentElement, { attributes: true }); } catch (e) { /* yok */ }
+try { document.fonts.ready.then(() => { if (OKI.secs.length) okiPlanla(); }); } catch (e) { /* yok */ }
+Object.assign(ACT, { 'oku-kalem': () => okiAc(!OKI.acik) });
+window.RATIO_OKI = { OKI, okiOrj };   // testler için (arac/oki_test.js)
 /* ================= 13c. ÇIKMIŞ KARTLARI =================
    Ders başına bir deste: o dersin cevabı olan çıkmış, pratik ve haftalık soruları (ek: deneme, son tekrar,
    resmî cevabı olmayanlar). Ön yüz soru, arka yüz sınavda yazılacak cevap: katmandaki `ckart` varsa onun
@@ -4890,6 +5354,114 @@ const ckSwipeBit = e => {
 };
 document.addEventListener('pointerup', ckSwipeBit);
 document.addEventListener('pointercancel', ckSwipeBit);
+/* ================= 13d. OLAY MASASI (Ceza · oyun pilotu, deneme) =================
+   Veri: paket/<ders>-oyun.json (arac/oyun/ceza_oyun.py üretir; olay ve çözüm kaynak paketten aynen).
+   Olay, suç teorisinin basamaklarından sırayla geçer; her basamakta tek hak. Yanlışta doğru gerekçe hemen açılır.
+   İlerleme ayrı anahtarda (ratio.oyun.<ders>.v1); FSRS ve konu ilerlemesine karışmaz, yedeğe kendiliğinden girer. */
+const OYUN_DERS = ['ceza'], OY_CAN = 3;
+const OY = { ders: null, veri: null, yuk: null, hata: '', i: -1, a: 0, can: OY_CAN, puan: 0, seri: 0, sec: null, sira: [], sonuc: [], bitti: false };
+const oyLs = d => 'ratio.oyun.' + d + '.v1';
+const oyKayit = d => lsGet(oyLs(d)) || { o: {}, rekor: 0 };
+const oyKaristir = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function oyAc(d) {
+  if (OY.ders !== d) { OY.ders = d; OY.veri = null; OY.yuk = null; OY.i = -1; }
+  if (OY.veri || OY.yuk || !OYUN_DERS.includes(d)) return;
+  OY.hata = '';
+  OY.yuk = loadJSON('paket/' + d + '-oyun.json').then(v => { if (OY.ders === d) OY.veri = v; })
+    .catch(() => { OY.hata = 'Oyun verisi yüklenemedi. Bağlantını kontrol edip yeniden dene.'; })
+    .finally(() => { OY.yuk = null; if (S.ui.view === 'oyun') render(); });
+}
+function oyBasla(i) {
+  const o = OY.veri.olaylar[i]; if (!o) return;
+  Object.assign(OY, { i, a: 0, can: OY_CAN, puan: 0, seri: 0, sec: null, bitti: false, sonuc: [], sira: o.adim.map(b => oyKaristir([-1].concat(b.y.map((_, j) => j)))) });
+}
+function oyKart(d) {
+  if (!OYUN_DERS.includes(d.id)) return '';
+  const k = oyKayit(d.id), n = Object.keys(k.o).length;
+  return `<a class="card oy-kart" href="#oyun-${d.id}"><span class="oy-kart-ic" aria-hidden="true">⚖</span><span class="oy-kart-m"><span class="oy-kart-t">Olay masası <span class="pill accent">deneme</span></span><span class="small muted">Pratik olaylarını suç teorisinin basamaklarından geçir; her basamakta karar ver.${n ? ' · ' + n + ' olay oynandı' : ''}</span></span>${IC('ileri')}</a>`;
+}
+function vOyun() {
+  const d = dersOf(S.ui.ders), geri = `<a class="back" href="#ders-${esc(S.ui.ders)}">${IC('geri')}${esc(d ? d.ad : 'Ders')}</a>`;
+  if (!OYUN_DERS.includes(S.ui.ders)) return `<section class="col">${geri}<p class="lead">Bu derste oyun yok.</p></section>`;
+  if (!OY.veri) return `<section class="col">${geri}${OY.hata ? `<p class="lead">${esc(OY.hata)}</p><button class="btn" data-act="oy-yenile">Yeniden dene</button>` : '<p class="lead muted">Olaylar yükleniyor…</p>'}</section>`;
+  if (OY.i < 0) return oyListe(geri);
+  return OY.bitti ? oySon(geri) : oyOyun(geri);
+}
+function oyListe(geri) {
+  const V = OY.veri, k = oyKayit(OY.ders);
+  return `<section class="col oy">${geri}
+    <p class="eyebrow">Deneme · oyun</p><h1 class="title">${esc(V.ad)}</h1>
+    <p class="lead">${esc(V.aciklama)}</p>
+    <ul class="oy-kurallar small"><li><b>${OY_CAN} can</b>: her yanlış bir can götürür; can biterse olay biter.</li><li><b>Puan</b>: doğru basamak 10, art arda doğrularda seri bonusu.</li><li>Seçeneklerin sırası her oyunda karışır.</li></ul>
+    <div class="row"><button class="btn pri" data-act="oy-rastgele">Rastgele olay</button>${k.rekor ? `<span class="muted small tnum">En uzun seri: ${k.rekor}</span>` : ''}</div>
+    <ol class="oy-liste">${V.olaylar.map((o, i) => { const r = k.o[o.id]; return `<li><button class="oy-satir" data-act="oy-basla" data-o="${i}"><span class="oy-no tnum">${i + 1}</span><span class="oy-satir-m"><b>${esc(o.baslik)}</b><span class="small muted">${esc(o.ilke)} · ${o.adim.length} basamak</span><span class="small muted">${esc(o.konu)}</span></span>${r ? `<span class="pill ${r.en >= r.max ? 'ok' : ''} tnum" title="En iyi puan">${r.en}/${r.max}</span>` : ''}</button></li>`; }).join('')}</ol>
+  </section>`;
+}
+const oyMetin = x => Array.isArray(x) ? x.map(p => `<p>${fmt(p)}</p>`).join('') : x ? `<p>${fmt(x)}</p>` : '';
+const oyMax = o => o.adim.length * 10 + o.adim.reduce((t, _, j) => t + Math.min(j, 5) * 2, 0);
+function oyUst(o) {
+  return `<div class="oy-ust" role="status"><span class="oy-can" aria-label="${OY.can} can kaldı">${'♥'.repeat(OY.can)}<i>${'♥'.repeat(OY_CAN - OY.can)}</i></span><span class="tnum">Puan <b>${OY.puan}</b></span><span class="tnum">Seri <b>${OY.seri}</b></span></div>
+    <ol class="oy-yol" aria-label="Basamaklar">${o.adim.map((b, j) => { const s = OY.sonuc[j]; return `<li class="${s === true ? 'ok' : s === false ? 'bad' : j === OY.a ? 'cur' : ''}"${j === OY.a && !OY.bitti ? ' aria-current="step"' : ''}><span class="tnum">${s === true ? '✓' : s === false ? '✗' : j + 1}</span>${esc(b.b)}</li>`; }).join('')}</ol>`;
+}
+function oyOyun(geri) {
+  const o = OY.veri.olaylar[OY.i], b = o.adim[OY.a], sira = OY.sira[OY.a], cev = OY.sec != null;
+  const sec = j => j < 0 ? b.d : b.y[j].x;
+  const durum = j => !cev ? '' : j === -1 ? ' dogru' : j === OY.sec ? ' yanlis' : ' soluk';
+  return `<section class="col oy">${geri}
+    <p class="eyebrow">Olay masası · ${OY.i + 1}/${OY.veri.olaylar.length}</p><h1 class="title oy-baslik">${esc(o.baslik)}</h1>
+    ${oyUst(o)}
+    <details class="card oy-olay"${OY.a === 0 && !cev ? ' open' : ''}><summary>Olay${o.soru ? ' ve soru' : ''}</summary><div class="prose">${oyMetin(o.olay)}${o.soru ? `<p class="oy-soru"><b>Soru:</b> ${fmt(o.soru)}</p>` : ''}</div></details>
+    <div class="card oy-adim"><p class="eyebrow">${OY.a + 1}. basamak · ${esc(b.b)}</p><p class="oy-s">${fmt(b.s)}</p>
+      <div class="oy-sec" role="group" aria-label="Seçenekler">${sira.map(j => `<button class="oy-b${durum(j)}" data-act="oy-sec" data-i="${j}"${cev ? ' disabled' : ''}>${fmt(sec(j))}</button>`).join('')}</div>
+      ${cev ? `<div class="oy-geri ${OY.sec === -1 ? 'ok' : 'bad'}" role="status">${OY.sec === -1 ? `<p class="oy-h">Doğru${OY.seri > 1 ? ' · seri ' + OY.seri : ''}</p>` : `<p class="oy-h">Yanlış</p><p>${fmt(b.y[OY.sec].n)}</p>`}<p class="oy-g"><span>Çözümde</span>${fmt(b.g)}</p></div>
+      <div class="row"><button class="btn pri" data-act="oy-ileri">${OY.a + 1 < o.adim.length && OY.can > 0 ? 'Sonraki basamak' : 'Sonucu gör'}</button></div>` : ''}
+    </div>
+  </section>`;
+}
+function oySon(geri) {
+  const V = OY.veri, o = V.olaylar[OY.i], max = oyMax(o), dogru = OY.sonuc.filter(x => x === true).length, yanlis = o.adim.map((b, j) => [b, j]).filter(([, j]) => OY.sonuc[j] !== true);
+  const k = oyKayit(OY.ders).o[o.id];
+  return `<section class="col oy">${geri}
+    <p class="eyebrow">Olay masası · sonuç</p><h1 class="title oy-baslik">${esc(o.baslik)}</h1>
+    ${oyUst(o)}
+    <div class="card oy-skor"><p class="oy-skor-n tnum">${OY.puan}<small>/${max}</small></p><p>${OY.can ? '' : '<b>Canın bitti.</b> '}${dogru}/${o.adim.length} basamak doğru.${k && k.en > OY.puan ? ` <span class="muted">En iyi: ${k.en}</span>` : k && k.n > 1 && k.en === OY.puan ? ' <span class="muted">En iyi puanın.</span>' : ''}</p>
+      <div class="row"><button class="btn pri" data-act="oy-tekrar">Tekrar oyna</button>${OY.i + 1 < V.olaylar.length ? '<button class="btn" data-act="oy-sonraki">Sonraki olay</button>' : ''}<button class="btn quiet" data-act="oy-liste">Olay listesi</button></div></div>
+    ${yanlis.length ? `<h2 class="h-ara">${OY.can ? 'Yanlış basamaklar' : 'Yanlış ya da oynanmayan basamaklar'}</h2><ol class="oy-yanlis">${yanlis.map(([b, j]) => `<li><p class="eyebrow">${j + 1}. ${esc(b.b)}${OY.sonuc[j] == null ? ' · oynanmadı' : ''}</p><p class="small">${fmt(b.s)}</p><p><b>Doğrusu:</b> ${fmt(b.d)}</p><p class="oy-g"><span>Çözümde</span>${fmt(b.g)}</p></li>`).join('')}</ol>` : '<p class="lead">Bütün basamaklar doğru.</p>'}
+    <h2 class="h-ara">Tam çözüm</h2>
+    ${o.cozum.map(c => `<details class="card oy-cozum"${o.cozum.length === 1 ? ' open' : ''}><summary>${esc(c.ad)} · ${esc(c.etiket)}</summary><div class="oy-cozum-g">${c.blocks.map(blockView).join('')}</div></details>`).join('')}
+    <p class="small muted oy-kaynak">Kaynak: ${o.kaynak.map(x => `<a href="#konu-${esc(x.konu)}">${esc(x.etiket)}</a> <span class="tnum">(${esc(x.konu)} · ${esc(x.soru)})</span>`).join(' · ')}</p>
+  </section>`;
+}
+function oyKaydet() {
+  const o = OY.veri.olaylar[OY.i], k = oyKayit(OY.ders), r = k.o[o.id] || { en: 0, n: 0 };
+  r.n++; r.son = OY.puan; r.en = Math.max(r.en, OY.puan); r.max = oyMax(o); r.t = Date.now();
+  k.o[o.id] = r; lsSet(oyLs(OY.ders), k);
+}
+function oyOdak(sel) { setTimeout(() => { const b = document.querySelector(sel); if (b) try { b.focus({ preventScroll: true }); } catch (e) { /* yok */ } }, 0); }
+Object.assign(ACT, {
+  'oy-yenile': () => { oyAc(S.ui.ders); render(); },
+  'oy-basla': el => { oyBasla(+el.dataset.o); render(); window.scrollTo({ top: 0 }); },
+  'oy-rastgele': () => { oyBasla(Math.floor(Math.random() * OY.veri.olaylar.length)); render(); window.scrollTo({ top: 0 }); },
+  'oy-sec': el => {
+    if (OY.sec != null || OY.bitti) return;
+    const j = +el.dataset.i; OY.sec = j;
+    if (j === -1) { OY.seri++; OY.puan += 10 + Math.min(OY.seri - 1, 5) * 2; OY.sonuc[OY.a] = true; const k = oyKayit(OY.ders); if (OY.seri > (k.rekor || 0)) { k.rekor = OY.seri; lsSet(oyLs(OY.ders), k); } }
+    else { OY.seri = 0; OY.can--; OY.sonuc[OY.a] = false; }
+    render(); oyOdak('[data-act="oy-ileri"]');
+    const g = document.querySelector('.oy-adim .row'); if (g && g.scrollIntoView) g.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  },
+  'oy-ileri': () => {
+    const o = OY.veri.olaylar[OY.i];
+    if (OY.a + 1 < o.adim.length && OY.can > 0) { OY.a++; OY.sec = null; }
+    else { OY.bitti = true; oyKaydet(); }
+    render();
+    const h = document.querySelector(OY.bitti ? '.oy-skor' : '.oy-adim'); if (h) h.scrollIntoView({ block: 'start', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    oyOdak(OY.bitti ? '[data-act="oy-tekrar"]' : '.oy-b');
+  },
+  'oy-tekrar': () => { oyBasla(OY.i); render(); window.scrollTo({ top: 0 }); },
+  'oy-sonraki': () => { oyBasla(OY.i + 1); render(); window.scrollTo({ top: 0 }); },
+  'oy-liste': () => { OY.i = -1; render(); window.scrollTo({ top: 0 }); }
+});
 /* ================= 14. BAŞLAT (bütün modüller yüklendikten sonra) ================= */
 window.addEventListener('hashchange', route);
 init().then(() => { initSync(); initAI(); });
