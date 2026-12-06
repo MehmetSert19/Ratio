@@ -100,6 +100,22 @@ await pg.waitForTimeout(4200); await pg.screenshot({ path: path.join(OUT, 'oki-0
   await pg.click('.oki-bar [data-k="bitti"]');
   const fab = await pg.$('.oki-bar .oki-fab');
   (fab ? ok : err).push('Bitti → küçük kalem düğmesi');
+  // Dokunmatik (telefon, kalem algılanmadı → parmak çizer): ikinci paragrafın ilk satırını parmakla boya
+  const tc = await b.newContext({ viewport: { width: W, height: 844 }, hasTouch: true, isMobile: true, serviceWorkers: 'block' });
+  const tp = await tc.newPage(); tp.on('pageerror', e => hata('dokunma pageerror: ' + e.message));
+  await tp.goto(url + '#konu-' + KONU); await tp.waitForTimeout(1500);
+  await tp.tap('[data-act="step"][data-step="oku"]'); await tp.waitForTimeout(500);
+  await tp.tap('.oki-bar .oki-fab'); await tp.tap('.oki-bar [data-k="arac"][data-v="fos"]'); await tp.tap('.oki-bar [data-k="renk"][data-v="yesil"]');
+  const t1 = await tp.evaluate(() => { const p = document.querySelectorAll('article.sec .sec-body [data-bi] p')[2]; p.scrollIntoView({ block: 'center' }); const r = document.createRange(); r.selectNodeContents(p); const k = r.getClientRects()[0]; return { x0: k.left + 3, x1: k.left + k.width * 0.5, y: k.top + k.height / 2, y0: scrollY }; });
+  const cdp = await tc.newCDPSession(tp), dok = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y, id: 1 }] });
+  await dok('touchStart', t1.x0, t1.y);
+  for (let i = 1; i <= 15; i++) await dok('touchMove', t1.x0 + (t1.x1 - t1.x0) * i / 15, t1.y);
+  await dok('touchEnd'); await tp.waitForTimeout(300);
+  const tv = await tp.evaluate(() => { const h = CSS.highlights.get('oki-yesil'); return h ? [...h].map(r => r.toString()) : []; });
+  const y1 = await tp.evaluate(() => scrollY);
+  (tv.length === 1 && Math.abs(y1 - t1.y0) < 2 ? ok : err).push('parmakla fosforlu (sayfa kaymadı): «' + (tv[0] || '') + '»');
+  await tp.screenshot({ path: path.join(OUT, 'oki-4-dokunma.png') });
+  await tc.close();
   await b.close(); srv.close();
   console.log(ok.map(x => 'ok  ' + x).join('\n'));
   console.log(err.length ? err.map(x => 'HATA ' + x).join('\n') : 'hata yok');
