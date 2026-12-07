@@ -1,5 +1,5 @@
 // Orijinal webp ile üretilen SVG'yi (PNG'ye çevrilmiş) yan yana tek görselde gösterir.
-// Kullanım: node arac/sema/karsilastir.js <id>... → arac/sema/cikti/kars-<id>.png (birden çoksa alt alta)
+// Kullanım: node arac/sema/karsilastir.js <id>... → arac/sema/cikti/kars-<id>.png (birden çoksa alt alta)  — TOPLU=ad ile toplu çıktı adı (eşzamanlı ajanlar çakışmasın)
 const fs = require('fs'), path = require('path'), { chromium } = require('playwright');
 const S = __dirname, ids = process.argv.slice(2);
 (async () => {
@@ -19,8 +19,8 @@ const S = __dirname, ids = process.argv.slice(2);
     const imgs = ids.map(i => 'data:image/png;base64,' + fs.readFileSync(path.join(S, 'cikti', 'kars-' + i + '.png')).toString('base64'));
     await pg.setContent('<body style="margin:0;background:#444"><div id="t" style="display:inline-flex;flex-direction:column;gap:6px">' + imgs.map(u => '<img src="' + u + '" style="display:block">').join('') + '</div></body>');
     await pg.waitForTimeout(200);
-    await (await pg.$('#t')).screenshot({ path: path.join(S, 'cikti', 'kars-toplu.png') });
-    console.log(path.join(S, 'cikti', 'kars-toplu.png'));
+    await (await pg.$('#t')).screenshot({ path: path.join(S, 'cikti', (process.env.TOPLU || 'kars-toplu') + '.png') });
+    console.log(path.join(S, 'cikti', (process.env.TOPLU || 'kars-toplu') + '.png'));
   } else console.log(path.join(S, 'cikti', 'kars-' + ids[0] + '.png'));
   await b.close();
 })();

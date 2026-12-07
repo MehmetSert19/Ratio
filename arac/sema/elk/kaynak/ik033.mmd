@@ -1,0 +1,10 @@
+%% renk: camgobegi
+flowchart TD
+  A["Amirden emir"] --> Q1{"Hukuka aykırı mı?"}
+  Q1 -->|Hayır| R1["Yerine getirir"]
+  Q1 -->|Evet| Q2{"Konusu suç mu?"}
+  Q2 -->|Evet| R2["Hiçbir suretle yapılmaz"]
+  Q2 -->|Hayır| R3["Yapmaz, emri verene bildirir"]
+  R3 --> Q3{"Amir yazılı ısrar etti mi?"}
+  Q3 -->|Hayır| R4["Emir uygulanmaz"]
+  Q3 -->|Evet| R5["Uygular; sorumluluk amirde"]

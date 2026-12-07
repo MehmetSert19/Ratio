@@ -68,3 +68,23 @@ body.t-harita .node rect{rx:0;ry:0}
 #sahne.t-harita{background:#fff;padding:8px}
 `,
 };
+// th***: THL şemaları (mermaid varsayılanına benzer) — Inter kalın, yuvarlak köşe, beyaz zemin; renk ailesi tema adında:
+// thl-lacivert | thl-kahve | thl-camgobegi | thl-gul | thl-mor. Sınıflar: :::k koyu (dolgu ana renk, beyaz yazı), :::a açık (açık dolgu, ana renk yazı); varsayılan beyaz kutu, ana renk kenar.
+{
+  const THL = { lacivert: ['#1F3B5F', '#EBF1F8', '#1F3B5F'], kahve: ['#6E4D44', '#F5EEE8', '#5A3B33'], camgobegi: ['#018292', '#E4F3F5', '#016F7C'], gul: ['#D81C60', '#FBE8EF', '#B3164F'], mor: ['#5F36B1', '#EFEAFA', '#5F36B1'] };
+  for (const [ad, [a, ac, ay]] of Object.entries(THL)) {
+    const t = 't-thl-' + ad;
+    module.exports['thl-' + ad] = { init: {
+      theme: 'base', fontFamily: 'Inter', flowchart: { curve: 'basis', htmlLabels: true, useMaxWidth: false, wrappingWidth: 220, padding: 14, nodeSpacing: 28, rankSpacing: 48 },
+      themeVariables: { fontFamily: 'Inter', fontSize: '16px', primaryColor: '#FFFFFF', primaryBorderColor: a, primaryTextColor: '#1F2328', lineColor: a, background: '#FFFFFF' } } };
+    module.exports._css += `
+#sahne.${t}{background:#fff;padding:8px}
+body.${t} .nodeLabel{font-family:Inter !important;font-weight:700;color:#1F2328;line-height:1.5}
+body.${t} .node rect{rx:6px;ry:6px;stroke-width:1.8px !important}
+body.${t} .flowchart-link{stroke-width:1.6px !important}
+body.${t} .k rect{fill:${a} !important;stroke:${a} !important}
+body.${t} .k .nodeLabel{color:#fff !important}
+body.${t} .a rect{fill:${ac} !important;stroke:${a} !important}
+body.${t} .a .nodeLabel{color:${ay} !important}`;
+  }
+}

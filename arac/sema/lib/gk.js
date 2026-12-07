@@ -17,7 +17,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 // Gloock'un en-dash'i kıl inceliğinde; başlıklarda tire Literata ile (orijinaldeki görünüm)
 const escB = s => esc(s).replace(/–/g, '<span style="font-family:Literata;font-weight:500">–</span>');
 const RENK = { p: [C.pembe, C.pembeK], y: [C.sari, C.sariK], w: [C.beyaz, C.pembeK] };
-const opt = o => Object.assign({ bf: 23.5, gf: 18.6, gl: 24.4, pad: '14px 20px 15px' }, o);
+const opt = o => Object.assign({ bf: 23.5, gf: 19.4, gl: 25.2, pad: '14px 20px 15px' }, o);
 
 function kart(k, varsayilan, o, ek = '') {
   const [b, g, r] = k, [bg, bd] = RENK[r || varsayilan];
@@ -40,7 +40,6 @@ function satir(kartlar, n, gap, o, renkFn, ek = '') {
 }
 
 function agac(o) {
-  if (!o.bf && Math.max(...(o.sutun || [o.kartlar.length])) >= 4) o.bf = 21.5;
   o = opt(o); const W = (o.w || 1100) / (o.k || 1), ic = W - 2 * M;
   const sut = o.sutun || [o.kartlar.length], gap = o.gap || 21.5, kokH = 61, ara = 47;
   const cx = n => [...Array(n)].map((_, i) => M + (ic - (n - 1) * gap) / n * (i + .5) + gap * i);
