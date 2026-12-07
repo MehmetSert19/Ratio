@@ -69,9 +69,9 @@ body.t-harita .node rect{rx:0;ry:0}
 `,
 };
 // th***: THL şemaları (mermaid varsayılanına benzer) — Inter kalın, yuvarlak köşe, beyaz zemin; renk ailesi tema adında:
-// thl-lacivert | thl-kahve | thl-camgobegi | thl-gul | thl-mor. Sınıflar: :::k koyu (dolgu ana renk, beyaz yazı), :::a açık (açık dolgu, ana renk yazı); varsayılan beyaz kutu, ana renk kenar.
+// thl-lacivert | thl-kahve | thl-camgobegi | thl-gul | thl-mor | thl-yesil | thl-mavi | thl-zumrut | thl-kirmizi. Sınıflar: :::k koyu (dolgu ana renk, beyaz yazı), :::a açık (açık dolgu, ana renk yazı); varsayılan beyaz kutu, ana renk kenar.
 {
-  const THL = { lacivert: ['#1F3B5F', '#EBF1F8', '#1F3B5F'], kahve: ['#6E4D44', '#F5EEE8', '#5A3B33'], camgobegi: ['#018292', '#E4F3F5', '#016F7C'], gul: ['#D81C60', '#FBE8EF', '#B3164F'], mor: ['#5F36B1', '#EFEAFA', '#5F36B1'] };
+  const THL = { lacivert: ['#1F3B5F', '#EBF1F8', '#1F3B5F'], kahve: ['#6E4D44', '#F5EEE8', '#5A3B33'], camgobegi: ['#018292', '#E4F3F5', '#016F7C'], gul: ['#D81C60', '#FBE8EF', '#B3164F'], mor: ['#5F36B1', '#EFEAFA', '#5F36B1'], yesil: ['#568C2E', '#EEF5E7', '#4A7A27'], mavi: ['#283492', '#E8EAF6', '#283492'], zumrut: ['#00695C', '#E0F2EF', '#00695C'], kirmizi: ['#B71C1C', '#F9E9E7', '#B71C1C'] };
   for (const [ad, [a, ac, ay]] of Object.entries(THL)) {
     const t = 't-thl-' + ad;
     module.exports['thl-' + ad] = { init: {
@@ -85,6 +85,7 @@ body.${t} .flowchart-link{stroke-width:1.6px !important}
 body.${t} .k rect{fill:${a} !important;stroke:${a} !important}
 body.${t} .k .nodeLabel{color:#fff !important}
 body.${t} .a rect{fill:${ac} !important;stroke:${a} !important}
-body.${t} .a .nodeLabel{color:${ay} !important}`;
+body.${t} .a .nodeLabel{color:${ay} !important}
+body.${t} .edgeLabel,body.${t} .edgeLabel p,body.${t} .labelBkg{background-color:#F3E5F5 !important;font-family:Inter !important;font-weight:700;color:#C9A2D6 !important}`;
   }
 }

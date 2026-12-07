@@ -9,6 +9,7 @@
 //   %% yazi: 16                  yazı boyutu (px, mermaid birimi)
 //   %% min: 130                  kutu metninin en küçük genişliği (orijinaldeki eş genişlikli kutular)
 //   %% yer: SIMPLE               ELK nodePlacementStrategy (varsayılan NETWORK_SIMPLEX; BRANDES_KOEPF | NETWORK_SIMPLEX | LINEAR_SEGMENTS | SIMPLE)
+//   %% oksil: B-C D-E-1         bu kenarların uç okunu kaldır (-n: aynı çift arasındaki n. kenar) (geri ok için: B <-.-> C + oksil: B-C)
 //   %% sira: 1                   ELK considerModelOrder/forceNodeModelOrder (tanım sırası korunur)
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
@@ -56,11 +57,12 @@ function boyut(id) {
       themeCSS: `.node .label div{min-width:${+(ayar("min") || ayar("sar") || 128)}px} .node:has(polygon) .label div{min-width:0}`,
     };
     try {
-      const r = await pg.evaluate(async ({ kaynak, init, id, P, gen }) => {
+      const r = await pg.evaluate(async ({ kaynak, init, id, P, gen, oksil }) => {
         mermaid.initialize(init);
         const { svg } = await mermaid.render('m' + id, kaynak);
         const kap = document.getElementById('kap'); kap.innerHTML = svg;
         const s = kap.querySelector('svg');
+        for (const k of oksil) { const [a, c, n] = k.split('-'); s.querySelectorAll(n ? `path[data-id="L_${a}_${c}_${n}"]` : `path[data-id^="L_${a}_${c}_"]`).forEach(e => e.removeAttribute('marker-end')); }
         // gölge: süzgeç (PDF'te bitmap olur) yerine kaydırılmış düz şekil
         const st = document.createElementNS('http://www.w3.org/2000/svg', 'style');
         st.textContent = '*{filter:none !important}'; s.appendChild(st);
@@ -80,7 +82,7 @@ function boyut(id) {
         s.setAttribute('width', gen); s.setAttribute('height', (vb.height * k).toFixed(1)); s.removeAttribute('style');
         s.style.background = '#FFFFFF';
         return { html: s.outerHTML, w: gen, h: Math.round(vb.height * k), k };
-      }, { kaynak, init, id, P, gen });
+      }, { kaynak, init, id, P, gen, oksil: (ayar('oksil') ? (new RegExp('^%% oksil:(.*)$', 'm').exec(kaynak)[1].trim().split(/\s+/)) : []) });
       fs.writeFileSync(path.join(S, 'tanim', id + '.html'), `<!-- tema: html (üretildi: arac/sema/elk/onciz.js ← elk/kaynak/${id}.mmd; elle düzenlemeyin) -->\n<div style="display:inline-block;background:#fff">${r.html}</div>\n`);
       console.log(`${id}\t${r.w}x${r.h}\tölçek ${r.k.toFixed(2)}${ob ? `\torijinal ${ob.w}x${ob.h}` : ''}`);
     } catch (e) { console.log(`${id}\tHATA ${String(e.message).split('\n')[0]}`); }
