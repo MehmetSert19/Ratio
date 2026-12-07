@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Kıyı devletinin içsulardaki yabancı ticaret gemisine yetkileri", kartlar: [["A) İdare hukukundan doğan yetkiler", ["Liman ve seyir güvenliği düzenlemeleri", "Seferden men"]], ["B-C) Hukuki yargı yetkisi", ["Gemideki kişi/mallarla ilgili ihtilaflar", "Gemiyle ilgili ihtilaflar, ihtiyati tedbir/haciz"]], ["D) Cezai yargı yetkisi", ["Kamu düzeni kriteri", "Sığınma"]]] });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "İhtiyati haciz kararından sonra süreç", kartlar: [["Karar (mahkeme)", ["3 iş günü içinde infaz talebi"]], ["İcra dairesi derhal uygular", ["Seferden men + yediemin", "Sahil güvenlik/emniyet, liman, gümrüğe bildirim", "İlk iş günü sicil/konsolosluğa bildirim"]], ["Serbest bırakma", ["m.1370 değerin depo edilmesi", "m.1371 haczin kaldırılması"]]] });

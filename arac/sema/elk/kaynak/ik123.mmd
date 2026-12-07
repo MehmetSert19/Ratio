@@ -1,0 +1,8 @@
+%% renk: ada
+flowchart TD
+  A["İdari eylem / zarar"] --> B["Öğrenmeden 1 yıl, her halde 5 yıl"] --> C["İdareye zorunlu başvuru"] --> Q{"İdarenin cevabı"}
+  Q -->|"Açık ret (kısmen/tamamen)"| D["Tebliğden 60 gün"]
+  Q -->|60 gün sessizlik| E["Zımni ret: 60 gün"]
+  G["Görevsiz yargıda ret"] -->|Başvuru şartı aranmaz| T["Tam yargı davası"]
+  D --> T
+  E --> T

@@ -1,0 +1,8 @@
+%% renk: ada
+flowchart TD
+  A["Hakkı ihlal eden idari işlem"] --> B["Doğrudan tam yargı davası"] --> B1["Tebliğden 60 gün"]
+  A --> C["İptal + tam yargı birlikte"]
+  A --> D["Önce iptal davası"] --> D1["Kararın tebliğinden 60 gün"]
+  A --> E["İşlemin icrasından doğan zarar"] --> E1["İcra tarihinden 60 gün"]
+  D1 --> T["Tam yargı davası"]
+  E1 --> T

@@ -1,0 +1,11 @@
+%% renk: ada
+flowchart TD
+  A["İşlemin tebliği"] --> B["Dava süresi işlemeye başlar"] --> C["Süre içinde üst makama başvuru"]
+  C --> D["Dava süresi DURUR"]
+  C -.->|Üst varken işlemi yapana başvuru| E["Süre DURMAZ"]
+  D --> Q{"60 gün içinde cevap?"}
+  Q -->|Açık ret| F["Ret tebliği"]
+  Q -->|Cevap yok| G["Zımni ret (60. gün)"]
+  F --> H["Süre kaldığı yerden işler"]
+  G --> H
+  H --> I["Kalan süre içinde dava"]

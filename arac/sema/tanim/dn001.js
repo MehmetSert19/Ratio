@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Deniz alanları (kıyıdan açığa)", kartlar: [["Ulusal yetki alanları", ["İçsular: tam egemenlik", "Karasuları: egemenlik + zararsız geçiş"]], ["Fonksiyonel yetki alanları", ["Bitişik bölge: gümrük, maliye, sağlık, muhacerat kontrolü", "Kıta sahanlığı: doğal kaynaklar üzerinde egemen haklar", "MEB: ekonomik amaçlı egemen haklar"]], ["Ulusal yetki dışı alanlar", ["Açık deniz: serbesti, bayrak devleti", "Uluslararası deniz yatağı: insanlığın ortak mirası"]]] });

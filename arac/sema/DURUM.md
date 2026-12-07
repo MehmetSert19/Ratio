@@ -484,3 +484,13 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ik113 | tamam | 13.2 KB |  |
 | ik114 | tamam | 14.8 KB |  |
 | ik118 | tamam | 13.4 KB |  |
+| ik115 | tamam | 17.1 KB |  |
+| ik116 | tamam | 18.7 KB |  |
+| ik117 | tamam | 21.1 KB | SVG orijinalden uzun (1675/1450 px); yapı ve metin aynı. |
+| ik119 | tamam | 21.9 KB |  |
+| ik121 | tamam | 14.7 KB |  |
+| ik120 | tamam | 21.7 KB | SVG orijinalden uzun (1812/1448 px), kutular daha büyük; yapı ve metin aynı. |
+| ik122 | tamam | 16.1 KB |  |
+| ik123 | tamam | 18.6 KB |  |
+| ik124 | tamam | 17.7 KB |  |
+| ik125 | tamam | 15.4 KB |  |

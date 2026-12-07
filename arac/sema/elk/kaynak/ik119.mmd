@@ -1,0 +1,9 @@
+%% renk: ada
+flowchart TD
+  A["İşlem/eylem için başvuru"] --> Q1{"60 gün içinde cevap?"}
+  Q1 -->|Cevap yok| B["Zımni ret"] --> B1["60. günden itibaren dava süresi"] --> Q3{"Dava açılmadı / süreden ret?"}
+  Q3 -->|Sonra geç cevap| B2["Cevap tebliğinden 60 gün"]
+  Q1 -->|Kesin ret| C["Tebliğden dava süresi"]
+  Q1 -->|Kesin olmayan cevap| Q2{"İlgilinin tercihi"}
+  Q2 -->|Ret say| D["Dava aç"]
+  Q2 -->|Kesin cevabı bekle| E["Süre işlemez (en çok 6 ay)"]

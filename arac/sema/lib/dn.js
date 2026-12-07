@@ -38,11 +38,11 @@ function agac(o) {
 function cubuk(o) {
   const max = Math.max(...o.satirlar.map(s => s[1])), x0 = 379, L = o.L || 557;
   let h = `<div style="padding:${o.ust || 22}px 0 0 25px;font:700 21px/30px Inter;color:${C.lac};letter-spacing:-.003em">${esc(o.baslik)}</div>`;
-  h += `<div style="padding-top:${o.ara || 7}px">`;
+  h += `<div style="padding-top:${o.ara || 9}px">`;
   o.satirlar.forEach((s, i) => {
     const bw = Math.max(5, s[1] / max * L), r = s[2] || ['m', 'a', 'y'][i % 3];
     h += `<div style="position:relative;height:40.5px;font:400 19.5px/40.5px Inter;color:${C.yazi}">`
-      + `<div style="position:absolute;right:${1092 - 363 - 4}px;white-space:nowrap;text-align:right">${esc(s[0])}</div>`
+      + `<div style="position:absolute;left:10px;width:${363 - 10}px;display:flex;justify-content:flex-end;overflow:hidden;white-space:nowrap"><span>${esc(s[0])}</span></div>`
       + `<div style="position:absolute;left:${x0}px;top:7.5px;width:${bw}px;height:26px;border-radius:4px;background:${C.bar[r]}"></div>`
       + `<div style="position:absolute;left:${x0 + bw + 11}px;font-weight:600;white-space:nowrap">${esc(s[3] || String(s[1]))}</div></div>`;
   });

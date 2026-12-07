@@ -1,0 +1,11 @@
+%% renk: ada
+flowchart TD
+  A["Dava açıldı: işlem yürür"] --> B["YD talebi"] --> Q1{"Dilekçeden yerinde değil mi?"}
+  Q1 -->|Evet| C["Savunmasız ret"]
+  Q1 -->|Hayır| Q2{"Etkisi tükenecek işlem mi?"}
+  Q2 -->|Evet| D["Savunmasız YD mümkün"]
+  Q2 -->|Hayır| E["Savunma alınır / süre geçer"] --> Q3{"Açık hukuka aykırılık + telafisi güç zarar?"}
+  Q3 -->|İkisi birlikte| F["Gerekçeli YD kararı"]
+  Q3 -->|Hayır| G["YD isteminin reddi"]
+  F --> H["7 gün içinde itiraz"]
+  G --> H

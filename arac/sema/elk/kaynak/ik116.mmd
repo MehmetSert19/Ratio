@@ -1,0 +1,8 @@
+%% renk: ada
+flowchart TD
+  A["İdari işlem"] --> Q{"İşlem türü?"}
+  Q -->|Bireysel işlem| B["Tebliği izleyen gün"]
+  Q -->|Düzenleyici işlem| C["Yayım/ilanı izleyen gün"] --> C1["Uygulama işlemiyle yeniden başlar"]
+  Q -->|Usulüne uygun tebliğ yok| D["Öğrenme (ıttıla) tarihi"]
+  Q -->|Adresi belirsiz, ilan| E["Son ilandan 15 gün sonra"]
+  Q -->|Yok hükmünde işlem| F["Süre aranmaz"]
