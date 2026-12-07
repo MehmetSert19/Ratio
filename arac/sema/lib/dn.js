@@ -26,7 +26,7 @@ function kart(k, r, o) {
     + (o.numara && /^\d+\. /.test(k[0])
       ? `<div style="display:flex;gap:6px;padding-left:11px;margin-top:5px;font:700 ${o.bf || 19}px/${o.bl || 24}px Inter;letter-spacing:-.003em"><span style="color:#3160AC">${k[0].split(' ')[0]}</span><span>${esc(k[0].replace(/^\S+ /, ''))}</span></div>`
       : `<div style="font:700 ${o.bf || 19}px/${o.bl || 25}px Inter;letter-spacing:-.003em">${esc(k[0])}</div>`)
-    + (mad ? `<div style="font:400 ${o.gf || 18.1}px/${o.gl || 24}px Literata;margin-top:${o.bm || 6}px">${mad}</div>` : '') + '</div>';
+    + (mad ? `<div style="font:400 ${o.gf || 18.1}px/${o.gl || 24}px Literata;letter-spacing:-.007em;margin-top:${o.bm || 6}px">${mad}</div>` : '') + '</div>';
 }
 
 function agac(o) {

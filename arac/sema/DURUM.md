@@ -508,14 +508,14 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn001 | tamam | 30.7 KB |  |
 | dn003 | tamam | 15.1 KB |  |
 | dn004 | tamam | 20.8 KB |  |
-| dn005 | tamam | 27.0 KB |  |
-| dn006 | tamam | 25.6 KB |  |
+| dn005 | tamam | 27.2 KB |  |
+| dn006 | tamam | 25.3 KB |  |
 | dn007 | tamam | 10.4 KB |  |
 | dn008 | tamam | 18.1 KB |  |
 | dn009 | tamam | 18.9 KB |  |
 | dn011 | tamam | 11.3 KB | Orijinalde sol başı kırpık etiket aynen (iddia…). |
 | dn012 | tamam | 12.1 KB |  |
-| dn013 | tamam | 28.2 KB |  |
+| dn013 | tamam | 28.0 KB |  |
 | dn014 | tamam | 23.1 KB |  |
 | dn015 | tamam | 28.2 KB |  |
 | dn016 | tamam | 9.5 KB |  |
@@ -532,7 +532,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn031 | tamam | 20.9 KB |  |
 | dn032 | tamam | 13.7 KB | Orijinalde sol başı kırpık etiket aynen (ası…). |
 | dn033 | tamam | 27.6 KB |  |
-| dn035 | tamam | 25.0 KB |  |
+| dn035 | tamam | 24.9 KB |  |
 | dn036 | tamam | 14.0 KB | Orijinalde sol başı kırpık etiket aynen (…eniz). |
 | dn037 | tamam | 11.8 KB |  |
 | dn038 | tamam | 24.6 KB |  |
@@ -553,14 +553,14 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn091 | tamam | 22.2 KB |  |
 | dn092 | tamam | 13.2 KB |  |
 | dn093 | tamam | 12.1 KB |  |
-| dn094 | tamam | 27.7 KB |  |
+| dn094 | tamam | 27.8 KB |  |
 | dn050 | tamam | 29.3 KB | Orijinalde üç başlıkta da '1.' numarası; aynen. |
 | dn051 | tamam | 21.9 KB |  |
 | dn052 | tamam | 31.7 KB |  |
 | dn053 | tamam | 16.4 KB |  |
 | dn054 | tamam | 28.9 KB |  |
 | dn055 | tamam | 30.5 KB |  |
-| dn056 | tamam | 33.8 KB |  |
+| dn056 | tamam | 33.9 KB |  |
 | dn057 | tamam | 28.2 KB |  |
 | dn059 | tamam | 14.9 KB |  |
 | dn060 | tamam | 33.0 KB |  |
@@ -569,13 +569,13 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn065 | tamam | 25.8 KB |  |
 | dn066 | tamam | 34.1 KB |  |
 | dn067 | tamam | 10.8 KB |  |
-| dn068 | tamam | 21.3 KB |  |
+| dn068 | tamam | 21.4 KB |  |
 | dn069 | tamam | 11.2 KB |  |
 | dn070 | tamam | 36.2 KB |  |
 | dn072 | tamam | 13.2 KB |  |
 | dn073 | tamam | 11.0 KB |  |
 | dn074 | tamam | 7.7 KB |  |
-| dn075 | tamam | 28.0 KB |  |
+| dn075 | tamam | 27.7 KB |  |
 | dn076 | tamam | 35.2 KB |  |
 | dn077 | tamam | 25.7 KB |  |
 | dn078 | tamam | 29.9 KB |  |
