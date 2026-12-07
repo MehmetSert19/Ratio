@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').cubuk({ w: 1062, h: 252, x0: 411, x1: 1019, y0: 76.5, ara: 47, izgara: 3, a0: 45, a1: 241, satirlar: [["1876 mutlak veto", 3], ["1909 geciktirici veto", 2], ["1921 veto yok", 0], ["1924 geri gönderme", 1]], ek: '<div style="position:absolute;left:19px;top:3px;font:400 24px/30px Gloock;color:#161C2C;letter-spacing:-.01em;white-space:nowrap">çoğunluk, 0 = veto yok)</div>' });

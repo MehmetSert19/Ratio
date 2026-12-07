@@ -75,7 +75,10 @@ function zaman(o) {
 
 function cubuk(o) {
   const { x0, x1 } = o, y0 = o.y0, ara = o.ara, max = o.max || Math.max(...o.satirlar.map(s => s[1]));
-  let h = `<div style="position:absolute;left:${x0}px;width:${x1 - x0}px;top:${o.a0 ?? 12}px;height:${(o.a1 ?? o.h - 12) - (o.a0 ?? 12)}px;background:${o.alan || '#D8DEE7'}"></div>`;
+  const a0 = o.a0 ?? 12, a1 = o.a1 ?? o.h - 11;
+  // izgara: n bölmeli dikey ızgara çizgileri (gri alan yerine)
+  let h = o.izgara ? [...Array(o.izgara + 1)].map((_, k) => `<div style="position:absolute;left:${x0 + k * (x1 - x0) / o.izgara - .75}px;width:1.5px;top:${a0}px;height:${a1 - a0}px;background:#D3D9E2"></div>`).join('')
+    : `<div style="position:absolute;left:${x0}px;width:${x1 - x0}px;top:${a0}px;height:${a1 - a0}px;background:${o.alan || '#D8DEE7'}"></div>`;
   o.satirlar.forEach(([t, v], i) => {
     const y = y0 + i * ara, bw = (x1 - x0) * v / max, bh = o.bh || 27;
     h += `<div style="position:absolute;right:${o.w - x0 + (o.ex ?? 15)}px;top:${y - 15}px;font:400 ${o.f || 20.6}px/30px Literata;color:${C.yazi};white-space:nowrap">${esc(t)}</div>`

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').cubuk({ w: 1005, h: 454, x0: 354, x1: 962, y0: 44, ara: 47.1, izgara: 4, satirlar: [["Seçim dönemi / aynı gün", 4], ["Seçimlerin yenilenmesi (fesih)", 4], ["Atamalar ve Senato onayı", 4], ["Yüksek yargıya atama", 4], ["Denetim yolları ve impeachment", 3], ["Bütçe", 3], ["Uluslararası sözleşmeler", 3], ["Parti bağı", 2], ["Veto / geri gönderme", 1]] });

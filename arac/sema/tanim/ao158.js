@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').cubuk({ alan: '#E5E9EF', w: 1100, h: 252, x0: 459, x1: 1037, y0: 42, ara: 44.5, bh: 24, f: 18.6, vf: 17.5, a1: 242, satirlar: [["İlan: en çok 6 ay", 180], ["Her uzatma: en çok 4 ay", 120], ["AL CBK'nin Mecliste karara bağlanması: 3 ay", 90], ["L KHK görüşmesi (2017 öncesi): en geç 30 gün", 30], ["ısyonda görüşme (2017 öncesi): en geç 20 gün", 20]] });

@@ -771,3 +771,14 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao149 | tamam | 8.2 KB |  |
 | ao153 | tamam | 6.0 KB |  |
 | ao157 | tamam | 5.7 KB |  |
+| ao069 | tamam | 11.3 KB |  |
+| ao080 | tamam | 10.3 KB |  |
+| ao107 | tamam | 15.8 KB | Üstte orijinalde kırpılmış başlık parçası ("çoğunluk, 0 = veto yok)") olduğu gibi aktarıldı. |
+| ao115 | tamam | 7.8 KB |  |
+| ao127 | tamam | 7.0 KB |  |
+| ao136 | tamam | 12.4 KB |  |
+| ao138 | tamam | 8.2 KB |  |
+| ao139 | tamam | 19.8 KB |  |
+| ao148 | tamam | 13.8 KB |  |
+| ao158 | tamam | 19.8 KB | Orijinalde soldan kırpılmış etiketler yalnız görünen kısmıyla yazıldı; gri alan dokusu düz dolgu. |
+| ao166 | tamam | 18.8 KB | Orijinalde soldan kırpılmış etiketler yalnız görünen kısmıyla yazıldı. |

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').cubuk({ w: 1100, h: 253, x0: 455, x1: 1036, y0: 41, ara: 44.9, bh: 24, f: 18.6, vf: 17.5, a0: 11, a1: 243, satirlar: [["Toplantı yeter sayısı (1/3)", 200], ["Asgari karar yeter sayısı (1/4 + 1)", 151], ["Salt çoğunluk (önerge, ısrar)", 301], ["in yenilenmesi, anayasa değişikliği alt sınırı)", 360], ["3 (Yüce Divan, anayasa değişikliği doğrudan)", 400]] });
