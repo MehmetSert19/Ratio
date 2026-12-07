@@ -1,0 +1,6 @@
+%% renk: camgobegi
+flowchart LR
+  A["Boş kadro"] --> Q{"Atama yapılsın mı?"}
+  Q -->|Takdir yetkisi| B["Atama için harekete geçme"] --> C["Bağlı yetki başlar"]
+  C --> D["Nitelikli ve sınavı kazananlar"] --> E["Sırayla atama zorunlu"]
+  C -->|Yasak| F["Tutum-davranışa göre seçim"]
