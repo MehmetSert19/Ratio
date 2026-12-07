@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Türk karasularında yargı yetkisi", kartlar: [["A) Ticaret gemileri", ["a) Hukuki yargı yetkisi: tam", "b) Cezai yargı yetkisi: mülkilik, sınırsız", "c) Örnek Yargıtay kararları"]], ["B) Savaş ve ticari olmayan devlet gemileri", ["Yargı bağışıklığı (kural)", "1926 Brüksel, 1983 Yönetmelik", "5718 s. MÖHUK m.49, TTK m.935"]]] });

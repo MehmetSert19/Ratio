@@ -21,7 +21,9 @@ function kart(k, r, o) {
   const [bd, bg] = C[r];
   const mad = (k[1] || []).map(m => `<div style="position:relative;padding-left:22px;margin-top:${o.ma || 3}px"><span style="position:absolute;left:0;top:${o.nokta || 9}px;width:6px;height:6px;border-radius:50%;background:#2F5AA0"></span>${esc(m)}</div>`).join('');
   return `<div style="box-sizing:border-box;flex:1;min-width:0;background:${bg};border:2px solid ${bd};border-top-width:6px;border-radius:9px;padding:${o.kp || '12px 16px 16px'};color:${C.yazi}">`
-    + `<div style="font:700 ${o.bf || 19}px/${o.bl || 25}px Inter;letter-spacing:-.003em">${esc(k[0])}</div>`
+    + (o.numara && /^\d+\. /.test(k[0])
+      ? `<div style="display:flex;gap:6px;padding-left:11px;margin-top:5px;font:700 ${o.bf || 19}px/${o.bl || 24}px Inter;letter-spacing:-.003em"><span style="color:#3160AC">${k[0].split(' ')[0]}</span><span>${esc(k[0].replace(/^\S+ /, ''))}</span></div>`
+      : `<div style="font:700 ${o.bf || 19}px/${o.bl || 25}px Inter;letter-spacing:-.003em">${esc(k[0])}</div>`)
     + (mad ? `<div style="font:400 ${o.gf || 18.3}px/${o.gl || 24}px Literata;margin-top:${o.bm || 6}px">${mad}</div>` : '') + '</div>';
 }
 

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Kabotaj Kanunu (815 s.)", kartlar: [["Taşıma ve seyrüsefer ticareti", ["Yalnız Türk bayraklı gemiler ve Türkler", "Geçici Türk bayrağı (en çok 2 yıl): yararlanır", "Geçici yabancı bayraklı Türk gemisi: yararlanamaz"]], ["Yabancı gemiler", ["Yurt dışından getirdiğini Türk limanına çıkarabilir", "Türk limanından yurt dışına yük/yolcu alabilir"]], ["Türklere ayrılan diğer işler", ["Avcılık, kum-çakıl çıkarma", "Kurtarma, dalgıçlık, kılavuzluk, kaptanlık"]]] });

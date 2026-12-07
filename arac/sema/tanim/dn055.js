@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Türk karasularında cezai yargı", kartlar: [["Dayanak", ["2674 s. K. m.1: karasuları ülkeye dahil", "TCK m.8: mülkilik (yarı mülkilik)"]], ["Kapsam", ["Uyrukluğa bakılmaksızın tüm suçlar", "Fail sonradan gelirse gemi durdurulabilir", "TCK m.9: yeniden yargılama (non bis in idem)"]], ["Uyumsuzluk", ["BMDHS m.27/5 ile çatışma", "Bayrak kanunu ile çatışma", "Yazar: TCK ve CMK değişmeli"]]] });

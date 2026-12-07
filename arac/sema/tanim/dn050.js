@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Kurallara uymayan savaş gemisine karşı kademeli tepki", kartlar: [["1. Bilgilendirme ve uyum talebi", ["Bayrak devletine bilgi", "Kanunlara uyma talebi"]], ["1. Karasularını derhal terk talebi", ["1958 m.23; 1982 m.30"]], ["1. Direnme halinde kuvvet", ["Makul ölçüde, düzeni sağlamakla sınırlı", "Silah kullanımında meşru müdafaa"]]], numara: true, bm: 9 });

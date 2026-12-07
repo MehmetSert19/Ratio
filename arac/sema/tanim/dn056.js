@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Savaş/ticari olmayan devlet gemileri – Türk mevzuatı", kartlar: [["1926 Brüksel Sözleşmesi", ["Ticari devlet gemisi: bağışıklık yok", "Savaş ve kamu hizmeti gemisi: bağışık"]], ["1983 Yönetmeliği (83/7467)", ["m.33: terke davet", "m.7: zararın Türk mahkemesince tespiti"]], ["5718 s. MÖHUK m.49", ["Özel hukuk ilişkisinde bağışıklık yok"]], ["TTK m.935 (eski m.822)", ["Çatma, kurtarma, yardımda savaş gemisine de uygulanır"]]] });
