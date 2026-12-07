@@ -174,3 +174,27 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | cz033 | tamam | 22.5 KB |  |
 | cz034 | tamam | 20.5 KB |  |
 | cz035 | tamam | 16.8 KB |  |
+| gk001 | tamam | 31.3 KB |  |
+| gk002 | tamam | 25.4 KB |  |
+| gk003 | tamam | 23.0 KB |  |
+| gk004 | tamam | 33.2 KB |  |
+| gk005 | tamam | 20.1 KB |  |
+| gk006 | tamam | 28.8 KB |  |
+| gk007 | tamam | 16.9 KB |  |
+| gk008 | tamam | 34.6 KB |  |
+| gk009 | tamam | 20.0 KB |  |
+| gk010 | tamam | 45.1 KB | Orijinalde ilk tarih kırpılmış (“ruluş – M.Ö. 509”); tam hâli “Kuruluş – M.Ö. 509” yazıldı, tuval 1110 px. |
+| gk011 | tamam | 15.9 KB |  |
+| gk012 | tamam | 24.0 KB |  |
+| gk013 | tamam | 44.6 KB |  |
+| gk014 | tamam | 20.2 KB |  |
+| gk015 | tamam | 25.6 KB |  |
+| gk016 | tamam | 18.7 KB |  |
+| gk017 | tamam | 37.8 KB |  |
+| gk018 | tamam | 13.6 KB |  |
+| gk019 | tamam | 33.1 KB |  |
+| gk020 | tamam | 30.9 KB |  |
+| gk021 | tamam | 22.5 KB |  |
+| gk022 | tamam | 24.3 KB |  |
+| gk023 | tamam | 26.0 KB |  |
+| gk024 | tamam | 24.0 KB | Gloock’ta “+” glifi yok; orijinaldeki gibi yedek yazıyla küçük görünür. |
