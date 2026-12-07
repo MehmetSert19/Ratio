@@ -756,3 +756,18 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao034 | tamam | 47.9 KB |  |
 | ao035 | tamam | 35.8 KB |  |
 | ao059 | tamam | 13.7 KB | Gri alandaki ince dikey doku çizilmedi (düz dolgu). |
+| ao048 | tamam | 5.0 KB |  |
+| ao055 | tamam | 8.9 KB |  |
+| ao058 | tamam | 4.9 KB |  |
+| ao066 | tamam | 5.2 KB |  |
+| ao083 | tamam | 4.9 KB |  |
+| ao089 | tamam | 4.6 KB |  |
+| ao091 | tamam | 5.2 KB |  |
+| ao099 | tamam | 4.0 KB |  |
+| ao102 | tamam | 7.1 KB |  |
+| ao105 | tamam | 5.4 KB |  |
+| ao119 | tamam | 7.9 KB |  |
+| ao142 | tamam | 6.0 KB |  |
+| ao149 | tamam | 8.2 KB |  |
+| ao153 | tamam | 6.0 KB |  |
+| ao157 | tamam | 5.7 KB |  |
