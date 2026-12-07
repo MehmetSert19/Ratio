@@ -409,3 +409,8 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | gk105 | tamam | 31.9 KB |  |
 | gk106 | tamam | 24.2 KB |  |
 | gk107 | tamam | 29.0 KB |  |
+| ik071 | tamam | 14.6 KB |  |
+| ik072 | tamam | 14.5 KB |  |
+| ik073 | tamam | 14.7 KB |  |
+| ik074 | tamam | 18.6 KB | ELK yerleşimi orijinalden daha geniş/uzun (alt kutular kaydırılmış); metin ve bağlantılar aynı. |
+| ik076 | tamam | 11.1 KB |  |
