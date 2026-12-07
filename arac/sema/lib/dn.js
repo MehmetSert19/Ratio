@@ -4,7 +4,7 @@
 // dn.cubuk({ baslik, satirlar: [['etiket', değer, renk?], ...] })     renk sırayla lacivert, altın, yeşil
 // dn.cerceve(icHtml, { h })                                         düz çerçeve (çizimler için)
 const C = {
-  lac: '#1D3873', cer: '#C6D4E2', yazi: '#1C1F26',
+  lac: '#1D3873', cer: "#BFD0E0", yazi: '#1C1F26',
   m: ['#3160AC', '#E4EEFA'], a: ['#B57A08', '#FDF2DA'], y: ['#287E4A', '#E3F6EA'],
   bar: { m: '#1D3873', a: '#B57A08', y: '#287E4A' },
 };
@@ -14,7 +14,7 @@ const SIRA = 'may';
 function cerceve(ic, o = {}) {
   const w = o.w || 1100;
   return `<div style="width:${w}px;background:#fff;padding:4px;box-sizing:border-box;${o.h ? `height:${o.h}px;` : ''}">`
-    + `<div style="box-sizing:border-box;height:100%;border:1.5px solid ${C.cer};border-radius:16px;background:#fff;position:relative;padding:${o.pad || '0'}">${ic}</div></div>`;
+    + `<div style="box-sizing:border-box;height:100%;border:2px solid ${C.cer};border-radius:16px;background:#fff;position:relative;padding:${o.pad || '0'}">${ic}</div></div>`;
 }
 
 function kart(k, r, o) {
@@ -46,7 +46,7 @@ function cubuk(o) {
       + `<div style="position:absolute;left:${x0}px;top:7.5px;width:${bw}px;height:26px;border-radius:4px;background:${C.bar[r]}"></div>`
       + `<div style="position:absolute;left:${x0 + bw + 11}px;font-weight:600;white-space:nowrap">${esc(s[3] || String(s[1]))}</div></div>`;
   });
-  return cerceve(h + `</div><div style="height:${o.alt || 22}px"></div>`, o);
+  return cerceve(h + `</div><div style="height:${o.alt || 34}px"></div>`, o);
 }
 
 module.exports = { agac, cubuk, cerceve, kart, esc, C };

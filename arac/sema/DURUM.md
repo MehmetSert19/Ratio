@@ -479,3 +479,8 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ik108 | tamam | 14.5 KB |  |
 | ik109 | tamam | 18.7 KB |  |
 | ik111 | tamam | 16.5 KB |  |
+| ik110 | tamam | 15.3 KB |  |
+| ik112 | tamam | 18.2 KB |  |
+| ik113 | tamam | 13.2 KB |  |
+| ik114 | tamam | 14.8 KB |  |
+| ik118 | tamam | 13.4 KB |  |
