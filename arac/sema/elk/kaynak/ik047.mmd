@@ -1,0 +1,8 @@
+%% renk: seftali
+flowchart TD
+  A["İhtiyaç duyan idare yazılı başvurur"] --> Q{"Mal sahibi idare"}
+  Q -->|Muvafakat| B["İrtifak kurulur"]
+  Q -->|Ret / 60 gün sessiz| C["Danıştay ilgili dairesi"] --> D["2 ayda kesin karar"]
+  B --> E["Kamulaştırılmış sayılır"]
+  D --> E
+  E -->|Amaç dışı kullanım| F["KK m. 23 geri alma"]

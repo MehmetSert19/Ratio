@@ -327,3 +327,9 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | gk074 | tamam | 26.0 KB |  |
 | gk075 | tamam | 26.4 KB |  |
 | gk076 | tamam | 20.7 KB |  |
+| rc001 | tamam | 25.5 KB | Üstteki yatay çizgi (sayfa kırpıntısı) aktarılmadı. |
+| rc002 | tamam | 28.2 KB | Üstteki yatay çizgi (sayfa kırpıntısı) aktarılmadı. |
+| rc003 | tamam | 19.6 KB | Üstteki yatay çizgi (sayfa kırpıntısı) aktarılmadı. |
+| rc004 | tamam | 19.8 KB | Üstteki yatay çizgi (sayfa kırpıntısı) aktarılmadı. |
+| rc005 | tamam | 18.8 KB | Üstteki yatay çizgi (sayfa kırpıntısı) aktarılmadı. |
+| rc006 | tamam | 22.5 KB | Üstteki yatay çizgi (sayfa kırpıntısı) aktarılmadı. |
