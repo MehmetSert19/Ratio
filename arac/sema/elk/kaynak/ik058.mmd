@@ -1,0 +1,8 @@
+%% renk: lila
+flowchart TD
+  A["Düzenleme taslağı"] --> Q{"Etkisi 10 milyon TL üstü mü?"}
+  A --> M["Milli güvenlik: DEA aranmaz"]
+  Q -->|"Evet (kanun/KHK)"| B["DEA zorunlu"]
+  Q -->|Hayır| C["Kısmi Etki Analizi"]
+  B --> D["Problem, hedef, alternatif, etki"]
+  C --> D

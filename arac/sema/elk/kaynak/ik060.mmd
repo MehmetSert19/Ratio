@@ -1,0 +1,13 @@
+%% renk: lila
+flowchart TD
+  A["İdari işlem"] --> B["Birel işlem"]
+  A --> C["Düzenleyici işlem"]
+  B --> B1["Hukuka uygun"]
+  B --> B2["Hukuka aykırı"]
+  B1 --> B11["Geri alınamaz"]
+  B1 --> B12["Yasal sebeple başka işlemle kaldırılabilir"]
+  B2 --> B21["Dava süresinde / dava sonuna kadar"]
+  B2 --> B22["Hile veya yokluk: süresiz"]
+  C --> C1["Uygulanmamışsa geri alınabilir"]
+  C --> C2["Her zaman değiştirilebilir/iptal edilebilir"]
+  C2 --> C3["Sınır: kazanılmış haklar, yargı denetimi"]

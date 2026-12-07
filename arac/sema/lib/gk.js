@@ -11,7 +11,7 @@
 const C = {
   zemin: '#FAF7EF', koyu: '#28201C', kirmizi: '#8E2C2C', pembe: '#FBE5E3', pembeK: '#9A3B3B',
   sari: '#F5E3B7', sariK: '#B58A45', beyaz: '#FFFFFF', gri: '#D9D3CB',
-  krem: '#F7EBC6', kremK: '#A27A2E', somon: '#FCE1D4', somonK: '#9A5B3D', altin: '#B08A37',
+  krem: '#F7EBC6', kremK: '#A27A2E', somon: '#FCE1D4', somonK: '#9A5B3D', altin: '#A57C25',
 };
 const M = 17;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
