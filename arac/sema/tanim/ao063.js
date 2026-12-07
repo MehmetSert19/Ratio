@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Temsilciler Meclisi", "Önce TM görüşür (20 kişilik Anayasa Komisyonu)"], ["MBK", "Sonra MBK görüşür"], ["Karma Kurul", "Uyuşmazlıkta iki meclisten eşit sayıda üye"], ["Birleşik toplantı", "2/3 ile karar; MBK TM'nin 1/3'ünden az olduğundan sivil kanat avantajlı", "y"], ["Süre aşımı", "Yeni TM genel seçimle toplanır; metni halkoyuna sunulmadan kesinleşir (md. 34–36)"]] });

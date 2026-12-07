@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Tanör, Özbudun", sag: "Can (Çelik'e dayanarak)", satirlar: [["Kanun-i Esasi Encümeni kendiliğinden harekete geçti", "BAŞLANGIÇ", "Meclis çalışmaya başlamadan, Meclis dışında gayriresmî bir grup (\"İstasyon Grubu\")"], ["Encümenin eseri", "TASLAK", "Temmuz 1923 sonlarında Mustafa Kemal imzalı taslak; ilk maddeleri 29 Ekim değişikliğine yansıdı"], ["1921'in gelişimi", "İÇERIK", "Egemenlik, meclis üstünlüğü ve rejim dışında sistematik olarak Kanun-i Esasi'ye benzer: \"1921 parantezi\" kapandı"]] });

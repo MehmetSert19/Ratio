@@ -733,7 +733,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao011 | tamam | 30.1 KB |  |
 | ao012 | tamam | 40.4 KB |  |
 | ao013 | tamam | 27.4 KB |  |
-| ao014 | şüpheli: boyut | 60.3 KB | 60,3 KB (6 uzun satır). 4 kartlı sıralarda birkaç gövde satırı orijinalden farklı yerde kırılıyor. |
+| ao014 | şüpheli: boyut | 60.2 KB | 60 KB sınırında (6 uzun satır). |
 | ao015 | tamam | 30.3 KB |  |
 | ao016 | tamam | 40.0 KB |  |
 | ao017 | tamam | 43.6 KB |  |
@@ -794,3 +794,15 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao045 | tamam | 27.1 KB |  |
 | ao046 | tamam | 37.4 KB |  |
 | ao047 | tamam | 44.4 KB |  |
+| ao049 | tamam | 41.2 KB |  |
+| ao050 | tamam | 29.5 KB |  |
+| ao051 | şüpheli: boyut | 71.7 KB | 71,7 KB (metin yoğun 5 satırlık karşılaştırma). |
+| ao052 | tamam | 47.8 KB |  |
+| ao053 | tamam | 29.7 KB |  |
+| ao054 | tamam | 44.8 KB |  |
+| ao056 | tamam | 46.9 KB |  |
+| ao057 | tamam | 34.0 KB |  |
+| ao060 | tamam | 52.7 KB |  |
+| ao061 | tamam | 51.4 KB |  |
+| ao062 | tamam | 44.9 KB |  |
+| ao063 | tamam | 33.7 KB |  |

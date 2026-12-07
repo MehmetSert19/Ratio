@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["1921 TEK", "Birinci BMM (\"selâhiyet-i fevkalâdeyi hâiz meclis\"): olağan kanun usulü, işarî oy; tek demokratik kurucu iktidar"], ["1924 TEK", "İkinci TBMM (kurucu sıfatıyla seçilmemiş olağan meclis): mevcudun 2/3'ü"], ["1961", "Kurucu Meclis = MBK + Temsilciler Meclisi; Karma Kurul; ilk halkoylaması"], ["1982", "Kurucu Meclis = MGK + Danışma Meclisi; son söz MGK; plebisiter referandum", "y"]] });

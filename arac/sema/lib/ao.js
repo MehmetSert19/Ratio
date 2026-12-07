@@ -22,7 +22,7 @@ function adim(o) {
       + `<div style="flex:1;display:flex;align-items:center;box-sizing:border-box;min-height:${o.mh || 65}px;background:${C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.pad ?? 7}px 0">`
       + `<div style="width:${ay - bx - 2}px;box-sizing:border-box;padding:0 14px 0 21px;font:400 ${o.bf || 23.6}px/27px Gloock;color:${C.mavi};letter-spacing:-.01em;flex:none">${esc(s[0])}</div>`
       + `<div style="align-self:stretch;width:2px;background:${C.ayr};margin:${o.am ?? 3}px 0;flex:none"></div>`
-      + `<div style="flex:1;padding:${o.mp ?? 10}px ${o.sagP ?? 48}px ${o.mp ?? 10}px 20px;font:400 ${o.mf || 19.5}px/25px Literata;color:${C.yazi}">${esc(s[1])}</div></div></div>`;
+      + `<div style="flex:1;padding:${o.mp ?? 10}px ${o.sagP ?? 44}px ${o.mp ?? 10}px 20px;font:400 ${o.mf || 19.5}px/25px Literata;color:${C.yazi}">${esc(s[1])}</div></div></div>`;
   });
   return kap(o, h + '</div>', o.h);
 }

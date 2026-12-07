@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Ağırlık merkezi Çankaya'ya nasıl kaydı?", satirlar: [[["CB Meclis üyesi", "Özel oturumlarda Meclis'e ve İcra Vekilleri'ne başkanlık edebilir"], ["Parti lideri", "Parti tüzüğünü düzenleyen kural yok; katı hiyerarşi yukarıdan aşağı", "y"], ["Aday tayini", "Mebus adaylarını ve ikinci seçmenleri belirler", "y"], ["Sonuç", "TBMM ve Bakanlar Kurulu CB'ye bağlı organlara dönüşür"]]] });

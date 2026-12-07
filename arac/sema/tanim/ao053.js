@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["13 Eylül 1920", "İcra Vekilleri layihası: 31 madde, hükümet programını andıran beyanname kısmı"], ["18 Eylül 1920", "Genel Kurul; her şubeden üçer mebusla Encümen-i Mahsus (ad hoc komisyon)"], ["Encümen", "25 maddelik taslak"], ["Kabul", "Özel çoğunluk aranmadan; tek muhalif Tunalı Hilmi Bey: neredeyse oybirliği"]] });
