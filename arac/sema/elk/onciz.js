@@ -27,7 +27,7 @@ const PALET = {
   seftali: { fill: '#F4E6DB', stroke: '#CFA27E', line: '#C27E45' },
   lila: { fill: '#EBE2FC', stroke: '#A88AE6', line: '#9365DE' },
   pembe: { fill: '#F5DDE7', stroke: '#D88AA4', line: '#C85C82' },
-  gul: { fill: '#F4DDDE', stroke: '#B46669', line: '#A24B4B' },
+  gul: { fill: '#F4DDDE', stroke: '#D88A90', line: '#C44A55' },
   acikmavi: { fill: '#D9E8F0', stroke: '#5A93B4', line: '#458AAE' },
   ada: { fill: '#E5ECDC', stroke: '#7E9763', line: '#6F8A54' },
   somon: { fill: '#F1E2DB', stroke: '#B7999C', line: '#AB9081' },
