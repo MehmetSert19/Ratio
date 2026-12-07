@@ -1,0 +1,7 @@
+%% renk: ada
+flowchart TD
+  A["İdari işlem var mı?"] --> Q1{"Süreç tamamlandı, onay gerekmiyor mu?"}
+  Q1 -->|Hayır| B["Kesin işlem yok"]
+  Q1 -->|Evet| Q2{"İlgilinin hukukunu etkiliyor mu?"}
+  Q2 -->|Hayır| C["Etkisiz işlem: dava edilemez"]
+  Q2 -->|Evet| D["Kesin ve yürütülmesi zorunlu: dava edilebilir"]

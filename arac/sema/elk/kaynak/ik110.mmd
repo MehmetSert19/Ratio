@@ -1,0 +1,9 @@
+%% renk: ada
+flowchart TD
+  A["Takdirle yapılan işlem denetleniyor"] --> Q1{"Aykırılık nesnel belirlenebiliyor mu?"}
+  A --> T["Talimat veya kişi lehine zorlama"]
+  Q1 -->|Evet| Q2{"Açık hata var mı?"}
+  Q1 -->|Hayır| Y["Yerindelik denetimi: yasak"]
+  Q2 -->|Evet| H["Hukuka uygunluk denetimi: iptal"]
+  Q2 -->|Hayır| Y
+  T --> Y

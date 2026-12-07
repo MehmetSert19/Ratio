@@ -2,7 +2,7 @@
 
 Araçlar: `arac/sema/` (bkz. `arac/SEMA_KISA.md`). Orijinaller: `arac/sema/orijinal/<id>.webp`. Önizleme/karşılaştırma çıktıları `arac/sema/cikti/` (geçici, commitlenmesi gerekmez).
 
-Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kalan önekler (ao, ag, ik, gk, dn, cz, mp, uh, us, rn, rc, th ≈ 750) henüz raster.
+Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Genel Kamu (gk, 128 şema): tamamı SVG (lib/gk.js). Kalan önekler (ao, ag, ik, dn, cz, mp, uh, us, rn, rc, th ≈ 750) henüz raster.
 
 | id | durum | boyut | not |
 |---|---|---|---|
@@ -174,30 +174,30 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | cz033 | tamam | 22.5 KB |  |
 | cz034 | tamam | 20.5 KB |  |
 | cz035 | tamam | 16.8 KB |  |
-| gk001 | tamam | 31.3 KB |  |
-| gk002 | tamam | 25.4 KB |  |
-| gk003 | tamam | 23.0 KB |  |
-| gk004 | tamam | 33.2 KB |  |
-| gk005 | tamam | 20.1 KB |  |
-| gk006 | tamam | 28.8 KB |  |
-| gk007 | tamam | 16.9 KB |  |
-| gk008 | tamam | 34.6 KB |  |
-| gk009 | tamam | 20.0 KB |  |
+| gk001 | tamam | 31.0 KB |  |
+| gk002 | tamam | 26.0 KB |  |
+| gk003 | tamam | 24.0 KB |  |
+| gk004 | tamam | 37.8 KB |  |
+| gk005 | tamam | 21.1 KB |  |
+| gk006 | tamam | 28.5 KB |  |
+| gk007 | tamam | 17.9 KB |  |
+| gk008 | tamam | 35.1 KB |  |
+| gk009 | tamam | 20.6 KB |  |
 | gk010 | tamam | 45.1 KB | Orijinalde ilk tarih kırpılmış (“ruluş – M.Ö. 509”); tam hâli “Kuruluş – M.Ö. 509” yazıldı, tuval 1110 px. |
-| gk011 | tamam | 15.9 KB |  |
-| gk012 | tamam | 24.0 KB |  |
+| gk011 | tamam | 15.4 KB |  |
+| gk012 | tamam | 24.4 KB |  |
 | gk013 | tamam | 44.6 KB |  |
-| gk014 | tamam | 20.2 KB |  |
-| gk015 | tamam | 25.6 KB |  |
-| gk016 | tamam | 18.7 KB |  |
+| gk014 | tamam | 19.6 KB |  |
+| gk015 | tamam | 25.8 KB |  |
+| gk016 | tamam | 19.9 KB |  |
 | gk017 | tamam | 37.8 KB |  |
-| gk018 | tamam | 13.6 KB |  |
-| gk019 | tamam | 33.1 KB |  |
-| gk020 | tamam | 30.9 KB |  |
-| gk021 | tamam | 22.5 KB |  |
-| gk022 | tamam | 24.3 KB |  |
-| gk023 | tamam | 26.0 KB |  |
-| gk024 | tamam | 24.0 KB | Gloock’ta “+” glifi yok; orijinaldeki gibi yedek yazıyla küçük görünür. |
+| gk018 | tamam | 14.9 KB |  |
+| gk019 | tamam | 33.0 KB |  |
+| gk020 | tamam | 30.8 KB |  |
+| gk021 | tamam | 23.2 KB |  |
+| gk022 | tamam | 25.2 KB |  |
+| gk023 | tamam | 25.6 KB |  |
+| gk024 | tamam | 23.3 KB |  |
 | cz036 | tamam | 22.1 KB |  |
 | cz037 | tamam | 16.5 KB |  |
 | cz038 | tamam | 27.5 KB |  |
@@ -230,15 +230,15 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | cz052 | tamam | 21.1 KB |  |
 | cz053 | tamam | 16.5 KB |  |
 | gk025 | tamam | 28.4 KB |  |
-| gk026 | tamam | 28.3 KB |  |
-| gk027 | tamam | 30.8 KB |  |
-| gk028 | tamam | 20.4 KB | Alttaki “• Bütün bunların altında …” madde satırı sayfa kırpıntısı sayıldı, aktarılmadı. |
-| gk029 | tamam | 33.3 KB |  |
-| gk030 | tamam | 34.1 KB |  |
-| gk031 | tamam | 20.6 KB |  |
-| gk032 | tamam | 31.8 KB |  |
-| gk033 | tamam | 26.8 KB |  |
-| gk034 | tamam | 32.0 KB |  |
+| gk026 | tamam | 29.8 KB |  |
+| gk027 | tamam | 33.9 KB |  |
+| gk028 | tamam | 20.8 KB | Alttaki “• Bütün bunların altında …” madde satırı sayfa kırpıntısı sayıldı, aktarılmadı. |
+| gk029 | tamam | 33.7 KB |  |
+| gk030 | tamam | 37.7 KB |  |
+| gk031 | tamam | 21.2 KB |  |
+| gk032 | tamam | 31.9 KB |  |
+| gk033 | tamam | 28.4 KB |  |
+| gk034 | tamam | 35.9 KB |  |
 | ik014 | tamam | 18.2 KB |  |
 | ik015 | tamam | 15.4 KB |  |
 | ik016 | tamam | 10.4 KB |  |
@@ -251,25 +251,25 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | ik023 | tamam | 13.0 KB |  |
 | ik024 | tamam | 10.6 KB |  |
 | ik025 | tamam | 14.7 KB |  |
-| gk035 | tamam | 17.3 KB |  |
-| gk036 | tamam | 23.1 KB |  |
+| gk035 | tamam | 17.2 KB |  |
+| gk036 | tamam | 22.4 KB |  |
 | gk037 | tamam | 33.3 KB |  |
-| gk038 | tamam | 19.9 KB |  |
-| gk039 | tamam | 26.3 KB |  |
-| gk040 | tamam | 33.4 KB |  |
-| gk041 | tamam | 22.9 KB |  |
-| gk042 | tamam | 31.9 KB |  |
-| gk043 | tamam | 26.8 KB |  |
-| gk044 | tamam | 13.2 KB |  |
-| gk045 | tamam | 18.8 KB |  |
-| gk046 | tamam | 31.3 KB |  |
-| gk047 | tamam | 23.2 KB |  |
-| gk048 | tamam | 22.0 KB |  |
-| gk049 | tamam | 30.4 KB |  |
+| gk038 | tamam | 21.5 KB |  |
+| gk039 | tamam | 28.8 KB |  |
+| gk040 | tamam | 32.2 KB |  |
+| gk041 | tamam | 23.3 KB |  |
+| gk042 | tamam | 31.8 KB |  |
+| gk043 | tamam | 28.0 KB |  |
+| gk044 | tamam | 13.7 KB |  |
+| gk045 | tamam | 19.2 KB |  |
+| gk046 | tamam | 33.8 KB |  |
+| gk047 | tamam | 23.3 KB |  |
+| gk048 | tamam | 22.1 KB |  |
+| gk049 | tamam | 31.6 KB |  |
 | gk050 | tamam | 28.0 KB |  |
-| gk051 | tamam | 33.2 KB |  |
-| gk052 | tamam | 18.5 KB |  |
-| gk053 | tamam | 23.9 KB |  |
+| gk051 | tamam | 36.6 KB |  |
+| gk052 | tamam | 20.1 KB |  |
+| gk053 | tamam | 27.2 KB |  |
 | th001 | tamam | 30.1 KB |  |
 | th002 | tamam | 19.7 KB |  |
 | th003 | tamam | 11.3 KB |  |
@@ -279,13 +279,13 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | th007 | tamam | 9.9 KB |  |
 | th008 | tamam | 16.1 KB |  |
 | th009 | tamam | 15.0 KB |  |
-| gk054 | tamam | 31.3 KB |  |
-| gk055 | tamam | 28.6 KB |  |
-| gk056 | tamam | 33.8 KB |  |
-| gk057 | tamam | 20.0 KB |  |
-| gk058 | tamam | 32.7 KB |  |
-| gk059 | tamam | 28.6 KB |  |
-| gk060 | tamam | 25.6 KB |  |
+| gk054 | tamam | 30.1 KB |  |
+| gk055 | tamam | 31.1 KB |  |
+| gk056 | tamam | 34.2 KB |  |
+| gk057 | tamam | 20.2 KB |  |
+| gk058 | tamam | 32.8 KB |  |
+| gk059 | tamam | 28.4 KB |  |
+| gk060 | tamam | 25.1 KB |  |
 | ik026 | tamam | 12.7 KB |  |
 | ik027 | tamam | 14.6 KB |  |
 | ik028 | tamam | 11.8 KB |  |
@@ -301,13 +301,13 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | th012 | tamam | 16.0 KB |  |
 | th013 | tamam | 13.4 KB |  |
 | th014 | tamam | 20.4 KB | Kenar etiketleri orijinaldeki soluk leylak üslupla, biraz daha okunur tonda. |
-| gk061 | tamam | 25.5 KB |  |
-| gk062 | tamam | 19.8 KB |  |
-| gk063 | tamam | 14.9 KB |  |
-| gk064 | tamam | 31.0 KB |  |
-| gk065 | tamam | 25.5 KB |  |
-| gk066 | tamam | 31.8 KB |  |
-| gk067 | tamam | 22.1 KB |  |
+| gk061 | tamam | 27.0 KB |  |
+| gk062 | tamam | 19.9 KB |  |
+| gk063 | tamam | 15.3 KB |  |
+| gk064 | tamam | 31.6 KB |  |
+| gk065 | tamam | 25.7 KB |  |
+| gk066 | tamam | 31.4 KB |  |
+| gk067 | tamam | 22.0 KB |  |
 | gk068 | tamam | 22.8 KB |  |
 | ik036 | tamam | 13.6 KB |  |
 | ik037 | tamam | 19.0 KB |  |
@@ -320,7 +320,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | ik044 | tamam | 12.0 KB |  |
 | ik045 | tamam | 10.0 KB |  |
 | gk069 | tamam | 22.1 KB |  |
-| gk070 | tamam | 47.4 KB |  |
+| gk070 | tamam | 47.2 KB |  |
 | gk071 | tamam | 17.8 KB |  |
 | gk072 | tamam | 27.3 KB |  |
 | gk073 | tamam | 40.0 KB |  |
@@ -357,7 +357,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | gk080 | tamam | 29.7 KB |  |
 | gk081 | tamam | 31.1 KB |  |
 | gk082 | tamam | 32.5 KB |  |
-| gk083 | tamam | 33.6 KB |  |
+| gk083 | tamam | 33.7 KB |  |
 | ik056 | tamam | 16.0 KB |  |
 | ik058 | tamam | 14.0 KB |  |
 | ik059 | tamam | 11.4 KB |  |
@@ -474,3 +474,8 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | ik100 | tamam | 17.4 KB |  |
 | ik104 | tamam | 18.4 KB |  |
 | ik105 | tamam | 13.1 KB |  |
+| ik106 | tamam | 14.5 KB |  |
+| ik107 | tamam | 13.3 KB |  |
+| ik108 | tamam | 14.5 KB |  |
+| ik109 | tamam | 18.7 KB |  |
+| ik111 | tamam | 16.5 KB |  |

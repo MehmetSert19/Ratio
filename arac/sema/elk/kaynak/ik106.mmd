@@ -1,0 +1,7 @@
+%% renk: ada
+flowchart TD
+  A["İdari işlem/eylemden uyuşmazlık"] --> Q1{"Kanunda adli yargıya bırakan hüküm?"}
+  Q1 -->|Hayır| B["İdari yargı görevli"]
+  Q1 -->|Evet| Q2{"Haklı neden ve kamu yararı var mı?"}
+  Q2 -->|Evet| C["Adli yargı görevli olabilir"]
+  Q2 -->|Hayır| D["Hüküm Anayasaya aykırı"]
