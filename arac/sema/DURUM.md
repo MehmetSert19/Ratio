@@ -687,11 +687,21 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | mp011 | tamam | 22.0 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp012 | tamam | 20.6 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp013 | tamam | 23.0 KB | Zaman çizelgesi: lib/mpc.js. Üst kırpıntı çizgisi aktarılmadı. |
-| mp014 | tamam | 32.4 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp014 | tamam | 32.3 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp015 | tamam | 33.0 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp016 | tamam | 21.3 KB | Üst kırpıntı çizgisi aktarılmadı. |
-| mp017 | tamam | 24.1 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp017 | tamam | 24.2 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp018 | tamam | 26.5 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp019 | tamam | 24.5 KB | Üst kırpıntı çizgisi aktarılmadı. |
-| mp020 | tamam | 19.6 KB | Üst kırpıntı çizgisi aktarılmadı. |
-| mp021 | tamam | 33.9 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp020 | tamam | 19.7 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp021 | tamam | 34.0 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp022 | tamam | 23.3 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp023 | tamam | 23.2 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp024 | tamam | 20.2 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp025 | tamam | 18.7 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp026 | tamam | 24.6 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp027 | tamam | 26.3 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp028 | tamam | 25.5 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp029 | tamam | 27.7 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp030 | tamam | 32.2 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp031 | tamam | 20.5 KB | Üst kırpıntı çizgisi aktarılmadı. |

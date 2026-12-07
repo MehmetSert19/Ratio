@@ -1,0 +1,15 @@
+// tema: mp
+digraph G { rankdir=TB nodesep=0.4 ranksep=0.6
+  edge [fontsize=15]
+  O [@c penwidth=2 margin="0.25,0.18" label=≪≪≪(A)'nın önceki eşi≫≫≫]
+  A [@p penwidth=2 margin="0.4,0.18" label=≪≪≪(A)≫≫≫]
+  E [@y penwidth=2 margin="0.25,0.15" label=≪≪≪(E)|(A)'nın önceki evliliğinden≫≫≫]
+  B [@p penwidth=2 margin="0.25,0.15" label=≪≪≪(B)|boşanma davası açtı≫≫≫]
+  C [@y penwidth=2 margin="0.25,0.15" label=≪≪≪(C)|(A) ile (B)'nin çocuğu≫≫≫]
+  D [@p fillcolor="#FFFDFA" penwidth=3 margin="0.25,0.15" label=≪≪≪(D)|(B)'nin yeni eşi≫≫≫]
+  O -> E [@s]  A -> E [@s]  A -> C [@s]  B -> C [@s]
+  E -> C [@r dir=none label="baba bir kardeş: evlenemez"]
+  B -> D [@r arrowhead=tee label="dava sürerken evlenme: mutlak butlan"]
+  {rank=same; O -> A [style=invis]}
+  {rank=same; E -> B [style=invis]}
+}

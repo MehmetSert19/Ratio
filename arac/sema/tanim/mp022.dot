@@ -1,0 +1,17 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  E [@c label=≪(E)|(B)'nin babası≫]
+  D [@c label=≪(D)|(B)'nin amcası≫]
+  C [@c label=≪(C)|(A)'nın annesi≫]
+  A [@p fillcolor="#FFFDFA" penwidth=2.8 label=≪(A)|kusurlu nişanlı≫]
+  B [@p label=≪(B)|nişanı bozan≫]
+  K [@c label=≪(K)|(B)'nin kardeşi≫]
+  E -> A [@r penwidth=2.2 label="nişan giderleri (m.120)"]
+  D -> A [@r penwidth=2.2 label="peşin kira (m.120)"]
+  C -> B [@s label="5 ziynet: iade (m.122)"]
+  A -> B [@s label="3 ziynet: iade (m.122)"]
+  B -> A [@r penwidth=2.2 label="iş kaybı (m.120) + manevi (m.121)"]
+  A -> K [@s label="takı seti: sebepsiz zenginleşme"]
+  {rank=same; E -> D [style=invis]}
+  {rank=same; C -> A [style=invis]}
+}
