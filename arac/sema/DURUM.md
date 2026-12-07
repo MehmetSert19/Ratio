@@ -658,3 +658,19 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | us013 | tamam | 21.3 KB |  |
 | us014 | tamam | 21.4 KB |  |
 | us015 | tamam | 27.8 KB |  |
+| us016 | tamam | 46.0 KB | Orijinal tablonun üçüncü satırı kırpılmış; yalnız okunur kısım aktarıldı. |
+| us017 | tamam | 29.2 KB |  |
+| us018 | tamam | 35.5 KB |  |
+| us019 | tamam | 35.6 KB |  |
+| us020 | tamam | 31.4 KB |  |
+| us021 | tamam | 27.8 KB |  |
+| us022 | tamam | 31.5 KB |  |
+| us023 | tamam | 32.1 KB |  |
+| us024 | tamam | 23.4 KB |  |
+| us025 | tamam | 29.1 KB |  |
+| us026 | tamam | 35.8 KB |  |
+| us027 | tamam | 28.7 KB |  |
+| us028 | tamam | 23.5 KB |  |
+| us029 | tamam | 27.6 KB |  |
+| us030 | tamam | 33.0 KB |  |
+| us031 | tamam | 48.5 KB |  |
