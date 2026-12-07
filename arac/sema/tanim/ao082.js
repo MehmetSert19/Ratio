@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Abdülhamit mutlakiyeti (1878–1908)", satirlar: [[["Kişiler", "Mithat Paşa başta meşrutiyetçilerin tasfiyesi; hafiye ve jurnal ağı"], ["Basın", "1888 Matbaalar Nizamnamesi; sansür kurulları; yasak sözcükler: \"Kanun-ı Esasî\", \"hürriyet\", \"vatan\", \"millet\"", "y"], ["Devlet yapısı", "Yetkiler saray çevresinde; 28 sadrazam değişikliği; Şûra-yı Devlet ve adliye saray etkisinde"], ["İdeoloji", "Din-devlet birliği; halifelik içte ve dışta dayanak"]]] });

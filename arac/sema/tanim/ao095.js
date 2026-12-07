@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Siyasal yürütme (hükümet)", sag: "Teknik yürütme (idare)", satirlar: [["Anayasanın ilkeleri çerçevesinde ekonomik ve siyasal politikayı belirler (policy making)", "NE YAPAR?", "Belirlenen politikayı gündelik hayata geçirir"], ["Devlet başkanı + bakanlar kurulu ya da yalnız devlet başkanı", "KIMDEN OLUŞUR?", "\"Dar anlamda idare\" (idare cihazı)"], ["Hükümet, dar anlamda hükümet", "DIĞER ADLARI", "Teknik yürütme, dar anlamda idare"]] });

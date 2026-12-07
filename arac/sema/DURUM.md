@@ -820,3 +820,18 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao077 | tamam | 28.1 KB |  |
 | ao078 | tamam | 43.5 KB |  |
 | ao079 | tamam | 34.6 KB |  |
+| ao081 | tamam | 41.3 KB |  |
+| ao082 | tamam | 37.9 KB |  |
+| ao084 | tamam | 26.7 KB |  |
+| ao085 | tamam | 24.8 KB |  |
+| ao086 | tamam | 23.9 KB |  |
+| ao087 | tamam | 30.4 KB |  |
+| ao088 | tamam | 38.7 KB |  |
+| ao090 | tamam | 30.3 KB |  |
+| ao092 | tamam | 38.3 KB |  |
+| ao093 | şüpheli: boyut | 65.9 KB | 65,9 KB (7 satırlık karşılaştırma). Başlık hapları orijinaldeki gibi kenardan taşıyor/kırpılı. |
+| ao094 | tamam | 52.7 KB |  |
+| ao095 | tamam | 46.3 KB |  |
+| ao096 | tamam | 36.6 KB |  |
+| ao097 | tamam | 38.8 KB |  |
+| ao098 | tamam | 31.8 KB |  |

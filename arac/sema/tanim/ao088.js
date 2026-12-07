@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Sorumsuzluk neden gerekli?", satirlar: [[["1. İfade hürriyeti", "Parlamentoda ifade hürriyetinin önemi İHAS md. 10'un ötesinde koruma gerektirir", "y"], ["2. Demokratik temsil", "Koruma amacı vekilin şahsı değil, parlamentonun demokratik işlevselliğidir", "y"], ["3. Keyfi yargılamaya karşı", "Vekilin görevinin keyfi yargısal süreçlerle engellenmemesi"], ["4. Anayasal korumanın gücü", "İç hukuktaki anayasal koruma kendini İHAS korumasından daha belirgin hissettirir"]]] });

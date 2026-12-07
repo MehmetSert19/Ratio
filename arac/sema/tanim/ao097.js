@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["a) Yasamaya\nkarışma", "Parlamenter sistemlerde kanunların neredeyse tamamı yürütme kaynaklı; istisna ABD (saf başkanlık) ve İsviçre"], ["b) Yetki devri\n(délégation)", "Kanun gücünde kararname: Fransa, Almanya, İtalya, İspanya; yetki fiilen yürütmeye geçer"], ["c) Özerk\ndüzenleme", "Fransa 1958 md. 34 / md. 37: \"özerk kararnameler\" (pouvoir réglementaire autonome)"], ["d) Siyasetin\ndireksiyonu", "Yürütme hem kanun yapımında söz sahibi hem uygulayıcı; ayrılık teorik düzeye iner"]] });

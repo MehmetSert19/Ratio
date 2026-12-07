@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Yürütmenin geleneksel işlevleri", satirlar: [[["Kanunların uygulanması", "Uygulama kural koyamamak değil; düzenleyici ve bireysel işlemler"], ["İç ve dış güvenlik", "Kamu düzeni; savaşa hazırlık, dış siyaset, antlaşmalar, bütçe"], ["Düzenlemelerde bulunma", "1795 (III. Yıl) Anayasası; genel, objektif, sürekli kurallar"], ["Genel siyasetin tespiti", "Ekonomi, güvenlik, diplomasi, eğitim, ulaşım, sağlık", "y"]]] });
