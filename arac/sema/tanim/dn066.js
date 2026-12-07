@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Münhasır Ekonomik Bölge", kartlar: [["Kavram", ["Tanım (m.55)", "Gelişim (miras denizi, balıkçılık bölgesi)"]], ["Hukuki rejim", ["Kıyı devletinin ekonomik hakları (m.56)", "İdari ve yargı yetkileri", "Diğer devletlerin hakları (m.58, 69, 70)"]], ["Sınırlandırma", ["m.74 (= m.83)", "Kıta sahanlığı ile karşılaştırma"]], ["Türkiye", ["Karadeniz MEB (1986)", "Doğu Akdeniz uyuşmazlığı", "Türkiye–Libya Mutabakatı (2019)"]]] });

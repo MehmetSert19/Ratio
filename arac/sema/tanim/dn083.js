@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Kıyı devletinin gemilere karşı yetkisi (m. 220)", kartlar: [["Limanda / açık-kıyı terminalinde", ["Gönüllü bulunma", "Karasuları veya MEB ihlali için dava"]], ["Karasularında seyir", ["Açık sebep: fiziki inceleme", "Kanıt: alıkoyma dahil işlem"]], ["MEB'de ihlal", ["Açık belirti: bilgi isteme", "Bilgi yok/uyumsuz: denetim", "Ağır ihlal + ciddi zarar: alıkoyma"]]] });

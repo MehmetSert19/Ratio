@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Ege kıta sahanlığı tezleri", kartlar: [["Yunanistan", ["Adalara tam kıta sahanlığı", "Eşit uzaklık / orta hat", "En doğudaki adalarla sınır", "Siyasal ve ülkesel bütünlük", "Münhasır egemen haklar"]], ["Türkiye", ["Doğal uzantı", "Anlaşma esastır", "Hakça ilkeler", "Özel durumlar (adalar, yarı kapalı deniz)", "Lozan dengesi"]]] });

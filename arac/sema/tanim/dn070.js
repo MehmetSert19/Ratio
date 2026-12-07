@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "MEB sınırlandırma süreci (m.74)", kartlar: [["Anlaşma (hakkaniyet, UAD St. m.38)", ["Yürürlükte anlaşma varsa ona göre"]], ["Makul sürede anlaşma yok", ["XV. Kısım usulleri (bağlayıcı yargı)", "m.298 beyanı varsa: Ek V uzlaştırma", "> Rapor sonrası görüşme", "> Sonuç yoksa karşılıklı rızayla yargı"]], ["Geçiş dönemi: geçici pratik düzenlemeler", []]] });

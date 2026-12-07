@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Bitişik bölge", kartlar: [["Gelişim", ["Hovering Acts (1736–1876)", "ABD 1799 Kanunu, 1804 kararı", "1958 m.24 → 1982 m.33"]], ["Hukuki rejim", ["Statü: açık deniz", "Konular: gümrük, maliye, sağlık, göç", "Yetki: önleme ve cezalandırma"]], ["Arkeolojik bitişik bölge", ["1982 m.303/2", "Deniz dibi nesneleri"]], ["Türkiye", ["1926: 4 mil gümrük bölgesi", "1964: 476 s.K. balıkçılık", "Bugün: bitişik bölge yok"]]] });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Yedinci Bölüm — Açık Deniz", kartlar: [["I- Açık deniz kavramı", ["Tanım", "Serbestlik ilkesi ve barışçıl amaç"]], ["II- Gemilerin hukuki statüsü", ["Tek bayrak devleti kuralı", "Cezai / hukuki yargı yetkisi", "Savaş gemilerinin bağışıklığı"]], ["III- Bayrak devleti kuralının istisnaları", ["Kesintisiz takip, ziyaret hakkı", "Haydutluk, köle, uyuşturucu, izinsiz yayın", "Roseline-A olayı"]], ["IV- Uluslararası deniz yatağı", ["Gelişim ve 1982 rejimi", "Türkiye"]]] });

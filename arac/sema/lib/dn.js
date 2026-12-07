@@ -8,7 +8,7 @@ const C = {
   m: ['#3160AC', '#E4EEFA'], a: ['#B57A08', '#FDF2DA'], y: ['#287E4A', '#E3F6EA'],
   bar: { m: '#1D3873', a: '#B57A08', y: '#287E4A' },
 };
-const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>').replace(/→/g, '<span style="font:400 .78em Inter;vertical-align:.08em">→</span>');
 const SIRA = 'may';
 
 function cerceve(ic, o = {}) {
@@ -19,12 +19,14 @@ function cerceve(ic, o = {}) {
 
 function kart(k, r, o) {
   const [bd, bg] = C[r];
-  const mad = (k[1] || []).map(m => `<div style="position:relative;padding-left:22px;margin-top:${o.ma || 3}px"><span style="position:absolute;left:0;top:${o.nokta || 9}px;width:6px;height:6px;border-radius:50%;background:#2F5AA0"></span>${esc(m)}</div>`).join('');
+  // madde '>' ile başlarsa alt madde (girintili, gri, küçük)
+  const mad = (k[1] || []).map(m => { const alt = m[0] === '>'; if (alt) m = m.slice(1).trim();
+    return `<div style="position:relative;padding-left:22px;margin-top:${o.ma || 3}px;${alt ? 'margin-left:18px;color:#5E636C;font-size:17.3px;line-height:23.5px' : ''}"><span style="position:absolute;left:0;top:${alt ? 8 : o.nokta || 9}px;width:${alt ? 5 : 6}px;height:${alt ? 5 : 6}px;border-radius:50%;background:#2F5AA0"></span>${esc(m)}</div>`; }).join('');
   return `<div style="box-sizing:border-box;flex:1;min-width:0;background:${bg};border:2px solid ${bd};border-top-width:6px;border-radius:9px;padding:${o.kp || '12px 16px 16px'};color:${C.yazi}">`
     + (o.numara && /^\d+\. /.test(k[0])
       ? `<div style="display:flex;gap:6px;padding-left:11px;margin-top:5px;font:700 ${o.bf || 19}px/${o.bl || 24}px Inter;letter-spacing:-.003em"><span style="color:#3160AC">${k[0].split(' ')[0]}</span><span>${esc(k[0].replace(/^\S+ /, ''))}</span></div>`
       : `<div style="font:700 ${o.bf || 19}px/${o.bl || 25}px Inter;letter-spacing:-.003em">${esc(k[0])}</div>`)
-    + (mad ? `<div style="font:400 ${o.gf || 18.3}px/${o.gl || 24}px Literata;margin-top:${o.bm || 6}px">${mad}</div>` : '') + '</div>';
+    + (mad ? `<div style="font:400 ${o.gf || 18.1}px/${o.gl || 24}px Literata;margin-top:${o.bm || 6}px">${mad}</div>` : '') + '</div>';
 }
 
 function agac(o) {

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Uluslararası deniz yatağı rejimi (1982)", kartlar: [["A) İnsanlığın ortak mirası", ["Egemenlik ve mülkiyet yok", "Ortak kullanma hakkı"]], ["B) İşletme", ["Otorite (GK, Konsey, Sekreterya, İşletme)", "İkili (paralel) rejim"]], ["C) Barışçı amaçlar", ["Tüm insanlık yararı"]], ["D) Hakça paylaşım", ["Mali gelir + teknoloji transferi"]]] });

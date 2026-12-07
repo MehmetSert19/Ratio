@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Kesintisiz takip süreci", kartlar: [["Başlangıç", ["Yetki alanında ihlal veya haklı şüphe", "Durma işareti (görülebilir/işitilebilir)"]], ["Devam", ["Kesintisiz olmalı", "Açık denizde ve yabancı MEB'de sürer"]], ["Sona erme", ["Bayrak devleti veya üçüncü devlet karasuları", "İz kaybı (sis, fırtına, sürat farkı)"]], ["Sonuç", ["Durdurma, inceleme, yargılama", "Bayrak devletine bilgi; haksızsa tazminat"]]] });

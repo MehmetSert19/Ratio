@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Türkiye–Libya Mutabakatının etkileri", kartlar: [["Hukuki", ["İkinci sınırlandırma antlaşması", "Hakkaniyet + coğrafi kriter", "BM bildirimi haritaya döküldü"]], ["Yunan tezine karşı", ["Sevilla Haritası kadük", "Girit-Meis hattı devre dışı"]], ["Jeopolitik", ["Antalya Körfezine hapsolma önlendi", "Batı Akdeniz'e uzanma", "Diğer kıyıdaşlarla işbirliği mesajı"]]] });

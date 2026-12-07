@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "2292 sayılı karar – meşruiyet testi", kartlar: [["1. UMH ile uygun istişare", ["Bildirimden fazlası", "Somut olayda yapılmadı"]], ["1. Makul gerekçeli ciddi şüphe", ["Somut veriye dayanmalı", "Somut olayda yalnız rota gerekçesi"]], ["1. Bayrak devletinin rızası", ["Rıza + iyi niyetli çaba", "Somut olayda açık ret"]]], numara: true, bm: 9 });
