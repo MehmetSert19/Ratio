@@ -1,0 +1,8 @@
+%% renk: acikmavi
+flowchart TD
+  A["İdare asliye hukuka başvurur"] --> B["En geç 30 gün sonrasına duruşma"] --> Q{"Duruşmada bedelde anlaşma?"}
+  Q -->|Evet| C["Anlaşılan bedel peşin yatırılır"]
+  Q -->|Hayır| D["10 günde keşif, bilirkişi raporu"] --> E["Hâkim adil bedeli tespit eder"] --> F["15 günde bedel bankaya yatırılır"]
+  C --> G["Tescil kararı (kesin)"]
+  F --> G
+  G --> H["Bedele karşı istinaf / temyiz saklı"]

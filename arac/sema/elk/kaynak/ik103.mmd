@@ -1,0 +1,9 @@
+%% renk: acikmavi
+flowchart TD
+  A["Alıcı idare bedeli tespit eder (m.8)"] --> B["Mal sahibi idareye yazılı başvuru"] --> Q1{"60 günde muvafakat?"}
+  Q1 -->|"Hayır / cevapsız"| C["Danıştay 2 ayda kesin karar"]
+  C --> Q2{"Bedelde anlaşma?"}
+  Q1 -->|Evet| Q2
+  Q2 -->|Hayır| D["30 günde m.10 bedel tespiti"]
+  Q2 -->|Evet| E["15 günde bedel yatırılır, tescil"]
+  D --> E

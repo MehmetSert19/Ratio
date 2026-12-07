@@ -1,0 +1,7 @@
+%% renk: acikmavi
+flowchart TD
+  A["Yeterli ödeneğin temini (m.3)"] --> B["Kamu yararı kararı ve onay (m.5-6)"] --> C["Taşınmazın tespiti ve tapuya şerh (m.7)"] --> D["Kıymet takdir ve uzlaşma komisyonları"] --> Q{"Satın alma pazarlığında anlaşma? (m.8)"}
+  Q -->|Evet| E["Anlaşma tutanağı, 45 günde tescil"]
+  Q -->|Hayır| F["Asliye hukuk mahkemesine başvuru (m.10)"]
+  F --> G["Mahkemece bedel tespiti"] --> H["Bedel bankaya yatırılır"] --> I["Tescil kararı: mülkiyet idareye geçer"]
+  F -.-> J["30 gün: iptal / düzeltim davası (m.14)"]

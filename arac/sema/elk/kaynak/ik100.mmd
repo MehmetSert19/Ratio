@@ -1,0 +1,7 @@
+%% renk: acikmavi
+flowchart LR
+  A["Kıymet takdir komisyonu: tahmini bedel"] --> B["Malike taahhütlü yazı"] --> Q1{"15 günde başvuru?"}
+  Q1 -->|Evet| C["Uzlaşma komisyonunda pazarlık"] --> Q2{"Anlaşma var mı?"}
+  Q1 -->|Hayır| M["m.10 usulüne geçilir"]
+  Q2 -->|Evet| D["Tutanak = ferağ beyanı"] --> E["45 günde resen tescil, sonra ödeme"]
+  Q2 -->|Hayır| M

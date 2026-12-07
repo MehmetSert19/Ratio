@@ -1,0 +1,6 @@
+%% renk: acikmavi
+flowchart TD
+  A["Önce anlaşma yolu"] --> Q1{"Anlaşma sağlandı mı?"}
+  Q1 -->|Hayır| B["Olağan kamulaştırma tercih edilir"] --> Q2{"Somut acelelik hali var mı?"}
+  Q2 -->|Evet| C["Gerekçeli başvuru, acelelik kararı"] --> C1["7 günde değer tespiti, el koyma"]
+  Q2 -->|Hayır| D["Acele kamulaştırma hukuka aykırı"]

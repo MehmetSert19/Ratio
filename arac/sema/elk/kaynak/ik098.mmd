@@ -1,0 +1,10 @@
+%% renk: acikmavi
+flowchart LR
+  A["Şikâyet kararı bildirildi"] --> Q1{"10 gün geçti mi?"}
+  Q1 -->|Hayır| X["Sözleşme imzalanamaz"]
+  Q1 -->|Evet| Q2{"İtirazen şikâyet var mı?"}
+  Q2 -->|Sorgulanmadı| X
+  Q2 -->|Var| Q3{"Kurum nihai karar verdi mi?"}
+  Q2 -->|Yok| Y["Sözleşme imzalanabilir"]
+  Q3 -->|Hayır| X
+  Q3 -->|Evet| Y

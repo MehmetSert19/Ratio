@@ -29,7 +29,7 @@ const PALET = {
   pembe: { fill: '#F5DDE7', stroke: '#D88AA4', line: '#C85C82' },
   gul: { fill: '#F4DDDE', stroke: '#D88A90', line: '#C44A55' },
   acikmavi: { fill: '#D9E8F0', stroke: '#5A93B4', line: '#458AAE' },
-  ada: { fill: '#E5ECDC', stroke: '#7E9763', line: '#6F8A54' },
+  ada: { fill: '#E5ECDC', stroke: '#B1B7A5', line: '#6F8A54' },
   somon: { fill: '#F1E2DB', stroke: '#B7999C', line: '#AB9081' },
   lavanta: { fill: '#E8E2F9', stroke: '#8778B7', line: '#8172B4' },
 };
