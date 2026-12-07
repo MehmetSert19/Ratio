@@ -1,0 +1,12 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  B [@c label=≪(B)|altınların sahibi≫]
+  A [@p label=≪(A)|işleyen usta≫]
+  C [@y label=≪(C)|alıcı = cüz'i halef≫]
+  D [@y label=≪(D) Derneği|intifa sahibi≫]
+  M [@p label=≪Mirasçılar|külli halef≫]
+  B -> A [@s label="işleme: ASLEN (m.775)"]
+  A -> C [@s label="satış + teslim: DEVREN"]
+  C -> D [@s label="intifa kurma: TESİSEN"]
+  A -> M [@s label="ölüm: KÜLLİ (m.599/f.1)"]
+}

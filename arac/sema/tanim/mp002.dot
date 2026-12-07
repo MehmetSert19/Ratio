@@ -1,0 +1,12 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.9
+  A [@p label=≪(A)|malik≫]
+  B [@y label=≪(B)|alım hakkı (şerhli)≫]
+  C [@c label=≪(C)|yeni malik≫]
+  D [@c label=≪(D)|küçük oğul, alıcı≫]
+  A -> B [@s label="alım hakkı + şerh"]
+  B -> C [@s label="hakkı kullanır: tescil istemi"]
+  A -> C [@s label="satış + tescil"]
+  A -> D [@s label="tarla satışı"]
+  D -> A [@s label="geri alım hakkı (A lehine)"]
+}

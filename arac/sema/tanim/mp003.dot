@@ -1,0 +1,14 @@
+// tema: mp
+digraph G { rankdir=TB nodesep=0.5 ranksep=0.7 splines=line
+  K [@k margin="0.3,0.14" label=≪≪≪Olaydaki haklar≫≫≫ ]
+  AL [@c margin="0.28,0.15" label=≪≪≪Alacak hakkı|(B) · nisbi≫≫≫]
+  AY [@p margin="0.28,0.15" label=≪≪≪Ayni haklar|mutlak≫≫≫]
+  YD [@y margin="0.28,0.15" label=≪≪≪Yenilik doğuran hak|(E) önalım · nisbi, şerhli≫≫≫]
+  M [@p margin="0.28,0.15" label=≪≪≪Mülkiyet|(D)≫≫≫]
+  S [@p margin="0.28,0.15" label=≪≪≪Sınırlı ayni haklar≫≫≫]
+  I [@p margin="0.28,0.15" label=≪≪≪İrtifak|(F) üst · (G) mecra≫≫≫]
+  R [@p margin="0.28,0.15" label=≪≪≪Rehin|(B) ipotek · fer'i≫≫≫]
+  K -> AL [@s]  K -> AY [@s]  K -> YD [@s]
+  AY -> M [@s]  AY -> S [@s]
+  S -> I [@s]  S -> R [@s]
+}

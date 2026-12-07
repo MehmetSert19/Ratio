@@ -1,0 +1,15 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  A [@p label=≪(A)|malik / borçlu / kiraya veren≫]
+  B [@y label=≪(B)|kaynak hakkı≫]
+  C [@y label=≪(C)|devralan≫]
+  D [@c label=≪(D)|rehinli alacaklı≫]
+  E [@y label=≪(E)|yeni alacaklı≫]
+  F [@c label=≪(F)|kiracı · seçim hakkı≫]
+  A -> B [@s label="kaynak hakkı (kişiye bağlı)"]
+  B -> C [@g label="devir √ (m.837/f.2)"]
+  A -> D [@s label="borç + taşınır rehni"]
+  D -> E [@g label="alacağın devri → rehin de geçer"]
+  A -> F [@s label="Y veya Z aracı (seçim F'de)"]
+  F -> A [@r arrowhead=tee label="Y seçildi: hak tükendi"]
+}

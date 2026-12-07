@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Teokratik meşruluk", "Hükümdarı bizzat Tanrı seçmiştir"], ["Diğer ilahi meşruluk", "Hükümdar Tanrı'nın eseri olan toplum düzenine ve temel yasalarına dayanır"], ["Halk / ulus", "1789 ile iktidarın kaynağı \"gökten yere, topluma\" iner; meşruluk dünyevileşir"], ["Demokratik meşruluk", "Seçimle halktan alınan meşruluk; hukuki-rasyonel otorite", "y"]] });

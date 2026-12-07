@@ -38,6 +38,27 @@ module.exports = {
       return m.replace(/\{/, `{\n bgcolor="#F4F6FA" pad="0.2" fontname="Literata" node [fontname="Literata"] edge [fontname="IBM Plex Mono" fontsize=11.5 arrowsize=0.8]\n`);
     },
   },
+  // mp***: Medeni pratik olay şemaları (Graphviz dot), krem zemin. @k koyu kök, @p pembe (bordo kenar), @c krem (gri kenar),
+  // @y sarı (altın kenar), @w köşeli beyaz kutu; kalın kenar için düğüme penwidth=3 ekle. Oklar: @s koyu ok/bordo etiket, @r bordo, @g altın.
+  // ≪(A)|rol≫ iki satır (Gloock + Literata), ≪≪Başlık≫≫ tek satır Gloock, ≪≪≪Kök|alt≫≫≫ büyük kök.
+  mp: {
+    zemin: '#FAF4F0',
+    dotOn(m) {
+      const N = 'shape=box style="rounded,filled" penwidth=1.6 margin="0.2,0.08"';
+      m = m.replace(/@k\b/g, `${N} fillcolor="#28201C" color="#28201C" fontcolor="#FFFFFF"`)
+        .replace(/@p\b/g, `${N} fillcolor="#FBE5E3" color="#8A2C32" fontcolor="#28201C"`)
+        .replace(/@c\b/g, `${N} fillcolor="#F0E8E2" color="#6E6862" fontcolor="#28201C"`)
+        .replace(/@y\b/g, `${N} fillcolor="#F5E3B7" color="#A87A30" fontcolor="#28201C"`)
+        .replace(/@w\b/g, `shape=box style=filled penwidth=1.3 margin="0.2,0.08" fillcolor="#FFFDFA" color="#3A322C" fontcolor="#28201C"`)
+        .replace(/@s\b/g, 'color="#28201C" fontcolor="#7A3A40" penwidth=1.5')
+        .replace(/@r\b/g, 'color="#8A2C32" fontcolor="#7A3A40" penwidth=1.5')
+        .replace(/@g\b/g, 'color="#A87A30" fontcolor="#8A6A2A" penwidth=1.5')
+        .replace(/≪≪≪([^|≫]+)(?:\|([^≫]+))?≫≫≫/g, (x, a, b) => `<<FONT FACE="Gloock" POINT-SIZE="20">${a}</FONT>${b ? `<BR/><FONT POINT-SIZE="14">${b}</FONT>` : ''}>`)
+        .replace(/≪≪([^≫]+)≫≫/g, (x, a) => `<<FONT FACE="Gloock" POINT-SIZE="18">${a}</FONT>>`)
+        .replace(/≪([^|≫]+)\|([^≫]+)≫/g, (x, a, b) => `<<FONT FACE="Gloock" POINT-SIZE="18">${a}</FONT><BR/><FONT POINT-SIZE="13.5">${b}</FONT>>`);
+      return m.replace(/\{/, `{\n bgcolor="#FAF4F0" pad="0.2" fontname="Literata" node [fontname="Literata"] edge [fontname="IBM Plex Mono" fontsize=12 arrowsize=0.8]\n`);
+    },
+  },
   html: {},
   _css: `
 marker path{stroke-dasharray:none !important}
@@ -61,6 +82,7 @@ body.t-ratio .edgeLabel,body.t-ratio .edgeLabel p,body.t-ratio .edgeLabel span{f
 body.t-ratio .edgeLabel .labelBkg,body.t-ratio .edgeLabel div,body.t-ratio .edgeLabel p{background:${R.zemin} !important}
 body.t-ratio .edgeLabel rect{fill:${R.zemin} !important;opacity:1 !important}
 body.t-ratio .edgeLabel div,body.t-ratio .edgeLabel p,body.t-ratio .edgeLabel span{white-space:nowrap !important;max-width:none !important}
+#sahne.t-mp{background:#FAF4F0}
 #sahne.t-bp{background:#F4F6FA;border-top:1.5px solid #D9DEE6}
 /* harita */
 body.t-harita .nodeLabel,body.t-harita .edgeLabel{color:#333 !important}

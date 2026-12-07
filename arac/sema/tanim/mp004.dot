@@ -1,0 +1,14 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  D [@c label=≪(D)|ilk malik≫]
+  A [@p label=≪(A) A.Ş.|alıcı (alacaklı)≫]
+  B [@c label=≪(B)|satıcı≫]
+  C [@y label=≪(C)|ikinci alıcı = malik≫]
+  E [@y label=≪(E)|yeni malik = yük borçlusu≫]
+  D -> A [@s label="taşınmaz yükü (zeytin teslimi)"]
+  A -> B [@s label="satış · teslim alacağı (nisbi)"]
+  B -> C [@s label="ikinci satış + teslim → mülkiyet"]
+  A -> C [@r arrowhead=tee label="iade istemi ×"]
+  A -> E [@g label="teslim istemi √ (m.849/f.1)"]
+  D -> E [@s label="satış + tescil"]
+}

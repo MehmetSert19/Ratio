@@ -1,0 +1,23 @@
+// tema: mp
+// Not: orijinaldeki üst yatay çizgi sayfa kırpıntısıdır; aktarılmadı.
+digraph G { rankdir=LR nodesep=0.4 ranksep=0.5
+  A [@p label=≪(A)|malik≫]
+  T1 [@w label=≪≪Taşınmaz 1≫≫]
+  T2 [@w label=≪≪Taşınmaz 2≫≫]
+  T3 [@w label=≪Taşınmaz 3|(yüklü)≫]
+  B [@y label=≪(B)|intifa sahibi≫]
+  C [@y label=≪(C)|oturma hakkı≫]
+  DT [@w label=≪(D)'nin taşınmazı|(yararlanan)≫]
+  D [@y label=≪(D)|malik = üst hakkı sahibi≫]
+  E [@c label=≪(E)|kullanım hakkı (nisbi)≫]
+  Y [@w label=≪Yapı|(mülkiyeti üst hakkına bağlı)≫]
+  A -> T1 [@s label="malik"]
+  A -> T2 [@s label="malik"]
+  A -> T3 [@s label="malik"]
+  T1 -> B [@s label="intifa"]
+  B -> E [@s label="kullanımın devri (borç ilişkisi)"]
+  T2 -> C [@s label="oturma"]
+  T3 -> DT [@s label="üst hakkı (eşyaya bağlı)"]
+  DT -> D [@s label="malik"]
+  D -> Y [@s label="inşa etti"]
+}

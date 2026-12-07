@@ -1,0 +1,16 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.5
+  E [@c label=≪(E)|borçlu≫]
+  G [@c label=≪(G)|üçüncü kişi, ipotek veren≫]
+  F [@p label=≪(F)|alacaklı≫]
+  U [@y label=≪(Ü)|yeni alacaklı≫]
+  AC [@w label=≪(A) → (C)|yüklü taşınmaz≫]
+  BD [@w label=≪(B) → (D)|yararlanan taşınmaz≫]
+  DD [@y label=≪(D)|geçit hakkı sahibi≫]
+  E -> F [@s label="borç"]
+  G -> F [@s label="ipotek (m.881/f.2)"]
+  F -> U [@g label="alacağın devri + ipotek (m.891)"]
+  AC -> BD [@s label="geçit hakkı (eşyaya bağlı)"]
+  BD -> DD [@g label="malik olan hak sahibi"]
+  {rank=same; E -> G -> AC [style=invis]}
+}

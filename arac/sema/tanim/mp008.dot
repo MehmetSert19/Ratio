@@ -1,0 +1,10 @@
+// tema: mp
+digraph G { rankdir=TB nodesep=0.6 ranksep=0.65 splines=line
+  K [@k margin="0.3,0.14" label=≪≪≪Tehditle satış + tescil|(A) → (D)≫≫≫]
+  I [@p margin="0.28,0.15" label=≪≪≪İptal edilebilir|irade korkutmayla sakat≫≫≫]
+  Y1 [@p margin="0.28,0.15" fillcolor="#FFFDFA" penwidth=3 label=≪≪≪1 yıl içinde iptal|satış geçmişe etkili hükümsüz≫≫≫]
+  Y2 [@y margin="0.28,0.15" fillcolor="#FFFDFA" penwidth=3 label=≪≪≪1 yıl geçti / feragat|işlem geçmişe etkili geçerli≫≫≫]
+  T [@p margin="0.28,0.15" fillcolor="#FFFDFA" penwidth=3 label=≪≪≪Tescil yolsuz (m.1024/f.2)|sicilin düzeltilmesi (m.1025)≫≫≫]
+  D [@y margin="0.28,0.15" fillcolor="#FFFDFA" penwidth=3 margin="0.3,0.18" label=≪≪≪(D) malik olur≫≫≫]
+  K -> I [@s]  I -> Y1 [@s]  I -> Y2 [@s]  Y1 -> T [@s]  Y2 -> D [@s]
+}

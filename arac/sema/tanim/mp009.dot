@@ -1,0 +1,12 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  A [@c label=≪(A)|satıcı (öldü)≫]
+  B [@c label=≪(B)|alıcı≫]
+  D [@p label=≪(D)|eş, tek mirasçı≫]
+  E [@y label=≪(E)|intifa sahibi≫]
+  C [@p label=≪(C)|ayni hak isteyen≫]
+  A -> B [@s label="noterde satış × → vaade tahvil?"]
+  A -> D [@s label="miras"]
+  D -> E [@s label="intifa + tescil"]
+  E -> C [@r arrowhead=tee label="intifanın devri × (kesin hükümsüz)"]
+}

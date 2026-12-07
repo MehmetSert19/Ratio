@@ -1,0 +1,14 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  A [@p label=≪(A)|malik≫]
+  F [@c label=≪(F)|intifa sahibi = emin zilyet≫]
+  G [@y label=≪(G)|alıcı≫]
+  J [@c label=≪(J)|kiracı (S4)≫]
+  K [@y label=≪(K)|iyiniyetli alıcı (S4)≫]
+  H [@y label=≪(H)|mağaza sahibi≫]
+  A -> F [@s label="intifa + teslim"]
+  F -> G [@s label="satış + teslim: m.988"]
+  F -> J [@s label="kira (S4)"]
+  J -> K [@s label="satış + teslim (S4)"]
+  A -> H [@r penwidth=2 label="çek çalındı → (H)'ye verildi: m.990"]
+}

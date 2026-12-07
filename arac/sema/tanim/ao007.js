@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Emredici vekâlet", sag: "Temsili vekâlet", satirlar: [["Kendisini seçenleri", "TEMSILCI KIMI TEMSIL EDER", "Bütün milleti; seçim çevresi yalnız uygulama kolaylığı sağlar"], ["Seçmen emir verir, denetler", "SEÇMENIN EMIR VE TALIMATI", "Temsilci seçmenden emir ve talimat almaz"], ["Seçmen her zaman görevden alabilir", "AZIL", "Azledilemez; süre bitene kadar görevde kalır"], ["Sıkı", "SEÇMEN-TEMSILCI BAĞI", "Daha gevşek"]] });

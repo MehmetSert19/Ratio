@@ -674,3 +674,13 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | us029 | tamam | 27.6 KB |  |
 | us030 | tamam | 33.0 KB |  |
 | us031 | tamam | 48.5 KB |  |
+| mp001 | tamam | 25.4 KB | Yeni dot teması mp (tema.js). Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp002 | tamam | 17.6 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp003 | tamam | 23.9 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp004 | tamam | 20.6 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp005 | tamam | 24.3 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp006 | tamam | 24.3 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp007 | tamam | 19.2 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp008 | tamam | 27.2 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp009 | tamam | 17.5 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp010 | tamam | 21.7 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
