@@ -1,0 +1,9 @@
+%% renk: mavi
+flowchart TD
+  A["İl genel meclisi kararı"] --> B["5 gün içinde valiye"]
+  A --> G["Gönderilmezse yürürlüğe girmez"]
+  B --> Q{"Vali 7 gün içinde iade?"}
+  Q -->|Hayır| K["Karar kesinleşir"]
+  Q -->|Evet| R["Yeniden görüşme"]
+  R --> S["Kesinleşme yolu yok"]
+  S --> T["Fiilen valinin onayına döndü"]

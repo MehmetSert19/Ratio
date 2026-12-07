@@ -1,0 +1,11 @@
+%% renk: mavi
+flowchart TD
+  A["Kamu hizmeti"] --> Q1{"Yararı yörede mi kalıyor?"}
+  Q1 -->|Hayır| U["Ulusal: merkezi yönetim"]
+  Q1 -->|Evet| Q2{"Yörede örgütlenebilir mi?"}
+  Q2 -->|Hayır| U
+  Q2 -->|Evet| Q3{"Ülkede eşit sunulabilir mi?"}
+  Q3 -->|Hayır| U
+  Q3 -->|Evet| Y["Yerel: mahalli müşterek ihtiyaç"]
+  U -.-> S["Son karar: yasa koyucu"]
+  Y -.-> S

@@ -225,3 +225,17 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | cz047 | tamam | 20.9 KB |  |
 | cz048 | tamam | 23.3 KB |  |
 | cz049 | tamam | 23.8 KB | Alttaki tablo kırpıntısı (Tür/Etkisi/Örnekler) aktarılmadı. |
+| cz050 | tamam | 16.9 KB |  |
+| cz051 | tamam | 23.4 KB |  |
+| cz052 | tamam | 21.1 KB |  |
+| cz053 | tamam | 16.5 KB |  |
+| gk025 | tamam | 28.4 KB |  |
+| gk026 | tamam | 28.3 KB |  |
+| gk027 | tamam | 30.8 KB |  |
+| gk028 | tamam | 20.4 KB | Alttaki “• Bütün bunların altında …” madde satırı sayfa kırpıntısı sayıldı, aktarılmadı. |
+| gk029 | tamam | 33.3 KB |  |
+| gk030 | tamam | 34.1 KB |  |
+| gk031 | tamam | 20.6 KB |  |
+| gk032 | tamam | 31.8 KB |  |
+| gk033 | tamam | 26.8 KB |  |
+| gk034 | tamam | 32.0 KB |  |

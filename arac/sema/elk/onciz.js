@@ -53,7 +53,7 @@ function boyut(id) {
       flowchart: { htmlLabels: true, useMaxWidth: false, wrappingWidth: +(ayar('sar') || 128), curve: 'rounded', padding: 15 },
       themeVariables: { fontFamily: 'Inter', fontSize: (ayar('yazi') || 16) + 'px', primaryColor: P.fill, primaryBorderColor: P.stroke, lineColor: P.line, primaryTextColor: '#2A2D34', edgeLabelBackground: P.etiket, background: '#FFFFFF', mainBkg: P.fill, nodeBorder: P.stroke, useGradient: false, dropShadow: 'none' },
       elk: Object.assign({}, { nodePlacementStrategy: ayar('yer') || 'NETWORK_SIMPLEX' }, ayar('sira') ? { forceNodeModelOrder: true, considerModelOrder: 'NODES_AND_EDGES' } : {}),
-      themeCSS: `.node .label div{min-width:${+(ayar('min') || ayar('sar') || 128)}px}`,
+      themeCSS: `.node .label div{min-width:${+(ayar("min") || ayar("sar") || 128)}px} .node:has(polygon) .label div{min-width:0}`,
     };
     try {
       const r = await pg.evaluate(async ({ kaynak, init, id, P, gen }) => {

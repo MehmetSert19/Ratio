@@ -1,0 +1,7 @@
+%% renk: mavi
+flowchart LR
+  A["Büyükşehir denetler"] --> B["Bilgi/belge: 15 gün"] --> C["Aykırılık tespiti"]
+  C --> D["İlçeye en çok 3 ay süre"]
+  C --> E["Ruhsatsız yapı ilçeye bildirilir"]
+  D -->|Giderilmezse| F["Büyükşehir giderir"]
+  E -->|3 ayda giderilmezse| G["İmar Kanunu yaptırımları"]

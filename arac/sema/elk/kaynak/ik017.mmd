@@ -1,0 +1,9 @@
+%% renk: mavi
+flowchart TD
+  V["Vali (yürütme organı)"] -->|başkanlık eder| E["İl encümeni"]
+  V -->|2 birim amiri seçer| E
+  V -.->|iade / itiraz denetimi| M["İl genel meclisi (karar organı)"]
+  S["İl seçmenleri"] -->|seçer| M
+  G["Genel sekreter"] --> E
+  M -->|3 üye seçer| E
+  M -->|başkanını seçer| B["Meclis başkanı"]
