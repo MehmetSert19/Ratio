@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Sened-i İttifak'ın güvence yapısı (Şema 3.1)", satirlar: [[["Manevî", "Karşılıklı yemin (Allah ve Peygamber); padişah yemin dışı ama Zeyl, tuğra ve kendisine verilen suretle bağlı"], ["Fiilî: önleyici", "Âyânın vekillere, ulemaya, memurlara haksızlık yapılmamasına kefaleti (Ş.5); zulmü bildirme (Ş.7)", "y"], ["Fiilî: bastırıcı", "İtaatsizliği, yeniçeri isyanını, vergi direnişini cezalandırma; ocak ayaklanmasında izinsiz gelip dağıtma (Ş.6)"]]] });

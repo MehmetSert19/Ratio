@@ -1,0 +1,10 @@
+// tema: mp
+digraph G { rankdir=TB nodesep=0.35 ranksep=0.5
+  A [@p penwidth=2.2 margin="0.25,0.12" label=≪≪≪(A)–(C) kira (Beyoğlu)|(A) tam ehliyetli≫≫≫]
+  B [@y penwidth=2.2 margin="0.25,0.12" label=≪≪≪(B)–(Ü) kira (Bakırköy)|kayyımın yetkisi dışında≫≫≫]
+  E [@p fillcolor="#FFFDFA" penwidth=3 margin="0.25,0.12" label=≪≪≪(E)–(C) üst hakkı|oy danışmanı temsilci değil≫≫≫]
+  G [@k margin="0.25,0.2" label=≪≪≪Geçerli≫≫≫]
+  K [@w penwidth=2 margin="0.25,0.2" label=≪≪≪Askıda → (A)'nın icazetine bağlı≫≫≫]
+  H [@p fillcolor="#FFFDFA" penwidth=3 margin="0.25,0.2" label=≪≪≪Hükümsüz; tescil yolsuz≫≫≫]
+  A -> G [@s]  B -> K [@s]  E -> H [@s]
+}

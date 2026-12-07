@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Karal'a göre Gülhane'ye \"anayasa niteliği\" veren hususlar", satirlar: [[["Keyfiliğe son", "Hükümdarın ve hükümetin keyfî işleri sona erer"], ["Eşit doğal haklar", "Halkın doğal hakları eşit tanınır"], ["Meclis", "Meclis-i Ahkâm-ı Adliye yasa hazırlar, devlet giderlerini denetler", "y"]], [["And", "Padişah ve devlet ileri gelenleri halk önünde and içer"], ["Tescil", "Hat mahkemelerde tescil edilir; aykırı uygulama yasaklanır"]]] });

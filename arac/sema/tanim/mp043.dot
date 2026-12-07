@@ -1,0 +1,14 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  A [@w margin="0.3,0.14" label=≪≪(A)≫≫]
+  B [@w margin="0.3,0.14" label=≪≪(B)≫≫]
+  C [@k label=≪(C)|evlatlık≫]
+  D [@p label=≪(D)|evlat edinen≫]
+  F [@y label=≪(F)|(D)'nin kızı≫]
+  B -> C [@s color="#6E6862" label="ana"]
+  A -> B [@s color="#6E6862" dir=none label="boşandılar"]
+  B -> D [@r penwidth=2 dir=none label="evlendiler: geçerli"]
+  D -> C [@r penwidth=2 label="evlat edindi"]
+  C -> F [@r dir=none label="nişan: kesin hükümsüz"]
+  D -> F [@s color="#6E6862" label="baba"]
+}

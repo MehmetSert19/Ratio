@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Orijinalizm", sag: "Yaşayan anayasa", satirlar: [["Kabul edildiği 18. yy'ın amaç ve diline göre mi?", "SORU", "Bugünün ihtiyaçlarıyla bağdaştırılarak mı?"], ["Intentionalism (kurucu niyet), textualism (dönemin dili)", "ALT TÜRLER", "(kaynakta sayılmamış)"], ["Kolonilerin anayasal konsensüsü", "KORUNAN", "Güncel ihtiyaçlar"], ["İki görüşün \"kırılgan sentezi\" (Ackerman)", "SONUÇ", "İki görüşün \"kırılgan sentezi\" (Ackerman)"]] });

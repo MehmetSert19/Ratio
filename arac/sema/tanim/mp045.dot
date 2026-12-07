@@ -1,0 +1,8 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.7
+  A [@p fillcolor="#FFFDFA" penwidth=3 margin="0.28,0.2" label=≪≪≪Adalar Sulh: kısıtlama + vasi (G)≫≫≫]
+  S [@y penwidth=2.2 margin="0.25,0.12" label=≪≪≪Sebep eksik|yalnız bağımlılık; m.406 ek koşulları yok≫≫≫]
+  D [@y penwidth=2.2 margin="0.25,0.12" label=≪≪≪Dinlenmedi|m.409/f.1 emredici≫≫≫]
+  Y [@y penwidth=2.2 margin="0.25,0.12" label=≪≪≪Yetkisiz|yerleşim yeri Aydın (m.411)≫≫≫]
+  A -> S [@s]  A -> D [@s]  A -> Y [@s]
+}

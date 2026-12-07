@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["29 Eylül 1808", "Meşveret-i Amme (Kâğıthane köşkü): Alemdar ordunun yeniden düzenlenmesini ve \"yek cihet olma\"yı (siyasal birlik) vurgular"], ["7 Ekim 1808", "Protokol imzalanır; âyândan yalnız dördü mühür basar, ötekiler askerleriyle memleketlerine döner"], ["Padişah onayı", "II. Mahmut, Ömer Ağa'nın \"şimdilik tasdik, sonra fesih\" önerisiyle tuğra basar ve Hatt-ı Hümâyun ile onaylar", "y"], ["15 Kasım 1808", "Alemdar'ın ölümü: belge uygulama şansını yitirir"]] });

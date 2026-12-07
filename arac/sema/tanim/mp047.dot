@@ -1,0 +1,9 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=1.6
+  C [@p penwidth=2 label=≪(C)|vasi≫]
+  B [@w label=≪(B)|vesayet altında≫]
+  A [@w label=≪(A)|alıcı≫]
+  C -> B [@r penwidth=2 label="teslim = örtülü icazet"]
+  B -> A [@s color="#6E6862" label="satış sözleşmesi: askıda"]
+  C -> A [@g penwidth=2 label="mülkiyeti geçirme amaçlı teslim (yasal temsilci)"]
+}

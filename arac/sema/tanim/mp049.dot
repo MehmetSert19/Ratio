@@ -1,0 +1,9 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.5 ranksep=1.2
+  edge [fontsize=15]
+  C [@p penwidth=2 margin="0.3,0.2" label=≪≪≪(C) evlat edinen / veli≫≫≫]
+  D [@w penwidth=2 margin="0.3,0.2" label=≪≪≪(D) evlatlık, 17 yaş≫≫≫]
+  E [@y penwidth=2 margin="0.2,0.2" label=≪≪≪(E) (C)'nin kardeşi≫≫≫]
+  C -> E [@r dir=none label="kardeş: dolaylı çatışma → kayyım"]
+  D -> E [@s color="#5F5A55" fontcolor="#5F5A55" label="intifa hakkı"]
+}

@@ -22,14 +22,14 @@ function adim(o) {
       + `<div style="flex:1;display:flex;align-items:center;box-sizing:border-box;min-height:${o.mh || 65}px;background:${C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.pad ?? 7}px 0">`
       + `<div style="width:${ay - bx - 2}px;box-sizing:border-box;padding:0 14px 0 21px;font:400 ${o.bf || 23.6}px/27px Gloock;color:${C.mavi};letter-spacing:-.01em;flex:none">${esc(s[0])}</div>`
       + `<div style="align-self:stretch;width:2px;background:${C.ayr};margin:${o.am ?? 3}px 0;flex:none"></div>`
-      + `<div style="flex:1;padding:${o.mp ?? 10}px ${o.sagP ?? 40}px ${o.mp ?? 10}px 20px;font:400 ${o.mf || 19.5}px/25px Literata;color:${C.yazi}">${esc(s[1])}</div></div></div>`;
+      + `<div style="flex:1;padding:${o.mp ?? 10}px ${o.sagP ?? 48}px ${o.mp ?? 10}px 20px;font:400 ${o.mf || 19.5}px/25px Literata;color:${C.yazi}">${esc(s[1])}</div></div></div>`;
   });
   return kap(o, h + '</div>', o.h);
 }
 
 function kart(k, o, n) {
   const y = k[2] === 'y';
-  return `<div style="flex:1;box-sizing:border-box;background:${y ? C.sari : C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.kp || (n > 3 ? '10px 16px 28px' : n > 2 ? '10px 10px 28px' : '10px 40px 28px')};text-align:center">`
+  return `<div style="flex:1;box-sizing:border-box;background:${y ? C.sari : C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.kp || (n > 3 ? '10px 16px 28px' : n > 2 ? '10px 8px 28px' : '10px 16px 28px')};text-align:center">`
     + `<div style="padding:0 ${o.tp ?? (n === 3 ? 20 : 0)}px;font:400 ${o.bf || 24.4}px/27px Gloock;color:${y ? C.ab : C.mavi};letter-spacing:-.01em">${esc(k[0])}</div>`
     + (k[1] ? `<div style="font:400 ${o.gf || 19.6}px/${o.gl || 25}px Literata;color:${C.yazi};margin-top:${o.gm ?? 6}px">${esc(k[1])}</div>` : '') + '</div>';
 }

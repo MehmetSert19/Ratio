@@ -2,7 +2,7 @@
 
 Araçlar: `arac/sema/` (bkz. `arac/SEMA_KISA.md`). Orijinaller: `arac/sema/orijinal/<id>.webp`. Önizleme/karşılaştırma çıktıları `arac/sema/cikti/` (geçici, commitlenmesi gerekmez).
 
-Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Genel Kamu (gk, 128 şema): tamamı SVG (lib/gk.js). Kalan önekler (ao, ag, ik, dn, cz, mp, uh, us, rn, rc, th ≈ 750) henüz raster.
+Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Genel Kamu (gk, 128 şema): tamamı SVG (lib/gk.js). Anayasa (ao, 162 şema; ag öneki yok): lib/ao.js (adim/agac/kars/zaman/cubuk) ile sürüyor — DURUM'da olmayan ao id'leri henüz raster. Kalan önekler (ao, ag, ik, dn, cz, mp, uh, us, rn, rc, th ≈ 750) henüz raster.
 
 | id | durum | boyut | not |
 |---|---|---|---|
@@ -716,3 +716,43 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | mp040 | tamam | 25.9 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp041 | tamam | 26.9 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp042 | tamam | 19.9 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp043 | tamam | 13.9 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp044 | tamam | 18.2 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp045 | tamam | 21.2 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp046 | tamam | 15.7 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp047 | tamam | 13.0 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp048 | tamam | 23.8 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp049 | tamam | 13.4 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp050 | tamam | 24.5 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| ao005 | tamam | 28.6 KB |  |
+| ao006 | tamam | 27.7 KB |  |
+| ao007 | tamam | 38.9 KB |  |
+| ao008 | tamam | 36.0 KB |  |
+| ao009 | tamam | 31.2 KB |  |
+| ao010 | tamam | 29.3 KB |  |
+| ao011 | tamam | 30.1 KB |  |
+| ao012 | tamam | 40.4 KB |  |
+| ao013 | tamam | 27.4 KB |  |
+| ao014 | şüpheli: boyut | 60.3 KB | 60,3 KB (6 uzun satır). 4 kartlı sıralarda birkaç gövde satırı orijinalden farklı yerde kırılıyor. |
+| ao015 | tamam | 30.3 KB |  |
+| ao016 | tamam | 40.0 KB |  |
+| ao017 | tamam | 43.6 KB |  |
+| ao018 | tamam | 48.7 KB |  |
+| ao019 | tamam | 37.9 KB |  |
+| ao020 | tamam | 38.3 KB |  |
+| ao021 | tamam | 23.4 KB |  |
+| ao022 | şüpheli: boyut | 62.1 KB | Normlar piramidi özel çizim (tanımda elle yerleşim); 62 KB. |
+| ao023 | tamam | 40.3 KB |  |
+| ao024 | tamam | 31.1 KB |  |
+| ao025 | tamam | 37.0 KB |  |
+| ao026 | tamam | 51.1 KB |  |
+| ao027 | tamam | 39.9 KB |  |
+| ao028 | tamam | 56.5 KB |  |
+| ao029 | tamam | 38.4 KB |  |
+| ao030 | tamam | 37.2 KB |  |
+| ao031 | tamam | 4.9 KB |  |
+| ao032 | tamam | 35.1 KB |  |
+| ao033 | tamam | 38.0 KB |  |
+| ao034 | tamam | 47.9 KB |  |
+| ao035 | tamam | 35.8 KB |  |
+| ao059 | tamam | 13.7 KB | Gri alandaki ince dikey doku çizilmedi (düz dolgu). |

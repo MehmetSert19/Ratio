@@ -1,0 +1,10 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.3
+  K [@p fillcolor="#FFFDFA" penwidth=2.5 label=≪Nüfusta anne (K)|rıza vermiyor≫]
+  N [@p label=≪Nüfus kaydının düzeltilmesi davası|gerçek anne (H)≫]
+  H [@c label=≪(H) ölmüş|rızası aranmaz≫]
+  J [@y margin="0.2,0.12" label=≪≪(J)'nin rızası yeterli≫≫]
+  E [@k margin="0.2,0.12" label=≪≪Evlat edinme kararı≫≫]
+  K -> N [@r label="aşmak için"]
+  N -> H [@s]  H -> J [@s]  J -> E [@s]
+}

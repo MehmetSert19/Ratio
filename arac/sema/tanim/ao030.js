@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "ABD'den çıkan sonuçlar", satirlar: [[["Devlet biçimi", "Federal – federe yetki paylaşımı"], ["Hukuk sistemi", "Common law ve emsal kararlar"], ["Anayasa yargısı modeli", "Yaygın denetim"]], [["Katılık ve ayrıntı", "Katı ve çerçeve metin, emsalden dönmeyi kolaylaştırır", "y"], ["Yaş ve yapılış koşulları", "Eski anayasa: orijinalizm – yaşayan anayasa"], ["Zor davalar", "Dworkin'in \"hard cases\"ı; Roe v. Wade, Griswold (yargısal aktivizm)"]]] });
