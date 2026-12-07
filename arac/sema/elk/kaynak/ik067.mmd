@@ -1,0 +1,9 @@
+%% renk: lila
+flowchart TD
+  A["Düzenleme değişti"] --> Q1{"Hak bireyselleşti mi?"}
+  Q1 -->|Evet| B["Kazanılmış hak: korunur"]
+  Q1 -->|Hayır| Q2{"Güvenle süreç başlatıldı mı?"}
+  B --> Q3{"Kamu düzeni ağır basıyor mu?"}
+  Q3 -->|Evet| C["İptal mümkün, zarar tazmin"]
+  Q2 -->|Evet| D["Haklı beklenti: geçiş hükmü gerekir"]
+  Q2 -->|Hayır| E["Beklenen hak: korunmaz"]

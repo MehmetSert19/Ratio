@@ -1,0 +1,12 @@
+%% renk: lila
+%% yer: BRANDES_KOEPF
+flowchart TD
+  A["İdarenin sözleşmesi"] --> Q1{"Kanun nitelemiş mi?"}
+  Q1 -->|Evet| B["Kanuni nitelemeye göre"]
+  Q1 -->|Hayır| Q2{"Taraf kamu tüzel kişisi mi?"}
+  Q2 -->|Hayır| D["İdari değil"]
+  Q2 -->|Evet| Q3{"Kamu hizmetiyle ilişkili mi?"}
+  Q3 -->|Hayır| D
+  Q3 -->|Evet| Q4{"Özel hukuku aşan yetki var mı?"}
+  Q4 -->|Evet| E["İdari sözleşme"]
+  Q4 -->|Hayır| F["Özel hukuk sözleşmesi"]

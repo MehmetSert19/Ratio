@@ -382,3 +382,13 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | gk090 | tamam | 31.5 KB |  |
 | gk091 | tamam | 23.6 KB |  |
 | gk092 | tamam | 17.0 KB |  |
+| rn006 | tamam | 19.0 KB | Orijinaldeki geniş yedek yazı tipi yerine Inter; şema daha uzun oranlı. |
+| rn010 | tamam | 19.8 KB |  |
+| rn013 | tamam | 10.0 KB |  |
+| gk093 | tamam | 21.8 KB |  |
+| gk094 | tamam | 17.3 KB |  |
+| gk095 | tamam | 34.1 KB |  |
+| gk096 | tamam | 30.9 KB |  |
+| gk097 | tamam | 35.2 KB |  |
+| gk098 | tamam | 22.9 KB |  |
+| gk099 | tamam | 28.5 KB |  |

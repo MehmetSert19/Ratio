@@ -1,0 +1,8 @@
+%% renk: lila
+flowchart TD
+  A["Hukuka aykırı idari işlem"] --> Q1{"Hile veya açık hata?"}
+  Q1 -->|Evet| B["Süresiz geri alınabilir"]
+  Q1 -->|Hayır| Q2{"Dava süresi içinde mi?"}
+  Q2 -->|Evet| C["Geri alınabilir / iptal edilebilir"]
+  Q2 -->|"Hayır, dava açılmış"| D["Dava bitene kadar geri alınabilir"]
+  Q2 -->|"Hayır, dava yok"| E["Geri alınamaz, sonuca katlanılır"]

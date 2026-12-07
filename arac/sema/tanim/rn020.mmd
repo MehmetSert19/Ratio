@@ -1,0 +1,14 @@
+%% tema: harita
+%% renk: #E3ECFC
+flowchart TD
+  subgraph S1 [" "]
+    direction LR
+    A["Baba → mancipatio 1"] --> B["Azat → babaya döner"] --> C["Mancipatio 2 → azat →<br>döner"] --> D["Mancipatio 3<br>patria potestas SONA<br>ERER"]
+  end
+  subgraph S2 [" "]
+    direction LR
+    E["Remancipatio<br>eski babaya"] --> F["In iure cessio<br>praetor önünde:<br>evlat edinen iddia eder,<br>baba tartışmaz"] --> G["Yeni ailenin agnatio'su"]
+  end
+  S1 --> S2
+  style S1 fill:none,stroke:none
+  style S2 fill:none,stroke:none

@@ -1,0 +1,11 @@
+%% renk: pembe
+flowchart TD
+  A["Bir faaliyet"] --> Q1{"Toplumsal ihtiyaç mı?"}
+  Q1 -->|Evet| Q2{"Kim yürütüyor?"}
+  Q1 -->|Hayır| N["Kamu hizmeti değil"]
+  Q2 -->|Kamu tüzel kişisi| K["Kamu hizmeti"]
+  Q2 -->|Özel kişi| Q3{"Kanuni görev + açık yetki?"}
+  Q3 -->|Evet| Q4{"İşlevsel denetim var mı?"}
+  Q3 -->|Hayır| N
+  Q4 -->|Evet| K
+  Q4 -->|Sadece kolluk denetimi| N
