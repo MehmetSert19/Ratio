@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Hukuk", kartlar: [["Doğal hukuk", "Doğruluğun kaynağı; akılcı ve sosyal doğaya uygun olanı buyurur"], ["İradî hukuk – kutsal hukuk", "Bir kısmı yalnız İbranî halkına, bir kısmı bütün insanlara özgü yasalar"], ["İradî hukuk – insan hukuku: jus civile", "Her devletin kamu ve özel hukuku; devleti yöneten gücün iradesi"], ["İradî hukuk – insan hukuku: jus gentium", "Bütün halkların iradesinin yansıması; bütün uluslar için müşterek insan hukuku"]], palet: 'm', kokPad: 140 });

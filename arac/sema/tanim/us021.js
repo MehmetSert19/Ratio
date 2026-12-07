@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Hukukun kaynakları", kartlar: [["Doğa", "İnsanın akıllı ve toplumsal doğası; ilk ve temel yasa: kusurla verilen zararın onarılması"], ["Tanrı'nın özgür iradesi", "Akılla kavranan ilkeler Tanrı'nın iradesini yansıtır (Jus kelimesi Jüpiter'den gelir)"], ["Mutabakat", "Hukukun kaynağıdır; güç kaynak değildir ama hukukun etkili olması için güce gerek vardır"]], palet: 'm', kokPad: 72 });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Egemenlik devirsiz ne zaman sona erer?", kartlar: [["Sona erer", "Sahibi hanedan ardılsız yok olursa · sahibi halk yok olursa (bütün mensuplar ortadan kalkar ya da halk dağılırsa) · halk olarak egemenlik hakkını yitirirse (mensuplar köle olur ya da halk olarak hâkimiyet altına düşer)"], ["Sona ermez", "Basit sınır değişikliği (§ 7) · hükûmet değişikliği (§ 8) · iki devletin birleşmesi: haklar birleşir (§ 9) · devletin bölünmesi: haklar yeni devletlerce kazanılır (§ 10)"]], palet: 'm', kokPad: 58 });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Kişiler", kartlar: [["Basit kişiler – kamu kişileri", "Toplum yararına gördüğü işlev ve statüyle belirlenir: kilise kişileri ve siyasal kişiler; elçiler devletler arası temsil görevi üstlenen kamu kişileridir"], ["Basit kişiler – özel kişiler", "Sade vatandaşlar"], ["Karmaşık moral kişiler", "Birçok insan birleşip bu birleşme adına bir şey isteyip yaptığında tek irade ve eylem varmış gibi olur; kişilik ve toplum doğar; toplumlar da kamu/özel olarak ayrılır"]], palet: 'm', kokPad: 140 });

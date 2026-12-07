@@ -14,7 +14,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 // Gloock'un tireleri kıl inceliğinde: başlık/kökte Literata ile
 const escB = s => esc(s).replace(/[–—]/g, m => `<span style="font-family:Literata;font-weight:500">${m}</span>`);
 const kir = (t, n) => t.split('\n').map(p => { const o = []; let c = ''; for (const w of p.split(' ')) { if (c && (c + ' ' + w).length > n) { o.push(c); c = w; } else c = c ? c + ' ' + w : w; } o.push(c); return o.join('\n'); }).join('\n');
-const KIR = { 1: [30, 52], 2: [30, 52], 3: [24, 34], 4: [19, 25], 5: [14, 18] };
+const KIR = { 1: [30, 52], 2: [30, 52], 3: [26, 34], 4: [19, 25], 5: [14, 18] };
 const GEN = { 1: [520, 25], 2: [520, 25], 3: [338, 26], 4: [252, 19], 5: [198, 19] };
 
 function kart(k, r, o, n) {
@@ -68,12 +68,12 @@ function liste(o) {
   h += `<div style="padding:${o.ust || 27}px 18px 0 97px;display:flex;flex-direction:column;gap:${o.gap || 14.5}px">`;
   o.kartlar.forEach((k, i) => {
     const r = K[k[2] || 'ra'[i % 2]], ust = i ? (o.gap || 14.5) : (o.ust || 27);
-    h += `<div style="position:relative;min-height:${o.kh || 91}px;display:flex">`
+    h += `<div style="position:relative;min-height:${o.kh ?? 91}px;display:flex">`
       + `<div style="position:absolute;left:-39px;top:${-ust - 1}px;width:2px;${i < o.kartlar.length - 1 ? 'bottom:0' : `height:${ust + 30}px`};background:${K.gri}"></div>`
       + `<div style="position:absolute;left:-39px;top:27px;width:39px;height:2px;background:${K.gri}"></div>`
       + `<div style="flex:1;box-sizing:border-box;background:${K.kart};border:2px solid ${r};border-radius:10px;padding:${o.kp || '11px 16px 14px'};color:${K.yazi}">`
       + `<div style="font:400 ${o.bf || 22}px/26px Gloock;letter-spacing:-.01em">${escB(k[0])}</div>`
-      + `<div style="font:400 ${o.gf || 17.5}px/22px Literata;margin-top:7px">${esc(k[1])}</div></div></div>`;
+      + (k[1] ? `<div style="font:400 ${o.gf || 17.5}px/22px Literata;margin-top:7px">${esc(k[1])}</div>` : '') + '</div></div>';
   });
   return `<div style="width:${W}px;background:${K.zemin};padding-bottom:${o.alt || 9}px">${h}</div></div>`;
 }

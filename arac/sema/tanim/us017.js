@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Klâsik öğretinin kuruluşu (XVII. yy)", kartlar: [["A. Grotius", "Yaşamı · De jure prædæ / Mare Liberum · De jure belli ac pacis · Değerlendirme"], ["B. Grotius sonrası", "Doğal hukukçu öğreti: Pufendorf · Pozitivist başlangıç: Zouche, Bynkershoek, Rachel"], ["Sonuç", "Doğal hukuktan pozitivizme evrim"]], palet: 'm', kokPad: 70 });

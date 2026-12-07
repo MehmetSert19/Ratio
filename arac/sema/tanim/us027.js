@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Juris et Judicii Fecialis (1650)", kartlar: [["I. Kısım – Jus", "De Jure Inter Gentes et De Jure Pacis: önce barış hukuku, sonra savaş hukuku"], ["II. Kısım – Judicium", "De Judicio Inter Gentes: barışa ilişkin sorunlar ve usul/yargı; uzunluğu birincinin üç katına yakın"], ["Alt konu sırası", "Statüler · dominium · debitum (borç) · delictum (cürüm)"]], palet: 'm', kokPad: 78 });

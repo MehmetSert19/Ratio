@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Mare Liberum (13 bölüm)", kartlar: [["I–VII: Seyrüsefer hakkı", "Önce hakkın kavimler hukukunda varlığı (I), sonra yasaklama gerekçelerinin çürütülmesi"], ["VIII–XIII: Ticaret hakkı", "Önce hakkın varlığı (VIII), sonra çürütme ve savunma ödevi"], ["Çürütülen gerekçeler", "Keşif · Papalık bağışı · savaş · işgal · zamanaşımı/teamül · hakkaniyet"]], palet: 'm', kokPad: 70 });

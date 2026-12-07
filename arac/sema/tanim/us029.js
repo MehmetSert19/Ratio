@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').agac({ kok: "Klâsik kurucu nitelikler", kartlar: [["a. Usa dayalı hukuk bilgisi", "Rasyonalist doğal hukuk (Grotius, Pufendorf)"], ["b. Pozitif kaynaklı teknik hukuk", "Teamül ve antlaşma (Zouche, Bynkershoek, Rachel)"], ["c. Egemen devletler", "Hem müşterek iradeleriyle hukuk yaratan hem ilişkileri düzenlenen başat kişiler (Vestfalya)"]], palet: 'm', kokPad: 92 });

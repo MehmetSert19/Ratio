@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').liste({ kok: 'Ödevler (haklarla karşılıklıdır)', kartlar: [["Tanrı'ya karşı ödevler", ""], ["Kendimize karşı ödevler", ""], ["Diğerlerine karşı ödevler (en önemlisi)", "Doğrudan Tanrı'nın \"sosyal ol\" buyruğuyla ilgilidir"], ["Salt ödevler (doğal hukuktan)", "Başkasına haksızlık yapmamak · insanlara eşit muamele etmek · diğerlerinin iyiliğine hizmet etmek"], ["Koşullu ödevler", "Ahde vefa ilkesiyle özetlenir; sözleşmeler ne kadar uzanıyorsa o kadar çeşitli"]], palet: 'm', kh: 0, kp: '11px 16px 20px', bf: 24 });
