@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').cizelge({ satirlar: [["1", "Devlet egemenlik iddia eder, bunu içeride meşrulaştırır"], ["2", "Dışarıya elçi yollar, sınırı çizer, antlaşma yapar"], ["3", "Antlaşmayı ihlal eder ya da ihlale uğrar"], ["4", "İhlali kayda geçirir, karşı tedbir uygular"], ["5", "Tedbiri meşru müdafaa olarak sunar"], ["6", "Yeni bir antlaşma ilan eder"]], w: 596, x: 30, mf: 18.5 });

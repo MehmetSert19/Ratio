@@ -640,3 +640,6 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | uh039 | tamam | 21.3 KB |  |
 | uh040 | tamam | 21.2 KB |  |
 | uh041 | tamam | 22.5 KB |  |
+| uh042 | tamam | 19.5 KB |  |
+| uh043 | tamam | 50.5 KB | Alt tablo HTML ile; metin aynen. |
+| uh044 | şüpheli: boyut | 67.8 KB | 26 satırlık zaman çizelgesi; boyut hedefin biraz üstünde (yazı yola çevrili). |
