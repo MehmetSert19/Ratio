@@ -92,7 +92,7 @@ function akis(o) {
 }
 
 function dikey(o) {
-  o = opt(Object.assign({ bf: 27, gf: 21.2, gl: 27.5, pad: '15px 40px 16px' }, o)); const W = (o.w || 983) / (o.k || 1), ara = o.ara || 40;
+  o = opt(Object.assign({ bf: 27, gf: 20.4, gl: 27, pad: '15px 40px 16px' }, o)); const W = (o.w || 983) / (o.k || 1), ara = o.ara || 40;
   return sar(W, o.kartlar.map((k, i) => (i ? `<div>${ok(14, ara, 'd')}</div>` : '') + kart(k, SIRA[i % 2], o)).join(''), 'padding-left:18px;padding-right:20px', o.k);
 }
 

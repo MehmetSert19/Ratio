@@ -373,3 +373,12 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | ik064 | tamam | 12.5 KB | Fonksiyon gaspı kutusu orijinaldekinden bir sıra aşağıda; bağlantılar aynı. |
 | ik065 | tamam | 15.0 KB |  |
 | ik068 | tamam | 15.3 KB |  |
+| gk084 | tamam | 29.5 KB |  |
+| gk085 | tamam | 32.9 KB |  |
+| gk086 | tamam | 28.9 KB |  |
+| gk087 | tamam | 32.5 KB |  |
+| gk088 | tamam | 20.5 KB |  |
+| gk089 | tamam | 21.9 KB |  |
+| gk090 | tamam | 31.5 KB |  |
+| gk091 | tamam | 23.6 KB |  |
+| gk092 | tamam | 17.0 KB |  |

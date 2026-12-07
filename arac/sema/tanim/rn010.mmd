@@ -1,0 +1,10 @@
+%% tema: harita
+%% renk: #F8E9E2
+flowchart TD
+  A["Mesele: 5 hukukçunun<br>görüşü"] --> B{"Görüş ayrılığı var mı?"}
+  B -->|hayır| C["Ortak görüşe göre karar"]
+  B -->|evet| D{"Çoğunluk var mı?"}
+  D -->|evet| E["ÇOĞUNLUĞUN görüşü"]
+  D -->|eşitlik| F{"Papinianus görüş<br>bildirmiş mi?"}
+  F -->|evet| G["PAPİNİANUS'un görüşü"]
+  F -->|hayır| H["Hâkim eşit görüşlerden<br>İSTEDİĞİNİ seçer"]

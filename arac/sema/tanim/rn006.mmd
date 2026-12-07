@@ -1,0 +1,9 @@
+%% tema: harita
+%% renk: #F8E9E2
+flowchart TD
+  A["Mahkûmiyet kararı"] --> B["30 gün ödeme süresi"]
+  B -->|ödenmezse| C["manus iniectio<br>(el koyma)"]
+  C --> D{"Kefil çıkar mı?"}
+  D -->|hayır| E["Alacaklı borçluyu evine<br>götürür,<br>hapseder, zincire<br>vurabilir<br>(doyurmak zorunda)"]
+  E --> F["60 gün içinde 3 kez<br>pazar günü<br>meydanda alacağı ilan<br>eder"]
+  F -->|yine ödenmezse| G["Tiber'in öte yakasında<br>köle olarak satış"]
