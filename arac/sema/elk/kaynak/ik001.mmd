@@ -1,0 +1,16 @@
+%% renk: gri
+%% sar: 120
+%% min: 128
+flowchart TD
+  A["İdare: kuruluş ve görevleriyle bir bütün (AY m.123)"] --> B["Merkezden yönetim"]
+  A --> Y["Yerinden yönetim"]
+  B --> T["Taşra teşkilatı: il, ilçe, bölge"]
+  B --> C["Merkezdeki yardımcı kuruluşlar"]
+  B --> D["Merkez teşkilatı: Cumhurbaşkanlığı ve bakanlıklar"]
+  D -. hiyerarşi .-> T
+  D -. idari vesayet .-> Y
+  Y --> M["Yer bakımından: mahalli idareler (AY m.127)"]
+  Y --> H["Hizmet bakımından: kamu kurumları, meslek kuruluşları"]
+  M --> M1["İl özel idaresi"]
+  M --> M2["Belediye / büyükşehir belediyesi"]
+  M --> M3["Köy"]
