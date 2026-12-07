@@ -1,0 +1,9 @@
+%% renk: acikmavi
+flowchart TD
+  A["İdarenin alacağı"] --> Q1{"Alacaklı Devlet, il özel idaresi, belediye mi?"}
+  Q1 -->|Hayır| B["Amme alacağı değil"]
+  Q1 -->|Evet| Q2{"Sözleşme, haksız fiil, haksız iktisap mı?"}
+  Q2 -->|Evet| C["Özel alacak: İcra ve İflas Kanunu"]
+  Q2 -->|Hayır| D["Vergi, harç, ceza veya kamu hizmetinden"]
+  E["Tahsili Emval Kanunu alacakları (m.2)"] --> F["Amme alacağı: 6183 uygulanır"]
+  D --> F

@@ -1,0 +1,12 @@
+%% renk: acikmavi
+flowchart TD
+  A["Vade / 1 aylık süre geçti"] --> Q1{"Teminat var mı?"}
+  Q1 -->|Evet| B["7 gün içinde öde bildirimi (m.56)"] --> B1["Ödenmezse teminat paraya çevrilir"]
+  Q1 -->|Hayır| C["Ödeme emri tebliği (m.55)"] --> Q2{"7 gün içinde ne yaptı?"}
+  Q2 -->|Ödedi| D1["Takip kapanır"]
+  Q2 -->|"Dava açtı (m.58)"| D2["Mahkeme kararı beklenir"]
+  Q2 -->|"Mal bildirdi, ödemedi"| H["Haciz (m.62)"]
+  Q2 -->|Ne ödedi ne bildirdi| D4["Haciz ve/veya hapisle tazyik"]
+  D4 --> H
+  H --> S["Satış ve paraya çevirme"] --> S1["Takip masrafı, amme alacağı, iştirakçiler, kalan borçluya"]
+  H --> M["Mal yok/yetersiz: aciz fişi (m.75)"]

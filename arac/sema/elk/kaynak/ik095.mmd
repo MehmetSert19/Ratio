@@ -1,0 +1,9 @@
+%% renk: acikmavi
+flowchart TD
+  A["Mal/hizmet alımı veya yapım işi"] --> Q1{"m.21 halleri var mı?"}
+  Q1 -->|Evet| B["Pazarlık usulü"]
+  Q1 -->|Hayır| Q2{"Uzmanlık / ileri teknoloji?"}
+  Q2 -->|Evet| C["Belli istekliler arasında"]
+  Q2 -->|Hayır| Q3{"Yapım işi, maliyet > eşik/2?"}
+  Q3 -->|Evet| C
+  Q3 -->|Hayır| D["Açık ihale usulü"]

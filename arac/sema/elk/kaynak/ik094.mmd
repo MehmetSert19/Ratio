@@ -1,0 +1,9 @@
+%% renk: acikmavi
+flowchart LR
+  A["Vade yılı"] --> B["İzleyen yıl başı: 5 yıl başlar"]
+  B --> Q1{"m.103 hali mi?"}
+  B --> Q2{"m.104 hali mi?"}
+  B --> C["5 yıl doldu: isteme yetkisi kalkar"]
+  Q1 -->|Evet| D["Kesilir: izleyen yıl başı yeniden başlar"]
+  Q2 -->|Evet| E["Durur: engel kalkınca kaldığı yerden"]
+  C --> F["Rızaen ödeme yine geçerli"]
