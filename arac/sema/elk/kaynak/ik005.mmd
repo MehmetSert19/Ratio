@@ -1,0 +1,9 @@
+%% renk: mavi
+flowchart TD
+  A["Yürütme yetkisine ilişkin mi?"] -->|Evet| B["Temel/siyasi haklar mı?"]
+  B -->|Evet| X["CBK çıkarılamaz"]
+  B -->|Hayır| C["Münhasır kanun alanı mı?"]
+  C -->|Evet| X
+  C -->|Hayır| D["Kanunda açıkça düzenlenmiş mi?"]
+  D -->|Evet| X
+  D -->|Hayır| Y["CBK çıkarılabilir"]

@@ -198,3 +198,23 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | gk022 | tamam | 24.3 KB |  |
 | gk023 | tamam | 26.0 KB |  |
 | gk024 | tamam | 24.0 KB | Gloock’ta “+” glifi yok; orijinaldeki gibi yedek yazıyla küçük görünür. |
+| cz036 | tamam | 22.1 KB |  |
+| cz037 | tamam | 16.5 KB |  |
+| cz038 | tamam | 27.5 KB |  |
+| cz039 | tamam | 23.6 KB | Alttaki tablo kırpıntısı (Hal/Örnek/…) aktarılmadı. |
+| cz040 | tamam | 11.5 KB |  |
+| cz041 | tamam | 26.0 KB |  |
+| cz042 | tamam | 23.5 KB | Alttaki tablo kırpıntısı (Şart/İçerik/…) aktarılmadı. |
+| ik001 | tamam | 25.9 KB |  |
+| ik002 | tamam | 16.7 KB |  |
+| ik003 | tamam | 8.9 KB |  |
+| ik004 | tamam | 11.6 KB |  |
+| ik005 | tamam | 15.1 KB |  |
+| ik006 | tamam | 17.4 KB |  |
+| ik007 | tamam | 14.2 KB |  |
+| ik008 | tamam | 19.2 KB |  |
+| ik009 | tamam | 12.7 KB |  |
+| ik010 | tamam | 17.4 KB |  |
+| ik011 | tamam | 18.1 KB |  |
+| ik012 | tamam | 16.0 KB |  |
+| ik013 | tamam | 11.8 KB |  |

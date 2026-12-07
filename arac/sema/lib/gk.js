@@ -2,6 +2,7 @@
 // koyu kırmızı bağlayıcılar. Yerleşim CSS flex/grid ile (yükseklikler içerikten), bağlayıcılar sabit geometriyle.
 // Kart: ['Başlık', 'gövde satırı\nikinci satır', renk?]  renk: p (pembe) | y (sarı) | w (beyaz) ; boş gövde ''.
 //   Alt liste (gk017 türü): ['Başlık', 'gövde', 'w', [[alt kart], ...]]
+// Tüm yerleşimlerde k: ölçek (CSS zoom; çıktı genişliği w kalır, yazı/kutu k kat büyür).
 // gk.agac({ w, kok, kartlar, sutun: [3, 2] })   kök hap + otobüs çizgisi + kart satırları (renk her satırda p,y,p… yeniden başlar)
 // gk.akis({ w, kartlar, sutun: 3 })             yatay oklu akış; satır sonunda dirsekli geçiş (renk kesintisiz p,y,p…)
 // gk.dikey({ w, kartlar })                      alt alta kartlar, aşağı oklar
@@ -14,7 +15,7 @@ const C = {
 const M = 17;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
 const RENK = { p: [C.pembe, C.pembeK], y: [C.sari, C.sariK], w: [C.beyaz, C.pembeK] };
-const opt = o => Object.assign({ bf: 26.5, gf: 18.6, gl: 24.4, pad: '14px 15px 15px' }, o);
+const opt = o => Object.assign({ bf: 23.5, gf: 18.6, gl: 24.4, pad: '14px 20px 15px' }, o);
 
 function kart(k, varsayilan, o, ek = '') {
   const [b, g, r] = k, [bg, bd] = RENK[r || varsayilan];
@@ -22,7 +23,7 @@ function kart(k, varsayilan, o, ek = '') {
     + `<div style="font:400 ${o.bf}px/1.2 Gloock;letter-spacing:-.005em">${esc(b)}</div>`
     + (g ? `<div style="font:400 ${o.gf}px/${o.gl}px Literata;margin-top:6px">${esc(g)}</div>` : '') + '</div>';
 }
-const sar = (w, ic, ek = '') => `<div style="position:relative;width:${w}px;background:${C.zemin};padding:${M}px ${M}px 8px;box-sizing:border-box;line-height:1.2;${ek}">${ic}</div>`;
+const sar = (w, ic, ek = '', k = 1) => `<div style="position:relative;width:${w}px;zoom:${k};background:${C.zemin};padding:${M}px ${M}px 8px;box-sizing:border-box;line-height:1.2;${ek}">${ic}</div>`;
 const cizgi = (x1, y1, x2, y2, r = C.kirmizi, k = 2) => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${r}" stroke-width="${k}"/>`;
 
 // Kart satırı (grid): eşit sütunlar; alt listeli kart varsa ikinci grid satırına yığılır
@@ -37,8 +38,8 @@ function satir(kartlar, n, gap, o, renkFn, ek = '') {
 }
 
 function agac(o) {
-  if (!o.bf && Math.max(...(o.sutun || [o.kartlar.length])) >= 4) o.bf = 23.5;
-  o = opt(o); const W = o.w || 1100, ic = W - 2 * M;
+  if (!o.bf && Math.max(...(o.sutun || [o.kartlar.length])) >= 4) o.bf = 21.5;
+  o = opt(o); const W = (o.w || 1100) / (o.k || 1), ic = W - 2 * M;
   const sut = o.sutun || [o.kartlar.length], gap = o.gap || 21.5, kokH = 61, ara = 47;
   const cx = n => [...Array(n)].map((_, i) => M + (ic - (n - 1) * gap) / n * (i + .5) + gap * i);
   let h = `<div style="display:flex;justify-content:center"><div style="height:${kokH}px;box-sizing:border-box;padding:0 ${o.kokPad || 64}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 23.5}px/${kokH}px Gloock;white-space:nowrap;position:relative;z-index:2">${esc(o.kok)}</div></div>`;
@@ -57,7 +58,7 @@ function agac(o) {
     h += `<div style="position:relative;${r ? 'z-index:1' : ''}">${svg}</div>`;
     h += satir(s, s.length, gap, o, i => 'py'[i % 2]);
   });
-  return sar(W, h + '</div>');
+  return sar(W, h + '</div>', '', o.k);
 }
 
 function ok(w, h, yon) { // yatay (→) ya da dikey (↓) ok
@@ -66,7 +67,7 @@ function ok(w, h, yon) { // yatay (→) ya da dikey (↓) ok
 }
 
 function akis(o) {
-  o = opt(o); const W = o.w || 1100, n = o.sutun || o.kartlar.length, gap = o.gap || 46.5, ic = W - 2 * M;
+  o = opt(o); const W = (o.w || 1100) / (o.k || 1), n = o.sutun || o.kartlar.length, gap = o.gap || 46.5, ic = W - 2 * M;
   const cw = (ic - (n - 1) * gap) / n, satirlar = [];
   for (let i = 0; i < o.kartlar.length; i += n) satirlar.push(o.kartlar.slice(i, i + n));
   let h = '', idx = 0;
@@ -82,19 +83,19 @@ function akis(o) {
     });
     h += '</div>';
   });
-  return sar(W, h);
+  return sar(W, h, '', o.k);
 }
 
 function dikey(o) {
-  o = opt(Object.assign({ bf: 27, gf: 21.2, gl: 27.5, pad: '16px 70px 17px' }, o)); const W = o.w || 983, ara = o.ara || 40;
-  return sar(W, o.kartlar.map((k, i) => (i ? `<div>${ok(14, ara, 'd')}</div>` : '') + kart(k, 'py'[i % 2], o)).join(''), 'padding-left:18px;padding-right:20px');
+  o = opt(Object.assign({ bf: 27, gf: 21.2, gl: 27.5, pad: '16px 70px 17px' }, o)); const W = (o.w || 983) / (o.k || 1), ara = o.ara || 40;
+  return sar(W, o.kartlar.map((k, i) => (i ? `<div>${ok(14, ara, 'd')}</div>` : '') + kart(k, 'py'[i % 2], o)).join(''), 'padding-left:18px;padding-right:20px', o.k);
 }
 
 function ikili(o) {
-  o = opt(o); const W = o.w || 1100;
+  o = opt(o); const W = (o.w || 1100) / (o.k || 1);
   let h = `<div style="display:flex;align-items:stretch">${kart(o.kartlar[0], 'p', o, 'flex:1')}`;
   h += `<div style="flex:0 0 35px;display:flex;align-items:center;justify-content:center;font:300 26px Literata;color:#C9C3BA">/</div>`;
-  return sar(W, h + kart(o.kartlar[1], 'y', o, 'flex:1') + '</div>');
+  return sar(W, h + kart(o.kartlar[1], 'y', o, 'flex:1') + '</div>', '', o.k);
 }
 
 function cizelge(o) {

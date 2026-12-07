@@ -1,0 +1,10 @@
+%% renk: mavi
+flowchart TD
+  A["Üstten emir gelir"] --> Q1{"Emir hukuka aykırı mı?"}
+  Q1 -->|Hayır| R1["Ast emri yerine getirir"]
+  Q1 -->|Evet| Q2{"Konusu suç mu?"}
+  Q2 -->|Evet| R2["Hiçbir surette yerine getirilmez"]
+  Q2 -->|Hayır| R3["Ast yerine getirmez, aykırılığı bildirir"]
+  R3 --> Q3{"Üst yazıyla tekrarladı mı?"}
+  Q3 -->|Evet| R4["Emir yerine getirilir, sorumluluk üstte"]
+  Q3 -->|Hayır| R5["Emir yerine getirilmez"]
