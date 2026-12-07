@@ -397,3 +397,15 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | rn020 | tamam | 15.4 KB |  |
 | rn021 | tamam | 11.9 KB |  |
 | rn022 | tamam | 17.9 KB |  |
+| ik066 | tamam | 17.6 KB |  |
+| ik067 | tamam | 17.7 KB | SVG biraz daha uzun (eşkenar dörtgenler büyük); yapı aynı. |
+| ik069 | tamam | 18.7 KB | Eşkenar dörtgenler orijinalden büyük; SVG daha uzun (1847 px / 1452 px), yerleşim aynı. |
+| ik070 | tamam | 18.6 KB |  |
+| gk100 | tamam | 32.3 KB |  |
+| gk101 | tamam | 40.3 KB |  |
+| gk102 | tamam | 21.1 KB |  |
+| gk103 | tamam | 21.5 KB |  |
+| gk104 | tamam | 27.5 KB |  |
+| gk105 | tamam | 31.9 KB |  |
+| gk106 | tamam | 24.2 KB |  |
+| gk107 | tamam | 29.0 KB |  |
