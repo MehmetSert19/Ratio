@@ -1,0 +1,10 @@
+%% tema: harita
+%% renk: #E0EEF0
+flowchart TD
+  P["PERSONA<br>(insan)"] --> L{"status libertatis<br>hür mü?"}
+  L -->|köle| K["Hak ehliyeti YOK<br>(hakkın konusu)"]
+  L -->|hür| C{"status civitatis<br>Roma vatandaşı mı?"}
+  C -->|yabancı| Y["Kendi hukuku /<br>ius gentium'a göre"]
+  C -->|vatandaş| F{"status familiae<br>sui iuris mi?"}
+  F -->|alieni iuris| A["Özel hukukta hak<br>ehliyeti yok<br>(kazandığı pater<br>familias'a)"]
+  F -->|sui iuris| T["TAM HAK EHLİYETİ"]

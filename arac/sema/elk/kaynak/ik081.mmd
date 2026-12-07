@@ -1,0 +1,7 @@
+%% renk: gul
+flowchart TD
+  A["Kolluk tedbirine uyulmaması"] --> Q{"Ceza öngörülmüş mü?"}
+  Q -->|Evet| B["Cezalandırma"]
+  Q -->|Hayır| C["Zorlama: re'sen icra"] --> C1["Kanunda açık yetki şart"]
+  B --> B1["İdari yaptırım (kolluk makamı)"]
+  B --> B2["Adli ceza (mahkeme)"]

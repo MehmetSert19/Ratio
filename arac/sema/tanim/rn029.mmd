@@ -1,0 +1,21 @@
+%% tema: harita
+%% renk: #E2EBF1
+flowchart TD
+  subgraph S1 ["DOĞRUDAN (gerçek) TEMSİL — başkası adına ve hesabına (Roma hukukunda yoktur)"]
+    direction LR
+    A1["Temsil olunan"] -->|"temsil yetkisi<br>(ör. vekâlet)"| B1["Temsilci"] -->|"sözleşmenin<br>oluşması"| C1["Üçüncü kişi"]
+    A1 <-.->|sözleşme hükümleri| C1
+  end
+  subgraph S2 ["DOLAYISIYLA TEMSİL — kendi adına, başkası hesabına"]
+    direction LR
+    A2["Temsil olunan"] -->|"temsil yetkisi<br>(ör. vekâlet)"| B2["Temsilci"] -->|"sözleşmenin oluşması<br>ve hükümleri"| C2["Üçüncü kişi"]
+  end
+  subgraph S3 ["ROMA'DA OLAN HÂL (doğrudan temsile benzer)"]
+    direction LR
+    A3["İş sahibi (dominus)"] --- B3["İş gören (institor)<br>köle veya hür kişi;<br>kendi adına, başkası<br>hesabına"] -->|sözleşme| C3["Üçüncü kişi"]
+    C3 -.->|actio institoria| A3
+  end
+  S1 ~~~ S2 ~~~ S3
+  style S1 fill:#F2F7FA,stroke:#7C9AB0
+  style S2 fill:#F2F7FA,stroke:#7C9AB0
+  style S3 fill:#F2F7FA,stroke:#7C9AB0

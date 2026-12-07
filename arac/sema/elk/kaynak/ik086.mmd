@@ -1,0 +1,7 @@
+%% renk: gul
+flowchart TD
+  A["Kanun yolu açık işlemler"] -.->|Başvurulamaz| C["60 gün içinde Komisyona başvuru"]
+  B["Doğrudan KHK ile işlem"] --> C
+  C --> Q{"Komisyon kararı"}
+  Q -->|Ret| D["Ankara İdare Mahkemesinde iptal davası"]
+  Q -->|Kabul| E["7075 s. Kanun usulüyle uygulama"]
