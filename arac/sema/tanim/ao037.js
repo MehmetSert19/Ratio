@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Onar", sag: "Tanör", satirlar: [["\"İdare sahasında bir istişare meclisi ve selâhiyeti çok noksan bir idarî kaza taslağı\"", "NITELENDIRME", "Eksik saptama: yasa hazırlama ve bütçe gibi yasama işlevine ilişkin yetkiler de vardı"], ["—", "TEMSIL", "Geçici de olsa temsilî üyelere açık; bazı yazarlara göre \"ilkel bir meclisi mebusan\""], ["—", "UYGULAMA", "Uysallığından ötürü \"Şûra-yı Evvet\" (evet meclisi)"]] });

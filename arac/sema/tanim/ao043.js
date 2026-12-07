@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Asli kurucu iktidar", "Temel normun içeriğini belirler: \"yerleşik sistemin yazısız genetik kodları\" (Sezer)"], ["Temel norm", "\"18.10.1982'de kabul edilip 7.11.1982'de referandumda onaylanmış Anayasa geçerli bir normdur\" (Boyar)"], ["Anayasa", "TBMM türev kurucu sıfatıyla 2/3 (bugün 3/5 – 2/3) ile değiştirir", "y"], ["Kanun", "TBMM kurulu iktidar sıfatıyla adi çoğunlukla yapar"]] });

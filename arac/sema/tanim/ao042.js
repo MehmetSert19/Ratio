@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Kurucu iktidar – kurulu iktidar", satirlar: [[["Asli kurucu iktidar", "Yeni anayasa yapar; hukuk dışı, sınırsız, hukuk boşluğunda belirir; devrim, darbe, yeni devlet"], ["Türev (tali) kurucu iktidar", "Anayasayı değiştirir; asli kurucunun çizdiği şekli, maddi ve zaman sınırlarıyla bağlı"], ["Kurulu iktidar", "Kaynağını ve yetkisini kurucu iktidardan alır; yasama, yürütme, yargı", "y"]]] });

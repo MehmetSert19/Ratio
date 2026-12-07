@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["1837", "Meclis-i Vâlâ (II. Mahmut): danışma, yönetim, memur yargılama; Tanzimat'tan sonra yasa hazırlama: \"vahdet-i kuvâ\""], ["1853", "İkiye ayrılır: Meclis-i Âlî-i Tanzimat (yasa, nazırların ilk yargılaması) + Meclis-i Ahkâm-ı Adliye (temyiz, idari yargı)"], ["1861", "Meclis-i Ahkâm-ı Adliye adı altında birleşir"], ["1868", "Divan-ı Ahkâm-ı Adliye (en yüksek adliye mahkemesi; 1870'te Adliye Nezareti) + Şûra-yı Devlet"]] });

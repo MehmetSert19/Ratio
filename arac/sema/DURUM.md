@@ -782,3 +782,15 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao148 | tamam | 13.8 KB |  |
 | ao158 | tamam | 19.8 KB | Orijinalde soldan kırpılmış etiketler yalnız görünen kısmıyla yazıldı; gri alan dokusu düz dolgu. |
 | ao166 | tamam | 18.8 KB | Orijinalde soldan kırpılmış etiketler yalnız görünen kısmıyla yazıldı. |
+| ao036 | tamam | 29.8 KB |  |
+| ao037 | tamam | 31.2 KB |  |
+| ao038 | tamam | 42.5 KB |  |
+| ao039 | şüpheli: boyut | 62.7 KB | 62,7 KB (metin yoğun 5 satırlık karşılaştırma). |
+| ao040 | tamam | 47.0 KB |  |
+| ao041 | tamam | 38.2 KB |  |
+| ao042 | tamam | 29.1 KB |  |
+| ao043 | tamam | 30.9 KB |  |
+| ao044 | tamam | 48.0 KB |  |
+| ao045 | tamam | 27.1 KB |  |
+| ao046 | tamam | 37.4 KB |  |
+| ao047 | tamam | 44.4 KB |  |

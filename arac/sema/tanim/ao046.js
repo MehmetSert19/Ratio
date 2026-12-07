@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Türev kurucu iktidarın sınırları (1982)", satirlar: [[["Maddi sınır: AY md. 4", "md. 1 (Devletin şekli Cumhuriyet), md. 2 (Cumhuriyetin nitelikleri), md. 3 (bütünlük, resmî dil, bayrak, millî marş, başkent) değiştirilemez ve değiştirilmesi teklif edilemez"], ["Şekli sınır: AY md. 175", "Teklif, iki görüşme, gizli oyla nitelikli çoğunluk, CB'nin geri gönderme ve halkoyuna sunma yetkisi", "y"], ["Zaman sınırı", "Anayasada öngörülen değişiklik yasağı zamanları"]]] });
