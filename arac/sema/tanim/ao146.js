@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Var diyenler", sag: "Yok diyenler", satirlar: [["Gözler; Yılmaz/Yayla", "YAZARLAR", "Şirin, Ülgen, Ardıçoğlu, Günday, Söyler"], ["Md. 104/9, 106/son, 108/son, 118/son'daki dört konu yalnız CBK ile düzenlenebilir", "TEZ", "Yasamanın genelliği bu dört alanda da geçerlidir"], ["—", "AYM", "Kararları satır aralarında mahfuz alan tezini reddettiği biçiminde yorumlanabilir"]] });

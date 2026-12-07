@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Olağan KHK (md. 91)", sag: "CBK (md. 104)", satirlar: [["Bakanlar Kurulu; yetki kanunu şart", "YETKI", "Cumhurbaşkanı; yetki kanununa ihtiyaç duymaksızın"], ["Temel, kişi, siyasi haklar yasak", "KONU", "Aynı yasak + münhasır kanun alanı + kanunda açıkça düzenlenen konu"], ["RG'de yayım; aynı gün TBMM onayına", "USUL", "RG'de yayım; TBMM onayına tabi değil"], ["AYM: şekil ve esas", "DENETIM", "AYM: şekil ve esas"]] });

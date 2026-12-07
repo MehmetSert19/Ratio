@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["İlan", "CB (2017 öncesi CB başkanlığında BK); en çok 6 ay; RG ve aynı gün TBMM onayı"], ["Kararname", "OHAL'in gerekli kıldığı konularda; konu, süre, yer sınırlı"], ["Meclise sunma", "RG'de yayım günü TBMM'ye"], ["Meclis kararı", "2017 öncesi 30 gün (yaptırımsız); 2017 sonrası 3 ay, karar yoksa kendiliğinden kalkar"], ["Kanunlaşma", "Onaylanırsa kanun olur; ancak o zaman AYM'de iptal davası"]] });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "24 Nisan önergesinin esasları", satirlar: [[["Hükümet", "Bir hükümet kurulması zorunludur"], ["Hükümet reisi yok", "Geçici de olsa hükümet reisi tanımak ya da padişah kaymakamı seçmek doğru olmaz"], ["Meclis üstünlüğü", "Millî irade vatanın kaderine el koymuştur; Meclisin üstünde güç yoktur", "y"], ["Kuvvetler birliği", "TBMM yasama ve yürütme yetkilerini kendinde toplar"]]] });

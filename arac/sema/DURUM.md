@@ -2,7 +2,7 @@
 
 Araçlar: `arac/sema/` (bkz. `arac/SEMA_KISA.md`). Orijinaller: `arac/sema/orijinal/<id>.webp`. Önizleme/karşılaştırma çıktıları `arac/sema/cikti/` (geçici, commitlenmesi gerekmez).
 
-Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Genel Kamu (gk, 128 şema): tamamı SVG (lib/gk.js). Anayasa (ao, 162 şema; ag öneki yok): lib/ao.js (adim/agac/kars/zaman/cubuk) ile sürüyor — DURUM'da olmayan ao id'leri henüz raster. Kalan önekler (ao, ag, ik, dn, cz, mp, uh, us, rn, rc, th ≈ 750) henüz raster.
+Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Genel Kamu (gk, 128 şema): tamamı SVG (lib/gk.js). Anayasa (ao, 162 şema; fig.json'larda ag öneki yok): tamamı SVG (lib/ao.js: adim/agac/kars/zaman/cubuk; ao022 piramit elle). Kalan önekler (ao, ag, ik, dn, cz, mp, uh, us, rn, rc, th ≈ 750) henüz raster.
 
 | id | durum | boyut | not |
 |---|---|---|---|
@@ -724,7 +724,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | mp048 | tamam | 23.8 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp049 | tamam | 13.4 KB | Üst kırpıntı çizgisi aktarılmadı. |
 | mp050 | tamam | 24.5 KB | Üst kırpıntı çizgisi aktarılmadı. |
-| ao005 | tamam | 28.6 KB |  |
+| ao005 | tamam | 28.5 KB |  |
 | ao006 | tamam | 27.7 KB |  |
 | ao007 | tamam | 38.9 KB |  |
 | ao008 | tamam | 36.0 KB |  |
@@ -733,12 +733,12 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao011 | tamam | 30.1 KB |  |
 | ao012 | tamam | 40.4 KB |  |
 | ao013 | tamam | 27.4 KB |  |
-| ao014 | şüpheli: boyut | 60.2 KB | 60 KB sınırında (6 uzun satır). |
+| ao014 | şüpheli: boyut | 60.1 KB | 60 KB sınırında (6 uzun satır). |
 | ao015 | tamam | 30.3 KB |  |
 | ao016 | tamam | 40.0 KB |  |
 | ao017 | tamam | 43.6 KB |  |
 | ao018 | tamam | 48.7 KB |  |
-| ao019 | tamam | 37.9 KB |  |
+| ao019 | tamam | 38.2 KB |  |
 | ao020 | tamam | 38.3 KB |  |
 | ao021 | tamam | 23.4 KB |  |
 | ao022 | şüpheli: boyut | 62.1 KB | Normlar piramidi özel çizim (tanımda elle yerleşim); 62 KB. |
@@ -810,7 +810,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao065 | tamam | 37.9 KB |  |
 | ao067 | tamam | 47.4 KB |  |
 | ao068 | tamam | 29.3 KB |  |
-| ao070 | tamam | 24.1 KB |  |
+| ao070 | tamam | 23.9 KB |  |
 | ao071 | tamam | 41.8 KB |  |
 | ao072 | tamam | 25.2 KB |  |
 | ao073 | tamam | 32.0 KB |  |
@@ -824,11 +824,11 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao082 | tamam | 37.9 KB |  |
 | ao084 | tamam | 26.7 KB |  |
 | ao085 | tamam | 24.8 KB |  |
-| ao086 | tamam | 23.9 KB |  |
+| ao086 | tamam | 24.1 KB |  |
 | ao087 | tamam | 30.4 KB |  |
 | ao088 | tamam | 38.7 KB |  |
 | ao090 | tamam | 30.3 KB |  |
-| ao092 | tamam | 38.3 KB |  |
+| ao092 | tamam | 38.6 KB |  |
 | ao093 | şüpheli: boyut | 65.9 KB | 65,9 KB (7 satırlık karşılaştırma). Başlık hapları orijinaldeki gibi kenardan taşıyor/kırpılı. |
 | ao094 | tamam | 52.7 KB |  |
 | ao095 | tamam | 46.3 KB |  |
@@ -846,7 +846,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao111 | tamam | 21.5 KB |  |
 | ao112 | tamam | 40.8 KB |  |
 | ao113 | tamam | 44.3 KB |  |
-| ao114 | tamam | 37.5 KB |  |
+| ao114 | tamam | 37.7 KB |  |
 | ao116 | tamam | 22.7 KB |  |
 | ao117 | tamam | 35.2 KB |  |
 | ao118 | tamam | 47.2 KB |  |
@@ -854,9 +854,9 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao122 | tamam | 58.3 KB |  |
 | ao123 | tamam | 40.7 KB |  |
 | ao124 | tamam | 30.6 KB |  |
-| ao125 | tamam | 30.4 KB |  |
+| ao125 | tamam | 30.7 KB |  |
 | ao126 | tamam | 49.9 KB |  |
-| ao128 | tamam | 36.4 KB |  |
+| ao128 | tamam | 36.1 KB |  |
 | ao129 | tamam | 37.8 KB |  |
 | ao121 | tamam | 47.4 KB | Sağ başlık orijinalde iki yandan kırpılı; gizli uçlar tahmin ("Kayıtsız-şartsız … (DP dönemi)"), görünen kısım aynı. |
 | ao130 | tamam | 44.2 KB |  |
@@ -871,3 +871,18 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao143 | tamam | 36.2 KB |  |
 | ao144 | tamam | 24.6 KB |  |
 | ao145 | tamam | 23.5 KB |  |
+| ao146 | tamam | 35.5 KB |  |
+| ao147 | tamam | 36.1 KB |  |
+| ao150 | tamam | 31.1 KB |  |
+| ao151 | tamam | 43.2 KB |  |
+| ao152 | tamam | 21.9 KB |  |
+| ao154 | tamam | 42.1 KB |  |
+| ao155 | tamam | 38.3 KB |  |
+| ao156 | tamam | 42.6 KB |  |
+| ao159 | tamam | 32.8 KB |  |
+| ao160 | tamam | 19.2 KB |  |
+| ao161 | tamam | 57.4 KB |  |
+| ao162 | tamam | 30.4 KB |  |
+| ao163 | tamam | 40.0 KB |  |
+| ao164 | tamam | 33.0 KB |  |
+| ao165 | tamam | 52.0 KB |  |

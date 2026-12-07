@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Yürütmenin kanun gücündeki işlemleri", satirlar: [[["Olağan KHK (md. 91, 2017'de ilga)", "Bakanlar Kurulu; yetki kanunu şart; TBMM onayı; AYM denetler"], ["OHAL KHK (md. 121/3, 122/2)", "CB başkanlığında BK; yetki kanunu yok; AYM'de dava açılamaz (md. 148)"], ["Olağan CBK (md. 104/17)", "CB; yetki kanunu yok; TBMM onayı yok; AYM denetler", "y"], ["OHAL CBK (md. 119)", "CB; kanun hükmünde; aynı gün Meclise; 3 ay; AYM'de dava açılamaz", "y"]]] });

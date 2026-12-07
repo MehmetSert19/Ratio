@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["1. Yürütme\nyetkisine ilişkin mi?", "Değilse CBK çıkmaz"], ["2. Temel, kişi veya\nsiyasi hak mı?", "Evetse yasak (konu yasağı)"], ["3. Münhasır kanun\nalanı mı?", "Evetse yasak"], ["4. Kanunda açıkça\ndüzenlenmiş mi?", "Evetse yasak"], ["5. CBK çıkar", "Kanunla çatışırsa kanun uygulanır; sonra aynı konuda kanun çıkarsa hükümsüz"]] });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "2017 öncesi", sag: "2017 sonrası", satirlar: [["KHK (md. 91, yetki kanunuyla) + md. 107 CBK (yalnız Genel Sekreterlik)", "OLAĞAN DÖNEM", "CBK (md. 104/17, doğrudan Anayasadan)"], ["OHAL / sıkıyönetim KHK'si", "OLAĞANÜSTÜ DÖNEM", "OHAL CBK (sıkıyönetim kaldırıldı)"], ["Bakanlar Kurulu, Danıştay incelemesiyle", "TÜZÜK", "Kaldırıldı (md. 115); mevcutlar Geçici md. 21 ile geçerli"], ["Başbakanlık, bakanlıklar, kamu tüzel kişileri", "YÖNETMELIK", "Cumhurbaşkanı, bakanlıklar, kamu tüzel kişileri"]] });

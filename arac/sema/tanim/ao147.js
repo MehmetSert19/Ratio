@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Teklif", "Yalnız milletvekili (md. 88/1); CB öneremez"], ["Komisyon", "İlgili komisyonda görüşme"], ["Genel Kurul", "En az 200 ile toplanır; katılanların salt çoğunluğu, en az 151 kabul"], ["CB: 15 gün", "Yayımlar ya da gerekçesiyle bir kez iade eder (md. 89)"], ["Yeniden kabul", "Aynen kabul edilirse CB ikinci kez iade edemez"], ["AYM", "İptal davası: en çok üyeli iki grup; şekil için 10 gün"]] });
