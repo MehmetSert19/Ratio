@@ -1,7 +1,7 @@
 // tema: html
 const gk = require('../lib/gk.js');
 module.exports = () => gk.cizelge({
-  w: 1100, x: 237,
+  w: 1100, x: 237, mf: 20.6, tf: 27, ml: 28,
   satirlar: [
     ['M.S. 313', 'Constantinus’un Milano Fermanı; Hıristiyanlar özgürleşir, hoşgörü benimsenir'],
     ['Theodosius', 'Paganizm yasaklanır, Hıristiyanlık devlet dini olur; Kilise’nin yükselişi hazırlanır'],

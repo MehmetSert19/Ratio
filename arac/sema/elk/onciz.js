@@ -3,7 +3,7 @@
 // Sonra her zamanki gibi: node arac/sema/ciz.js <id>  (metin yola çevrilir, fig.json'a yazılır).
 // Kullanım: node arac/sema/elk/onciz.js <id|önek>...   (paket yoksa önce arac/sema/elk/kur.sh çalıştırılır)
 // Kaynak içi kısa ayarlar (ilk satırlarda, %% ile):
-//   %% renk: gri | mavi          kutu paleti (orijinalden ölçüldü)
+//   %% renk: gri | mavi | camgobegi | seftali | lila | pembe | gul | acikmavi | ada | somon | lavanta   kutu paleti (orijinalden ölçüldü)
 //   %% gen: 900                  çıktı genişliği (px; varsayılan orijinal genişlik)
 //   %% sar: 200                  metin kaydırma genişliği (mermaid wrappingWidth)
 //   %% yazi: 16                  yazı boyutu (px, mermaid birimi)
@@ -21,7 +21,20 @@ const ids = tum.filter(t => ist.some(a => a === t || t.replace(/\d+$/, '') === a
 const PALET = {
   gri: { fill: '#E0E2E6', stroke: '#76777F', line: '#6B6E78', golge: '#D5D6DA', etiket: '#EEF1F7' },
   mavi: { fill: '#DCE4F8', stroke: '#4A6FD8', line: '#4A6FD8', golge: '#D3D6DE', etiket: '#EEF1F7' },
+  // ik023-ik136 bölüm renkleri (orijinallerden ölçüldü); gölge/etiket zemini dolgudan türetilir
+  camgobegi: { fill: '#DCE9E9', stroke: '#6A9A92', line: '#5A8A82' },
+  seftali: { fill: '#F4E6DB', stroke: '#BA8157', line: '#A8784E' },
+  lila: { fill: '#EBE2FC', stroke: '#8B6CC8', line: '#7851BA' },
+  pembe: { fill: '#F5DDE7', stroke: '#C396A8', line: '#A87587' },
+  gul: { fill: '#F4DDDE', stroke: '#B46669', line: '#A24B4B' },
+  acikmavi: { fill: '#D9E8F0', stroke: '#5A93B4', line: '#458AAE' },
+  ada: { fill: '#E5ECDC', stroke: '#7E9763', line: '#6F8A54' },
+  somon: { fill: '#F1E2DB', stroke: '#B7999C', line: '#AB9081' },
+  lavanta: { fill: '#E8E2F9', stroke: '#8778B7', line: '#8172B4' },
 };
+const kat = (h, f) => '#' + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * f + (f > 1 ? 0 : 0)).toString(16).padStart(2, '0')).join('');
+const acik = h => '#' + [1, 3, 5].map(i => { const v = parseInt(h.slice(i, i + 2), 16); return Math.round(v + (255 - v) * 0.55).toString(16).padStart(2, '0'); }).join('');
+for (const P of Object.values(PALET)) { P.golge = P.golge || kat(P.fill, 0.93); P.etiket = P.etiket || acik(P.fill); }
 function boyut(id) {
   try { const out = execFileSync('python3', ['-c', `from PIL import Image;im=Image.open('${path.join(S, 'orijinal', id + '.webp')}');print(im.width,im.height)`]).toString().trim().split(' '); return { w: +out[0], h: +out[1] }; } catch (e) { return null; }
 }
@@ -37,10 +50,10 @@ function boyut(id) {
     const gen = +(ayar('gen') || (ob && ob.w) || 900);
     const init = {
       startOnLoad: false, securityLevel: 'loose', look: 'neo', layout: 'elk', theme: 'base', fontFamily: 'Inter',
-      flowchart: { htmlLabels: true, useMaxWidth: false, wrappingWidth: +(ayar('sar') || 200), curve: 'rounded', padding: 15 },
+      flowchart: { htmlLabels: true, useMaxWidth: false, wrappingWidth: +(ayar('sar') || 128), curve: 'rounded', padding: 15 },
       themeVariables: { fontFamily: 'Inter', fontSize: (ayar('yazi') || 16) + 'px', primaryColor: P.fill, primaryBorderColor: P.stroke, lineColor: P.line, primaryTextColor: '#2A2D34', edgeLabelBackground: P.etiket, background: '#FFFFFF', mainBkg: P.fill, nodeBorder: P.stroke, useGradient: false, dropShadow: 'none' },
       elk: Object.assign({}, { nodePlacementStrategy: ayar('yer') || 'NETWORK_SIMPLEX' }, ayar('sira') ? { forceNodeModelOrder: true, considerModelOrder: 'NODES_AND_EDGES' } : {}),
-      themeCSS: `.node .label div{min-width:${+(ayar('min') || 0)}px}`,
+      themeCSS: `.node .label div{min-width:${+(ayar('min') || ayar('sar') || 128)}px}`,
     };
     try {
       const r = await pg.evaluate(async ({ kaynak, init, id, P, gen }) => {

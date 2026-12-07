@@ -14,7 +14,7 @@ const C = {
 const M = 17;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
 const RENK = { p: [C.pembe, C.pembeK], y: [C.sari, C.sariK], w: [C.beyaz, C.pembeK] };
-const opt = o => Object.assign({ bf: 26.5, gf: 18.6, gl: 24.4, pad: '14px 22px 15px' }, o);
+const opt = o => Object.assign({ bf: 26.5, gf: 18.6, gl: 24.4, pad: '14px 15px 15px' }, o);
 
 function kart(k, varsayilan, o, ek = '') {
   const [b, g, r] = k, [bg, bd] = RENK[r || varsayilan];
@@ -86,7 +86,7 @@ function akis(o) {
 }
 
 function dikey(o) {
-  o = opt(Object.assign({ bf: 30, gf: 21.2, gl: 27.5, pad: '16px 24px 17px' }, o)); const W = o.w || 983, ara = o.ara || 40;
+  o = opt(Object.assign({ bf: 27, gf: 21.2, gl: 27.5, pad: '16px 70px 17px' }, o)); const W = o.w || 983, ara = o.ara || 40;
   return sar(W, o.kartlar.map((k, i) => (i ? `<div>${ok(14, ara, 'd')}</div>` : '') + kart(k, 'py'[i % 2], o)).join(''), 'padding-left:18px;padding-right:20px');
 }
 
