@@ -1,0 +1,9 @@
+%% renk: lila
+flowchart LR
+  A["İşlem"] --> Q{"Hangi ölçüt?"}
+  Q -->|Organik| B["Yapan organ idari mi?"]
+  Q -->|Maddi| C["İçerik idare işlevi mi?"]
+  B -->|Hayır| X["İdari işlem değil"]
+  B -->|Evet| Y["İdari işlem"]
+  C -->|Hayır| X
+  C -->|Evet| Y

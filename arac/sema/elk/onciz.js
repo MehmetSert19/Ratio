@@ -25,7 +25,7 @@ const PALET = {
   // ik023-ik136 bölüm renkleri (orijinallerden ölçüldü); gölge/etiket zemini dolgudan türetilir
   camgobegi: { fill: '#DCE9E9', stroke: '#6A9A92', line: '#5A8A82' },
   seftali: { fill: '#F4E6DB', stroke: '#CFA27E', line: '#C27E45' },
-  lila: { fill: '#EBE2FC', stroke: '#8B6CC8', line: '#7851BA' },
+  lila: { fill: '#EBE2FC', stroke: '#A88AE6', line: '#9365DE' },
   pembe: { fill: '#F5DDE7', stroke: '#C396A8', line: '#A87587' },
   gul: { fill: '#F4DDDE', stroke: '#B46669', line: '#A24B4B' },
   acikmavi: { fill: '#D9E8F0', stroke: '#5A93B4', line: '#458AAE' },

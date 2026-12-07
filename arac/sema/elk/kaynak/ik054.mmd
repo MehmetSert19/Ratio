@@ -1,0 +1,6 @@
+%% renk: lila
+flowchart TD
+  A["İdari makamın ceza yargılaması işlemi"] --> Q{"Yargı süzgeci var mı?"}
+  A --> K["Adli kolluk"] --> K1["Ceza mahkemesi değerlendirir"]
+  Q -->|Evet: itiraz yolu| B["Yargı işlevi; itirazla denetim"]
+  Q -->|Hayır| C["Yazar: organik ölçüt uygula"] --> C1["İdari işlem say, denetle"]
