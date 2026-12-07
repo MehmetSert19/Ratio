@@ -58,4 +58,40 @@ function cubuk(o) {
   return cerceve(h + `</div><div style="height:${o.alt || 34}px"></div>`, o);
 }
 
-module.exports = { agac, cubuk, cerceve, kart, esc, C };
+
+// dn.akis({ h, kutular: [[x, y, w, h, 'Başlık', 'alt satır\nalt satır', stil]], oklar: [[x1, y1, x2, y2, egri?]], yazilar: [[x, y, 'metin', stil]] })
+// kutu stilleri: u (üst: açık mavi), b (beyaz), y (yeşil), a (altın), k (kırmızı), l (altın liste: sola yaslı satırlar)
+// yazı stilleri: n (gri dipnot), k (koyu lacivert kalın), g (gri küçük)
+const KS = { u: ['#EBF1F8', '#1D3873', '#1D3873'], b: ['#fff', '#1D3873', '#1D3873'], y: ['#E7F2E9', '#4E9A6A', '#2E7D4F'],
+  a: ['#FBF0DB', '#D9A94A', '#8A5A00'], k: ['#F6E4E0', '#C0574A', '#B0402F'], l: ['#FFF9EC', '#D9A94A', '#8A5A00'] };
+const YS = { n: 'font:400 13.5px/20px Inter;color:#5F6670', k: 'font:600 14.5px/20px Inter;color:#1D3873', g: 'font:400 13px/18px Inter;color:#6B7280' };
+function akis(o) {
+  let h = `<div style="position:relative;height:${o.h - 8}px">`;
+  let sv = `<svg width="1092" height="${o.h - 8}" style="position:absolute;left:-2px;top:-6px;overflow:visible">`;
+  for (const [x1, y1, x2, y2, egri] of o.oklar || []) {
+    const d = egri ? `M${x1} ${y1}C${x1} ${y1 + 22} ${x2} ${y1 + 14} ${x2} ${y2 - 9}` : `M${x1} ${y1}L${x2} ${y2 - 9}`;
+    sv += `<path d="${d}" fill="none" stroke="#1D3873" stroke-width="2"/><path d="M${x2 - 6.5} ${y2 - 11}L${x2 + 6.5} ${y2 - 11}L${x2} ${y2}Z" fill="#1D3873"/>`;
+  }
+  h += sv + '</svg>';
+  for (const [x, y, w, kh, t, a, st] of o.kutular) {
+    const [bg, bd, c] = KS[st || 'b'];
+    const liste = st === 'l';
+    h += `<div style="position:absolute;left:${x - 6}px;top:${y - 6}px;width:${w}px;height:${kh}px;box-sizing:border-box;background:${bg};border:2px solid ${bd};border-radius:8px;display:flex;flex-direction:column;justify-content:center;${liste ? 'align-items:flex-start;padding:0 22px' : 'align-items:center;text-align:center;padding:0 8px'}">`
+      + (t ? `<div style="font:600 ${o.tf || 15}px/${liste ? 23.5 : 20}px Inter;color:${c}">${esc(t)}</div>` : '')
+      + (a ? `<div style="font:400 13.5px/20px Inter;color:#6B7280">${esc(a)}</div>` : '') + '</div>';
+  }
+  for (const [x, y, t, st] of o.yazilar || []) { const W = 2 * Math.min(x - 6, 1086 - x); h += `<div style="position:absolute;left:${x - 6 - W / 2}px;width:${W}px;top:${y - 16}px;text-align:center;${YS[st || 'n']}">${esc(t)}</div>`; }
+  return cerceve(h + '</div>', { h: o.h });
+}
+
+// Serbest çizim (orijinal piksel koordinatları): dn.sahne(H, svgIc); dn.T(x, y, 'metin', { s, w, c, a }); dn.panel(x, y, w, h, 'başlık', renk)
+const xe = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const T = (x, y, t, o = {}) => `<text x="${x}" y="${y}" font-family="Inter" font-size="${o.s || 13}" font-weight="${o.w || 400}" fill="${o.c || '#5F6670'}" text-anchor="${o.a || 'middle'}"${o.ls ? ` letter-spacing="${o.ls}"` : ''}>${xe(t)}</text>`;
+const panel = (x, y, w, h, t, c = '#1D3873') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="#fff" stroke="#DCE4EE" stroke-width="1.5"/>` + T(x + w / 2, y + 31, t, { s: 16.5, w: 600, c });
+const sahne = (H, ic) => cerceve(`<svg width="1100" height="${H}" viewBox="0 0 1100 ${H}" style="position:absolute;left:-6px;top:-6px">${ic}</svg>`, { h: H });
+const RK = { gok: '#EDF3FA', su: '#A9C8E8', suK: '#7EA9DA', kara: '#EFE2C4', karaK: '#C9A86A', lac: '#1D3873', alt: '#B57A08', kir: '#B0402F', yes: '#2E7D4F', gri: '#5F6670', kum: '#A08A5A' };
+// gemi (lacivert beşgen) ve kesikli ok
+const gemi = (x, y, c = '#1D3873') => `<path d="M${x - 15} ${y - 6}H${x + 9}L${x + 16} ${y}L${x + 9} ${y + 6}H${x - 15}Z" fill="${c}"/>`;
+const okK = (x1, y, x2, c = '#1D3873', d = '6 5') => `<line x1="${x1}" y1="${y}" x2="${x2 - 12 * Math.sign(x2 - x1)}" y2="${y}" stroke="${c}" stroke-width="2" stroke-dasharray="${d}"/><path d="M${x2} ${y}L${x2 - 14 * Math.sign(x2 - x1)} ${y - 7}V${y + 7}Z" fill="${c}"/>`;
+
+module.exports = { gemi, okK, T, panel, sahne, RK, akis, agac, cubuk, cerceve, kart, esc, C };

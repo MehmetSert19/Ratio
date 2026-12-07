@@ -1,0 +1,31 @@
+// tema: html
+const { T, sahne, RK, gemi, okK } = require('../lib/dn.js');
+module.exports = () => {
+  let s = '';
+  const pan = (x, t, a) => `<rect x="${x}" y="40" width="333" height="397" rx="10" fill="#fff" stroke="#DCE4EE" stroke-width="1.5"/>` + T(x + 166, 73, t, { s: 17, w: 600, c: RK.lac }) + T(x + 166, 92, a, { s: 13 });
+  const alt = (x, a, b) => T(x + 166, 387, a, { s: 13.5, w: 600, c: RK.lac }) + T(x + 166, 408, b, { s: 13.5, w: 600, c: RK.lac });
+  s += pan(39, 'Zararsız geçiş', 'karasularında (m.17–19)');
+  s += `<rect x="51" y="104" width="308" height="151" fill="${RK.gok}"/><rect x="51" y="255" width="308" height="68" fill="${RK.su}"/><rect x="51" y="323" width="308" height="44" fill="${RK.kara}" stroke="${RK.karaK}" stroke-width="1.2"/>`;
+  s += okK(78, 290, 326) + gemi(203, 290);
+  s += T(205, 148, 'açık deniz / MEB', { s: 14, w: 600, c: '#6B7280' }) + T(68, 249, 'karasuları', { s: 13.5, w: 600, c: '#2F4F86', a: 'start' }) + T(205, 357, 'KIYI DEVLETİ', { s: 14, w: 700, c: RK.kum });
+  s += alt(39, 'Yalnız gemi; sürekli ve süratli;', 'denizaltı su üstünde, bayrakla');
+  s += pan(387, 'Transit geçiş', 'açık deniz/MEB – açık deniz/MEB (m.37–38)');
+  s += `<rect x="399" y="104" width="308" height="263" fill="${RK.gok}"/>`;
+  s += `<path d="M399 104H707V195C660 200 620 214 590 214H480C450 214 430 200 399 195Z" fill="${RK.kara}" stroke="${RK.karaK}" stroke-width="1.2"/>`;
+  s += `<path d="M399 367H707V277C660 272 620 256 590 256H480C450 256 430 272 399 277Z" fill="${RK.kara}" stroke="${RK.karaK}" stroke-width="1.2"/>`;
+  s += `<rect x="482" y="214" width="140" height="42" fill="${RK.su}"/>`;
+  s += `<line x1="416" y1="226" x2="686" y2="226" stroke="#C08A1E" stroke-width="2" stroke-dasharray="6 5"/>`;
+  s += `<path d="M502 226H528M515 214L522 226L515 238M504 220L506 226L504 232" fill="none" stroke="#C08A1E" stroke-width="3" stroke-linecap="round"/>`;
+  s += okK(416, 256, 690) + gemi(553, 248);
+  s += T(552, 165, 'Kıyıdaş A', { s: 14, w: 600, c: RK.kum }) + T(552, 333, 'Kıyıdaş B', { s: 14, w: 600, c: RK.kum });
+  s += T(433, 240, 'AD/MEB', { s: 13, w: 600, c: '#4A5260' }) + T(675, 240, 'AD/MEB', { s: 13, w: 600, c: '#4A5260' });
+  s += alt(387, 'Tüm gemi ve uçaklar; izin/ihbar yok;', 'askıya alınamaz');
+  s += pan(735, 'Ada istisnası', 'm.38/1: zararsız geçiş');
+  s += `<rect x="747" y="104" width="308" height="146" fill="${RK.gok}"/><rect x="747" y="250" width="308" height="50" fill="${RK.su}"/><rect x="747" y="300" width="308" height="67" fill="${RK.kara}" stroke="${RK.karaK}" stroke-width="1.2"/>`;
+  s += okK(778, 156, 1030, RK.yes) + T(903, 144, 'benzer uygunlukta açık deniz/MEB yolu', { s: 13, w: 600, c: RK.yes });
+  s += `<ellipse cx="902" cy="220" rx="95" ry="23" fill="${RK.kara}" stroke="${RK.karaK}" stroke-width="1.5"/>` + T(902, 225, 'Ada', { s: 14, w: 600, c: RK.kum });
+  s += okK(778, 275, 1030) + gemi(868, 275) + T(985, 294, 'zararsız geçiş', { s: 13, w: 600, c: '#2F4F86' });
+  s += T(902, 342, 'ANA KITA', { s: 14, w: 700, c: RK.kum });
+  s += alt(735, 'Adanın deniz tarafında benzer yol', 'varsa transit geçiş yok');
+  return sahne(452, s);
+};

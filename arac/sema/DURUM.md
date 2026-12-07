@@ -505,45 +505,45 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ik134 | tamam | 17.4 KB | SVG orijinalden uzun (1807/1452 px); yapı aynı. |
 | ik135 | tamam | 15.7 KB |  |
 | ik136 | tamam | 26.5 KB |  |
-| dn001 | tamam | 30.8 KB |  |
+| dn001 | tamam | 30.7 KB |  |
 | dn003 | tamam | 15.1 KB |  |
-| dn004 | tamam | 20.5 KB |  |
-| dn005 | tamam | 27.2 KB |  |
-| dn006 | tamam | 25.5 KB |  |
+| dn004 | tamam | 20.8 KB |  |
+| dn005 | tamam | 27.0 KB |  |
+| dn006 | tamam | 25.6 KB |  |
 | dn007 | tamam | 10.4 KB |  |
-| dn008 | tamam | 18.0 KB |  |
+| dn008 | tamam | 18.1 KB |  |
 | dn009 | tamam | 18.9 KB |  |
 | dn011 | tamam | 11.3 KB | Orijinalde sol başı kırpık etiket aynen (iddia…). |
 | dn012 | tamam | 12.1 KB |  |
-| dn013 | tamam | 28.3 KB |  |
-| dn014 | tamam | 23.2 KB |  |
-| dn015 | tamam | 28.3 KB |  |
+| dn013 | tamam | 28.2 KB |  |
+| dn014 | tamam | 23.1 KB |  |
+| dn015 | tamam | 28.2 KB |  |
 | dn016 | tamam | 9.5 KB |  |
 | dn017 | tamam | 8.5 KB |  |
-| dn018 | tamam | 28.0 KB |  |
-| dn019 | tamam | 19.0 KB |  |
+| dn018 | tamam | 27.7 KB |  |
+| dn019 | tamam | 18.8 KB |  |
 | dn021 | tamam | 14.4 KB |  |
 | dn022 | tamam | 23.1 KB |  |
 | dn026 | tamam | 27.2 KB |  |
 | dn027 | tamam | 11.8 KB |  |
-| dn028 | tamam | 20.8 KB |  |
+| dn028 | tamam | 20.9 KB |  |
 | dn029 | tamam | 9.9 KB |  |
-| dn030 | tamam | 18.2 KB |  |
-| dn031 | tamam | 20.7 KB |  |
+| dn030 | tamam | 18.1 KB |  |
+| dn031 | tamam | 20.9 KB |  |
 | dn032 | tamam | 13.7 KB | Orijinalde sol başı kırpık etiket aynen (ası…). |
 | dn033 | tamam | 27.6 KB |  |
-| dn035 | tamam | 24.8 KB |  |
+| dn035 | tamam | 25.0 KB |  |
 | dn036 | tamam | 14.0 KB | Orijinalde sol başı kırpık etiket aynen (…eniz). |
 | dn037 | tamam | 11.8 KB |  |
-| dn038 | tamam | 24.4 KB |  |
+| dn038 | tamam | 24.6 KB |  |
 | dn039 | tamam | 9.3 KB |  |
 | dn040 | tamam | 10.3 KB |  |
 | dn041 | tamam | 30.3 KB |  |
-| dn042 | tamam | 37.4 KB |  |
-| dn044 | tamam | 22.1 KB |  |
-| dn045 | tamam | 25.2 KB |  |
-| dn046 | tamam | 24.7 KB |  |
-| dn047 | tamam | 33.8 KB |  |
+| dn042 | tamam | 37.5 KB |  |
+| dn044 | tamam | 21.9 KB |  |
+| dn045 | tamam | 25.3 KB |  |
+| dn046 | tamam | 24.5 KB |  |
+| dn047 | tamam | 33.6 KB |  |
 | dn049 | tamam | 8.2 KB |  |
 | dn084 | tamam | 25.9 KB |  |
 | dn085 | tamam | 25.0 KB |  |
@@ -554,7 +554,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn092 | tamam | 13.2 KB |  |
 | dn093 | tamam | 12.1 KB |  |
 | dn094 | tamam | 27.7 KB |  |
-| dn050 | tamam | 29.3 KB |  |
+| dn050 | tamam | 29.3 KB | Orijinalde üç başlıkta da '1.' numarası; aynen. |
 | dn051 | tamam | 21.9 KB |  |
 | dn052 | tamam | 31.7 KB |  |
 | dn053 | tamam | 16.4 KB |  |
@@ -565,7 +565,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn059 | tamam | 14.9 KB |  |
 | dn060 | tamam | 33.0 KB |  |
 | dn061 | tamam | 14.5 KB |  |
-| dn063 | tamam | 20.3 KB |  |
+| dn063 | tamam | 20.3 KB | Orijinalde üç başlıkta da '1.' numarası; aynen. |
 | dn065 | tamam | 25.8 KB |  |
 | dn066 | tamam | 34.1 KB |  |
 | dn067 | tamam | 10.8 KB |  |
@@ -579,6 +579,23 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn076 | tamam | 35.2 KB |  |
 | dn077 | tamam | 25.7 KB |  |
 | dn078 | tamam | 29.9 KB |  |
-| dn080 | tamam | 25.3 KB |  |
+| dn080 | tamam | 25.3 KB | Orijinalde üç başlıkta da '1.' numarası; aynen. |
 | dn081 | tamam | 28.5 KB |  |
 | dn083 | tamam | 29.8 KB |  |
+| dn002 | tamam | 34.4 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn010 | tamam | 25.9 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn020 | tamam | 23.7 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn023 | tamam | 36.0 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn024 | tamam | 24.9 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn025 | tamam | 44.9 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn034 | tamam | 36.2 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn043 | tamam | 28.0 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn048 | tamam | 33.1 KB |  |
+| dn058 | tamam | 33.3 KB | Elle SVG; orijinalde çerçevenin alt kenarı kırpık, burada kapalı. |
+| dn062 | tamam | 32.4 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn064 | tamam | 24.0 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn071 | tamam | 25.3 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn079 | tamam | 24.4 KB | Elle SVG çizim; şekil/eğri yerleri orijinale yakın ama birebir değil, metin aynen. |
+| dn082 | tamam | 28.4 KB |  |
+| dn086 | tamam | 22.2 KB |  |
+| dn090 | tamam | 29.6 KB |  |
