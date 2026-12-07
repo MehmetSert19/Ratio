@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').liste({ kok: 'Uluslararası hukukun doğuşu', kartlar: [["Orta Çağ", "feodalite; Respublica christiana; Papa ve İmparator"], ["XIII. yy", "merkezi monarşiler güçlenir; feodalite tasfiye"], ["XV. yy Rönesans", "ulus-devletin yükselişi; dış ilişkiler yoğunlaşır"], ["XVI. yy", "erken klasik dönem: İspanyol teologlar, asker-hukukçular"], ["XVII. yy", "klasik öğreti; Jus Publicum Europaeum"]], palet: 'm' });

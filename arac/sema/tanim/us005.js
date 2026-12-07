@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').cizelge({ satirlar: [["1480–1546", "Vitoria: insanlık tek politik topluluk"], ["1548–1617", "Suarez: insan türünün birliği"], ["1583–1645", "Grotius: communis societas generis humani"], ["1679–1754", "Wolff: civitas maxima"], ["1714–1768", "Vattel: Ulusların Toplumu"]], w: 578, x: 115, mx: 53, palet: 'm', ara: 40, y0: 27.5, h: 213, ns: 17, mf: 19.2, tf: 18.5 });

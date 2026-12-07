@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/uh.js').cizelge({ satirlar: [["1492", "Amerika'nın keşfi"], ["1493", "Papa VI. Alexandre, Inter Caetera (3 Mayıs)"], ["1494", "Tordesillas Antlaşması (4 Haziran)"], ["1506", "Papa II. Jules Tordesillas'ı teyit eder"], ["1519–1521", "Cortez Meksika'yı fetheder"], ["1529", "Saragosse Antlaşması"], ["1532", "Pizarro ve Almagro Peru'yu fetheder"]], w: 569, x: 115, mx: 53, palet: 'm', ara: 40, y0: 27.5, ns: 17, mf: 19.2, tf: 18.5, h: 291 });
