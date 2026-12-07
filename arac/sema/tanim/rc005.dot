@@ -1,0 +1,10 @@
+// tema: bp
+// Not: orijinaldeki üst yatay çizgi sayfa kırpıntısıdır; aktarılmadı.
+digraph G { rankdir=TB nodesep=1.2 ranksep=0.8
+  A [@y label=≪Alıcı · davacı|iyiniyetli zilyet · praetor mülkiyeti≫]
+  S [@b label=≪Satıcı · davalı|ius civile maliki≫]
+  Y [@k label=≪Yargıç|alıcı lehine≫]
+  A -> S [@g label="actio publiciana in rem"]
+  S -> A [@m label="exceptio iusti dominii"]
+  A -> Y [@g label="replicatio rei venditae et traditae"]
+}

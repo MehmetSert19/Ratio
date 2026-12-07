@@ -1,0 +1,10 @@
+%% renk: camgobegi
+flowchart TD
+  A["Disiplin soruşturması"] --> Q{"Önerilen ceza?"}
+  Q -->|Uyarma, kınama, aylıktan kesme| B["Disiplin amiri verir"]
+  Q -->|Kademe durdurma| C["Disiplin kurulu kararı"]
+  Q -->|Memurluktan çıkarma| D["Amirin isteği"]
+  C --> C1["Atamaya yetkili amir verir"]
+  C -->|Ret| Z["Amir 15 günde başka ceza"]
+  D --> D1["Yüksek disiplin kurulu kararı"]
+  D1 -->|Ret| Z

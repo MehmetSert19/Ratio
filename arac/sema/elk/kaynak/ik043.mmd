@@ -1,0 +1,8 @@
+%% renk: camgobegi
+flowchart TD
+  A["Atama emrinin tebliği"] --> B["15 gün içinde hareket + yol süresi"]
+  B -->|Başladı| C["Göreve başlama"]
+  B -->|Başlamadı| D["İdare 10 gün ek süre verebilir"]
+  D -->|Başladı| E["Aradaki aylık ödenmez"]
+  D -->|Başlamadı, belgeli sebep yok| F["Çekilmiş sayılır"]
+  D -->|Belgeli zorlayıcı sebep| G["Çekilmiş sayılmaz, aylık ödenmez"]

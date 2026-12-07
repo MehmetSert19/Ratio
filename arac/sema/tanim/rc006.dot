@@ -1,0 +1,19 @@
+// tema: bp
+// Not: orijinaldeki üst yatay çizgi sayfa kırpıntısıdır; aktarılmadı.
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.7
+  D [@a label=≪(D)|malik≫]
+  F [@a label=≪(F)|intifa sahibi · ölür≫]
+  G [@b label=≪(G)|(F)'nin mirasçısı≫]
+  E [shape=box style=filled fillcolor="#FFFFFF" color="#4A5160" penwidth=1.4 label=≪(E)|köle · sonra azatlı≫]
+  B [@b penwidth=2.6 label=≪(B)|at yetiştiricisi · malik değil≫]
+  A [@b label=≪(A)|alıcı≫]
+  C [@y label=≪(C)|atın sahibi≫]
+  D -> F [@g label="in iure cessio · intifa"]
+  F -> G [@s label="miras"]
+  D -> G [@m label="satış"]
+  G -> E [@m label="azat · korkutma · bağış vaadi"]
+  B -> A [@m label="in iure cessio"]
+  A -> C [@m label="dava?"]
+  C -> A [@g label="atı geri alır"]
+  {rank=same; D -> B [style=invis]}
+}

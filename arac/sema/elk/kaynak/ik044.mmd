@@ -1,0 +1,7 @@
+%% renk: seftali
+flowchart TD
+  A["Bir mal"] --> Q1{"Mülkiyet kamu tüzel kişisinde mi?"}
+  Q1 -->|Hayır| B["Kamu malı değil"]
+  Q1 -->|Evet| Q2{"Kamu yararına tahsis var mı?"}
+  Q2 -->|Hayır| C["Kamunun özel malı"]
+  Q2 -->|Evet| D["Kamu malı"]

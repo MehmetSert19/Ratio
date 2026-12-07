@@ -1,0 +1,24 @@
+// tema: bp
+// Not: orijinaldeki üst yatay çizgi sayfa kırpıntısıdır; aktarılmadı.
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.9
+  Gn [@a label=≪Gannicus|köle≫]
+  N [@y label=≪Nasidius|yaralanan≫]
+  Ga [@b penwidth=2.6 label=≪Gaius|kuyumcu≫]
+  D [@a label=≪Decimus|alıcı≫]
+  U [@b label=≪Ulpianus|efendi≫]
+  M [@a label=≪Marcus|malik≫]
+  O [@y label=≪Ovidius|intifa sahibi≫]
+  Hr [@a label=≪Horatius|yeni malik≫]
+  Lp [@a label=≪≪Lepidus≫≫]
+  Gn -> N [@m label="yaralama · delictum"]
+  N -> U [@g label="actio noxalis"]
+  Ga -> D [@m label="hile · sahte altın"]
+  D -> U [@s color="#161C2C" fontcolor="#161C2C" label="stipulatio · şarta bağlı" arrowhead=tee]
+  M -> O [@g label="in iure cessio · intifa"]
+  M -> Hr [@s color="#161C2C" fontcolor="#161C2C" label="satış ve devir"]
+  Hr -> O [@m label="çık talebi" arrowhead=tee]
+  O -> Lp [@m label="devir?"]
+  {rank=same; Gn -> Ga -> M [style=invis]}
+  {rank=same; N -> D -> Hr [style=invis]}
+  {rank=same; U -> O [style=invis]}
+}

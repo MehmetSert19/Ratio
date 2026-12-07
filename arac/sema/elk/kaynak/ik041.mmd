@@ -1,0 +1,8 @@
+%% renk: camgobegi
+flowchart TD
+  A["Yazılı çekilme dilekçesi"] --> Q{"Özel durum var mı?"}
+  Q -->|Yok| B["Halef gelene / kabule kadar devam"]
+  Q -->|Olağanüstü mazeret| C["Haber verip hemen bırakır"]
+  Q -->|Devir-teslim yükümlülüğü| D["Devir-teslim bitene kadar bekler"]
+  Q -->|Olağanüstü yönetim hali| E["Halef göreve başlayana kadar bekler"]
+  B --> B1["Bir ay dolarsa haber verip bırakır"]

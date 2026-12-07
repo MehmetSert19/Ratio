@@ -296,3 +296,26 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | ik033 | tamam | 16.6 KB |  |
 | ik034 | tamam | 14.6 KB |  |
 | ik035 | tamam | 10.8 KB |  |
+| th010 | tamam | 24.9 KB |  |
+| th011 | tamam | 11.5 KB |  |
+| th012 | tamam | 16.0 KB |  |
+| th013 | tamam | 13.4 KB |  |
+| th014 | tamam | 20.4 KB | Kenar etiketleri orijinaldeki soluk leylak üslupla, biraz daha okunur tonda. |
+| gk061 | tamam | 25.5 KB |  |
+| gk062 | tamam | 19.8 KB |  |
+| gk063 | tamam | 14.9 KB |  |
+| gk064 | tamam | 31.0 KB |  |
+| gk065 | tamam | 25.5 KB |  |
+| gk066 | tamam | 31.8 KB |  |
+| gk067 | tamam | 22.1 KB |  |
+| gk068 | tamam | 22.8 KB |  |
+| ik036 | tamam | 13.6 KB |  |
+| ik037 | tamam | 19.0 KB |  |
+| ik038 | tamam | 26.0 KB |  |
+| ik039 | tamam | 21.7 KB |  |
+| ik040 | tamam | 14.8 KB |  |
+| ik041 | tamam | 19.2 KB |  |
+| ik042 | tamam | 14.3 KB |  |
+| ik043 | tamam | 18.2 KB |  |
+| ik044 | tamam | 12.0 KB |  |
+| ik045 | tamam | 10.0 KB |  |

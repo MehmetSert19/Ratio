@@ -1,0 +1,13 @@
+%% renk: camgobegi
+flowchart TD
+  A["İhbar veya şikâyet"] --> Q1{"Somut kişi/olay var mı?"}
+  Q1 -->|Hayır| B["İşleme koymama kararı"]
+  Q1 -->|Evet| C["Ön inceleme (30+15 gün)"]
+  B --> B1["Şikâyetçi itiraz edebilir"]
+  C --> D["Gerekçeli rapor"] --> Q2{"Yetkili merci kararı"}
+  Q2 -->|İzin verildi| E["Görevli 10 günde itiraz"]
+  Q2 -->|İzin verilmedi| F["Savcılık/ şikâyetçi 10 günde itiraz"]
+  B1 --> G["Danıştay 2. D. veya BİM"]
+  E --> G
+  F --> G
+  G -->|En geç 3 ay, kesin| H["İzin kesinleşirse dosya savcılığa"] --> I["Hazırlık soruşturması"]
