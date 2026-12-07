@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Yunanistan'ın tezleri", kartlar: [["a) Genel kural 12 mil", ["Tasarı m.7; BMDHS m.3"]], ["b) Siyasal ve ülkesel bütünlük", ["Adalar = kıta ülkesi", "Takımada rejimi talebi"]], ["c) Kıyı devletinin egemenliği", ["Sınırsız, iç hukuk meselesi"]], ["d) Eşit uzaklık genel kural", ["1958 m.12/1; 1982 m.15"]], ["e) Türk karasuları 3 mil", ["Lozan m.12; 1932 İtilafnamesi"]]], sutun: [4, 1] });

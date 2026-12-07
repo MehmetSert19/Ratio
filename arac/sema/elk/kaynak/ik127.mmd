@@ -1,0 +1,10 @@
+%% renk: ada
+flowchart TD
+  A["Bağlantı iddiası / resen"] --> Q1{"Davalar nerede?"}
+  Q1 -->|"Biri Danıştay'da"| B["Danıştay"]
+  Q1 -->|Farklı BİM çevreleri| B
+  Q1 -->|Aynı BİM çevresi| C["Bölge idare mahkemesi"]
+  B --> Q2{"Bağlantı var mı?"}
+  C --> Q2
+  Q2 -->|Evet| D["Yetkili mahkeme / Danıştay'da birleşir"]
+  Q2 -->|Hayır| E["Dosyalar geri gönderilir"]

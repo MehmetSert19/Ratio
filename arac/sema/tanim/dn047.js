@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Ticaret gemisinde suç ve kıyı devletinin cezai yetkisi", kartlar: [["a) Karasularına girmeden önce işlenen suç", ["Transit gemide kural: tedbir alınamaz", "1982 istisnası: XII. ve V. Kısım ihlalleri"]], ["b) Karasularından geçiş sırasında işlenen suç", ["Yalnız dört durumda yetki (numerus clausus)", "İçsulardan çıkan gemide sınırlama yok"]], ["c) Karasularında yatan gemide işlenen suç", ["Zararsız geçiş kapsamında: (b) kuralları", "Kapsam dışında: içsulardaki gibi tam yetki"]]] });

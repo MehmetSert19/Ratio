@@ -30,7 +30,7 @@ const PALET = {
   gul: { fill: '#F4DDDE', stroke: '#D88A90', line: '#C44A55' },
   acikmavi: { fill: '#D9E8F0', stroke: '#5A93B4', line: '#458AAE' },
   ada: { fill: '#E5ECDC', stroke: '#B1B7A5', line: '#6F8A54' },
-  somon: { fill: '#F1E2DB', stroke: '#B7999C', line: '#AB9081' },
+  somon: { fill: '#F1E2DB', stroke: '#C9A598', line: '#B5634A' },
   lavanta: { fill: '#E8E2F9', stroke: '#8778B7', line: '#8172B4' },
 };
 const kat = (h, f) => '#' + [1, 3, 5].map(i => Math.round(parseInt(h.slice(i, i + 2), 16) * f + (f > 1 ? 0 : 0)).toString(16).padStart(2, '0')).join('');

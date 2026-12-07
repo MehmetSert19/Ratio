@@ -1,0 +1,7 @@
+%% renk: ada
+flowchart TD
+  A["İptal kararı"] --> B["Kural: geçmişe etkili"] --> Q1{"İşlemin türü"}
+  Q1 -->|Birel işlem| C["İdare geçmişe yönelik işlem yapar"] --> Q2{"Maddi/hukuki imkânsızlık?"}
+  Q1 -->|Düzenleyici işlem| D["İdare yeni düzenleme yapmalı"] --> D1["Uygulama işlemleri: kazanılmış hak korunur"]
+  Q2 -->|Evet| E["Tazminat yolu"]
+  Q2 -->|Hayır| F["Eski hukuki durum iade"]

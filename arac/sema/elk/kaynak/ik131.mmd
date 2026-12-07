@@ -1,0 +1,10 @@
+%% renk: ada
+%% yer: BRANDES_KOEPF
+flowchart TD
+  A["Karar idareye tebliğ"] --> Q1{"30 günde uygulandı mı?"}
+  Q1 -->|Evet| B["Hukuka uygun sonuç"]
+  Q1 -->|Hayır| Q2{"İmkânsızlık var mı?"}
+  Q2 -->|Var| C["Tazminat: davacı korunur"]
+  Q2 -->|Yok| D["Ağır hizmet kusuru"]
+  D --> E["İdare aleyhine tazminat"] --> E1["Görevliye rücu"]
+  D --> F["Suç duyurusu / ceza"]

@@ -1,0 +1,8 @@
+%% renk: ada
+flowchart TD
+  A["Mahkeme görevsiz/yetkisiz der"] --> B["Dosya gönderilen mahkemeye"] --> Q{"O da görevsiz/yetkisiz mi?"}
+  Q -->|Hayır| C["Davaya bakar"]
+  Q -->|"Evet, aynı BİM çevresi"| D["Bölge idare mahkemesi çözer"]
+  Q -->|"Evet, farklı çevre"| E["Danıştay çözer"]
+  D --> F["Karar kesin"]
+  E --> F

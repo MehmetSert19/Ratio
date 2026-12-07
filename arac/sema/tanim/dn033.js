@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "1982 BMDHS'de boğazlardan geçiş", kartlar: [["Transit geçiş", ["Açık deniz/MEB – açık deniz/MEB", "Gemi + uçak, denizaltı dahil", "Ertelenemez, izin/ihbar yok"]], ["Ertelenemez zararsız geçiş", ["Açık deniz/MEB – yabancı karasuları", "Ada istisnası (m.38/1)"]], ["Özel andlaşma rejimi", ["m.35/c: eski rejimler korunur"]]] });

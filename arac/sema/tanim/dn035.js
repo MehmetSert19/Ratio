@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Montrö rejimi", kartlar: [["Ticaret gemileri", ["Barış: tam serbest", "Türkiye tarafsız: barış kuralları", "Türkiye savaşan / yakın tehdit: gündüz, şartlı"]], ["Savaş gemileri", ["Barış: ihbar, sınıf ve tonaj sınırı", "Türkiye tarafsız: savaşanlara yasak", "Türkiye savaşan / yakın tehdit: Türkiye serbest"]], ["Hava gemileri", ["Yalnız sivil uçak, ihbarla"]]] });

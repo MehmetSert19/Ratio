@@ -1,0 +1,7 @@
+%% renk: ada
+flowchart LR
+  A["Temyiz incelemesi"] --> B["Onama"]
+  A --> C["Düzelterek onama"]
+  A --> D["Bozma"] --> E["BİM yeniden inceler"]
+  E -->|Uyma| F["Temyiz: uygunlukla sınırlı"]
+  E -->|Israr| G["İDDK / VDDK"] --> H["Karara uyma zorunlu"]

@@ -1,0 +1,8 @@
+%% renk: somon
+flowchart LR
+  A["Kanundan doğan zarar"] --> Q{"Uygulama işlemi var mı?"}
+  Q -->|Evet| B["Uygulama işlemine karşı dava"]
+  Q -->|Hayır| C["İlgili bakanlığa başvuru"] --> D["Olumsuz cevap üzerine dava"]
+  B --> E["İdarenin kusursuz sorumluluğu"]
+  D --> E
+  E --> F["Hakkaniyet / külfetlerde eşitlik"]

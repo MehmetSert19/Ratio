@@ -1,0 +1,10 @@
+%% renk: ada
+%% oksil: B-D-2
+flowchart TD
+  A["İdare / vergi mahkemesi kararı"] -->|"30 gün, istinaf"| B["Bölge idare mahkemesi"]
+  B -->|"m.46 davaları: 30 gün temyiz"| D["Danıştay dava dairesi"]
+  B <-->|Bozma| D
+  B -->|m.46 dışı| K["Kesin karar"]
+  B -->|Israr kararı| I["İDDK / VDDK"]
+  E["Danıştay ilk derece kararı"] -->|30 gün temyiz| I
+  F["Kesinleşmiş karar"] -->|İYUK m.53 sebepleri| G["Yargılamanın yenilenmesi"]

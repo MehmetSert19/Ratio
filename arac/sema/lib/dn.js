@@ -27,11 +27,16 @@ function kart(k, r, o) {
 
 function agac(o) {
   const n = o.kartlar.length, gap = o.gap || 19;
-  const kw = o.kw || ({ 2: 367, 3: 334, 4: 245.5, 5: 192 }[n]);
   const kok = `<div style="display:flex;justify-content:center;padding-top:${o.kokY || 25}px"><div style="height:56px;box-sizing:border-box;padding:0 ${o.kokPad || 36}px;border-radius:999px;background:${C.lac};color:#fff;font:700 ${o.kf || 21.5}px/56px Inter;white-space:nowrap">${esc(o.kok)}</div></div>`;
   const cizgi = `<div style="position:relative;height:47px"><div style="position:absolute;left:545px;top:0;width:2px;height:25px;background:#294A78"></div><div style="position:absolute;left:25px;right:25px;top:24px;height:2px;background:#22406E"></div></div>`;
-  const kartlar = `<div style="display:flex;justify-content:center;gap:${gap}px;padding:0 25px">` + o.kartlar.map((k, i) =>
-    `<div style="display:flex;width:${kw}px">${kart(k, k[2] || SIRA[i % 3], o)}</div>`).join('') + '</div>';
+  // sutun: [4, 1] → satırlar; renk sırası satırlar boyunca sürer
+  const sut = o.sutun || [n]; let i0 = 0, kartlar = '';
+  sut.forEach((m, r) => {
+    const w = o.kw || ({ 1: 367, 2: 367, 3: 334, 4: 245.5, 5: 192 }[m]);
+    kartlar += `<div style="display:flex;justify-content:center;gap:${gap}px;padding:0 25px;${r ? `margin-top:${o.sara || 19}px` : ''}">` + o.kartlar.slice(i0, i0 + m).map((k, j) =>
+      `<div style="display:flex;width:${w}px">${kart(k, k[2] || SIRA[(i0 + j) % 3], o)}</div>`).join('') + '</div>';
+    i0 += m;
+  });
   return cerceve(kok + cizgi + kartlar + `<div style="height:${o.alt || 24}px"></div>`, o);
 }
 

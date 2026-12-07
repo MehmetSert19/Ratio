@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/dn.js').agac({ kok: "Yabancı geminin karasularında bulunma durumları", kartlar: [["Durgun haldeyken", ["a) Limanda yatarken", "b) Olağan ulaşım gereği karasularında yatarken", "c) Olağan seyrüsefer dışında karasularında yatarken"]], ["Geçiş halindeyken", ["d) İçsuları terk ettikten sonra geçerken", "e) İçsulara girmek için geçerken", "f) İçsulara girmeden geçerken"]]] });
