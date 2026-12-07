@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["2/3 ve üstü", "CB yayımlar, geri gönderir ya da halkoyuna sunar; geri gönderilen yeniden 2/3 ile kabul edilirse halkoyuna sunabilir (isteğe bağlı)"], ["3/5 – 2/3 arası", "CB yalnız geri gönderir ya da halkoyuna sunar; yayımlayamaz (zorunlu)"], ["3/5'in altı", "Değişiklik kabul edilmemiş olur"], ["Halkoylaması", "Geçerli oyların yarısından fazlası kabul ederse yürürlüğe girer"]] });

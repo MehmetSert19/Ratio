@@ -1,0 +1,9 @@
+// tema: mp
+digraph G { rankdir=TB nodesep=0.9 ranksep=0.7 splines=line
+  K [@k margin="0.3,0.14" label=≪≪≪(F) adına yolsuz tescil|(E yerine baba)≫≫≫]
+  M1 [@y fillcolor="#FFFDFA" penwidth=3 margin="0.28,0.15" label=≪≪≪(M) iyiniyetli|m.1023: malik olur≫≫≫]
+  M2 [@p fillcolor="#FFFDFA" penwidth=3 margin="0.28,0.15" label=≪≪≪(M) kötüniyetli|tescil yolsuz≫≫≫]
+  N1 [@y fillcolor="#FFFDFA" penwidth=3 margin="0.28,0.15" label=≪≪≪Kötüniyetli (N)|gerçek malikten edinir: malik≫≫≫]
+  N2 [@p fillcolor="#FFFDFA" penwidth=3 margin="0.28,0.15" label=≪≪≪Kötüniyetli (N)|tescil yolsuz (m.1024/f.3)≫≫≫]
+  K -> M1 [@s]  K -> M2 [@s]  M1 -> N1 [@s]  M2 -> N2 [@s]
+}

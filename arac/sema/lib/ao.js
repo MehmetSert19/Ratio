@@ -6,7 +6,7 @@
 // ao.cubuk({ w, h, x0, x1, y0, ara, max, satirlar: [['etiket', 408], ...] })    yatay çubuk grafik (x0..x1 = gri alan; max değer x1'e ulaşır)
 // Ortak: metinde '\n' satır kırar; o.ek ham HTML ekler; o.h verilirse yükseklik sabitlenir.
 const C = { zemin: '#F5F7FB', koyu: '#161C2C', mavi: '#2E4A86', lac: '#23468A', kart: '#E1E9FB', sari: '#F6E7B9', altin: '#C9A766', altinB: '#C49A45',
-  ab: '#7A5A1E', yazi: '#1C2333', gri: '#5F646B', ayr: '#B9C0DC', etk: '#E9EDF2', etkK: '#D3D9E2', etkY: '#5D6573', kenarM: '#B3C1E3', kenarS: '#D9BC7C' };
+  ab: '#7A5A1E', yazi: '#1C2333', gri: '#5F646B', ayr: '#B9C0DC', etk: '#E9EDF2', etkK: '#D3D9E2', etkY: '#3F4754', kenarM: '#B3C1E3', kenarS: '#D9BC7C' };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
 const kap = (o, ic, h) => `<div style="position:relative;width:${o.w || 1100}px;${h ? `height:${h}px;` : ''}background:${C.zemin};overflow:hidden">${ic}${o.ek || ''}</div>`;
 
@@ -18,33 +18,33 @@ function adim(o) {
     h += `<div style="position:relative;margin-left:${bx}px;width:${(o.bw || W - bx - 18)}px;display:flex">`
       + `<div style="position:absolute;left:${cx - bx - 20.5}px;top:50%;margin-top:-20.5px;width:41px;height:41px;border-radius:50%;background:${C.koyu};color:#fff;font:400 17px/41px Inter;text-align:center;z-index:2">${i + 1}</div>`
       + (son ? '' : `<div style="position:absolute;left:${cx - bx - 1}px;top:50%;bottom:-13px;width:2px;background:${C.gri}"></div>`)
-      + `<div style="flex:1;display:flex;align-items:center;box-sizing:border-box;min-height:${o.mh || 65}px;background:${C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.pad ?? 9}px 0">`
+      + `<div style="flex:1;display:flex;align-items:center;box-sizing:border-box;min-height:${o.mh || 65}px;background:${C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.pad ?? 7}px 0">`
       + `<div style="width:${ay - bx - 2}px;box-sizing:border-box;padding:0 14px 0 21px;font:400 ${o.bf || 23.6}px/27px Gloock;color:${C.mavi};letter-spacing:-.01em;flex:none">${esc(s[0])}</div>`
       + `<div style="align-self:stretch;width:2px;background:${C.ayr};margin:${o.am ?? 3}px 0;flex:none"></div>`
-      + `<div style="flex:1;padding:${o.mp ?? 9}px 24px ${o.mp ?? 9}px 20px;font:400 ${o.mf || 19.5}px/25px Literata;color:${C.yazi}">${esc(s[1])}</div></div></div>`;
+      + `<div style="flex:1;padding:${o.mp ?? 8}px ${o.sagP ?? 75}px ${o.mp ?? 8}px 20px;font:400 ${o.mf || 19.5}px/25px Literata;color:${C.yazi}">${esc(s[1])}</div></div></div>`;
   });
   return kap(o, h + '</div>', o.h);
 }
 
-function kart(k, o) {
+function kart(k, o, n) {
   const y = k[2] === 'y';
-  return `<div style="flex:1;box-sizing:border-box;background:${y ? C.sari : C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.kp || '9px 12px 13px'};text-align:center">`
+  return `<div style="flex:1;box-sizing:border-box;background:${y ? C.sari : C.kart};border:2px solid ${y ? C.altin : C.mavi};border-radius:12px;padding:${o.kp || (n > 2 ? '9px 14px 13px' : '9px 40px 13px')};text-align:center">`
     + `<div style="font:400 ${o.bf || 24.4}px/27px Gloock;color:${y ? C.ab : C.mavi};letter-spacing:-.01em">${esc(k[0])}</div>`
-    + (k[1] ? `<div style="font:400 ${o.gf || 18.7}px/${o.gl || 25}px Literata;color:${C.yazi};margin-top:${o.gm ?? 6}px">${esc(k[1])}</div>` : '') + '</div>';
+    + (k[1] ? `<div style="font:400 ${o.gf || 19.6}px/${o.gl || 25}px Literata;color:${C.yazi};margin-top:${o.gm ?? 6}px">${esc(k[1])}</div>` : '') + '</div>';
 }
 
 function agac(o) {
   const W = o.w || 1100, m = o.kenar ?? 18, gap = o.ara ?? 18, cz = o.cizgi || C.gri;
-  let h = `<div style="display:flex;justify-content:center;padding-top:${o.kokY ?? 37}px"><div style="height:${o.kokH || 54}px;box-sizing:border-box;padding:0 ${o.kokPad ?? 36}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 22.2}px/${o.kokH || 54}px Gloock;white-space:nowrap;position:relative;z-index:2">${esc(o.kok)}</div></div>`;
+  let h = `<div style="display:flex;justify-content:center;padding-top:${o.kokY ?? 37}px"><div style="height:${o.kokH || 54}px;box-sizing:border-box;padding:0 ${o.kokPad ?? 36}px;min-width:${o.kokMin ?? 292}px;text-align:center;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 22.2}px/${o.kokH || 54}px Gloock;white-space:nowrap;position:relative;z-index:2">${esc(o.kok)}</div></div>`;
   o.satirlar.forEach((sr, r) => {
     const n = sr.length, kw = (W - 2 * m - (n - 1) * gap) / n, xs = sr.map((_, i) => m + kw / 2 + i * (kw + gap));
-    const ara = r ? (o.ara2 ?? 50) : (o.ara1 ?? 47), by = r ? ara - (o.bus2 ?? 23) : (o.bus1 ?? 24);
+    const ara = r ? (o.ara2 ?? 61) : (o.ara1 ?? 47), by = r ? ara - (o.bus2 ?? 24) : (o.bus1 ?? 24);
     let s = `<svg width="${W}" height="${ara}" style="display:block;overflow:visible">`;
-    s += `<line x1="${W / 2}" y1="${r ? -(o.uzun || 60) : 0}" x2="${W / 2}" y2="${by}" stroke="${cz}" stroke-width="1.8"/>`;
+    s += `<line x1="${W / 2}" y1="0" x2="${W / 2}" y2="${by}" stroke="${cz}" stroke-width="1.8"/>`;
     if (n > 1) s += `<line x1="${xs[0] - .9}" y1="${by}" x2="${xs[n - 1] + .9}" y2="${by}" stroke="${cz}" stroke-width="1.8"/>`;
     for (const x of xs) s += `<line x1="${x}" y1="${by}" x2="${x}" y2="${ara}" stroke="${cz}" stroke-width="1.8"/>`;
     h += `<div style="position:relative;z-index:${r ? 1 : 0}">${s}</svg></div>`;
-    h += `<div style="display:flex;gap:${gap}px;padding:0 ${m}px;position:relative;z-index:2">` + sr.map(k => kart(k, o)).join('') + '</div>';
+    h += `<div style="display:flex;gap:${gap}px;padding:0 ${m}px;position:relative;z-index:2">` + sr.map(k => kart(k, o, n)).join('') + '</div>';
   });
   return kap(o, `<div style="padding-bottom:${o.alt ?? 9}px">${h}</div>`, o.h);
 }
@@ -54,9 +54,9 @@ function kars(o) {
   const hap = (t, r, c) => `<div style="position:absolute;left:${c[0]}px;width:${c[1] - c[0]}px;top:${o.ust ?? 26}px;height:${o.hapH || 52}px;border-radius:999px;background:${r};color:#fff;font:400 ${o.hf || 23.2}px/${o.hapH || 52}px Gloock;text-align:center;white-space:nowrap;overflow:hidden">${esc(t)}</div>`;
   let h = hap(o.sol, C.lac, c1) + hap(o.sag, C.altinB, c3);
   h += `<div style="position:relative;margin-left:${c1[0]}px;padding:${(o.ust ?? 26) + (o.hapH || 52) + (o.ara1 ?? 16)}px 0 ${o.alt ?? 8}px;display:grid;grid-template-columns:${c1[1] - c1[0]}px ${c2[1] - c2[0]}px ${c3[1] - c3[0]}px;column-gap:${c2[0] - c1[1]}px;row-gap:${o.gap ?? 8}px">`;
-  const hc = (t, sari) => `<div style="box-sizing:border-box;min-height:${o.mh || 50}px;display:flex;align-items:center;justify-content:center;text-align:center;background:${sari ? C.sari : C.kart};border:1.5px solid ${sari ? C.kenarS : C.kenarM};border-radius:10px;padding:${o.pv ?? 11}px ${o.hp ?? 14}px;font:400 ${o.f || 19.4}px/${o.l || 25}px Literata;color:${C.yazi}">${esc(t)}</div>`;
+  const hc = (t, sari) => `<div style="box-sizing:border-box;min-height:${o.mh || 50}px;display:flex;align-items:center;justify-content:center;text-align:center;background:${sari ? C.sari : C.kart};border:1.5px solid ${sari ? C.kenarS : C.kenarM};border-radius:10px;padding:${o.pv ?? 11}px ${o.hp ?? 8}px;font:400 ${o.f || 19.9}px/${o.l || 25}px Literata;color:${C.yazi}">${esc(t)}</div>`;
   for (const s of o.satirlar) {
-    h += hc(s[0], 0) + `<div style="display:flex;align-items:center"><div style="flex:1;height:40px;box-sizing:border-box;border-radius:999px;background:${C.etk};border:1.5px solid ${C.etkK};font:400 ${o.ef || 14.9}px/37px IBM Plex Mono;letter-spacing:.06em;color:${C.etkY};text-align:center;white-space:nowrap">${esc(s[1])}</div></div>` + hc(s[2], 1);
+    h += hc(s[0], 0) + `<div style="display:flex;align-items:center"><div style="flex:1;height:40px;box-sizing:border-box;border-radius:999px;background:${C.etk};border:1.5px solid ${C.etkK};font:400 ${o.ef || 15.2}px/37px IBM Plex Mono;letter-spacing:.05em;color:${C.etkY};text-align:center;white-space:nowrap">${esc(s[1])}</div></div>` + hc(s[2], 1);
   }
   return kap(o, h + '</div>', o.h);
 }

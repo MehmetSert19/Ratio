@@ -1,0 +1,16 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.5
+  node [penwidth=2.5]
+  D [@c penwidth=2.5 color="#4A423C" label=≪(D)|yasal temsilci≫]
+  C [@p penwidth=2.5 label=≪(C)|17 yaşında kefil≫]
+  A [@p fillcolor="#FFFDFA" penwidth=3 label=≪(A)|borçlu, ayırt etme gücünü yitirdi≫]
+  E [@y penwidth=2.5 label=≪(E)|alıcı≫]
+  B [@c penwidth=2.5 color="#4A423C" label=≪(B)|alacaklı≫]
+  D -> C [@s color="#6E6862" label="icazet (sonuç değişmez)"]
+  C -> B [@s label="kefalet × (m.449)"]
+  A -> E [@r arrowhead=tee label="satış + devir × (m.15)"]
+  A -> B [@s label="₺ borç"]
+  D -> A [style=invis]
+  {rank=same; A -> C [style=invis]}
+  {rank=same; E -> B [style=invis]}
+}

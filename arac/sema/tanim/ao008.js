@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Bodin (16. yy)", sag: "Bugün", satirlar: [["Mutlak, bölünmez, sürekli", "NITELIK", "Hukukla sınırlı"], ["Tanrı'nın temsilcisi kral", "KAYNAK", "Halk / ulus (sosyal sözleşme)"], ["Tek egemen", "BÖLÜNMEZLIK", "Kullanımı erkler ayrılığıyla bölünmüş"], ["Sınırsız", "MUTLAKLIK", "Hukuk devleti ve insan haklarıyla sınırlı"], ["—", "DIŞ BOYUT", "Antlaşmalar ve ulusüstü örgütler (md. 90)"]] });

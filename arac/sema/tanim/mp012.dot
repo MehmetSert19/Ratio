@@ -1,0 +1,14 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=1.2
+  B [@p fillcolor="#FFFDFA" penwidth=2.5 label=≪(B)|sahte vekâletname≫]
+  C [@c label=≪(C)|alıcı≫]
+  D [@c label=≪(D)|şerhli alım hakkı≫]
+  A [@p label=≪(A)|gerçek malik / intifa sahibi≫]
+  E [@c label=≪(E)|vinç maliki = emin zilyet≫]
+  F [@y label=≪(F)|iyiniyetli alıcı≫]
+  B -> C [@r arrowhead=tee label="sahte vekâletle satış: yolsuz tescil"]
+  C -> D [@s label="alım hakkı + şerh"]
+  A -> E [@s label="vinç onarım için teslim"]
+  E -> F [@g label="intifayı gizleyerek satış"]
+  {rank=same; B -> A [style=invis]}
+}

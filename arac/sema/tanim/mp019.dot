@@ -1,0 +1,13 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  E [@c penwidth=2.2 label=≪(E)|gazeteci≫]
+  C [@p penwidth=2.2 label=≪(C)|gerçek adı başka≫]
+  F [@p fillcolor="#FFFDFA" penwidth=3 label=≪(F)|adı kullanan gazeteci≫]
+  D [@y penwidth=2.2 label=≪"(D)"|müstear ad: tanınmış köşe yazarı≫]
+  Y [@c penwidth=2.2 color="#4A423C" label=≪(Y) Yayınevi|planlanan kitap≫]
+  E -> F [@s label="gerçek kimliği açıkladı"]
+  C -> D [@s label="seçip kullanıyor"]
+  F -> D [@r arrowhead=tee label="yazılarda kullanım → DURDURMA"]
+  F -> Y [@r arrowhead=tee label="\"(D)'nin Yayımlanmamış Yazıları\" → ÖNLEME"]
+  {rank=same; C -> F [style=invis]}
+}

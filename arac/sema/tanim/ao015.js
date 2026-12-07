@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Anayasa türleri", satirlar: [[["Biçim", "Kodifiye (yazılı) – yazılı olmayan"], ["Değiştirilme usulü", "Katı (sert) – esnek (yumuşak)", "y"], ["Kapsam", "Kısa / çerçeve – ayrıntılı"]], [["Kurucu irade", "Ferman – misak – kurucu meclis / sosyal sözleşme"], ["Amaç", "Güvenceci – nominal – görünüşte – semantik"], ["İçerik – biçim", "Şeklî – maddî"]]] });

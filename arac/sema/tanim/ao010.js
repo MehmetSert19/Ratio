@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Referandum", satirlar: [[["Zaman", "Ön referandum (danışma esaslı) – kanunun kabulünden sonra referandum (yürürlük şartı)"], ["Bağlayıcılık", "Danışma referandumu (nabız yoklama) – onay referandumu (yürürlüğün parçası)"], ["Zorunluluk", "Zorunlu referandum – isteğe bağlı referandum (bir makamın takdiri)"], ["Konu", "Yasama referandumu (olağan kanun) – kurucu referandum (yeni anayasal durum)", "y"]]] });

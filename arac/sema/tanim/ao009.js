@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Demokrasi türleri", satirlar: [[["Temsili", "Seçim (genel ve eşit oy) + azil, dilekçe, danışma referandumu, baskı grupları, politik grev"], ["Doğrudan", "Halk meclisi (Atina, Isparta, küçük İsviçre kantonları)"], ["Yarı doğrudan", "Referandum, halk girişimi (yasa teklifi), halkın vetosu", "y"], ["Çoğulcu", "İdeolojik çoğulculuk + kurumsal çoğulculuk"]]] });

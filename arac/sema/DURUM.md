@@ -684,3 +684,14 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | mp008 | tamam | 27.2 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
 | mp009 | tamam | 17.5 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
 | mp010 | tamam | 21.7 KB | Orijinaldeki üst yatay çizgi sayfa kırpıntısı; aktarılmadı. |
+| mp011 | tamam | 22.0 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp012 | tamam | 20.6 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp013 | tamam | 23.0 KB | Zaman çizelgesi: lib/mpc.js. Üst kırpıntı çizgisi aktarılmadı. |
+| mp014 | tamam | 32.4 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp015 | tamam | 33.0 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp016 | tamam | 21.3 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp017 | tamam | 24.1 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp018 | tamam | 26.5 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp019 | tamam | 24.5 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp020 | tamam | 19.6 KB | Üst kırpıntı çizgisi aktarılmadı. |
+| mp021 | tamam | 33.9 KB | Üst kırpıntı çizgisi aktarılmadı. |
