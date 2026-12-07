@@ -6,20 +6,22 @@ const C = { zemin: '#FAF7EF', koyu: '#241D19', r: '#9A3B3B', a: '#B58A45', gri: 
   nr: '#9A2E2E', na: '#C08A3A', tarih: '#8E2C2C', cizgi: '#D9D3CB' };
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>').replace(/→/g, '<span style="font:400 .72em Inter;vertical-align:.1em">→</span>');
 // orijinal üretici satırları karakter sayısıyla kırıyor (açgözlü): başlık 4'lüde 18, 3'lüde 24; gövde 25 / 36
+// Gloock'un tireleri kıl inceliğinde: başlık/kökte Literata ile
+const escB = s => esc(s).replace(/[–—]/g, m => `<span style="font-family:Literata;font-weight:500">${m}</span>`);
 const kir = (t, n) => t.split('\n').map(p => { const o = []; let c = ''; for (const w of p.split(' ')) { if (c && (c + ' ' + w).length > n) { o.push(c); c = w; } else c = c ? c + ' ' + w : w; } o.push(c); return o.join('\n'); }).join('\n');
-const KIR = { 1: [30, 52], 2: [30, 52], 3: [24, 36], 4: [19, 25], 5: [14, 18] };
+const KIR = { 1: [30, 52], 2: [30, 52], 3: [24, 34], 4: [19, 25], 5: [14, 18] };
 const GEN = { 1: [520, 25], 2: [520, 25], 3: [338, 26], 4: [252, 19], 5: [198, 19] };
 
 function kart(k, r, o, n) {
   const [tl, gl] = o.kir || KIR[n];
   return `<div style="box-sizing:border-box;flex:1;background:${C.kart};border:2px solid ${C[r]};border-radius:10px;padding:${o.kp || '11px 14px 21px 13px'};color:${C.koyu};text-align:left">`
-    + `<div style="font:400 ${o.bf || 22}px/${o.bl || 25.5}px Gloock;letter-spacing:-.01em;white-space:nowrap">${esc(kir(k[0], tl))}</div>`
+    + `<div style="font:400 ${o.bf || 22}px/${o.bl || 25.5}px Gloock;letter-spacing:-.01em;white-space:nowrap">${escB(kir(k[0], tl))}</div>`
     + (k[1] ? `<div style="font:400 ${o.gf || 17.8}px/${o.gl || 22}px Literata;color:${C.govde};margin-top:${o.gm || 8}px;white-space:nowrap">${esc(kir(k[1], gl))}</div>` : '') + '</div>';
 }
 
 function agac(o) {
   const W = o.w || 1100, sut = o.sutun || [o.kartlar.length];
-  let h = `<div style="display:flex;justify-content:center;padding-top:${o.kokY || 23}px"><div style="height:54px;box-sizing:border-box;padding:0 ${o.kokPad || 68}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 22}px/54px Gloock;white-space:nowrap;position:relative;z-index:2">${esc(o.kok)}</div></div>`;
+  let h = `<div style="display:flex;justify-content:center;padding-top:${o.kokY || 23}px"><div style="height:54px;box-sizing:border-box;padding:0 ${o.kokPad || 68}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 22}px/54px Gloock;white-space:nowrap;position:relative;z-index:2">${escB(o.kok)}</div></div>`;
   let i0 = 0;
   sut.forEach((n, r) => {
     const [kw, gap] = o.gen || GEN[n], tw = n * kw + (n - 1) * gap, x0 = (W - tw) / 2;

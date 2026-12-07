@@ -601,7 +601,7 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | dn090 | tamam | 29.6 KB |  |
 | uh001 | tamam | 28.6 KB |  |
 | uh002 | tamam | 18.1 KB |  |
-| uh003 | tamam | 48.6 KB |  |
+| uh003 | tamam | 48.6 KB | Alt tablo HTML ile; metin aynen. |
 | uh004 | tamam | 24.0 KB |  |
 | uh005 | tamam | 41.6 KB |  |
 | uh006 | tamam | 14.9 KB |  |
@@ -624,3 +624,19 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | uh023 | tamam | 25.4 KB |  |
 | uh024 | tamam | 21.9 KB |  |
 | uh025 | tamam | 26.1 KB |  |
+| uh026 | tamam | 21.7 KB |  |
+| uh027 | tamam | 17.9 KB |  |
+| uh028 | tamam | 21.0 KB |  |
+| uh029 | tamam | 21.6 KB |  |
+| uh030 | tamam | 15.6 KB |  |
+| uh031 | tamam | 20.7 KB |  |
+| uh032 | tamam | 21.3 KB |  |
+| uh033 | tamam | 13.2 KB |  |
+| uh034 | tamam | 19.8 KB |  |
+| uh035 | tamam | 16.9 KB |  |
+| uh036 | tamam | 21.8 KB |  |
+| uh037 | tamam | 42.3 KB | Orijinal görsel tablonun ikinci satırında kırpılmış (okunamayan yarım satır); yalnız okunur ilk satır aktarıldı. |
+| uh038 | tamam | 23.7 KB |  |
+| uh039 | tamam | 21.3 KB |  |
+| uh040 | tamam | 21.2 KB |  |
+| uh041 | tamam | 22.5 KB |  |
