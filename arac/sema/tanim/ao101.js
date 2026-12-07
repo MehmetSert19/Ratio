@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Uyuşmazlık", "Vekiller ile Mebusan arasında anlaşmazlık; vekiller direnir"], ["Kabul ya da çekilme", "Vekiller ya Mebusan'ın kararını kabul eder ya da çekilir"], ["Yeni kurul", "Yeni bakanlar kurulu da aynı görüşte direnir, meclis yine karşı çıkar"], ["Âyân onayı + seçim", "Padişah Âyân'ın onayıyla feshedebilir; üç ay içinde seçim"], ["Son söz", "Yeni meclis de aynı görüşte direnirse bakanlar kurulu meclisin kararına uyar", "y"]] });

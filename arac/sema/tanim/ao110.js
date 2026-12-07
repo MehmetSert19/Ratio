@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Padişah – Ulema – Yeniçeri üçgeni ve çözülmesi", satirlar: [[["Padişah", "İyi yönetim kişiye bağlı; saray entrikaları, kardeş katli \"hakkı\", dış dünyadan kopuk yetişme"], ["Ulema", "Şeriat yorumculuğu örtüsüyle reformları baltalar; yabancı gözlemcilere göre güçlü bir \"kamuoyu\""], ["Yeniçeri", "Esnaflaştı; padişah ve vezir devirmede \"askerî cunta\"nın koçbaşı"], ["Merkezî kurumlar", "Divan-ı Hümâyun'da meşveret yerine kapalı kapı siyaseti: padişah ve vezir-i azam", "y"]]] });

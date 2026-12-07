@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Mutlak monarşinin nitelikleri", satirlar: [[["Tek elde iktidar", "Yürütme geleneksel olarak hükümdarın"], ["Sorumsuzluk", "Denetlenmezlik; \"devletbaşkanına itaat\""], ["Dinsel meşruluk", "Osmanlı: mutlak ve teokratik / yarı-teokratik"]], [["Kişiye bağlılık", "İyi yönetim hükümdarın kişiliğine bağlı"], ["Kişi güvencesi zayıf", "Siyaseten katl; sadrazam \"mutlak vekil\""], ["Anayasa ve meclis yok", "\"1876 sistemi mutlak monarşinin sonu\"", "y"]]] });

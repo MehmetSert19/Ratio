@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "1921 TEK'te taşra örgütü (md. 10–23: anayasanın yarıdan fazlası)", satirlar: [[["Vilayet", "Manevi şahsiyet ve muhtariyet; halkça seçilen şûra ve daimî idare heyeti; BMM'nin atadığı vali yalnız genel işleri görür", "y"], ["Kaza", "Tüzel kişiliği yok; atanan kaymakam"], ["Nahiye", "\"Hususî hayatında muhtariyeti haiz manevî şahsiyet\"; şûra halkça, müdür şûraca seçilir (seçen azledebilir)", "y"], ["Umumi müfettişlik", "Vilayet kümelerinde asayiş ve denetim"]]] });

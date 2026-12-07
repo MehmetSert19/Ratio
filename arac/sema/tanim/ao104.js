@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Meclis hükümetine özgü yönler", sag: "Parlamenter sisteme yakın yönler", satirlar: [["TBMM milletin tek ve gerçek temsilcisi (md. 4)", "TEMSIL", "Yürütme CB ve bakanlar kurulu eliyle (md. 7)"], ["Yasama ve yürütme Meclis'te toplanır (md. 5)", "ERKLER", "Hükümetin kuruluşunda CB ve başbakan rol alır"], ["Meclis hükümeti her an denetleyip düşürebilir", "DENETIM", "Hükümet güvenoyu ister"], ["Yürütmenin fesih yetkisi yok", "KARŞI SILAH", "Ortak sorumluluk; bireysel ve kolektif sorumluluk"]] });

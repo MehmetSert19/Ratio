@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Meclis hükümetinin göstergeleri", satirlar: [[["Kuvvetler birliği", "Yasama ve yürütme (1921'de yargı da) mecliste"], ["Yürütme meclisin uzvu", "Meclis vekilleri tek tek seçer, yön verir, denetler, azleder"], ["Devletbaşkanlığı yok", "Ya da (İsviçre) yalnız dekoratif"]], [["Fesih ve tatil yok", "Bakanlar kurulunun meclise karşı hiçbir silahı yok"], ["Süreklilik (istimrar)", "Meclis sürekli toplanık"], ["Dayanışma güç", "Vekiller arası uyuşmazlığı meclis çözer; kabine gibi değil", "y"]]] });

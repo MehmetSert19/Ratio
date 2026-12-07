@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Monark eksenli birlik", sag: "Meclis eksenli birlik (meclis hükümeti)", satirlar: [["Hükümdarda", "YETKILER NEREDE?", "Seçilmiş mecliste"], ["1814 Fransız Beratı, 1850 Prusya; 1876 KE buna yatkın", "ÖRNEKLER", "Fransız Konvansiyonu 1792–95, 1921 TEK"], ["Gelenek ve din", "MEŞRULUK", "Ulusal egemenlik"], ["Mutlakiyet, keyfilik", "RISK", "Meclis tahakkümü, terör, istikrarsızlık (Tanör)"]] });

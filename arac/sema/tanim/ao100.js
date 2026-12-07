@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "1876'da Heyet-i Mebusan'ı kuşatan dörtgen (Tanör)", satirlar: [[["Padişah", "Toplantı takvimi, öneri izni, mutlak veto, fesih"], ["Meclis-i Vükelâ", "Padişaha sorumlu; tasarıları getirir"], ["Heyet-i Âyân", "Padişahça atanır; md. 64 denetimi"]], [["Şûra-yı Devlet", "Lâyihaları hazırlar"], ["Heyet-i Mebusan", "Tek seçilmiş organ: \"istediğini yasalaştıramaz, ama istemediğini yasalaştırmaz\"", "y"]]] });

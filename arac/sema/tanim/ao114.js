@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Yürütme işleri", "Meclis bazı işleri \"muamele-i icraiye\" sayıp reddetti; veçhe tayini uygulanmadı"], ["Sorumluluk", "Bireysel ve ortak sorumluluk, gensoru, güven oylaması uygulandı"], ["Yasama inisiyatifi", "104 kanunun 83'ü (%79,8) hükümet tasarısı (Özbudun)"], ["Fiilî\ndevletbaşkanlığı", "Meclis Reisi Mustafa Kemal meclis adına imzaladı, heyet kararlarını onayladı"], ["Meclis grubu", "Hükümet Birinci Gruba (Müdafaa-i Hukuk Grubu) dayandı"]] });
