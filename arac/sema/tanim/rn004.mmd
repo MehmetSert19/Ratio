@@ -1,0 +1,19 @@
+%% tema: harita
+%% renk: #F5E6E4
+flowchart TD
+  subgraph S1 [" "]
+    direction LR
+    A["Magistra tasarı hazırlar<br>rogatio legis"] --> B["İlan<br>promulgatio<br>(tahta levhalar, meydan)"] --> C["En az 3 hafta<br>gayriresmî tartışma"]
+  end
+  subgraph S2 [" "]
+    direction LR
+    D["Oylama günü<br>gerekçe + metin okunur<br>değişiklik yapılamaz"] --> E["Halka sorulur<br>rogatio"] --> F["Oy: uti rogas / antiquo<br>tabella → cista"]
+  end
+  subgraph S3 [" "]
+    direction LR
+    G["Sayım<br>diribitio"] --> H["Sonuç ilanı<br>renuntiatio"] --> I["Bazen yayım<br>publicatio"]
+  end
+  S1 --> S2 --> S3
+  style S1 fill:none,stroke:none
+  style S2 fill:none,stroke:none
+  style S3 fill:none,stroke:none

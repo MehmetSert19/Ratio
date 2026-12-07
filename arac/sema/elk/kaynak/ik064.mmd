@@ -1,0 +1,11 @@
+%% renk: lila
+flowchart TD
+  A["Yetki sakatlığı"] --> B["Yetki gaspı"]
+  A --> C["Fonksiyon gaspı"]
+  A --> D["Yetki tecavüzü"]
+  D --> D1["Ağır ve açık tecavüz"]
+  D --> D2["Basit tecavüz"]
+  B --> Y["Yok hükmünde"]
+  C --> Y
+  D1 --> Y
+  D2 --> I["İptal sebebi"]
