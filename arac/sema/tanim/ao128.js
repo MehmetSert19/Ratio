@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["1920–21 uygulaması", "Gensoru, güven istemi; 104 yasadan 83'ü (%79,8) İcra Vekilleri tasarısı (Özbudun)"], ["1922", "Vekiller ve reisi ayrı ayrı seçilir: reis fiilen \"Başvekil\""], ["14 Nisan 1923, 384\ns. Heyet-i Umumiye\nKararı", "Reis vekiller ile meclis arasında aracı, ortak işlerden sorumlu"], ["29 Ekim 1923", "Cumhuriyet, cumhurbaşkanlığı; başvekili CB seçer, hükümet meclisin tasvibine: \"en belirgin durak\""]] });

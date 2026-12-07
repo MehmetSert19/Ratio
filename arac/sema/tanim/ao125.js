@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["md. 67: güvensizlik", "Meclis üyelerinin salt çoğunluğu halef seçer, CB'den azlini ister; CB uyar ve seçileni atar"], ["md. 68: güven\nistemi", "Başbakanın güvenoyu önergesi üye çoğunluğuyla kabul edilmezse"], ["Fesih", "CB, Başbakanın önerisi üzerine, 21 gün içinde Meclisi feshedebilir"], ["Fesih hakkı düşer", "Meclis üyelerinin çoğunluğuyla yeni bir Başbakan seçerse"]] });

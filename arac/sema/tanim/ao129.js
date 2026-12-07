@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Hiper-başkanlığın beş unsuru", satirlar: [[["Aynı gün seçim", "Yasama ve yürütme seçimleri aynı gün (TR md. 77)"], ["Denetimsiz atama", "Yasama onayı veya etkin yargı denetimi olmadan"], ["Fesih yetkisi", "Başkanın yasamayı feshedebilmesi (TR md. 116)"]], [["Yüksek yasama yetkileri", "Kısmi veto, kararname, halkoyu, bütçe tekeli, gider artırıcı öneri yasağı"], ["Yargı üzerinde etki", "Yargı bağımsızlığını bozacak konum (AYM 12/15, HSK 6/13)", "y"]]] });

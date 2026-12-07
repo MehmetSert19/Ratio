@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "1961 md. 4/1", sag: "\"Kayıtsız-şartsız millet egemenliği\" (DP dönemi)", satirlar: [["\"Millet, egemenliğini (...) yetkili organlar eliyle kullanır\": birden çok organ", "KIM KULLANIR?", "Yalnız TBMM"], ["Hiçbir organ tek başına millet iradesini temsil edemez", "SINIRI", "Hiçbir kayıt ve şart yok"], ["\"Bu kadarı bile bir kuvvetler ayrılığı rejiminin varlığını gösterir.\"", "SONUÇ", "Kuvvetler ayrılığı, kurumlar dengesi, anayasa yargısı, anayasanın üstünlüğü reddedilir"]] });

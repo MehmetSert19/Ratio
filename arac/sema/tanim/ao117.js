@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Kurtuluş Anayasacılığından Kuruluş Anayasacılığına miras", satirlar: [[["Kalıcı esaslar", "Cumhuriyet, ulusal egemenlik, TBMM'nin üstün yeri", "y"], ["1961", "Yasama hâlâ \"ilk el\", yürütme \"türev\" yetki"], ["1961 ve 1982", "\"Fesih\" yerine \"seçimlerin yenilenmesi\" deyimi"]], [["Askerî müdahaleler", "Kalıcı olma niyeti güdemediler"], ["Geçici olan", "Meclis hükümeti: olağanüstü koşulların \"ara rejimi\""]]] });

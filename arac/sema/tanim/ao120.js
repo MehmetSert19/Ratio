@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Egemenliğin kullanılması nasıl sınırlandı?", satirlar: [[["Bölünmezlik tartışmalı", "Erkler ayrılığı kuramı (AY md. 6, 7, 8, 9)", "y"], ["Mutlaklık (sınırsızlık) tartışmalı", "Hukuk devleti (md. 2, 4, 5, 10) ve insan hakları (md. 2, 4, 5, 12, 13)"], ["Her ikisini etkileyen", "Uluslararası antlaşmalar, ulus-üstü örgütlere üyelik (md. 90)"]]] });

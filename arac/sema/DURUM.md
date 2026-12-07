@@ -847,3 +847,15 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao112 | tamam | 40.8 KB |  |
 | ao113 | tamam | 44.3 KB |  |
 | ao114 | tamam | 37.5 KB |  |
+| ao116 | tamam | 22.7 KB |  |
+| ao117 | tamam | 35.2 KB |  |
+| ao118 | tamam | 47.2 KB |  |
+| ao120 | tamam | 33.2 KB |  |
+| ao122 | tamam | 58.3 KB |  |
+| ao123 | tamam | 40.7 KB |  |
+| ao124 | tamam | 30.6 KB |  |
+| ao125 | tamam | 30.4 KB |  |
+| ao126 | tamam | 49.9 KB |  |
+| ao128 | tamam | 36.4 KB |  |
+| ao129 | tamam | 37.8 KB |  |
+| ao121 | tamam | 47.4 KB | Sağ başlık orijinalde iki yandan kırpılı; gizli uçlar tahmin ("Kayıtsız-şartsız … (DP dönemi)"), görünen kısım aynı. |

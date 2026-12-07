@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Bakanların sorumluluğu", satirlar: [[["Siyasi sorumluluk", "Yasama organına karşı; güvenoyu, gensoru; kolektif ya da bireysel"], ["Cezai sorumluluk", "Kişisel suç: dokunulmazlık kaldırılınca ceza mahkemesi. Görev suçu: meclis soruşturması, Yüce Divan"], ["Hukuki sorumluluk", "Kişisel eylem: tam. Görev eylemi: hizmet kusuru ise idari yargı, kişisel kusur ise doğrudan dava", "y"]]] });
