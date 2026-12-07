@@ -1,6 +1,6 @@
 // tema: html
 const agac = require('../lib/agac.js');
-module.exports = () => agac({ k: 1, mod: 'l', metin: `
+module.exports = () => agac({ k: 1.064, mod: 'l', metin: `
 Ceza Hukuku Genel Hükümler
   1. Başlangıç ve ilkeler
     Kavram, amaç, temel ilkeler

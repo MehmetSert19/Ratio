@@ -1,6 +1,6 @@
 // tema: html
 const agac = require('../lib/agac.js');
-module.exports = () => agac({ k: 1, mod: 'y', metin: `
+module.exports = () => agac({ k: 1.07, mod: 'y', metin: `
 TCK'nın yer bakımından|uygulanması
   Mülkilik|TCK 8
   Şahsilik

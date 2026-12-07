@@ -1,6 +1,6 @@
 // tema: html
 const agac = require('../lib/agac.js');
-module.exports = () => agac({ k: 1, mod: 'y', metin: `
+module.exports = () => agac({ k: 1.068, mod: 'y', metin: `
 Ceza normları
   Bağımsız: asıl ceza normları -|özel hükümler ve özel ceza|kanunları
     Tam ceza normu: TCK 81 @g

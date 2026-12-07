@@ -37,10 +37,11 @@ function satir(kartlar, n, gap, o, renkFn, ek = '') {
 }
 
 function agac(o) {
+  if (!o.bf && Math.max(...(o.sutun || [o.kartlar.length])) >= 4) o.bf = 23.5;
   o = opt(o); const W = o.w || 1100, ic = W - 2 * M;
   const sut = o.sutun || [o.kartlar.length], gap = o.gap || 21.5, kokH = 61, ara = 47;
   const cx = n => [...Array(n)].map((_, i) => M + (ic - (n - 1) * gap) / n * (i + .5) + gap * i);
-  let h = `<div style="display:flex;justify-content:center"><div style="height:${kokH}px;box-sizing:border-box;padding:0 ${o.kokPad || 64}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 26.5}px/${kokH}px Gloock;white-space:nowrap;position:relative;z-index:2">${esc(o.kok)}</div></div>`;
+  let h = `<div style="display:flex;justify-content:center"><div style="height:${kokH}px;box-sizing:border-box;padding:0 ${o.kokPad || 64}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 23.5}px/${kokH}px Gloock;white-space:nowrap;position:relative;z-index:2">${esc(o.kok)}</div></div>`;
   h += '<div style="position:relative;overflow:hidden">';
   let i0 = 0; const satirlar = [];
   for (const n of sut) { satirlar.push(o.kartlar.slice(i0, i0 + n)); i0 += n; }
@@ -85,7 +86,7 @@ function akis(o) {
 }
 
 function dikey(o) {
-  o = opt(o); const W = o.w || 983, ara = o.ara || 40;
+  o = opt(Object.assign({ bf: 30, gf: 21.2, gl: 27.5, pad: '16px 24px 17px' }, o)); const W = o.w || 983, ara = o.ara || 40;
   return sar(W, o.kartlar.map((k, i) => (i ? `<div>${ok(14, ara, 'd')}</div>` : '') + kart(k, 'py'[i % 2], o)).join(''), 'padding-left:18px;padding-right:20px');
 }
 
@@ -102,9 +103,9 @@ function cizelge(o) {
   h += `<div style="position:absolute;left:${X - 1.5}px;top:${M - 2}px;bottom:8px;width:3px;background:${C.gri}"></div>`;
   for (const [t, m] of o.satirlar) {
     h += `<div style="position:relative;display:flex;align-items:flex-start;min-height:${o.satirH || 34}px;margin-bottom:${ara - (o.satirH || 34)}px">`;
-    h += `<div style="position:absolute;right:${W - X + 27}px;top:${o.tUst ?? -2}px;font:400 ${o.tf || 27}px/1.2 Gloock;color:${C.kirmizi};white-space:nowrap">${esc(t)}</div>`;
+    h += `<div style="position:absolute;right:${W - X + 27}px;top:${o.tUst ?? -2}px;font:400 ${o.tf || 28.5}px/1.2 Gloock;color:${C.kirmizi};white-space:nowrap">${esc(t)}</div>`;
     h += `<div style="position:absolute;left:${X - 9}px;top:${o.nUst ?? 9}px;width:18px;height:18px;box-sizing:border-box;border-radius:50%;border:3px solid ${C.kirmizi};background:${C.zemin}"></div>`;
-    h += `<div style="margin-left:${X + 32}px;margin-right:${o.sag || 12}px;font:400 ${o.mf || 20.5}px/${o.ml || 28}px Literata;color:${C.koyu}">${esc(m)}</div></div>`;
+    h += `<div style="margin-left:${X + 32}px;margin-right:${o.sag || 12}px;font:400 ${o.mf || 21.8}px/${o.ml || 29}px Literata;color:${C.koyu}">${esc(m)}</div></div>`;
   }
   return h + '</div>';
 }

@@ -1,7 +1,7 @@
 // tema: html
 const agac = require('../lib/agac.js');
 // hedefW: 885
-module.exports = () => agac({ k: 1, mod: 'y', metin: `
+module.exports = () => agac({ k: 0.945, mod: 'y', metin: `
 Suç haberi
   Soruşturma: savcılık
     {Kovuşturmaya yer olmadığı kararı}Dosya kapanır

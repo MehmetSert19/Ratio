@@ -139,3 +139,23 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | bs063 | tamam | 55.0 KB | Üstteki madde satırı orijinaldeki kırpıntı gibi aktarıldı; kenar etiketi 'TAŞINMAZ REHNİ' orijinalde kırpık ('…TAŞINMAZREHNİ'), notla tutarlı biçimde tamamlandı. |
 | bs064 | tamam | 33.1 KB |  |
 | bs065 | tamam | 40.6 KB |  |
+| cz001 | tamam | 24.4 KB |  |
+| cz002 | tamam | 25.6 KB |  |
+| cz003 | tamam | 20.0 KB |  |
+| cz004 | tamam | 25.0 KB |  |
+| cz005 | tamam | 30.0 KB | Alttaki tablo kırpıntısı (Aşama/Açıklama) aktarılmadı. |
+| cz006 | tamam | 25.7 KB | Alttaki tablo kırpıntısı (Konu/Başlık) aktarılmadı. |
+| cz007 | tamam | 21.9 KB |  |
+| cz008 | tamam | 27.2 KB | Tek çocuklu iniş, liste düzeni nedeniyle küçük kırılımla bağlanır. |
+| cz009 | tamam | 23.4 KB |  |
+| cz010 | tamam | 21.6 KB | Alttaki tablo kırpıntısı (Konu/Başlık) aktarılmadı. |
+| cz011 | tamam | 28.8 KB |  |
+| cz012 | tamam | 11.5 KB |  |
+| cz013 | tamam | 9.3 KB |  |
+| cz014 | tamam | 24.0 KB |  |
+| cz015 | tamam | 22.9 KB |  |
+| cz016 | tamam | 21.0 KB |  |
+| cz017 | tamam | 12.4 KB |  |
+| cz018 | tamam | 19.2 KB |  |
+| cz019 | tamam | 17.8 KB | Alttaki tablo başlığı kırpıntısı aktarılmadı. |
+| cz020 | tamam | 21.3 KB |  |

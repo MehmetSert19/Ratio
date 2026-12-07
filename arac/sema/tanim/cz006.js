@@ -1,7 +1,7 @@
 // tema: html
 // hedefW: 802
 const agac = require('../lib/agac.js');
-module.exports = () => agac({ k: 1, mod: 'y', metin: `
+module.exports = () => agac({ k: 0.894, mod: 'y', metin: `
 TCK'nın uygulama alanı
   Zaman: TCK 7 @l
     Derhal uygulama

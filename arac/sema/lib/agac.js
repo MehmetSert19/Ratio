@@ -45,7 +45,7 @@ module.exports = function agac(o) {
         h += `<div style="display:flex;align-items:flex-start;gap:${px(G.yAra)};margin-top:${px(G.yUst + G.yAlt)}">${n.cocuk.map(c => ciz(c)).join('')}</div>`;
         const ilk = n.cocuk[0].id, son = n.cocuk[n.cocuk.length - 1].id;
         cizgi += `<div style="${C}border-left-width:${B};left:anchor(--${n.id} center);margin-left:${px(-G.kal / 2)};top:anchor(--${n.id} bottom);height:${px(G.yUst)}"></div>`;
-        if (n.cocuk.length > 1) cizgi += `<div style="${C}border-top-width:${B};left:anchor(--${ilk} center);right:anchor(--${son} center);margin:0 ${px(-G.kal / 2)};top:calc(anchor(--${n.id} bottom) + ${px(G.yUst - G.kal / 2)})"></div>`;
+        cizgi += `<div style="${C}border-top-width:${B};left:min(anchor(--${ilk} center), anchor(--${n.id} center));right:min(anchor(--${son} center), anchor(--${n.id} center));margin:0 ${px(-G.kal / 2)};top:calc(anchor(--${n.id} bottom) + ${px(G.yUst - G.kal / 2)})"></div>`;
         for (const c of n.cocuk) cizgi += `<div style="${C}border-left-width:${B};left:anchor(--${c.id} center);margin-left:${px(-G.kal / 2)};top:calc(anchor(--${n.id} bottom) + ${px(G.yUst - G.kal / 2)});bottom:anchor(--${c.id} top)"></div>`;
       } else {
         h += `<div style="display:flex;flex-direction:column;align-items:flex-start;gap:${px(G.lAra)};margin:${px(G.lAra)} 0 0 ${px(G.lGir)}">${n.cocuk.map(c => ciz(c)).join('')}</div>`;

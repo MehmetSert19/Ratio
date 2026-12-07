@@ -8,6 +8,8 @@
 //   %% sar: 200                  metin kaydırma genişliği (mermaid wrappingWidth)
 //   %% yazi: 16                  yazı boyutu (px, mermaid birimi)
 //   %% min: 130                  kutu metninin en küçük genişliği (orijinaldeki eş genişlikli kutular)
+//   %% yer: SIMPLE               ELK nodePlacementStrategy (varsayılan NETWORK_SIMPLEX; BRANDES_KOEPF | NETWORK_SIMPLEX | LINEAR_SEGMENTS | SIMPLE)
+//   %% sira: 1                   ELK considerModelOrder/forceNodeModelOrder (tanım sırası korunur)
 const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
 const { chromium } = require('playwright');
 const S = path.join(__dirname, '..'), KOK = path.join(S, '..', '..');
@@ -37,6 +39,7 @@ function boyut(id) {
       startOnLoad: false, securityLevel: 'loose', look: 'neo', layout: 'elk', theme: 'base', fontFamily: 'Inter',
       flowchart: { htmlLabels: true, useMaxWidth: false, wrappingWidth: +(ayar('sar') || 200), curve: 'rounded', padding: 15 },
       themeVariables: { fontFamily: 'Inter', fontSize: (ayar('yazi') || 16) + 'px', primaryColor: P.fill, primaryBorderColor: P.stroke, lineColor: P.line, primaryTextColor: '#2A2D34', edgeLabelBackground: P.etiket, background: '#FFFFFF', mainBkg: P.fill, nodeBorder: P.stroke, useGradient: false, dropShadow: 'none' },
+      elk: Object.assign({}, { nodePlacementStrategy: ayar('yer') || 'NETWORK_SIMPLEX' }, ayar('sira') ? { forceNodeModelOrder: true, considerModelOrder: 'NODES_AND_EDGES' } : {}),
       themeCSS: `.node .label div{min-width:${+(ayar('min') || 0)}px}`,
     };
     try {

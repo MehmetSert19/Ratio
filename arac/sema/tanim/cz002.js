@@ -1,6 +1,6 @@
 // tema: html
 const agac = require('../lib/agac.js');
-module.exports = () => agac({ k: 1, mod: 'l', metin: `
+module.exports = () => agac({ k: 1.06, mod: 'l', metin: `
 Hukuk devleti ilkesi
   Kanunilik ilkesi
     1. Belirlilik
