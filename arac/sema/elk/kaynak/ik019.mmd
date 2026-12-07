@@ -1,0 +1,12 @@
+%% renk: mavi
+flowchart TD
+  I["İçişleri Bakanlığı"] -.->|Fesih/düşürme başvurusu| D["Danıştay"]
+  D -.->|Fesih| M["Belediye Meclisi: karar organı"]
+  D -.->|Başkanlığın sona ermesi| B["Belediye Başkanı: yürütme organı"]
+  S["Seçmenler (2972 s. Kanun)"] --> M
+  S --> B
+  B -->|Başkanlık eder| M
+  B -->|Başkanlık eder| E["Belediye Encümeni"]
+  B -->|Birim amirleri arasından üyeler| E
+  M -->|Gizli oyla seçilmiş üyeler| E
+  F["Mali hizmetler birim amiri"] --> E

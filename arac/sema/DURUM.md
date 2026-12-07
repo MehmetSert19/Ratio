@@ -239,3 +239,15 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Kala
 | gk032 | tamam | 31.8 KB |  |
 | gk033 | tamam | 26.8 KB |  |
 | gk034 | tamam | 32.0 KB |  |
+| ik014 | tamam | 18.2 KB |  |
+| ik015 | tamam | 15.4 KB |  |
+| ik016 | tamam | 10.4 KB |  |
+| ik017 | tamam | 17.2 KB | Genel sekreter kutusu ELK yerleşiminde orijinalden farklı konumda; bağlantılar aynı. |
+| ik018 | tamam | 18.1 KB |  |
+| ik019 | tamam | 26.5 KB |  |
+| ik020 | tamam | 14.0 KB |  |
+| ik021 | tamam | 12.6 KB |  |
+| ik022 | tamam | 12.9 KB |  |
+| ik023 | tamam | 13.0 KB |  |
+| ik024 | tamam | 10.6 KB |  |
+| ik025 | tamam | 14.7 KB |  |

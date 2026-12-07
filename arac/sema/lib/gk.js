@@ -14,13 +14,15 @@ const C = {
 };
 const M = 17;
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\n/g, '<br>');
+// Gloock'un en-dash'i kıl inceliğinde; başlıklarda tire Literata ile (orijinaldeki görünüm)
+const escB = s => esc(s).replace(/–/g, '<span style="font-family:Literata;font-weight:500">–</span>');
 const RENK = { p: [C.pembe, C.pembeK], y: [C.sari, C.sariK], w: [C.beyaz, C.pembeK] };
 const opt = o => Object.assign({ bf: 23.5, gf: 18.6, gl: 24.4, pad: '14px 20px 15px' }, o);
 
 function kart(k, varsayilan, o, ek = '') {
   const [b, g, r] = k, [bg, bd] = RENK[r || varsayilan];
   return `<div style="box-sizing:border-box;background:${bg};border:2px solid ${bd};border-radius:12px;padding:${o.pad};text-align:center;color:${C.koyu};${ek}">`
-    + `<div style="font:400 ${o.bf}px/1.2 Gloock;letter-spacing:-.005em">${esc(b)}</div>`
+    + `<div style="font:400 ${o.bf}px/1.2 Gloock;letter-spacing:-.005em">${escB(b)}</div>`
     + (g ? `<div style="font:400 ${o.gf}px/${o.gl}px Literata;margin-top:6px">${esc(g)}</div>` : '') + '</div>';
 }
 const sar = (w, ic, ek = '', k = 1) => `<div style="position:relative;width:${w}px;zoom:${k};background:${C.zemin};padding:${M}px ${M}px 8px;box-sizing:border-box;line-height:1.2;${ek}">${ic}</div>`;
@@ -42,7 +44,7 @@ function agac(o) {
   o = opt(o); const W = (o.w || 1100) / (o.k || 1), ic = W - 2 * M;
   const sut = o.sutun || [o.kartlar.length], gap = o.gap || 21.5, kokH = 61, ara = 47;
   const cx = n => [...Array(n)].map((_, i) => M + (ic - (n - 1) * gap) / n * (i + .5) + gap * i);
-  let h = `<div style="display:flex;justify-content:center"><div style="height:${kokH}px;box-sizing:border-box;padding:0 ${o.kokPad || 64}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 23.5}px/${kokH}px Gloock;white-space:nowrap;position:relative;z-index:2">${esc(o.kok)}</div></div>`;
+  let h = `<div style="display:flex;justify-content:center"><div style="height:${kokH}px;box-sizing:border-box;padding:0 ${o.kokPad || 64}px;border-radius:999px;background:${C.koyu};color:#fff;font:400 ${o.kf || 23.5}px/${kokH}px Gloock;white-space:nowrap;position:relative;z-index:2">${escB(o.kok)}</div></div>`;
   h += '<div style="position:relative;overflow:hidden">';
   let i0 = 0; const satirlar = [];
   for (const n of sut) { satirlar.push(o.kartlar.slice(i0, i0 + n)); i0 += n; }
