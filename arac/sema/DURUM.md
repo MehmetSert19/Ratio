@@ -806,3 +806,17 @@ Borçlar (bs, b, bk, bp = 133 şema): tamamı SVG, fig.json'lara yazıldı. Gene
 | ao061 | tamam | 51.4 KB |  |
 | ao062 | tamam | 44.9 KB |  |
 | ao063 | tamam | 33.7 KB |  |
+| ao064 | tamam | 32.2 KB |  |
+| ao065 | tamam | 37.9 KB |  |
+| ao067 | tamam | 47.4 KB |  |
+| ao068 | tamam | 29.3 KB |  |
+| ao070 | tamam | 24.1 KB |  |
+| ao071 | tamam | 41.8 KB |  |
+| ao072 | tamam | 25.2 KB |  |
+| ao073 | tamam | 32.0 KB |  |
+| ao074 | tamam | 51.0 KB | Sağ başlık orijinalde iki yandan kırpılmış ("Elazar (aktaran Uygun): nitelik farkı"); aynı kırpma korundu. |
+| ao075 | tamam | 32.6 KB |  |
+| ao076 | tamam | 26.2 KB |  |
+| ao077 | tamam | 28.1 KB |  |
+| ao078 | tamam | 43.5 KB |  |
+| ao079 | tamam | 34.6 KB |  |

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["09.55", "5 MGK üyesi ve yalnız Komisyon Başkanı Başkaynak; hükümet temsilcisi yok (\"Hükümet zaten bu konuda methaldar değildir\")"], ["Tümü üzerinde", "Söz alan yok; 3–4 saniyelik oylama"], ["Maddeler", "Çoğu yalnız oylandı; temel hakları sınırlayan md. 13 hiç söz alınmadan kabul", "y"], ["21.25", "Dört oturum, toplam 2,5 saat mola; son oylama: \"Türk Milleti için inşallah hayırlı bir Anayasa olur\""]] });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Teklif", "Heyet-i Vükelâ her konuda önerir; meclisler yalnız \"vazife-i muayyene\" konularında, sadaret yoluyla padişah izniyle (md. 53)"], ["Lâyiha", "Padişah izniyle Şûra-yı Devlet hazırlar"], ["Görüşme", "Önce Mebusan, sonra Âyân (md. 54)"], ["Âyân denetimi", "Din, hürriyet, KE, ülke bütünlüğü, padişahın hakları (md. 64)"], ["Onay", "Padişahın onayı (mutlak veto); onaylanırsa kanun"]] });

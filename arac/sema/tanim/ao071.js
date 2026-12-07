@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Üniter devletten farkı", sag: "Federal devletten farkı", satirlar: [["Anayasa tektir (benzerlik)", "ORTAK NOKTA", "Bölgelerin siyasi özerkliği var (benzerlik)"], ["Yasama erki merkez ile özerk bölgeler arasında paylaştırılır", "AYRIM", "Bölgelerin kendi anayasaları (kurucu iktidarları) yoktur"], ["Yerel yönetimde yalnız kanun", "TEMEL METIN", "Anayasa yerine statü (anayasaya uygun)"], ["Tek yargı (ortak)", "YARGI", "Federal devlette federe yargı da var"]] });

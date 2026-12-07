@@ -52,7 +52,7 @@ function agac(o) {
 
 function kars(o) {
   const c1 = o.c1 || [18, 375], c2 = o.c2 || [393, 707], c3 = o.c3 || [725, 1082];
-  const hap = (t, r, c) => `<div style="position:absolute;left:${c[0]}px;width:${c[1] - c[0]}px;top:${o.ust ?? 26}px;height:${o.hapH || 52}px;border-radius:999px;background:${r};color:#fff;font:400 ${o.hf || 23.2}px/${o.hapH || 52}px Gloock;text-align:center;white-space:nowrap;overflow:hidden">${esc(t)}</div>`;
+  const hap = (t, r, c) => `<div style="position:absolute;left:${c[0]}px;width:${c[1] - c[0]}px;top:${o.ust ?? 26}px;height:${o.hapH || 52}px;border-radius:999px;background:${r};color:#fff;font:400 ${o.hf || 23.2}px/${o.hapH || 52}px Gloock;text-align:center;white-space:nowrap;overflow:hidden;display:flex;justify-content:center"><span style="flex:none">${esc(t)}</span></div>`;
   let h = hap(o.sol, C.lac, c1) + hap(o.sag, C.altinB, c3);
   h += `<div style="position:relative;margin-left:${c1[0]}px;padding:${(o.ust ?? 26) + (o.hapH || 52) + (o.ara1 ?? 16)}px 0 ${o.alt ?? 8}px;display:grid;grid-template-columns:${c1[1] - c1[0]}px ${c2[1] - c2[0]}px ${c3[1] - c3[0]}px;column-gap:${c2[0] - c1[1]}px;row-gap:${o.gap ?? 8}px">`;
   const hc = (t, sari) => `<div style="box-sizing:border-box;min-height:${o.mh || 50}px;display:flex;align-items:center;justify-content:center;text-align:center;background:${sari ? C.sari : C.kart};border:1.5px solid ${sari ? C.kenarS : C.kenarM};border-radius:10px;padding:${o.pv ?? 11}px ${o.hp ?? 8}px;font:400 ${o.f || 19.9}px/${o.l || 25}px Literata;color:${C.yazi}"><div>${esc(t)}</div></div>`;

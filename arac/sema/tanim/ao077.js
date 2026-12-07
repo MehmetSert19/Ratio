@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "İkinci meclis", satirlar: [[["Federal devlet", "Kural olarak zorunlu; federe devletlerin temsili (bkz. Konu 6)"], ["Üniter devlet: aristokratik", "Soylulara dayalı ikinci meclis"], ["Üniter devlet: demokratik", "Demokratik usullerle oluşan ikinci meclis"], ["Üniter devlet: sosyoekonomik", "Meslek ve çıkar gruplarını temsil eden ikinci meclis", "y"]]] });

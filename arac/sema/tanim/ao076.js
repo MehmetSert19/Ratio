@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Birinci usul: öneri", "Kongre'nin iki kanadının 2/3'ü"], ["Birinci usul: onay", "Federe devletlerin 3/4'ünün yasama organları ya da konvansiyonları (27 değişiklik bu yolla)"], ["İkinci usul: öneri", "Federe devletlerin 2/3'ünün yasama organları konvansiyon toplanmasını ister"], ["İkinci usul: onay", "Federe devletlerin 3/4'ünün konvansiyonları"]] });

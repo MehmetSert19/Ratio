@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Kelsen: derece farkı", sag: "Elazar (aktaran Uygun): nitelik farkı", satirlar: [["Üniter, bölgeli, federal aynı çizgide", "KONUM", "Federal devlet diğerlerinden nitelikçe farklı"], ["Ayıran ademi merkeziyetin derecesi", "MERKEZ", "Yerinden yönetim merkez varsayar, merkez geri alabilir"], ["Tek merkez, değişen dağıtım", "İKTIDAR ODAĞI", "Toplanmış merkez yok; en az üç iktidar merkezi"], ["Daha az merkezî bir devlet", "FEDERAL YÖNETIM", "Merkezileşme değil genellik: \"genel / ulusal yönetim\""]] });

@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Yatay erkler ayrılığı", sag: "Düşey (dikey) erkler ayrılığı", satirlar: [["Yasama, yürütme ve yargının ayrı ve bağımsız organlarca kullanılması", "ANLAMI", "Siyasi iktidarın ülke genelinde örgütlenmesi"], ["Siyasal rejim (hükümet sistemi)", "VERDIĞI IPUCU", "Devlet biçimi"], ["Parlamenter, başkanlık, meclis hükümeti...", "SONUÇ", "Üniter, bölgeli, federal"], ["ABD: sert ayrılık, başkanlık", "ÖRNEK", "ABD: federal yapı, ek bir denge"]] });

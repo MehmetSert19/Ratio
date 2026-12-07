@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "İtalya'da bölge yasalarının denetimi", satirlar: [[["Hukukilik denetimi", "Konsey reddederse uyuşmazlığı Anayasa Mahkemesi çözer"], ["Yerindelik denetimi", "Kamu yararına ya da diğer bölgelere aykırılık; uyuşmazlığı ulusal parlamento çözer"], ["Niteliği tartışmalıysa", "Hukukilik mi yerindelik mi? Anayasa Mahkemesi çözer: \"sadakat ve karşılıklı işbirliği\"", "y"]]] });

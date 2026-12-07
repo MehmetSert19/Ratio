@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Federal devletin örgütlenmesi", satirlar: [[["Üst üste yapılanma", "İki hukuk düzeni, iki tip tüzel kişi; federal hukuk kendi alanında federe devletlerde doğrudan uygulanır"], ["Özerklik", "Anayasal özerklik (kendi anayasası) + yasal özerklik (münhasır, yarışmacı, tamamlayıcı yetki)"], ["Katılım", "Anayasa değişikliğine, federal yasamaya (çift meclis) ve sınırlı olarak federal yürütmeye", "y"]]] });

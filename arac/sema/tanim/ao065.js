@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Yapım usulleri", satirlar: [[["Monokratik: ferman", "1876 Kanun-u Esâsî: padişahın tek yanlı işlemi"], ["Monokratik: misak", "1909 tâdili: Meclis-i Umûmî yaptı, padişah onayladı"], ["Demokratik: kurucu meclis", "1921: yeni devlet kuran BMM", "y"]], [["Olağan meclis", "1924: kurucu sıfatıyla seçilmemiş II. TBMM"], ["Kurucu referandum (?)", "1961: kurucu meclis + halkoyu; DP dışlandı", "y"], ["Plebisiter kuruculuk", "1982: atanmış DM, son söz MGK"]]], tp: 4 });

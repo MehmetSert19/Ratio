@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Devlet biçimleri", satirlar: [[["Üniter devlet", "Tek anayasa, tek yasama organı; yerel yönetimlerin yetkisi idari"], ["Bölgeli devlet", "Tek anayasa; bölgelerin siyasi özerkliği (yasama + yürütme organları)"], ["Federal devlet", "Federal anayasa + federe anayasalar; anayasal ve yasal özerklik"], ["Konfederasyon", "Uluslararası sözleşme; üye devletler egemen", "y"]]] });
