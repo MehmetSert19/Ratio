@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["CB karar verir", "Hiçbir koşula bağlı değil; takdiri, tek taraflı, TBMM onayı yok"], ["TBMM karar verir", "Üye tamsayısının 3/5'i ile"], ["Sonuç", "TBMM ve CB seçimleri birlikte yapılır; görevler yeni organlar göreve başlayana kadar sürer; yeni süre beş yıl"], ["İstisna", "CB'nin ikinci döneminde Meclis karar verirse CB bir defa daha aday olabilir"]] });

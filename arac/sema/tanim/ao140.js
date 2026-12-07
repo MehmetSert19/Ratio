@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Bayeux (1946): de Gaulle'ün devlet başkanı", satirlar: [[["Seçilişi", "Partiler üstü, parlamentodan daha aşkın temsile sahip bir organca", "y"], ["Yetkileri", "Bakanları ve başbakanı atama, yasaları yayımlama, kararname çıkarma"], ["Hükümet", "Hükümet toplantılarına başkanlık"]], [["Hakem", "Siyasi uyuşmazlıklarda hakem; anavatan tehlikedeyse bağımsızlığın garantörü"], ["Bakan–parlamento", "Organik bağ olmamalı (md. 93: bakanlar milletvekili olamaz)", "y"]]] });

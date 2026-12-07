@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').agac({ kok: "Üç rejim, üç devlet başkanı", satirlar: [[["Parlamenter: Birleşik Krallık", "Monark ya da cumhurbaşkanı; siyasi, hukuki, cezai sorumsuz; sembolik yetkiler; asıl yürütme bakanlar kurulu"], ["Yarı başkanlık: Fransa", "Doğrudan seçilen cumhurbaşkanı; halka karşı siyasi sorumlu; önemli yetkiler: bakanlar kurulu başkanlığı, referandum, fesih, olağanüstü yetkiler"], ["Başkanlık: ABD", "Doğrudan seçilen başkan; halka sorumlu, parlamentoya değil; impeachment; tüm yürütme yetkileri", "y"]]] });

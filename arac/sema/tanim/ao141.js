@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Plebisiter-başkanlık\n(1958–1962)", "De Gaulle'ün anayasaya aykırı 1962 plebisitiyle ve uzlaşmayı ihlal etmesiyle biter"], ["Çoğunlukçu\nbaşkanlık\n(1962–1986)", "Mecliste hep güçlü çoğunluk; 1981 Mitterrand ile sol da Gaullist yorumu benimser; tarihsiz istifa mektupları"], ["Kohabitasyon\n(1986'dan beri)", "CB ile meclis çoğunluğu farklı görüşte; uzlaşmaya dayalı pratik"]] });

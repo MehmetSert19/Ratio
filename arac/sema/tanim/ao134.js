@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Temsilciler Meclisi", "Meclis soruşturması yoluyla başkanı suçlar (basit çoğunluk)"], ["Senato", "Yüksek Mahkeme başkanının başkanlığında yargılar"], ["Karar", "Hazır bulunan üyelerin 2/3'ü ile mahkûmiyet"], ["Kapsam", "Başkan, Başkan Yardımcısı ve bütün sivil yetkililer; vatana ihanet, rüşvet ve diğer bazı cürümler"]] });
