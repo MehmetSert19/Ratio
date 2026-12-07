@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').adim({ satirlar: [["Yetki", "Kanun koyma, değiştirme, kaldırma TBMM'dedir (md. 87/1)"], ["Usul", "md. 96 ve TBMM İçtüzüğü"], ["İçerik", "Kanun \"Anayasaya aykırı olamaz\" (md. 11/2)"], ["Denetim yetkisi", "AYM şekil ve esas bakımından denetler (md. 148/1)"], ["Sonuç", "Anayasa kanunun üst normudur; ama kanunun bir düzeye yerleşmesi için kanun – yönetmelik ilişkisi de test edilir (iki yönlü test)", "y"]] });

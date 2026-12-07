@@ -1,0 +1,2 @@
+// tema: html
+module.exports = () => require('../lib/ao.js').kars({ sol: "Avrupa modeli", sag: "ABD modeli", satirlar: [["Özel mahkeme (anayasa mahkemesi)", "DENETIMI KIM YAPAR", "Tüm mahkemeler"], ["Sorunu itiraz yoluyla AYM'ye taşır", "GENEL MAHKEMELERIN ROLÜ", "İhmal yetkisine sahiptir"], ["Merkezî", "DENETIMIN NITELIĞI", "Yaygın"], ["İptal: norm \"diskalifiye\" edilir, kimse uygulayamaz", "TIPIK YAPTIRIM", "İhmal: norm varlığını sürdürür, merciin inisiyatifi belirleyici"]] });

@@ -1,0 +1,13 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.35 ranksep=0.8
+  edge [fontsize=15]
+  A [@w penwidth=2 margin="0.25,0.18" label=≪≪≪Evlat edinen (A)≫≫≫]
+  B [@k margin="0.2,0.18" label=≪≪≪Evlatlık (B)≫≫≫]
+  H [@c penwidth=2 margin="0.25,0.18" label=≪≪≪(A)'nın hısımları≫≫≫]
+  K [@w penwidth=2 margin="0.2,0.1" label=≪≪≪(B)'nin kendi ailesi|ana, baba, kardeş (E)≫≫≫]
+  A -> B [@r label="mirasçı olmaz (m.500/f.2)"]
+  B -> A [@r label="mirasçı olur (kan hısımı gibi)"]
+  B -> H [@r label="mirasçı olmaz"]
+  B -> K [@r penwidth=2 label="mirasçılık devam eder"]
+  K -> B [@g penwidth=2 label="mirasçıdır"]
+}

@@ -1,0 +1,11 @@
+// tema: mp
+digraph G { rankdir=LR nodesep=0.3 ranksep=0.5
+  A [@c label=≪(A)|malik eş≫]
+  B [@p penwidth=2.2 label=≪(B)|rızası alınmayan eş≫]
+  C [@p fillcolor="#FFFDFA" penwidth=2.8 label=≪(C)|alıcı: tescil yolsuz≫]
+  U [@y label=≪(Ü)|iyiniyetli üçüncü kişi≫]
+  A -> C [@r label="satış × (rıza yok, m.194/f.1)"]
+  B -> C [@r penwidth=2.2 label="düzeltme davası (m.1025/f.1)"]
+  C -> U [@g penwidth=2.2 label="devir: şerh yoksa m.1023 ile malik"]
+  {rank=same; A -> B [style=invis]}
+}

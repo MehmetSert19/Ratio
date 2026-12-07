@@ -1,0 +1,11 @@
+// tema: mp
+digraph G { rankdir=TB nodesep=0.25 ranksep=0.35 splines=line
+  K [@k label=≪≪≪Babalık hükmü|kurucu yenilik doğuran≫≫≫]
+  S [@p margin="0.3,0.06" label=≪≪≪Soyadı|babanın soyadı + hanesi (NHK)≫≫≫]
+  V [@p margin="0.3,0.06" label=≪≪≪Vatandaşlık|TVK m.7/f.2–3≫≫≫]
+  M [@p margin="0.3,0.06" label=≪≪≪Mirasçılık|çift yönlü (m.498)≫≫≫]
+  E [@y margin="0.3,0.06" label=≪≪≪Evlenme engeli|m.129/b.1 → mutlak butlan m.145/b.4≫≫≫]
+  VE [@y margin="0.3,0.06" label=≪≪≪Velayet|anada (m.337/f.1); istisnai babaya (f.2)≫≫≫]
+  N [@y margin="0.3,0.06" label=≪≪≪Nafaka|ana + baba birlikte (m.327, 328)≫≫≫]
+  K -> S [@s]  K -> V [@s]  K -> M [@s]  K -> E [@s]  K -> VE [@s]  K -> N [@s]
+}
