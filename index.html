@@ -14,7 +14,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.07-2044';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.12-1154';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -901,8 +901,15 @@ body.klm-ciziyor{-webkit-user-select:none;user-select:none}
 .klm-kontrol{margin-top:14px}
 /* ===== Oku üzerine kalem (KLM araç çubuğu sınıflarını kullanır) ===== */
 #view article.sec{position:relative}
-.oki-cv{position:absolute;left:0;top:0;pointer-events:none;z-index:3}
-:root:not([data-renk="koyu"]) .oki-cv{mix-blend-mode:multiply}
+/* content-visibility bölümü ayrı bir boyama grubu yapar: çarpma (multiply) karışımı için grubun zemini sayfa zemini olmalı */
+#view article.sec[id^="sec-"]{background:var(--paper)}
+.oki-cv{position:absolute;left:0;top:0;pointer-events:none;z-index:3;display:block}
+.oki-cv.oki-f,.oki-canli.oki-f{opacity:.42}
+/* koyu tema: ekran (screen) karışımı → fosforlu koyu zeminde parlar, açık renkli yazı soluklaşmaz */
+:root[data-renk="koyu"] .oki-cv.oki-f,:root[data-renk="koyu"] .oki-canli.oki-f{opacity:.5;mix-blend-mode:screen}
+.oki-canli{position:fixed;inset:0;pointer-events:none;z-index:15;contain:strict}
+.oki-canli canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+:root:not([data-renk="koyu"]) .oki-cv,:root:not([data-renk="koyu"]) .oki-canli{mix-blend-mode:multiply}
 ::highlight(oki-sari){background-color:rgba(250,204,21,.48)}
 ::highlight(oki-yesil){background-color:rgba(74,222,128,.42)}
 ::highlight(oki-pembe){background-color:rgba(244,114,182,.40)}
@@ -922,7 +929,7 @@ body.oki-acik #view{padding-bottom:170px}
 .oki-sat .btn[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
 .oki-bar{position:fixed;z-index:16;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(var(--tab-h) + 14px + env(safe-area-inset-bottom,0px))}
 .oki-bar[hidden]{display:none}
-.oki-bar.acik{left:50%;right:auto;transform:translateX(-50%);width:min(800px,calc(100% - 16px));display:flex;flex-wrap:wrap;align-items:center;gap:4px;padding:6px;border:1px solid var(--rule);border-radius:var(--r-m);background:var(--paper);color:var(--ink);box-shadow:0 14px 34px -14px var(--shadow)}
+.oki-bar.acik{left:50%;right:auto;transform:translateX(-50%);width:max-content;max-width:calc(100% - 16px);display:flex;flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;align-items:center;gap:4px;padding:6px;border:1px solid var(--rule);border-radius:var(--r-m);background:var(--paper);color:var(--ink);box-shadow:0 14px 34px -14px var(--shadow)}
 .oki-fab{width:52px;height:52px;border-radius:50%;border:1px solid var(--rule);background:var(--paper);color:var(--accent);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px -10px var(--shadow);touch-action:manipulation}
 .oki-bitti{margin-left:2px}
 /* ===== Olay masası (oyun pilotu) — yalnız :root belirteçleri ===== */
@@ -979,6 +986,7 @@ body.oki-acik #view{padding-bottom:170px}
 .oy-cozum-g{margin-top:10px}
 .oy-kaynak{margin-top:16px}
 body.oki-acik .toast{bottom:calc(var(--tab-h) + var(--oki-h,100px) + 26px + env(safe-area-inset-bottom,0px))}
+.oki-bar.acik::-webkit-scrollbar{display:none}.oki-bar.acik>*{flex-shrink:0}.oki-bar .klm-bl{display:none}
 @media (max-width:440px){.oki-bar .klm-b{min-width:36px;min-height:38px;padding:0 4px}.oki-bar .klm-g{padding-right:3px}.oki-bar .klm-ipucu span{font-size:12.5px}}
 .kp3{list-style:none;padding:0;margin:0;display:flex;flex-direction:column}
 .kp3 li{display:flex;flex-direction:column;gap:8px;padding:12px 0;border-bottom:1px solid var(--rule-2)}
@@ -4017,9 +4025,9 @@ function saveCikUnsur(qid) {
    tutulur; iki kopya klmBirlestir() ile kayıpsız birleşir. */
 const KLM_W = 1000, KLM_H = 1414, KLM_SATIR = 46, KLM_SAYFA_MAX = 40;
 /* Renkler: [açık tema, koyu tema]. PNG her zaman açık temayla çıkar. */
-const KLM_RENK = { ink: ['#22201C', '#ECE8DF'], mavi: ['#1F4FB0', '#8FB5F7'], kirmizi: ['#B42318', '#F49A8B'], yesil: ['#1E7146', '#7FD1A5'] };
+const KLM_RENK = { ink: ['#22201C', '#ECE8DF'], mavi: ['#1F4FB0', '#8FB5F7'], kirmizi: ['#B42318', '#F49A8B'], yesil: ['#1E7146', '#7FD1A5'], tema: ['#22479E', '#93B2F4'] };   // tema: ekranda --accent
 const KLM_FOS = { sari: ['rgba(250,204,21,.42)', 'rgba(250,204,21,.34)'], yesil: ['rgba(74,222,128,.38)', 'rgba(74,222,128,.30)'], pembe: ['rgba(244,114,182,.36)', 'rgba(244,114,182,.30)'], mavi: ['rgba(96,165,250,.38)', 'rgba(96,165,250,.32)'], turuncu: ['rgba(251,146,60,.40)', 'rgba(251,146,60,.32)'] };
-const KLM_RENK_AD = { ink: 'Siyah', mavi: 'Mavi', kirmizi: 'Kırmızı', yesil: 'Yeşil', sari: 'Sarı', pembe: 'Pembe', turuncu: 'Turuncu' };
+const KLM_RENK_AD = { tema: 'Tema rengi', ink: 'Siyah', mavi: 'Mavi', kirmizi: 'Kırmızı', yesil: 'Yeşil', sari: 'Sarı', pembe: 'Pembe', turuncu: 'Turuncu' };
 const KLM_KAL = { kalem: [2.4, 4, 6.5], fos: [16, 24, 34] };
 const KLM_KAL_AD = ['İnce', 'Orta', 'Kalın'];
 const KLM_ZEMIN = { cizgili: 'Çizgili', kareli: 'Kareli', duz: 'Düz' };
@@ -4087,7 +4095,12 @@ function klmTemiz(x, key) {
   n.s = arr(x.s).filter(s => s && s.id && ((s.b != null && aralik(s.g)) || (Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v)))))
     .map(s => {
       const o = { id: String(s.id), t: +s.t || 0, r: +s.r || 0, a: s.a === 'f' ? 'f' : 'k', c: String(s.c || 'ink'), w: +s.w || (s.b != null ? 0 : 3), p: Array.isArray(s.p) ? s.p : [] };
-      if (s.b != null) { o.b = String(s.b); if (aralik(s.g)) { o.g = [s.g[0], s.g[1]]; o.p = []; } else if (Number.isInteger(s.o) && s.o >= 0) o.o = s.o; else o.m = 'k'; }
+      const pOk = Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v));
+      if (s.b != null) { o.b = String(s.b); if (aralik(s.g)) {
+        o.g = [s.g[0], s.g[1]];
+        /* Kalem 2: serbest fosforlu + yeniden akış için kelime aralığı (o, p, L birlikte) */
+        if (pOk && Number.isInteger(s.o) && s.o >= 0 && Array.isArray(s.L) && s.L.length === 2 && s.L.every(v => typeof v === 'number' && isFinite(v))) { o.o = s.o; o.L = [s.L[0], s.L[1]]; } else o.p = [];
+      } else if (Number.isInteger(s.o) && s.o >= 0) o.o = s.o; else o.m = 'k'; }
       return o;
     });
   return n;
@@ -4146,12 +4159,12 @@ function klmTema() {
   if (KLM_TEMA) return KLM_TEMA;
   let cs = null; try { cs = getComputedStyle(document.documentElement); } catch (e) { cs = null; }
   const v = (k, d) => { const x = cs && cs.getPropertyValue(k).trim(); return x || d; };
-  KLM_TEMA = { kagit: v('--sheet', '#FFFFFF'), cizgi: v('--rule', '#E4DFD5'), kenar: v('--accent-line', '#B5CBC2'), ink: v('--ink', '#22201C'), ayrac: v('--ink-3', '#726C61') };
+  KLM_TEMA = { kagit: v('--sheet', '#FFFFFF'), cizgi: v('--rule', '#E4DFD5'), kenar: v('--accent-line', '#B5CBC2'), ink: v('--ink', '#22201C'), ayrac: v('--ink-3', '#726C61'), vurgu: v('--accent', '#22479E') };
   setTimeout(() => { KLM_TEMA = null; }, 0);
   return KLM_TEMA;
 }
 const KLM_PNG = { kagit: '#FFFFFF', cizgi: '#E4DFD5', kenar: '#B5CBC2', ink: '#22201C', ayrac: '#C9C1B1' };
-const klmRenk = (s, koyu) => (s.a !== 'f' && (s.c === 'ink' || !KLM_RENK[s.c])) ? (koyu === 'png' ? KLM_PNG.ink : klmTema().ink)
+const klmRenk = (s, koyu) => (s.a !== 'f' && s.c === 'tema' && koyu !== 'png') ? klmTema().vurgu : (s.a !== 'f' && (s.c === 'ink' || !KLM_RENK[s.c])) ? (koyu === 'png' ? KLM_PNG.ink : klmTema().ink)
   : (s.a === 'f' ? (KLM_FOS[s.c] || KLM_FOS.sari) : KLM_RENK[s.c])[koyu === true ? 1 : 0];
 function klmCizgi(ctx, s, koyu) {
   const p = s.p, n = p.length / 3, col = klmRenk(s, koyu);
@@ -4214,7 +4227,8 @@ const KLM_IK = {
   geri: '<path d="M9 14L4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',
   ileri: '<path d="M15 14l5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/>',
   parmak: '<path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"/><path d="M12 10V8.5a1.5 1.5 0 0 1 3 0V11"/><path d="M15 10.5a1.5 1.5 0 0 1 3 0V14a6 6 0 0 1-6 6h-1a6 6 0 0 1-5-2.7l-2.2-3.4a1.5 1.5 0 0 1 2.5-1.6L9 14"/>',
-  menu: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>'
+  menu: '<circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/>',
+  hizala: '<path d="M4 6h16"/><path d="M4 18h16"/><rect x="6" y="9.5" width="12" height="5" rx="1"/>'
 };
 const klmIkon = k => `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${KLM_IK[k]}</svg>`;
 /* o: Oku işaretleme de aynı araç çubuğunu kullanır (kendi geri al yığını ve sağ ucuyla). */
@@ -4223,7 +4237,7 @@ function klmAracHtml(o) {
   o = o || { undo: KLM.undo, redo: KLM.redo, durum: KLM.durum, sag: `<button type="button" class="klm-b" data-k="menu" aria-expanded="${KLM.menu}" aria-label="Diğer ayarlar" title="Diğer ayarlar">${klmIkon('menu')}</button>` };
   const arac = [['kalem', 'Kalem'], ['fos', 'Fosforlu'], ['silgi', 'Silgi']].map(([k, l]) => `<button type="button" class="klm-b klm-arac-b" data-k="arac" data-v="${k}" aria-pressed="${a === k}" title="${l}">${klmIkon(k)}<span class="klm-bl">${l}</span></button>`).join('');
   const renkler = a === 'silgi' ? '' : (a === 'fos' ? Object.keys(KLM_FOS) : Object.keys(KLM_RENK)).map(r => {
-    const on = a === 'fos' ? KLM.fos === r : KLM.renk === r, c = a === 'fos' ? KLM_FOS[r][koyu ? 1 : 0].replace(/,\.?\d+\)$/, ',1)') : (r === 'ink' ? 'var(--ink)' : KLM_RENK[r][koyu ? 1 : 0]);
+    const on = a === 'fos' ? KLM.fos === r : KLM.renk === r, c = a === 'fos' ? KLM_FOS[r][koyu ? 1 : 0].replace(/,\.?\d+\)$/, ',1)') : (r === 'ink' ? 'var(--ink)' : r === 'tema' ? 'var(--accent)' : KLM_RENK[r][koyu ? 1 : 0]);
     return `<button type="button" class="klm-b klm-renk" data-k="renk" data-v="${r}" aria-pressed="${on}" aria-label="${KLM_RENK_AD[r]}" title="${KLM_RENK_AD[r]}"><i style="background:${c}"></i></button>`;
   }).join('');
   const ki = a === 'fos' ? KLM.kalFos : KLM.kal;
@@ -4648,9 +4662,20 @@ const bosYazKip = () => AYAR.bosYaz === 'kalem' || AYAR.bosYaz === 'metin' ? AYA
      CSS Custom Highlight API ile metnin ARKASINA boyanır (yoksa tuvalde dikdörtgen); yazı boyu, sütun genişliği,
      tema, döndürme ya da cihaz değişse de aynı kelimeler boyalı kalır.
    - Serbest kalem / fosforlu (daire, ok, alt çizgi, kenar notu) → en yakın karakterin (o) kutusuna göre em biriminde:
-     kelimeyle birlikte akar, yazı büyüyünce büyür. Metinsiz blokta (şema, görsel) blok kutusuna göre binde oran (m:'k'). */
+     kelimeyle birlikte akar, yazı büyüyünce büyür. Metinsiz blokta (şema, görsel) blok kutusuna göre binde oran (m:'k').
+   Kalem 2 (Notability gibi):
+   - Varsayılan: ne çizdiysen o kalır. Metnin üstündeki serbest fosforlu ayrıca g (kelime aralığı) ve L (çizildiği düzen:
+     [blok genişliği px, yazı boyu×100]) taşır: aynı düzende serbest hâli piksel piksel, düzen değişince (yazı boyu,
+     genişlik, cihaz) aynı kelimeler boyanır. "Metne hizala" açıkken eski davranış: bitince yalnız g (kelimeye oturur).
+   - Canlı mürekkep görünüm alanına sabit bir katmanda (iki tuval: kesinleşmiş parçalar artımlı + uç/tahmin) çizilir;
+     fosforlu opak boyanır, saydamlık katmandan gelir → tek çizgide üst üste geçişte koyulaşmaz.
+   - Kalıcı çizgiler bölümde OKI_TH yüksekliğinde karolara çizilir; yalnız görünen alanın çevresindeki karolar tuval tutar.
+   - Kalemi bitişte ~0,4 sn tutunca düz çizgi (fosforlu: satır boyunca yatay). */
 const OKI_KAL = { kalem: [0.1, 0.16, 0.26], fos: [0.85, 1.2, 1.6] };   // em
-const OKI = { acik: false, bar: null, secs: [], undo: [], redo: [], kirli: new Set(), kayT: null, ciz: null, pan: null, ro: null, canli: null, raf: 0, rafC: 0, harf: new WeakMap(), mut: new WeakMap(), ak: null, durum: '', ipucu: false };
+const OKI_TH = 1024;   // karo yüksekliği (CSS px)
+const OKI = { acik: false, bar: null, secs: [], undo: [], redo: [], kirli: new Set(), kayT: null, ciz: null, pan: null, ro: null, canli: null, raf: 0, rafC: 0, rafK: 0, duzT: 0, harf: new WeakMap(), mut: new WeakMap(), kat: new WeakMap(), ak: null, durum: '', ipucu: false,
+  hizala: AYAR.okiHizala === true, kalemOturum: false, duzMs: 420,   // duzMs: düz çizgi tanıma bekleme süresi
+  hamVar: typeof window !== 'undefined' && 'onpointerrawupdate' in window };
 const okiAnahtar = sec => AKTIF + '/oku/' + sec;
 const okiSecId = art => art.id.slice(4);
 const okiSecler = () => [...document.querySelectorAll('#view article.sec[id^="sec-"]')];
@@ -4659,7 +4684,7 @@ const okiHlVar = () => !!(window.CSS && CSS.highlights && typeof window.Highligh
 /* blockView çıktısının ilk etiketine blok kimliği ekler (hızlı kipte süzülse de asıl sıra korunur). */
 const okiBi = (h, i) => h ? h.replace(/^\s*<([a-zA-Z][\w-]*)/, `<$1 data-bi="${i}"`) : '';
 function okiSatir() {
-  return `<div class="oki-sat"><button type="button" class="btn sm" data-act="oku-kalem" aria-pressed="${OKI.acik}">${klmIkon('fos')}<span>Kalemle işaretle</span></button><span class="muted small">Fosforlu metne yapışır; yazı boyu değişse de aynı kelimeler boyalı kalır.</span></div>`;
+  return `<div class="oki-sat"><button type="button" class="btn sm" data-act="oku-kalem" aria-pressed="${OKI.acik}">${klmIkon('fos')}<span>Kalemle işaretle</span></button><span class="muted small">Çizdiğin yerde kalır; yazı boyu değişse de aynı kelimelere bağlı kalır.</span></div>`;
 }
 
 /* ---------- Blok metni: karakter konumu ↔ metin düğümü ---------- */
@@ -4749,29 +4774,37 @@ function okiMutlak(s, bl, ox, oy) {
   return { a: s.a, c: s.c, w: s.w * fs, p, ref: s };
 }
 /* Çizim bitince: ekran çizgisi → bloğa bağlı kayıt(lar). Dönüş: [[anahtar, çizgi], ...] */
+/* Fosforlunun metne değen noktaları: blok başına en küçük/en büyük karakter; ok: noktaların en az yarısı metinde. */
+function okiIsabet(art, P) {
+  const adim = Math.max(1, Math.floor(P.length / 60)), hit = {}; let say = 0, top = 0;
+  for (let i = 0; i < P.length; i += adim) {
+    top++; const [x, y] = P[i], bb = okiBlok(art, x, y); if (!bb || !bb.ic) continue;
+    const o = okiNoktaHarf(bb.b, x, y); if (o < 0) continue;
+    say++; const id = bb.b.dataset.bi, h = hit[id] || (hit[id] = { bl: bb.b, a: o, b: o });
+    h.a = Math.min(h.a, o); h.b = Math.max(h.b, o);
+  }
+  return { hit, ok: say > 0 && say >= top * 0.5 };
+}
+/* Değilen karakter aralığını kelime sınırına genişlet (baş/son boşluk atılır). */
+function okiKelime(h) {
+  const m = okiMetin(h.bl), L = m.t.length; let a = h.a, b = h.b + 1;
+  while (a > 0 && okiHarfli(m.t[a - 1]) && okiHarfli(m.t[a]) && !okiSinir(m, a)) a--;
+  while (b < L && okiHarfli(m.t[b - 1]) && okiHarfli(m.t[b]) && !okiSinir(m, b)) b++;
+  while (a < b && /\s/.test(m.t[a])) a++;
+  while (b > a && /\s/.test(m.t[b - 1])) b--;
+  return b > a ? [a, b] : null;
+}
+/* Çizginin çizildiği düzen: blok genişliği ve bağlı karakterin yazı boyu. Aynıysa serbest hâl piksel piksel geçerli. */
+const okiDuzen = (bl, o) => [bl.clientWidth, Math.round(okiFsHarf(bl, o) * 100)];
+function okiAyniDuzen(bl, s) { const L = okiDuzen(bl, s.o); return Math.abs(L[0] - s.L[0]) <= 1 && L[1] === s.L[1]; }
 function okiDonustur(art, s) {
   const [ox, oy] = okiOrj(art), key = okiAnahtar(okiSecId(art)), t = s.t, P = [];
   for (let i = 0; i < s.p.length; i += 3) P.push([s.p[i] + ox, s.p[i + 1] + oy]);
-  if (s.a === 'f') {
-    const adim = Math.max(1, Math.floor(P.length / 60)), hit = {}; let say = 0, top = 0;
-    for (let i = 0; i < P.length; i += adim) {
-      top++; const [x, y] = P[i], bb = okiBlok(art, x, y); if (!bb || !bb.ic) continue;
-      const o = okiNoktaHarf(bb.b, x, y); if (o < 0) continue;
-      say++; const id = bb.b.dataset.bi, h = hit[id] || (hit[id] = { bl: bb.b, a: o, b: o });
-      h.a = Math.min(h.a, o); h.b = Math.max(h.b, o);
-    }
-    if (say && say >= top * 0.5) {
-      const out = [];
-      Object.values(hit).forEach((h, j) => {
-        const m = okiMetin(h.bl), L = m.t.length; let a = h.a, b = h.b + 1;
-        while (a > 0 && okiHarfli(m.t[a - 1]) && okiHarfli(m.t[a]) && !okiSinir(m, a)) a--;
-        while (b < L && okiHarfli(m.t[b - 1]) && okiHarfli(m.t[b]) && !okiSinir(m, b)) b++;
-        while (a < b && /\s/.test(m.t[a])) a++;
-        while (b > a && /\s/.test(m.t[b - 1])) b--;
-        if (b > a) out.push([key, { id: j ? uid('o') : s.id, t, r: 0, a: 'f', c: s.c, w: 0, p: [], b: h.bl.dataset.bi, g: [a, b] }]);
-      });
-      if (out.length) return out;
-    }
+  const fis = s.a === 'f' ? okiIsabet(art, P) : null;
+  if (fis && fis.ok && OKI.hizala) {   // "Metne hizala": kelimeye otur
+    const out = [];
+    Object.values(fis.hit).forEach(h => { const g = okiKelime(h); if (g) out.push([key, { id: out.length ? uid('o') : s.id, t, r: 0, a: 'f', c: s.c, w: 0, p: [], b: h.bl.dataset.bi, g }]); });
+    if (out.length) return out;
   }
   let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
   P.forEach(([x, y]) => { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); });
@@ -4780,7 +4813,12 @@ function okiDonustur(art, s) {
   if (k) {
     const fs = okiFsHarf(bl, o);
     for (let i = 0; i < s.p.length; i += 3) p.push(Math.round((P[i / 3][0] - k.left) / fs * 1000) / 1000, Math.round((P[i / 3][1] - k.top) / fs * 1000) / 1000, s.p[i + 2]);
-    return [[key, { id: s.id, t, r: 0, a: s.a, c: s.c, w: Math.round(s.w / fs * 1000) / 1000, p, b: bl.dataset.bi, o }]];
+    const r = { id: s.id, t, r: 0, a: s.a, c: s.c, w: Math.round(s.w / fs * 1000) / 1000, p, b: bl.dataset.bi, o };
+    if (fis && fis.ok) {   // serbest fosforlu metnin üstünde: yeniden akış için kelime aralığı da
+      const ids = Object.keys(fis.hit), g = ids.length === 1 && ids[0] === bl.dataset.bi ? okiKelime(fis.hit[ids[0]]) : null;
+      if (g) { r.g = g; r.L = okiDuzen(bl, o); }
+    }
+    return [[key, r]];
   }
   const kb = bl.getBoundingClientRect(), fs = okiFs(bl);
   for (let i = 0; i < s.p.length; i += 3) p.push(r1((P[i / 3][0] - kb.left) / kb.width * 1000), r1((P[i / 3][1] - kb.top) / Math.max(1, kb.height) * 1000), s.p[i + 2]);
@@ -4788,59 +4826,151 @@ function okiDonustur(art, s) {
 }
 
 /* ---------- Çizim ---------- */
-function okiBoyutla(cv, art) {
-  const w = art.clientWidth, h = art.clientHeight; let d = Math.min(window.devicePixelRatio || 1, 2);
-  if (w * h * d * d > 12e6) d = Math.sqrt(12e6 / Math.max(1, w * h));
-  cv.width = Math.max(1, Math.round(w * d)); cv.height = Math.max(1, Math.round(h * d));
-  cv.style.width = w + 'px'; cv.style.height = h + 'px'; cv._d = d;
+const okiFosRenk = (c, koyu) => (KLM_FOS[c] || KLM_FOS.sari)[koyu ? 1 : 0].replace(/,\s*\.?\d+\)$/, ',1)');   // opak; saydamlık katmandan
+function okiStil(ctx, s, koyu) {
+  ctx.lineJoin = 'round';
+  if (s.a === 'f') { ctx.lineCap = 'butt'; ctx.strokeStyle = ctx.fillStyle = okiFosRenk(s.c, koyu); ctx.lineWidth = s.w; }
+  else { ctx.lineCap = 'round'; ctx.strokeStyle = ctx.fillStyle = klmRenk(s, koyu); }
+}
+const okiFosNokta = (ctx, x, y, w) => ctx.fillRect(x - w * 0.22, y - w / 2, w * 0.44, w);
+/* Fosforlu: düz (keski) uç, köşeler yuvarlak, tek yol. */
+function okiFosCiz(ctx, s, koyu) {
+  const p = s.p, n = p.length / 3; okiStil(ctx, s, koyu);
+  if (n === 1) { okiFosNokta(ctx, p[0], p[1], s.w); return; }
+  ctx.beginPath(); ctx.moveTo(p[0], p[1]); for (let i = 1; i < n; i++) ctx.lineTo(p[i * 3], p[i * 3 + 1]); ctx.stroke();
+}
+/* Artımlı fosforlu parçası (k → k+1), k'daki birleşimle birlikte (k-1 → k → k+1 yolu): opak boyada üst üste binen
+   kısım görünmez, birleşim tek yol çizimindekiyle aynı → bırakınca piksel değişmez. */
+function okiFosParca(ctx, p, k) {
+  ctx.beginPath(); ctx.moveTo(p[(k > 0 ? k - 1 : k) * 3], p[(k > 0 ? k - 1 : k) * 3 + 1]);
+  if (k > 0) ctx.lineTo(p[k * 3], p[k * 3 + 1]);
+  ctx.lineTo(p[k * 3 + 3], p[k * 3 + 4]); ctx.stroke();
+}
+/* Bölüm başına çizim durumu: ekran çizgileri (mut), API'siz vurgu kutuları (kut), vurgu aralıkları (hl), silgi için aralık kutuları (gk), karolar (k). */
+function okiKat(art) { let st = OKI.kat.get(art); if (!st) { st = { mut: [], kut: [], hl: [], gk: [], k: new Map(), v: 0 }; OKI.kat.set(art, st); } return st; }
+function okiKutuP(a) {
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity; const p = a.p;
+  for (let i = 0; i < p.length; i += 3) { if (p[i] < x0) x0 = p[i]; if (p[i] > x1) x1 = p[i]; if (p[i + 1] < y0) y0 = p[i + 1]; if (p[i + 1] > y1) y1 = p[i + 1]; }
+  const m = a.w * (a.a === 'f' ? 0.6 : 1) + 2; return [x0 - m, y0 - m, x1 + m, y1 + m];
+}
+function okiKaroBirak(k) { for (const ad of ['k', 'f']) { const cv = k[ad]; if (cv) { cv.width = cv.height = 1; cv.remove(); } k[ad] = null; } }
+/* Görünen alanın (± bir ekran) karolarını hazırla, uzaktakileri bırak. zorla: içerik değişti, görünenleri baştan çiz. */
+function okiKarolar(art, zorla) {
+  const st = okiKat(art); if (!art.isConnected) return;
+  const bos = !st.mut.length && !st.kut.length;
+  if (bos && !st.k.size) return;
+  const H = art.clientHeight, W = art.clientWidth, top = art.getBoundingClientRect().top + art.clientTop, vh = window.innerHeight || 800;
+  const ilk = Math.max(0, Math.floor((-top - vh * 0.75) / OKI_TH)), son = Math.min(Math.ceil(H / OKI_TH) - 1, Math.floor((-top + vh * 1.75) / OKI_TH));
+  for (const [t, k] of st.k) if (bos || t < ilk || t > son) { okiKaroBirak(k); st.k.delete(t); }
+  if (bos) return;
+  for (let t = ilk; t <= son; t++) { const k = st.k.get(t); if (zorla || !k || k.v !== st.v || k.W !== W || k.H !== H) okiKaroCiz(art, st, t, W, H); }
+}
+function okiKaroCiz(art, st, t, W, H) {
+  const y0 = t * OKI_TH, h = Math.min(OKI_TH, H - y0); if (h <= 0 || W <= 0) return;
+  const k = st.k.get(t) || { k: null, f: null }; st.k.set(t, k); k.v = st.v; k.W = W; k.H = H;
+  const kes = b => b[3] >= y0 && b[1] <= y0 + h;
+  const ks = st.mut.filter(a => a.a !== 'f' && kes(a.b)), fs = st.mut.filter(a => a.a === 'f' && kes(a.b)), kt = st.kut.filter(r => r[2] + r[4] >= y0 && r[2] <= y0 + h);
+  let d = Math.min(window.devicePixelRatio || 1, 3); if (W * h * d * d > 6e6) d = Math.sqrt(6e6 / (W * h));
+  const koyu = klmKoyu();
+  const kur = (ad, gerek) => {
+    let cv = k[ad];
+    if (!gerek) { if (cv) { cv.width = cv.height = 1; cv.remove(); k[ad] = null; } return null; }
+    if (!cv) { cv = k[ad] = document.createElement('canvas'); cv.className = 'oki-cv' + (ad === 'f' ? ' oki-f' : ''); cv.setAttribute('aria-hidden', 'true'); }
+    if (cv.parentNode !== art) art.appendChild(cv);
+    const pw = Math.max(1, Math.round(W * d)), ph = Math.max(1, Math.round(h * d));
+    if (cv.width !== pw || cv.height !== ph) { cv.width = pw; cv.height = ph; }
+    else { const c0 = cv.getContext('2d'); c0.setTransform(1, 0, 0, 1, 0, 0); c0.clearRect(0, 0, pw, ph); }
+    cv.style.cssText = `top:${y0}px;width:${W}px;height:${h}px`;
+    const ctx = cv.getContext('2d'); ctx.setTransform(d, 0, 0, d, 0, -y0 * d); return ctx;
+  };
+  const cf = kur('f', fs.length || kt.length);
+  if (cf) { kt.forEach(([s, x, y, w, hh]) => { cf.fillStyle = okiFosRenk(s.c, koyu); cf.fillRect(x, y - 1, w, hh + 2); }); fs.forEach(a => okiFosCiz(cf, a, koyu)); }
+  const ck = kur('k', ks.length);
+  if (ck) ks.forEach(a => klmCizgi(ck, a, koyu));
 }
 function okiVurgula(hl) {
   if (!okiHlVar()) return;
   const by = {}; hl.forEach(([s, r]) => (by[s.c] || (by[s.c] = [])).push(r));
   Object.keys(KLM_FOS).forEach(c => { const ad = 'oki-' + c; try { if (by[c]) CSS.highlights.set(ad, new Highlight(...by[c])); else CSS.highlights.delete(ad); } catch (e) { /* yok */ } });
 }
-function okiSecCiz(art, hl) {
-  const n = KLM.notlar[okiAnahtar(okiSecId(art))], [ox, oy] = okiOrj(art), mut = [], kut = [], api = okiHlVar();
+function okiSecCiz(art) {
+  const n = KLM.notlar[okiAnahtar(okiSecId(art))], [ox, oy] = okiOrj(art), mut = [], kut = [], hl = [], gk = [], api = okiHlVar();
   if (n) for (const s of n.s) {
     const bl = art.querySelector('[data-bi="' + s.b + '"]'); if (!bl) continue;   // hızlı kipte gizli blok
-    if (s.g) {
+    if (s.g && !(s.L && s.p.length && s.o != null && okiAyniDuzen(bl, s))) {   // kelime aralığı (düzen değiştiyse serbest fosforlu da)
       const r = okiAralik(bl, s.g[0], s.g[1]); if (!r) continue;
       hl.push([s, r]);
-      if (!api) for (const k of r.getClientRects()) kut.push([s, k.left - ox, k.top - oy, k.width, k.height]);
+      const ks = [...r.getClientRects()].filter(k => k.width && k.height).map(k => [k.left - ox, k.top - oy, k.width, k.height]);
+      gk.push([s, ks]);
+      if (!api) ks.forEach(k => kut.push([s, ...k]));
       continue;
     }
-    const a = okiMutlak(s, bl, ox, oy); if (a) mut.push(a);
+    const a = okiMutlak(s, bl, ox, oy); if (a) { a.b = okiKutuP(a); mut.push(a); }
   }
   OKI.mut.set(art, mut);
-  let cv = art.querySelector(':scope > canvas.oki-cv:not(.oki-canli)');
-  if (!mut.length && !kut.length) { if (cv) cv.remove(); return; }
-  if (!cv) { cv = document.createElement('canvas'); cv.className = 'oki-cv'; cv.setAttribute('aria-hidden', 'true'); art.appendChild(cv); }
-  okiBoyutla(cv, art);
-  const ctx = cv.getContext('2d'), koyu = klmKoyu();
-  ctx.setTransform(cv._d, 0, 0, cv._d, 0, 0);
-  kut.forEach(([s, x, y, w, h]) => { ctx.fillStyle = klmRenk(s, koyu); ctx.fillRect(x, y - 1, w, h + 2); });
-  mut.forEach(a => klmCizgi(ctx, a, koyu));
+  const st = okiKat(art); st.mut = mut; st.kut = kut; st.hl = hl; st.gk = gk; st.v++;
+  art.querySelectorAll(':scope > canvas.oki-cv').forEach(cv => { if (![...st.k.values()].some(k => k.k === cv || k.f === cv)) cv.remove(); });
+  okiKarolar(art, true);
 }
+function okiVurgulaHepsi() { const hl = []; OKI.secs.forEach(a => { const st = OKI.kat.get(a); if (st && a.isConnected) hl.push(...st.hl); }); okiVurgula(hl); }
 function okiHepsiniCiz() {
   OKI.raf = 0; OKI.harf = new WeakMap(); KLM_TEMA = null;
-  const hl = [];
-  OKI.secs.forEach(art => { if (art.isConnected) okiSecCiz(art, hl); });
-  okiVurgula(hl);
+  OKI.secs.forEach(art => { if (art.isConnected) okiSecCiz(art); });
+  okiVurgulaHepsi();
 }
+function okiSecYenile(art) { KLM_TEMA = null; if (art.isConnected) okiSecCiz(art); okiVurgulaHepsi(); }
 function okiPlanla() { if (!OKI.raf && !OKI.ciz) OKI.raf = requestAnimationFrame(okiHepsiniCiz); }
-function okiCanliKur(art) {
-  const cv = OKI.canli || (OKI.canli = document.createElement('canvas'));
-  cv.className = 'oki-cv oki-canli'; okiBoyutla(cv, art); art.appendChild(cv);
+/* Kaydırınca yalnız karoların varlığı güncellenir (çizgi hesapları yeniden yapılmaz). */
+function okiKaydir() {
+  if (OKI.rafK || !OKI.secs.length) return;
+  OKI.rafK = requestAnimationFrame(() => { OKI.rafK = 0; OKI.secs.forEach(a => { const st = OKI.kat.get(a); if (st && (st.mut.length || st.kut.length || st.k.size)) okiKarolar(a, false); }); });
 }
-function okiCanliCiz() {
-  if (OKI.rafC) return;
-  OKI.rafC = requestAnimationFrame(() => {
-    OKI.rafC = 0; const c = OKI.ciz, cv = OKI.canli; if (!c || !cv || c.silgi) return;
-    const ctx = cv.getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
-    ctx.setTransform(cv._d, 0, 0, cv._d, 0, 0); klmCizgi(ctx, c.s, klmKoyu());
-  });
+window.addEventListener('scroll', okiKaydir, { passive: true });
+/* ---------- Canlı mürekkep: görünüm alanına sabit katman ----------
+   Tuval 1: kesinleşmiş parçalar artımlı (her karede yalnız yeni parça). Tuval 2: son parça + ham son nokta + tahmin;
+   her karede temizlenir. Fosforluda iki tuval de opak; saydamlık ve çarpma karışımı kapsayıcıda → koyulaşma yok. */
+function okiCanliKur(c) {
+  let w = OKI.canli;
+  if (!w) { w = OKI.canli = document.createElement('div'); w.className = 'oki-canli'; w.setAttribute('aria-hidden', 'true'); w.innerHTML = '<canvas></canvas><canvas></canvas>'; }
+  w.classList.toggle('oki-f', c.s.a === 'f');
+  if (w.parentNode !== document.body) document.body.appendChild(w);
+  const cw = w.clientWidth || window.innerWidth, ch = w.clientHeight || window.innerHeight;
+  const vv = window.visualViewport, z = vv && vv.scale > 1 ? vv.scale : 1;
+  let d = Math.min(window.devicePixelRatio || 1, 3) * z; if (cw * ch * d * d > 16e6) d = Math.sqrt(16e6 / (cw * ch));
+  for (const cv of w.children) {
+    const pw = Math.round(cw * d), ph = Math.round(ch * d);
+    if (cv.width !== pw || cv.height !== ph) { cv.width = pw; cv.height = ph; }
+    else { const x = cv.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, pw, ph); }
+  }
+  w._d = d; c.yaz = 0; c.org = null;
 }
-function okiCanliKaldir() { if (OKI.canli) { OKI.canli.remove(); OKI.canli.width = OKI.canli.height = 1; } }
+function okiCanliCiz() { if (!OKI.rafC) OKI.rafC = requestAnimationFrame(okiCanliKare); }
+function okiCanliKare() {
+  OKI.rafC = 0; const c = OKI.ciz, w = OKI.canli; if (!c || c.silgi || !w || !w.isConnected) return;
+  const a = w.children[0], b = w.children[1], d = w._d, [ox, oy] = okiOrj(c.art), koyu = klmKoyu(), s = c.s, p = s.p, n = p.length / 3, fos = s.a === 'f';
+  const ca = a.getContext('2d'), cb = b.getContext('2d');
+  if (c.tam || !c.org || c.org[0] !== ox || c.org[1] !== oy) { ca.setTransform(1, 0, 0, 1, 0, 0); ca.clearRect(0, 0, a.width, a.height); c.yaz = 0; c.org = [ox, oy]; c.tam = false; }
+  const tx = Math.round(ox * d), ty = Math.round(oy * d);   // karo tuvali cihaz pikseline oturur; canlı katman da aynı yere
+  ca.setTransform(d, 0, 0, d, tx, ty); okiStil(ca, s, koyu);
+  if (fos) { for (let k = c.yaz; k < n - 1; k++) okiFosParca(ca, p, k); c.yaz = Math.max(c.yaz, n - 1); }
+  else { for (let i = c.yaz; i <= n - 3; i++) klmParca(ca, p, i, n, s.w); c.yaz = Math.max(c.yaz, n - 2); }
+  cb.setTransform(1, 0, 0, 1, 0, 0); cb.clearRect(0, 0, b.width, b.height);
+  cb.setTransform(d, 0, 0, d, tx, ty); okiStil(cb, s, koyu);
+  const lx = p[n * 3 - 3], ly = p[n * 3 - 2], lp = p[n * 3 - 1], uc = [];
+  if (!c.duz) { if (c.ham && Math.hypot(c.ham[0] - lx, c.ham[1] - ly) > 0.3) uc.push(c.ham); if (c.tahmin) uc.push(...c.tahmin); }
+  if (fos) {
+    const k0 = n > 1 ? 1 : 0, q = n > 1 ? [p[n * 3 - 6], p[n * 3 - 5], lp, lx, ly, lp] : [lx, ly, lp];
+    uc.forEach(u => q.push(u[0], u[1], lp));
+    if (q.length / 3 - 1 <= k0) { if (n === 1) okiFosNokta(cb, lx, ly, s.w); return; }
+    for (let k = k0; k < q.length / 3 - 1; k++) okiFosParca(cb, q, k);
+  } else {
+    if (n === 1) { cb.beginPath(); cb.arc(lx, ly, s.w * klmBasinc(lp) / 2, 0, Math.PI * 2); cb.fill(); }
+    else klmParca(cb, p, n - 2, n, s.w);
+    let px = lx, py = ly;
+    uc.forEach(u => { cb.lineWidth = s.w * klmBasinc(u[2] != null ? u[2] : lp); cb.beginPath(); cb.moveTo(px, py); cb.lineTo(u[0], u[1]); cb.stroke(); px = u[0]; py = u[1]; });
+  }
+}
+function okiCanliKaldir() { if (OKI.rafC) cancelAnimationFrame(OKI.rafC); OKI.rafC = 0; if (OKI.canli) OKI.canli.remove(); }
 
 /* ---------- Kayıt ---------- */
 function okiKirli(key) {
@@ -4863,7 +4993,7 @@ const okiDugme = t => !!(t.closest && t.closest('button,a[href],input,select,tex
 const okiArt = t => OKI.acik && t && t.closest ? t.closest('#view article.sec[id^="sec-"]') : null;
 function okiBas(e) {
   const art = okiArt(e.target); if (!art || okiDugme(e.target)) return;
-  if (e.pointerType === 'pen' && !AYAR.kalemVar) { klmKalemGordu(); okiDokunma(); }
+  if (e.pointerType === 'pen') okiKalemGeldi();
   if (e.pointerType === 'touch') {
     if (!klmParmak()) return;                                       // avuç reddi: parmak kaydırır
     if (OKI.ciz && OKI.ciz.tip === 'touch' && OKI.ciz.id !== e.pointerId) { const ilk = OKI.ciz.id; okiIptal(); OKI.pan = { y: e.clientY, bas: e.pointerId, ids: new Set([ilk, e.pointerId]) }; return; }
@@ -4876,55 +5006,120 @@ function okiBas(e) {
   const [ox, oy] = okiOrj(art), x = e.clientX - ox, y = e.clientY - oy;
   const pr = e.pointerType === 'pen' && e.pressure > 0 ? e.pressure : 0.5;
   document.body.classList.add('klm-ciziyor');
-  if (KLM.arac === 'silgi' || (e.pointerType === 'pen' && (e.buttons & 32))) { OKI.ciz = { id: e.pointerId, tip: e.pointerType, art, silgi: true, sil: [] }; okiSil(art, x, y); return; }
+  if (KLM.arac === 'silgi' || (e.pointerType === 'pen' && (e.buttons & 32))) { OKI.ciz = { id: e.pointerId, tip: e.pointerType, art, silgi: true, sil: [], son: [x, y] }; okiSil(art, x, y); return; }
   const fos = KLM.arac === 'fos', fs = okiFs(art.querySelector('.sec-body') || art);
   const s = { id: uid('o'), t: Date.now(), r: 0, a: fos ? 'f' : 'k', c: fos ? KLM.fos : KLM.renk, w: (fos ? OKI_KAL.fos[KLM.kalFos] : OKI_KAL.kalem[KLM.kal]) * fs, p: [r1(x), r1(y), r2(pr)] };
-  OKI.ciz = { id: e.pointerId, tip: e.pointerType, art, s, sx: x, sy: y, sp: pr, basinc: e.pointerType === 'pen', cizF: okiCanliCiz };
-  okiCanliKur(art); okiCanliCiz();
+  OKI.ciz = { id: e.pointerId, tip: e.pointerType, art, s, sx: x, sy: y, sp: pr, basinc: e.pointerType === 'pen', ham: null, tahmin: null, dur: [x, y], uz: 0, duz: false, hamVar: false };
+  okiDuzKur(OKI.ciz);
+  okiCanliKur(OKI.ciz); okiCanliCiz();
 }
+/* Kalem bu oturumda ilk kez görüldü: avuç reddi (parmak çizmez, kaydırır). */
+function okiKalemGeldi() {
+  if (!AYAR.kalemVar) klmKalemGordu();
+  if (OKI.kalemOturum) return;
+  OKI.kalemOturum = true;
+  if (AYAR.klmParmak === true) { AYAR.klmParmak = false; ayarYaz('klmParmak', false); toast('Kalem algılandı: parmak artık çizmez, sayfayı kaydırır.'); }
+  okiDokunma(); okiBarCiz();
+}
+/* Bir olayın bütün ara noktaları (getCoalescedEvents). */
+function okiNoktalar(c, e) {
+  const [ox, oy] = okiOrj(c.art), evs = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : null;
+  for (const ev of (evs && evs.length ? evs : [e])) {
+    const x = ev.clientX - ox, y = ev.clientY - oy;
+    if (c.silgi) okiSilYol(c, x, y); else okiEkle(c, x, y, c.basinc && ev.pressure > 0 ? ev.pressure : 0.5);
+  }
+}
+/* Hafif yumuşatma (Notability kadar keskin); ham son nokta ayrıca uçta çizilir → gecikme görünmez. */
+function okiEkle(c, x, y, pr) {
+  c.ham = [x, y, pr];
+  if (c.duz) { okiDuzUc(c, x, y, pr); return; }
+  const s = c.s, p = s.p, K = s.a === 'f' ? 0.15 : 0.22;
+  c.sx += (x - c.sx) * (1 - K); c.sy += (y - c.sy) * (1 - K); c.sp = c.sp * 0.5 + pr * 0.5;
+  if (Math.hypot(x - c.dur[0], y - c.dur[1]) > 4) { c.dur = [x, y]; okiDuzKur(c); }
+  const lx = p[p.length - 3], ly = p[p.length - 2], dd = Math.hypot(c.sx - lx, c.sy - ly);
+  if (dd < 0.6) return;
+  c.uz += dd; p.push(r1(c.sx), r1(c.sy), r2(c.sp));
+}
+function okiTahmin(c, e) {
+  c.tahmin = null; if (c.duz || typeof e.getPredictedEvents !== 'function') return;
+  let pe = null; try { pe = e.getPredictedEvents(); } catch (x) { pe = null; }
+  if (!pe || !pe.length) return;
+  const [ox, oy] = okiOrj(c.art), p = c.s.p, n = p.length / 3, h = c.ham; if (!h || n < 2) return;
+  /* Yalnız gidiş yönündeki tahminler: geri dönen tahmin uçta görünür bir kanca bırakır (fosforluda yarım daire). */
+  const dx = h[0] - p[n * 3 - 6], dy = h[1] - p[n * 3 - 5];
+  const t = pe.slice(0, 3).map(ev => [ev.clientX - ox, ev.clientY - oy, c.basinc && ev.pressure > 0 ? ev.pressure : c.sp]).filter(q => (q[0] - h[0]) * dx + (q[1] - h[1]) * dy > 0);
+  c.tahmin = t.length ? t : null;
+}
+/* Düz çizgi tanıma: kalem OKI.duzMs boyunca ~4 px içinde kalırsa çizgi baştan sona düz olur. */
+function okiDuzKur(c) { clearTimeout(OKI.duzT); OKI.duzT = setTimeout(() => okiDuz(c), OKI.duzMs); }
+function okiDuz(c) {
+  if (OKI.ciz !== c || c.silgi || c.duz || c.uz < 24) return;
+  const p = c.s.p, x0 = p[0], y0 = p[1], e = c.ham || [p[p.length - 3], p[p.length - 2], c.sp];
+  c.duz = true; c.tahmin = null;
+  if (c.s.a === 'f' && Math.abs(e[1] - y0) < Math.abs(e[0] - x0) * 0.4) {   // fosforlu: satır boyunca yatay
+    let ys = 0; for (let i = 1; i < p.length; i += 3) ys += p[i]; let y = ys / (p.length / 3);
+    const [ox, oy] = okiOrj(c.art), mx = (x0 + e[0]) / 2 + ox, bb = okiBlok(c.art, mx, y + oy);
+    if (bb && bb.ic) { const o = okiNoktaHarf(bb.b, mx, y + oy), k = o >= 0 ? okiHarfKutu(bb.b, o) : null; if (k) y = k.top + k.height / 2 - oy; }
+    c.yatay = r1(y);
+  }
+  okiDuzUc(c, e[0], e[1], e[2]);
+}
+function okiDuzUc(c, x, y, pr) {
+  const p = c.s.p, Y = c.yatay != null ? c.yatay : null;
+  c.s.p = [p[0], Y != null ? Y : p[1], p[2], r1(x), Y != null ? Y : r1(y), r2(pr)];
+  c.tam = true; okiCanliCiz();
+}
+function okiHam(e) { const c = OKI.ciz; if (!c || c.id !== e.pointerId || OKI.pan) return; c.hamVar = true; okiNoktalar(c, e); if (!c.silgi) okiCanliCiz(); }
 function okiHareket(e) {
   if (OKI.pan) { if (OKI.pan.bas === e.pointerId) { e.preventDefault(); window.scrollBy(0, OKI.pan.y - e.clientY); OKI.pan.y = e.clientY; } return; }
   const c = OKI.ciz; if (!c || c.id !== e.pointerId) return;
   e.preventDefault();
-  const [ox, oy] = okiOrj(c.art), evs = typeof e.getCoalescedEvents === 'function' ? e.getCoalescedEvents() : null;
-  for (const ev of (evs && evs.length ? evs : [e])) {
-    const x = ev.clientX - ox, y = ev.clientY - oy;
-    if (c.silgi) okiSil(c.art, x, y); else klmEkle(c, x, y, c.basinc && ev.pressure > 0 ? ev.pressure : 0.5, false);
-  }
+  if (!c.hamVar) okiNoktalar(c, e);
+  if (!c.silgi) { okiTahmin(c, e); okiCanliCiz(); }
 }
-function okiIptal() { OKI.ciz = null; okiCanliKaldir(); document.body.classList.remove('klm-ciziyor'); }
+function okiIptal() { clearTimeout(OKI.duzT); OKI.ciz = null; okiCanliKaldir(); document.body.classList.remove('klm-ciziyor'); }
 function okiBirak(e) {
   if (OKI.pan) { OKI.pan.ids.delete(e.pointerId); if (OKI.pan.bas === e.pointerId || !OKI.pan.ids.size) { OKI.pan = null; klmSonra(); } return; }
   const c = OKI.ciz; if (!c || c.id !== e.pointerId) return;
-  if (!c.silgi && e.type === 'pointerup' && e.clientX != null) { const [ox, oy] = okiOrj(c.art), p = c.s.p, x = e.clientX - ox, y = e.clientY - oy; if (Math.hypot(x - p[p.length - 3], y - p[p.length - 2]) > 0.9) klmEkle(c, x, y, c.sp, true); }
+  clearTimeout(OKI.duzT);
+  if (!c.silgi && e.type === 'pointerup' && e.clientX != null) {
+    const [ox, oy] = okiOrj(c.art), x = e.clientX - ox, y = e.clientY - oy;
+    if (c.duz) okiDuzUc(c, x, y, c.sp);
+    else { const p = c.s.p; if (Math.hypot(x - p[p.length - 3], y - p[p.length - 2]) > 0.6) p.push(r1(x), r1(y), r2(c.sp)); }
+  }
   OKI.ciz = null;
   document.body.classList.remove('klm-ciziyor');
   try { c.art.releasePointerCapture(e.pointerId); } catch (x) { /* yok */ }
   if (c.silgi) { if (c.sil.length) { OKI.undo.push({ t: 'sil', ss: c.sil }); OKI.redo = []; okiBarCiz(); } klmSonra(); return; }
-  okiCanliKaldir();
   const yeni = okiDonustur(c.art, c.s);
   yeni.forEach(([key, s]) => { const n = KLM.notlar[key] || (KLM.notlar[key] = klmYeni(key)); n.s.push(s); okiKirli(key); });
   if (yeni.length) { OKI.undo.push({ t: 'ekle', ss: yeni }); if (OKI.undo.length > 300) OKI.undo.shift(); OKI.redo = []; }
-  okiHepsiniCiz(); okiBarCiz(); klmSonra();
+  okiSecYenile(c.art);
+  okiCanliKaldir();   // kalıcı karo aynı karede çizildi → titreme yok
+  okiBarCiz(); klmSonra();
 }
-/* Silgi: serbest çizgide yola yakınlık, fosforlu aralıkta metin kutusunun içi. x, y bölüm koordinatı. */
+/* Silgi yolu: hızlı harekette de araya düşen çizgiler kaçmasın (4 px adım). */
+function okiSilYol(c, x, y) {
+  const [x0, y0] = c.son, n = Math.max(1, Math.ceil(Math.hypot(x - x0, y - y0) / 4));
+  for (let i = 1; i <= n; i++) okiSil(c.art, x0 + (x - x0) * i / n, y0 + (y - y0) * i / n);
+  c.son = [x, y];
+}
+/* Silgi (çizgi silgisi): serbest çizgide yola yakınlık, kelime vurgusunda metin kutusunun içi. x, y bölüm koordinatı. */
 function okiSil(art, x, y) {
   const key = okiAnahtar(okiSecId(art)), n = KLM.notlar[key]; if (!n) return;
-  const [ox, oy] = okiOrj(art), R = 10, vur = [];
-  (OKI.mut.get(art) || []).forEach(a => {
+  const st = okiKat(art), R = 10, vur = [];
+  st.mut.forEach(a => {
+    if (a.b && (x < a.b[0] - R || x > a.b[2] + R || y < a.b[1] - R || y > a.b[3] + R)) return;
     const p = a.p, lim = R + a.w / 2;
     if (p.length === 3) { if (Math.hypot(x - p[0], y - p[1]) <= lim) vur.push(a.ref); return; }
     for (let i = 0; i < p.length - 3; i += 3) if (klmSegMesafe(x, y, p[i], p[i + 1], p[i + 3], p[i + 4]) <= lim) { vur.push(a.ref); break; }
   });
-  n.s.forEach(s => {
-    if (!s.g) return; const bl = art.querySelector('[data-bi="' + s.b + '"]'), r = bl && okiAralik(bl, s.g[0], s.g[1]); if (!r) return;
-    if ([...r.getClientRects()].some(k => okiIcinde(k, x + ox, y + oy, 4, 4))) vur.push(s);
-  });
+  st.gk.forEach(([s, ks]) => { if (ks.some(([l, t, w, h]) => x >= l - 4 && x <= l + w + 4 && y >= t - 4 && y <= t + h + 4)) vur.push(s); });
   const sil = vur.filter((s, i) => n.s.includes(s) && vur.indexOf(s) === i); if (!sil.length) return;
   const now = Date.now();
   n.s = n.s.filter(s => !sil.includes(s)); sil.forEach(s => { n.del[s.id] = now; });
   if (OKI.ciz && OKI.ciz.silgi) OKI.ciz.sil.push(...sil.map(s => [key, s]));
-  okiKirli(key); okiHepsiniCiz();
+  okiKirli(key); okiSecYenile(art);
 }
 function okiGeri(ileri) {
   const from = ileri ? OKI.redo : OKI.undo, to = ileri ? OKI.undo : OKI.redo, op = from.pop(); if (!op) return;
@@ -4939,6 +5134,7 @@ function okiGeri(ileri) {
 }
 document.addEventListener('pointerdown', okiBas, { passive: false });
 document.addEventListener('pointermove', okiHareket, { passive: false });
+if (OKI.hamVar) document.addEventListener('pointerrawupdate', okiHam, { passive: true });   // Chrome: kare beklemeden ham noktalar
 document.addEventListener('pointerup', okiBirak);
 document.addEventListener('pointercancel', okiBirak);
 document.addEventListener('lostpointercapture', e => { if (OKI.ciz && OKI.ciz.id === e.pointerId) okiBirak(e); });
@@ -4961,7 +5157,7 @@ function okiBarCiz() {
   OKI.bar.hidden = !goster; OKI.bar.classList.toggle('acik', OKI.acik);
   if (!goster) return;
   OKI.bar.innerHTML = OKI.acik
-    ? klmAracHtml({ undo: OKI.undo, redo: OKI.redo, durum: OKI.durum, sag: `<button type="button" class="klm-b" data-k="parmak" aria-pressed="${klmParmak()}" aria-label="Parmakla çiz" title="${klmParmak() ? 'Parmak çizer; iki parmakla kaydır' : 'Parmak kaydırır; kalem ve fare çizer'}">${klmIkon('parmak')}</button><button type="button" class="btn pri sm oki-bitti" data-k="bitti">Bitti</button>` })
+    ? klmAracHtml({ undo: OKI.undo, redo: OKI.redo, durum: OKI.durum, sag: (KLM.arac === 'fos' ? `<button type="button" class="klm-b" data-k="hizala" aria-pressed="${OKI.hizala}" aria-label="Metne hizala" title="${OKI.hizala ? 'Metne hizala açık: fosforlu bitince kelime sınırına oturur' : 'Metne hizala kapalı: fosforlu çizdiğin yerde kalır'}">${klmIkon('hizala')}</button>` : '') + `<button type="button" class="klm-b" data-k="parmak" aria-pressed="${klmParmak()}" aria-label="Parmakla çiz" title="${klmParmak() ? 'Parmak çizer; iki parmakla kaydır' : 'Parmak kaydırır; kalem ve fare çizer'}">${klmIkon('parmak')}</button><button type="button" class="btn pri sm oki-bitti" data-k="bitti">Bitti</button>` })
     : `<button type="button" class="oki-fab" data-k="ac" aria-label="Kalemle işaretle" title="Kalemle işaretle">${klmIkon('fos')}</button>`;
   if (OKI.acik) document.body.style.setProperty('--oki-h', OKI.bar.offsetHeight + 'px');
 }
@@ -4974,6 +5170,7 @@ function okiTik(e) {
   else if (k === 'geri') return okiGeri(false);
   else if (k === 'ileri') return okiGeri(true);
   else if (k === 'parmak') { AYAR.klmParmak = !klmParmak(); ayarYaz('klmParmak', AYAR.klmParmak); okiDokunma(); toast(AYAR.klmParmak ? 'Parmakla çizim açık: iki parmakla kaydır.' : 'Parmak sayfayı kaydırır; kalem ve fare çizer.'); }
+  else if (k === 'hizala') { OKI.hizala = !OKI.hizala; ayarYaz('okiHizala', OKI.hizala); toast(OKI.hizala ? 'Metne hizala açık: fosforlu bitince kelimeye oturur.' : 'Metne hizala kapalı: fosforlu çizdiğin yerde kalır.'); }
   else if (k === 'bitti') return okiAc(false);
   else if (k === 'ac') return okiAc(true);
   okiBarCiz();
@@ -5008,7 +5205,7 @@ window.addEventListener('resize', () => { if (OKI.secs.length) okiPlanla(); });
 try { new MutationObserver(() => { if (OKI.secs.length) { okiPlanla(); if (OKI.acik) okiBarCiz(); } }).observe(document.documentElement, { attributes: true }); } catch (e) { /* yok */ }
 try { document.fonts.ready.then(() => { if (OKI.secs.length) okiPlanla(); }); } catch (e) { /* yok */ }
 Object.assign(ACT, { 'oku-kalem': () => okiAc(!OKI.acik) });
-window.RATIO_OKI = { OKI, okiOrj };   // testler için (arac/oki_test.js)
+window.RATIO_OKI = { OKI, okiOrj, KLM, okiAnahtar, okiHepsiniCiz };   // testler için (arac/oki_test.js, arac/kalem2_test.js)
 /* ================= 13c. ÇIKMIŞ KARTLARI =================
    Ders başına bir deste: o dersin cevabı olan çıkmış, pratik ve haftalık soruları (ek: deneme, son tekrar,
    resmî cevabı olmayanlar). Ön yüz soru, arka yüz sınavda yazılacak cevap: katmandaki `ckart` varsa onun
