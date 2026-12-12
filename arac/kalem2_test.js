@@ -48,7 +48,8 @@ async function senaryo(b, url, ad, cfg) {
     return { x0: k.left + 4, x1: k.left + k.width * kesir, y: k.top + k.height / 2, h: k.height };
   }, [i, kesir]);
   const cizgiler = () => pg.evaluate(() => { const { KLM, okiAnahtar } = window.RATIO_OKI; const out = []; document.querySelectorAll('#view article.sec[id^="sec-"]').forEach(art => { const n = KLM.notlar[okiAnahtar(art.id.slice(4))]; if (n) out.push(...JSON.parse(JSON.stringify(n.s))); }); return out.sort((a, b) => a.t - b.t); });
-  const vurgu = renk => pg.evaluate(r => { const h = CSS.highlights && CSS.highlights.get('oki-' + r); return h ? [...h].map(x => x.toString()) : []; }, renk);
+  // Kalem 3: kelime aralıkları CSS Highlight yerine karo tuvaline boyanır → bölüm durumundaki aralıklar (st.hl) okunur
+  const vurgu = renk => pg.evaluate(r => { const { OKI } = window.RATIO_OKI, out = []; document.querySelectorAll('#view article.sec[id^="sec-"]').forEach(a => { const st = OKI.kat.get(a); if (st) st.hl.forEach(([s, x]) => { if (s.c === r) out.push(x.toString()); }); }); return out; }, renk);
 
   await ac();
   await tik('[data-act="oku-kalem"]');
@@ -189,7 +190,7 @@ async function eskiVePerf(b, url) {
   });
   await pg.reload(); await pg.waitForTimeout(1500);
   await pg.locator('[data-act="step"][data-step="oku"]').first().dispatchEvent('click'); await pg.waitForTimeout(800);
-  const e = await pg.evaluate(() => { const { OKI } = window.RATIO_OKI; const h = CSS.highlights.get('oki-pembe'); const art = document.querySelector('#view article.sec[id^="sec-"]'); return { hl: h ? [...h].map(x => x.toString()) : [], mut: (OKI.mut.get(art) || []).length }; });
+  const e = await pg.evaluate(() => { const { OKI } = window.RATIO_OKI; const art = document.querySelector('#view article.sec[id^="sec-"]'); const st = OKI.kat.get(art); return { hl: st ? st.hl.filter(([s]) => s.c === 'pembe').map(([, x]) => x.toString()) : [], mut: (OKI.mut.get(art) || []).length }; });
   sonuc(e.hl.length === 1 && e.mut === 1, `eski biçimli kayıt okundu (vurgu «${e.hl[0] || ''}», serbest ${e.mut})`);
   // 220 çizgi: ilk bölüme dağıt
   const p = await pg.evaluate(async () => {

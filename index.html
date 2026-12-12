@@ -14,7 +14,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.12-1154';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.12-1215';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -901,6 +901,7 @@ body.klm-ciziyor{-webkit-user-select:none;user-select:none}
 .klm-kontrol{margin-top:14px}
 /* ===== Oku üzerine kalem (KLM araç çubuğu sınıflarını kullanır) ===== */
 #view article.sec{position:relative}
+#view article.sec.oki-var{content-visibility:visible;contain:layout paint style}   /* atlanmasın ama boyama grubu (çarpma karışımı) aynı kalsın */
 /* content-visibility bölümü ayrı bir boyama grubu yapar: çarpma (multiply) karışımı için grubun zemini sayfa zemini olmalı */
 #view article.sec[id^="sec-"]{background:var(--paper)}
 .oki-cv{position:absolute;left:0;top:0;pointer-events:none;z-index:3;display:block}
@@ -4059,7 +4060,10 @@ function klmDb() {
   }).then(db => { KLM.db = !!db; return db; });
   return KLM.dbp;
 }
-function klmIdb(mode, fn) {
+/* Okuma/yazma hatası KLM_HATA döner ("kayıt yok" = null'dan ayrı). iOS Safari arka plandan dönünce IndexedDB
+   bağlantısını kapatabilir (InvalidStateError): bağlantı bir kez yeniden açılıp denenir. */
+const KLM_HATA = Object.freeze({ hata: true });
+function klmIdb(mode, fn, tekrar) {
   return klmDb().then(db => db ? new Promise(res => {
     try {
       const tx = db.transaction('notlar', mode), st = tx.objectStore('notlar');
@@ -4067,18 +4071,38 @@ function klmIdb(mode, fn) {
       const q = fn(st, v => { out = v; });
       if (q) q.onsuccess = () => { out = q.result; };
       tx.oncomplete = () => res(out == null ? null : out);
-      tx.onerror = tx.onabort = () => res(mode === 'readwrite' ? false : null);
-    } catch (e) { res(mode === 'readwrite' ? false : null); }
+      tx.onerror = tx.onabort = () => res(KLM_HATA);
+    } catch (e) {
+      if (!tekrar) { try { db.close(); } catch (x) { /* yok */ } KLM.dbp = null; res(klmIdb(mode, fn, true)); }
+      else res(KLM_HATA);
+    }
   }) : (mode === 'readwrite' ? false : null));
 }
-const klmOku = key => klmIdb('readonly', st => st.get(key));
-const klmYaz = (key, v) => klmIdb('readwrite', (st, set) => { st.put(v, key); set(true); });
+const klmOkuG = key => klmIdb('readonly', st => st.get(key));   // ham: KLM_HATA olabilir
+const klmOku = key => klmOkuG(key).then(v => v === KLM_HATA ? null : v);
+const klmYaz = (key, v) => klmIdb('readwrite', (st, set) => { st.put(v, key); set(true); }).then(v => v === true);
 function klmHepsi() {
   return klmIdb('readonly', (st, set) => {
     const o = {}; set(o);
     const c = st.openCursor();
     c.onsuccess = () => { const cur = c.result; if (cur) { o[cur.key] = cur.value; cur.continue(); } };
-  }).then(o => o || {});
+  }).then(o => o && o !== KLM_HATA ? o : {});
+}
+/* Diskteki kaydı bellektekine kayıpsız kat: bellekte olmayan (ve silinmemiş) çizgiler eklenir, nesne kimlikleri
+   korunur (geri al yığını bozulmaz). Dönüş: KLM_HATA (okunamadı) | eklenen çizgi sayısı. */
+async function klmDiskKat(key) {
+  const v = await klmOkuG(key); if (v === KLM_HATA) return KLM_HATA;
+  const mem = KLM.notlar[key]; if (!mem) { KLM.notlar[key] = klmTemiz(v, key); return KLM.notlar[key].s.length; }
+  if (!v) return 0;
+  const d = klmTemiz(v, key); let say = 0;
+  for (const id in d.del) mem.del[id] = Math.max(mem.del[id] || 0, d.del[id]);
+  const var_ = new Set(mem.s.map(x => x.id));
+  for (const x of d.s) if (!var_.has(x.id) && !(mem.del[x.id] > (x.r || x.t))) { mem.s.push(x); say++; }
+  mem.s = mem.s.filter(x => !(mem.del[x.id] > (x.r || x.t)));
+  if (say) mem.s.sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1));
+  if (d._eski) { const e = mem._eski || (mem._eski = []), j = new Set(e.map(q => JSON.stringify(q))); d._eski.forEach(q => { if (!j.has(JSON.stringify(q))) e.push(q); }); }
+  mem.t = Math.max(mem.t || 0, d.t || 0);
+  return say;
 }
 
 /* ---------- Veri modeli ---------- */
@@ -4092,7 +4116,11 @@ function klmTemiz(x, key) {
   if (x.del && typeof x.del === 'object') for (const id in x.del) if (+x.del[id]) n.del[id] = +x.del[id];
   /* Oku işaretleri ek alan taşır: b (blok), g (metin aralığı) ya da o (bağlı karakter) / m:'k' (blok oranı). */
   const aralik = g => Array.isArray(g) && g.length === 2 && g.every(v => Number.isInteger(v) && v >= 0) && g[1] > g[0];
-  n.s = arr(x.s).filter(s => s && s.id && ((s.b != null && aralik(s.g)) || (Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v)))))
+  const okunur = s => s && s.id && ((s.b != null && aralik(s.g)) || (Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v))));
+  /* Okunamayan çizgi atılmaz: _eski'de aynen saklanır, kayıtla birlikte geri yazılır (veri kaybı yok). */
+  const eski = arr(x._eski).concat(arr(x.s).filter(s => s && !okunur(s)));
+  if (eski.length) n._eski = eski;
+  n.s = arr(x.s).filter(okunur)
     .map(s => {
       const o = { id: String(s.id), t: +s.t || 0, r: +s.r || 0, a: s.a === 'f' ? 'f' : 'k', c: String(s.c || 'ink'), w: +s.w || (s.b != null ? 0 : 3), p: Array.isArray(s.p) ? s.p : [] };
       const pOk = Array.isArray(s.p) && s.p.length >= 3 && s.p.length % 3 === 0 && s.p.every(v => typeof v === 'number' && isFinite(v));
@@ -4116,6 +4144,7 @@ function klmBirlestir(a, b) {
   }
   o.s = Object.values(byId).filter(s => !(o.del[s.id] > (s.r || s.t))).sort((x, y) => x.t - y.t || (x.id < y.id ? -1 : 1));
   o.s.forEach(s => { if (o.del[s.id]) delete o.del[s.id]; });
+  if (a._eski || b._eski) { const j = new Set(); o._eski = arr(a._eski).concat(arr(b._eski)).filter(q => { const k = JSON.stringify(q); if (j.has(k)) return false; j.add(k); return true; }); }
   const yeni = (b.t || 0) > (a.t || 0) ? b : a;
   o.zemin = yeni.zemin; o.sayfa = Math.max(a.sayfa, b.sayfa); o.t = Math.max(a.t, b.t);
   return o;
@@ -4123,7 +4152,14 @@ function klmBirlestir(a, b) {
 const klmNot = () => KLM.key ? KLM.notlar[KLM.key] : null;
 function klmYukle(key) {
   if (KLM.notlar[key] || KLM.yuk[key]) return KLM.yuk[key] || Promise.resolve(KLM.notlar[key]);
-  KLM.yuk[key] = klmOku(key).then(v => { KLM.notlar[key] = klmTemiz(v, key); return KLM.notlar[key]; })
+  KLM.yuk[key] = klmOkuG(key).then(v => {
+    if (v === KLM_HATA) {   // okunamadı: boş kayıt sanılmasın; bellek boş başlar, kaydetmeden önce disk her seferinde katılır
+      KLM.notlar[key] = klmYeni(key); KLM.notlar[key]._okunmadi = true;
+      setTimeout(() => klmDiskKat(key).then(r => { if (r !== KLM_HATA) { delete KLM.notlar[key]._okunmadi; if (r && OKI.secs.length) okiPlanla(); } }), 1500);
+      return KLM.notlar[key];
+    }
+    KLM.notlar[key] = klmTemiz(v, key); return KLM.notlar[key];
+  })
     .finally(() => { delete KLM.yuk[key]; });
   return KLM.yuk[key];
 }
@@ -4562,6 +4598,7 @@ function b64(u8) { let s = ''; for (let i = 0; i < u8.length; i += 0x8000) s += 
 function unb64(s) { const b = atob(s), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
 async function klmDisa() {
   if (KLM.kayT) await klmKaydet();
+  if (OKI.kayT || OKI.kirli.size) await okiKaydet();
   const hepsi = await klmHepsi(), keys = Object.keys(hepsi).filter(k => hepsi[k] && arr(hepsi[k].s).length);
   if (!keys.length) return null;
   const o = {}; keys.forEach(k => { o[k] = hepsi[k]; });
@@ -4675,7 +4712,7 @@ const OKI_KAL = { kalem: [0.1, 0.16, 0.26], fos: [0.85, 1.2, 1.6] };   // em
 const OKI_TH = 1024;   // karo yüksekliği (CSS px)
 const OKI = { acik: false, bar: null, secs: [], undo: [], redo: [], kirli: new Set(), kayT: null, ciz: null, pan: null, ro: null, canli: null, raf: 0, rafC: 0, rafK: 0, duzT: 0, harf: new WeakMap(), mut: new WeakMap(), kat: new WeakMap(), ak: null, durum: '', ipucu: false,
   hizala: AYAR.okiHizala === true, kalemOturum: false, duzMs: 420,   // duzMs: düz çizgi tanıma bekleme süresi
-  hamVar: typeof window !== 'undefined' && 'onpointerrawupdate' in window };
+  hamVar: typeof window !== 'undefined' && 'onpointerrawupdate' in window, olc: [], solT: 0 };
 const okiAnahtar = sec => AKTIF + '/oku/' + sec;
 const okiSecId = art => art.id.slice(4);
 const okiSecler = () => [...document.querySelectorAll('#view article.sec[id^="sec-"]')];
@@ -4860,7 +4897,7 @@ function okiKarolar(art, zorla) {
   const bos = !st.mut.length && !st.kut.length;
   if (bos && !st.k.size) return;
   const H = art.clientHeight, W = art.clientWidth, top = art.getBoundingClientRect().top + art.clientTop, vh = window.innerHeight || 800;
-  const ilk = Math.max(0, Math.floor((-top - vh * 0.75) / OKI_TH)), son = Math.min(Math.ceil(H / OKI_TH) - 1, Math.floor((-top + vh * 1.75) / OKI_TH));
+  const ilk = Math.max(0, Math.floor((-top - vh * 1.25) / OKI_TH)), son = Math.min(Math.ceil(H / OKI_TH) - 1, Math.floor((-top + vh * 2.25) / OKI_TH));   // ön yükleme payı: hızlı kaydırmada boş karo görünmesin
   for (const [t, k] of st.k) if (bos || t < ilk || t > son) { okiKaroBirak(k); st.k.delete(t); }
   if (bos) return;
   for (let t = ilk; t <= son; t++) { const k = st.k.get(t); if (zorla || !k || k.v !== st.v || k.W !== W || k.H !== H) okiKaroCiz(art, st, t, W, H); }
@@ -4888,31 +4925,37 @@ function okiKaroCiz(art, st, t, W, H) {
   const ck = kur('k', ks.length);
   if (ck) ks.forEach(a => klmCizgi(ck, a, koyu));
 }
-function okiVurgula(hl) {
+/* Kalem 3: kelime aralıkları artık CSS Custom Highlight API ile DEĞİL, her tarayıcıda aynı yoldan karo tuvaline
+   dikdörtgen olarak boyanır. Kalem 1 kayıtlarının tamamı ve "Metne hizala" sonuçları yalnız bu API ile görünüyordu;
+   iPad Safari'de görünmemelerinin ortak paydası buydu (serbest çizgiler tuvalde → görünüyordu). Eski kalıntı vurgular temizlenir. */
+function okiVurgula() {
   if (!okiHlVar()) return;
-  const by = {}; hl.forEach(([s, r]) => (by[s.c] || (by[s.c] = [])).push(r));
-  Object.keys(KLM_FOS).forEach(c => { const ad = 'oki-' + c; try { if (by[c]) CSS.highlights.set(ad, new Highlight(...by[c])); else CSS.highlights.delete(ad); } catch (e) { /* yok */ } });
+  Object.keys(KLM_FOS).forEach(c => { try { CSS.highlights.delete('oki-' + c); } catch (e) { /* yok */ } });
 }
 function okiSecCiz(art) {
-  const n = KLM.notlar[okiAnahtar(okiSecId(art))], [ox, oy] = okiOrj(art), mut = [], kut = [], hl = [], gk = [], api = okiHlVar();
+  const n = KLM.notlar[okiAnahtar(okiSecId(art))], mut = [], kut = [], hl = [], gk = [];
+  /* İşaretli bölüm content-visibility ile atlanmasın: atlanan (ekran dışı) içerikte Safari harf kutusu vermeyebilir → çizgi düşerdi. */
+  art.classList.toggle('oki-var', !!(n && n.s.length));
+  const [ox, oy] = okiOrj(art); let eksik = 0;
   if (n) for (const s of n.s) {
     const bl = art.querySelector('[data-bi="' + s.b + '"]'); if (!bl) continue;   // hızlı kipte gizli blok
     if (s.g && !(s.L && s.p.length && s.o != null && okiAyniDuzen(bl, s))) {   // kelime aralığı (düzen değiştiyse serbest fosforlu da)
-      const r = okiAralik(bl, s.g[0], s.g[1]); if (!r) continue;
+      const r = okiAralik(bl, s.g[0], s.g[1]); if (!r) { eksik++; continue; }
       hl.push([s, r]);
       const ks = [...r.getClientRects()].filter(k => k.width && k.height).map(k => [k.left - ox, k.top - oy, k.width, k.height]);
+      if (!ks.length) eksik++;
       gk.push([s, ks]);
-      if (!api) ks.forEach(k => kut.push([s, ...k]));
+      ks.forEach(k => kut.push([s, ...k]));
       continue;
     }
-    const a = okiMutlak(s, bl, ox, oy); if (a) { a.b = okiKutuP(a); mut.push(a); }
+    const a = okiMutlak(s, bl, ox, oy); if (a) { a.b = okiKutuP(a); mut.push(a); } else eksik++;
   }
   OKI.mut.set(art, mut);
-  const st = okiKat(art); st.mut = mut; st.kut = kut; st.hl = hl; st.gk = gk; st.v++;
+  const st = okiKat(art); st.mut = mut; st.kut = kut; st.hl = hl; st.gk = gk; st.eksik = eksik; st.v++;
   art.querySelectorAll(':scope > canvas.oki-cv').forEach(cv => { if (![...st.k.values()].some(k => k.k === cv || k.f === cv)) cv.remove(); });
   okiKarolar(art, true);
 }
-function okiVurgulaHepsi() { const hl = []; OKI.secs.forEach(a => { const st = OKI.kat.get(a); if (st && a.isConnected) hl.push(...st.hl); }); okiVurgula(hl); }
+function okiVurgulaHepsi() { okiVurgula(); }
 function okiHepsiniCiz() {
   OKI.raf = 0; OKI.harf = new WeakMap(); KLM_TEMA = null;
   OKI.secs.forEach(art => { if (art.isConnected) okiSecCiz(art); });
@@ -4923,7 +4966,14 @@ function okiPlanla() { if (!OKI.raf && !OKI.ciz) OKI.raf = requestAnimationFrame
 /* Kaydırınca yalnız karoların varlığı güncellenir (çizgi hesapları yeniden yapılmaz). */
 function okiKaydir() {
   if (OKI.rafK || !OKI.secs.length) return;
-  OKI.rafK = requestAnimationFrame(() => { OKI.rafK = 0; OKI.secs.forEach(a => { const st = OKI.kat.get(a); if (st && (st.mut.length || st.kut.length || st.k.size)) okiKarolar(a, false); }); });
+  OKI.rafK = requestAnimationFrame(() => {
+    OKI.rafK = 0; const vh = window.innerHeight || 800;
+    OKI.secs.forEach(a => {
+      const st = OKI.kat.get(a); if (!st || !a.isConnected) return;
+      if (st.eksik && performance.now() - (st.eT || 0) > 400) { const r = a.getBoundingClientRect(); if (r.bottom > -vh && r.top < vh * 2) { st.eT = performance.now(); okiSecCiz(a); return; } }   // geometrisi alınamamış çizgi: yaklaşınca yeniden hesapla
+      if (st.mut.length || st.kut.length || st.k.size) okiKarolar(a, false);
+    });
+  });
 }
 window.addEventListener('scroll', okiKaydir, { passive: true });
 /* ---------- Canlı mürekkep: görünüm alanına sabit katman ----------
@@ -4931,7 +4981,12 @@ window.addEventListener('scroll', okiKaydir, { passive: true });
    her karede temizlenir. Fosforluda iki tuval de opak; saydamlık ve çarpma karışımı kapsayıcıda → koyulaşma yok. */
 function okiCanliKur(c) {
   let w = OKI.canli;
-  if (!w) { w = OKI.canli = document.createElement('div'); w.className = 'oki-canli'; w.setAttribute('aria-hidden', 'true'); w.innerHTML = '<canvas></canvas><canvas></canvas>'; }
+  if (!w) {
+    w = OKI.canli = document.createElement('div'); w.className = 'oki-canli'; w.setAttribute('aria-hidden', 'true'); w.innerHTML = '<canvas></canvas><canvas></canvas>';
+    /* desynchronized: true denendi (Kalem 3): kompozitörü atladığı için kapsayıcının saydamlık/çarpma karışımını
+       bozuyor (canlı fosforlu opak görünüp bırakınca değişiyordu) → kullanılmıyor. */
+  }
+  clearTimeout(OKI.solT); w.style.transition = ''; w.style.opacity = '';
   w.classList.toggle('oki-f', c.s.a === 'f');
   if (w.parentNode !== document.body) document.body.appendChild(w);
   const cw = w.clientWidth || window.innerWidth, ch = w.clientHeight || window.innerHeight;
@@ -4956,6 +5011,8 @@ function okiCanliKare() {
   else { for (let i = c.yaz; i <= n - 3; i++) klmParca(ca, p, i, n, s.w); c.yaz = Math.max(c.yaz, n - 2); }
   cb.setTransform(1, 0, 0, 1, 0, 0); cb.clearRect(0, 0, b.width, b.height);
   cb.setTransform(d, 0, 0, d, tx, ty); okiStil(cb, s, koyu);
+  if (c.olayT) { const g = performance.now() - c.olayT; OKI.olc.push(g); if (OKI.olc.length > 240) OKI.olc.shift(); c.olayT = 0; }
+  if (fos && OKI.hizala && !c.duz) okiOnizle(c, cb, ox, oy);   // Metne hizala: altındaki kelimeler canlı boyanır
   const lx = p[n * 3 - 3], ly = p[n * 3 - 2], lp = p[n * 3 - 1], uc = [];
   if (!c.duz) { if (c.ham && Math.hypot(c.ham[0] - lx, c.ham[1] - ly) > 0.3) uc.push(c.ham); if (c.tahmin) uc.push(...c.tahmin); }
   if (fos) {
@@ -4970,7 +5027,28 @@ function okiCanliKare() {
     uc.forEach(u => { cb.lineWidth = s.w * klmBasinc(u[2] != null ? u[2] : lp); cb.beginPath(); cb.moveTo(px, py); cb.lineTo(u[0], u[1]); cb.stroke(); px = u[0]; py = u[1]; });
   }
 }
-function okiCanliKaldir() { if (OKI.rafC) cancelAnimationFrame(OKI.rafC); OKI.rafC = 0; if (OKI.canli) OKI.canli.remove(); }
+function okiCanliKaldir(yumusak) {
+  if (OKI.rafC) cancelAnimationFrame(OKI.rafC); OKI.rafC = 0; const w = OKI.canli; if (!w) return;
+  clearTimeout(OKI.solT);
+  if (!yumusak) { w.style.transition = ''; w.style.opacity = ''; w.remove(); return; }
+  /* hizala: kalıcı kelime vurgusu altta hazır; mürekkep üstünde kısa sürede söner → sıçrama yok */
+  w.style.transition = 'opacity .16s ease-out'; w.style.opacity = '0';
+  OKI.solT = setTimeout(() => { if (!OKI.ciz) w.remove(); w.style.transition = ''; w.style.opacity = ''; }, 180);
+}
+/* Metne hizala önizlemesi: çizginin değdiği kelime aralıkları (bitince oturacağı yer) hafifçe boyanır.
+   Hesap ~70 ms'de bir (imleç sorguları pahalı); kutular bölüm koordinatında saklanır, her karede çizilir. */
+function okiOnizle(c, cb, ox, oy) {
+  const now = performance.now(), p = c.s.p;
+  if (!c.onT || now - c.onT > 70 || c.onN !== p.length) {
+    c.onT = now; c.onN = p.length; c.on = [];
+    const P = []; for (let i = 0; i < p.length; i += 3) P.push([p[i] + ox, p[i + 1] + oy]);
+    if (c.ham) P.push([c.ham[0] + ox, c.ham[1] + oy]);
+    const fis = okiIsabet(c.art, P);
+    if (fis.ok) Object.values(fis.hit).forEach(h => { const g = okiKelime(h), r = g && okiAralik(h.bl, g[0], g[1]); if (r) for (const k of r.getClientRects()) if (k.width && k.height) c.on.push([k.left - ox, k.top - oy, k.width, k.height]); });
+  }
+  if (!c.on || !c.on.length) return;
+  cb.save(); cb.globalAlpha = 0.55; c.on.forEach(([x, y, w, h]) => cb.fillRect(x, y - 1, w, h + 2)); cb.restore();
+}
 
 /* ---------- Kayıt ---------- */
 function okiKirli(key) {
@@ -4981,8 +5059,18 @@ function okiKirli(key) {
 function okiKaydet() {
   clearTimeout(OKI.kayT); OKI.kayT = null;
   const ks = [...OKI.kirli]; OKI.kirli.clear();
-  return Promise.all(ks.map(k => KLM.notlar[k] ? klmYaz(k, JSON.parse(JSON.stringify(KLM.notlar[k]))) : true))
-    .then(r => { const ok = r.every(Boolean); okiDurum(ok ? 'Kaydedildi' : 'Kaydedilemedi'); if (!ok && !klmKaydet.uyar) { klmKaydet.uyar = true; toast('Kalem notları bu tarayıcıda kaydedilemiyor (gizli pencere ya da site verisi kapalı).'); } });
+  /* Yazmadan önce diskteki kayıt katılır: bellekte eksik kalan (okunamamış, başka sekmede eklenmiş) eski çizgiler ezilmez.
+     Disk okunamazsa o bölüm YAZILMAZ (kirli kalır, sonra yeniden denenir). */
+  let yeniden = false;
+  return Promise.all(ks.map(async k => {
+    if (!KLM.notlar[k]) return true;
+    const r = await klmDiskKat(k);
+    if (r === KLM_HATA) { OKI.kirli.add(k); return false; }
+    if (r) yeniden = true;
+    delete KLM.notlar[k]._okunmadi;
+    return klmYaz(k, JSON.parse(JSON.stringify(KLM.notlar[k])));
+  }))
+    .then(r => { const ok = r.every(Boolean); if (yeniden && OKI.secs.length) okiPlanla(); if (OKI.kirli.size && !OKI.kayT) OKI.kayT = setTimeout(okiKaydet, 3000); okiDurum(ok ? 'Kaydedildi' : 'Kaydedilemedi'); if (!ok && !klmKaydet.uyar) { klmKaydet.uyar = true; toast('Kalem notları bu tarayıcıda kaydedilemiyor (gizli pencere ya da site verisi kapalı).'); } });
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && OKI.kayT) okiKaydet(); });
 window.addEventListener('pagehide', () => { if (OKI.kayT) okiKaydet(); });
@@ -5075,7 +5163,7 @@ function okiHareket(e) {
   const c = OKI.ciz; if (!c || c.id !== e.pointerId) return;
   e.preventDefault();
   if (!c.hamVar) okiNoktalar(c, e);
-  if (!c.silgi) { okiTahmin(c, e); okiCanliCiz(); }
+  if (!c.silgi) { okiTahmin(c, e); if (!c.olayT) c.olayT = performance.now() - Math.max(0, performance.now() - e.timeStamp); okiCanliCiz(); }
 }
 function okiIptal() { clearTimeout(OKI.duzT); OKI.ciz = null; okiCanliKaldir(); document.body.classList.remove('klm-ciziyor'); }
 function okiBirak(e) {
@@ -5095,7 +5183,7 @@ function okiBirak(e) {
   yeni.forEach(([key, s]) => { const n = KLM.notlar[key] || (KLM.notlar[key] = klmYeni(key)); n.s.push(s); okiKirli(key); });
   if (yeni.length) { OKI.undo.push({ t: 'ekle', ss: yeni }); if (OKI.undo.length > 300) OKI.undo.shift(); OKI.redo = []; }
   okiSecYenile(c.art);
-  okiCanliKaldir();   // kalıcı karo aynı karede çizildi → titreme yok
+  okiCanliKaldir(yeni.some(([, x]) => x.g && !x.p.length));   // kalıcı karo aynı karede çizildi → titreme yok; kelimeye oturduysa yumuşak geçiş
   okiBarCiz(); klmSonra();
 }
 /* Silgi yolu: hızlı harekette de araya düşen çizgiler kaçmasın (4 px adım). */
@@ -5205,7 +5293,8 @@ window.addEventListener('resize', () => { if (OKI.secs.length) okiPlanla(); });
 try { new MutationObserver(() => { if (OKI.secs.length) { okiPlanla(); if (OKI.acik) okiBarCiz(); } }).observe(document.documentElement, { attributes: true }); } catch (e) { /* yok */ }
 try { document.fonts.ready.then(() => { if (OKI.secs.length) okiPlanla(); }); } catch (e) { /* yok */ }
 Object.assign(ACT, { 'oku-kalem': () => okiAc(!OKI.acik) });
-window.RATIO_OKI = { OKI, okiOrj, KLM, okiAnahtar, okiHepsiniCiz };   // testler için (arac/oki_test.js, arac/kalem2_test.js)
+window.RATIO_OKI = { OKI, okiOrj, KLM, okiAnahtar, okiHepsiniCiz, klmDiskKat, KLM_HATA, klmDisa,
+  vurgular: c => { const o = []; OKI.secs.forEach(a => { const st = OKI.kat.get(a); if (st && a.isConnected) st.hl.forEach(([s, r]) => { if (s.c === c) o.push(r); }); }); return o.length ? o : null; } };   // testler için (arac/oki_test.js, arac/kalem2_test.js)
 /* ================= 13c. ÇIKMIŞ KARTLARI =================
    Ders başına bir deste: o dersin cevabı olan çıkmış, pratik ve haftalık soruları (ek: deneme, son tekrar,
    resmî cevabı olmayanlar). Ön yüz soru, arka yüz sınavda yazılacak cevap: katmandaki `ckart` varsa onun
