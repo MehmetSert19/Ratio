@@ -1,0 +1,1180 @@
+{
+ "id": "d7",
+ "no": 7,
+ "ad": "Borca aykırılık: tazminat, kusur, yardımcı, imkânsızlık",
+ "alt": "Borç ifa edilmediğinde hangi davanın açılacağını, olumlu ve olumsuz zararın kaç lira olduğunu ve kaydın borçluyu kurtarıp kurtarmadığını yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  26,
+  27,
+  28,
+  29,
+  30
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Tamirci çırağı: kırdı ve çaldı",
+   "x": "Musluğunu tamire gelen çırak önce lavaboyu kırıyor, çıkarken de masadaki saatini cebine atıyor. Ustası “ben bu çırağı özenle seçtim, referansı var” diyor. Usta lavaboyu öder mi? Peki saati? Aynı çırak, aynı ev, aynı on dakika; ama iki farklı madde.",
+   "c": "Lavaboyu öder, özen kanıtı işe yaramaz (TBK 116); saat borcun ifasında değil, yalnız ifa vesilesiyle çalındığından 116 uygulanmaz."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Borç ifa edilmedi: ne istenir?",
+   "adim": [
+    {
+     "s": "İfa hâlâ mümkün mü?",
+     "e": "devam",
+     "h": "Borçlu sorumluysa TBK 112, değilse 136"
+    },
+    {
+     "s": "Kötü ifa ya da koruma yükümü ihlali mi?",
+     "e": "Tazminat (112)",
+     "h": "devam"
+    },
+    {
+     "s": "Borçlu temerrüde düştü mü?",
+     "e": "devam",
+     "h": "Yalnız ifa davası"
+    },
+    {
+     "s": "Karşılıklı sözleşme mi?",
+     "e": "İfa, vazgeçme ya da dönme (125)",
+     "h": "İfa + gecikme tazminatı"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Satıcı malı vermiyor ama verebilecek durumda. Alıcı kural olarak doğrudan tazminat isteyebilir.",
+    "d": false,
+    "x": "İfa mümkünken asıl yol ifa davasıdır. Tazminata ancak imkânsızlıkta ya da kanunun izin verdiği hâllerde geçilir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "100.000'e aldığın malı satıcı vermedi, 125.000'e başkasından aldın. Bu arada 110.000'lik teklifi reddetmiştin. Sözleşme geçerliyse zararın?",
+    "o": [
+     "15.000",
+     "25.000",
+     "10.000",
+     "125.000"
+    ],
+    "a": 1,
+    "x": "Geçerli sözleşmede ifa çıkarı: 125 − 100. Hükümsüz olsaydı 125 − 110 = 15.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "bosluk",
+    "s": "Borca aykırılıkta kusursuzluğunu ____ ispatlar.",
+    "a": "borçlu",
+    "o": [
+     "borçlu",
+     "alacaklı",
+     "hâkim"
+    ],
+    "x": "TBK 112 kusur karinesi kurar. Haksız fiilden en önemli farkı budur.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "“Ağır kusurumdan sorumlu olmam” kaydı geçerlidir.",
+    "d": false,
+    "x": "Kendi ağır kusurundan önceden kurtulamazsın (TBK 115/1). Hafif kusur için kural olarak olur.",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "“Yardımcılarımın hiçbir kusurundan sorumlu değilim” kaydı kural olarak geçerlidir.",
+    "d": true,
+    "x": "TBK 116/2 yardımcının ağır kusurunu da kapsar. İzinle yürütülen uzmanlık işinde ise geçersizdir.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "esle",
+    "s": "Olayı imkânsızlık ya da kusur kurumuyla eşleştir",
+    "c": [
+     [
+      "Fabrikada kazan patladı",
+      "Beklenmedik hâl"
+     ],
+     [
+      "Depoyu sel götürdü",
+      "Mücbir sebep"
+     ],
+     [
+      "Satıcı malı başkasına devretti",
+      "Kusurlu imkânsızlık"
+     ],
+     [
+      "Badanacı halıyı kirletti",
+      "Koruma yükümü ihlali"
+     ]
+    ],
+    "x": "Dışsal ve kaçınılmazsa mücbir sebeptir.",
+    "b": "b3"
+   },
+   {
+    "id": "w7",
+    "t": "sira",
+    "s": "Tazminat davasında ispatlayacaklarını sırala",
+    "o": [
+     "Borç ifa edilmedi",
+     "Zarar doğdu",
+     "Uygun illiyet var",
+     "Borçlu kusursuzluğunu ispatlayamadı"
+    ],
+    "x": "İlk üçü alacaklıda, sonuncusu borçluda.",
+    "b": "b2"
+   },
+   {
+    "id": "w8",
+    "t": "sec",
+    "s": "Dönme ile feshin farkı nedir?",
+    "o": [
+     "İkisi de geçmişe etkili",
+     "Dönme geçmişe, fesih ileriye",
+     "Dönme ileriye, fesih geçmişe",
+     "Fark yok"
+    ],
+    "a": 1,
+    "x": "Ani edimde dönme, ifasına başlanmış sürekli ilişkide fesih.",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Culpa in contrahendo",
+     "Yetkisiz temsil",
+     "Sözleşmeden dönme",
+     "Kusurlu imkânsızlık"
+    ],
+    "a": 3,
+    "x": "Kusurlu imkânsızlıkta olumlu zarar istenir; ötekilerde olumsuz zarar.",
+    "b": "b2"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Genel bakış, ifa davası, cebri icra",
+   "k": [
+    26
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "İfa edilmeme hiç ifa etmeyi ve kötü ifayı kapsar; ifa mümkünken alacaklının yolu ifa davasıdır, tazminata ancak imkânsızlıkta ya da kanunun izin verdiği hâllerde (TBK 125) geçilir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "İfa davası",
+      "Tazminat",
+      "İfa yerine tazminat / dönme"
+     ],
+     "sat": [
+      [
+       "İmkânsız",
+       "Yok",
+       "**Var** (112)",
+       "—"
+      ],
+      [
+       "Kötü ifa, koruma yükümü ihlali",
+       "—",
+       "Var",
+       "—"
+      ],
+      [
+       "Gecikme, temerrüt **yok**",
+       "Var",
+       "Gecikme tazminatı **yok**",
+       "Yok"
+      ],
+      [
+       "Temerrüt, tek taraflı borç",
+       "Var",
+       "Gecikme tazminatı",
+       "Yok"
+      ],
+      [
+       "Temerrüt, karşılıklı sözleşme",
+       "Var",
+       "Var",
+       "**Var** (125)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İfa davası**: yalnız **muacceliyet** ve ifa imkânı; kusur ve temerrüt aranmaz. Tazminat davasına borçlu **ifayı arz ederek** itiraz eder. **Terditli** dava olur (“mümkünse ifa, değilse tazminat”). **Açılamaz**: dürüstlük kuralı (hayatı tehlikeye sokan şahsi edim; aşırı külfet: sattığı demiri evinde kullanan satıcı), seçimlik hak kullanılmışsa, bazı yan borçlar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Edim",
+      "Cebri icra"
+     ],
+     "sat": [
+      [
+       "**Para**",
+       "Haciz, iflas, rehnin paraya çevrilmesi; ilam şart değil"
+      ],
+      [
+       "**Taşınır**",
+       "Mal alınıp verilir (İİK 24); borçluda yoksa bedel = tazminat"
+      ],
+      [
+       "**Taşınmaz** mülkiyeti",
+       "Gerek yok: hüküm kesinleşince hak geçer (TMK 716)"
+      ],
+      [
+       "**Yapma**",
+       "Yok (yazarlar); İİK 343'teki **3 aya kadar** tazyik hapsi baskıdır, başkasına yaptırma tazminattır"
+      ],
+      [
+       "**Yapmama**",
+       "Yok: tazminat (113/2), aykırı durumun kaldırılması (113/3)"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 112",
+     "b": "Genel giderim",
+     "x": "Borç hiç ya da gereği gibi ifa edilmezse borçlu, kendisine hiçbir kusur yüklenemeyeceğini ispat etmedikçe zararı giderir."
+    }
+   ],
+   "karistirma": [
+    "**Gecikmiş** ifayı kural olarak kabule mecbursun. Miktar, nitelik ya da yer bakımından **uygun olmayanı** reddedebilirsin: reddedersen hiç ifa edilmeme, kabul edersen kötü ifa."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Temerrüt yoksa gecikme tazminatı istenir mi?",
+    "c": "İstenmez; yalnız ifa davası açılır."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Tazminat: şartlar, olumlu ve olumsuz zarar",
+   "k": [
+    27
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Borçlu kusursuzluğunu ispat etmedikçe zararı öder (TBK 112); olumlu ve olumsuz zarar birlikte istenemez.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Hiç ya da gereği gibi ifa etmeme**: hiç ifada alacaklı yalnız ileri sürer; **kötü ifayı** alacaklı ispatlar.",
+      "**Zarar ve uygun illiyet**: alacaklıda; miktar ispatlanamazsa hâkim takdir eder (50/2).",
+      "**Kusur**: karine; **borçlu** kusursuzluğunu ispatlar."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "100.000'e aldı, 110.000 teklifini reddetti, sonra 125.000'e aldı",
+      "Hesap",
+      "Zarar"
+     ],
+     "sat": [
+      [
+       "Sözleşme **hükümsüz**: olumsuz zarar (güven çıkarı)",
+       "125 − 110",
+       "**15.000**"
+      ],
+      [
+       "Sözleşme **geçerli**, ifa yok: olumlu zarar (ifa çıkarı)",
+       "125 − 100",
+       "**25.000**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Olumsuz zarar hâlleri**: 35 (yanılma), 47 (yetkisiz temsil), _culpa in contrahendo_, 125/3 (dönme). Olumludan **fazla olabilir**; istisnaen olumluya kadar (35/2, 47/2). **Fiili zarar / yoksun kalınan kâr** ayrımı bununla çaprazlanır. **Manevi** zarar 114/2 yollamasıyla 56, 58 kıyasen; zamanaşımı 146."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Hesap yöntemi: trampa (daire 300.000, otomobil 400.000; otomobil kusurla yok oldu)",
+     "sol": "Değişim teorisi",
+     "sag": "Fark teorisi",
+     "sat": [
+      [
+       "Ne istenir?",
+       "Otomobilin değeri 400.000",
+       "Yalnız fark 100.000"
+      ],
+      [
+       "Kendi borcun",
+       "Sürer: daireyi verirsin",
+       "Biter"
+      ],
+      [
+       "Kim savunur?",
+       "Öz: 125/2'de",
+       "Oğuzman genel olarak; Öz 112'de"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Satımda fark teorisi kanunda**: satıcı temerrüdünde ikame alım bedeli − sözleşme bedeli (**somut**, 213/2) ya da vadedeki cari fiyat − sözleşme bedeli (**soyut**, 213/3); alıcı temerrüdünde 236. **Hesap tarihi**: fark teorisinde imkânsızlık tarihi, diğer zararlarda hüküm tarihi. **Denkleştirme**: uygun illiyet içindeki menfaat düşülür. **Kaim değer** (sigorta bedeli) kanunda yok; yazarlar: genel kural değil."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 114/2",
+     "b": "Yollama",
+     "x": "Haksız fiil sorumluluğuna ilişkin hükümler kıyas yoluyla sözleşmeye aykırılıkta da uygulanır."
+    }
+   ],
+   "karistirma": [
+    "“Hem keşke hiç tanışmasaydık hem keşke evlenseydik” denemez: iki zarar **hiçbir zaman** birlikte istenmez."
+   ],
+   "kanca": "Hükümsüzse güven, geçerliyse ifa.",
+   "sinav": "Rakam varsa önce “sözleşme geçerli mi?” diye sor; hesap kendiliğinden gelir.",
+   "yokla": {
+    "q": "Olumsuz zararda hangi teklifi esas alırsın?",
+    "c": "Güvenip reddettiğin, ispatladığın teklifi."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Kusur ve sorumsuzluk anlaşması",
+   "k": [
+    28
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Borçlu her kusurundan sorumludur (TBK 114); hafif kusurdan sorumsuzluk önceden kararlaştırılabilir, ağır kusurdan sorumsuzluk kesin hükümsüzdür (TBK 115/1).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Özen ölçüsü **objektiftir**; iş borçluya **yarar sağlamıyorsa** hafif değerlendirilir (114/1); bağışlayan yalnız ağır kusurdan sorumlu (294). **Kusursuzluk ispatı**: ayırt etme gücü yokluğu, borcu mazur olarak bilmeme, beklenmedik hâl ya da mücbir sebep, gereken bütün özen."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Beklenmedik hâl ile mücbir sebep",
+     "sol": "Beklenmedik hâl",
+     "sag": "Mücbir sebep",
+     "sat": [
+      [
+       "Dışsallık",
+       "Aranmaz (kazan patlaması)",
+       "Dışsal (yıldırım)"
+      ],
+      [
+       "Kaçınılmazlık",
+       "Borçlu için",
+       "Herkes için"
+      ],
+      [
+       "Beklenmedik hâlden de sorumlu borçluyu",
+       "Kurtarmaz",
+       "Kurtarır"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sorumsuzluk kaydı",
+      "Kendi fiili (115)",
+      "Yardımcının fiili (116)"
+     ],
+     "sat": [
+      [
+       "Hafif kusur",
+       "Geçerli",
+       "Geçerli"
+      ],
+      [
+       "**Ağır** kusur",
+       "**Kesin hükümsüz** (yalnız kayıt düşer)",
+       "**Geçerli** (116/2)"
+      ],
+      [
+       "**Hizmet** sözleşmesi",
+       "Hafifte de hükümsüz (115/2; yazarlar: yalnız işçi aleyhine)",
+       "İstisna yok"
+      ],
+      [
+       "**İzinli uzmanlık** (doktor, avukat, banka)",
+       "Hafifte de hükümsüz (115/3)",
+       "Her kusurda hükümsüz (116/3)"
+      ],
+      [
+       "Aykırılıktan **sonra**",
+       "Sulh ya da ibra: kast dahil geçerli",
+       "Geçerli"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kusursuz sorumluluk**: önceki aykırılığın beklenmeyen sonuçları (ödünç malı başkasına kullandırma 380/3, temerrüt 119); otelci ve ahır sahibi (576, 579: yalnız **mücbir sebep** kurtarır); ayıbın doğrudan zararı (229, 472); hakkaniyet (65 kıyasen). **Ağırlaştıran** anlaşmaların sınırı yalnız TBK 27 ve dürüstlük kuralı."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 114/1",
+     "b": "Kusurun derecesi",
+     "x": "Borçlu genel olarak her türlü kusurdan sorumludur; kapsam işin özel niteliğine göre belirlenir, iş borçluya yarar sağlamıyorsa daha hafif değerlendirilir."
+    },
+    {
+     "m": "TBK 115",
+     "b": "Sorumsuzluk anlaşması",
+     "x": "Ağır kusur için önceden yapılan anlaşma kesin hükümsüz; hizmet sözleşmesinde ve izinle yürütülen uzmanlık işinde hafif kusur için de."
+    }
+   ],
+   "karistirma": [
+    "Ağır kusurda yalnız **kayıt** düşer; borçlu 27/2 ile bütün sözleşmenin hükümsüzlüğünü ileri süremez."
+   ],
+   "kanca": "Kendi ağır kusuruna kayıt yok, yardımcınınkine var; izinli işte ikisine de yok.",
+   "sinav": "Hap kitabı: bankanın “çalışanımın kusurundan sorumlu değilim” kaydı.",
+   "yokla": {
+    "q": "Avukat, stajyerinin hafif kusuru için kayıt koydu. Geçerli mi?",
+    "c": "Hayır; izinli uzmanlık, TBK 116/3."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Yardımcı kişilerin fiili (TBK 116) ve yapma borcu (113)",
+   "k": [
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Borçlu, ifayı ya da hakkın kullanılmasını bıraktığı yardımcıların işi yürütürken verdiği zarardan, kendisi yapsa sorumlu olacağı ölçüde ve kurtuluş kanıtı olmaksızın sorumludur.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Yardımcı kullanılmış (ifa yardımcısı, ikame edilen); borçlunun **onayı** zorunlu ve yeterli.",
+      "Yardımcı kullanmak borca **aykırı değil** (aykırıysa 112).",
+      "Yardımcı **borca aykırı** davranışla zarar vermiş; yalnız **ifa vesilesiyle** işlenen fiil değil.",
+      "Borçlu bizzat yapsa sorumlu olurdu (**farazi** değerlendirme).",
+      "Geçerli **sorumsuzluk anlaşması** yok."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Madde"
+     ],
+     "sat": [
+      [
+       "Şoför taşıdığı eşyaya zarar verdi",
+       "**116**"
+      ],
+      [
+       "Şoför yoldaki otomobile çarptı",
+       "**66**"
+      ],
+      [
+       "Tamirci lavaboyu kırdı",
+       "**116**"
+      ],
+      [
+       "Tamirci çıkarken çaldı",
+       "116 **değil**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Organ** yardımcı değildir; mesafe satımında **taşıyıcı** ifa yardımcısı değildir (208/3)."
+    },
+    {
+     "t": "p",
+     "x": "**TBK 113/1**: yapma borcunda alacaklı, **masrafı borçluya ait** olmak üzere edimi kendisi ya da başkası eliyle yaptırmaya **izin** ister. Çoğunluk: aynen ifa, kusur aranmaz. Yazarlar: özel tazmin tarzı, kusura bağlı."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 116",
+     "b": "Yardımcı kişiler",
+     "x": "Borçlu, ifayı ya da hakkın kullanılmasını yardımcılarına kanuna uygun bırakmış olsa bile verdikleri zararı giderir. Sorumluluk önceden kaldırılabilir; izinli uzmanlık işinde kaldırılamaz."
+    },
+    {
+     "m": "TBK 113",
+     "b": "Yapma ve yapmama borcu",
+     "x": "Yapma borcunda masrafı borçluya ait ifa izni; yapmama borcunda tazminat ve aykırı durumun kaldırılması istenir."
+    }
+   ],
+   "karistirma": [],
+   "kanca": "Kırdıysa 116, çaldıysa değil.",
+   "sinav": "“(B) çırağı özenle seçtiğini ispatlarsa kurtulur mu?”",
+   "yokla": {
+    "q": "116'da borçlu “ben kusursuzum” diyerek kurtulur mu?",
+    "c": "Hayır; farazi kusura bakılır, özen kanıtı yok."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Zamanaşımı, yarışma, dönme ve fesih",
+   "k": [
+    29
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Aynı olay hem borca aykırılık hem haksız fiilse mağdur dilediğine dayanır; dönme geçmişe, fesih ileriye etkilidir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Tazminatın zamanaşımı**: yazarlara göre yeni borçtur; 146 uyarınca **borca aykırılık tarihinden 10 yıl**."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Yarışma: hangisi elverişli?",
+     "sol": "Borca aykırılık",
+     "sag": "Haksız fiil",
+     "sat": [
+      [
+       "Kusurun ispatı",
+       "Borçlu kusursuzluğunu (112)",
+       "Mağdur kusuru (49)"
+      ],
+      [
+       "Yardımcı",
+       "116: kurtuluş yok",
+       "66: özen ispatıyla"
+      ],
+      [
+       "Zamanaşımı",
+       "10 yıl (146)",
+       "2 / 10 yıl (72)"
+      ],
+      [
+       "Önceden daraltma",
+       "Mümkün (115, 116/2)",
+       "Kural olarak yok"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İki esas **karıştırılamaz** (kiralık arabayı ağaca çarpan kiracı)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Dönme",
+      "Fesih"
+     ],
+     "sat": [
+      [
+       "Etki",
+       "Geçmişe (_ex tunc_)",
+       "İleriye (_ex nunc_)"
+      ],
+      [
+       "İfa edilmiş edim",
+       "Geri istenir",
+       "Geri istenmez"
+      ],
+      [
+       "Alan",
+       "Ani edimli; ifasına **başlanmamış** sürekli",
+       "İfasına **başlanmış** sürekli (126)"
+      ],
+      [
+       "Tazminat",
+       "**Olumsuz**",
+       "**Olumlu**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Genel hükümlerde dönme: 98 (aciz), 110–111 (alacaklı yüzünden), 125 (borçlu temerrüdü); sonuçları yalnız **125/3**'te. Dava ve şekil gerekmez; iki taraf **tacirse** noter, taahhütlü mektup, telgraf ya da **KEP** (TTK 18/3). Yazarlar: kusurlu tam imkânsızlıkta dönme gerekmez, borç kendiliğinden söner."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 60",
+     "b": "Sebeplerin yarışması",
+     "x": "Sorumluluk birden çok sebebe dayanıyorsa hâkim, zarar gören aksini istemedikçe en iyi giderimi sağlayana göre karar verir."
+    }
+   ],
+   "karistirma": [],
+   "kanca": "Dön: sil baştan, olumsuz. Feshet: bundan sonra, olumlu.",
+   "sinav": "",
+   "yokla": {
+    "q": "İfasına hiç başlanmamış kirada fesih mi dönme mi?",
+    "c": "Dönme; TBK 126 başlanmış ilişkiler içindir."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Sorumlu olunan imkânsızlık, kötü ifa, culpa, öncelenmiş aykırılık",
+   "k": [
+    30
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Borçlunun sorumlu olduğu sonraki imkânsızlıkta TBK 112 uygulanır; yazarlara göre imkânsızlık, ifanın alacaklı açısından cebri icrayla elde edilemez hâle gelmesidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Baskın görüş",
+      "Yazarlar (Oğuzman/Öz)"
+     ],
+     "sat": [
+      [
+       "Bakış",
+       "Borçlu dilerse ifa edebiliyorsa imkânsızlık yok",
+       "Alacaklı kesinlikle **elde edemiyorsa** imkânsızlık"
+      ],
+      [
+       "İş görmede kesin ifa etmeme beyanı",
+       "Temerrüt: vade + ihtar + 125",
+       "**İmkânsızlık**: beyan anında 112, olumlu zarar"
+      ],
+      [
+       "Kusurlu imkânsızlıkta borç",
+       "Tazminata **dönüşür** (mübadele, vade beklenir)",
+       "**Sona erer**, yeni tazminat borcu (fark, vade beklenmez)"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "At–inek trampası, at (B)'nin kusuruyla öldü. Mübadele: (A) ineği verir, atın tam değerini ister. Fark: (A) ineği vermez, at daha değerliyse farkı ister."
+    },
+    {
+     "t": "fig",
+     "p": "borclar-b17",
+     "id": "bs051",
+     "cap": "Ders notu · Sonraki imkânsızlık: iki görüş"
+    },
+    {
+     "t": "p",
+     "x": "**Geçici** imkânsızlık kural olarak gecikmedir. **Kısmi**de alacaklı kısmi ifayı reddedip bütüne imkânsızlık hükümlerini uygular ya da mümkün kısmı alıp kalan için tazminat ister. **Ekonomik** imkânsızlık (okyanusta kaybolan yüzük) imkânsızlıktır; yalnız borçlu için beklenemezlik **138**'dir."
+    },
+    {
+     "t": "p",
+     "x": "**Kötü ifa**: ayıplı ifa, zapt, ek zarar, yan borç ihlali. Satım, eser, kirada ayıp hükümleri (219 vd., 474 vd.); 227/2 ve 475/2 genel hükümlere göre tazminatı saklı tutar."
+    },
+    {
+     "t": "p",
+     "x": "_Culpa in contrahendo_: çoğunluk ve Yargıtay **borca aykırılık** sayar: kusur karinesi, 116, **10 yıl**; tazminat yalnız **olumsuz** zarar."
+    },
+    {
+     "t": "p",
+     "x": "**Öncelenmiş aykırılık** (muacceliyetten önce ifa etmeyeceği belli): özel hükümler 98, 332, 390, 436, 473. Yazarlar: **yapma** borcunda açık beyan imkânsızlıktır; **verme** borcunda cebri icra mümkünse vade beklenir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Belirleyici olan kusur değil **sorumluluktur**: kusursuz borçlu da sorumlu olabilir (119).",
+    "Kesin ifa etmeme beyanı kötü ifa değil, ifadan **kaçınmadır**."
+   ],
+   "kanca": "",
+   "sinav": "“Usta 10 gün sonraki işten bugün vazgeçti. İş sahibi ne yapabilir?”",
+   "yokla": {
+    "q": "Usta işten önce “gelmiyorum” dedi. İki görüş?",
+    "c": "Baskın: vade + temerrüt + 125. Yazarlar: imkânsızlık, hemen 112."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 20",
+   "b": "b6",
+   "baslik": "İki kez satılan arsa, yanan röntgen",
+   "olay": "25.03.2015: (A), taşınmazını noterde (B)'ye satmayı vaat eder, şerh yoktur; altı ay sonra (C)'ye satıp tescil ettirir. (C), seri numaralı röntgen cihazını (D)'den 295.000 TL'ye alır (teslim 25.05). 21.05'te (D)'nin deposunda kaçak elektrikten çıkan yangında cihaz yanar. (C) aynısını 315.000'e alır, açılış iki ay gecikir, 5.000'er TL'lik altı hasta kaybeder, birine 10.000 TL ceza öder.",
+   "sorular": [
+    {
+     "s": "(B), (A)'dan ne ister?",
+     "kural": "Borçlunun sorumlu olduğu sonraki imkânsızlıkta tazminat (112). Şerhsiz vaat yeni malike ileri sürülemez.",
+     "uygula": "(A), parça borcunu devirle kendi kusuruyla imkânsızlaştırdı.",
+     "sonuc": "İfa istenemez; olumlu zararını ister.",
+     "dikkat": ""
+    },
+    {
+     "s": "(C), (D)'den ne kadar ister?",
+     "kural": "Olumlu zarar: uygun illiyet içindeki fiili zarar ve yoksun kalınan kazanç.",
+     "uygula": "Kaçak bağlantı (D)'nin sorumluluğundadır. 315 − 295 = 20.000; 6 × 5.000 = 30.000; ceza 10.000.",
+     "sonuc": "60.000 TL.",
+     "dikkat": "Yangın burada mücbir sebep değildir."
+    },
+    {
+     "s": "Cihazı sel götürseydi?",
+     "kural": "Sorumlu olunmayan imkânsızlıkta borç söner, karşı edim istenemez (136).",
+     "uygula": "Sel dışsal ve karşı konulamaz.",
+     "sonuc": "(D) borçtan kurtulur, 295.000'i isteyemez; gecikmeden bildirmelidir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kaçak elektrik 112, sel 136."
+  },
+  {
+   "id": "h2",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 21",
+   "b": "b4",
+   "baslik": "Hatalı iğne ve boş dekont",
+   "olay": "Ortopedist (B)'nin hemşiresi (C), hatalı iğneyle (A)'nın bacağında kalıcı işlev bozukluğuna yol açar. (A)'nın (D) Bankasındaki parasını bir çalışan zimmetine geçirmiştir; banka, sözleşmedeki “çalışanların kusurundan sorumlu değiliz” kaydına dayanır.",
+   "sorular": [
+    {
+     "s": "(B) sözleşmeden sorumlu mu?",
+     "kural": "Borçlu, rızasıyla ifaya katılan yardımcının borca aykırı fiilinden sorumludur (116/1).",
+     "uygula": "(C), tedavi borcunun ifasında, (B)'nin talimatıyla hareket etmiştir.",
+     "sonuc": "Sorumludur; kurtuluş kanıtı yoktur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Başka sebep var mı, hangisi önerilir?",
+     "kural": "TBK 66 ile 116 yarışır; hâkim en iyi giderimi seçer (60).",
+     "uygula": "116'da özen kanıtı yok; zamanaşımı vekâlette 5 yıl (147/b. 5), 66'da 2/10 yıl.",
+     "sonuc": "116'ya dayanması önerilir.",
+     "dikkat": "Sözleşmenin genel süresi 10 yıldır; vekâlette 5 yıl."
+    },
+    {
+     "s": "Banka kayda dayanabilir mi?",
+     "kural": "İzinle yürütülen uzmanlık işinde yardımcı için sorumsuzluk kaydı kesin hükümsüzdür (116/3).",
+     "uygula": "Bankacılık izne bağlıdır.",
+     "sonuc": "Dayanamaz, 116/1 uyarınca sorumludur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Hemşire 116, banka kaydı 116/3."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 16, Bölüm sonu sorusu",
+   "b": "b4",
+   "baslik": "Çırak: kırdı ve çaldı",
+   "olay": "Tamirci (B)'nin çırağı (C), (A)'nın musluğunu tamir ederken lavaboyu kırar, çıkarken bir saat çalar. (B), çırağı özenle seçtiğini ispatlar.",
+   "sorular": [
+    {
+     "s": "(B) lavaboyu öder mi?",
+     "kural": "Borcun ifasında verilen zarar 116'ya girer; kurtuluş kanıtı yoktur.",
+     "uygula": "Lavabo tamir yapılırken kırıldı.",
+     "sonuc": "Öder.",
+     "dikkat": ""
+    },
+    {
+     "s": "Saati öder mi?",
+     "kural": "Yalnız ifa vesilesiyle işlenen fiil 116 dışındadır; 66'da özen ispatı kurtarır.",
+     "uygula": "Hırsızlık borcun ihlali değildir.",
+     "sonuc": "116'ya göre ödemez; 66 uygulanırsa seçme, talimat ve denetim özenini ispatla kurtulabilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İfa sırasında 116, vesilesiyle değil."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 15, Bölüm sonu sorusu",
+   "b": "b2",
+   "baslik": "100 – 110 – 125",
+   "olay": "(A), (B)'den 100.000 TL'ye mal alır, (C)'nin 110.000'lik teklifini reddeder. Mal gelmeyince 125.000'e başkasından alır.",
+   "sorular": [
+    {
+     "s": "Sözleşme, (B)'nin bildiği bir sebeple hükümsüzse?",
+     "kural": "Culpa in contrahendo: olumsuz zarar.",
+     "uygula": "Güvenmeseydi 110.000'e alacaktı.",
+     "sonuc": "15.000 TL.",
+     "dikkat": "Reddettiği teklifi ispatlamalıdır."
+    },
+    {
+     "s": "Sözleşme geçerli, (B) ifa etmediyse?",
+     "kural": "Olumlu zarar (112).",
+     "uygula": "İfa edilseydi 100.000'e alacaktı.",
+     "sonuc": "25.000 TL.",
+     "dikkat": "İkisi toplanmaz."
+    }
+   ],
+   "akil": "Hükümsüz 15, geçerli 25."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 16, Kendini sına 2",
+   "b": "b3",
+   "baslik": "İki sorumsuzluk kaydı",
+   "olay": "Sözleşmede iki kayıt vardır: “Borçlu hiçbir kusurundan sorumlu değildir.” “Borçlu, yardımcılarının hiçbir kusurundan sorumlu değildir.” İş izne bağlı değildir.",
+   "sorular": [
+    {
+     "s": "Kayıtlar geçerli mi?",
+     "kural": "Kendi ağır kusuru için kayıt hükümsüz (115/1); yardımcının ağır kusuru için geçerli (116/2).",
+     "uygula": "İlk kayıt yalnız hafif kusur için ayakta kalır.",
+     "sonuc": "Birincisi kısmen, ikincisi bütünüyle geçerli.",
+     "dikkat": "İş avukatlık olsaydı ikisi de hafif kusurda bile hükümsüzdü (115/3, 116/3)."
+    }
+   ],
+   "akil": "Kendin hafife, yardımcın hepsine."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 17, Bölüm sonu sorusu",
+   "b": "b6",
+   "baslik": "Gelmeyeceğini söyleyen usta",
+   "olay": "Usta (U), 10 gün sonra yapacağı mutfak tadilatından bugün kesin olarak vazgeçtiğini bildirir.",
+   "sorular": [
+    {
+     "s": "İş sahibi ne yapabilir?",
+     "kural": "Baskın görüş: temerrüt yolu (117, 125). Yazarlar: iş görme cebri icrayla elde edilemez, imkânsızlık (112).",
+     "uygula": "Beyan kesindir, edim yapma borcudur.",
+     "sonuc": "Baskın görüşte vadeyi bekler ve seçimlik hakkını bildirir; yazarlara göre borç söner, hemen olumlu zararını ister.",
+     "dikkat": "Verme borcunda cebri icra mümkünse yazarlar da vadeyi bekletir."
+    }
+   ],
+   "akil": "Yapma + kesin ret: yazarlarda imkânsızlık."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · Bölüm 15, Bölüm sonu sorusu",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(A), (B)'den 100.000'e mal alır, 110.000'lik teklifi reddeder; sözleşme (B)'nin bildiği bir sebeple hükümsüz çıkar, (A) malı 125.000'e alır.",
+   "s": "(A) ne kadar ister?",
+   "c": [
+    {
+     "x": "25.000 TL. (B) sebebi bildiği için kusurludur; [[(A), sözleşme ifa edilseydi içinde olacağı duruma getirilmelidir]] (TBK 112). Reddedilen teklifin hesapta yeri yoktur.",
+     "d": false,
+     "n": "Hükümsüzlükte ifa çıkarı değil güven çıkarı istenir."
+    },
+    {
+     "x": "40.000 TL. [[(A) hem kaçırdığı teklif nedeniyle 15.000'i hem de fiyat farkı olarak 25.000'i isteyebilir]]; iki kalem farklı zararlara ilişkindir ve kusurlu (B) ikisini de öder.",
+     "d": false,
+     "n": "Olumlu ve olumsuz zarar birlikte istenemez."
+    },
+    {
+     "x": "15.000 TL. Sözleşme hükümsüz olduğundan olumsuz zarar istenir: 125.000 − 110.000. (A) reddettiği teklifi ispatlamalıdır; 25.000 olumlu zarardır.",
+     "d": true,
+     "n": "Zarar türünü geçerlilikten çıkarır ve hesabı yapar."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · Bölüm 16, Bölüm sonu sorusu",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Çırak, tamir sırasında lavaboyu kırar, çıkarken saat çalar. Usta, çırağı özenle seçtiğini ispatlar.",
+   "s": "Usta neden sorumludur?",
+   "c": [
+    {
+     "x": "İkisinden de sorumludur. [[Yardımcı, işyerinde bulunduğu sürece verdiği her zararla ustayı TBK 116'ya göre bağlar]]; özen ispatı lavabo için de saat için de sonuç doğurmaz.",
+     "d": false,
+     "n": "Yalnız ifa vesilesiyle işlenen hırsızlık 116'ya girmez."
+    },
+    {
+     "x": "Lavabodan 116 uyarınca sorumludur; özen ispatı işe yaramaz. Saat borcun ihlali değildir, 116 uygulanmaz; 66'ya gidilirse seçme, talimat ve denetim özenini ispatla kurtulabilir.",
+     "d": true,
+     "n": "İfa sırasında ile vesilesiyle ayrımını iki maddeye bağlar."
+    },
+    {
+     "x": "Hiçbirinden sorumlu değildir. Usta [[çırağını özenle seçtiğini ispatladığından]] hem sözleşme hem haksız fiil sorumluluğundan kurtulur; (A) zararını doğrudan çıraktan istemelidir.",
+     "d": false,
+     "n": "116'da kurtuluş kanıtı yoktur; 66'da da seçme özeni tek başına yetmez."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 21",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Banka, çalışanının zimmetine geçirdiği mevduat için sözleşmedeki “çalışan kusurundan sorumlu değiliz” kaydına dayanır.",
+   "s": "Kayıt geçerli mi?",
+   "c": [
+    {
+     "x": "Geçerlidir. TBK 116/2 [[yardımcının ağır kusuru için bile sorumsuzluk kaydına izin verir]]; (A) sözleşmeyi imzalayarak bu riski üstlenmiştir ve yalnız çalışana başvurabilir.",
+     "d": false,
+     "n": "Kural bu, ama izinle yürütülen uzmanlık işinde 116/3 uygulanır."
+    },
+    {
+     "x": "Hükümsüzdür, çünkü [[ağır kusura ilişkin her kayıt TBK 115/1'e aykırıdır]]. Çalışan hafif kusurlu olsaydı banka bu kayda dayanıp sorumluluktan kurtulabilirdi.",
+     "d": false,
+     "n": "115 borçlunun kendi kusuru içindir; burada 116/3 her kusurda kaydı düşürür."
+    },
+    {
+     "x": "Hükümsüzdür. Bankacılık izinle yürütülen uzmanlık faaliyetidir; TBK 116/3 yardımcıların fiili için sorumsuzluk anlaşmasını kesin hükümsüz sayar. Banka 116/1'den sorumludur.",
+     "d": true,
+     "n": "Kuralı değil özel istisnayı uygular."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 20",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Satıcının deposunda kaçak elektrikten çıkan yangında, satılmış seri numaralı cihaz yanar. Alıcı aynısını 20.000 TL pahalıya alır, 30.000 TL kazanç kaybeder.",
+   "s": "Alıcı ne ister?",
+   "c": [
+    {
+     "x": "Yalnız ödediği bedeli geri alır. Yangın beklenmedik hâldir; [[borç TBK 136 uyarınca sona erer]] ve satıcı kazanç kaybından sorumlu olmaz.",
+     "d": false,
+     "n": "Yangın satıcının kaçak bağlantısından çıktı; sorumlu olduğu imkânsızlıktır (112)."
+    },
+    {
+     "x": "TBK 112 uyarınca olumlu zararını ister. Satıcı imkânsızlıktan sorumludur; fiyat farkı fiili zarar, 30.000 TL yoksun kalınan kazançtır. Olumsuz zarar ayrıca istenemez.",
+     "d": true,
+     "n": "Sorumluluğu, zarar türünü ve kalemleri ayırır."
+    },
+    {
+     "x": "TBK 125 uyarınca [[önce uygun ek süre vermeli, sonra dönüp olumsuz zararını istemelidir]]. Ek süre vermeden yaptığı yeni alımın farkını ve kazanç kaybını isteyemez.",
+     "d": false,
+     "n": "İfa imkânsız; temerrüt yolu ve ek süre gerekmez."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Bölüm 17, Kendini sına 1",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Badanacı (B), işten bir hafta önce telefonla kesin olarak vazgeçtiğini bildirir.",
+   "s": "Yazarlara (Oğuzman/Öz) göre (A)'nın hakkı nedir?",
+   "c": [
+    {
+     "x": "İş görme borcunda ifa cebri icrayla elde edilemez; bu yüzden kesin beyan imkânsızlıktır. Borç o anda söner, (A) vadeyi beklemeden 112 uyarınca olumlu zararını ister.",
+     "d": true,
+     "n": "Yazarların imkânsızlık tanımını sonuca bağlar."
+    },
+    {
+     "x": "(A) vadeyi beklemeli, ihtarla (B)'yi temerrüde düşürmeli ve [[TBK 125'teki seçimlik haklardan birini bildirmelidir]]; borçlu dilerse işi yapabileceğinden imkânsızlıktan söz edilemez.",
+     "d": false,
+     "n": "Bu baskın görüştür, yazarların görüşü değil."
+    },
+    {
+     "x": "Beyan kötü ifadır. (A) hemen dönebilir ve [[yalnız olumsuz zararını isteyebilir]]; çünkü ifaya hiç başlanmamış sözleşmede ifa çıkarından söz edilemez.",
+     "d": false,
+     "n": "Kesin ret kötü ifa değil kaçınmadır; yazarlara göre olumlu zarar istenir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Bölüm 16, Kendini sına 4",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Dönme ile fesih nasıl ayrılır?",
+   "c": [
+    {
+     "x": "İkisi de sözleşmeyi [[bildirimden sonrası için sona erdirir]]. Fark tazminattadır: dönmede olumlu, fesihte olumsuz zarar istenir; dönme yalnız dava yoluyla kullanılır.",
+     "d": false,
+     "n": "Dönme geçmişe etkilidir, zararlar da tam terstir; dava gerekmez."
+    },
+    {
+     "x": "Dönme geçmişe etkilidir, edimler iade edilir ve olumsuz zarar istenir. Fesih ileriye etkilidir, eski edimler kalır ve olumlu zarar istenir. Fesih, ifasına başlanmış sürekli sözleşmededir (126).",
+     "d": true,
+     "n": "Etki, iade, zarar ve alan dörtlüsü tam."
+    },
+    {
+     "x": "Dönme geçmişe, fesih ileriye etkilidir. [[Sürekli sözleşmelerde her zaman fesih]], ani edimli sözleşmelerde her zaman dönme uygulanır; sürekli sözleşmenin ifasına başlanıp başlanmadığı önemsizdir.",
+     "d": false,
+     "n": "İfasına başlanmamış sürekli sözleşmede dönme olur."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 20",
+   "b": "b6",
+   "on": "Satış vaadi verip taşınmazı başkasına satan ne öder?",
+   "arka": [
+    "Kusurlu sonraki imkânsızlık: **olumlu zarar** (112)",
+    "Şerh yoksa yeni malike gidilmez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 20",
+   "b": "b6",
+   "on": "Cihaz kaçak elektrikten yandı / selde yok oldu. Madde?",
+   "arka": [
+    "Kaçak elektrik: **112**",
+    "Sel: **136**, borç söner, bedel istenemez, bildirim yükü"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 21",
+   "b": "b4",
+   "on": "Hemşirenin hatasından doktor hangi maddeyle sorumlu?",
+   "arka": [
+    "**116**: kurtuluş kanıtı yok",
+    "66 ile yarışır; 116 daha elverişli"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 21",
+   "b": "b3",
+   "on": "Bankanın çalışan kusuru için sorumsuzluk kaydı?",
+   "arka": [
+    "**Kesin hükümsüz** (116/3): izinli uzmanlık işi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 16, Bölüm sonu sorusu",
+   "b": "b4",
+   "on": "Çırak lavaboyu kırdı, saati çaldı. Usta?",
+   "arka": [
+    "Lavabo: **116**, özen kanıtı yok",
+    "Saat: 116 yok; 66'da özenle kurtulabilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 15, Kendini sına 2",
+   "b": "b2",
+   "on": "100'e aldın, 110'u reddettin, 125'e aldın. İki zarar?",
+   "arka": [
+    "Olumsuz (hükümsüz): **15**",
+    "Olumlu (geçerli): **25**",
+    "Birlikte istenmez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 15, Kendini sına 3",
+   "b": "b2",
+   "on": "Daire 300, otomobil 400; otomobil kusurla yok oldu. İki teori?",
+   "arka": [
+    "Değişim: 400 ister, daireyi verir",
+    "Fark: 100 ister, daireyi vermez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 27",
+   "b": "b2",
+   "on": "Olumsuz zarar istenen dört hâl?",
+   "arka": [
+    "35 yanılma · 47 yetkisiz temsil",
+    "Culpa in contrahendo · 125/3 dönme"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 28",
+   "b": "b3",
+   "on": "Sorumsuzluk kaydı ne zaman hafif kusurda da hükümsüz?",
+   "arka": [
+    "Hizmet sözleşmesi (115/2)",
+    "İzinli uzmanlık işi (115/3)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 28",
+   "b": "b3",
+   "on": "Mücbir sebebin beklenmedik hâlden farkı?",
+   "arka": [
+    "**Dışsal** ve **herkes için** kaçınılmaz",
+    "Beklenmedik hâlden de sorumlu borçluyu kurtarır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 29",
+   "b": "b4",
+   "on": "TBK 116'nın beş şartı?",
+   "arka": [
+    "Yardımcı var · kullanım borca uygun",
+    "Borca aykırı zarar · farazi kusur",
+    "Geçerli sorumsuzluk kaydı yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 29",
+   "b": "b5",
+   "on": "Sözleşme mi haksız fiil mi? Üç fark?",
+   "arka": [
+    "Kusur ispatı: borçlu / mağdur",
+    "Yardımcı: 116 / 66",
+    "Süre: 10 / 2–10"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 26",
+   "b": "b1",
+   "on": "İfa davasının iki şartı?",
+   "arka": [
+    "**Muacceliyet** ve **ifa imkânı**",
+    "Kusur ve temerrüt aranmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 30",
+   "b": "b6",
+   "on": "Culpa in contrahendo'nun niteliği ve sonucu?",
+   "arka": [
+    "Çoğunluk, Yargıtay: **borca aykırılık** (karine, 116, 10 yıl)",
+    "Yalnız **olumsuz** zarar"
+   ],
+   "hatirla": ""
+  }
+ ]
+}

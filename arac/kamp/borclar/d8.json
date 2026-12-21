@@ -1,0 +1,1054 @@
+{
+ "id": "d8",
+ "no": 8,
+ "ad": "Borçlu temerrüdü",
+ "alt": "Borçlunun hangi gün temerrüde düştüğünü bulacak, ek süre gerekip gerekmediğini söyleyecek ve üç seçimlik hakkı doğru tazminatla eşleştireceksin.",
+ "dk": 45,
+ "agirlik": 3,
+ "konular": [
+  31,
+  32
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Gelinlik düğünden sonra geldi",
+   "x": "Düğün cumartesi. Terzi gelinliği cuma teslim edecekti; ses yok. Pazartesi kapıda, elinde kusursuz bir gelinlik: “Geç kaldım ama işte.” Kabul etmek zorunda mısın? Önce “sana üç gün daha veriyorum” demen gerekir miydi? Kiraladığın yedek gelinliğin parasını kim ödeyecek?",
+   "c": "Kabul etmek zorunda değilsin: ifa yararsız kaldığından ek süre vermeden (TBK 124) döner ya da ifadan vazgeçip zararını istersin (TBK 125)."
+  },
+  "resim": {
+   "tip": "akis",
+   "ad": "Temerrüt zinciri",
+   "adim": [
+    {
+     "b": "Muaccel + ihtar",
+     "x": "TBK 117"
+    },
+    {
+     "b": "Gecikme tazminatı, kaza",
+     "x": "TBK 118–119"
+    },
+    {
+     "b": "Para borcunda faiz",
+     "x": "TBK 120–122"
+    },
+    {
+     "b": "Karşılıklıda ek süre",
+     "x": "TBK 123; gerekmezse 124"
+    },
+    {
+     "b": "Seçim",
+     "x": "TBK 125"
+    },
+    {
+     "b": "Sürekli ilişkide fesih",
+     "x": "TBK 126"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Borçlu kusursuzsa temerrüde düşmez.",
+    "d": false,
+    "x": "Temerrüt kusur aramaz. Kusur yalnız gecikme tazminatı gibi bazı sonuçlar için önemlidir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Sözleşmede “15 Mart'ta teslim” yazıyor. Satıcı 15 Mart'ta teslim etmedi. İhtar gerekir mi?",
+    "o": [
+     "Evet, her zaman",
+     "Hayır, gün belli",
+     "Evet, noterden",
+     "Yalnız tacirse"
+    ],
+    "a": 1,
+    "x": "Belirli günün geçmesiyle temerrüt kendiliğinden olur (TBK 117/2).",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "dy",
+    "s": "Para borcunda temerrüt faizi istemek için zararını ispat etmen gerekir.",
+    "d": false,
+    "x": "Temerrüt faizi götürü tazminattır; zarar da kusur da aranmaz (TBK 120).",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Hakkı tazminatıyla eşleştir",
+    "c": [
+     [
+      "İfa istiyorum",
+      "Gecikme zararı"
+     ],
+     [
+      "İfadan vazgeçtim",
+      "Olumlu zarar"
+     ],
+     [
+      "Döndüm",
+      "Olumsuz zarar"
+     ]
+    ],
+    "x": "Bu üç eşleşme temerrüt sorusunun kalbidir.",
+    "b": "b4"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Süre sonunda sessiz kalan alacaklı ____ istemiş sayılır.",
+    "a": "ifayı",
+    "o": [
+     "ifayı",
+     "dönmeyi",
+     "tazminatı"
+    ],
+    "x": "Ötekiler için derhal bildirim gerekir (TBK 125/2).",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Temerrütteki satıcının deposuna yıldırım düştü, mal yandı. Kim katlanır?",
+    "o": [
+     "Alıcı",
+     "Satıcı",
+     "Yarı yarıya",
+     "Devlet"
+    ],
+    "a": 1,
+    "x": "Temerrüde düşen beklenmedik hâlden de sorumludur (TBK 119).",
+    "b": "b2"
+   },
+   {
+    "id": "w7",
+    "t": "sira",
+    "s": "Karşılıklı sözleşmede dönmeye giden yolu diz",
+    "o": [
+     "Borç muaccel oldu",
+     "İhtar ya da belirli gün",
+     "Uygun ek süre",
+     "Süre boşa geçti",
+     "Derhal dönme bildirimi"
+    ],
+    "x": "Bir halka eksikse dönme erken olur. TBK 124 yalnız ek süre halkasını kaldırır.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "dy",
+    "s": "Telefonları açmayan, işyerini kapatmış borçluya da ek süre vermek gerekir.",
+    "d": false,
+    "x": "Süre vermenin etkisiz olacağı anlaşılıyorsa gerekmez (TBK 124/b. 1).",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Gecikme tazminatı",
+     "Aşkın zarar",
+     "Temerrüt faizi",
+     "İfa yerine tazminat"
+    ],
+    "a": 2,
+    "x": "Temerrüt faizi kusur aramaz; ötekilerde borçlu kusursuzluğunu ispatlarsa kurtulur.",
+    "b": "b3"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Temerrüdün şartları ve ihtar",
+   "k": [
+    31
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Muaccel borcun borçlusu alacaklının ihtarıyla temerrüde düşer (TBK 117/1); kusur aranmaz.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Şart",
+      "Özü"
+     ],
+     "sat": [
+      [
+       "**Muaccel** borç ifa edilmemiş",
+       "**Kullanılan** def'i (ödemezlik, zamanaşımı) engeldir; yalnız varlığı yetmez"
+      ],
+      [
+       "**İhtar**",
+       "Hukuki işlem **benzeri** fiil; şekil serbest, varınca hüküm; ifa davası da ihtardır"
+      ],
+      [
+       "İfa **mümkün** (kanunda yazmaz)",
+       "Değilse imkânsızlık hükümleri"
+      ],
+      [
+       "Alacaklı **kabule hazır** (kanunda yazmaz)",
+       "Alacaklı temerrüdünde borçlu temerrüdü olmaz"
+      ],
+      [
+       "Kusur",
+       "**Şart değil**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Belirli vade** (_dies interpellat pro homine_): günün bitimi. “Bağ bozumu” gibi yaklaşık vade buna girmez.",
+      "Saklı tutulan hakla **muacceliyet bildirimi**.",
+      "**Haksız fiil**: fiil anı. **Kötüniyetli** sebepsiz zenginleşme.",
+      "**Dürüstlük kuralı**: verme borcunda kesin ifa etmeme beyanı.",
+      "Ticari işletmeler arası tedarikte para borcu (**TTK 1530**): vade yoksa **30 gün**, sözleşmesel süre en çok **60 gün**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sona erme**: ifa ya da usulüne uygun teklif, imkânsızlık, ifadan vazgeçme bildirimi, dönme, tecil. **Çekincesiz kabulde** temerrüt faizi ve ceza koşulu **düşer** (131/2), gecikme tazminatı **düşmez**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 117",
+     "b": "Temerrüdün koşulları",
+     "x": "Muaccel borçta ihtarla; gün birlikte belirlenmişse ya da saklı hakla bildirilmişse o günün geçmesiyle; haksız fiilde fiil tarihinde temerrüt olur. İyiniyetli sebepsiz zenginleşende bildirim şarttır."
+    }
+   ],
+   "karistirma": [
+    "Türk hukukunda temerrüt **kusursuz** da gerçekleşir; Alman hukukunda kusur şarttır."
+   ],
+   "kanca": "Muaccel, ihtar, mümkün, kabule hazır.",
+   "sinav": "Deneme sınavı: “(B) temerrüde düşmüş müdür?”",
+   "yokla": {
+    "q": "“Eylül ayı başında” teslim: ne zaman temerrüt?",
+    "c": "1 Eylül'ün geçmesiyle, ihtarsız (TBK 91, 117/2)."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Gecikme tazminatı ve kazadan sorumluluk",
+   "k": [
+    31
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kusursuzluğunu ispatlayamayan temerrütteki borçlu gecikme zararını öder (TBK 118) ve beklenmedik hâlden sorumlu olur (TBK 119).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Sonuç",
+      "Kusur",
+      "Zarar ispatı"
+     ],
+     "sat": [
+      [
+       "**Gecikme tazminatı** (118): olumlu zarar, yalnız **temerrütten sonraki** süre",
+       "Karine",
+       "Alacaklı"
+      ],
+      [
+       "**Kaza** (119)",
+       "Temerrüde düşmede kusursuzluk kurtarır",
+       "—"
+      ],
+      [
+       "**Temerrüt faizi** (120): götürü",
+       "**Aranmaz**",
+       "Gerekmez"
+      ],
+      [
+       "**Aşkın zarar** (122)",
+       "Karine",
+       "Alacaklı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Alacaklının üçüncü kişiye ödediği **ceza koşulu** da uygun illiyet içindeyse gecikme zararıdır."
+    },
+    {
+     "t": "p",
+     "x": "**119'dan kurtuluş**: (1) temerrüde düşmede **kusursuzluk** ya da (2) zamanında ifa edilseydi de kazanın şeye zarar vereceği. Yazarlar “**aynı kaza**” arar: yangın alacaklının evini de yaktıysa kurtulur; başka bir sel yetmez (karşı görüş: von Tuhr/Escher, Eren)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 118",
+     "b": "Gecikme tazminatı",
+     "x": "Temerrüde düşen, kusuru olmadığını ispat etmedikçe geç ifadan doğan zararı giderir."
+    },
+    {
+     "m": "TBK 119",
+     "b": "Beklenmedik hâl",
+     "x": "Temerrüde düşen beklenmedik hâlden doğan zarardan sorumludur; temerrütte kusursuzluğunu ya da zamanında ifada da zararın doğacağını ispatlayarak kurtulur."
+    }
+   ],
+   "karistirma": [
+    "Süre **muacceliyetten** değil **temerrütten** sayılır: 1 Ocak muaccel, 1 Mart ihtar, 1 Mayıs teslim → 1 Mart–1 Mayıs."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Yıldırım temerrütten önce düşseydi?",
+    "c": "TBK 136: borç söner, borçlu sorumlu olmaz."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Para borcunda temerrüt",
+   "k": [
+    31
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Para borcunda temerrüt faizi kusur ve zarar aranmadan işler (TBK 120); faizi aşan zarar kusur karinesiyle istenir (TBK 122).",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Oran**: adi işlerde kanuni oran (notta **%9**); ticari işlerde TCMB **avans oranı** daha yüksekse **özel taleple**; anapara faizi yüksekse o oran (120/3). Yabancı parada 3095 s. K. m. 4a.",
+      "**Faize faiz yürütülmez** (121/3).",
+      "Hâkim faize **kendiliğinden hükmedemez**.",
+      "Faiz, irat ve bağışlanan para borcunda temerrüt faizi **icra takibi ya da dava** gününden başlar (121/1)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Aşkın zarar**: alacaklı ispatlar; borçlu hiçbir kusuru olmadığını ispatla kurtulur. Faizden ise kurtulamaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 120",
+     "b": "Temerrüt faizi",
+     "x": "Sözleşmede yoksa mevzuattaki oran; sözleşmesel oran bunun yüzde yüz fazlasını aşamaz. Akdî faiz daha yüksekse o geçerli olur."
+    },
+    {
+     "m": "TBK 122",
+     "b": "Aşkın zarar",
+     "x": "Temerrüt faizini aşan zararı borçlu, hiçbir kusuru bulunmadığını ispat etmedikçe giderir."
+    }
+   ],
+   "karistirma": [
+    "“Fazlaya ilişkin haklarımı saklı tutuyorum” demek **faizi saklı tutmaya yetmez**."
+   ],
+   "kanca": "Faiz kusursuz, aşkın kusurlu.",
+   "sinav": "",
+   "yokla": {
+    "q": "Kusursuz borçlu temerrüt faizini öder mi?",
+    "c": "Öder; yalnız aşkın zarardan kurtulur."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Karşılıklı sözleşmede üç seçimlik hak (TBK 125)",
+   "k": [
+    32
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Tam iki taraflı sözleşmede asli edimde temerrüde düşen borçluya uygun ek süre verilir; sonunda alacaklı üç hak arasında seçim yapar.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Hak",
+      "Beyan",
+      "Tazminat"
+     ],
+     "sat": [
+      [
+       "**İfa + gecikme** tazminatı (125/1)",
+       "Gerekmez: sessizlik bu haktır",
+       "Gecikme zararı"
+      ],
+      [
+       "**İfadan vazgeçip** tazminat (125/2)",
+       "**Derhal**",
+       "**Olumlu** zarar + bildirime kadar gecikme zararı"
+      ],
+      [
+       "**Dönme** (125/3)",
+       "**Derhal**",
+       "**Olumsuz** zarar (kusursuzluk ispatlanamazsa); dönme ve iade kusura bağlı değil"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Seçim beyanı** yenilik doğurur, ulaşınca hüküm doğurur, borçlu öğrendikten sonra geri alınamaz. Yazarlar: vazgeçerken **hangi hak** seçildiği de bildirilmeli. **Borçlu kusursuzsa**: ifa ya da **tazminatsız dönme**."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Dönmede iade: iki görüş",
+     "sol": "Klasik teori (yazarlar)",
+     "sag": "Yasal borç ilişkisi / yeni dönme",
+     "sat": [
+      [
+       "Etki",
+       "Geçmişe",
+       "İlişki iade ilişkisine dönüşür"
+      ],
+      [
+       "İadenin dayanağı",
+       "Sebepsiz zenginleşme (82)",
+       "125/3, 146"
+      ],
+      [
+       "Zamanaşımı",
+       "2 yıl",
+       "10 yıl"
+      ],
+      [
+       "Tazminat",
+       "146: dönmeden 10 yıl",
+       "146: 10 yıl"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 125",
+     "b": "Seçimlik haklar",
+     "x": "Alacaklı her zaman ifa ve gecikme tazminatı ister; hemen bildirerek ifadan vazgeçip zararını ister ya da döner. Dönmede edimler iade edilir, kusursuzluğunu ispatlayamayan borçlu sözleşmenin hükümsüzlüğünden doğan zararı öder."
+    }
+   ],
+   "karistirma": [
+    "“İfadan vazgeçiyorum, tazminat mı dönme mi sonra söylerim” beyanı yazarlara göre **hüküm ifade etmez**."
+   ],
+   "kanca": "İste, vazgeç, dön: gecikme, olumlu, olumsuz.",
+   "sinav": "Hap kitabı: “(A)'ya (C)'ye karşı hangi yolu tavsiye edersiniz?”",
+   "yokla": {
+    "q": "Reddettiğin ucuz teklif hangi hakta istenir?",
+    "c": "Dönmede; olumsuz zarardır."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Ek süre ve gerekmeyen hâller (TBK 123–124)",
+   "k": [
+    32
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ek süre temerrütten sonra verilir ve uygun olmalıdır; bazı hâllerde hiç gerekmez.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İhtarla **birleşebilir** (“on gün içinde ifa ediniz”), öğrenmeyle hüküm doğurur; alacaklı, hâkim ya da sözleşme belirler. Süre boyunca temerrüt **sürer**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Süre gerekmez",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "Sürenin **etkisiz** olacağı belli (ciddi ve kesin ret, ortadan kaybolma)",
+       "124/b. 1"
+      ],
+      [
+       "İfa alacaklı için **yararsız** kaldı (düğüne yetişmeyen gelinlik)",
+       "124/b. 2"
+      ],
+      [
+       "**Kesin vade**: gecikmiş ifanın kabul edilmeyeceği kararlaştırılmış",
+       "124/b. 3"
+      ],
+      [
+       "**Ticari satımda** teslim zamanı (ifa yerine tazminat karinesi)",
+       "212"
+      ],
+      [
+       "Bedelin **önce ya da aynı anda** ödendiği satış (satıcı süresiz döner)",
+       "235/1"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Hangi adımı atlayabilirsin?",
+     "adim": [
+      {
+       "s": "Belirli gün mü kararlaştırılmış?",
+       "e": "İhtar gerekmez (117/2)",
+       "h": "İhtar çek"
+      },
+      {
+       "s": "124, 212 ya da 235 var mı?",
+       "e": "Ek süre de gerekmez",
+       "h": "Uygun ek süre ver (123)"
+      },
+      {
+       "s": "İfa hâlâ işine yarıyor mu?",
+       "e": "İfa + gecikme tazminatı",
+       "h": "Derhal bildir: vazgeç ya da dön"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 123",
+     "b": "Süre verilmesi",
+     "x": "Karşılıklı sözleşmede bir taraf temerrüde düşünce diğeri uygun süre verebilir ya da hâkimden isteyebilir."
+    },
+    {
+     "m": "TBK 124",
+     "b": "Süre gerekmeyen hâller",
+     "x": "Süre etkisiz kalacaksa, ifa yararsızlaşmışsa ya da belirli zamandan sonra ifanın kabul edilmeyeceği sözleşmeden anlaşılıyorsa."
+    }
+   ],
+   "karistirma": [
+    "**İhtardaki** süre temerrüde düşürür; **123'teki** süre temerrüde düşmüş borçluya verilir.",
+    "**Belirli vade** yalnız ihtarı, **kesin vade** ek süreyi de gereksiz kılar.",
+    "123 sisteminde sessizlik **ifa**; yazarlara göre 124 hâllerinde sessizlik **dönme**."
+   ],
+   "kanca": "Etkisiz, yararsız, kesin.",
+   "sinav": "",
+   "yokla": {
+    "q": "“15 Mart'ta teslim” kesin vade midir?",
+    "c": "Hayır, belirli vadedir; ek süre yine gerekir."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Sürekli sözleşme ve kısmi temerrüt",
+   "k": [
+    32
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "İfasına başlanmış sürekli sözleşmede dönme değil ileriye etkili fesih vardır (TBK 126); kısmi temerrütte orantılılık uygulanır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**TBK 126**: ifanın devamı + gecikme tazminatı ya da **ex nunc fesih + olumlu zarar**. İfaya hiç **başlanmamışsa** dönme."
+    },
+    {
+     "t": "p",
+     "x": "**Kısmi temerrüt** kanunda yok; kural **orantılılık**. 50.000 TL'ye 10 ton demir, 5 ton teslim edildi, kalan 5 ton artık 30.000 TL:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Seçim",
+      "Bedel borcu",
+      "Tazminat"
+     ],
+     "sat": [
+      [
+       "**Dönme** (kalan için)",
+       "**25.000**",
+       "Olumsuz zarar"
+      ],
+      [
+       "**İfadan vazgeçme**",
+       "25.000 (5 ton)",
+       "30.000 − 25.000 = **5.000**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Alınan kısım tek başına **değersizse** tümünden dönülebilir. **Yan edim** ihlali dönme doğurmaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 126",
+     "b": "Sürekli edimli sözleşmeler",
+     "x": "İfasına başlanmışsa alacaklı ifa ve gecikme tazminatı ister ya da feshederek sürenin erken bitmesinden doğan zararını ister."
+    }
+   ],
+   "karistirma": [],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Kiracı jeneratörleri hiç teslim almadı. Fesih mi dönme mi?",
+    "c": "Dönme; ifaya başlanmamıştır."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b2",
+   "baslik": "Bağışlanan pamuk ve yıldırım",
+   "olay": "(A), kardeşi (B)'ye tarlasının önceki yıl mahsulünden 100 ton pamuğu “Eylül ayı başında” karşılıksız teslim etmeyi yazılı üstlenir. (B)'nin tekstil şirketine Eylül'de teslim borcu ve gecikilen her gün için 1.000 TL ceza vardır. (A), kavga yüzünden teslim etmez. Varsayım: Ekim'de depoya yıldırım düşer, pamuk yanar.",
+   "sorular": [
+    {
+     "s": "(B)'nin ifa ve tazminat davası nasıl sonuçlanır?",
+     "kural": "Belirli günde ihtarsız temerrüt (117/2); gecikme tazminatı kusur karinesiyle (118).",
+     "uygula": "“Ay başı” 1 Eylül'dür (91). (B)'nin ödediği ceza, uygun illiyet içinde fiili zarardır.",
+     "sonuc": "İfa talebi haklı; (A) kusursuzluğunu ispatlamadıkça cezayı da öder.",
+     "dikkat": ""
+    },
+    {
+     "s": "Yıldırım (A)'yı kurtarır mı?",
+     "kural": "Sınırlı türde stok tümüyle yok olursa imkânsızlık; temerrütteki borçlu beklenmedik hâlden sorumlu (119/1).",
+     "uygula": "(A) Eylül'den beri temerrüttedir.",
+     "sonuc": "Kurtarmaz; ancak temerrütte kusursuzluğunu ya da zamanında ifada da zararın doğacağını ispatlarsa (119/2).",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Temerrütteki, yıldırımı da öder."
+  },
+  {
+   "id": "h2",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b5",
+   "baslik": "Ortadan kaybolan jeneratörcü",
+   "olay": "(A), (C)'den üç jeneratörü bir yıllığına ayda 6.500 TL'ye kiralar; teslim 03.01.2016. (D)'nin aylık 5.500'lük önerisini reddeder, 7.000 TL'ye korunak yaptırır. (C) teslim etmez; telefona çıkmaz, çalışanlarını çıkarmış, faaliyetini durdurmuştur.",
+   "sorular": [
+    {
+     "s": "(A) ne yapabilir, ne ister?",
+     "kural": "Belirli günde ihtarsız temerrüt (117/2). Süre etkisizse ek süre gerekmez (124/b. 1). Seçim: 125.",
+     "uygula": "(C)'nin tutumu sürenin boşuna olacağını gösterir; ifa anlamını yitirmiştir.",
+     "sonuc": "Süre vermeden ifadan vazgeçip olumlu zararını ya da dönüp olumsuz zararını (kaçan 5.500'lük fırsat + 7.000 masraf) ister.",
+     "dikkat": "İfaya başlanmadığından TBK 126 uygulanmaz."
+    }
+   ],
+   "akil": "Kayboldu: 124/1; masraf ve kaçan fırsat dönmede."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 17, Deneme sınavı Olay 2",
+   "b": "b1",
+   "baslik": "15 Mart'ta gelmeyen makine",
+   "olay": "(A) ile (B) makinenin 15 Mart'ta teslimini kararlaştırır. (B) teslim etmez, (A) ihtar çekmez. (A) sözleşmeden kurtulup başka makine almak ister.",
+   "sorular": [
+    {
+     "s": "(B) temerrüde düştü mü?",
+     "kural": "Gün birlikte belirlenmişse ihtar gerekmez (117/2); kusur aranmaz.",
+     "uygula": "15 Mart takvim günüdür.",
+     "sonuc": "15 Mart'ın geçmesiyle düşmüştür.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) nasıl kurtulur?",
+     "kural": "Uygun ek süre (123), sonra derhal bildirim (125).",
+     "uygula": "15 Mart belirli vadedir, kesin vade değildir; 124 hâli yok.",
+     "sonuc": "Ek süre verir; boşa geçerse derhal dönüp olumsuz ya da ifadan vazgeçip olumlu zararını ister.",
+     "dikkat": "Tarafların ticari satımı varsa TBK 212'ye bak."
+    }
+   ],
+   "akil": "Belirli vade ihtarı siler, ek süreyi silmez."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 17, Deneme sınavı Olay 3",
+   "b": "b2",
+   "baslik": "Yıldırımın çarptığı at",
+   "olay": "(A) atını (B)'ye satar, teslim 1 Haziran. At 20 Mayıs'ta yıldırımla ölür. (B) bedelin bir kısmını peşin ödemiştir. Varsayım: at, (A) temerrüde düştükten sonra 10 Haziran'da ölseydi?",
+   "sorular": [
+    {
+     "s": "20 Mayıs'taki ölüm ne doğurur?",
+     "kural": "Sorumlu olunmayan imkânsızlık (136).",
+     "uygula": "At parça borcudur, kimse sorumlu değildir.",
+     "sonuc": "Teslim borcu söner; bedel istenemez, peşinat iade edilir; (A) gecikmeden bildirir.",
+     "dikkat": "İadenin süresi tartışmalı: 2 ya da 10 yıl."
+    },
+    {
+     "s": "10 Haziran'daki ölüm?",
+     "kural": "Temerrütteki borçlu beklenmedik hâlden sorumludur (119).",
+     "uygula": "(A) 1 Haziran'dan beri temerrüttedir.",
+     "sonuc": "Kurtuluş kanıtı getirmedikçe tazminat öder.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Önce ölürse 136, sonra ölürse 119."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 19, Bölüm sonu sorusu",
+   "b": "b6",
+   "baslik": "Yarısı gelen demir",
+   "olay": "(A), 50.000 TL'ye 10 ton demir alır; 5 ton gelir, kalan için (B) temerrüde düşer. Ek süre boşa geçer. Kalan 5 tonun piyasası 30.000 TL.",
+   "sorular": [
+    {
+     "s": "(A)'nın seçenekleri ve rakamları?",
+     "kural": "Kısmi temerrütte orantılılık; TBK 123–125.",
+     "uygula": "Karşı edim bölünebilir; kalan kısmın sözleşme payı 25.000.",
+     "sonuc": "İfa + gecikme; ya da döner (borcu 25.000'e iner, olumsuz zarar); ya da vazgeçer (25.000 öder, 5.000 olumlu zarar alır).",
+     "dikkat": "(B) kusursuzluğunu ispatlarsa tazminatlar düşer."
+    }
+   ],
+   "akil": "50'nin yarısı 25; 30 − 25 = 5."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 17, Genel tekrar 18",
+   "b": "b1",
+   "baslik": "İhtarsız temerrüt ve kusurun yeri",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İhtara gerek olmayan hâlleri say.",
+     "cevap": [
+      "Belirli gün (dies interpellat pro homine).",
+      "Saklı hakla muacceliyet bildirimi.",
+      "Haksız fiil ve kötüniyetli sebepsiz zenginleşme.",
+      "Dürüstlük kuralı: verme borcunda kesin ret.",
+      "TTK 1530: 30 / 60 gün."
+     ],
+     "dikkat": "“Bağ bozumunda” gibi yaklaşık vadede ihtar gerekir."
+    },
+    {
+     "s": "Hangi sonuçlar kusura bağlıdır?",
+     "cevap": [
+      "Kusura bağlı: gecikme tazminatı (118), kaza (119), aşkın zarar (122), 125'teki tazminatlar.",
+      "Bağlı değil: temerrüdün kendisi, temerrüt faizi (120), dönme ve iade."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Temerrüt kusursuz, tazminat kusurlu."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · Bölüm 17, Deneme sınavı Olay 2",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Makinenin 15 Mart'ta teslimi kararlaştırılır. Satıcı teslim etmez; alıcı ihtar çekmeden 16 Mart'ta sözleşmeden dönmek ister.",
+   "s": "Hemen dönebilir mi?",
+   "c": [
+    {
+     "x": "Dönebilir. Gün kararlaştırıldığından [[15 Mart kesin vadedir ve TBK 124/b. 3 uyarınca ek süre gerekmez]]. Alıcı bildirimle döner ve olumsuz zararını ister.",
+     "d": false,
+     "n": "Belirli gün, gecikmiş ifanın kabul edilmeyeceği anlamına gelmez; kesin vade değildir."
+    },
+    {
+     "x": "Dönemez. [[İhtar çekmediği için satıcı temerrüde düşmemiştir]]; önce noterden ihtar göndermeli, sonra ek süre vermelidir. İhtarsız temerrüt yalnız haksız fiilde olur.",
+     "d": false,
+     "n": "Belirli günde ihtar gerekmez (117/2); ihtarın şekli de yoktur."
+    },
+    {
+     "x": "Hemen dönemez. Satıcı gün geçince ihtarsız temerrüde düşmüştür (TBK 117/2); ama 124 hâllerinden biri yoksa önce uygun ek süre verilir (TBK 123), sonra derhal dönülür.",
+     "d": true,
+     "n": "İhtar ile ek süreyi ayırır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(A), teslimde temerrüde düştükten sonra deposuna yıldırım düşer ve pamuk tümüyle yanar.",
+   "s": "(A) sorumlu mu?",
+   "c": [
+    {
+     "x": "Değildir. Yıldırım mücbir sebeptir; [[borç TBK 136 uyarınca sona ermiştir]]. (A) yalnız yıldırım gününe kadar biriken gecikme tazminatını öder.",
+     "d": false,
+     "n": "Temerrütten sonra beklenmedik hâl riski borçludadır (119)."
+    },
+    {
+     "x": "Sorumludur; temerrütteki borçlu beklenmedik hâle de katlanır (TBK 119). Ancak temerrüde düşmede kusursuzluğunu ya da zamanında ifada da zararın doğacağını ispatlarsa kurtulur.",
+     "d": true,
+     "n": "Kuralı ve iki kurtuluş yolunu yazar."
+    },
+    {
+     "x": "Sorumludur ve [[hiçbir şekilde kurtulamaz]]; çünkü temerrüt kusursuz sorumluluk doğurur. (A)'nın temerrütte kusuru bulunmadığını ispat etmesi de sonucu değiştirmez.",
+     "d": false,
+     "n": "TBK 119/2 iki kurtuluş kanıtı tanır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), 6.500 TL'ye jeneratör kiralar, 5.500'lük teklifi reddeder, 7.000 TL korunak yaptırır. (C) ortadan kaybolur. (A) sözleşmeden döner.",
+   "s": "(A) hangi zararı ister?",
+   "c": [
+    {
+     "x": "Olumsuz zararını: kaçan 5.500 TL'lik fırsat ve sözleşmeye güvenerek yaptığı 7.000 TL masraf. Borçlu, temerrütte kusursuzluğunu ispatlayamamıştır (TBK 125/3).",
+     "d": true,
+     "n": "Dönmeyi güven çıkarına bağlar ve iki kalemi sayar."
+    },
+    {
+     "x": "Olumlu zararını: jeneratörler teslim edilseydi elde edeceği kazancı ister. [[Dönme, ifa çıkarını isteme hakkını ortadan kaldırmaz]]; korunak masrafı ise bu hesaba girmez.",
+     "d": false,
+     "n": "Dönen, sözleşme hiç yapılmamış gibi olumsuz zarar ister."
+    },
+    {
+     "x": "Hem kaçan fırsatı hem jeneratörlerin sağlayacağı kazancı ister. [[Kusurlu borçlu iki zararı da birlikte öder]]; (C)'nin kaybolması kusurunu açıkça gösterir.",
+     "d": false,
+     "n": "Olumlu ve olumsuz zarar birlikte istenmez."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Bölüm 19, Bölüm sonu sorusu",
+   "b": "b6",
+   "zor": 3,
+   "olay": "50.000 TL'ye 10 ton demirin 5 tonu gelir. Ek süre boşa geçer. Kalan 5 tonun piyasası 30.000 TL. Alıcı ifadan vazgeçip tazminat ister.",
+   "s": "Hesap nasıldır?",
+   "c": [
+    {
+     "x": "Alıcı 50.000 öder, 30.000 tazminat alır. [[Kısmi temerrütte bedel borcu bölünmez]]; gelmeyen 5 tonun bütün piyasa değeri zarar sayılır ve satıcıdan istenir.",
+     "d": false,
+     "n": "Kaynak orantılılık uygular: 5 tona 25.000, fark 5.000."
+    },
+    {
+     "x": "Alıcı hiçbir şey ödemez. [[İfadan vazgeçme sözleşmenin tümünü geçmişe etkili kaldırır]]; gelen 5 ton iade edilir ve olumsuz zarar istenir.",
+     "d": false,
+     "n": "Bu dönmenin etkisidir; vazgeçmede sözleşme ayakta kalır."
+    },
+    {
+     "x": "Alıcı gelen 5 ton için 25.000 öder. Kalan kısmın sözleşme payı 25.000, piyasası 30.000 olduğundan 5.000 TL olumlu zarar ister.",
+     "d": true,
+     "n": "Orantıyı ve farkı doğru kurar."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Bölüm 18, Kendini sına 3",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Para borcunu geciktiren borçlu, temerrüde düşmede hiçbir kusuru olmadığını ispat eder.",
+   "s": "Neyi öder?",
+   "c": [
+    {
+     "x": "Hiçbir şey ödemez. [[Temerrüt faizi de gecikme tazminatının bir türü olduğundan]] kusursuzluk ispatı borçluyu hem faizden hem aşkın zarardan kurtarır.",
+     "d": false,
+     "n": "Temerrüt faizinde kusur aranmaz."
+    },
+    {
+     "x": "Temerrüt faizini öder, çünkü faiz kusur ve zarar aramaz (TBK 120). Aşkın zarardan ise kurtulur; o, kusur karinesine bağlıdır (TBK 122).",
+     "d": true,
+     "n": "Faiz ile aşkın zararı kusur ölçütüyle ayırır."
+    },
+    {
+     "x": "Faizi de aşkın zararı da öder. [[Temerrüt kusur aramadığından onun bütün sonuçları da kusursuz sorumluluktur]]; ispat yalnız anapara faizini etkiler.",
+     "d": false,
+     "n": "Temerrüt kusursuzdur ama aşkın zarar kusura bağlıdır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Bölüm 18, Kendini sına 2",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Temerrütteki satıcının malı yangında yanar. Satıcı, malın alıcıda olsaydı daha sonra selde yok olacağını ispatlar.",
+   "s": "Yazarlara göre sorumluluktan kurtulur mu?",
+   "c": [
+    {
+     "x": "Kurtulur. TBK 119/2 [[malın alıcıda da herhangi bir sebeple yok olacağının ispatını yeterli sayar]]; yangınla selin farklı olaylar olması önem taşımaz.",
+     "d": false,
+     "n": "Bu karşı görüştür (von Tuhr/Escher, Eren); yazarlar aynı kazayı arar."
+    },
+    {
+     "x": "Kurtulamaz. Aynı kazanın, yani aynı yangının zamanında ifada da mala zarar vereceği ispatlanmalıdır; başka bir olay temerrüdün zarardaki rolünü kaldırmaz.",
+     "d": true,
+     "n": "Yazarların “aynı kaza” ölçütünü gerekçesiyle yazar."
+    },
+    {
+     "x": "Kurtulamaz, çünkü [[TBK 119 temerrütteki borçluya kurtuluş kanıtı tanımaz]]. Borçlu temerrütten sonra her türlü olaydan sınırsız sorumludur.",
+     "d": false,
+     "n": "TBK 119/2 iki kurtuluş kanıtı tanır; sorun kanıtın içeriğidir."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b1",
+   "on": "“Eylül ayı başında” teslim edilmedi. İhtar gerekir mi?",
+   "arka": [
+    "**Hayır**: ay başı 1 Eylül (91), belirli gün (117/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b2",
+   "on": "Temerrütten sonra yıldırım malı yaktı. Borçlu?",
+   "arka": [
+    "**Sorumlu** (119/1)",
+    "Kurtuluş: temerrütte kusursuzluk ya da zamanında ifada da aynı zarar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b2",
+   "on": "Alacaklının üçüncü kişiye ödediği ceza istenir mi?",
+   "arka": [
+    "**Evet**: gecikme zararı (118), uygun illiyet içinde"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 22",
+   "b": "b5",
+   "on": "Borçlu ortadan kayboldu. Ek süre?",
+   "arka": [
+    "**Gerekmez** (124/b. 1)",
+    "Doğrudan 125 hakları; ifa başlamadıysa 126 yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 17, Deneme sınavı Olay 3",
+   "b": "b2",
+   "on": "Satılan at teslimden önce / temerrütten sonra yıldırımla öldü?",
+   "arka": [
+    "Önce: **136**, borç söner, peşinat iade",
+    "Sonra: **119**, satıcı sorumlu"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 19, Bölüm sonu sorusu",
+   "b": "b6",
+   "on": "50.000'e 10 ton, 5'i geldi, kalan piyasada 30.000. İki seçim?",
+   "arka": [
+    "Dönme: borç **25.000** + olumsuz zarar",
+    "Vazgeçme: 25.000 öde, **5.000** al"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 19, Kendini sına 1",
+   "b": "b4",
+   "on": "“Vazgeçtim, hangisini seçeceğimi sonra söylerim” beyanı?",
+   "arka": [
+    "Yazarlara göre **hükümsüz**",
+    "Seçim derhal ve açık bildirilmeli"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 32",
+   "b": "b4",
+   "on": "Üç seçimlik hak ve zararları?",
+   "arka": [
+    "İfa: **gecikme**",
+    "Vazgeçme: **olumlu**",
+    "Dönme: **olumsuz**"
+   ],
+   "hatirla": "İste, vazgeç, dön."
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 32",
+   "b": "b5",
+   "on": "TBK 124'ün üç hâli?",
+   "arka": [
+    "Süre **etkisiz**",
+    "İfa **yararsız**",
+    "**Kesin** vade"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 32",
+   "b": "b5",
+   "on": "Belirli vade ile kesin vade farkı?",
+   "arka": [
+    "Belirli (117/2): yalnız **ihtar** gerekmez",
+    "Kesin (124/b. 3): **ek süre** de gerekmez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 31",
+   "b": "b1",
+   "on": "TTK 1530'daki süreler?",
+   "arka": [
+    "Vade yoksa **30 gün** sonra ihtarsız temerrüt",
+    "Sözleşmesel süre en çok **60 gün**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 31",
+   "b": "b3",
+   "on": "Temerrüt faizi ile aşkın zarar farkı?",
+   "arka": [
+    "Faiz: kusur ve zarar **aranmaz**",
+    "Aşkın zarar: ispat alacaklıda, kusur **karine**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 19, Kendini sına 2",
+   "b": "b4",
+   "on": "Dönmede iade talebinin süresi?",
+   "arka": [
+    "Klasik teori (yazarlar): **2 yıl** (82)",
+    "Yasal borç ilişkisi teorisi: **10 yıl** (146)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 31",
+   "b": "b1",
+   "on": "İfayı çekincesiz kabul ettin. Ne düşer, ne kalır?",
+   "arka": [
+    "Düşer: temerrüt faizi, ceza koşulu (131/2)",
+    "Kalır: **gecikme tazminatı**"
+   ],
+   "hatirla": ""
+  }
+ ]
+}
