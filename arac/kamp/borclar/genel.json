@@ -489,5 +489,454 @@
    ]
   }
  ],
- "test": []
+ "test": [
+  {
+   "id": "s1",
+   "ad": "Deneme testi",
+   "sure": 35,
+   "not": "Çıkmış soru değil; ders notlarından üretildi",
+   "sorular": [
+    {
+     "id": "q1",
+     "olay": "(A), 3 Mart'ta (B)'ye mektupla bisikletini 8.000 TL'ye satmayı önerir; mektup 5 Mart'ta ulaşır. (B), 6 Mart'ta kabul mektubunu postaya verir. Mektup 9 Mart'ta (A)'nın evine ulaşır, (A) onu 12 Mart'ta okur.",
+     "s": "Sözleşme ne zaman kurulur, hangi günden hüküm doğurur?",
+     "o": [
+      "Kurulma 12 Mart, hüküm 6 Mart",
+      "Kurulma 9 Mart, hüküm 9 Mart",
+      "Kurulma 9 Mart, hüküm 6 Mart",
+      "Kurulma 6 Mart, hüküm 5 Mart",
+      "Kurulma 12 Mart, hüküm 12 Mart"
+     ],
+     "a": 2,
+     "n": [
+      "Okuma günü önemsizdir; kabul (A)'nın hâkimiyet alanına 9 Mart'ta girmiştir.",
+      "Hüküm kurulma gününden değil, kabulün gönderildiği günden başlar (TBK 11/1).",
+      "Doğru: kabul 9 Mart'ta ulaşır, hüküm gönderildiği 6 Mart'tan başlar (TBK 11/1).",
+      "Gönderme sözleşmeyi kurmaz; önerinin ulaşma anı yalnız açık kabul gerekmeyen hâlde hüküm anıdır (TBK 11/2).",
+      "Öğrenme aranmaz; ne kurulma ne hüküm okuma gününe bağlıdır."
+     ],
+     "dk": "d1/b6",
+     "kaynak": "Okul Pratiği 1 · Olay I'den uyarlandı"
+    },
+    {
+     "id": "q2",
+     "olay": "",
+     "s": "Aşağıdakilerden hangisi kural olarak öneri sayılır?",
+     "o": [
+      "Kuaförlere fiyat listesi gönderilmesi",
+      "Ismarlanmamış ürünün kapıya bırakılması",
+      "Bir tablonun açık arttırmaya çıkarılması",
+      "“Bağlı olmamak kaydıyla” satış teklifi yapılması",
+      "Tek dairenin camına kiralık ilanı asılması"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: fiyat listesi göndermek, aksi açıkça ve kolaylıkla anlaşılmadıkça öneridir (TBK 8/2).",
+      "Ismarlanmamış şeyi göndermek öneri sayılmaz (TBK 7).",
+      "Arttırmaya çıkarma davettir; öneriyi pey süren yapar.",
+      "Bağlı olmama kaydı beyanı öneriye davete çevirir (TBK 8/1).",
+      "Kiracının kişiliği önemlidir ve daire tektir; ilan davettir (TBK 8/1)."
+     ],
+     "dk": "d1/b4",
+     "kaynak": "Okul Pratiği 1 · Olay II'den uyarlandı"
+    },
+    {
+     "id": "q3",
+     "olay": "(A), katalogdan 135 kodlu halıyı isterken forma 153 yazar. Satıcı (B) yanılmayı bilmemektedir ve bilebilecek durumda da değildir. 153 kodlu halı gelince (A) yanlışını fark eder.",
+     "s": "Hangisi doğrudur?",
+     "o": [
+      "İradeler uyuşmadığından sözleşme hiç kurulmamıştır",
+      "(A) tek başına 135 kodlu halının teslimini isteyebilir",
+      "(A) kendi kusuruyla yanıldığından sözleşmeyi iptal edemez",
+      "(A) sözleşmeyi ancak bir yıl içinde dava açarak iptal edebilir",
+      "(A) öğrenmeden bir yıl içinde beyanla iptal edebilir"
+     ],
+     "a": 4,
+     "n": [
+      "Güven ilkesine göre sözleşme 153 üzerinden kurulmuştur; iradesi sakat olan (A) iptal edebilir.",
+      "Bunun için (B)'nin razı olması gerekir (TBK 34/2).",
+      "Kusur iptali engellemez; yalnız olumsuz zararı ödetir (TBK 35).",
+      "Süre doğru, yol yanlış: iptal için dava gerekmez.",
+      "Doğru: konuda yanılma esaslıdır (TBK 31/b. 2); (B)'ye ulaşan şekilsiz beyan yeter (TBK 39)."
+     ],
+     "dk": "d2/b1",
+     "kaynak": "Okul Pratiği 4 · Olay I'den uyarlandı"
+    },
+    {
+     "id": "q4",
+     "olay": "(A), (B)'nin arsasını 2.000.000 TL'ye alır, sonra temel yanılmasına dayanarak sözleşmeyi iptal eder. (A) yanılmasında kusurludur, (B) yanılmayı bilmemektedir. (B), satıştan sonra 2.300.000 TL'lik bir teklifi reddetmiştir. Arsanın bugünkü değeri 1.900.000 TL'dir.",
+     "s": "(B) kural olarak ne kadar tazminat ister?",
+     "o": [
+      "100.000 TL",
+      "400.000 TL",
+      "300.000 TL",
+      "700.000 TL",
+      "Tazminat isteyemez"
+     ],
+     "a": 1,
+     "n": [
+      "2.000.000 − 1.900.000 olumlu zarar mantığıdır; kural olumsuz zarardır.",
+      "Doğru: olumsuz zarar kaçan teklif ile bugünkü değerin farkıdır: 2.300.000 − 1.900.000 (TBK 35/1).",
+      "Teklif ile sözleşme bedelinin farkıdır; bugünkü değer hesaba katılmamıştır.",
+      "İki ayrı fark toplanmıştır; böyle bir zarar kalemi yoktur.",
+      "(A) kusurlu, (B) de yanılmayı bilmediği için TBK 35 tazminatı doğar."
+     ],
+     "dk": "d2/b3",
+     "kaynak": "Okul Pratiği 4 · Olay II'den uyarlandı"
+    },
+    {
+     "id": "q5",
+     "olay": "(C), silahını göstererek (A)'ya (B)'nin otomobilini aldırır. (B) olanlardan habersizdir. Satış 1 Şubat 2026'da yapılır; korkutmanın etkisi 1 Mayıs 2026'da kalkar.",
+     "s": "Hangisi doğrudur?",
+     "o": [
+      "(B) korkutmayı bilmediğinden (A) sözleşmeyle bağlıdır",
+      "Sözleşme hiç kurulmadığından iptal süresi de işlemez",
+      "(A), 1 Şubat 2027'ye kadar iptal edebilir",
+      "(A), 1 Mayıs 2027'ye kadar iptal edebilir",
+      "(A) iptal ederse (C)'den artık tazminat isteyemez"
+     ],
+     "a": 3,
+     "n": [
+      "Üçüncü kişinin korkutmasında karşı tarafın bilmesi aranmaz (TBK 37/1).",
+      "(A) razı olmuştur; irade vardır ama sakattır. Yokluk maddi cebirde olur.",
+      "Süre sözleşme gününden değil, korkutmanın etkisi kalkınca başlar.",
+      "Doğru: bir yıl, etkinin kalktığı 1 Mayıs 2026'dan işler (TBK 39/1).",
+      "(A) zararını (C)'den haksız fiile göre ayrıca ister; iptal bunu engellemez."
+     ],
+     "dk": "d2/b5",
+     "kaynak": "Okul Pratiği 4 · Olay III'ten uyarlandı"
+    },
+    {
+     "id": "q6",
+     "olay": "(A), arsasını yeğeni (B)'ye bağışlamak ister. Mirasçılarından çekindiği için tapuda satış sözleşmesi yaparlar ve arsa (B) adına tescil edilir.",
+     "s": "Gizli bağışlama hangi sebeple hükümsüzdür?",
+     "o": [
+      "Muvazaada gizli işlem de kendiliğinden düştüğü için",
+      "Bağışlama resmi şekilde yapılmadığı için",
+      "Mirasçıların rızası alınmadığı için",
+      "Bağışlama ahlaka aykırı bir amaç taşıdığı için",
+      "Satış bedeli gerçekte ödenmediği için"
+     ],
+     "a": 1,
+     "n": [
+      "Muvazaa görünüşteki satışı düşürür; gizli işlem kendi şartlarını taşısaydı geçerli olurdu.",
+      "Doğru: resmi senet satışı gösterir; taşınmaz bağışlaması kendi resmi şeklini taşımaz (TBK 288/2).",
+      "Mirasçıların rızası bağışlamanın geçerlilik şartı değildir.",
+      "Yeğene bağış ahlaka aykırı değildir; eksik olan şekildir.",
+      "Bağışta bedel zaten olmaz; ödenmemesi satışın istenmediğini gösterir."
+     ],
+     "dk": "d3/b3",
+     "kaynak": "Okul Pratiği 3 · Olay I'den uyarlandı"
+    },
+    {
+     "id": "q7",
+     "olay": "(A), borcuna teminat olarak tarlasını (B)'ye devreder; borç ödenince tarla geri verilecektir. (B), tarlayı bu anlaşmayı bilen (C)'ye satıp devreder.",
+     "s": "Hangisi doğrudur?",
+     "o": [
+      "(C) malik olur; çünkü gerçek malikten devralmıştır",
+      "(C) malik olamaz; çünkü tescilin yolsuz olduğunu bilmektedir",
+      "(C) malik olamaz; çünkü inanç sözleşmesi resmi şekilde yapılmamıştır",
+      "(C) malik olur; çünkü TMK 1023 kötüniyetli kişiyi de korur",
+      "Mülkiyet (A)'da kalır; çünkü teminat için devir muvazaadır"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: inançlı devir geçerlidir, (B) gerçek maliktir; (C)'nin bilmesi önemsizdir.",
+      "Tescil yolsuz değildir; devir gerçekten istenmiştir.",
+      "Yargıtay'a göre inanç sözleşmesi şekle bağlı olmadan geçerlidir (YİBK 5.2.1947, 20/6).",
+      "TMK 1023 yalnız iyiniyetliyi korur; burada o maddeye gerek yoktur.",
+      "Muvazaada devir istenmez, inançlı işlemde istenir."
+     ],
+     "dk": "d3/b4",
+     "kaynak": "Okul Pratiği 3 · Olay III'ten uyarlandı"
+    },
+    {
+     "id": "q8",
+     "olay": "(M), 5 Ocak 2025'te zor durumdayken olağan bedelin dört katını ödeyerek bir araç kiralar; karşı taraf bunu bilerek yararlanır. Zor durum 10 Ocak 2025'te kalkar. (M), 1 Mart 2026'da fazla ödediğinin iadesini ister.",
+     "s": "(M)'nin isteği süresinde midir?",
+     "o": [
+      "Evet; kuruluştan başlayarak beş yıl geçmemiştir",
+      "Evet; indirim isteği bir yıllık süreye bağlı değildir",
+      "Hayır; bir yıllık hak düşürücü süre dolmuştur",
+      "Hayır; hak ancak zor durum sürerken kullanılabilirdi",
+      "Evet; süre (M) fazla ödediğini hesaplayınca başlar"
+     ],
+     "a": 2,
+     "n": [
+      "Beş yıl yalnız üst süredir; dolmamış olması bir yılı uzatmaz.",
+      "İki seçimlik hak da aynı süreye bağlıdır (TBK 28/2).",
+      "Doğru: bir yıl, zor durumun kalktığı 10 Ocak 2025'ten işler ve 10 Ocak 2026'da dolar.",
+      "Tam tersine, süre zor durum kalkınca işlemeye başlar.",
+      "Zor durumda başlangıç öğrenme değil, durumun ortadan kalkmasıdır."
+     ],
+     "dk": "d3/b5",
+     "kaynak": "Okul Pratiği 6 · Olay II'den uyarlandı"
+    },
+    {
+     "id": "q9",
+     "olay": "(A), (B)'ye verdiği temsil yetkisini (C)'ye bildirir. Sonra yetkiyi geri alır ama bunu (C)'ye bildirmez. (B), yetkisinin bittiğini bile bile (A) adına iyiniyetli (C) ile satış yapar.",
+     "s": "Satışın (A) bakımından durumu nedir?",
+     "o": [
+      "İşlem askıdadır; (A) onaylamazsa kesin hükümsüz olur",
+      "(B) geri almayı bildiğinden işlem (A)'yı bağlamaz",
+      "(A) bağlı değildir ama (C)'nin olumsuz zararını öder",
+      "Geri alma (C)'ye ileri sürülemez; işlem (A)'yı bağlar",
+      "İşlem, TBK 45'teki çifte iyiniyet nedeniyle (A)'yı bağlar"
+     ],
+     "a": 3,
+     "n": [
+      "Bu yetkisiz temsilin sonucudur; burada (C)'nin güveni TBK 42/3 ile korunur.",
+      "TBK 42/3'te temsilcinin kötüniyeti önemsizdir; (C)'nin iyiniyetine bakılır.",
+      "Bu, geri alınmayan yetki belgesine ilişkin TBK 44/2'nin sonucudur.",
+      "Doğru: bildirilen yetkinin geri alındığı da bildirilmelidir (TBK 42/3).",
+      "Sonuç doğru, gerekçe yanlış: (B) geri almayı bildiğinden çifte iyiniyet yoktur."
+     ],
+     "dk": "d4/b7",
+     "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9'dan uyarlandı"
+    },
+    {
+     "id": "q10",
+     "olay": "",
+     "s": "Hâkim aşağıdakilerden hangisini kendiliğinden dikkate alamaz?",
+     "o": [
+      "Tarafların beyanlarının hiç uyuşmamış olmasını",
+      "Taşınmaz satışında resmi şeklin bulunmamasını",
+      "Gerekli vesayet makamı izninin alınmamış olmasını",
+      "Konunun başlangıçta herkes için imkânsız olmasını",
+      "Sözleşmenin aldatma sonucu yapılmış olmasını"
+     ],
+     "a": 4,
+     "n": [
+      "Bu yokluktur; hâkim re'sen gözetir.",
+      "Bu kesin hükümsüzlüktür; hâkim re'sen gözetir (TBK 12/2).",
+      "Bu noksanlıktır; işlem askıdadır ve hâkim bunu re'sen gözetir.",
+      "Bu kesin hükümsüzlük sebebidir (TBK 27); hâkim re'sen gözetir.",
+      "İşaretlenecek: iptal hakkı kullanılmadıkça hâkim irade sakatlığını gözetemez (TBK 39)."
+     ],
+     "dk": "d4/b1",
+     "kaynak": "Ders notu · Bölüm 7, Genel tekrar 9"
+    },
+    {
+     "id": "q11",
+     "olay": "Bir dağıtım şirketinin çalışanı (C), elindeki ağır koliyi dikkatsizlikle düşürüp yoldan geçen (D)'yi yaralar. Şirket, (C)'yi özenle seçtiğini ispatlar; denetim ve çalışma düzeni konusunda bir şey söylemez.",
+     "s": "Şirketin (D)'ye karşı durumu nedir?",
+     "o": [
+      "Sorumludur; denetim ve düzen özenini de ispatlamalıydı",
+      "Sorumlu değildir; çalışanını özenle seçtiğini ispatlaması yeterlidir",
+      "Sorumludur; çünkü TBK 116'da kurtuluş kanıtı yoktur",
+      "Sorumlu değildir; zarardan yalnız kusurlu çalışan sorumludur",
+      "Ancak (D), şirketin kendi kusurunu ispatlarsa sorumlu olur"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: seçme, talimat, gözetim-denetim ve çalışma düzeni birlikte ispatlanır (TBK 66/2–3).",
+      "Seçme özeni tek başına kurtarmaz.",
+      "Sonuç doğru, madde yanlış: (D) ile şirket arasında sözleşme yoktur; dayanak TBK 66'dır.",
+      "(C) TBK 49'a, şirket TBK 66'ya göre sorumludur; ikisi müteselsildir (TBK 61).",
+      "Adam çalıştıranın kusuru aranmaz; özen gösterdiğini şirket ispatlar."
+     ],
+     "dk": "d5/b5",
+     "kaynak": "Okul Pratiği 5 · Olay I'den uyarlandı"
+    },
+    {
+     "id": "q12",
+     "olay": "(A)'nın bıçaklı saldırısından kaçan (B), (C)'nin dükkân camını kırıp içeri sığınır.",
+     "s": "(C), cam zararını kimden isteyebilir?",
+     "o": [
+      "Yalnız (A)'dan; (B) haklı savunma hâlindedir",
+      "Yalnız (B)'den; camı kıran odur, neden kırdığının önemi yoktur",
+      "(A)'dan tam, (B)'den hakkaniyete göre; ikisi müteselsildir",
+      "Hiç kimseden; zorunluluk hâli fiili hukuka uygun kılar",
+      "(A) ve (B)'den tam; ikisi de aynı ölçüde kusurludur"
+     ],
+     "a": 2,
+     "n": [
+      "Haklı savunma saldırgana karşıdır; (C) saldırgan değildir.",
+      "Tehlikeyi yaratan (A) da TBK 49'a göre sorumludur.",
+      "Doğru: (A) TBK 49, (B) TBK 64/2; teselsül TBK 61'e göredir, iç ilişkide yük (A)'dadır.",
+      "Zorunluluk hâlinde hakkaniyet tazminatı borcu kalır (TBK 64/2).",
+      "(B) zorunluluk hâlindedir; tam tazminat değil, hakkaniyete göre tazminat öder."
+     ],
+     "dk": "d5/b4",
+     "kaynak": "Okul Pratiği 2 · Olay III'ten uyarlandı"
+    },
+    {
+     "id": "q13",
+     "olay": "(B), kasten yumruk atarak fırıncı (A)'nın olay yerinde ölümüne yol açar. Geride (A)'nın desteğiyle geçinen eşi (D) ve fırına un satan (C) kalır.",
+     "s": "(B)'ye karşı kim, neyi isteyebilir?",
+     "o": [
+      "(C), müşterisini kaybettiği için kazanç kaybını ister",
+      "(D), destek kaybını ve kendi manevi tazminatını ister",
+      "(D), (A)'nın manevi tazminat hakkını miras yoluyla kullanır",
+      "(D) yalnız cenaze giderini ister; destek kaybını isteyemez",
+      "(C) ve (D), zararlarını birlikte ve aynı kapsamda ister"
+     ],
+     "a": 1,
+     "n": [
+      "(C)'nin zararı ticari yansıma zarardır; kanundaki istisnalara girmez.",
+      "Doğru: destekten yoksun kalma TBK 53/b. 3'e, yakının manevi tazminatı TBK 56/2'ye dayanır.",
+      "(A) olay yerinde ölmüş, bu istemi ileri sürmemiştir; hak mirasçıya geçmez.",
+      "Destekten yoksun kalma, ölüm hâlindeki zarar kalemlerindendir (TBK 53/b. 3).",
+      "(C) isteyemez; yalnız (D) kanundaki istisnalardan yararlanır."
+     ],
+     "dk": "d5/b3",
+     "kaynak": "Okul Pratiği 2 · Olay I'den uyarlandı"
+    },
+    {
+     "id": "q14",
+     "olay": "",
+     "s": "İfa yeriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+     "o": [
+      "Taraflar ifa yerini örtülü iradeyle de belirleyebilir",
+      "Parça borcu, kuruluşta şeyin bulunduğu yerde ifa edilir",
+      "Para borcu kural olarak götürülecek borçtur",
+      "Tamir borcu kural olarak borçlunun yerleşim yerinde ifa edilir",
+      "Para borcunda borcun doğumundaki yerleşim yeri esastır"
+     ],
+     "a": 4,
+     "n": [
+      "Doğru bilgi: önce tarafların açık ya da örtülü iradesine bakılır (TBK 89).",
+      "Doğru bilgi: TBK 89/b. 2.",
+      "Doğru bilgi: alacaklının yerleşim yerine götürülür.",
+      "Doğru bilgi: “diğer borçlar” kuralı (TBK 89/b. 3).",
+      "İşaretlenecek: doğum anı değil, ödeme zamanındaki yerleşim yeri esastır (TBK 89/b. 1)."
+     ],
+     "dk": "d6/b5",
+     "kaynak": "Sınav sabahı özeti · Konu 23"
+    },
+    {
+     "id": "q15",
+     "olay": "Un satıcısı (A), malı hemen teslim edecek; alıcı (B) bedeli iki ay sonra ödeyecektir. Sözleşmeden sonra, teslimden önce (B) iflas eder ve (A)'nın alacağı tehlikeye girer.",
+     "s": "(A)'nın hakkı nedir?",
+     "o": [
+      "Bedel ödenene kadar TBK 97'ye göre teslimden kaçınır",
+      "Teslim eder; bedel ödenmezse temerrüt hükümlerine gider",
+      "Güvence istemeden ve süre vermeden hemen sözleşmeden döner",
+      "Güvence verilinceye kadar teslimden kaçınır (TBK 98)",
+      "Unu hâkim izniyle sattırıp bedelini tevdi eder (TBK 108)"
+     ],
+     "a": 3,
+     "n": [
+      "(A) önce ifa yükümlüsüdür; TBK 97 aynı anda ifada işler.",
+      "İfa güçsüzlüğünde bu riske katlanmak zorunda değildir.",
+      "Dönme, uygun sürede güvence verilmezse gelir.",
+      "Doğru: önce ifa edecek taraf da güvenceye kadar kaçınır (TBK 98).",
+      "TBK 108 alacaklı temerrüdünün yoludur; (B) malı reddetmiş değildir."
+     ],
+     "dk": "d6/b6",
+     "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 19'dan uyarlandı"
+    },
+    {
+     "id": "q16",
+     "olay": "(A), (B)'den 200.000 TL'ye makine alır ve (C)'nin 215.000 TL'lik teklifini reddeder. Sözleşme geçerlidir, ama makine (B)'nin kusuruyla yok olur. (A), aynı makineyi 240.000 TL'ye başkasından alır.",
+     "s": "(A), TBK 112'ye göre fiyat farkı olarak ne ister?",
+     "o": [
+      "40.000 TL",
+      "25.000 TL",
+      "65.000 TL",
+      "15.000 TL",
+      "240.000 TL"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: sözleşme geçerli olduğundan olumlu zarar istenir: 240.000 − 200.000.",
+      "240.000 − 215.000 olumsuz zarardır; sözleşme hükümsüz olsaydı istenirdi.",
+      "Olumlu ve olumsuz zarar toplanamaz.",
+      "215.000 − 200.000 yalnız iki teklifin farkıdır; zarar hesabı değildir.",
+      "(A) 200.000 TL'lik bedeli zaten ödeyecekti; zarar yalnız farktır."
+     ],
+     "dk": "d7/b2",
+     "kaynak": "Ders notu · Bölüm 15, Bölüm sonu sorusundan uyarlandı"
+    },
+    {
+     "id": "q17",
+     "olay": "",
+     "s": "Önceden yapılan aşağıdaki sorumsuzluk kayıtlarından hangisi geçerlidir?",
+     "o": [
+      "Satıcının, kendi ağır kusurundan sorumlu olmayacağı kaydı",
+      "Avukatın, kendi hafif kusurundan sorumlu olmayacağı kaydı",
+      "Satıcının, yardımcısının ağır kusurundan sorumlu olmayacağı kaydı",
+      "Bankanın, çalışanının hafif kusurundan sorumlu olmayacağı kaydı",
+      "İşverenin, işçisine karşı kendi hafif kusurundan sorumlu olmayacağı kaydı"
+     ],
+     "a": 2,
+     "n": [
+      "Kendi ağır kusuru için kayıt kesin hükümsüzdür (TBK 115/1).",
+      "İzinle yürütülen uzmanlık işinde hafif kusur için de hükümsüzdür (TBK 115/3).",
+      "Doğru: yardımcının fiilinden sorumluluk, ağır kusuru da kapsayacak biçimde kaldırılabilir (TBK 116/2).",
+      "İzinli uzmanlık işinde yardımcı için kayıt her kusurda hükümsüzdür (TBK 116/3).",
+      "Hizmet sözleşmesinden doğan borçta kayıt hafif kusurda da hükümsüzdür (TBK 115/2)."
+     ],
+     "dk": "d7/b3",
+     "kaynak": "Ders notu · Bölüm 16, Kendini sına 2'den uyarlandı"
+    },
+    {
+     "id": "q18",
+     "olay": "Terzi, gelinliği 3 Haziran'da teslim edecektir; düğün 5 Haziran'dadır. Terzi gelinliği 8 Haziran'da getirir. Gelinlik artık alıcının işine yaramamaktadır.",
+     "s": "Sözleşmeden kurtulmak isteyen alıcı ne yapmalıdır?",
+     "o": [
+      "Önce ihtar çekmeli, ardından uygun ek süre vermelidir",
+      "İhtar çekmese de uygun bir ek süre vermelidir",
+      "Gelinliği kabul edip yalnız gecikme zararını istemelidir",
+      "Bir şey yapmasına gerek yoktur; borç imkânsızlıkla sönmüştür",
+      "İhtar ve ek süre olmadan, dönme beyanında bulunmalıdır"
+     ],
+     "a": 4,
+     "n": [
+      "Teslim günü belli olduğundan ihtar gerekmez (TBK 117/2); ek süre de gerekmez.",
+      "İfa alacaklı için yararsız kalmıştır; ek süre aranmaz (TBK 124/b. 2).",
+      "İfa ve gecikme tazminatı bir seçenektir ama alıcıyı sözleşmeden kurtarmaz.",
+      "İfa hâlâ mümkündür; sorun imkânsızlık değil temerrüttür.",
+      "Doğru: TBK 117/2 ihtarı, TBK 124/b. 2 ek süreyi kaldırır; dönme hemen bildirilir (TBK 125)."
+     ],
+     "dk": "d8/b5",
+     "kaynak": "Sınav sabahı özeti · Konu 32'den uyarlandı"
+    },
+    {
+     "id": "q19",
+     "olay": "Satıcı temerrüde düşer, alıcı uygun bir ek süre verir. Süre boşa geçer. TBK 124'teki hâllerden biri yoktur. Alıcı bundan sonra hiçbir bildirimde bulunmaz.",
+     "s": "Alıcının sessizliği ne anlama gelir?",
+     "o": [
+      "Sözleşmeden dönmüştür; olumsuz zararını isteyebilir",
+      "İfadan vazgeçmiştir; olumlu zararını isteyebilir",
+      "Bütün haklarını yitirmiştir; sözleşme sona ermiştir",
+      "İfayı ve gecikme tazminatını istemiş sayılır",
+      "Seçim hakkı satıcıya geçmiştir; satıcı dilediğini seçer"
+     ],
+     "a": 3,
+     "n": [
+      "Dönme derhal bildirilmelidir (TBK 125/2).",
+      "İfadan vazgeçme de derhal bildirim ister (TBK 125/2).",
+      "Alacaklı ifayı ve gecikme tazminatını her zaman isteyebilir (TBK 125/1).",
+      "Doğru: bu hak için beyan gerekmez; sessizlik ifa isteği demektir (TBK 125/1).",
+      "Seçim hakkı alacaklınındır; sessizlikle borçluya geçmez."
+     ],
+     "dk": "d8/b4",
+     "kaynak": "Sınav sabahı özeti · Konu 32'den uyarlandı"
+    },
+    {
+     "id": "q20",
+     "olay": "(A)'nın on yıllık zamanaşımına tabi alacağı 1.6.2018'de muaccel olur. Borçlu (B), 1.6.2022'de borcun faizini öder. Sonrasında süreyi etkileyen başka bir olay olmaz.",
+     "s": "Zamanaşımı ne zaman dolar?",
+     "o": [
+      "1.6.2028'in geçmesiyle",
+      "1.6.2032'nin geçmesiyle",
+      "1.6.2027'nin geçmesiyle",
+      "1.6.2038'in geçmesiyle",
+      "Borç ödenene kadar dolmaz"
+     ],
+     "a": 1,
+     "n": [
+      "Faiz ödeme hiç dikkate alınmamıştır; o bir ikrardır ve süreyi keser (TBK 154/b. 1).",
+      "Doğru: ikrar süreyi keser, on yıl 1.6.2022'den baştan işler (TBK 154, 156).",
+      "Yeni süre beş yıl değildir; kesilen sürenin aynısı, yani on yıldır.",
+      "Kesilmede eski süreye ekleme yapılmaz; işlemiş kısım silinir.",
+      "İkrar zamanaşımını kaldırmaz, yalnız yeniden başlatır."
+     ],
+     "dk": "d9/b7",
+     "kaynak": "Ders notu · Bölüm 21, Deneme sınavı Olay 4'ten uyarlandı"
+    }
+   ]
+  }
+ ]
 }
