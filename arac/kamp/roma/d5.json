@@ -1,0 +1,1263 @@
+{
+ "id": "d5",
+ "no": 5,
+ "ad": "Mal, mülkiyet, zilyetlik",
+ "alt": "Olaydaki malı ve dönemi teşhis edip mülkiyetin geçip geçmediğini, kimin zilyet kimin detentor olduğunu yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  9,
+  18,
+  19
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Atı aldın, parayı verdin, ama at senin değil",
+   "x": "Roma’da pazardan bir at alıyorsun. Parayı ödüyorsun, satıcı yuları eline veriyor, evine götürüyorsun. Ertesi gün aynı satıcıdan bir çömlek alıyorsun, o da eline veriyor. Hukuka göre çömlek senin, at ise hâlâ satıcının! İkisini de aynı şekilde aldın. At ile çömlek arasındaki fark ne?",
+   "c": "At res mancipi’dir; mancipatio ya da in iure cessio ister. Çömlek res nec mancipi’dir, traditio yeter."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Mülkiyet geçti mi? (klasik dönem)",
+   "adim": [
+    {
+     "s": "Devreden malik mi?",
+     "e": "devam",
+     "h": "Geçmez: nemo plus iuris"
+    },
+    {
+     "s": "Mal res mancipi mi?",
+     "e": "devam",
+     "h": "Traditio + geçerli sebep yeter; in iure cessio de olur"
+    },
+    {
+     "s": "Mancipatio ya da in iure cessio yapıldı mı?",
+     "e": "Geçer",
+     "h": "Yalnız praetor mülkiyeti"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Roma’da “hakkım var ama davam yok” diyen birine ne denirdi?",
+    "o": [
+     "Hakkın yine var",
+     "Davan yoksa hakkın da yok",
+     "Praetor hakkını yazar",
+     "Senatus karar verir"
+    ],
+    "a": 1,
+    "x": "Usuli görüş: actio olmadan hak olmaz.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Köle",
+     "Öküz",
+     "İtalya’daki tarla",
+     "Zeytinyağı"
+    ],
+    "a": 3,
+    "x": "İlk üçü tarım için önemli sayılan res mancipi’dir.",
+    "b": "b3"
+   },
+   {
+    "id": "w3",
+    "t": "dy",
+    "s": "Hırsız, çaldığı malın zilyedidir.",
+    "d": true,
+    "x": "Malı kendisi için elinde tutar. Malik değildir ama zilyettir.",
+    "b": "b6"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Kiracı, Roma’da zilyet sayılır ve praetor onu interdictum ile korur.",
+    "d": false,
+    "x": "Kiracı kural olarak detentor’dur; korunan, malı veren zilyettir.",
+    "b": "b6"
+   },
+   {
+    "id": "w5",
+    "t": "esle",
+    "s": "Teslim türünü bul",
+    "c": [
+     [
+      "Ödünç aldığın kitabı satın aldın",
+      "Kısa elden"
+     ],
+     [
+      "Terastan çiftliği gösterdi",
+      "Uzun elden"
+     ],
+     [
+      "Deponun anahtarını verdi",
+      "Sembolik"
+     ],
+     [
+      "Sattığı atı kiracı olarak tuttu",
+      "Hükmen"
+     ]
+    ],
+    "x": "Hepsinde mal fiilen el değiştirmez, niyet değişir.",
+    "b": "b7"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Kimse sahip olduğundan ____ hak devredemez.",
+    "a": "fazla",
+    "o": [
+     "fazla",
+     "eski",
+     "küçük"
+    ],
+    "x": "Nemo plus iuris kuralı.",
+    "b": "b2"
+   },
+   {
+    "id": "w7",
+    "t": "sec",
+    "s": "Başkasının atını satmak mümkün mü?",
+    "o": [
+     "Hayır, satış batıl",
+     "Evet, satış borç doğurur",
+     "Evet, mülkiyet de geçer",
+     "Yalnız praetor izniyle"
+    ],
+    "a": 1,
+    "x": "Satış yalnız borç doğurur. Geçmeyen, mülkiyettir.",
+    "b": "b2"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Çömleğin sana geçişi",
+    "o": [
+     "Satışta anlaşma",
+     "Traditio ile teslim",
+     "Mülkiyetin kazanılması"
+    ],
+    "x": "Önce borçlandırıcı, sonra tasarruf işlemi. Devreden de malik olmalı.",
+    "b": "b4"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Rehinli alacaklı eline aldığı kolyeyi “başkasının malı” diye tutuyor. Roma’da korunur mu?",
+    "o": [
+     "Hayır, detentor’dur",
+     "Evet, istisnaen zilyet sayılır",
+     "Yalnız kolye altınsa",
+     "Yalnız Iustinianus’ta"
+    ],
+    "a": 1,
+    "x": "Rehinli alacaklı, başkası için tuttuğu hâlde korunan zilyetlerdendir.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Hak ve dava: usuli görüş",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Romalılara göre davası olmayan hak yoktur; bu yüzden hakları değil davaları ayırdılar: actio in rem ve actio in personam.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sübjektif **ius**, hukukun tanıdığı yetkidir (_ius dominii, ius pignoris, ius crediti_). Hak serbestçe kullanılır (_nullus videtur dolo facere qui suo iure utitur_) ama **kötüye kullanılamaz** (Gai. 1,53; TMK 2)."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Aynî ve şahsi",
+     "sol": "Aynî hak",
+     "sag": "Şahsi (alacak) hakkı",
+     "sat": [
+      [
+       "Nitelik",
+       "Mutlak: herkese karşı",
+       "Nisbi: yalnız borçluya karşı"
+      ],
+      [
+       "Dava",
+       "actio in rem",
+       "actio in personam"
+      ],
+      [
+       "Örnek dava",
+       "rei vindicatio, actio negatoria",
+       "actio empti, actio conducti"
+      ],
+      [
+       "Sayı",
+       "Sınırlı (numerus clausus)",
+       "Her alacağın kendi davası"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Aynî haklar: **mülkiyet** ve başkasının malı üzerindeki haklar (**iura in re aliena**: irtifaklar, rehin). Son İmparatorlukta **superficies** (üst hakkı), **emphyteusis** (uzun süreli işletme).",
+      "Şahıs üzerindeki mutlak haklar: _patria potestas_, _manus_.",
+      "Halefiyet: **cüz’i** (tek tek hak) – **külli** (malvarlığının bütünü: miras, adrogatio, bonorum venditio).",
+      "Zaman hem kazandırır hem kaybettirir."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 2",
+     "b": "Hakkın kötüye kullanılması",
+     "x": "Hak dürüstlüğe uygun kullanılır; açıkça kötüye kullanılması korunmaz."
+    }
+   ],
+   "karistirma": [
+    "Aynî–şahsi hak ayrımını Romalılar değil Ortaçağ hukuku kurdu; sonra mutlak–nisbi ayrımı geldi. Romalıların ayrımı davalardaydı."
+   ],
+   "kanca": "Dava yoksa hak yok.",
+   "sinav": "Genel tekrar sorusu: “Usuli görüş nedir?”",
+   "yokla": {
+    "q": "Külli halefiyete üç örnek?",
+    "c": "Miras, adrogatio, bonorum venditio."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Nemo plus iuris: sat, ama devredemezsin",
+   "k": [
+    9,
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kimse sahip olduğundan fazla hakkı devredemez; başkasının malını satmak geçerlidir ama mülkiyeti geçirmez.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kural: _**nemo plus iuris** ad alium transferre potest quam ipse habet_. Malik olmayandan devren kazanma yoktur."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Mülkiyet için üç koşul",
+     "adim": [
+      {
+       "b": "Borçlandırıcı işlem",
+       "x": "Satış, bağış"
+      },
+      {
+       "b": "Tasarruf işlemi",
+       "x": "Mancipatio, in iure cessio, traditio"
+      },
+      {
+       "b": "Tasarruf yetkisi",
+       "x": "Devreden malik olmalı"
+      }
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Seia, Marcus’un kölesini Lentulus’a sattı. **Satış geçerli**: Seia borçlandı. **Mülkiyet geçmedi**: Seia malik değil. Lentulus **iyi niyetli zilyettir**. Roma’da ona çare **usucapio**’dur."
+    },
+    {
+     "t": "p",
+     "x": "Satım yalnız **borç** doğurur. Satıcının borcu malı teslim etmek ve alıcının onu huzurla elinde tutmasını sağlamaktır (_habere licere_). Mal gerçek malik tarafından alınırsa satıcı **zapttan** (_evictio_) sorumludur: **actio empti**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "D. 50.17.54",
+     "b": "Nemo plus iuris (Ulpianus)",
+     "x": "Kimse başkasına kendi sahip olduğundan fazla hak devredemez."
+    },
+    {
+     "m": "D. 18.1.28",
+     "b": "Başkasının malının satımı",
+     "x": "Başkasının malı satılabilir; satım vardır, ama mal alıcıdan zaptedilebilir."
+    },
+    {
+     "m": "TMK 988",
+     "b": "Bugünkü iyiniyet koruması",
+     "x": "Emin sıfatıyla zilyetten iyiniyetle edinen korunur; Roma’da bu yoktu, çare usucapio idi."
+    }
+   ],
+   "karistirma": [
+    "“Başkasının malı satılamaz” yanlıştır. Satılır; devredilemez."
+   ],
+   "kanca": "Satar, borçlanır; devredemez.",
+   "sinav": "Okul Pratiği 1’in 2. ve 3. soruları tam bu ayrımdır.",
+   "yokla": {
+    "q": "Zapt durumunda alıcı hangi davayı açar?",
+    "c": "Satıcıya karşı actio empti."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Res mancipi – res nec mancipi",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Klasik dönemde devir yolunu belirleyen ayrım res mancipi – res nec mancipi’dir; Iustinianus’ta yerini taşınır–taşınmaz ayrımına bırakır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Res mancipi (sayısı belli)",
+      "Res nec mancipi (sınırsız)"
+     ],
+     "sat": [
+      [
+       "**İtalya’daki** araziler ve binalar",
+       "**Eyalet** arazileri ve binaları"
+      ],
+      [
+       "**Köy** irtifakları (geçit, su yolu)",
+       "**Şehir** irtifakları, **intifa**"
+      ],
+      [
+       "**Köleler**; yük ve çeki hayvanları (**at, katır, öküz**)",
+       "Diğer her şey: tarım aleti, çömlek, zeytinyağı, vazo, üzüm"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ölçüt malın hareket edip etmemesi değil, **tarım ekonomisi** için önemidir. Klasikte İtalya’daki arazi **res mancipi**, Iustinianus’ta **res immobile**’dir; köle klasikte **res mancipi** ve taşınır, Iustinianus’ta yalnız **res mobile**."
+    },
+    {
+     "t": "p",
+     "x": "Okul pratiğindeki öteki ayrımlar: **corporales – incorporales** (dokunulan şey – hak), **in commercio – extra commercium** (özel mülkiyete elverişli – kutsal, kamuya ait)."
+    },
+    {
+     "t": "fig",
+     "p": "roma-pa",
+     "id": "rc001",
+     "cap": "Çıkmış olay: köle Stichus üzerindeki işlemler"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Gai. 2.14a",
+     "b": "Res mancipi’ler",
+     "x": "İtalya’daki taşınmazlar ve kırsal irtifaklar, köleler, sırt ya da boyunla evcilleştirilen dört ayaklılar."
+    }
+   ],
+   "karistirma": [
+    "At taşınırdır ama res mancipi; eyalet arazisi taşınmazdır ama res nec mancipi."
+   ],
+   "kanca": "İtalya + tarla + köle + hayvan = mancipi.",
+   "sinav": "2018 vizesinde iki öğretime ayrı dönemle soruldu: Iustinianus → taşınır; öncesi → res mancipi.",
+   "yokla": {
+    "q": "Ostia’daki bağ, Iustinianus döneminde hangi gruptadır?",
+    "c": "Res immobile (taşınmaz)."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Üç devir yolu",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Mancipatio res mancipi’ye, traditio res nec mancipi’ye, in iure cessio ikisine de uygundur; Iustinianus’ta her mal traditio ile geçer.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Mancipatio",
+      "In iure cessio",
+      "Traditio"
+     ],
+     "sat": [
+      [
+       "Katman",
+       "Ius civile",
+       "Ius civile",
+       "**Ius gentium**"
+      ],
+      [
+       "Şekil",
+       "Devreden, devralan, terazi tutan + **5 tanık**",
+       "**Magistra** önünde farazi dava; devreden susar",
+       "**Şekilsiz** teslim"
+      ],
+      [
+       "Konu",
+       "Res mancipi",
+       "Her ikisi",
+       "Res nec mancipi"
+      ],
+      [
+       "Sebep",
+       "**Mücerret**",
+       "**Mücerret**",
+       "**İlli**"
+      ],
+      [
+       "Şart, vade",
+       "Konamaz",
+       "Konamaz",
+       "Konabilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Traditio’nun mülkiyeti geçirmesi için: devreden **malik**, taraflar **ehil**, mal bırakılmış ve devralan kendisi için zilyet, ayrıca **haklı sebep** (_iusta causa traditionis_)."
+    },
+    {
+     "t": "ornek",
+     "x": "Satış batıl ama köle teslim edildi. **Traditio** illi olduğundan mülkiyet **geçmez**; satıcı **rei vindicatio** açar. Aynı olayda **mancipatio** yapılsaydı mülkiyet **geçerdi**; satıcıya yalnız **condictio** kalırdı."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Gai. 2.41",
+     "b": "Bonitar mülkiyet",
+     "x": "Malik res mancipi’yi yalnız traditio ile verirse alıcı praetor korumasındaki mülkiyeti kazanır; ius civile mülkiyeti usucapio dolana kadar devredende kalır."
+    }
+   ],
+   "karistirma": [
+    "İlli–mücerret farkı sonucu değiştirir: illide rei vindicatio, mücerrette condictio."
+   ],
+   "kanca": "Traditio Teslim + sebep. Mancipatio Merasim, sebep sormaz.",
+   "sinav": "2018: “Traditio …… bir işlemdir.” İki öğretimde de soruldu.",
+   "yokla": {
+    "q": "Satış batıl, devir mancipatio: satıcı hangi davayı açar?",
+    "c": "Condictio; artık malik değildir."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Mülkiyetin içeriği, korunması ve praetor mülkiyeti",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Mülkiyet en geniş aynî haktır; malik malı elinde değilse rei vindicatio, elindeyse actio negatoria ile korunur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Romalılar mülkiyeti tanımlamadı. Ortaçağ formülü: **usus** (kullanma), **fructus** (yararlanma), **abusus** (tasarruf). Karşılığı TMK 683."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dava",
+      "Kim → kime",
+      "Ne ister?"
+     ],
+     "sat": [
+      [
+       "**Rei vindicatio**",
+       "Zilyet olmayan malik → malik olmayan zilyet",
+       "Mülkiyetin **tespiti** + **iade**"
+      ],
+      [
+       "**Actio negatoria**",
+       "Malı elinde olan malik → haksız el atan",
+       "El atmanın **önlenmesi**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rei vindicatio’da yargıç önce iadeyi ister (_clausula arbitraria_). Davalı vermezse, davacının **yeminle** belirlediği değere mahkûm edilir."
+    },
+    {
+     "t": "p",
+     "x": "**Praetor mülkiyeti**: malik res mancipi’yi traditio ile verirse ius civile mülkiyeti geçmez; alıcı praetorca korunur, usucapio ile tam malik olur. Satıcı geri isterse alıcı **exceptio rei venditae et traditae** ileri sürer: “bunu bana sen satıp teslim ettin.”"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 683",
+     "b": "Mülkiyetin içeriği",
+     "x": "Malik, hukuk düzeninin sınırları içinde malı dilediği gibi kullanır, yararlanır, tasarruf eder; haksız elinde tutana ve el atana dava açar."
+    }
+   ],
+   "karistirma": [
+    "Praetor (bonitar) mülkiyeti yalnız devreden malikse doğar. Malik olmayandan alan kişi yalnız iyi niyetli zilyettir."
+   ],
+   "kanca": "Elinde değilse vindicatio, elindeyse negatoria.",
+   "sinav": "2018: satıcı köle taciri köleyi hangi davayla geri ister; Amulius’un savunması ne?",
+   "yokla": {
+    "q": "Exceptio rei venditae et traditae’yi kim, kime karşı ileri sürer?",
+    "c": "Alıcı, malı geri isteyen satıcı-malike karşı."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Zilyetlik ile detentio",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Zilyetlik hukuken korunan fiili hâkimiyettir; corpus yanında malı kendi mülkü gibi tutma iradesi (animus rem sibi habendi) gerekir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Zilyet mi, detentor mu?",
+     "sol": "Possessio",
+     "sag": "Detentio",
+     "sat": [
+      [
+       "Corpus",
+       "Var",
+       "Var"
+      ],
+      [
+       "Animus",
+       "rem sibi habendi",
+       "rem alteri habendi"
+      ],
+      [
+       "Koruma",
+       "Interdictum",
+       "Yok; malı veren korunur"
+      ],
+      [
+       "Kim",
+       "Malik, iyi/kötü niyetli zilyet, hırsız",
+       "Kiracı, ödünç alan, saklayan, vekil"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Mülkiyet **hukuki**, zilyetlik **fiili** hâkimiyettir. Malı çalınan malik zilyet değildir; hırsız zilyettir ama malik değildir.",
+      "**Interdictum** praetorun emri ya da yasağıdır, dava değildir.",
+      "Başkası için tuttuğu hâlde zilyet sayılanlar: **rehinli alacaklı, precarium alan, uzun süreli kiracı, güvenilir kişi, üst hakkı sahibi**.",
+      "Kimse zilyetliğinin **sebebini kendi iradesiyle** değiştiremez: “geri vermiyorum” diyen saklayan usucapio’ya elverişli zilyet olmaz.",
+      "Klasikte iki unsur birlikte aranır; **III. yy’dan sonra** zilyetlik yalnız **animus** ile sürebilir."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Türk hukukunda Roma’nın bütün detentio hâlleri zilyetliktir; Roma olayında kiracıya zilyet deme."
+   ],
+   "kanca": "Kendin için: zilyet. Başkası için: detentor.",
+   "sinav": "2018: Horatius’un hâkimiyeti, iki unsuru ve özel niyeti üç boşlukla soruldu.",
+   "yokla": {
+    "q": "Detentor saldırıya uğrarsa interdictum’u kim ister?",
+    "c": "Malı ona veren zilyet."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Kazanma yolları ve farazi teslim",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Zilyetlik aslen (rızasız) ya da devren (önceki zilyedin rızasıyla) kazanılır; farazi teslimde mal fiilen el değiştirmeden niyet değişir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Aslen** kazanmada sıkı fiziki ilişki aranır; **devren** kazanmada kural **traditio**’dur ve ilişki gevşer. Zilyetlik usucapio, traditio ve **occupatio**’nun (_res nullius, res derelictae_) temelidir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Farazi teslim",
+      "Durum"
+     ],
+     "sat": [
+      [
+       "**Brevi manu** (kısa elden)",
+       "Mal zaten alıcıda; **detentor zilyet olur**"
+      ],
+      [
+       "**Longa manu** (uzun elden)",
+       "Hazır mal uzaktan gösterilir (terastan çiftlik)"
+      ],
+      [
+       "**Traditio symbolica**",
+       "Hâkimiyet aracı verilir (depo **anahtarı**)"
+      ],
+      [
+       "**İşaret koyma**",
+       "Alıcı aldığı mala işaret koyar"
+      ],
+      [
+       "**Constitutum possessorium** (hükmen)",
+       "Satıcı malı kira, ödünç, saklama ile tutar; **zilyet detentor olur**"
+      ]
+     ]
+    },
+    {
+     "t": "fig",
+     "p": "roma-pb",
+     "id": "rc004",
+     "cap": "Çıkmış olay: Primus’un hâkimiyetinin değişimi"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "D. 41.2.3.1",
+     "b": "Çiftliğe adım atmak yeter (Paulus)",
+     "x": "Bir çiftliğe zilyet olmak için bütün sınırı dolaşmak gerekmez; tümüne sahip olma niyetiyle bir kısmına girmek yeterlidir."
+    }
+   ],
+   "karistirma": [
+    "Kısa elden: detentor → zilyet. Hükmen: zilyet → detentor. Yön tam terstir.",
+    "Zilyetlik geçti diye mülkiyet geçmiş sayılmaz: res mancipi’de uzun elden teslim yalnız zilyetliği geçirir."
+   ],
+   "kanca": "Kısa elde mal alıcıda, hükmende satıcıda.",
+   "sinav": "2018’de iki öğretimin sorusu: Pomponius → hükmen; Primus → kısa elden. 2020’de yine kısa elden.",
+   "yokla": {
+    "q": "Satıcı sattığı köleyi bir hafta saklayacak. Teslim türü?",
+    "c": "Hükmen teslim (constitutum possessorium)."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1, S1 ve S4–S6",
+   "b": "b4",
+   "baslik": "Geçersiz satış, teslim edilmiş köle",
+   "olay": "Iustinianus döneminde altı yaşındaki sui iuris Amulius, köle Stichus’u 100 as’a satın almak için köle taciriyle anlaşır; köle ağabeyi Lucius’a teslim edilir.",
+   "sorular": [
+    {
+     "s": "İşlem nedir, köle hangi mal grubundadır?",
+     "kural": "Köle ve bedelde uyuşma satıştır. Iustinianus’ta temel ayrım taşınır–taşınmazdır.",
+     "uygula": "Dönem Iustinianus’tur.",
+     "sonuc": "Satış (emptio venditio); köle res mobile, taşınırdır.",
+     "dikkat": "Res mancipi yazma; dönem tuzağı."
+    },
+    {
+     "s": "Satış geçersizken köle teslim edildi. Mülkiyet geçer mi?",
+     "kural": "Traditio illidir; sebep geçersizse mülkiyet geçmez.",
+     "uygula": "Alıcı infans olduğundan satış geçersizdir.",
+     "sonuc": "Geçmez.",
+     "dikkat": "Mancipatio ya da in iure cessio olsaydı geçerdi."
+    },
+    {
+     "s": "Tacir köleyi nasıl geri ister?",
+     "kural": "Malik kalan, rei vindicatio açar.",
+     "uygula": "Mülkiyet geçmemiştir.",
+     "sonuc": "Rei vindicatio açar.",
+     "dikkat": "Mülkiyet mücerret işlemle geçseydi condictio açardı."
+    },
+    {
+     "s": "Amulius hangi savunmayı yapar?",
+     "kural": "Kendi satıp teslim ettiği malı isteyen dürüstlüğe aykırı davranır.",
+     "uygula": "Tacir köleyi bilerek satmış ve teslim etmiştir.",
+     "sonuc": "Exceptio rei venditae et traditae ileri sürer.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Sebep yoksa traditio boş; dava vindicatio, defi rei venditae."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1, S9–S10 ve S13",
+   "b": "b7",
+   "baslik": "Kaçıran Horatius, bekleyen Pomponius",
+   "olay": "Horatius, Amulius’un villasını basıp köle Stichus’u kaçırır. Sonra köleyi Pomponius’a satar; anlaşmaya göre köleyi bir hafta daha kendisi muhafaza edecektir.",
+   "sorular": [
+    {
+     "s": "Horatius’un köle üzerindeki hâkimiyeti nedir, nasıl kazanılmıştır?",
+     "kural": "Zilyetlik = corpus + animus rem sibi habendi. Rızasız kazanma aslendir.",
+     "uygula": "Horatius köleyi zorla alıp kendi mülkü gibi tutmaktadır.",
+     "sonuc": "Zilyettir; haksız, kötü niyetli zilyettir; zilyetliği aslen kazanmıştır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Pomponius zilyetliği hangi yolla kazanır?",
+     "kural": "Satıcı malı başka bir sebeple elinde tutmaya devam ederse hükmen teslim vardır.",
+     "uygula": "Horatius köleyi bir hafta saklayacaktır.",
+     "sonuc": "Constitutum possessorium: Pomponius zilyet, Horatius detentor olur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Çalan zilyettir; saklayan satıcı detentor’a düşer."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 4, S1–S2 ve S4",
+   "b": "b7",
+   "baslik": "Ödünç at, sonra rehin",
+   "olay": "Klasik dönemde Secundus, atını ücretsiz olarak bir hafta kullanması için Primus’a verir. Sonra taraflar, Secundus’un Primus’a olan eski borcuna teminat olarak at üzerinde rehin kurarlar.",
+   "sorular": [
+    {
+     "s": "İlk sözleşme ve Primus’un hâkimiyeti nedir?",
+     "kural": "Ücretsiz kullanım commodatum’dur; ödünç alan rem alteri habendi niyetiyle tutar.",
+     "uygula": "At bir hafta için ücretsiz verilmiştir.",
+     "sonuc": "Kullanım ödüncü (commodatum); Primus detentor’dur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Rehin kurulunca ne değişir?",
+     "kural": "Mal zaten elindeyken yalnız niyet değişirse kısa elden teslim vardır.",
+     "uygula": "At Primus’ta kalmış, sebep rehin olmuştur.",
+     "sonuc": "Primus zilyet olur; yol traditio brevi manu’dur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Primus malik olduğu atı Roscius’a satar, Roscius bağış sanırsa traditio mülkiyeti geçirir mi?",
+     "kural": "Traditio illidir; borçlandırıcı işlemin geçerliliğine bağlıdır.",
+     "uygula": "Taraflar satış ve bağış diye ayrı sebeplerde kalmıştır.",
+     "sonuc": "Geçmez.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Ödünç: detentor. Rehin: zilyet. Araç: kısa elden."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 3, S2–S3",
+   "b": "b3",
+   "baslik": "Traditio ile alınan köle",
+   "olay": "Klasik dönemde Ulpianus, Aurelius’un kölesi Roscius’u 100 as karşılığında traditio ile devralır.",
+   "sorular": [
+    {
+     "s": "Köle hangi mal grubundadır, Ulpianus neyi kazanır?",
+     "kural": "Res mancipi yalnız mancipatio ya da in iure cessio ile geçer; traditio zilyetliği devreder.",
+     "uygula": "Köle Iustinianus öncesinde res mancipi ve taşınırdır; yapılan işlem traditio’dur.",
+     "sonuc": "Mülkiyeti kazanamaz, zilyetliği (possessio) kazanır.",
+     "dikkat": "Dava sorusunun devamı için: actio Publiciana (Durak 6)."
+    }
+   ],
+   "akil": "Res mancipi + traditio = zilyetlik var, ius civile mülkiyeti yok."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S3",
+   "b": "b7",
+   "baslik": "Zaten elinde olan köleyi satın almak",
+   "olay": "(G), miras bırakanından kalan intifa ilişkisi yüzünden malik (D)’nin kölesi (E)’yi elinde tutmaktadır. Dava açılmasın diye köleyi (D)’den satın alır.",
+   "sorular": [
+    {
+     "s": "Satışla kazanılan fiilî hâkimiyet nedir, nasıl kazanılmıştır?",
+     "kural": "Elindeki malı yeni niyetle zilyet olarak tutmaya başlama kısa elden teslimdir.",
+     "uygula": "Köle zaten (G)’dedir; satıştan sonra kendi mülkü gibi tutar.",
+     "sonuc": "Zilyetliktir; traditio brevi manu ile kazanılmıştır.",
+     "dikkat": "Klasik dönemde köle res mancipi’dir: ius civile mülkiyeti geçmez."
+    }
+   ],
+   "akil": "Mal elinde, niyet değişti: kısa elden."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 1",
+   "b": "b3",
+   "baslik": "Ago’nun arazisi",
+   "olay": "Klasik dönemde Ago, İtalya’daki arazisini Cato’ya satar ve traditio ile devreder.",
+   "sorular": [
+    {
+     "s": "Arazi hangi mal grubundadır, Cato malik oldu mu?",
+     "kural": "İtalya arazisi klasikte res mancipi’dir; mancipatio ya da in iure cessio ister.",
+     "uygula": "Devir traditio ile yapılmıştır.",
+     "sonuc": "Cato devren malik olamaz.",
+     "dikkat": ""
+    },
+    {
+     "s": "Iustinianus döneminde olsaydı?",
+     "kural": "Her mal traditio ile devredilir.",
+     "uygula": "Arazi res immobile’dir, traditio yapılmıştır.",
+     "sonuc": "Cato malik olurdu.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Dönem → mal → işlem → uygun mu?"
+  },
+  {
+   "id": "h7",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 3",
+   "b": "b5",
+   "baslik": "Pişman satıcı",
+   "olay": "Klasik dönemde Claudius, Ostia’daki üzüm bağını Mancinus’a satıp traditio ile devreder. Üç ay sonra pişman olur, devrin geçersiz olduğunu söyleyip rei vindicatio açar.",
+   "sorular": [
+    {
+     "s": "Mancinus ne yapmalı?",
+     "kural": "Res mancipi’yi traditio ile veren malik teknik olarak ius civile maliki kalır; praetor alıcıyı defi ile korur.",
+     "uygula": "Claudius bağı kendisi satıp teslim etmiştir.",
+     "sonuc": "Mancinus exceptio rei venditae et traditae (ya da exceptio doli) ileri sürer, bağı vermez.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Sattın, verdin, isteyemezsin."
+  },
+  {
+   "id": "h8",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 5",
+   "b": "b7",
+   "baslik": "Europe ve aşçı köle",
+   "olay": "Klasik sonrası dönemde Victor, aşçı kölesini bir davet için iki günlüğüne ücretsiz Europe’ye verir. Europe köleyi geri göndermez, daha iyi bir teklif yapar; Victor kabul edip köleyi Europe’ye satar.",
+   "sorular": [
+    {
+     "s": "Europe zilyetliği ve mülkiyeti ne zaman kazandı?",
+     "kural": "Detentor satışla kendisi için tutmaya başlarsa kısa elden teslim vardır. Klasik sonrasında köle traditio ile geçer.",
+     "uygula": "Köle zaten ödünç sebebiyle Europe’dedir.",
+     "sonuc": "Satışın kurulduğu anda ikisini birden kazanır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Corpus önce, animus sonra."
+  },
+  {
+   "id": "h9",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 7",
+   "b": "b7",
+   "baslik": "Terastan gösterilen çiftlik",
+   "olay": "Klasik dönemde Fabius ile Septimus, Perugia’daki çiftliğin satışında anlaşır. Septimus komşu villanın terasından çiftliğin sınırlarını gösterip mülkiyeti Fabius’a devrettiğini söyler; Fabius kabul eder.",
+   "sorular": [
+    {
+     "s": "Fabius malik ve zilyet midir?",
+     "kural": "Uzaktan gösterme uzun elden teslimdir. Res mancipi’de mülkiyet için mancipatio ya da in iure cessio gerekir.",
+     "uygula": "Perugia İtalya’dadır; terasta yalnız söz söylenmiştir.",
+     "sonuc": "Zilyettir (traditio longa manu), malik değildir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Aynı an: zilyetlik geçti, mülkiyet geçmedi."
+  },
+  {
+   "id": "h10",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 8",
+   "b": "b1",
+   "baslik": "İki kez satılan çömlek",
+   "olay": "Antonius, Felix’in atölyesindeki bir çömleği 500 sesterse almak için anlaşır ve ertesi güne kadar ayırmasını ister. Döndüğünde çömleğin Titus’a satılıp teslim edildiğini öğrenir.",
+   "sorular": [
+    {
+     "s": "Çömleğin maliki kim, Antonius onu Titus’tan isteyebilir mi?",
+     "kural": "Satış yalnız alacak doğurur; mülkiyet res nec mancipi’de traditio ile geçer. Alacak nisbidir.",
+     "uygula": "Teslim yalnız Titus’a yapılmıştır.",
+     "sonuc": "Malik Titus’tur; Antonius ondan isteyemez.",
+     "dikkat": ""
+    },
+    {
+     "s": "Antonius ne yapmalı?",
+     "kural": "Alıcı, sözleşmeye uymayan satıcıya actio empti açar.",
+     "uygula": "Felix borcunu ifa etmemiştir.",
+     "sonuc": "Felix’e karşı actio empti ile bedelin iadesini ve tazminatı ister.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Önce anlaşan değil, teslim alan malik olur."
+  },
+  {
+   "id": "h11",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 10",
+   "b": "b7",
+   "baslik": "Satan ama elinde tutan çiftçi",
+   "olay": "Nasidius, tarım aletlerinin bir kısmını komşusu Gaius’a satar; aletlerin beş ay ödünç olarak Nasidius’ta kalması konusunda anlaşırlar.",
+   "sorular": [
+    {
+     "s": "Gaius zilyetliği nasıl kazanır?",
+     "kural": "Satıcı malı ödünç sebebiyle tutmaya devam ederse hükmen teslim vardır.",
+     "uygula": "Nasidius aletleri beş ay commodatum ile tutacaktır.",
+     "sonuc": "Constitutum possessorium: Gaius zilyet, Nasidius detentor olur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Zilyet detentor’a düşer: hükmen."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1, S4–S5",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Iustinianus döneminde altı yaşındaki sui iuris Amulius, köle Stichus’u 100 as’a satın almak için köle taciriyle anlaşır; köle ağabeyi Lucius’a teslim edilir.",
+   "s": "Mülkiyet geçti mi, tacir köleyi nasıl geri ister?",
+   "c": [
+    {
+     "x": "Geçmiştir; çünkü [[teslim tek başına mülkiyeti geçirir]]. Satış geçersiz olduğundan tacir artık malik değildir, ama sebepsiz zenginleşme nedeniyle condictio açarak köleyi geri ister.",
+     "d": false,
+     "n": "Traditio illidir; bu çözüm mücerret işlemler (mancipatio, in iure cessio) içindir."
+    },
+    {
+     "x": "Geçmemiştir. Traditio sebebe bağlıdır; satış geçersiz olunca teslim de mülkiyeti geçirmez. Tacir malik kaldığından köleyi rei vindicatio ile geri ister.",
+     "d": true,
+     "n": "İlli işlem → malik kalır → istihkak davası."
+    },
+    {
+     "x": "Geçmemiştir; çünkü [[köle res mancipi’dir ve mancipatio gerekir]]. Tacir malik kaldığından rei vindicatio açar. Mancipatio yapılsaydı köle Amulius’un olurdu.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: Iustinianus’ta köle taşınırdır; sorun satışın geçersizliğidir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1, S13",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Horatius köleyi Pomponius’a satar; anlaşmaya göre köleyi bir hafta daha kendisi muhafaza edecektir.",
+   "s": "Pomponius zilyetliği kazandı mı, nasıl?",
+   "c": [
+    {
+     "x": "Kazandı; kısa elden teslim vardır. Mal yer değiştirmeden yalnız niyet değişmiştir: [[detentor olan Horatius zilyet olmuş]], sonra köleyi Pomponius adına tutmuştur.",
+     "d": false,
+     "n": "Kısa eldende mal alıcıdadır; burada satıcıda kalmıştır."
+    },
+    {
+     "x": "Kazanmadı; köle [[fiilen teslim edilmedikçe zilyetlik geçmez]]. Bir hafta boyunca Horatius zilyet kalır; Pomponius ancak köleyi eline aldığı gün zilyet olur.",
+     "d": false,
+     "n": "Farazi teslim hâlleri fiilî teslim olmadan zilyetlik kazandırır."
+    },
+    {
+     "x": "Kazandı; hükmen teslim vardır. Horatius satıştan sonra köleyi saklayan sıfatıyla elinde tutar ve detentor olur; Pomponius anlaşmayla zilyet sayılır.",
+     "d": true,
+     "n": "Constitutum possessorium ve rol değişimi doğru."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 4, S1–S2",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Klasik dönemde Secundus, atını ücretsiz olarak bir hafta kullanması için Primus’a verir. Sonra taraflar, Secundus’un Primus’a olan eski borcuna teminat olarak at üzerinde rehin kurarlar.",
+   "s": "Primus’un at üzerindeki hâkimiyeti nasıl değişti?",
+   "c": [
+    {
+     "x": "Önce ödünç alan olarak detentor’du. Rehinle, at yer değiştirmeden zilyet oldu; bu, kısa elden teslimdir (traditio brevi manu).",
+     "d": true,
+     "n": "Yön doğru: detentor → zilyet."
+    },
+    {
+     "x": "Önce de sonra da [[detentor’dur]]. At hâlâ Secundus’undur ve rehinli alacaklı malı başkası için elinde tutar; bu nedenle interdictum ile korunmaz.",
+     "d": false,
+     "n": "Rehinli alacaklı istisnaen korunan zilyettir."
+    },
+    {
+     "x": "Önce ödünç alan olarak detentor’du. Rehinle zilyet oldu; at yer değiştirmediği için bu [[hükmen teslimdir]] (constitutum possessorium).",
+     "d": false,
+     "n": "Hükmen teslimde mal devredende kalır ve zilyet detentor olur."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Pratik notu · Olay 7",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Klasik dönemde Fabius ile Septimus, Perugia’daki çiftliğin satışında anlaşır. Septimus komşu villanın terasından çiftliğin sınırlarını gösterip mülkiyeti Fabius’a devrettiğini söyler; Fabius kabul eder.",
+   "s": "Fabius’un hukuki durumu nedir?",
+   "c": [
+    {
+     "x": "Hem malik hem zilyettir. Uzun elden teslim gerçekleşmiş, Septimus [[mülkiyeti devrettiğini açıkça söylemiştir]]. Tarafların iradesi uyuştuğundan başka bir işlem gerekmez.",
+     "d": false,
+     "n": "Klasik dönemde İtalya arazisi res mancipi’dir; sözlü beyan ve teslim yetmez."
+    },
+    {
+     "x": "Zilyettir, malik değildir. Uzaktan gösterme uzun elden teslimdir; ama çiftlik res mancipi olduğundan mülkiyet için mancipatio ya da in iure cessio gerekirdi.",
+     "d": true,
+     "n": "Aynı an için iki farklı sonucu ayırır."
+    },
+    {
+     "x": "Ne malik ne zilyettir. Çiftlik res mancipi’dir ve mancipatio yapılmamıştır; ayrıca [[araziye fiilen girmediği için]] zilyetliği de henüz kazanmamıştır.",
+     "d": false,
+     "n": "Devren kazanmada uzun elden teslim yeterlidir; araziye girmek şart değildir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Pratik notu · Olay 8",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Antonius, Felix’in atölyesindeki bir çömleği 500 sesterse almak için anlaşır ve ertesi güne kadar ayırmasını ister. Döndüğünde çömleğin Titus’a satılıp teslim edildiğini öğrenir.",
+   "s": "Antonius ne yapabilir?",
+   "c": [
+    {
+     "x": "Çömleği Titus’tan rei vindicatio ile ister; çünkü [[satış önce kendisiyle yapılmıştır]] ve mülkiyet anlaşma anında ona geçmiştir. Titus bedelini Felix’ten alır.",
+     "d": false,
+     "n": "Satış mülkiyeti geçirmez; malik teslim alan Titus’tur."
+    },
+    {
+     "x": "Titus’a karşı [[actio empti]] açar. Satıştan doğan alacağı daha eskidir; Titus kötü niyetli olmasa bile önceki satışa saygı göstermek ve çömleği vermek zorundadır.",
+     "d": false,
+     "n": "Alacak nisbidir; yalnız borçlu Felix’e karşı ileri sürülür."
+    },
+    {
+     "x": "Felix’e karşı actio empti açar; ödediği bedeli ve tazminatı ister. Titus’a başvuramaz, çünkü alacağı nisbidir; Titus teslimle malik olmuştur.",
+     "d": true,
+     "n": "Nisbi hak–aynî hak ayrımı doğru kurulmuş."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Pratik notu · Olay 3",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Klasik dönemde Claudius, Ostia’daki üzüm bağını Mancinus’a satıp traditio ile devreder. Üç ay sonra pişman olur, devrin geçersiz olduğunu söyleyip rei vindicatio açar.",
+   "s": "Mancinus’a hangi savunmayı önerirsin?",
+   "c": [
+    {
+     "x": "Exceptio rei venditae et traditae ileri sürmelidir. Claudius ius civile maliki kalmıştır, ama kendi satıp teslim ettiği bağı geri istemesi dürüstlüğe aykırıdır; praetor alıcıyı korur.",
+     "d": true,
+     "n": "Hem davanın neden açılabildiği hem defi yazılmış."
+    },
+    {
+     "x": "[[Usucapio ile malik olduğunu]] ileri sürmelidir. Bağı satın almış, teslim almış ve üç aydır iyi niyetle elinde tutmaktadır; Claudius bu yüzden mülkiyetini kaybetmiştir.",
+     "d": false,
+     "n": "Taşınmazda süre 2 yıldır; üç ay yetmez."
+    },
+    {
+     "x": "Exceptio iusti dominii ileri sürmelidir. Claudius’un davası, [[Mancinus’un haklı malik olması]] nedeniyle reddedilir; çünkü bağ kendisine satılıp teslim edilmiştir.",
+     "d": false,
+     "n": "Bu defi ius civile malikinindir; Mancinus ius civile maliki değildir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Okul Pratiği 1 · Çalışma I, S2–S3 (30.11.2026)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Klasik dönemde Seia, Marcus’a ait köleyi Lentulus’a satar ve teslim eder.",
+   "s": "Seia köleyi satabilir ve mülkiyetini devredebilir mi?",
+   "c": [
+    {
+     "x": "Ne satabilir ne devredebilir. [[Başkasının malına ilişkin satış geçersizdir]]; Seia tasarruf yetkisi olmadığından Lentulus’a karşı hiçbir borç altına da girmez.",
+     "d": false,
+     "n": "Satış yalnız borç doğurur; başkasının malı satılabilir."
+    },
+    {
+     "x": "Hem satabilir hem devredebilir. Lentulus iyi niyetli olduğundan [[mülkiyeti teslim anında kazanır]]; Marcus’un yapabileceği, Seia’dan tazminat istemektir.",
+     "d": false,
+     "n": "Roma’da iyi niyetle anında kazanma yoktur; nemo plus iuris geçerlidir."
+    },
+    {
+     "x": "Satabilir ama devredemez. Satım yalnız borç doğurur; başkasının malı da satılabilir. Mülkiyet ise geçmez, çünkü Seia malik değildir (nemo plus iuris).",
+     "d": true,
+     "n": "Borçlandırıcı işlem ile tasarruf ayrılmış."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S1",
+   "b": "b3",
+   "on": "Iustinianus döneminde köle hangi maldır?",
+   "arka": [
+    "Taşınır (res mobile).",
+    "Öncesinde res mancipi."
+   ],
+   "hatirla": "Önce dönemi oku."
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S4–S5",
+   "b": "b4",
+   "on": "Satış geçersiz, mal traditio ile verildi: sonuç?",
+   "arka": [
+    "Mülkiyet geçmez; traditio illidir.",
+    "Satıcı rei vindicatio açar.",
+    "Mancipatio olsaydı geçerdi: condictio."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S6",
+   "b": "b5",
+   "on": "Satıcı sattığı malı geri istiyor: alıcının defi?",
+   "arka": [
+    "Exceptio rei venditae et traditae."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S9",
+   "b": "b6",
+   "on": "Zilyetliğin iki unsuru?",
+   "arka": [
+    "Corpus (maddi) ve animus (manevi).",
+    "Animus: kendi mülkü gibi tutma, rem sibi habendi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S10",
+   "b": "b7",
+   "on": "Köleyi kaçıran zilyetliği nasıl kazanır?",
+   "arka": [
+    "Aslen; haksız, kötü niyetli zilyettir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S13",
+   "b": "b7",
+   "on": "Satıcı malı bir hafta saklayacak: teslim türü?",
+   "arka": [
+    "Hükmen teslim (constitutum possessorium).",
+    "Alıcı zilyet, satıcı detentor."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S1–S2",
+   "b": "b7",
+   "on": "Ödünç aldığın at sana rehnedildi: ne değişti?",
+   "arka": [
+    "Detentor’ken zilyet oldun.",
+    "Traditio brevi manu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · S3",
+   "b": "b7",
+   "on": "Elindeki köleyi satın alan zilyetliği nasıl kazanır?",
+   "arka": [
+    "Kısa elden teslimle.",
+    "Klasikte köle res mancipi: ius civile mülkiyeti yine geçmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026)",
+   "b": "b2",
+   "on": "Başkasının kölesi satılabilir mi, devredilebilir mi?",
+   "arka": [
+    "Satılabilir: satım yalnız borç doğurur.",
+    "Devredilemez: nemo plus iuris.",
+    "Satıcı zapttan sorumludur: actio empti."
+   ],
+   "hatirla": "Satar, devredemez."
+  },
+  {
+   "id": "k10",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026)",
+   "b": "b3",
+   "on": "Köleyi dört mal ayrımına yerleştir.",
+   "arka": [
+    "Res corporalis, taşınır, in commercio, res mancipi.",
+    "Devir: mancipatio ya da in iure cessio."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 1",
+   "b": "b3",
+   "on": "Klasik dönemde İtalya arazisi traditio ile verildi?",
+   "arka": [
+    "Mülkiyet geçmez; arazi res mancipi.",
+    "Iustinianus’ta geçerdi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 7",
+   "b": "b7",
+   "on": "Terastan gösterilen çiftlik: ne geçti?",
+   "arka": [
+    "Zilyetlik (uzun elden teslim).",
+    "Mülkiyet geçmedi: res mancipi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 8",
+   "b": "b1",
+   "on": "Çömleği önce sen aldın, teslim başkasına yapıldı?",
+   "arka": [
+    "Malik teslim alandır.",
+    "Sen satıcıya actio empti açarsın."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 9",
+   "b": "b7",
+   "on": "Alıcı amforaları boyayıp “bunlar benim” dedi: zilyet mi?",
+   "arka": [
+    "Evet; işaret koyma ile zilyetliği o an kazanır.",
+    "Depo anahtarının verilmesi de sembolik teslimdir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 10",
+   "b": "b1",
+   "on": "Romalıların usuli görüşü?",
+   "arka": [
+    "Actio olmadan hak olmaz.",
+    "Hakları değil davaları ayırdılar: in rem – in personam."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Ders notu · §18",
+   "b": "b5",
+   "on": "Rei vindicatio mı actio negatoria mı?",
+   "arka": [
+    "Mal elinde değilse rei vindicatio.",
+    "Mal elinde ama el atılıyorsa negatoria."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
