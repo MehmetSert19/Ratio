@@ -1,0 +1,930 @@
+{
+ "id": "d6",
+ "no": 6,
+ "ad": "İhmal: susan, bakan, kaçan",
+ "alt": "“Hiçbir şey yapmadı” denen kişinin garantör olup olmadığını bulup TCK 83 ile 98 arasında doğru seçimi yapabileceksin.",
+ "dk": 45,
+ "agirlik": 3,
+ "konular": [
+  16
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Camın ardındaki arkadaş",
+   "x": "Yoğun bakımda bir makine duruyor, kırmızı ışık yanıp sönüyor. Doktor görüyor, “böylesi daha iyi” deyip çıkıyor. Koridordaki çocukluk arkadaşı da camdan görüyor, “bana düşmez” deyip gidiyor. İkisi de hiçbir şey yapmadı. İkisi aynı suçu mu işledi?",
+   "c": "Hayır: doktor garantördür, ihmali öldürmeye teşebbüsten sorumludur (83 + 35); arkadaş yalnız TCK 98/1'den."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "83 mü, 98 mi?",
+   "adim": [
+    {
+     "s": "Davranış bir şeyi yapmamak mı?",
+     "e": "devam",
+     "h": "İcrai suç: 81–82"
+    },
+    {
+     "s": "Garantör mü (kanun, sözleşme, önceki tehlikeli davranış)?",
+     "e": "devam",
+     "h": "Yalnız TCK 98"
+    },
+    {
+     "s": "Yapabilir miydi ve yapsaydı ölüm büyük olasılıkla önlenir miydi?",
+     "e": "devam",
+     "h": "83 yok; önceki fiile bak"
+    },
+    {
+     "s": "Kast var mı (olası kast dahil)?",
+     "e": "TCK 83",
+     "h": "Taksir: TCK 85"
+    },
+    {
+     "s": "Ölüm gerçekleşti mi?",
+     "e": "Tamamlanmış suç",
+     "h": "83 + 35: teşebbüs"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Sokakta bayılan birini görüp geçtin. Tanımıyorsun. Hangi madde?",
+    "o": [
+     "TCK 83",
+     "TCK 98",
+     "TCK 85",
+     "Hiçbiri, tanımıyorum"
+    ],
+    "a": 1,
+    "x": "Yardım veya bildirim yükümlülüğü herkes içindir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Bir anne bebeğini beslemezse, hiçbir şey “yapmamış” olsa da öldürmeden sorumlu olabilir.",
+    "d": true,
+    "x": "Velayet onu garantör yapar; ihmal icraya eşdeğer sayılır (TCK 83).",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Garantörlüğün kaynağını bul",
+    "c": [
+     [
+      "Anne ve bebeği",
+      "Kanun (velayet)"
+     ],
+     [
+      "Nöbetçi doktor ve hasta",
+      "Sözleşme"
+     ],
+     [
+      "Kaza yapan sürücü ve yaralı",
+      "Önceki tehlikeli davranış"
+     ]
+    ],
+    "x": "Üç kaynak: kanun, sözleşme, önceki tehlikeli davranış.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Kendini savunurken saldırganı yaralayan kişi, onun hayatından garantör olarak sorumludur.",
+    "d": false,
+    "x": "Ağırlıklı görüş: önceki davranış hukuka aykırı olmalıdır. Meşru savunma hukuka uygundur.",
+    "b": "b4"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Beklenen hareket yapılsaydı ölüm önlenecek miydi sorusuna ____ nedensellik denir.",
+    "a": "varsayımsal",
+    "o": [
+     "alternatif",
+     "varsayımsal",
+     "sollayan"
+    ],
+    "x": "Yapılmayan hareket zihinde eklenir.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Sürücü çarptı, yaya o anda öldü. Sürücü “yaralı” sanıp kaçtı. 83 uygulanır mı?",
+    "o": [
+     "Evet, kaçtı",
+     "Evet, garantördü",
+     "Hayır, yardım ölümü önleyemezdi",
+     "Hayır, garantör değildi"
+    ],
+    "a": 2,
+    "x": "Garantördür ama yaşayan bir mağdur ve nedensellik yoktur; 85'ten sorumludur.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Suçu bildirmeme (278)",
+     "Yardım etmeme (98)",
+     "İhmali davranışla öldürme (83)",
+     "Konuttan çıkmama"
+    ],
+    "a": 2,
+    "x": "Ötekiler gerçek ihmali harekettir. 83, icrai bir suçun ihmalle işlenmesidir.",
+    "b": "b1"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "İhmal olayını çözme sırası",
+    "o": [
+     "İcra mı, ihmal mi?",
+     "Garantör mü?",
+     "Yapma imkânı var mıydı?",
+     "Yapsaydı netice önlenir miydi?",
+     "Kast mı, taksir mi?"
+    ],
+    "x": "Garantörlüğü atlama; bütün yol ayrımı orada.",
+    "b": "b3"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Yaralıya yardım etmedin, kişi öldü. Garantör değilsin. Hangi fıkra?",
+    "o": [
+     "98/1",
+     "98/2",
+     "83/1",
+     "85/1"
+    ],
+    "a": 1,
+    "x": "Ölüm gerçekleşince 98/2: 1–3 yıl.",
+    "b": "b5"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "İki tür ihmali suç",
+   "k": [
+    16
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Gerçek ihmali suçta kanun yapmamayı doğrudan cezalandırır; görünüşte ihmali suçta icrai bir suç garantörün ihmaliyle işlenir.",
+   "blocks": [
+    {
+     "t": "fig",
+     "p": "ceza-k3_3",
+     "id": "cz014",
+     "cap": "İhmali suçlar"
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Gerçek ve görünüşte ihmal",
+     "sol": "Gerçek (saf)",
+     "sag": "Görünüşte (garantörlük)",
+     "sat": [
+      [
+       "Yapı",
+       "Kanun yapmamayı tanımlar; netice aranmaz",
+       "Neticeli icrai suç, ihmalle işlenir"
+      ],
+      [
+       "Fail",
+       "Herkes ya da kanunun saydığı",
+       "Yalnız garantör"
+      ],
+      [
+       "Örnek",
+       "98, 278",
+       "83, 85"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Bağlı hareketli** suçlar ihmalle işlenemez: güvenlik görevlisi **garantör** olsa da hırsızlık ve yağmanın ihmali işlenişi kanunda **yoktur**; yalnız **278**'den sorumludur. Bu, **kanunilik sınırıdır**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 278",
+     "b": "Suçu bildirmeme",
+     "x": "Madde özü: işlenmekte olan suçu yetkili makamlara bildirmeyen herkes sorumludur; saf ihmali suçtur."
+    }
+   ],
+   "karistirma": [
+    "Garantörlük tek başına yetmez; kanun o suçun ihmalle işlenmesini öngörmüş olmalıdır."
+   ],
+   "kanca": "Saf: herkes. Görünüşte: garantör.",
+   "sinav": "“Gerçek ve görünüşte ihmali suçu karşılaştırın.”",
+   "yokla": {
+    "q": "98 ile 83 arasındaki temel fark?",
+    "c": "98 herkese yönelir, netice aramaz; 83 yalnız garantöre yönelir, ölüm neticesi arar."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Garantörlüğün kaynakları",
+   "k": [
+    16
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Garantör, icrai davranışta bulunma yükümlülüğü kanundan veya sözleşmeden doğan ya da önceki davranışıyla başkasının hayatını tehlikeye sokan kişidir (TCK 83/2).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kaynak",
+      "Örnek",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "**Kanun**",
+       "Anne ve çocuğu (velayet)",
+       "83/2-a; TMK 335, 339, 340"
+      ],
+      [
+       "**Kanun** (baskın görüş)",
+       "Eşler",
+       "83/2-a; TMK 185/3"
+      ],
+      [
+       "**Sözleşme**",
+       "Nöbetçi doktor, otelci, bekçi",
+       "83/2-a"
+      ],
+      [
+       "**Önceki tehlikeli davranış**",
+       "Kaza yapıp yaralıyı bırakan",
+       "**83/2-b**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Arkadaşlık** garantörlük doğurmaz.",
+      "**İlk yardım sertifikası** garantörlük doğurmaz; muavin 98'de kalır."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 83/2",
+     "b": "Eşdeğerlik ve garantörlük",
+     "x": "Madde özü: ihmalin icraya eşdeğer sayılması için kişinin (a) kanundan veya sözleşmeden doğan bir icra yükümlülüğü bulunmalı ya da (b) önceki davranışı başkalarının hayatı için tehlikeli durum oluşturmalıdır."
+    }
+   ],
+   "karistirma": [
+    "Garantör olan 83'ten sorumlu olur, 98'den değil."
+   ],
+   "kanca": "Kanun – sözleşme – önceki tehlike.",
+   "sinav": "Okul pratiği: “Olaydaki suçları fail ve mağduru göstererek tespit ediniz, şartlarını açıklayınız.”",
+   "yokla": {
+    "q": "Otelci yangında müşterileri uyarmadan kaçtı. Garantörlüğü nereden doğar?",
+    "c": "Konaklama sözleşmesinden (83/2-a)."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "TCK 83'ün şartları ve cezası",
+   "k": [
+    16
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Garantörün ihmali icraya eşdeğerse, beklenen hareket mümkünse ve ölümü büyük olasılıkla önleyecekse garantör öldürmeden sorumludur.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Eşdeğerlik**: ihmal icrai davranışa eşdeğer olmalı (83/1).",
+      "**Garantörlük**: 83/2'deki kaynaklardan biri.",
+      "**Varsayımsal nedensellik**: beklenen hareket yapılsaydı netice **büyük olasılıkla** önlenecek olmalı.",
+      "**İmkân**: garantör hareketi yapabilecek durumda olmalı.",
+      "**Manevi unsur**: kast (olası kast dahil). Taksirde **85**."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yerine geçen ceza (83/3)",
+      "Süre"
+     ],
+     "sat": [
+      [
+       "Ağırlaştırılmış müebbet yerine",
+       "**20–25 yıl**"
+      ],
+      [
+       "Müebbet yerine",
+       "**15–20 yıl**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İndirim **zorunlu değildir**; hâkim yapmayabilir. Ölüm başkası sayesinde önlenirse **ihmali öldürmeye teşebbüs** vardır (**83 + 35**)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 83/1 ve 83/3",
+     "b": "İhmali davranışla kasten öldürme",
+     "x": "Madde özü: yükümlü olduğu icrai davranışı yapmayan kişi, ihmali icraya eşdeğerse ölümden sorumlu olur; temel ceza daha hafif belirlenebilir."
+    },
+    {
+     "m": "TCK 85",
+     "b": "Taksirle öldürme",
+     "x": "Madde özü: garantörün taksirli ihmali ölüme yol açarsa uygulanır; birden çok ölümde 85/2."
+    }
+   ],
+   "karistirma": [
+    "Ceza sayısı: sabah özetinde “20–30 yıl” yazar; okul ve çift sınıf hap kitapları 20–25 yıl der, doğrusu budur."
+   ],
+   "kanca": "Eşdeğer – garantör – önler – yapabilir – ister.",
+   "sinav": "“TCK 83'ün şartlarını yazınız.”",
+   "yokla": {
+    "q": "Doktor yedek oksijeni açmadı, hemşire hastayı kurtardı. Hangi maddeler?",
+    "c": "82/1-e + 83 + 35: ihmali davranışla nitelikli öldürmeye teşebbüs."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Önceki davranış tuzakları",
+   "k": [
+    16
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Önceki tehlikeli davranış ağırlıklı görüşe göre hukuka aykırı olmalıdır; mağdur zaten ölmüşse 83 hiç uygulanmaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Meşru savunma**: saldırganı yaralayan kişi **garantör olmaz**. Yardım ve bildirimde bulunmazsa, ölümde **98/2**'den sorumlu olabilir. Karşı görüş: 83/2-b hukuka aykırılık aramaz."
+    },
+    {
+     "t": "p",
+     "x": "**Ölmüş mağdur**: sürücü önceki tehlikeli fiiliyle garantördür. Ama terk anında mağdur ölmüşse **konu yoktur**; yardım ölümü önleyemeyeceği için **varsayımsal nedensellik** de yoktur. Yaşıyor sansa bile **işlenemez suçtur**. Sorumluluk çarpmadan doğar: **85**."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Önceki davranıştan sonra terk",
+     "kok": "Yaralıyı bırakıp gitti",
+     "dal": [
+      {
+       "b": "Meşru savunma",
+       "x": "Garantör değil",
+       "alt": [
+        "98/2 olabilir"
+       ]
+      },
+      {
+       "b": "Kazada yaralı yaşıyor",
+       "x": "Garantör",
+       "alt": [
+        "Kabullendi: 83 + 21/2",
+        "Güvendi: 85 + 22/3"
+       ]
+      },
+      {
+       "b": "Mağdur anında ölmüş",
+       "x": "Konu ve nedensellik yok",
+       "alt": [
+        "83 yok",
+        "Çarpmadan 85"
+       ]
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "(S) garantör olduğu hâlde 83'ten sorumlu değildir. “Garantör değil” diye gerekçelendirme."
+   ],
+   "kanca": "Haklı yaralayan garantör olmaz; ölüye yardım edilemez.",
+   "sinav": "Okul pratiği: “(S)'nin TCK 83 kapsamında sorumlu tutulup tutulamayacağını açıklayınız.”",
+   "yokla": {
+    "q": "Meşru savunmada neden garantörlük doğmaz?",
+    "c": "Davranış hukuka uygundur; hukukun onayladığı davranıştan koruma yükümlülüğü çıkarılmaz."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "TCK 98: herkesin yükümlülüğü",
+   "k": [
+    16
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Kendini idare edemeyecek durumdaki kişiye elverdiği ölçüde yardım etmeyen ya da durumu derhal bildirmeyen herkes sorumludur.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Fıkra",
+      "Durum",
+      "Ceza"
+     ],
+     "sat": [
+      [
+       "**98/1**",
+       "Yardım etmedi, bildirmedi; ölüm yok",
+       "Temel suç"
+      ],
+      [
+       "**98/2**",
+       "Bu yüzden ölüm gerçekleşti",
+       "**1–3 yıl**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "98/2 bir **neticesi sebebiyle ağırlaşmış** suçtur: ölüm bakımından en az **taksir** yeter (**TCK 23**). Garantör olmayan kişi ölümü **kabullense** bile 83'e çıkmaz, **98/2**'de kalır."
+    },
+    {
+     "t": "p",
+     "x": "Yükümlülük **hal ve koşulların elverdiği** ölçüdedir; yardım tehlikeliyse bile **bildirim** çoğu zaman mümkündür."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 98",
+     "b": "Yardım veya bildirim yükümlülüğü",
+     "x": "Madde özü: yaşı, hastalığı, yaralanması ya da başka nedenle kendini idare edemeyecek kişiye elverdiği ölçüde yardım etmemek veya derhal bildirmemek; ölümde 1–3 yıl hapis."
+    }
+   ],
+   "karistirma": [
+    "Bitkisel hayat 98/2'yi açmaz; kanun yalnız ölümü sayar. Genişletmek kıyas olur (2/3)."
+   ],
+   "kanca": "Yardım et ya da haber ver; ikisini de yapmadıysan 98.",
+   "sinav": "Okul pratiği: refakatçi arkadaş ve muavinin sorumluluğu.",
+   "yokla": {
+    "q": "Hasta ölmedi ama bitkisel hayata girdi. Arkadaş 98/2'den sorumlu mu?",
+    "c": "Hayır, 98/1; ölüm gerçekleşmemiştir."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b3",
+   "baslik": "Duran solunum cihazı",
+   "olay": "Yoğun bakımda bilinci kapalı (A)'nın abisi (K), doktor (D)'ye “fişini çekseniz” der; (D) o anda reddeder. Saatler sonra solunum cihazı arızayla durur. Nöbetçi (D) görür, “böylesi herkes için en iyisi” deyip yedek oksijen ünitesini açmadan çıkar. (A)'nın arkadaşı (F) camdan (A)'nın morardığını görür, hiçbir şey yapmadan gider. Stajyer hemşire (H) hastayı kurtarır; (A) bitkisel hayata girer.",
+   "sorular": [
+    {
+     "s": "(D)'nin sorumluluğu?",
+     "kural": "Garantörün ihmali icraya eşdeğerse 83; netice gerçekleşmezse 35. Kendini savunamayan mağdur nitelikli haldir (82/1-e).",
+     "uygula": "(D) sözleşmeden garantördür. Üniteyi açabilirdi, açsaydı tehlike önlenirdi. “En iyisi” sözü doğrudan kastı gösterir. Ölüm (H) sayesinde gerçekleşmedi.",
+     "sonuc": "82/1-e + 83 + 35: ihmali davranışla nitelikli öldürmeye teşebbüs. Mağdur (A).",
+     "dikkat": "Rıza ve merhamet saiki hukuka uygunluk sağlamaz."
+    },
+    {
+     "s": "(F)'nin sorumluluğu?",
+     "kural": "Garantör olmayan herkes yardım ya da bildirimle yükümlüdür (98).",
+     "uygula": "Arkadaşlık garantörlük doğurmaz. Personele haber verebilirdi. Ölüm olmamıştır.",
+     "sonuc": "98/1; 98/2 uygulanmaz.",
+     "dikkat": ""
+    },
+    {
+     "s": "(K)'nın sorumluluğu?",
+     "kural": "Rıza yalnız hak sahibinin mutlak tasarruf edebileceği hakta geçerlidir (26/2).",
+     "uygula": "(K) hak sahibi değildir, yaşam da tasarruf edilebilir bir hak değildir. Önerisi reddedilmiştir; kastı sonraki somut fiili kapsamaz.",
+     "sonuc": "Suç yok.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Doktor 83 + 35, arkadaş 98/1, abi suçsuz."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay II, a (10.11.2026)",
+   "b": "b2",
+   "baslik": "Otel yangını",
+   "olay": "Mutfak şefi (Ş) ocak vanasını açık unutur, gece yangın çıkar. Yangın sistemini iki yıldır bakımsız bırakan otelci (O), kimseyi uyarmadan kasadaki parayı alıp kaçar. Anne (A), bebeği (B)'yi odada bırakıp çatıya atlar; (B) ölür. Gece bekçisi (G), balkondan atlayacak müşteri (M) için minderli şezlongları yaklaştırmaz; (M) ölür. İtfaiye eri (İ), telefonuna bakarken 4 dakika gecikir; müşteri (H) ölür.",
+   "sorular": [
+    {
+     "s": "(Ş)'nin sorumluluğu?",
+     "kural": "Özen yükümlülüğüne aykırı, öngörülebilir netice taksirdir; birden çok ölümde 85/2.",
+     "uygula": "Vanayı açık unutmak özene aykırıdır; üç ölüm de yangın tehlikesinin gerçekleşmesidir.",
+     "sonuc": "Taksirle öldürme (85/2).",
+     "dikkat": ""
+    },
+    {
+     "s": "(O), (A) ve (G)'nin sorumluluğu?",
+     "kural": "Garantör ölümü öngörüp kabullenerek kurtarmazsa olası kastla ihmali öldürme: 83 + 21/2.",
+     "uygula": "(O) konaklama sözleşmesinden, (A) TMK 340'tan, (G) iş sözleşmesinden garantördür. Üçü de ölümü öngörüp kabullenmiştir.",
+     "sonuc": "83 + 21/2. Bebek için 82/1-d, e.",
+     "dikkat": "Hap kitabı (O) için bebek yönünden ayrıca nedenselliğin araştırılmasını ister: annenin terki araya girer."
+    },
+    {
+     "s": "(İ)'nin sorumluluğu?",
+     "kural": "Öngörüp gerçekleşmeyeceğine güvenen bilinçli taksirle hareket eder (22/3).",
+     "uygula": "(İ) görevlidir; ölümü kabullenmemiş, güvenerek gecikmiştir.",
+     "sonuc": "Bilinçli taksirle öldürme (85/1 + 22/3).",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Garantör + kabullenme = 83 + 21/2; garantör + güvenme = 85 + 22/3."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay III (19.11.2026)",
+   "b": "b4",
+   "baslik": "Bıçaklı saldırgan ve ölü yaya",
+   "olay": "(a) (A), bıçakla saldıran (B)'yi meşru savunma sınırları içinde bacağından yaralayıp gider; kimse yardım etmez, (B) kan kaybından ölür. (b) Alkollü sürücü (S), yaya (Y)'ye çarpıp kaçar; otopside (Y)'nin çarpma anında öldüğü, ambulansın da kurtaramayacağı anlaşılır.",
+   "sorular": [
+    {
+     "s": "(A) garantör olur mu?",
+     "kural": "Ağırlıklı görüşe göre önceki tehlikeli davranış hukuka aykırı olmalıdır (83/2-b).",
+     "uygula": "(A)'nın yaralaması meşru savunmadır, hukuka uygundur.",
+     "sonuc": "Garantör değildir, 83 uygulanmaz. Yardım ve bildirim yapmadığından 98/2'den sorumlu olabilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "(S), 83'ten sorumlu mu?",
+     "kural": "83 için yaşayan mağdur ve varsayımsal nedensellik gerekir.",
+     "uygula": "(S) garantördür; ama terk anında (Y) ölmüştür. Yaşıyor sansa bile işlenemez suçtur.",
+     "sonuc": "83 uygulanmaz; (S) çarpmadan dolayı taksirle öldürmeden (85) sorumludur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Haklı yaralayan garantör değil; ölüye yardım edilemez."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay IV, 2 (03.11.2026)",
+   "b": "b2",
+   "baslik": "Beslenmeyen bebek",
+   "olay": "Anne (A), bebeğini günlerce beslemez ve bebek ölür.",
+   "sorular": [
+    {
+     "s": "Fiili tespit et ve değerlendir.",
+     "kural": "Garantörün ihmali icraya eşdeğerse 83 uygulanır; taksirde 85.",
+     "uygula": "Beslememek ihmali harekettir. (A) velayetten garantördür (83/2-a; TMK 335, 339, 340). Besleseydi bebek yaşardı.",
+     "sonuc": "Kast varsa 83 + 82/1-d, e; ceza 83/3'e göre indirilebilir. Taksir olsaydı 85.",
+     "dikkat": "98 garantör olmayanlar içindir."
+    }
+   ],
+   "akil": "Kundaktaki bebek, kanundan garantör anne."
+  },
+  {
+   "id": "h5",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 18 (03.12.2026)",
+   "b": "b3",
+   "baslik": "Son günler, duran cihaz",
+   "olay": "Son günlerini yaşayan (A), acı çekmek istemediğini eşi (B) ve doktoru (K)'ya söyler; (B) “ne gerekiyorsa yapılsın” der. (K), odada tıbbi cihazın durduğunu görür, çalıştırmaz; (A) ölür. Varsayımlar: cihazı (B) görseydi; temizlik görevlisi hemşireyi çağırıp (A)'yı organ hasarıyla kurtarsaydı.",
+   "sorular": [
+    {
+     "s": "(K) ve (B)'nin sorumluluğu?",
+     "kural": "Yaşam hakkında rıza geçersizdir (26/2). Garantörün ihmali: 83.",
+     "uygula": "(K) tedavi sözleşmesinden garantördür, doğrudan kastla cihazı çalıştırmamıştır; hasta kendini savunamaz.",
+     "sonuc": "(K): 82/1-e + 83. (B)'nin genel isteği somut fiili kapsamadığından sorumluluğu yok.",
+     "dikkat": ""
+    },
+    {
+     "s": "Cihazı (B) görüp bir şey yapmasaydı?",
+     "kural": "Eşler birbirine yardımla yükümlüdür (TMK 185/3): kanundan garantörlük (baskın görüş).",
+     "uygula": "(B) personeli çağırabilirdi.",
+     "sonuc": "82/1-d, e + 83.",
+     "dikkat": "Karşı görüş: yalnız 98/2."
+    },
+    {
+     "s": "Hasta organ hasarıyla kurtulsaydı?",
+     "kural": "Görünüşte ihmali suçta teşebbüs mümkündür.",
+     "uygula": "Ölüm (K)'nın elinde olmayan nedenle gerçekleşmemiştir.",
+     "sonuc": "82/1-e + 83 + 35; organ hasarı cezada dikkate alınır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kapatmak öldürür (81); çalıştırmamak garantörü öldürtür (83)."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Nöbetçi doktor (D), solunum cihazının durduğunu görür; yedek üniteyi bilerek açmaz. Hemşire hastayı kurtarır, hasta bitkisel hayata girer.",
+   "s": "(D)'nin sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "Yardım yükümlülüğünü yerine getirmemekten sorumludur (98/1). Doktor cihazı kendisi durdurmamıştır; [[pasif kalan kişi öldürme suçunun faili olamaz]] ve ölüm gerçekleşmediği için 98/2 uygulanmaz.",
+     "d": false,
+     "n": "(D) sözleşmeden garantördür; ihmali öldürme suçu oluşturur."
+    },
+    {
+     "x": "İhmali davranışla nitelikli öldürmeye teşebbüsten sorumludur (82/1-e, 83, 35). Sözleşmeden garantördür ve ölümü istemiştir; ölüm başkası sayesinde önlenmiştir.",
+     "d": true,
+     "n": "Garantörlük, imkân, kast ve teşebbüs tam."
+    },
+    {
+     "x": "Neticesi sebebiyle ağırlaşmış yaralamadan sorumludur. [[Ölüm gerçekleşmediğine göre öldürme hükümlerine gidilemez]]; doğan netice bitkisel hayattır ve ceza buna göre belirlenir.",
+     "d": false,
+     "n": "Öldürme kastı vardır; ölüm yoksa teşebbüs hükümleri uygulanır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Hastanın çocukluk arkadaşı (F), camdan hastanın morardığını görür, kimseye haber vermeden uzaklaşır. Hasta kurtarılır.",
+   "s": "(F) hangi suçtan sorumludur?",
+   "c": [
+    {
+     "x": "98/1'den. (F) garantör değildir; arkadaşlık yükümlülük doğurmaz. Ama ne yardım etmiş ne haber vermiştir. Ölüm olmadığından 98/2 uygulanmaz.",
+     "d": true,
+     "n": "Garantörlüğü eler, doğru fıkrayı seçer."
+    },
+    {
+     "x": "83 ve 35'ten. (F) tehlikeyi gören tek kişidir; [[durumu fark etmesi onu garantör yapar]]. Haber verseydi netice önlenebilirdi, bu nedenle ihmali öldürmeye teşebbüs oluşur.",
+     "d": false,
+     "n": "Tehlikeyi görmek garantörlük kaynağı değildir."
+    },
+    {
+     "x": "98/2'den. (F) yardım etmediği için hasta bitkisel hayata girmiştir; [[bu ağır netice ölümle eşdeğerdir]] ve fıkra yalnız ölümü değil kalıcı sağlık kaybını da kapsar.",
+     "d": false,
+     "n": "98/2 yalnız ölümü sayar; genişletmek kıyastır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 3 · Olay III, a (19.11.2026)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), bıçakla saldıran (B)'yi meşru savunma sınırları içinde yaralar ve gider. Yardım çağırmaz; (B) ölür.",
+   "s": "(A)'nın sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "83'ten sorumludur. Yaralama (B)'nin hayatını tehlikeye sokmuştur; [[önceki davranışın hukuka uygun olması garantörlüğü etkilemez]]. (A) ambulans çağırsaydı ölüm önlenirdi.",
+     "d": false,
+     "n": "Ağırlıklı görüş hukuka aykırı bir önceki davranış arar."
+    },
+    {
+     "x": "Hiçbir sorumluluğu yoktur. Meşru savunma hukuka uygundur ve [[sonraki davranışları da kapsar]]; saldırgan kendi yarattığı tehlikenin sonucuna katlanmak zorundadır.",
+     "d": false,
+     "n": "Meşru savunma yardım ve bildirim yükümlülüğünü kaldırmaz."
+    },
+    {
+     "x": "83'ten sorumlu değildir; ağırlıklı görüşe göre hukuka uygun davranış garantörlük doğurmaz. Ancak yardım etmediği ve durumu bildirmediği için ölüm neticesiyle 98/2'den sorumlu olabilir.",
+     "d": true,
+     "n": "83'ü eler, 98'i unutmaz."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 3 · Olay III, b (19.11.2026)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Alkollü sürücü (S) yayaya çarpıp “yaralı” sanarak kaçar. Yaya çarpma anında ölmüştür.",
+   "s": "(S), TCK 83'ten sorumlu mudur?",
+   "c": [
+    {
+     "x": "Değildir. (S) garantördür, ama terk anında yaşayan bir mağdur yoktur ve yardım ölümü önleyemezdi: varsayımsal nedensellik yok. Çarpma nedeniyle taksirle öldürmeden (85) sorumludur.",
+     "d": true,
+     "n": "Garantörlüğü kabul edip konu ve nedensellikten dışlıyor."
+    },
+    {
+     "x": "Değildir. Kaza taksirle gerçekleştiğinden [[sürücü önceki davranışı nedeniyle garantör olmaz]]; garantörlük yalnız kasıtlı tehlikeli davranıştan doğar. Yalnız 85 uygulanır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: (S) garantördür; eksik olan konu ve nedenselliktir."
+    },
+    {
+     "x": "Sorumludur. (S) yayanın yaşadığını sanıp ölümünü göze almıştır; [[failin zihnindeki durum esas alındığından]] ihmali davranışla öldürmeye teşebbüs oluşur (83, 35).",
+     "d": false,
+     "n": "Ölmüş kişi bakımından işlenemez suç vardır; mutlak elverişsizlikte teşebbüs yok."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Okul Pratiği 3 · Olay II, a (10.11.2026)",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Otel yanarken otelci (O) müşterileri uyarmadan kaçar; itfaiye eri (İ) “yetişirim” diyerek telefonuna bakıp gecikir. Bir müşteri ölür.",
+   "s": "İkisinin sorumluluğunu ayır.",
+   "c": [
+    {
+     "x": "İkisi de 83 + 21/2'den sorumludur. İkisi de garantördür ve [[garantörün her ihmali olası kast sayılır]]; ölümün istenmemiş olması yalnız ceza tayininde önem taşır.",
+     "d": false,
+     "n": "Garantörlük kastı göstermez; (İ) güvenmiştir, bilinçli taksir vardır."
+    },
+    {
+     "x": "(O), 98/2'den; (İ), 83'ten sorumludur. (O) özel kişi olduğundan yalnız genel yardım yükümlülüğü altındadır; [[garantörlük ancak kamu görevlisi için doğar]].",
+     "d": false,
+     "n": "(O) konaklama sözleşmesinden garantördür."
+    },
+    {
+     "x": "(O) ölümü öngörüp kabullenmiştir: olası kastla ihmali öldürme (83 + 21/2). (İ) öngörmüş ama güvenmiştir: bilinçli taksirle öldürme (85/1 + 22/3). İkisi de garantördür.",
+     "d": true,
+     "n": "Garantörlük ortak, fark manevi unsurda."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Okul Pratiği 2 · Olay IV, 2 (03.11.2026)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Anne (A), bebeğini günlerce beslemez; ölümü göze almıştır. Bebek ölür.",
+   "s": "Hangi suç oluşur?",
+   "c": [
+    {
+     "x": "98/2 oluşur. Bebek kendini idare edemeyecek durumdadır; anne ona yardım etmemiş ve ölüm gerçekleşmiştir. [[Kanun bu durumu özel olarak 98'de düzenlemiştir]].",
+     "d": false,
+     "n": "98 garantör olmayanlar içindir; anne velayetten garantördür."
+    },
+    {
+     "x": "83 oluşur. Anne velayetten garantördür; ihmali icraya eşdeğerdir, besleseydi bebek yaşardı. Mağdur altsoy ve çocuktur: 82/1-d, e.",
+     "d": true,
+     "n": "Kaynak, eşdeğerlik, nedensellik ve nitelikli hal."
+    },
+    {
+     "x": "85 oluşur. Anne bebeğe zarar veren bir hareket yapmamıştır; [[ihmali davranışta kast bulunamayacağından]] ölümden ancak taksirle öldürme hükmüne göre sorumlu tutulabilir.",
+     "d": false,
+     "n": "İhmal kastla da işlenir; olası kast da yeter."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b3",
+   "on": "Doktor yedek oksijeni bilerek açmadı, hemşire hastayı kurtardı. Doktorun suçu?",
+   "arka": [
+    "82/1-e + 83 + 35: ihmali öldürmeye teşebbüs.",
+    "Sözleşmeden garantör, doğrudan kast.",
+    "Rıza ve merhamet geçersiz."
+   ],
+   "hatirla": "83 + 35"
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b5",
+   "on": "Morardığını görüp giden arkadaş?",
+   "arka": [
+    "98/1.",
+    "Garantör değil; haber verebilirdi.",
+    "Ölüm yok: 98/2 değil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b3",
+   "on": "“Fişini çekin” diyen abi sorumlu mu?",
+   "arka": [
+    "Hayır.",
+    "Rızası geçersiz: hak sahibi değil, yaşam tasarruf edilemez.",
+    "Öneri reddedildi; kastı sonraki fiili kapsamıyor."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay II, a (10.11.2026)",
+   "b": "b2",
+   "on": "Otel yangını: otelci, anne, bekçi?",
+   "arka": [
+    "Üçü de garantör ve ölümü kabullendi: 83 + 21/2.",
+    "Kaynak: sözleşme, TMK 340, iş sözleşmesi.",
+    "Bebek için 82/1-d, e."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay II, a (10.11.2026)",
+   "b": "b3",
+   "on": "Otel yangını: şef ve itfaiye eri?",
+   "arka": [
+    "Şef: taksirle öldürme (85/2).",
+    "İtfaiye eri: bilinçli taksirle öldürme (85/1 + 22/3)."
+   ],
+   "hatirla": "Güvenen taksirde kalır"
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay III, a (19.11.2026)",
+   "b": "b4",
+   "on": "Meşru savunmayla yaralayıp giden kişi garantör mü?",
+   "arka": [
+    "Hayır (ağırlıklı görüş): davranışı hukuka uygun.",
+    "Yardım ve bildirim yapmadıysa 98/2 olabilir."
+   ],
+   "hatirla": "Haklı yaralayan garantör olmaz"
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay III, b (19.11.2026)",
+   "b": "b4",
+   "on": "Anında ölen yayayı bırakıp kaçan sürücü?",
+   "arka": [
+    "83 yok: konu yok, varsayımsal nedensellik yok.",
+    "Garantördür ama 85'ten sorumludur."
+   ],
+   "hatirla": "Ölüye yardım edilemez"
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay IV, 2 (03.11.2026)",
+   "b": "b2",
+   "on": "Bebeğini beslemeyen anne?",
+   "arka": [
+    "Kast varsa 83 + 82/1-d, e.",
+    "Kanundan garantör (velayet).",
+    "Taksirse 85."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 18 (03.12.2026)",
+   "b": "b2",
+   "on": "Eş, eşine karşı garantör mü?",
+   "arka": [
+    "Baskın görüş: evet, TMK 185/3.",
+    "Karşı görüş: hayır, yalnız 98/2."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 16",
+   "b": "b3",
+   "on": "TCK 83'ün beş şartı?",
+   "arka": [
+    "Eşdeğerlik",
+    "Garantörlük",
+    "Varsayımsal nedensellik",
+    "İmkân",
+    "Kast (taksirde 85)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 16",
+   "b": "b2",
+   "on": "Garantörlüğün üç kaynağı?",
+   "arka": [
+    "Kanun",
+    "Sözleşme",
+    "Önceki tehlikeli davranış (83/2-b)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Hap kitabı · TCK 83/3",
+   "b": "b3",
+   "on": "83/3'te ceza nasıl belirlenebilir?",
+   "arka": [
+    "Ağırlaştırılmış müebbet yerine 20–25 yıl.",
+    "Müebbet yerine 15–20 yıl.",
+    "İndirim zorunlu değil."
+   ],
+   "hatirla": "20–25 / 15–20"
+  }
+ ]
+}

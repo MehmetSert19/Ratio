@@ -1,0 +1,1296 @@
+{
+ "id": "d5",
+ "no": 5,
+ "ad": "Suçun iskeleti: fail, mağdur, konu, hareket, netice",
+ "alt": "Bir suç maddesini okuyup fail, mağdur, konu, hareket ve neticesine ayırabilecek; “burada fiil var mı?” sorusunu cevaplayabileceksin.",
+ "dk": 55,
+ "agirlik": 3,
+ "konular": [
+  13,
+  14,
+  15,
+  17
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Kendi saksını çalmak",
+   "x": "Komşunun bahçesinde duran antika saksıya göz koydun. Gece gizlice alıp salonuna götürdün. Sonra öğrendin ki saksı aslında dedeninmiş; mirasla çoktan sana geçmiş, komşu yanlışlıkla kendi eşyasına katmış. Niyetin hırsızlıktı, saat de geceydi. Hırsız mısın?",
+   "c": "Hayır: mal “başkasına ait” olmadığı için tipiklik yoktur; bu işlenemez suçtur, cezasızdır."
+  },
+  "resim": {
+   "tip": "akis",
+   "ad": "Olay çözme sırası",
+   "adim": [
+    {
+     "b": "Tipiklik: maddi unsur",
+     "x": "Fail, mağdur, konu, hareket, netice, nedensellik, isnat"
+    },
+    {
+     "b": "Tipiklik: manevi unsur",
+     "x": "Kast mı, taksir mi?"
+    },
+    {
+     "b": "Hukuka aykırılık",
+     "x": "Hukuka uygunluk nedeni var mı?"
+    },
+    {
+     "b": "Kusur",
+     "x": "Fail kınanabilir mi?"
+    },
+    {
+     "b": "Diğer şartlar",
+     "x": "Cezalandırılabilme şartları"
+    },
+    {
+     "b": "Suçun adı",
+     "x": "Maddesiyle yaz"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Uykusunda kolunu savuran biri vazoyu kırdı. Ceza hukukunda ne eksik?",
+    "o": [
+     "Kusur",
+     "Hareket",
+     "Zarar",
+     "Şikâyet"
+    ],
+    "a": 1,
+    "x": "İradi davranış yoksa hareket yoktur; ilk basamakta biter.",
+    "b": "b5"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Bir anonim şirket hırsızlığın faili olabilir.",
+    "d": false,
+    "x": "Fail yalnız gerçek kişidir (TCK 20).",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Arkadaşından ödünç aldığın bisiklet evinin önünden çalındı. Hırsızlığın mağduru kim?",
+    "o": [
+     "Arkadaşın, çünkü malik",
+     "Sen, çünkü elindeydi",
+     "İkiniz eşit",
+     "Toplum"
+    ],
+    "a": 1,
+    "x": "Mal kimin fiili hâkimiyetinden alındıysa mağdur odur; malik suçtan zarar görendir.",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Suçu hareket türüyle eşleştir",
+    "c": [
+     [
+      "Kasten yaralama",
+      "Serbest hareketli"
+     ],
+     [
+      "Hırsızlık",
+      "Bağlı hareketli"
+     ],
+     [
+      "Konut dokunulmazlığı",
+      "Seçimlik hareketli"
+     ],
+     [
+      "Özel belgede sahtecilik",
+      "Bileşik hareketli"
+     ]
+    ],
+    "x": "Maddedeki fiillere ve “veya / ve” sözcüklerine bak.",
+    "b": "b6"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "Başına silah dayanan kişinin yaptığı işte ceza hukuku anlamında hareket yoktur.",
+    "d": false,
+    "x": "Zor da olsa seçim yapar: hareket vardır. Kalkan kusurdur (TCK 28/1).",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Yalnız belli niteliği taşıyanların işleyebildiği suça ____ suç denir.",
+    "a": "özgü",
+    "o": [
+     "genel",
+     "özgü",
+     "bileşik"
+    ],
+    "x": "Örnek: zimmet, yalnız kamu görevlisi.",
+    "b": "b2"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Netice bakımından hangisi farklı?",
+    "o": [
+     "Tehdit",
+     "Kasten öldürme",
+     "Kasten yaralama",
+     "Dolandırıcılık"
+    ],
+    "a": 0,
+    "x": "Tehdit sırf hareket suçudur; ötekiler netice arar.",
+    "b": "b7"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Olayı çözerken basamaklar",
+    "o": [
+     "Tipiklik: maddi unsur",
+     "Tipiklik: manevi unsur",
+     "Hukuka aykırılık",
+     "Kusur"
+    ],
+    "x": "Bir basamak eksikse sonrakine geçme.",
+    "b": "b1"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Alkollü araç kullanan kimseye çarpmadı. Suç var mı?",
+    "o": [
+     "Yok, zarar yok",
+     "Var, kanun tehlikeyi varsayar",
+     "Yalnız tazminat",
+     "Yalnız teşebbüs"
+    ],
+    "a": 1,
+    "x": "Soyut tehlike suçudur; tehlikenin ayrıca ispatı aranmaz.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Suçun katmanları",
+   "k": [
+    13
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Suç, kanuni tanıma uyan, hukuka aykırı ve kusurlu bir insan davranışıdır; olay bu katmanlarla sırayla incelenir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Katman",
+      "Soru",
+      "Ne kaldırır?"
+     ],
+     "sat": [
+      [
+       "**Tipiklik: maddi**",
+       "Fail, mağdur, konu, hareket, netice, nedensellik, isnat var mı?",
+       "Hareketin ya da konunun yokluğu, isnadın kesilmesi"
+      ],
+      [
+       "**Tipiklik: manevi**",
+       "Kast mı, taksir mi? (21–22)",
+       "Kast ve taksirin yokluğu; unsurda hata (**30/1**)"
+      ],
+      [
+       "**Hukuka aykırılık**",
+       "Hukuka uygunluk nedeni var mı?",
+       "Kanun hükmü, emir (**24**), meşru savunma (**25/1**), hak ve rıza (**26**)"
+      ],
+      [
+       "**Kusur**",
+       "Fail kınanabilir mi?",
+       "Yaş, akıl hastalığı, zorunluluk (**25/2**), cebir ve tehdit (**28**), hata"
+      ],
+      [
+       "**Diğer**",
+       "Cezalandırılabilme şartları",
+       "Objektif şart, şahsi cezasızlık sebebi, kovuşturma şartı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Tipiklik**, olayın kanundaki suç kalıbına tıpatıp uymasıdır; kanuniliğin suç teorisindeki karşılığıdır. **Amaç ve saik** kural olarak unsur değildir. Kanun açıkça arıyorsa (hırsızlıkta yarar maksadı) **özel kast** olur; aramıyorsa ceza tayininde (TCK 61) önem taşır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Objektif cezalandırılabilme şartı**: kastın kapsamı dışındaki dış koşul (hileli iflasta iflas kararı).",
+      "**Şahsi cezasızlık sebebi**: fiil suçtur, belli kişi cezadan muaftır (milletvekili sorumsuzluğu)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Okul pratiği: ötanazide hasta yakınının rızası geçersizdir; hak sahibi o değildir ve **yaşam hakkında tasarruf edilemez**. Merhamet saiki hukuka uygunluk sağlamaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 26/2",
+     "b": "Rıza",
+     "x": "Madde özü: kişinin üzerinde mutlak surette tasarruf edebileceği hakka ilişkin rızası varsa fail cezalandırılmaz. Yaşam böyle bir hak değildir."
+    },
+    {
+     "m": "TCK 30/1",
+     "b": "Unsurda hata",
+     "x": "Madde özü: kanuni tanımdaki maddi unsurları bilmeyen kişi kasten hareket etmiş olmaz; taksirli sorumluluk saklıdır."
+    }
+   ],
+   "karistirma": [
+    "Derste izlenen yol: fiil – netice – nedensellik – objektif isnadiyet – manevi unsur – suçun adı."
+   ],
+   "kanca": "Her kişiyi ayrı başlıkta, her suçu maddesiyle bitir.",
+   "sinav": "“Olaydaki kişilerin ceza sorumluluklarını suç sistematiğine göre inceleyiniz.”",
+   "yokla": {
+    "q": "Merhamet saiki suçu ortadan kaldırır mı?",
+    "c": "Hayır; hukuka uygunluk sağlamaz, yalnız ceza tayininde rol oynayabilir."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Fail ve özgü suç",
+   "k": [
+    14
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Fail, suç tanımındaki hareketi gerçekleştiren gerçek kişidir; bazı suçları yalnız belli niteliği olanlar işleyebilir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Suç",
+      "Açıklama",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Genel**",
+       "Herkes (“kişi”)",
+       "Hırsızlık (141)"
+      ],
+      [
+       "**Özgü** (mahsus)",
+       "Yalnız belli nitelik",
+       "Zimmet (**247**), rüşvet; kamu görevlisi (**6/1-c**)"
+      ],
+      [
+       "**Görünüşte** (katmerli) özgü",
+       "Nitelik yoksa aynı fiil **başka suç**",
+       "Zimmet yoksa güveni kötüye kullanma"
+      ],
+      [
+       "**Bizzat** işlenebilen",
+       "Fail ancak bizzat yapan",
+       "Yalan tanıklık"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tüzel kişinin **hareket yeteneği** yoktur; ceza verilmez, yalnız güvenlik tedbiri uygulanır (**TCK 20**). Zarar tazminatla karşılanır."
+    },
+    {
+     "t": "ornek",
+     "x": "Tahsilat şefi, görevi gereği elindeki parayı alırsa **zimmet** (247/1). Görevli olmayan temizlikçi aynı kasadan alırsa kamu kurumunda **nitelikli hırsızlık** (**142/1-a**). Anlaşma yoksa her biri kendi suçunun tek failidir."
+    },
+    {
+     "t": "p",
+     "x": "Özgü suça katılan, niteliği yoksa fail olamaz; **şerik** olur (**TCK 40/2**)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 247/1",
+     "b": "Zimmet",
+     "x": "Madde özü: görevi nedeniyle zilyetliği kendisine devredilmiş ya da koruması altındaki malı zimmetine geçiren kamu görevlisi; 5–12 yıl hapis."
+    },
+    {
+     "m": "TCK 142/1-a",
+     "b": "Kamu kurumunda hırsızlık",
+     "x": "Madde özü: kamu kurum ve kuruluşlarında bulunan eşyanın çalınması hırsızlığın nitelikli halidir."
+    },
+    {
+     "m": "TCK 40/2",
+     "b": "Özgü suçta iştirak",
+     "x": "Madde özü: özgü suçta yalnız özel faillik niteliği taşıyan fail olabilir; ötekiler azmettiren ya da yardım eden olarak sorumludur."
+    }
+   ],
+   "karistirma": [
+    "Zimmette mal zaten failin elindedir; hırsızlıkta başkasının hâkimiyetinden alınır."
+   ],
+   "kanca": "Elinde olanı yutan zimmetçi, başkasından alan hırsız.",
+   "sinav": "Okul pratiği: “Suç tiplerinin fail bakımından nasıl tasnif edildiğini açıklayınız.”",
+   "yokla": {
+    "q": "Zimmet neden “görünüşte” özgü suçtur?",
+    "c": "Kamu görevlisi niteliği olmasaydı aynı fiil güveni kötüye kullanma olurdu."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Mağdur, zarar gören ve konu",
+   "k": [
+    14
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Mağdur korunan hukuki değerin sahibidir; konu ise hareketin üzerinde gerçekleştiği kişi ya da şeydir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "harita",
+     "ad": "Üç kavramı ayır",
+     "merkez": "Suç",
+     "kol": [
+      {
+       "b": "Mağdur",
+       "x": "Korunan değerin sahibi"
+      },
+      {
+       "b": "Suçtan zarar gören",
+       "x": "Suçtan doğrudan zarar gören kişi"
+      },
+      {
+       "b": "Maddi konu",
+       "x": "Üzerinde hareket edilen kişi ya da şey"
+      },
+      {
+       "b": "Hukuki konu",
+       "x": "Korunan değer: hayat, mülkiyet, huzur"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Her mağdur zarar görendir; her zarar gören mağdur **değildir**. Topluma karşı suçta mağdur **toplumdur** (suçu bildirmeme, 278). Baskın görüş: tüzel kişi mağdur olamaz, suçtan zarar görendir."
+    },
+    {
+     "t": "p",
+     "x": "**Hırsızlık** hem **mülkiyeti** hem **zilyetliği** korur. YCGK ölçütü: mal kimin **fiili hâkimiyetinden** alındıysa mağdur odur; malik suçtan zarar görendir. Zilyetliğin **hukuka uygun olması aranmaz**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Mağdur",
+      "Zarar gören"
+     ],
+     "sat": [
+      [
+       "Ödünç alınan bisiklet",
+       "**Ödünç alan**",
+       "Malik"
+      ],
+      [
+       "Vezneden alınan para",
+       "**Vezne memuru**",
+       "Banka"
+      ],
+      [
+       "Hırsızdan çalınan cüzdan",
+       "**Hırsız**",
+       "Banka (para için)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**“Başkasına ait” unsuru**: mal mirasla faile geçmişse objektif tipiklik yoktur. Fail bunu bilmiyorsa **işlenemez suç**; **mutlak elverişsizlik** nedeniyle teşebbüs de yok. Temel tip yoksa gece (**143**) ve 142'deki nitelikli haller de uygulanmaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 141/1",
+     "b": "Hırsızlık",
+     "x": "Madde özü: zilyedin rızası olmadan başkasına ait taşınır malı yarar sağlamak maksadıyla bulunduğu yerden almak; 1–3 yıl hapis."
+    },
+    {
+     "m": "TMK 973–974",
+     "b": "Zilyetlik",
+     "x": "Madde özü: eşya üzerinde fiili hâkimiyeti olan zilyettir; sınırlı ayni ya da kişisel hakla elinde tutan fer'î zilyettir."
+    }
+   ],
+   "karistirma": [
+    "Malik ile mağdur aynı kişi olmak zorunda değildir."
+   ],
+   "kanca": "Kimin elinden alındı? Mağdur o.",
+   "sinav": "Okul pratiği: “Aşağıdaki olayların mağdurunu tespit ediniz.”",
+   "yokla": {
+    "q": "Hırsızın elinden çalınan paranın mağduru kim?",
+    "c": "Hırsız; zilyetliğin hukuka uygunluğu aranmaz. Banka suçtan zarar görendir."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Hareket: var mı, yok mu?",
+   "k": [
+    15
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Hareket, insanın iradeye dayanan dış dünyaya yönelik davranışıdır; irade yoksa fiil, dolayısıyla suç yoktur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Hareket yalnız **insandan** çıkar. Hayvanın, makinenin, **yapay zekânın** davranışı fiil değildir; fiil onu kullanan ya da yönlendiren insanın davranışıdır."
+    },
+    {
+     "t": "p",
+     "x": "**Hareketin yokluğu**: refleks, uyku, bayılma, **sara nöbeti**, hipnoz ve **mutlak** (karşı konulamaz) fiziki cebir. Tipikliğin ilk basamağı çöker."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Makinenin yaptığını incelemeye makineden değil, onu devreye sokan insandan başla."
+   ],
+   "kanca": "İrade yoksa film başlamadan biter.",
+   "sinav": "Okul pratiği: “Aşağıdaki olaylarda fiili tespit ederek ceza hukuku açısından değerlendiriniz.”",
+   "yokla": {
+    "q": "Kontrolden çıkan bekçi köpeğinin kırdığı vazoda fiil var mı?",
+    "c": "Yok; hayvan davranışı fiil değildir ve tahrip bekçinin iradesine dayanmaz."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Mutlak cebir ile zorlayıcı tehdit",
+   "k": [
+    15
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Mutlak cebirde hareket yoktur; zorlayıcı cebir veya ağır tehditte hareket vardır, kalkan kusurdur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Zor altında davranış",
+     "sol": "Mutlak cebir",
+     "sag": "Zorlayıcı cebir / ağır tehdit",
+     "sat": [
+      [
+       "Örnek",
+       "Kolu tutulup zorla imzalatılan",
+       "Başına silah dayanıp yaptırılan"
+      ],
+      [
+       "İrade",
+       "Tümüyle ortadan kalkar",
+       "Zorla da olsa seçim yapar"
+      ],
+      [
+       "Hareket",
+       "Yok",
+       "Var"
+      ],
+      [
+       "Ne kalkar?",
+       "Tipiklik",
+       "Kusur (TCK 28/1)"
+      ],
+      [
+       "Fail kim?",
+       "Zorlayan, doğrudan",
+       "Cebir veya tehdidi uygulayan fail sayılır"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Hastane çalışanı (B), ölüm tehdidiyle verileri belleğe aktarır: TCK 135'in **fiil unsuru** gerçekleşir; **28/1** gereği **kusur** kalkar, (T) **fail** sayılır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 28/1",
+     "b": "Cebir, şiddet, korkutma, tehdit",
+     "x": "Madde özü: karşı koyamayacağı veya kurtulamayacağı cebir ya da muhakkak ve ağır korkutma etkisiyle suç işleyene ceza verilmez; cebir veya tehdidi kullanan fail sayılır."
+    },
+    {
+     "m": "TCK 135/1",
+     "b": "Kişisel verilerin kaydedilmesi",
+     "x": "Madde özü: kişisel verileri hukuka aykırı olarak kaydetmek; 1–3 yıl hapis."
+    }
+   ],
+   "karistirma": [
+    "Silah zoruyla yapanda “hareket yok” yazma; en sık hata budur."
+   ],
+   "kanca": "Silah kusuru siler, hareketi değil.",
+   "sinav": "Okul pratiği: “TCK 135'te düzenlenen suçun fiil unsuru gerçekleşmiş midir?”",
+   "yokla": {
+    "q": "(T), (B)'nin elini zorla tutup tuşa bastırsaydı?",
+    "c": "Mutlak cebir: (B) bakımından hareket yok; fail doğrudan (T)."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Hareketin türleri",
+   "k": [
+    15
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Kanun hareketi nasıl tarif ettiyse suç öyle işlenir: serbest, bağlı, seçimlik, bileşik, icrai ya da ihmali.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ayrım",
+      "Açıklama",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Serbest / bağlı**",
+       "Her davranış / kanunun saydığı biçim",
+       "Yaralama / hırsızlık, yağma, 265"
+      ],
+      [
+       "**Seçimlik**",
+       "Sayılanlardan biri yeter; birden çoğu **tek suç**",
+       "116 (girme, çıkmama); 84"
+      ],
+      [
+       "**Tek / bileşik**",
+       "Tek hareket / birlikte birden çok",
+       "Hırsızlık / yağma (cebir + alma), **207**"
+      ],
+      [
+       "**İcrai / ihmali**",
+       "Yapmakla / yapmamakla",
+       "Öldürme / 278, 98"
+      ],
+      [
+       "**Sırf hareket / neticeli**",
+       "Netice aranmaz / aranır",
+       "Tehdit / öldürme, dolandırıcılık"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**TCK 207** (özel belge): düzenleme **ve** kullanma birlikte aranır. Çekmecede kalan belge **hazırlık hareketidir**, suç yoktur (Yargıtay; karşı görüş düzenlemeyi icraya başlama sayar). **TCK 204** (resmî belge) ise **seçimliktir**: düzenleme tek başına yeter."
+    },
+    {
+     "t": "p",
+     "x": "**TCK 217/A**: **alenilik** fiil unsurudur. 20 kişilik **kapalı** listeye gönderende fiil unsuru yok; herkese açık hesaptan bilerek paylaşanda var. **Panik yaratma saiki** ayrıca manevi unsurda ispatlanır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 207/1",
+     "b": "Özel belgede sahtecilik",
+     "x": "Madde özü: özel belgeyi sahte düzenleyen veya aldatacak şekilde değiştiren ve kullanan kişi; 1–3 yıl hapis."
+    },
+    {
+     "m": "TCK 217/A",
+     "b": "Halkı yanıltıcı bilgiyi alenen yayma",
+     "x": "Madde özü: sırf endişe, korku veya panik yaratma saikiyle, güvenlik, kamu düzeni veya genel sağlıkla ilgili gerçeğe aykırı bilgiyi kamu barışını bozmaya elverişli şekilde alenen yaymak; 1–3 yıl."
+    }
+   ],
+   "karistirma": [
+    "“Veya” seçimlik, “ve” bileşik demektir. 204 veya, 207 ve."
+   ],
+   "kanca": "Veya: biri yeter. Ve: hepsi gerek.",
+   "sinav": "Okul pratiği: “TCK 207 hareketin sayısına göre hangi kategoriye girer?”",
+   "yokla": {
+    "q": "Kullanılmayan sahte özel belge ile kullanılmayan sahte resmî belge arasında ne fark var?",
+    "c": "Özel belgede suç oluşmaz (hazırlık); resmî belgede suç düzenlemeyle tamamlanır."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Netice ve neticeye göre ayrımlar",
+   "k": [
+    17
+   ],
+   "et": "tamamlama",
+   "onem": 2,
+   "oz": "Netice, hareketin dış dünyada yol açtığı ve kanuni tanımda yer alan değişikliktir; suçun ne zaman tamamlandığını belirler.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ayrım",
+      "Açıklama",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Neticeli / sırf hareket**",
+       "Değişiklik aranır / hareketle tamam",
+       "Öldürme / tehdit, konuta girme"
+      ],
+      [
+       "**Zarar / tehlike**",
+       "Değer zarar görür / tehlikeye girer",
+       "Öldürme / genel güvenliği tehlikeye sokma"
+      ],
+      [
+       "**Somut / soyut tehlike**",
+       "Her olayda ispat / kanun varsayar",
+       "Tehlikeli araç kullanma / alkollü araç kullanma"
+      ],
+      [
+       "**Ani / kesintisiz**",
+       "Bir anda tamam / durum iradeyle sürer",
+       "Yaralama / hürriyetten yoksun kılma"
+      ],
+      [
+       "**Basit / nitelikli**",
+       "Temel / ağırlaştırıcı ya da hafifletici",
+       "81 / 82"
+      ],
+      [
+       "**Neticesi sebebiyle ağırlaşmış**",
+       "Kastı aşan ağır netice",
+       "87/4"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Netice yoksa ancak **teşebbüs** tartışılır. Sırf hareket suçunda teşebbüs, hareket **bölünebiliyorsa** mümkündür.",
+      "**Nitelikli hal** temel şekle bağlıdır: temel tip ya da teşebbüs yoksa uygulanmaz.",
+      "Kesintisiz suçta suç tarihi, yer, zamanaşımı ve meşru savunma bakımından **süreklilik** hesaba katılır."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Zarar–tehlike ayrımı korunan değere, neticeli–sırf hareket ayrımı dış dünyadaki değişikliğe bakar."
+   ],
+   "kanca": "Alkol soyut, tehlikeli sürüş somut.",
+   "sinav": "“Somut ve soyut tehlike suçu nedir, örnekle açıkla.”",
+   "yokla": {
+    "q": "Konutta rızaya aykırı kalmak ani mi kesintisiz mi?",
+    "c": "Kesintisiz; hukuka aykırı durum failin iradesiyle sürer."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay I (03.11.2026)",
+   "b": "b6",
+   "baslik": "Müzede hırsız ve seyirci güvenlikçi",
+   "olay": "Restoratör (R), gece müzeye girer, levyeyle camekânı kırar, el yazması kitabı çantasına koyar. Güvenlik görevlisi (G) kameradan görür; yönetime kızgın olduğu için alarma basmaz, kapıyı kilitlemez. (R) çıkış kapısında kendisini engelleyen müdür (M)'nin kafasına levyeyle vurup onu ağır yaralar. (R), (G)'nin izlediğini bilmez.",
+   "sorular": [
+    {
+     "s": "Davranışları tasnif et; kim, neden faildir?",
+     "kural": "İcrai hareket yapmak, ihmali hareket yapmamaktır. Bağlı hareketli hırsızlık ve yağmanın ihmalle işlenmesi kanunda öngörülmemiştir. TCK 278 saf ihmali suçtur.",
+     "uygula": "(R)'nin girme, kırma, alma, vurması icraidir. (G) garantör olsa da “alma”yı yapmamıştır; (R) ile irtibatı yoktur, şerik de değildir.",
+     "sonuc": "(R) bütün suçların doğrudan failidir. (G) yalnız suçu bildirmemenin (278/1) failidir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Suçları korunan yarar ve konuyla değerlendir; mağdur kim?",
+     "kural": "Mal henüz zilyedin alanındayken cebir kullanılırsa hırsızlık yağmaya dönüşür (148). 87 düzeyindeki yaralama ayrıca cezalandırılır (149/2).",
+     "uygula": "Kitap çantadadır ama (R) hâlâ müzenin çıkışındadır. Ayrıca işyeri dokunulmazlığı (116/2-4) ve mala zarar verme (151) vardır.",
+     "sonuc": "Yağma (148, 149/1-a, d, h) + kasten yaralama + 116 + 151. Yağma ve yaralamada mağdur (M); malik müze baskın görüşe göre suçtan zarar gören; 278'de mağdur toplum.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Seyreden garantör hırsız olmaz; 278'de kalır."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay II (03.11.2026)",
+   "b": "b2",
+   "baslik": "Aynı kasa, iki suç",
+   "olay": "Belediyede tahsilat şefi (Ş), görevi gereği tahsil ettiği paralardan 20.000 TL alır. Aynı gün kamu görevlisi olmayan taşeron temizlik personeli (P) aynı kasadan 5.000 TL alır.",
+   "sorular": [
+    {
+     "s": "Suçları tespit et ve fail bakımından tasnif et.",
+     "kural": "Zimmet: görevi nedeniyle zilyetliği devredilen malı zimmetine geçiren kamu görevlisi (247/1). Hırsızlık: başkasının zilyetliğinden alma (141); kamu kurumunda nitelikli (142/1-a).",
+     "uygula": "(Ş) kamu görevlisidir (6/1-c), para görevi gereği elindedir. (P) kamu görevlisi değildir, para ona devredilmemiştir.",
+     "sonuc": "(Ş): zimmet, görünüşte özgü suç. (P): nitelikli hırsızlık, genel suç. Anlaşma yok; her biri kendi suçunun tek faili.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Emanet yutulursa zimmet, kasadan alınırsa hırsızlık."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay III (03.11.2026) · Çift sınıf Pratiği 4 · Olay 16 (26.11.2026)",
+   "b": "b3",
+   "baslik": "Bisiklet, vezne, cüzdan",
+   "olay": "(1) (K), (L)'nin bisikletini bir haftalığına ödünç alır; evinin önünden (M) çalar. (2) Müşteri (H), vezne memuru (V)'nin dalgınlığından yararlanıp önündeki parayı gizlice alır. (3) Parayı cüzdanına koyan (H), kafede cüzdanını (C)'ye çaldırır.",
+   "sorular": [
+    {
+     "s": "Üç olayın mağduru kim?",
+     "kural": "Hırsızlık mülkiyet ve zilyetliği korur. Mal kimin fiili hâkimiyetinden alındıysa mağdur odur; malik suçtan zarar görendir. Zilyetliğin hukuka uygun olması aranmaz.",
+     "uygula": "Bisiklet fer'î zilyet (K)'nın elindeydi. Para (V)'nin önündeydi. Cüzdan ve para (H)'nin elindeydi; para bakımından (H) haksız zilyettir.",
+     "sonuc": "(1) (K), (2) (V), (3) (H). Malik (L) ve banka suçtan zarar görendir.",
+     "dikkat": "Karşı görüş: haksız zilyetlik korunmaz, para bakımından mağdur yalnız bankadır."
+    }
+   ],
+   "akil": "Elinden alınan mağdur, cebi yanan zarar gören."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay IV, 1 (03.11.2026)",
+   "b": "b4",
+   "baslik": "Nöbette kırılan vazo",
+   "olay": "AVM'de gezerken epilepsi nöbeti geçiren (E)'nin kolu mağaza vitrinindeki vazoya çarpar, vazo kırılır.",
+   "sorular": [
+    {
+     "s": "Fiili tespit ederek değerlendir.",
+     "kural": "Hareket iradi insan davranışıdır. Taksir yalnız kanunun açıkça belirttiği hâllerde cezalandırılır (22/1).",
+     "uygula": "Nöbetteki kol hareketi iradi değildir. Üstelik taksirle mala zarar verme suç değildir.",
+     "sonuc": "Fiil yok, suç yok. Bedel ancak hukuk yolunda, hakkaniyet sorumluluğuyla (TBK 65) istenebilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İrade yok → hareket yok → suç yok."
+  },
+  {
+   "id": "h5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Metin sorusu (10.11.2026)",
+   "b": "b6",
+   "baslik": "Sekiz suç: fiil ve konu",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "TCK 84, 86, 106, 116, 133, 141, 148 ve 157'yi fiil ve konu yönünden değerlendir.",
+     "cevap": [
+      "84 intihara yönlendirme: seçimlik (azmettirme, teşvik, kuvvetlendirme, yardım); 84/1 netice aramaz. Konu: başkası; değer hayat.",
+      "86 kasten yaralama: serbest, neticeli zarar suçu; ihmalle de işlenir. Konu: başkasının vücudu.",
+      "106 tehdit: bağlı, sırf hareket ve tehlike suçu. Konu: tehdit edilen kişi; değer huzur ve irade özgürlüğü.",
+      "116 konut: seçimlik (girme icrai, çıkmama ihmali), sırf hareket, mütemadi. Konu: konut ve eklentileri.",
+      "133 konuşmanın dinlenmesi: seçimlik ve vasıtaya bağlı, sırf hareket. Konu: aleni olmayan konuşma.",
+      "141 hırsızlık: bağlı, tek hareketli; zilyetlik değişimi. Konu: başkasına ait taşınır mal.",
+      "148 yağma: bağlı, çok hareketli bileşik suç; neticeli. Konu: taşınır mal; mağdur ile zilyet farklı olabilir.",
+      "157 dolandırıcılık: bağlı ve aşamalı (hile → aldatma); zarar ve yarar neticeli. Konu: her türlü malvarlığı değeri."
+     ],
+     "dikkat": "Aldatılan ile zarar gören dolandırıcılıkta farklı olabilir."
+    }
+   ],
+   "akil": "Hareket kalıbı – netice – maddi konu – hukuki konu."
+  },
+  {
+   "id": "h6",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 4 · Olay 17 (26.11.2026)",
+   "b": "b6",
+   "baslik": "Dört suçun maddi unsurları",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kasten öldürme (81), işkence (94), hırsızlık (141) ve resmî belgede sahteciliği (204) fail, hareket ve netice yönünden incele.",
+     "cevap": [
+      "81: genel suç, serbest hareketli, neticeli; nedensellik ve isnat aranır.",
+      "94: özgü suç (kamu görevlisi), serbest hareketli; baskın görüşe göre davranışın elverişliliği yeter.",
+      "141: genel suç (malik kendi malında işleyemez), bağlı hareket (almak), hâkimiyetin geçmesiyle tamamlanır.",
+      "204: genel suç, seçimlik hareketli tehlike suçu; mağdur toplum, zarar aranmaz."
+     ],
+     "dikkat": "Sıfatı olmayan, işkenceye ancak şerik olur (40/2)."
+    }
+   ],
+   "akil": "Öldüren herkes, işkence eden memur, alan yabancı, sahteci seçici."
+  },
+  {
+   "id": "h7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay IV (19.11.2026)",
+   "b": "b6",
+   "baslik": "Çekmecedeki sahte senet",
+   "olay": "(F), alacağını tahsil için (A)'nın imzasını taklit ederek sahte borç ikrarı düzenler ve çekmecesine koyar. Belge icraya ya da mahkemeye sunulmadan aramada bulunur.",
+   "sorular": [
+    {
+     "s": "TCK 207 hareketin sayısına göre hangi suçtur?",
+     "kural": "Birden çok hareketin birlikte yapılması aranıyorsa suç bileşik hareketlidir.",
+     "uygula": "207/1 düzenleme veya değiştirmenin yanında kullanmayı da arar. 204 ise seçimliktir.",
+     "sonuc": "207 bileşik (çok) hareketlidir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Yalnız düzenlemiş olması ne sonuç doğurur?",
+     "kural": "Kullanma yoksa suç tamamlanmaz. Bir görüş düzenlemeyi icraya başlama sayar. Yargıtay ve ikinci görüşe göre teşebbüs kullanmaya başlanınca doğar.",
+     "uygula": "Belge çekmecede kalmış, kullanmaya yönelik adım atılmamıştır.",
+     "sonuc": "Hazırlık hareketidir; (F) cezasızdır.",
+     "dikkat": "Karşı görüşte teşebbüsten sorumlu olurdu."
+    }
+   ],
+   "akil": "Özel belge çekmecede suç değil."
+  },
+  {
+   "id": "h8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay V (19.11.2026)",
+   "b": "b3",
+   "baslik": "Kendi saksısını alan komşu",
+   "olay": "(K), komşusu (L)'nin bahçesindeki antika saksıyı izinsiz alıp salonuna koyar. Saksının (K)'nin dedesine ait olduğu, mirasla (K)'ye geçtiği ve (L)'nin yanlışlıkla kendi eşyasına kattığı anlaşılır.",
+   "sorular": [
+    {
+     "s": "Hırsızlığın tipikliği gerçekleşir mi?",
+     "kural": "TCK 141 malın başkasına ait olmasını arar. Konu bakımından mutlak elverişsiz harekette teşebbüs de yoktur (35).",
+     "uygula": "Alma, rıza yokluğu ve yarar maksadı vardır; ama saksı (K)'nindir. (K) onu (L)'nin sanmıştır: ters tipiklik hatası.",
+     "sonuc": "Objektif tipiklik yok; işlenemez suç, cezasız.",
+     "dikkat": ""
+    },
+    {
+     "s": "Fiil gece işlenseydi?",
+     "kural": "Nitelikli haller temel şekle bağlıdır.",
+     "uygula": "Temel tip de teşebbüs de yoktur.",
+     "sonuc": "143 ve 142 uygulanamaz; nitelikli haller de düşer.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kendi malını çalamazsın, gece de olsa."
+  },
+  {
+   "id": "h9",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay VI (19.11.2026)",
+   "b": "b5",
+   "baslik": "Tabanca altında kopyalanan veriler",
+   "olay": "Silahlı ve maskeli (T), özel hastanenin bilgi işlem çalışanı (B)'nin başına tabanca dayar; hastaların verilerini harici belleğe aktarmazsa onu öldüreceğini söyler. (B) korkuyla kaydedip teslim eder.",
+   "sorular": [
+    {
+     "s": "(B) bakımından TCK 135'in fiil unsuru gerçekleşir mi?",
+     "kural": "Hareket iradi davranıştır; mutlak cebirde yoktur, zorlayıcı tehditte vardır. Karşı konulamaz ağır tehdit kusuru kaldırır (28/1).",
+     "uygula": "(B)'nin seçimi zorlanmış ama iradidir. Belleğe aktarma hukuka aykırı kaydetmedir.",
+     "sonuc": "Fiil unsuru gerçekleşir; kusur kalktığı için (B)'ye ceza verilmez, (T) fail sayılır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Fiil var, kusur yok."
+  },
+  {
+   "id": "h10",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay VII (19.11.2026)",
+   "b": "b4",
+   "baslik": "Bekçi köpeği ve vazolar",
+   "olay": "(X) A.Ş.'nin gece bekçisi (B), şirketin eğitimli köpeğini kontrol için tasmasız salar. Köpek bir kedi görür, (B)'nin bütün “dur” komutlarına rağmen telin altından geçip komşu (K)'nin antika vazolarını kırar.",
+   "sorular": [
+    {
+     "s": "TCK 151'in fiil unsuru gerçekleşir mi; gerçek ve tüzel kişilerin durumu?",
+     "kural": "Hayvan davranışı fiil değildir. Mala zarar vermenin taksirli hali yoktur (22/1). Tüzel kişiye ceza verilemez (20).",
+     "uygula": "Köpek (B)'nin iradesi dışında kontrolden çıkmıştır; kast yoktur. (X) A.Ş.'nin hareket yeteneği yoktur.",
+     "sonuc": "Fiil unsuru gerçekleşmez, suç yok. Zarar TBK 66–67'ye göre tazmin edilir.",
+     "dikkat": "(B) köpeği vazolara saldırtsaydı köpek araç olur, (B) fail olurdu."
+    }
+   ],
+   "akil": "Köpek fail değil, şirket sanık değil."
+  },
+  {
+   "id": "h11",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay VIII (19.11.2026)",
+   "b": "b6",
+   "baslik": "Yakın arkadaşlara zehir söylentisi",
+   "olay": "Fenomen (S), içme suyuna zehir karıştırıldığına dair gerçeğe aykırı metni “yakın arkadaşlar” listesindeki yirmi kişiyle paylaşır. Metnin niteliğini bilen (T), ekran görüntüsünü herkese açık hesabından yayar.",
+   "sorular": [
+    {
+     "s": "(S) bakımından fiil unsuru var mı?",
+     "kural": "TCK 217/A gerçeğe aykırı bilginin alenen yayılmasını arar.",
+     "uygula": "(S) yalnız seçtiği yirmi kişilik kapalı listeye iletmiştir. (T)'nin bilerek yaptığı paylaşım (S)'ye isnat edilemez.",
+     "sonuc": "Alenilik yok; fiil unsuru gerçekleşmez.",
+     "dikkat": ""
+    },
+    {
+     "s": "(T) bakımından?",
+     "kural": "Başkasının içeriğini kamuya açmak da yaymadır.",
+     "uygula": "(T) bilgiyi bilerek belirsiz kişilere sunmuştur; içerik kamu barışını bozmaya elverişlidir.",
+     "sonuc": "Fiil unsuru gerçekleşir. Ceza için ayrıca “sırf panik yaratma” saiki ispatlanmalıdır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kapalı liste aleni değil, açık hesap aleni."
+  },
+  {
+   "id": "h12",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "b": "b1",
+   "baslik": "Ek (vize kapsamı dışı): salondaki hırsız",
+   "olay": "Gece evinde hırsız (H)'yi gören (A), ona eşya fırlatır; mallarla bahçeye kaçan (H)'yi kovalarken fırlatmaya devam eder. Gözcü (G), (H)'yi kurtarmak için (A)'ya taş atıp yüzünden yaralar. Yoldan geçen (M) ve (N), ikisini yakalayıp polis gelene kadar tutar.",
+   "sorular": [
+    {
+     "s": "Kim hukuka uygun davranmıştır?",
+     "kural": "Meşru savunma: haksız ve süren saldırıya karşı o anda, orantılı savunma (25/1). Suçüstü yakalama herkese açıktır (CMK 90/1, TCK 24/1).",
+     "uygula": "Malla kaçarken saldırı sürer. (G)'ye karşı haksız saldırı yoktur. (M) ve (N) hemen polisi aramıştır.",
+     "sonuc": "(A) meşru savunmadadır. (G) kasten yaralamadan sorumludur (86, 86/3-e). (M) ve (N) hukuka uygundur.",
+     "dikkat": "(H) malı bırakıp kaçsaydı meşru savunma biterdi."
+    }
+   ],
+   "akil": "Ev sahibi savunur, gözcü saldırır, yoldan geçen yakalar."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 3 · Olay VI (19.11.2026)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Maskeli (T), hastane çalışanı (B)'nin başına tabanca dayayıp hasta verilerini belleğe aktartır.",
+   "s": "(B) bakımından TCK 135'in fiil unsuru gerçekleşir mi?",
+   "c": [
+    {
+     "x": "Gerçekleşmez. Ölüm tehdidi altında irade tümüyle ortadan kalktığından [[ceza hukuku anlamında hareket yoktur]]; inceleme tipiklikte biter ve (B)'nin kusuruna hiç geçilmez.",
+     "d": false,
+     "n": "İradeyi tümüyle kaldıran mutlak cebirdir; tehditte seçim zorlanmış ama vardır."
+    },
+    {
+     "x": "Gerçekleşir. (B) zorla da olsa seçim yapmış, verileri hukuka aykırı kaydetmiştir. Ancak karşı konulamaz ağır tehdit nedeniyle kusuru kalkar (TCK 28/1); ceza verilmez, (T) fail sayılır.",
+     "d": true,
+     "n": "Hareketi kusurdan ayırıyor ve failin kim olduğunu söylüyor."
+    },
+    {
+     "x": "Gerçekleşir ve (B) cezalandırılır. Tehdit hareketi de kusuru da kaldırmaz; [[yalnız ceza tayininde indirim nedeni olur]]. (T) ise azmettiren olarak ayrıca sorumlu tutulur.",
+     "d": false,
+     "n": "28/1 kusuru kaldırır, ceza verilmez; (T) azmettiren değil fail sayılır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 2 · Olay III (03.11.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(K), arkadaşı (L)'den ödünç aldığı bisikleti evinin önüne bırakır. (M) bisikleti çalar.",
+   "s": "Hırsızlığın mağduru kimdir?",
+   "c": [
+    {
+     "x": "(K)'dır. Hırsızlık zilyetliği de korur; mal kimin fiili hâkimiyetinden alındıysa mağdur odur. (K) kullanım ödüncüyle fer'î zilyettir; malik (L) suçtan zarar görendir.",
+     "d": true,
+     "n": "YCGK ölçütü + mağdur/zarar gören ayrımı."
+    },
+    {
+     "x": "(L)'dir. Hırsızlık mülkiyete karşı bir suçtur; [[korunan değerin tek sahibi maliktir]]. (K) yalnız emanetçi olduğundan mağdur değil, suçtan zarar gören kişi sayılır.",
+     "d": false,
+     "n": "Hırsızlık zilyetliği de korur; roller ters yazılmış."
+    },
+    {
+     "x": "(K)'dır, çünkü ödünç sözleşmesiyle [[bisikletin mülkiyeti geçici olarak ona geçmiştir]]. (L)'nin suçla ilgisi kalmaz; zararını yalnız (K)'dan sözleşmeye dayanarak isteyebilir.",
+     "d": false,
+     "n": "Ödünçle mülkiyet geçmez; (K) zilyet olduğu için mağdurdur."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 3 · Olay V (19.11.2026)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(K), komşusunun sandığı saksıyı gece gizlice alır. Saksı mirasla zaten (K)'nindir.",
+   "s": "(K)'nin sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "Hırsızlığa teşebbüsten sorumludur. Hırsızlık kastı vardır ve almaya başlamıştır; [[neticenin gerçekleşmemesi elinde olmayan bir nedene dayanır]]. Gece işlendiğinden 143 de uygulanır.",
+     "d": false,
+     "n": "Konu bakımından mutlak elverişsizlikte teşebbüs yoktur."
+    },
+    {
+     "x": "Tamamlanmış hırsızlıktan sorumludur. Kanun [[zilyedin rızasını aramakla yetinir]]; (L)'nin rızası yoktur ve (K) yarar sağlamak için almıştır. Mülkiyet yalnız tazminatta önem taşır.",
+     "d": false,
+     "n": "TCK 141 malın “başkasına ait” olmasını da arar."
+    },
+    {
+     "x": "Cezasızdır. Mal başkasına ait olmadığından objektif tipiklik yoktur. (K)'nin yanılgısı işlenemez suç oluşturur; mutlak elverişsizlikte teşebbüs de, gece artırımı da uygulanmaz.",
+     "d": true,
+     "n": "Tipiklik, işlenemez suç ve nitelikli hal bir arada."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 3 · Olay IV (19.11.2026)",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(F), sahte bir borç senedi hazırlayıp çekmecesine koyar. Kullanmadan ele geçirilir. Belge özel belgedir.",
+   "s": "Yargıtay'ın yaklaşımına göre sonuç nedir?",
+   "c": [
+    {
+     "x": "Suç tamamlanmıştır. TCK 207 seçimlik hareketlidir; [[sahte belgenin düzenlenmesi tek başına yeterlidir]]. Kullanma yalnız cezanın ağırlığını etkileyen bir unsurdur.",
+     "d": false,
+     "n": "Bu, resmî belge (204) için doğrudur; 207 düzenleme + kullanma arar."
+    },
+    {
+     "x": "Suç yoktur. TCK 207 bileşik hareketlidir; düzenlemeyle birlikte kullanma aranır. Çekmecede kalan belge hazırlık hareketidir, teşebbüs ancak kullanmaya başlanınca doğar.",
+     "d": true,
+     "n": "Suç türünü ve hazırlık sonucunu birlikte yazıyor."
+    },
+    {
+     "x": "Teşebbüs vardır. Yargıtay'a göre [[düzenleme, bileşik suçun ilk hareketi olduğundan icraya başlamadır]]; kullanma gerçekleşmediği için ceza TCK 35 uyarınca indirilir.",
+     "d": false,
+     "n": "Bu karşı görüştür; Yargıtay düzenlemeyi hazırlık hareketi sayar."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Okul Pratiği 2 · Olay II (03.11.2026)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Belediye tahsilat şefi (Ş), görevi gereği topladığı paradan alır. Taşeron temizlikçi (P) de habersizce aynı kasadan para alır.",
+   "s": "Hangi suçlar oluşur?",
+   "c": [
+    {
+     "x": "(Ş) zimmetten, (P) kamu kurumunda nitelikli hırsızlıktan sorumludur. Para (Ş)'ye görevi gereği devredilmiştir; (P) kamu görevlisi değildir ve parayı başkasının zilyetliğinden almıştır.",
+     "d": true,
+     "n": "Ayrımı nitelik ve zilyetlik devri üzerinden kuruyor."
+    },
+    {
+     "x": "İkisi de zimmetten sorumludur. Para kamuya ait olduğundan [[onu alan herkes zimmet suçunu işler]]; (P)'nin kamu görevlisi olmaması yalnız ceza tayininde göz önünde tutulur.",
+     "d": false,
+     "n": "Zimmet özgü suçtur; faili yalnız kamu görevlisi olabilir."
+    },
+    {
+     "x": "İkisi de nitelikli hırsızlıktan sorumludur. (Ş) de parayı rızasız almıştır; [[görev sırasında elde tutma zilyetlik sayılmaz]] ve zimmet için ayrıca hile aranır.",
+     "d": false,
+     "n": "Para görevi gereği (Ş)'nin zilyetliğindedir; hile zimmetin temel şartı değildir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Okul Pratiği 2 · Olay I (03.11.2026)",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Güvenlik görevlisi (G), hırsızı kameradan izler ama yönetime kızdığı için alarma basmaz. Hırsız (G)'den habersizdir.",
+   "s": "(G) hangi suçtan sorumludur?",
+   "c": [
+    {
+     "x": "Hırsızlığın ihmali davranışla işlenmesinden sorumludur. (G) iş sözleşmesiyle garantördür; [[garantörün ihmali bütün suçlarda icraya eşdeğerdir]] ve netice onun hareketsizliğiyle doğmuştur.",
+     "d": false,
+     "n": "İhmali işleniş yalnız kanunun öngördüğü suçlarda mümkündür; hırsızlık bağlı hareketlidir."
+    },
+    {
+     "x": "Hırsızlığa yardım etmeden sorumludur. Alarma basmayarak suçu kolaylaştırmıştır; [[failin bundan haberdar olması gerekmez]], çünkü yardım eden kişinin iradesi tek başına yeterlidir.",
+     "d": false,
+     "n": "İrtibat (iştirak iradesi) olmadığından şerik sayılmaz."
+    },
+    {
+     "x": "Yalnız suçu bildirmemeden sorumludur (TCK 278/1). Hırsızlık bağlı hareketlidir ve ihmalle işlenmesi kanunda yoktur; (R) ile irtibatı bulunmadığından şerik de değildir.",
+     "d": true,
+     "n": "Kanunilik sınırını ve iştirak şartını yazıyor."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Okul Pratiği 3 · Olay VIII (19.11.2026)",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(S), asılsız “suya zehir karıştı” metnini 20 kişilik kapalı listesine yollar. Bilerek (T) bunu herkese açık hesabından yayar.",
+   "s": "TCK 217/A'nın fiil unsuru kimde gerçekleşir?",
+   "c": [
+    {
+     "x": "İkisinde de gerçekleşir. (S) metnin yayılabileceğini öngörmüştür; [[ilk paylaşım zincirin nedeni olduğundan alenilik ona da yüklenir]]. Panik saiki ikisi için de ayrıca araştırılır.",
+     "d": false,
+     "n": "(T)'nin bilerek yaptığı paylaşım (S)'ye isnat edilemez; kapalı liste aleni değildir."
+    },
+    {
+     "x": "Yalnız (T)'de. (S) belirli kişilerden oluşan kapalı listeye iletmiştir, alenilik yoktur. (T) bilerek kamuya açmıştır; ceza için ayrıca sırf panik yaratma saiki ispatlanmalıdır.",
+     "d": true,
+     "n": "Aleniliği kişi kişi inceliyor, saiki manevi unsura bırakıyor."
+    },
+    {
+     "x": "Hiçbirinde. (S) kapalı listeye yazmıştır; (T) ise [[metnin sahibi olmadığından yayma hareketini yapmış sayılmaz]]. Başkasının içeriğini aktarmak ancak kabahat oluşturabilir.",
+     "d": false,
+     "n": "Başkasının içeriğini kamuya açmak da yaymadır."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay I (03.11.2026)",
+   "b": "b6",
+   "on": "Hırsızı izleyip alarma basmayan güvenlikçi hangi suçu işler?",
+   "arka": [
+    "Yalnız suçu bildirmeme (278/1).",
+    "Hırsızlık bağlı hareketli; ihmalle işlenmesi kanunda yok.",
+    "İrtibat yok: şerik de değil."
+   ],
+   "hatirla": "Seyirci garantör = 278"
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay I (03.11.2026)",
+   "b": "b6",
+   "on": "Kitap çantada, hırsız müze kapısında müdüre levyeyle vuruyor. Hangi suç?",
+   "arka": [
+    "Yağma (148, 149); hırsızlık yağmaya döner.",
+    "Mal henüz zilyedin alanından çıkmadı.",
+    "Ağır yaralama için ayrıca kasten yaralama (149/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay II (03.11.2026)",
+   "b": "b2",
+   "on": "Tahsilat şefi ve temizlikçi aynı kasadan para alıyor. Suçlar?",
+   "arka": [
+    "Şef: zimmet (247/1), görünüşte özgü suç.",
+    "Temizlikçi: nitelikli hırsızlık (142/1-a), genel suç."
+   ],
+   "hatirla": "Elindeki / kasadaki"
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay III (03.11.2026)",
+   "b": "b3",
+   "on": "Ödünç bisiklet, vezne parası, hırsızın cüzdanı çalındı. Mağdurlar?",
+   "arka": [
+    "Ödünç alan, vezne memuru, hırsız.",
+    "Malikler suçtan zarar görendir."
+   ],
+   "hatirla": "Kimin elinden?"
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay IV, 1 (03.11.2026)",
+   "b": "b4",
+   "on": "Epilepsi nöbetinde vazo kıran kişi?",
+   "arka": [
+    "Fiil yok, suç yok.",
+    "Taksirle mala zarar verme de suç değil (22/1).",
+    "Bedel: TBK 65 hakkaniyet sorumluluğu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Metin sorusu (10.11.2026)",
+   "b": "b6",
+   "on": "84, 116 ve 133'ün ortak hareket özelliği?",
+   "arka": [
+    "Üçü de seçimlik hareketli.",
+    "116'da girme icrai, çıkmama ihmali.",
+    "133 ayrıca vasıtaya bağlı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay IV (19.11.2026)",
+   "b": "b6",
+   "on": "Sahte özel belge çekmecede yakalandı. Suç?",
+   "arka": [
+    "Yok; hazırlık hareketi (Yargıtay).",
+    "207 bileşik: düzenleme + kullanma.",
+    "Karşı görüş: teşebbüs."
+   ],
+   "hatirla": "204 veya, 207 ve"
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay V (19.11.2026)",
+   "b": "b3",
+   "on": "Kendi malını başkasınınki sanıp gece alan kişi?",
+   "arka": [
+    "Cezasız; “başkasına ait” unsuru yok.",
+    "İşlenemez suç, teşebbüs de yok.",
+    "Gece artırımı da düşer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay VI (19.11.2026)",
+   "b": "b5",
+   "on": "Ölüm tehdidiyle veri kopyalayan çalışan?",
+   "arka": [
+    "Fiil unsuru var (135).",
+    "Kusur yok (28/1), ceza verilmez.",
+    "Tehdit eden fail sayılır."
+   ],
+   "hatirla": "Silah kusuru siler"
+  },
+  {
+   "id": "k10",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay VII (19.11.2026)",
+   "b": "b4",
+   "on": "Komut dinlemeyen bekçi köpeği vazo kırdı. Mala zarar verme?",
+   "arka": [
+    "Yok; hayvan davranışı fiil değil.",
+    "Taksirli hali yok (22/1), tüzel kişiye ceza yok (20).",
+    "Zarar: TBK 66–67."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay VIII (19.11.2026)",
+   "b": "b6",
+   "on": "217/A: kapalı listeye yazan ve açık hesaptan yayan?",
+   "arka": [
+    "Kapalı liste: alenilik yok, fiil unsuru yok.",
+    "Açık hesap: fiil unsuru var; saik ayrıca ispatlanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 4 · Olay 17 (26.11.2026)",
+   "b": "b6",
+   "on": "81, 94, 141, 204: hareket türleri?",
+   "arka": [
+    "81 serbest, 94 serbest (özgü suç).",
+    "141 bağlı (almak).",
+    "204 seçimlik, tehlike suçu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 13",
+   "b": "b1",
+   "on": "Suçun katmanları sırayla?",
+   "arka": [
+    "Tipiklik (maddi, manevi)",
+    "Hukuka aykırılık",
+    "Kusur",
+    "Diğer cezalandırılabilme şartları"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 17",
+   "b": "b7",
+   "on": "Somut ve soyut tehlike suçu?",
+   "arka": [
+    "Somut: tehlike her olayda ispat edilir (tehlikeli araç kullanma).",
+    "Soyut: kanun tehlikeyi varsayar (alkollü araç kullanma)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
