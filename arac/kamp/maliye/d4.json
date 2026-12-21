@@ -1,0 +1,1188 @@
+{
+ "id": "d4",
+ "no": 4,
+ "ad": "Kamu kesimi ve KİT'ler",
+ "alt": "Bir kurumun adını duyunca kutusunu bulacak, sermaye yüzdesinden müessese, bağlı ortaklık ve iştiraki ayıracaksın.",
+ "dk": 45,
+ "agirlik": 3,
+ "konular": [
+  7,
+  13,
+  14
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Çay, opera, baro: hepsi mi devlet?",
+   "x": "Sabah demlediğin çayın arkasında Çay İşletmeleri var. Akşam gittiğin opera Devlet Opera ve Balesi'nin. Bir gün kaydolacağın baro da nota göre bir kamu kurumu. Üçü aynı çatının altında duruyor ama aynı odada değiller. Hangisi hangi odada?",
+   "c": "Çay İşletmeleri iktisadi, Opera ve Bale bilimsel-teknik-kültürel, baro kamu kurumu niteliğinde meslek kuruluşudur; ortak yanları görevlerinin belirli hizmetle sınırlı olmasıdır."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Kamu kesiminin büyük resmi",
+   "kok": "Kamu kesimi",
+   "dal": [
+    {
+     "b": "Kamu kuruluşu",
+     "x": "görevi genel",
+     "alt": [
+      "Devlet (bakanlıklar)",
+      "İl özel idaresi, belediye, köy"
+     ]
+    },
+    {
+     "b": "Kamu kurumu",
+     "x": "görevi belirli hizmetle sınırlı",
+     "alt": [
+      "İdari",
+      "İktisadi (KİT): İDT ve KİK",
+      "Sosyal",
+      "Bilimsel, teknik, kültürel",
+      "Meslek kuruluşları"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Belediyenin görevi tek bir hizmetle sınırlıdır.",
+    "d": false,
+    "x": "Belediyenin görev ve yetkisi geneldir. Bu yüzden kamu kuruluşudur.",
+    "b": "b3"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Mahallene park mı yapılsın, yol mu? Kamu kesiminde bu karar nasıl alınır?",
+    "o": [
+     "En çok parayı verenin isteğiyle",
+     "Bütçe ve siyasal süreçle",
+     "Arz ve talebin buluşmasıyla",
+     "Fiyatın yükselmesiyle"
+    ],
+    "a": 1,
+    "x": "Kamu kesiminde kaynak–ihtiyaç dengesini bütçe ve siyasal süreç kurar.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Kurumu türüyle eşleştir",
+    "c": [
+     [
+      "DSİ",
+      "İdari"
+     ],
+     [
+      "PTT",
+      "İktisadi"
+     ],
+     [
+      "Sosyal Güvenlik Kurumu",
+      "Sosyal"
+     ],
+     [
+      "TÜBİTAK",
+      "Bilimsel, teknik, kültürel"
+     ],
+     [
+      "Baro",
+      "Meslek kuruluşu"
+     ]
+    ],
+    "x": "Kamu kurumlarının beş türü vardır.",
+    "b": "b4"
+   },
+   {
+    "id": "w4",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Belediye",
+     "Köy",
+     "TRT",
+     "İl özel idaresi"
+    ],
+    "a": 2,
+    "x": "TRT kamu kurumudur. Öteki üçü yerel yönetim, yani kamu kuruluşudur.",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "Kamu kurumları iç işlerinde bağımsızdır ama vesayet denetimine tabidir.",
+    "d": true,
+    "x": "Özerktirler: içeride bağımsız, dışarıda bağımlı.",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Tekel niteliğinde mal ve hizmet üreten KİT türüne ____ denir.",
+    "a": "KİK",
+    "o": [
+     "KİK",
+     "İDT",
+     "iştirak"
+    ],
+    "x": "Ticari esaslara göre çalışan ise İDT'dir.",
+    "b": "b5"
+   },
+   {
+    "id": "w7",
+    "t": "sec",
+    "s": "Bir anonim şirketin %60'ı bir İDT'ye ait. Adı ne?",
+    "o": [
+     "Müessese",
+     "İştirak",
+     "Bağlı ortaklık",
+     "İşletme"
+    ],
+    "a": 2,
+    "x": "%50'den fazlası İDT ya da KİK'e aitse bağlı ortaklıktır.",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Sermaye payına göre küçükten büyüğe diz",
+    "o": [
+     "İştirak",
+     "Bağlı ortaklık",
+     "Müessese"
+    ],
+    "x": "%15–50, %50'den fazla, tamamı.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "“Kamu mali yönetimi TBMM'nin ____ hakkına uygun yürütülür.” Boşluğa ne gelir?",
+    "o": [
+     "seçim",
+     "dava",
+     "bütçe",
+     "mülkiyet"
+    ],
+    "a": 2,
+    "x": "Bütçe hakkı, maliyenin beş temel ilkesinden birinde geçer.",
+    "b": "b1"
+   },
+   {
+    "id": "w10",
+    "t": "dy",
+    "s": "Dar anlamda kamu kesimi denince belediyeler ve KİT'ler de sayılır.",
+    "d": false,
+    "x": "Dar anlam merkezi yönetim bütçesidir. Belediye ve KİT geniş anlama girer.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Maliyenin temel ilkeleri",
+   "k": [
+    7
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kamu mali yönetimi bütün, hesap veren, hedeflerle uyumlu, bütçe hakkına bağlı ve disiplinli yürür.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Notta beş ilke sayılır:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Kamu mali yönetimi **uyumlu bir bütün** olarak yürütülür.",
+      "Kamu maliyesi, kamu görevlilerinin **hesap verebilmelerini** sağlayacak şekilde uygulanır.",
+      "Maliye politikası **makro ekonomik ve sosyal hedeflerle uyumlu** oluşturulur ve yürütülür.",
+      "Kamu mali yönetimi **TBMM'nin bütçe hakkına** uygun yürütülür.",
+      "Kamu mali yönetimi **mali disiplini** sağlar."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "harita",
+     "ad": "Beş ilke, beş kelime",
+     "merkez": "Kamu mali yönetimi",
+     "kol": [
+      {
+       "b": "Bütünlük"
+      },
+      {
+       "b": "Hesap verme"
+      },
+      {
+       "b": "Uyum",
+       "x": "makro ve sosyal hedef"
+      },
+      {
+       "b": "Bütçe hakkı",
+       "x": "TBMM"
+      },
+      {
+       "b": "Disiplin"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Bütçe hakkı iki yerde geçer: ilk adımları **merkantilistler** attı; bugünkü ilkede hak **TBMM**'nindir."
+   ],
+   "kanca": "B-H-U-B-D: Bütünlük, Hesap, Uyum, Bütçe hakkı, Disiplin.",
+   "sinav": "Sınavda böyle sorulabilir: “Maliyenin temel ilkelerini sayınız.” Beşini de birer cümleyle yaz.",
+   "yokla": {
+    "q": "Kitaba bakmadan: beş ilkenin anahtar kelimeleri?",
+    "c": "Bütünlük, hesap verme, hedeflerle uyum, TBMM'nin bütçe hakkı, mali disiplin."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Kamu kesimi nasıl karar verir?",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Amaç kamu yararını ve sosyal faydayı en çoğa çıkarmaktır; karar bütçeyle ve siyasal süreçte alınır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Amaç:** **Kamu yararını** ve **sosyal faydayı** maksimize etmek."
+    },
+    {
+     "t": "p",
+     "x": "**Karar:** Üretim ve dağıtım kararları **siyasal süreçte bütçe mekanizmasıyla** alınır. Kaynak–ihtiyaç dengesi de böyle kurulur."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Neden piyasa değil de siyaset?",
+     "adim": [
+      {
+       "b": "Kamusal mal",
+       "x": "üretilecek mal belirlenmeli"
+      },
+      {
+       "b": "Talep gizli kalır",
+       "x": "bireyler talebini açıklamak istemez"
+      },
+      {
+       "b": "Siyasal karar süreci",
+       "x": "oy ve bütçe"
+      },
+      {
+       "b": "Üretim kararı"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Eşit oy:** Kollektif maldan yararlanma ile satın alma gücü arasında **doğru orantı yoktur**. Nedeni: Bireylerin ekonomik durumu farklıdır ama **oy hakkı eşittir**."
+    },
+    {
+     "t": "p",
+     "x": "**Denge koşulu** (optimum kaynak kullanımı): **marjinal sosyal maliyet = marjinal sosyal fayda**."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Denge koşulunda **toplam** değil **marjinal** değerler eşitlenir.",
+    "Siyasal sürecin asıl nedeni taleplerin **açıklanmamasıdır**; eşit oy ise yararlanma–satın alma gücü bağının kurulmamasını açıklar."
+   ],
+   "kanca": "Talebini söylemez, oyunu verir.",
+   "sinav": "Sınavda böyle sorulabilir: “Kamu kesiminin denge koşulu nedir?” Eşitliği yaz, amacı ekle.",
+   "yokla": {
+    "q": "Kitaba bakmadan: siyasal karar süreci neden devreye girer?",
+    "c": "Bireyler kamusal mallara olan taleplerini açıklamak istemez."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Kamu kuruluşu ve kamu kurumu",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Görev ve yetkisi genel olan kamu kuruluşu, belirli hizmetle sınırlı olan kamu kurumudur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Kuruluş mu, kurum mu?",
+     "sol": "Kamu kuruluşu",
+     "sag": "Kamu kurumu",
+     "sat": [
+      [
+       "Görev ve yetki",
+       "Genel",
+       "Belirli hizmetlerle sınırlı"
+      ],
+      [
+       "Kimler?",
+       "Devlet ve yerel yönetimler",
+       "Beş tür kurum"
+      ],
+      [
+       "Örnek",
+       "Bakanlıklar, il özel idaresi, belediye, köy",
+       "DSİ, PTT, SGK, TRT, barolar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kamu kuruluşu** = **devlet** + **yerel yönetimler**. Bakanlıklar (**merkezi hükümet**), **il özel idareleri**, **belediyeler** ve **köyler** buraya girer."
+    },
+    {
+     "t": "p",
+     "x": "**Devlet:** **Yasama, yürütme ve yargı** faaliyetlerini yürüten tüm kamu kurumlarının toplamıdır."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "İki soruda ayır",
+     "adim": [
+      {
+       "s": "Görev ve yetkisi genel mi?",
+       "e": "Kamu kuruluşu",
+       "h": "devam"
+      },
+      {
+       "s": "Belirli hizmetlerle mi sınırlı?",
+       "e": "Kamu kurumu",
+       "h": "Tanımı yeniden oku"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kuruluş **genel**, kurum **sınırlı**. Belediye kuruluştur, TRT kurumdur."
+   ],
+   "kanca": "Kuruluş geniş kelime, geniş görev. Kurum kısa kelime, sınırlı görev.",
+   "sinav": "Sınavda böyle sorulabilir: “Kamu kuruluşu ile kamu kurumu arasındaki fark nedir?” Ölçüt: görev ve yetkinin genel ya da sınırlı olması.",
+   "yokla": {
+    "q": "Kitaba bakmadan: kamu kuruluşunu hangi iki parça oluşturur?",
+    "c": "Devlet ve yerel yönetimler."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Kamu kurumlarının beş türü ve özellikleri",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kamu kurumları beş türdür; hepsinin tüzel kişiliği, bütçesi ve mal varlığı vardır, özerk ama vesayet altındadır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Nottaki örnekler"
+     ],
+     "sat": [
+      [
+       "**İdari**",
+       "Vakıflar GM, Orman GM, DSİ"
+      ],
+      [
+       "**İktisadi (KİT)**",
+       "Ziraat ve Halk bankaları, Çay İşletmeleri GM, PTT, Kıyı Emniyet"
+      ],
+      [
+       "**Sosyal**",
+       "Sosyal Güvenlik Kurumu"
+      ],
+      [
+       "**Bilimsel, teknik, kültürel**",
+       "Devlet Opera ve Balesi, TRT, TÜBİTAK"
+      ],
+      [
+       "**Meslek kuruluşları**",
+       "Barolar, Tabipler Odası, Sanayi ve Ticaret Odaları"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Beş özellik:**"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Tüzel kişilikleri** vardır.",
+      "**Kendilerine ait bütçeleri** vardır.",
+      "**Ayrı mal varlığına** sahiptirler.",
+      "**Vesayet denetimine** tabidirler.",
+      "**Özerktirler:** iç işlerinde bağımsız, dış işlerinde bağımlı."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Orman Genel Müdürlüğü ve DSİ **idari** kurumdur, KİT değildir.",
+    "Özerklik tam bağımsızlık değildir: **vesayet denetimi** sürer."
+   ],
+   "kanca": "İ-İ-S-B-M: İdari, İktisadi, Sosyal, Bilimsel, Meslek. Özellik: Kişi–Bütçe–Mal–Vesayet–Özerk.",
+   "sinav": "Sınavda böyle sorulabilir: “Kamu kurumlarının özelliklerini sayınız.” Beşini yaz, özerkliği parantezle açıkla.",
+   "yokla": {
+    "q": "Kitaba bakmadan: TRT ve SGK hangi türdür?",
+    "c": "TRT bilimsel, teknik ve kültürel; SGK sosyal kamu kurumudur."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "KİT'ler: İDT ve KİK",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "KİT özel mal üreten iktisadi kamu kurumudur; İDT ticari esasla, KİK tekel niteliğinde çalışır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**KİT** = iktisadi kamu kurumu. **Özel mal** üretir. **Bakanlar Kurulu kararıyla kurulur** (nottaki ifade). **Sayıştay** denetler."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki KİT türü",
+     "sol": "İDT",
+     "sag": "KİK",
+     "sat": [
+      [
+       "Sermaye",
+       "Tamamı devletin",
+       "Tamamı devletin"
+      ],
+      [
+       "Çalışma biçimi",
+       "İktisadi alanda, ticari esaslara göre",
+       "Tekel niteliğinde mal ve hizmet"
+      ],
+      [
+       "Nottaki örnek",
+       "Ziraat ve Halk bankaları, Çay İşletmeleri GM",
+       "Kıyı Emniyet ve Gemi Kurtarma, PTT"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İDT** = iktisadi devlet teşekkülü. **Tacirdir**. **TBMM adına Sayıştay** denetler.",
+      "**KİK** = kamu iktisadi kuruluşu. Ayırt edici kelimesi **tekel**."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "İkisinde de sermayenin **tamamı** devletindir; fark sermayede değil **çalışma biçimindedir**.",
+    "KİT **özel mal** üretir; kamu kurumu olması malı kamusal yapmaz."
+   ],
+   "kanca": "İDT'nin T'si ticaret ve tacir; KİK'te tek kapı var: tekel.",
+   "sinav": "Sınavda böyle sorulabilir: “İDT ile KİK arasındaki farkı yazınız.” Ortak yan (sermaye) + fark (ticari esas / tekel) + örnek.",
+   "yokla": {
+    "q": "Kitaba bakmadan: İDT ile KİK'i ne ayırır?",
+    "c": "İDT ticari esaslara göre çalışır, KİK tekel niteliğinde mal ve hizmet üretir."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Müessese, bağlı ortaklık, iştirak, işletme",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yüzdeye bak: tamamı müessese, %50'den fazlası bağlı ortaklık, %15–50 arası iştirak.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Birim",
+      "Sermaye payı",
+      "Nedir?"
+     ],
+     "sat": [
+      [
+       "**Müessese**",
+       "**Tamamı** İDT ya da KİK'in",
+       "Ona bağlı işletme ya da işletmeler topluluğu"
+      ],
+      [
+       "**Bağlı ortaklık**",
+       "**%50'den fazlası** İDT ya da KİK'in",
+       "**Anonim şirket**"
+      ],
+      [
+       "**İştirak**",
+       "**En az %15, en çok %50**",
+       "**Anonim şirket**"
+      ],
+      [
+       "**İşletme**",
+       "—",
+       "**Fabrika** ve diğer üretim birimi"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Yüzdeden isme",
+     "adim": [
+      {
+       "s": "Sermayenin tamamı İDT ya da KİK'in mi?",
+       "e": "Müessese",
+       "h": "devam"
+      },
+      {
+       "s": "%50'den fazlası mı?",
+       "e": "Bağlı ortaklık",
+       "h": "devam"
+      },
+      {
+       "s": "En az %15, en çok %50 mi?",
+       "e": "İştirak",
+       "h": "Bu tanımlardan hiçbiri değil"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İştirakte pay sahibi İDT, KİK ya da **bağlı ortaklık** olabilir. **İşletme**, müesseselerin ve bağlı ortaklıkların mal ve hizmet üreten birimidir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Tam **%50** iştiraktir; bağlı ortaklık için %50'den **fazlası** gerekir.",
+    "Müessese anonim şirket değildir; bağlı ortaklık ve iştirak **anonim şirkettir**."
+   ],
+   "kanca": "15–50 iştirak, 50 üstü bağlı, 100 müessese.",
+   "sinav": "Sınavda böyle sorulabilir: “Bir KİK'in %50 payı olan anonim şirketin adı nedir?” İştirak; üst sınır dahildir.",
+   "yokla": {
+    "q": "Kitaba bakmadan: üç birimin yüzdeleri?",
+    "c": "İştirak %15–50, bağlı ortaklık %50'den fazla, müessese tamamı."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Dar ve geniş kamu kesimi",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Dar anlam merkezi yönetim bütçesidir; geniş anlama yerel yönetimler, parafiskal kurumlar ve KİT'ler de girer.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Dar anlam (devlet):** **Merkezi yönetim bütçesi**."
+    },
+    {
+     "t": "p",
+     "x": "**Geniş anlam:** merkezi yönetim + **yerel yönetimler** + **parafiskal kurumlar** + **KİT'ler**. **Döner sermayeli kuruluşlar** ve **kamu fonları** da dahildir."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Geniş anlamda kamu kesimi",
+     "kok": "Geniş kamu kesimi",
+     "dal": [
+      {
+       "b": "Merkezi yönetim",
+       "x": "dar anlam",
+       "alt": [
+        "Genel bütçe",
+        "Özel bütçe",
+        "Düzenleyici ve denetleyici kurum bütçeleri"
+       ]
+      },
+      {
+       "b": "Mahalli idareler",
+       "alt": [
+        "İl özel idareleri",
+        "Belediyeler ve birlikleri",
+        "Köyler"
+       ]
+      },
+      {
+       "b": "Parafiskal kurumlar"
+      },
+      {
+       "b": "KİT'ler"
+      },
+      {
+       "b": "Ayrıca dahil",
+       "alt": [
+        "Döner sermayeli kuruluşlar",
+        "Kamu fonları"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Merkezi yönetim bütçesi** üç parçadır: **genel bütçe**, **özel bütçe**, **düzenleyici ve denetleyici kurum** bütçeleri."
+    },
+    {
+     "t": "p",
+     "x": "**Mahalli idareler:** il özel idareleri, belediyeler, **belediyelerin kurdukları birlikler** ve köyler."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Belediye bütçesi merkezi yönetim bütçesinin parçası **değildir**; yerel yönetimdir.",
+    "Özel bütçe merkezi yönetimin **içindedir**."
+   ],
+   "kanca": "Merkez = Genel + Özel + Düzenleyici. Geniş = Merkez + Yerel + Parafiskal + KİT.",
+   "sinav": "Sınavda böyle sorulabilir: “Dar ve geniş anlamda kamu kesimini açıklayınız.”",
+   "yokla": {
+    "q": "Kitaba bakmadan: merkezi yönetim bütçesinin üç parçası?",
+    "c": "Genel bütçe, özel bütçe, düzenleyici ve denetleyici kurum bütçeleri."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 3",
+   "b": "b1",
+   "baslik": "Beş ilke",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Maliyenin temel ilkelerini yaz.",
+     "cevap": [
+      "Uyumlu bir **bütün** olarak yürütülür.",
+      "Kamu görevlilerinin **hesap verebilmesini** sağlar.",
+      "Maliye politikası **makro ekonomik ve sosyal hedeflerle uyumludur**.",
+      "**TBMM'nin bütçe hakkına** uygundur.",
+      "**Mali disiplini** sağlar."
+     ],
+     "dikkat": "İlk adımları merkantilistlerin attığı bütçe hakkıyla karıştırma."
+    }
+   ],
+   "akil": "B-H-U-B-D."
+  },
+  {
+   "id": "h2",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b2",
+   "baslik": "Siyasal süreç ve denge",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kamu kesiminde üretim kararı nasıl alınır, denge koşulu nedir?",
+     "cevap": [
+      "**Karar:** siyasal süreçte, bütçe mekanizmasıyla.",
+      "**Neden siyaset:** Bireyler kamusal mala olan talebini açıklamak istemez.",
+      "**Denge:** marjinal sosyal maliyet = marjinal sosyal fayda.",
+      "**Amaç:** kamu yararını ve sosyal faydayı en çoğa çıkarmak."
+     ],
+     "dikkat": "“Marjinal” kelimesini düşürme."
+    }
+   ],
+   "akil": "Talep gizli, oy açık."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b3",
+   "baslik": "Kuruluş ve kurum",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kamu kuruluşu ile kamu kurumunu ayır.",
+     "cevap": [
+      "**Kuruluş:** görev ve yetkisi genel; devlet ve yerel yönetimler.",
+      "**Kurum:** görev ve yetkisi belirli hizmetlerle sınırlı.",
+      "**Örnek:** belediye kuruluş, DSİ kurum."
+     ],
+     "dikkat": "Devleti de tanımla: yasama, yürütme, yargı faaliyetlerini yürütenlerin toplamı."
+    }
+   ],
+   "akil": "Genel mi, sınırlı mı?"
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6–7",
+   "b": "b4",
+   "baslik": "Beş tür, beş özellik",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kamu kurumlarının türlerini ve özelliklerini yaz.",
+     "cevap": [
+      "**Türler:** idari, iktisadi (KİT), sosyal, bilimsel-teknik-kültürel, meslek kuruluşları.",
+      "**Örnek:** DSİ, PTT, SGK, TRT, barolar.",
+      "**Özellikler:** tüzel kişilik, kendi bütçesi, ayrı mal varlığı, vesayet denetimi, özerklik."
+     ],
+     "dikkat": "Özerkliği aç: iç işlerinde bağımsız, dış işlerinde bağımlı."
+    }
+   ],
+   "akil": "Kişi, bütçe, mal; özerk ama vesayetli."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b5",
+   "baslik": "İDT ve KİK",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "KİT nedir? İDT ile KİK'i karşılaştır.",
+     "cevap": [
+      "**KİT:** özel mal üreten iktisadi kamu kurumu; Sayıştay denetler.",
+      "**Ortak:** İkisinde de sermayenin tamamı devletindir.",
+      "**İDT:** ticari esaslara göre çalışır, tacirdir.",
+      "**KİK:** tekel niteliğinde mal ve hizmet üretir."
+     ],
+     "dikkat": "Kuruluş için notta “Bakanlar Kurulu kararı ile kurulur” yazar (nottaki ifade)."
+    }
+   ],
+   "akil": "İDT ticaret, KİK tekel."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b6",
+   "baslik": "Yüzdeler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Müessese, bağlı ortaklık, iştirak ve işletmeyi ayır.",
+     "cevap": [
+      "**Müessese:** sermayenin tamamı İDT ya da KİK'in.",
+      "**Bağlı ortaklık:** %50'den fazlası; anonim şirket.",
+      "**İştirak:** en az %15, en çok %50; anonim şirket.",
+      "**İşletme:** mal ve hizmet üreten fabrika ve birimler."
+     ],
+     "dikkat": "Tam %50 iştiraktir."
+    }
+   ],
+   "akil": "15–50, 50 üstü, tamamı."
+  },
+  {
+   "id": "h7",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 7",
+   "b": "b7",
+   "baslik": "Kamu kesiminin sınırı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Dar ve geniş anlamda kamu kesimini yaz.",
+     "cevap": [
+      "**Dar:** merkezi yönetim bütçesi (genel + özel + düzenleyici ve denetleyici kurum bütçeleri).",
+      "**Geniş:** merkezi yönetim, yerel yönetimler, parafiskal kurumlar, KİT'ler.",
+      "Döner sermayeli kuruluşlar ve kamu fonları da geniş anlama girer."
+     ],
+     "dikkat": "Mahalli idareleri açarken belediye birliklerini unutma."
+    }
+   ],
+   "akil": "Merkez dar; yerel, parafiskal, KİT eklenince geniş."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Vize notu · s. 6 · kurgu vaka",
+   "b": "b3",
+   "zor": 1,
+   "olay": "Bir öğrenci belediye ile Devlet Su İşleri'ni (DSİ) aynı başlık altına yazıyor ve ikisine de “kamu kurumu” diyor.",
+   "s": "Öğrenciyi düzelt.",
+   "c": [
+    {
+     "x": "Belediye kamu kuruluşudur, çünkü görev ve yetkisi geneldir. DSİ ise kamu kurumudur; görev ve yetkisi belirli hizmetlerle sınırlıdır. Türü idari kamu kurumudur.",
+     "d": true,
+     "n": "Ölçüt (genel–sınırlı) ve DSİ'nin türü doğru."
+    },
+    {
+     "x": "Belediye kamu kuruluşudur, çünkü görev ve yetkisi geneldir. DSİ ise kamu kurumudur; görevi belirli hizmetlerle sınırlıdır. Türü [[iktisadi kamu kurumudur, yani bir KİT'tir]].",
+     "d": false,
+     "n": "DSİ notta idari kamu kurumları arasında sayılır."
+    },
+    {
+     "x": "Tam tersi yazılmalıdır: belediye [[belirli hizmetlerle sınırlı olduğu için kamu kurumudur]], DSİ ise bütün ülkede çalıştığı ve yetkisi genel olduğu için kamu kuruluşudur.",
+     "d": false,
+     "n": "Belediyenin görevi genel, DSİ'ninki sınırlıdır; ölçüt ülke çapında çalışmak değildir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Kamu kesiminde hangi malın üretileceğine neden siyasal süreçte karar verilir?",
+   "c": [
+    {
+     "x": "Asıl neden, bireylerin kamusal mallara olan taleplerini açıklamak istememesidir. Talep görünmeyince karar siyasal süreçte, bütçe mekanizmasıyla alınır.",
+     "d": true,
+     "n": "Nottaki asıl neden ve bütçe bağı var."
+    },
+    {
+     "x": "Asıl neden, [[bireylerin ekonomik durumlarının eşit olmasıdır]]. Herkes aynı ölçüde ödeyebildiği için karar siyasal süreçte, bütçe mekanizmasıyla alınır.",
+     "d": false,
+     "n": "Eşit olan ekonomik durum değil oy hakkıdır; asıl neden taleplerin açıklanmamasıdır."
+    },
+    {
+     "x": "Asıl neden, bireylerin kamusal mallara olan taleplerini açıklamak istememesidir. Talep görünmeyince karar [[fiyat mekanizmasıyla, serbest piyasada]] alınır.",
+     "d": false,
+     "n": "Neden doğru; karar piyasada değil siyasal süreçte bütçeyle alınır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Vize notu · s. 6 · kurgu vaka",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Bir kamu hizmetini bir birim artırmanın topluma maliyeti 80, sağlayacağı ek sosyal fayda 100 olarak hesaplanıyor.",
+   "s": "Denge koşuluna göre yorumla.",
+   "c": [
+    {
+     "x": "Denge henüz sağlanmamıştır. Kamu kesiminde optimum kaynak kullanımı, marjinal sosyal maliyet marjinal sosyal faydaya eşitlenince gerçekleşir. Burada marjinal fayda daha büyüktür.",
+     "d": true,
+     "n": "Eşitlik koşulu doğru uygulanmış."
+    },
+    {
+     "x": "Denge sağlanmıştır. Kamu kesiminde optimum kaynak kullanımı için [[marjinal sosyal faydanın marjinal sosyal maliyetten büyük olması yeterlidir]]. Burada fayda daha büyüktür.",
+     "d": false,
+     "n": "Koşul büyüklük değil eşitliktir."
+    },
+    {
+     "x": "Denge henüz sağlanmamıştır. Kamu kesiminde optimum kaynak kullanımı, [[toplam talep toplam arza eşitlenince]] gerçekleşir. Fayda ile maliyet bu koşulda ayrıca aranmaz.",
+     "d": false,
+     "n": "Talep–arz eşitliği fiyat istikrarının koşuludur; burada marjinal sosyal maliyet ve fayda eşitlenir."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Vize notu · s. 6 · kurgu vaka",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Sermayesinin tamamı devlete ait bir kuruluş, piyasada ticari esaslara göre çay işleyip satıyor.",
+   "s": "Bu kuruluşun türü nedir?",
+   "c": [
+    {
+     "x": "İktisadi devlet teşekkülüdür (İDT). Sermayesinin tamamı devletindir ve iktisadi alanda ticari esaslara göre çalışır. Tacirdir; TBMM adına Sayıştay denetler.",
+     "d": true,
+     "n": "Sermaye, ticari esas, tacirlik ve denetim tam."
+    },
+    {
+     "x": "Kamu iktisadi kuruluşudur (KİK). [[Sermayesinin tamamı devlete ait olduğu için bu sonuca varılır; İDT'de ise sermayenin yarısından fazlası devletindir]]. Sayıştay denetler.",
+     "d": false,
+     "n": "Sermaye ikisinde de tamamen devletindir; KİK'i tekel niteliği ayırır."
+    },
+    {
+     "x": "İktisadi devlet teşekkülüdür (İDT). Sermayesinin tamamı devletindir ve [[tekel niteliğinde mal ve hizmet üretir]]. Tacirdir; TBMM adına Sayıştay denetler.",
+     "d": false,
+     "n": "Tekel niteliği KİK'in özelliğidir; İDT ticari esaslara göre çalışır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Vize notu · s. 6 · kurgu vaka",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir İDT, bir anonim şirketin sermayesinin tam %50'sine sahip.",
+   "s": "Bu şirketin adı nedir?",
+   "c": [
+    {
+     "x": "İştiraktir. İştirakte pay en az %15, en çok %50'dir; %50 bu aralığın içindedir. Bağlı ortaklık sayılması için payın %50'yi aşması gerekirdi.",
+     "d": true,
+     "n": "Sınırın dahil olduğu doğru okunmuş."
+    },
+    {
+     "x": "Bağlı ortaklıktır. Bağlı ortaklıkta [[payın en az %50 olması yeterlidir]]; şirketin yarısı İDT'nin olduğuna göre bu şart gerçekleşmiştir. Şirket bu yüzden iştirak sayılmaz.",
+     "d": false,
+     "n": "Bağlı ortaklıkta pay %50'den fazla olmalıdır; tam %50 iştiraktir."
+    },
+    {
+     "x": "Müessesedir. İDT'nin anonim şirkette [[en az %15 payının bulunması müessese için yeterlidir]]; %50 bu sınırın üstündedir. Bu yüzden şirket iştirak sayılmaz.",
+     "d": false,
+     "n": "Müessesede sermayenin tamamı İDT ya da KİK'indir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Vize notu · s. 6–7",
+   "b": "b4",
+   "zor": 1,
+   "olay": "",
+   "s": "Kamu kurumlarının özerk olması ne demektir?",
+   "c": [
+    {
+     "x": "İç işlerinde bağımsız, dış işlerinde bağımlı olmalarıdır. Tüzel kişilikleri, kendi bütçeleri ve ayrı mal varlıkları vardır; yine de vesayet denetimine tabidirler.",
+     "d": true,
+     "n": "Özerkliğin iki yönü ve vesayet birlikte."
+    },
+    {
+     "x": "[[İç işlerinde de dış işlerinde de bağımsız]] olmalarıdır. Tüzel kişilikleri, kendi bütçeleri ve ayrı mal varlıkları vardır; bu yüzden [[hiçbir denetime tabi değildirler]].",
+     "d": false,
+     "n": "Vesayet denetimine tabidirler ve dış işlerinde bağımlıdırlar."
+    },
+    {
+     "x": "İç işlerinde bağımsız, dış işlerinde bağımlı olmalarıdır. Vesayet denetimine tabidirler; bu yüzden [[ayrı bütçeleri ve mal varlıkları yoktur, devletinkini kullanırlar]].",
+     "d": false,
+     "n": "Kendilerine ait bütçeleri ve ayrı mal varlıkları vardır."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Vize notu · s. 7 · kurgu vaka",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Bir rapor “dar anlamda kamu kesimi” başlığı altında genel bütçeyi, özel bütçeyi, belediyeleri ve KİT'leri topluyor.",
+   "s": "Raporun hatasını göster.",
+   "c": [
+    {
+     "x": "Belediyeler ve KİT'ler çıkarılmalıdır; onlar geniş anlama girer. Dar anlam merkezi yönetim bütçesidir: genel bütçe, özel bütçe ve düzenleyici ve denetleyici kurum bütçeleri.",
+     "d": true,
+     "n": "Fazlalar çıkarılmış, eksik üçüncü bütçe eklenmiş."
+    },
+    {
+     "x": "Yalnız KİT'ler çıkarılmalıdır. Dar anlam merkezi yönetim bütçesidir; [[belediyeler de merkezi yönetim bütçesinin parçasıdır]]. Genel ve özel bütçe listede doğru yer almıştır.",
+     "d": false,
+     "n": "Belediye mahalli idaredir; merkezi yönetim bütçesine girmez."
+    },
+    {
+     "x": "Belediyeler, KİT'ler [[ve özel bütçe çıkarılmalıdır]]; bunlar geniş anlama girer. Dar anlam yalnız genel bütçeden oluşur, düzenleyici ve denetleyici kurumlar da dışarıda kalır.",
+     "d": false,
+     "n": "Özel bütçe ile düzenleyici ve denetleyici kurum bütçeleri merkezi yönetim bütçesinin parçasıdır."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 3",
+   "b": "b1",
+   "on": "Maliyenin beş temel ilkesi?",
+   "arka": [
+    "Uyumlu bütün",
+    "Hesap verebilme",
+    "Makro ekonomik ve sosyal hedeflerle uyum",
+    "TBMM'nin bütçe hakkı",
+    "Mali disiplin"
+   ],
+   "hatirla": "B-H-U-B-D"
+  },
+  {
+   "id": "k2",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b2",
+   "on": "Kamu kesiminin amacı?",
+   "arka": [
+    "Kamu yararını ve sosyal faydayı maksimize etmek."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b2",
+   "on": "Kamu kesiminin denge koşulu?",
+   "arka": [
+    "Marjinal sosyal maliyet = marjinal sosyal fayda.",
+    "Kamu ekonomisinde optimum kaynak kullanımıdır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b2",
+   "on": "Siyasal karar süreci neden devreye girer?",
+   "arka": [
+    "Bireyler kamusal mallara olan taleplerini açıklamak istemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b2",
+   "on": "Kollektif maldan yararlanma ile satın alma gücü neden doğru orantılı değil?",
+   "arka": [
+    "Ekonomik durumlar farklıdır ama herkesin oy hakkı eşittir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b3",
+   "on": "Kamu kuruluşu ve kamu kurumu farkı?",
+   "arka": [
+    "Kuruluş: görev ve yetkisi genel (devlet, yerel yönetimler).",
+    "Kurum: görev ve yetkisi belirli hizmetlerle sınırlı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6–7",
+   "b": "b4",
+   "on": "Kamu kurumlarının beş türü?",
+   "arka": [
+    "İdari",
+    "İktisadi (KİT)",
+    "Sosyal",
+    "Bilimsel, teknik, kültürel",
+    "Kamu kurumu niteliğindeki meslek kuruluşları"
+   ],
+   "hatirla": "İ-İ-S-B-M"
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6–7",
+   "b": "b4",
+   "on": "Kamu kurumlarının beş özelliği?",
+   "arka": [
+    "Tüzel kişilik",
+    "Kendi bütçesi",
+    "Ayrı mal varlığı",
+    "Vesayet denetimi",
+    "Özerklik"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6–7",
+   "b": "b4",
+   "on": "DSİ, SGK, TRT, baro: türleri?",
+   "arka": [
+    "DSİ: idari",
+    "SGK: sosyal",
+    "TRT: bilimsel, teknik, kültürel",
+    "Baro: meslek kuruluşu"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b5",
+   "on": "KİT ne üretir, kim denetler, nasıl kurulur?",
+   "arka": [
+    "Özel mal üretir.",
+    "Sayıştay denetler.",
+    "Bakanlar Kurulu kararıyla kurulur (nottaki ifade)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b5",
+   "on": "İDT ile KİK farkı?",
+   "arka": [
+    "Sermaye ikisinde de tamamen devletin.",
+    "İDT: ticari esaslar, tacir.",
+    "KİK: tekel niteliğinde mal ve hizmet."
+   ],
+   "hatirla": "T = ticaret, KİK = tekel"
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b6",
+   "on": "Müessese nedir?",
+   "arka": [
+    "Sermayesinin tamamı bir İDT ya da KİK'e ait işletme ya da işletmeler topluluğu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 6",
+   "b": "b6",
+   "on": "Bağlı ortaklık ve iştirak yüzdeleri?",
+   "arka": [
+    "Bağlı ortaklık: %50'den fazla.",
+    "İştirak: en az %15, en çok %50.",
+    "İkisi de anonim şirket."
+   ],
+   "hatirla": "Tam %50 = iştirak"
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 7",
+   "b": "b7",
+   "on": "Merkezi yönetim bütçesi nelerden oluşur?",
+   "arka": [
+    "Genel bütçe",
+    "Özel bütçe",
+    "Düzenleyici ve denetleyici kurum bütçeleri"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 7",
+   "b": "b7",
+   "on": "Geniş anlamda kamu kesimi?",
+   "arka": [
+    "Merkezi yönetim, yerel yönetimler, parafiskal kurumlar, KİT'ler.",
+    "Döner sermayeli kuruluşlar ve kamu fonları da dahil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Vize notu · s. 7",
+   "b": "b7",
+   "on": "Mahalli idareler kimlerdir?",
+   "arka": [
+    "İl özel idareleri",
+    "Belediyeler",
+    "Belediyelerin kurdukları birlikler",
+    "Köyler"
+   ],
+   "hatirla": ""
+  }
+ ]
+}
