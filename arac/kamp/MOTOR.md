@@ -27,7 +27,7 @@ Tek belge `ratio.kamp.v1` (localStorage): öğe başına zaman damgalı kayıt; 
 Yalnız var olan :root belirteçleri (4 tema × açık/koyu). Telefon 360–430 px birinci; iPad 768–1180 px'te gerçekten iki sütunlu düzen (tekrar: bölüm listesi + metin; dene: olay solda yapışkan, cevaplar sağda; hap: olay/cevap yan yana). Dokunma hedefi ≥ 44 px. Metin 16 px altına inmesin (etiket ≥ 12,5 px). Tablo telefonda 3+ sütunsa kart satırlarına dönüşsün; harf harf bölünme olmasın. Şemalar HTML/CSS + satır içi SVG çizgi; metin seçilebilir ve ölçeklenir. Emoji yok; var olan ikon tarzı. Süsten kaçın, hiyerarşi net.
 
 ## Örnek veri
-Geliştirme için `arac/kamp/ornek/` altında 1 durak + genel yaz (Medeni'den, her soru/blok/şema türü en az bir kez). `derle.py`'yi sen yaz: şema doğrulama (bütün kurallar KAMP.md'de), kimlik tekilliği, konu kapsaması (genel.json'a isteğe bağlı `"konuSayisi"`), dene uzunluk dengesi (doğru cevap ders genelinde %45'ten fazla "en uzun" olmasın → uyarı), `**` dengesi, fig varlığı, `b` başvuruları; hata varsa paket yazmaz. `ornek` yayına girmez.
+Geliştirme için `arac/kamp/ornek/` altında 1 durak + genel yaz (Medeni'den, her soru/blok/şema türü en az bir kez). `derle.py` hazır (yönetici yazdı; yalnız hata bulursan düzelt). `ornek` yayına girmez.
 
 ## Bitiş
 - `arac/kamp/test.js` (Playwright): 390, 360 ve iPad 820×1180 + 1180×820; her ekran; ısınmanın bütün türlerini çöz; perde; madde çipi; dene; kart; yenileyince kalıcılık; koyu tema; yatay taşma yok; OKI ile bir çizgi. Ekran görüntülerine BAK ve düzelt.

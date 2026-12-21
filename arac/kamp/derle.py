@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""Vize Kampı: arac/kamp/<ders>/*.json doğrular ve paket/kamp-<ders>.json + paket/kamp.json yazar.
+Kullanım: python3 arac/kamp/derle.py [--kuru] [ders ...]   (--kuru: yalnız doğrula)
+Kurallar: arac/kamp/KAMP.md. Hata varsa o dersin paketi yazılmaz, çıkış kodu 1."""
+import json, sys, os, re, glob, collections
+KOK = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
+BURA = os.path.join(KOK, 'arac', 'kamp')
+SINAV = [('medeni', '2027-01-04T09:00', 38), ('maliye', '2027-01-04T13:00', 14), ('borclar', '2027-01-05T11:00', 36), ('umumi', '2027-01-06T18:30', 22),
+         ('idare', '2027-01-08T09:00', 18), ('roma', '2027-01-08T15:00', 21), ('ceza', '2027-01-11T17:00', 23), ('genel-kamu', '2027-01-12T17:00', 23),
+         ('anayasa', '2027-01-13T13:00', 25), ('deniz', '2027-01-13T15:00', 17), ('hukuk-felsefesi', '2027-01-15T09:00', 27), ('thl', '2027-01-15T15:00', 34)]
+AD = {'medeni': 'Medeni Hukuk', 'maliye': 'Maliye', 'borclar': 'Borçlar Hukuku Genel Hükümler', 'umumi': 'Devletler Umumi Hukuku', 'idare': 'İdare Hukuku', 'roma': 'Roma Hukuku',
+      'ceza': 'Ceza Hukuku Genel Hükümler', 'genel-kamu': 'Genel Kamu Hukuku', 'anayasa': 'Anayasa Hukuku', 'deniz': 'Deniz Hukuku', 'hukuk-felsefesi': 'Hukuk Felsefesi ve Sosyolojisi', 'thl': 'Türk Hukuk Tarihi'}
+FIG = {}
+def figler(p):
+    if p not in FIG:
+        f = os.path.join(KOK, 'paket', p + '.fig.json')
+        FIG[p] = set(json.load(open(f, encoding='utf-8'))) if os.path.exists(f) else None
+    return FIG[p]
+
+class D:
+    def __init__(s, ders): s.ders, s.h, s.u = ders, [], []
+    def hata(s, y, m): s.h.append(f'{y}: {m}')
+    def uyari(s, y, m): s.u.append(f'{y}: {m}')
+    def dolu(s, y, o, *al):
+        for a in al:
+            if not isinstance(o, dict) or o.get(a) in (None, '', []): s.hata(y, f'"{a}" boş/eksik')
+    def metin(s, y, v):
+        """Bütün metinlerde: ** dengesi, HTML yok, [[ ]] yalnız dene yanlışlarında"""
+        if isinstance(v, str):
+            if v.count('**') % 2: s.hata(y, f'** dengesiz: {v[:60]}')
+            if re.search(r'</?[a-zA-Z][^>]*>', v): s.hata(y, f'HTML var: {v[:60]}')
+            if '\ufffd' in v or 'ﬁ' in v or 'ﬂ' in v: s.hata(y, f'bozuk karakter: {v[:60]}')
+        elif isinstance(v, list): [s.metin(y, x) for x in v]
+        elif isinstance(v, dict): [s.metin(y, x) for x in v.values()]
+
+def sema(d, y, m):
+    t = m.get('tip'); d.dolu(y, m, 'tip', 'ad')
+    A = {'akis': ('adim', 3, 7, ['b']), 'agac': ('dal', 2, 5, ['b']), 'zaman': ('nokta', 3, 8, ['z', 'b']), 'karar': ('adim', 2, 6, ['s', 'e', 'h']), 'harita': ('kol', 3, 6, ['b']), 'olcek': ('sat', 2, 8, ['b', 'n'])}
+    if t in A:
+        al, mn, mx, zor = A[t]; L = m.get(al) or []
+        if not mn <= len(L) <= mx: d.hata(y, f'şema {t}: {al} {len(L)} öğe ({mn}–{mx})')
+        for i, o in enumerate(L):
+            for z in zor:
+                if o.get(z) in (None, ''): d.hata(y, f'şema {t}.{al}[{i}].{z} boş')
+        if t == 'agac': d.dolu(y, m, 'kok')
+        if t == 'harita': d.dolu(y, m, 'merkez')
+    elif t == 'kars':
+        d.dolu(y, m, 'sol', 'sag')
+        S = m.get('sat') or []
+        if not 2 <= len(S) <= 8 or any(len(r) != 3 for r in S): d.hata(y, 'şema kars: 3–7 satır, her satır [ölçüt, sol, sağ]')
+    else: d.hata(y, f'bilinmeyen şema tipi {t}')
+
+def durak(d, o, konular, sayac):
+    y0 = o.get('id', '?'); d.dolu(y0, o, 'id', 'no', 'ad', 'alt', 'dk', 'agirlik', 'konular', 'isinma', 'tekrar', 'hap', 'dene', 'kartlar'); d.metin(y0, o)
+    ids = set()
+    def kim(y, i):
+        if not i or i in ids: d.hata(y, f'id tekrar/eksik: {i}')
+        ids.add(i)
+    for k in o.get('konular') or []: konular[k] += 1
+    bl = {b.get('id') for b in o.get('tekrar') or []}
+    ns = 1
+    # ısınma
+    I = o.get('isinma') or {}; d.dolu(y0 + '.isinma', I, 'kanca', 'resim', 'sorular'); d.dolu(y0 + '.kanca', I.get('kanca') or {}, 'b', 'x', 'c')
+    if I.get('resim'): sema(d, y0 + '.resim', I['resim'])
+    S = I.get('sorular') or []
+    if not 8 <= len(S) <= 11: d.hata(y0 + '.isinma', f'{len(S)} soru (8–10)')
+    if len({q.get('t') for q in S}) < 4: d.hata(y0 + '.isinma', 'en az 4 farklı soru türü')
+    for q in S:
+        y = f"{y0}.{q.get('id')}"; kim(y, q.get('id')); t = q.get('t'); d.dolu(y, q, 's', 'x', 'b')
+        if q.get('b') not in bl: d.hata(y, f"b={q.get('b')} bölümü yok")
+        if t == 'dy':
+            if not isinstance(q.get('d'), bool): d.hata(y, 'd true/false değil')
+        elif t in ('sec', 'fazla'):
+            if len(q.get('o') or []) not in (3, 4) or len(set(q['o'])) != len(q['o']): d.hata(y, 'o: 3–4 farklı seçenek')
+            if not isinstance(q.get('a'), int) or not 0 <= q['a'] < len(q.get('o') or []): d.hata(y, 'a geçersiz')
+        elif t == 'esle':
+            c = q.get('c') or []
+            if not 3 <= len(c) <= 5 or any(len(p) != 2 for p in c) or len({p[1] for p in c}) != len(c): d.hata(y, 'esle: 3–5 çift, sağlar farklı')
+        elif t == 'sira':
+            if not 3 <= len(q.get('o') or []) <= 6: d.hata(y, 'sira: 3–5 adım')
+        elif t == 'bosluk':
+            if '____' not in q.get('s', ''): d.hata(y, 'bosluk: ____ yok')
+            if q.get('a') not in (q.get('o') or []): d.hata(y, 'bosluk: cevap seçeneklerde yok')
+        else: d.hata(y, f'bilinmeyen soru türü {t}')
+    # tekrar
+    kap = collections.Counter(); nfig = 0
+    for b in o.get('tekrar') or []:
+        y = f"{y0}.{b.get('id')}"; kim(y, b.get('id')); d.dolu(y, b, 'ad', 'k', 'et', 'onem', 'oz', 'blocks', 'yokla')
+        for k in b.get('k') or []: kap[k] += 1
+        if b.get('et') not in ('not', 'tamamlama'): d.hata(y, 'et not|tamamlama')
+        if b.get('onem') not in (1, 2, 3): d.hata(y, 'onem 1–3')
+        d.dolu(y, b.get('yokla') or {}, 'q', 'c')
+        for a in ('kanun', 'karistirma', 'kanca', 'sinav'):
+            if a not in b: d.hata(y, f'"{a}" alanı yok (boş da olsa yaz)')
+        for m in b.get('kanun') or []: d.dolu(y + '.kanun', m, 'm', 'b', 'x')
+        kal = 0
+        for i, x in enumerate(b.get('blocks') or []):
+            t = x.get('t'); yy = f'{y}.blocks[{i}]'; kal += json.dumps(x, ensure_ascii=False).count('**') // 2
+            if t in ('p', 'ornek'): d.dolu(yy, x, 'x')
+            elif t in ('ul', 'ol'): d.dolu(yy, x, 'items')
+            elif t == 'tablo':
+                n = len(x.get('bas') or [])
+                if not 2 <= n <= 4 or any(len(r) != n for r in x.get('sat') or [[]]): d.hata(yy, 'tablo sütun sayısı')
+            elif t == 'sema': sema(d, yy, x); ns += 1
+            elif t == 'fig':
+                nfig += 1; F = figler(x.get('p', ''))
+                if not F or x.get('id') not in F: d.hata(yy, f"fig yok: {x.get('p')}/{x.get('id')}")
+            else: d.hata(yy, f'bilinmeyen blok {t}')
+        if kal < 3: d.uyari(y, f'yalnız {kal} kalın kavram (perde için 5–14)')
+    for k in o.get('konular') or []:
+        if not kap[k]: d.hata(y0, f'konu {k} hiçbir tekrar bölümünde yok')
+    if ns < 3: d.hata(y0, f'{ns} şema (en az 3)')
+    if not 3 <= len(o.get('tekrar') or []) <= 9: d.hata(y0, f"{len(o.get('tekrar') or [])} tekrar bölümü (4–8)")
+    # hap
+    TUR = ('okul', 'cikmis', 'kitap', 'not')
+    H = o.get('hap') or []
+    if not 3 <= len(H) <= 14: d.hata(y0, f'{len(H)} hap (4–10)')
+    for h in H:
+        y = f"{y0}.{h.get('id')}"; kim(y, h.get('id')); d.dolu(y, h, 'tur', 'kaynak', 'b', 'baslik', 'sorular')
+        if h.get('tur') not in TUR: d.hata(y, 'tur')
+        if h.get('b') not in bl: d.hata(y, 'b bölümü yok')
+        for s in h.get('sorular') or []:
+            d.dolu(y, s, 's')
+            if s.get('cevap'): continue
+            d.dolu(y, s, 'kural', 'uygula', 'sonuc')
+    # dene
+    T = o.get('dene') or []
+    if not 5 <= len(T) <= 10: d.hata(y0, f'{len(T)} dene (5–8)')
+    for t in T:
+        y = f"{y0}.{t.get('id')}"; kim(y, t.get('id')); d.dolu(y, t, 'kaynak', 'b', 'zor', 's', 'c')
+        if t.get('b') not in bl: d.hata(y, 'b bölümü yok')
+        C = t.get('c') or []
+        if len(C) != 3 or sum(c.get('d') is True for c in C) != 1: d.hata(y, 'tam 3 cevap, tam 1 doğru'); continue
+        L = [len(c.get('x', '').replace('[[', '').replace(']]', '')) for c in C]
+        for c in C:
+            d.dolu(y, c, 'x', 'n'); br = c['x'].count('[['), c['x'].count(']]')
+            if c['d'] and br != (0, 0): d.hata(y, 'doğru cevapta [[ ]] var')
+            if not c['d'] and (br[0] != br[1] or not br[0]): d.hata(y, 'yanlış cevapta [[hatalı kısım]] yok/dengesiz')
+        if min(L) < 70: d.uyari(y, f'cevap kısa ({min(L)} karakter)')
+        if max(L) > 1.6 * min(L): d.hata(y, f'cevap uzunlukları dengesiz {L}')
+        g = [i for i, c in enumerate(C) if c['d']][0]; sayac['top'] += 1; sayac['uzun'] += L[g] == max(L)
+    # kart
+    K = o.get('kartlar') or []
+    if not 8 <= len(K) <= 24: d.hata(y0, f'{len(K)} kart (10–18)')
+    for k in K:
+        y = f"{y0}.{k.get('id')}"; kim(y, k.get('id')); d.dolu(y, k, 'tur', 'kaynak', 'b', 'on', 'arka')
+        if k.get('tur') not in TUR: d.hata(y, 'tur')
+        if k.get('b') not in bl: d.hata(y, 'b bölümü yok')
+        if not isinstance(k.get('arka'), list): d.hata(y, 'arka liste değil')
+    return {'id': o.get('id'), 'no': o.get('no'), 'ad': o.get('ad'), 'alt': o.get('alt'), 'dk': o.get('dk'), 'agirlik': o.get('agirlik'),
+            'n': {'w': len(S), 'b': len(o.get('tekrar') or []), 'h': len(H), 't': len(T), 'k': len(K)}}
+
+def ders(d, yaz, kesin):
+    kls = os.path.join(BURA, d.ders)
+    try:
+        G = json.load(open(os.path.join(kls, 'genel.json'), encoding='utf-8'))
+        DR = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(kls, 'd*.json')), key=lambda f: int(re.findall(r'd(\d+)', os.path.basename(f))[0]))]
+    except Exception as e: d.hata('dosya', str(e)); return None
+    d.dolu('genel', G, 'ders', 'ad', 'kisa', 'strateji', 'sabah', 'deneme'); d.metin('genel', G)
+    sb = G.get('sabah') or {}; d.dolu('genel.sabah', sb, 'sayilar', 'maddeler', 'karistirma', 'kancalar') if d.ders not in ('maliye', 'umumi', 'genel-kamu', 'hukuk-felsefesi', 'thl', 'roma') else d.dolu('genel.sabah', sb, 'sayilar', 'karistirma', 'kancalar')
+    for x in G.get('deneme') or []:
+        d.dolu('deneme', x, 'id', 'ad', 'sure', 'sorular')
+        if sum(s.get('puan', 0) for s in x.get('sorular') or []) != 100: d.hata('deneme ' + str(x.get('id')), 'puan toplamı 100 değil')
+        for s in x.get('sorular') or []:
+            d.dolu('deneme', s, 's', 'puan', 'cevap', 'olcut', 'kaynak')
+            if sum(c.get('p', 0) for c in s.get('olcut') or []) != s.get('puan'): d.hata('deneme ' + str(x.get('id')), 'ölçüt puanları soru puanına eşit değil')
+    kon, say = collections.Counter(), collections.Counter()
+    dz = [durak(d, o, kon, say) for o in DR]
+    top = dict((s[0], s[2]) for s in SINAV).get(d.ders) or G.get('konuSayisi')
+    if top:
+        eks = [k for k in range(1, top + 1) if not kon[k]]; faz = [k for k, n in kon.items() if n > 1]
+        if eks: (d.hata if kesin else d.uyari)('kapsam', f'dağıtılmayan konular {eks}')
+        if faz: d.hata('kapsam', f'iki durakta geçen konular {faz}')
+    if say['top'] and say['uzun'] / say['top'] > .45: d.uyari('dene', f"doğru cevap {say['uzun']}/{say['top']} soruda en uzun (≤%45 olsun)")
+    print(f"{d.ders}: {len(DR)} durak · ısınma {sum(x['n']['w'] for x in dz)} · bölüm {sum(x['n']['b'] for x in dz)} · hap {sum(x['n']['h'] for x in dz)} · dene {sum(x['n']['t'] for x in dz)} · kart {sum(x['n']['k'] for x in dz)} · {len(d.h)} hata, {len(d.u)} uyarı")
+    for x in d.h: print('  HATA ', x)
+    for x in d.u[:25]: print('  uyarı', x)
+    if d.h: return None
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'duraklar': DR}
+    if yaz:
+        json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    return dz
+
+if __name__ == '__main__':
+    A = [a for a in sys.argv[1:] if not a.startswith('--')]; kuru = '--kuru' in sys.argv
+    hep = [s[0] for s in SINAV if os.path.isdir(os.path.join(BURA, s[0]))]
+    kotu = False
+    for x in (A or hep):
+        r = ders(D(x), not kuru and x != 'ornek', True); kotu |= r is None
+    if not kuru:
+        dizin = {'v': 1, 'dersler': []}
+        for k, t, _ in SINAV:
+            e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
+            f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
+            if os.path.exists(f):
+                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar']])
+            if k == 'thl': e['not'] = 'TEK 15:00 · ÇİFT 17:00'
+            dizin['dersler'].append(e)
+        json.dump(dizin, open(os.path.join(KOK, 'paket', 'kamp.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    sys.exit(1 if kotu else 0)
