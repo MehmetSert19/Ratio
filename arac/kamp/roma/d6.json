@@ -35,7 +35,7 @@
     },
     {
      "s": "Mal başkasının eline mi geçti?",
-     "e": "actio Publiciana; taşınırda ayrıca utrubi",
+     "e": "Actio Publiciana (satan dışındaki malike karşı işlemez); taşınırda ayrıca utrubi",
      "h": "Süreyi bekler"
     }
    ]
@@ -134,7 +134,7 @@
      "Satın alan iyi niyetli kişi"
     ],
     "a": 3,
-    "x": "Yalnız o usucapio yolundadır; ötekilerin sebebi ya da iyi niyeti yoktur.",
+    "x": "Yalnız o usucapio yolundadır. Kiracı ve emanetçi detentor’dur; hırsız ise zilyettir ama haklı sebebi ve iyi niyeti yoktur.",
     "b": "b1"
    },
    {
@@ -467,11 +467,12 @@
     {
      "m": "D. 6.2.9.5",
      "b": "Publiciana’nın sınırı",
-     "x": "Zamanaşımıyla kazanılamayan şeylerde, çalıntı malda ve kaçak kölede açılamaz."
+     "x": "Zamanaşımıyla kazanılamayan şeylerde, çalıntı malda ve kaçak kölede açılamaz. Kaçak köle satıcıya sığındıysa ne yazılacağı için sonraki “kime karşı?” bölümündeki şemaya bak."
     }
    ],
    "karistirma": [
-    "Satıcı davacı ise alıcının sözü **exceptio**, alıcı davacı ise aynı söz **replicatio**’dur."
+    "Satıcı davacı ise alıcının sözü **exceptio**, alıcı davacı ise aynı söz **replicatio**’dur.",
+    "“Praetor mülkiyeti” iki kaynakta farklı genişlikte: 2018 anahtarında Publiciana’nın koruduğu hakkın adıdır; okul pratiğinde bonitar mülkiyet yalnız **malikin** traditio’suyla doğar. “Publiciana neyi korur?” → praetor mülkiyeti. “Malik olmayandan alan ne kazandı?” → yalnız iyi niyetli zilyetlik."
    ],
    "kanca": "Dava – defi – karşı defi: Publiciana, iusti dominii, replicatio.",
    "sinav": "2024 vizesinin 25 puanlık sorusu bu üç adımdır; 2018’de dört şartı soruldu.",
@@ -589,6 +590,23 @@
     {
      "t": "p",
      "x": "Horatius’un **hiç hakkı yok**; zilyetlik koruması yeter. Marcus ise **maliktir**; onun hakkı her zilyetlik korumasını aşar."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Kaçak köle: kâğıda ne yazacaksın?",
+     "adim": [
+      {
+       "s": "Köle, onu sana satıp teslim eden malikin elinde mi?",
+       "e": "2024 kalıbı: Publiciana → exceptio iusti dominii → replicatio; alıcı kazanır",
+       "h": "devam"
+      },
+      {
+       "s": "Köle, satıcı olmayan gerçek malikin elinde mi?",
+       "e": "Geri alamazsın: exceptio iusti dominii; satıcıya actio empti",
+       "h": "Üçüncü kişide: utrubi. Publiciana kural olarak yok (D. 6.2.9.5)"
+      }
+     ]
     }
    ],
    "kanun": [
@@ -599,7 +617,7 @@
     }
    ],
    "karistirma": [
-    "Kaçak köle: okul pratiği D. 6.2.9.5’e dayanıp Publiciana’yı kural olarak kapatır. 2024 vizesinde köle satıcıya kaçtığında beklenen cevap Publiciana’ydı; orada devreden bizzat malikti. Olayda bu farkı yaz."
+    "Kaçak kölede iki çözüm çelişkili görünür. Okul pratiği üçüncü kişiye (Horatius) karşı D. 6.2.9.5 ile Publiciana’yı kural olarak kapatır, utrubi’yi yazar. 2024 anahtarı bu kuralı hiç anmaz; köle **satıcı-malike** sığındığı için Publiciana ve replicatio ister. Ölçün: köle kimin elinde ve sana kim sattı?"
    ],
    "kanca": "Üçüncü kişiye utrubi, malike boş, satıcıya empti.",
    "sinav": "“Köle Horatius’a değil Marcus’a kaçsaydı cevap değişir miydi?”",
@@ -651,7 +669,7 @@
      "kural": "Usucapio: elverişli mal, haklı sebep, iyi niyet, zilyetlik, taşınırda 1 yıl.",
      "uygula": "Seia bilerek sattıysa köle res furtiva’dır, usucapio hiç işlemez. Seia da iyi niyetliyse işler; ama köle 7. ayda Horatius’un eline geçince süre kesilir.",
      "sonuc": "Ancak usucapio ile kazanabilir; şu an kazanamamıştır.",
-     "dikkat": "İki ihtimali ayrı ayrı yaz. Ayrıca Marcus köleyi usulünce devrederse de malik olur."
+     "dikkat": "İki ihtimali ayrı ayrı yaz. Marcus köleyi usulünce devrederse de malik olur. Seia sonradan Marcus’a mirasçı olup köleyi isterse Lentulus exceptio rei venditae et traditae ile korunur."
     },
     {
      "s": "6. Köleyi Horatius’tan isteyebilir mi?",
@@ -755,7 +773,7 @@
   {
    "id": "h5",
    "tur": "cikmis",
-   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S1",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S1 (resmî cevap yok; çözüm notlardan)",
    "b": "b2",
    "baslik": "Yarış atı ve haydutlar",
    "olay": "Klasik dönemde (A), şehrin en iyi yarış atını (B)’den in iure cessio ile devralır. (C) atı tanır: iki hafta önce bir gece haydutlar atı elinden almıştır. (C) atı alıp götürür. (A), bilmeden satın aldığını söyleyerek dava açar.",
@@ -936,7 +954,7 @@
      "n": "Lentulus malik değildir; rei vindicatio yalnız malikindir."
     },
     {
-     "x": "İsteyebilir: interdictum utrubi ile. Malik olmadığından rei vindicatio açamaz; Publiciana da kaçak kölede işlemez. Son bir yılda köleyi daha uzun tutmuştur.",
+     "x": "İsteyebilir: interdictum utrubi ile. Malik olmadığından rei vindicatio açamaz; Publiciana da kaçak kölede kural olarak işlemez. Son bir yılda köleyi daha uzun tutmuştur.",
      "d": true,
      "n": "7 ay > 5 ay; zilyetlik koruması yeterlidir."
     },
@@ -1049,7 +1067,7 @@
   },
   {
    "id": "t7",
-   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S1",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S1 (resmî cevap yok; çözüm notlardan)",
    "b": "b2",
    "zor": 2,
    "olay": "Klasik dönemde (A), şehrin en iyi yarış atını (B)’den in iure cessio ile devralır. (C) atı tanır: iki hafta önce bir gece haydutlar atı elinden almıştır. (C) atı alıp götürür. (A), bilmeden satın aldığını söyleyerek dava açar.",
@@ -1236,7 +1254,7 @@
   {
    "id": "k12",
    "tur": "cikmis",
-   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · S1",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · S1 (resmî cevap yok; çözüm notlardan)",
    "b": "b2",
    "on": "Haydutların aldığı atı iyi niyetle satın alan kazanır mı?",
    "arka": [
