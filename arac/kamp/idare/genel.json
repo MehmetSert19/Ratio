@@ -1,0 +1,913 @@
+{
+ "v": 1,
+ "ders": "idare",
+ "ad": "İdare Hukuku",
+ "kisa": "İdare",
+ "strateji": [
+  "Eski vizelerde kısa olay soruları ile metin (tanım) soruları birlikte geldi; vize 3'te olaylar 40, metin soruları 60 puandı. Tanımlarda unsurları tek tek yaz, puan unsura verilir.",
+  "Olayda önce her idareyi yerine koy (merkez/taşra, yer/hizmet bakımından yerinden yönetim), sonra bağı söyle: aynı tüzel kişi hiyerarşi, ayrı tüzel kişi vesayet.",
+  "Okul pratikleri en yakın kaynaktır: genelge ve ihale, döner sermaye, imtiyaz, bakım merkezi, ASKİ, kolluk. Kamu hizmeti ve imtiyaz sabah özetinde yok; okul pratiği olduğu için yine de çalış.",
+  "Kolluk ve disiplinde usul puan getirir: izin mi bildirim mi, hangi kurul, savunma alındı mı? Fiillerin ezberi beklenmedi.",
+  "“Tartışınız” yazıyorsa iki yönü de yaz ve birini gerekçeyle seç. Sıra: madde, Danıştay ya da AYM kararı, en son yazarın görüşü."
+ ],
+ "sabah": {
+  "sayilar": [
+   {
+    "n": "301",
+    "x": "CB hakkında soruşturma önergesi: salt çoğunluk (AY 105)"
+   },
+   {
+    "n": "360",
+    "x": "Soruşturma açılması: beşte üç, gizli oy"
+   },
+   {
+    "n": "400",
+    "x": "Yüce Divana sevk: üçte iki, gizli oy"
+   },
+   {
+    "n": "3 + 3 ay",
+    "x": "Yüce Divan yargılaması ve kesin ek süre"
+   },
+   {
+    "n": "2 + 1 ay",
+    "x": "15 kişilik soruşturma komisyonunun raporu"
+   },
+   {
+    "n": "20 günden fazla",
+    "x": "Belediye başkanının mazeretsiz ve kesintisiz terki: Danıştay kararıyla biter"
+   },
+   {
+    "n": "10 gün / 30 gün",
+    "x": "İlçe bütçesine itiraz / Danıştay'ın kararı (5216 m. 25)"
+   },
+   {
+    "n": "5 iş günü",
+    "x": "İhale yetkilisinin onay ya da gerekçeli iptal süresi (4734 m. 40)"
+   },
+   {
+    "n": "3 gün / 10 gün",
+    "x": "Sözleşmelinin kesintisiz / toplam devamsızlığı: fesih"
+   },
+   {
+    "n": "1 ay / 6 ay",
+    "x": "Disiplin soruşturmasına başlama: uyarma–kademe / çıkarma"
+   },
+   {
+    "n": "2 yıl",
+    "x": "Fiilden itibaren disiplin cezası verme süresi"
+   },
+   {
+    "n": "7 gün",
+    "x": "En az savunma süresi; cezaya itiraz süresi de 7 gün"
+   },
+   {
+    "n": "15 – 15 – 30 gün",
+    "x": "Amirin kararı – dosyanın kurula verilmesi – kurulun kararı"
+   },
+   {
+    "n": "6 ay",
+    "x": "Yüksek disiplin kurulunun karar süresi"
+   },
+   {
+    "n": "5 yıl / 10 yıl",
+    "x": "Uyarma, kınama / öteki cezaların silinmesi"
+   },
+   {
+    "n": "10 gün",
+    "x": "4483'te izin kararına itiraz"
+   },
+   {
+    "n": "48 saat",
+    "x": "Toplantı bildirimi için en az süre (2911 m. 10)"
+   },
+   {
+    "n": "30 gün",
+    "x": "PVSK 8'e göre faaliyetten menin üst sınırı"
+   },
+   {
+    "n": "6 ay + 4 ay",
+    "x": "OHAL ilanı ve her uzatmanın üst sınırı"
+   },
+   {
+    "n": "25 yıl",
+    "x": "Okul pratiğindeki imtiyaz süresi: BTK ile X İletişim"
+   }
+  ],
+  "maddeler": [
+   {
+    "m": "AY 13",
+    "x": "Hak ancak kanunla, öze dokunmadan, ölçülü sınırlanır"
+   },
+   {
+    "m": "AY 15",
+    "x": "OHAL'de bile dokunulmayan çekirdek haklar"
+   },
+   {
+    "m": "AY 34",
+    "x": "Toplantı izne değil bildirime tabi"
+   },
+   {
+    "m": "AY 104/17",
+    "x": "CBK'nın konu sınırları"
+   },
+   {
+    "m": "AY 105",
+    "x": "CB'nin cezai sorumluluğu"
+   },
+   {
+    "m": "AY 106",
+    "x": "Bakanlıklar CBK ile kurulur"
+   },
+   {
+    "m": "AY 119",
+    "x": "OHAL ilanı ve OHAL CBK'sı"
+   },
+   {
+    "m": "AY 123",
+    "x": "İdarenin bütünlüğü, kanuniliği; kamu tüzel kişiliği"
+   },
+   {
+    "m": "AY 124",
+    "x": "Yönetmelik: kanuna aykırı olamaz"
+   },
+   {
+    "m": "AY 125",
+    "x": "Yargı yolu, yerindelik yasağı, idarenin sorumluluğu"
+   },
+   {
+    "m": "AY 126",
+    "x": "İller, yetki genişliği"
+   },
+   {
+    "m": "AY 127",
+    "x": "Mahalli idareler, idari vesayet, geçici uzaklaştırma"
+   },
+   {
+    "m": "AY 128",
+    "x": "Memurlar ve diğer kamu görevlileri"
+   },
+   {
+    "m": "AY 129/5",
+    "x": "Tazminat davası idareye; memura rücu"
+   },
+   {
+    "m": "AY 135",
+    "x": "Meslek kuruluşları"
+   },
+   {
+    "m": "AY 137",
+    "x": "Kanunsuz emir"
+   },
+   {
+    "m": "AY 155/2",
+    "x": "İmtiyaz sözleşmesinde Danıştay düşüncesi"
+   },
+   {
+    "m": "AY 161",
+    "x": "Yıllık bütçe"
+   },
+   {
+    "m": "657 m. 125–127, 130",
+    "x": "Disiplin cezaları, merci, zamanaşımı, savunma"
+   },
+   {
+    "m": "4734 m. 39–40",
+    "x": "İhalenin iptali"
+   },
+   {
+    "m": "5393 m. 15/a",
+    "x": "Belediyenin genel faaliyet yetkisi; araç yaratmaz"
+   },
+   {
+    "m": "5442 m. 11/C",
+    "x": "Valinin önleyici kolluk yetkisi"
+   },
+   {
+    "m": "PVSK 8 ve 16",
+    "x": "Faaliyetten men; kademeli zor"
+   },
+   {
+    "m": "2911 m. 10, 23/a, 24",
+    "x": "Bildirim, kanuna aykırılık, ihtarla dağıtma"
+   }
+  ],
+  "karistirma": [
+   "Hiyerarşi ≠ vesayet: aynı tüzel kişi, kendiliğinden, geniş ↔ ayrı tüzel kişi, yalnız kanunda, sınırlı.",
+   "Yetki genişliği ≠ yerinden yönetim: vali merkez adına karar alır ↔ belediye kendi adına.",
+   "Yer ≠ hizmet bakımından yerinden yönetim: belediye, il özel idaresi, köy ↔ üniversite, TRT, KİT.",
+   "Sıfatın sona ermesi ≠ geçici uzaklaştırma: Danıştay ↔ İçişleri Bakanı.",
+   "Memur ≠ sözleşmeli: statü, kadro, sürekli görev ↔ sözleşme, istisnai ve süreli.",
+   "Hizmet kusuru ≠ kişisel kusur: yetki kullanılırken işlenen kusurda dava yine idareye, sonra rücu.",
+   "Esastan beraat ≠ delil yetersizliği: ilki disiplini bağlar, ikincisi bağlamaz.",
+   "Kamu malı ≠ kamunun özel malı: ölçüt sahiplik değil tahsis.",
+   "İdari ≠ adli kolluk: önleyici, mülki amir ↔ bastırıcı, savcı.",
+   "Kolluk usulü ≠ kolluk tedbiri: genel ve sürekli ↔ somut ve geçici. “İzin verilmedi” tedbirdir.",
+   "İmtiyaz ≠ ruhsat: sözleşme, tekel ↔ tek taraflı izin, kazanılmış hak yok.",
+   "İdarenin eylemi ≠ öngörülemezlik: taraf idare, tam tazmin ↔ dış olay, paylaşım.",
+   "Hukukilik ≠ yerindelik: yargı ilkini denetler, ikincisi yargıya yasaktır."
+  ],
+  "kancalar": [
+   "Kanun 123 · CBK 104/17 · OHAL 119/6; çelişkide kanun kazanır.",
+   "Kanunsuz emir: bildir, yazılı gelirse yap; suçsa asla.",
+   "301 ister, 360 açar, 400 gönderir.",
+   "Fesih de bitiş de Danıştay; geçici uzaklaştırma İçişleri; aksamayı sulh hukuk belirler.",
+   "U-K-A-K-Ç: uyarma, kınama, aylıktan kesme, kademe, çıkarma.",
+   "Tahsis varsa satılmaz, haczedilmez, zamanaşımıyla kazanılmaz.",
+   "DGS: dirlik, güvenlik, sağlık.",
+   "Resen icra: kanunda açık · ağır ve acele · başka vasıta yok.",
+   "Görev ≠ araç: 15/a alan açar, araç yaratmaz.",
+   "Sürekliliği iste, yöntemi isteme."
+  ],
+  "sira": [
+   "Her idareyi teşkilattaki yerine koy.",
+   "İki idare arasındaki bağı söyle: hiyerarşi mi, vesayet mi?",
+   "İdarenin faaliyetini adlandır: kolluk, kamu hizmeti, düzenleme.",
+   "Dayanak maddeyi yaz; özel hüküm varsa genel yetkiden önce ona bak.",
+   "İşlemi unsurlarından geçir: yetki, şekil, sebep, konu, amaç.",
+   "Hak sınırlanıyorsa AY 13: elverişlilik, gereklilik, oranlılık.",
+   "Sonucu tek cümleyle yaz: uygun ya da aykırı."
+  ]
+ },
+ "deneme": [
+  {
+   "id": "y1",
+   "ad": "Yazılı deneme 1 · Okul pratikleri",
+   "sure": 60,
+   "sorular": [
+    {
+     "olay": "(B) Büyükşehir Belediyesi, yüklenicinin denetim ekibine 2024 model iki binek araç tahsis etmesini şart koşan “Mekanik Malzeme Alımı” ihalesine çıkar. (A) şirketi ihaleyi kazanır. Sözleşme imzalanmadan, 17.05.2024 tarihli 2024/7 sayılı Cumhurbaşkanlığı Tasarruf Tedbirleri Genelgesi uyarınca belediye ihaleyi iptal eder.",
+     "s": "Olaydaki idari birimlerin teşkilattaki yerini belirt; iptal kararının hukuka uygunluğunu tartış.",
+     "puan": 35,
+     "cevap": [
+      "Cumhurbaşkanı merkezden yönetimin başkent teşkilatındadır. (B) yer bakımından yerinden yönetim kuruluşudur ve ayrı kamu tüzel kişisidir (AY 127; 5216 s. K.). Aralarındaki bağ vesayettir. İhale yetkilisi ve komisyon (B)'nin iç birimidir.",
+      "Genelge hiyerarşiye dayandığından (B)'yi emir olarak bağlamaz. Vesayet makamı belediyenin yerine geçemez.",
+      "İptali (B)'nin ihale yetkilisi 4734 m. 39–40'taki yetkisiyle vermiştir. Araç şartı alımla ilgisizdir, m. 5'teki verimlilik ilkesine aykırıdır. Sözleşme yoktur, kazanılmış hak doğmamıştır.",
+      "İptal kararı hukuka uygundur. Gerekçenin yalnız genelgeye dayanması eleştirilebilir."
+     ],
+     "olcut": [
+      {
+       "x": "Birimleri teşkilattaki yerine koydu",
+       "p": 10
+      },
+      {
+       "x": "Bağın vesayet olduğunu ve genelgenin bağlamadığını yazdı",
+       "p": 10
+      },
+      {
+       "x": "Yetkiyi 4734 m. 39–40'ta buldu",
+       "p": 8
+      },
+      {
+       "x": "Sebep, kazanılmış hak ve sonucu yazdı",
+       "p": 7
+      }
+     ],
+     "kaynak": "Okul Pratiği 1 · Olay 1 (26.10.2026)"
+    },
+    {
+     "olay": "(B) Belediye Başkanlığı, 5393 s. Kanun m. 15/a'ya dayanarak yönetmelikle döner sermaye işletmesi kurar; gelirle sosyal hizmet, sağlık ve eğitim hizmetleri finanse edilecektir.",
+     "s": "İşlem hukuka uygun mu? Gelirle dar gelirliler için hastane açılacağı düzenlenseydi cevabın değişir miydi?",
+     "puan": 25,
+     "cevap": [
+      "Döner sermaye bütçe dışı kaynaktır, yıllık bütçe ilkesine istisnadır (AY 161; 5018 m. 13). Ancak kanunla kurulur (AY 123, 127); yönetmelik kanunda olmayan kurumu yaratamaz (AY 124).",
+      "M. 15/a faaliyet alanını genişletir, araç yaratmaz. 5393 şirketi (m. 70) ve bütçe içi işletmeyi (m. 71) tanımıştır. İşlem hukuka aykırıdır.",
+      "Hastane açmak görev alanındadır ve amaç güçlenir; ama dayanak yine yoktur. Gelirin belirli gidere tahsisi 5018 m. 13'e ayrıca aykırıdır. Cevap değişmez, gerekçe genişler."
+     ],
+     "olcut": [
+      {
+       "x": "Kanuni dayanak gerektiğini gerekçelendirdi",
+       "p": 10
+      },
+      {
+       "x": "15/a'nın sınırını ve kanundaki araçları yazdı",
+       "p": 7
+      },
+      {
+       "x": "Hastane ihtimalinde tahsis yasağını yazdı",
+       "p": 8
+      }
+     ],
+     "kaynak": "Okul Pratiği 2 · Olay 2 (16.11.2026)"
+    },
+    {
+     "olay": "Valilik, silahlı kavgada iki kişinin öldüğü restoranı, geçmişteki 11 asayiş olayını ve benzer olay ihtimalini gerekçe göstererek PVSK m. 8 ve 5442 m. 11/C uyarınca süresiz men eder. Kararı protesto için trafiğe kapalı sokakta toplanan grup slogan atar. Polis “izin alınmadığı” gerekçesiyle grubu zorla dağıtır ve 10 kişiyi gözaltına alır.",
+     "s": "Men kararını ve protestoya müdahaleyi değerlendir.",
+     "puan": 40,
+     "cevap": [
+      "Men, genel idari kolluğun önleyici işlemidir. PVSK 8 kesin delil, A–F bentlerinden biri ve en fazla 30 gün ister. Kavga bentlere girmez, süresiz men sınırı aşar. 11/C'deki genel yetki özel hükmü aşamaz.",
+      "Benzer olay ihtimali soyuttur. Daha hafif araçlar vardır; süresiz men çalışma hürriyetinin özüne dokunur (AY 13, 48). Karar hukuka aykırıdır.",
+      "Toplantı izne değil bildirime tabidir (AY 34; 2911 m. 10). Bildirim yoksa toplantı kanuna aykırıdır, ama barışçıl gruba tolerans gerekir; dağıtma ihtar ve kademeli zorla yapılır (2911 m. 24; PVSK 16).",
+      "Gözaltı adli kolluk işlemidir, somut suç şüphesi ister. Süreç usule ve ölçülülüğe aykırıdır."
+     ],
+     "olcut": [
+      {
+       "x": "Faaliyeti ve kolluk türünü belirledi",
+       "p": 6
+      },
+      {
+       "x": "PVSK 8'in bent ve süre şartlarını ayrı yazdı",
+       "p": 10
+      },
+      {
+       "x": "Genel yetki – özel hüküm ilişkisini ve AY 13'ü uyguladı",
+       "p": 10
+      },
+      {
+       "x": "Bildirim usulünü, ihtarı ve kademeli zoru yazdı",
+       "p": 10
+      },
+      {
+       "x": "Gözaltıyı adli kolluk olarak ayırdı",
+       "p": 4
+      }
+     ],
+     "kaynak": "Okul Pratiği 5 · Olay 6 (14.12.2026)"
+    }
+   ]
+  },
+  {
+   "id": "y2",
+   "ad": "Yazılı deneme 2 · Çıkmış vize havası",
+   "sure": 50,
+   "sorular": [
+    {
+     "olay": "Hiç disiplin cezası almamış okul müdürü (B), 12.01.2015'te memurluktan çıkarılır. Aynı fiilden yargılandığı ceza davasında 27.11.2018'de, tanık ifadeleri tutarsız olduğundan delil yetersizliğinden beraat eder. (Olay özeti.)",
+     "s": "Beraat kararı disiplin cezasını etkiler mi? Cezanın indirilmeden verilmesini tartış.",
+     "puan": 30,
+     "cevap": [
+      "Disiplin ve ceza soruşturması bağımsızdır. Danıştay'a göre yalnız fiilin işlenmediğini saptayan esastan beraat disiplini bağlar. Burada beraat delil yetersizliğindendir; etkisi yoktur.",
+      "Geçmişi olumlu, ödül ya da başarı belgesi almış memura bir derece hafif ceza verilebilir; bu takdire bağlıdır.",
+      "Fiilin memurlukla bağdaşmaması cezayı haklı gösterir. (B)'nin hiç ceza almamış olması ise indirim gerektiğini savunmaya elverişlidir. İndirilseydi ceza kademe ilerlemesinin durdurulması olurdu."
+     ],
+     "olcut": [
+      {
+       "x": "Bağımsızlık ilkesini yazdı",
+       "p": 8
+      },
+      {
+       "x": "Esastan beraat – delil yetersizliği ayrımını kurdu",
+       "p": 10
+      },
+      {
+       "x": "Alt cezanın takdire bağlı olduğunu iki yönlü tartıştı",
+       "p": 8
+      },
+      {
+       "x": "Bir alt cezayı doğru buldu",
+       "p": 4
+      }
+     ],
+     "kaynak": "Çıkmış vize 10 · Soru 1 ve 2"
+    },
+    {
+     "olay": "(A) Büyükşehir Belediyesi meclisi, (S) İlçe Belediyesinin bütçesini gerekçe göstermeden %15 azaltarak kabul eder. (Olay özeti.)",
+     "s": "İki belediyenin teşkilattaki yerini ve aralarındaki ilişkiyi belirt; azaltmanın hukuka uygunluğunu ve başvuru yolunu yaz.",
+     "puan": 30,
+     "cevap": [
+      "İkisi de yer bakımından yerinden yönetim kuruluşudur ve ayrı kamu tüzel kişisidir. Hiyerarşi yoktur; kanunla sınırlı bir denetim yetkisi vardır (vesayet demek de kabul edildi).",
+      "5216 m. 25'e göre azaltma ancak mevzuata aykırı maddeyi çıkarmak ya da tahsil edilemeyecek geliri düzeltmek için yapılır. Bu sebeplere dayanmıyorsa hukuka aykırıdır.",
+      "İlçe belediye başkanı belediyeyi temsil eder; 10 gün içinde Danıştay'a itiraz eder. Danıştay 30 günde karar verir."
+     ],
+     "olcut": [
+      {
+       "x": "İki idareyi yerine koydu",
+       "p": 8
+      },
+      {
+       "x": "Hiyerarşi olmadığını gerekçelendirdi",
+       "p": 8
+      },
+      {
+       "x": "Azaltma sebeplerini uyguladı",
+       "p": 8
+      },
+      {
+       "x": "İtiraz süresini ve merciini yazdı",
+       "p": 6
+      }
+     ],
+     "kaynak": "Çıkmış vize 11 · Olay 1"
+    },
+    {
+     "olay": "",
+     "s": "İdari vesayeti tanımla.",
+     "puan": 15,
+     "cevap": [
+      "Vesayet, idarenin bütünlüğünü sağlamak amacıyla merkezin, ayrı tüzel kişi olan yerinden yönetim idarelerinin işlemlerini kamu yararı için denetlemesidir.",
+      "İstisnai bir yetkidir; ancak kanunda açıkça öngörülen hâllerde ve usullerle kullanılır (AY 127)."
+     ],
+     "olcut": [
+      {
+       "x": "İdarenin bütünlüğü",
+       "p": 5
+      },
+      {
+       "x": "İki ayrı tüzel kişi",
+       "p": 5
+      },
+      {
+       "x": "Kanunda öngörülen istisnai yetki",
+       "p": 5
+      }
+     ],
+     "kaynak": "Çıkmış vize 2 · metin sorusu"
+    },
+    {
+     "olay": "",
+     "s": "İdari kolluk ile adli kolluğu karşılaştır.",
+     "puan": 15,
+     "cevap": [
+      "İdari kolluk kamu düzenini bozulmadan korur, önleyicidir. Adli kolluk düzen bozulduktan sonra çalışır, bastırıcıdır.",
+      "İdari kolluk mülki amirin, adli kolluk savcının emrindedir. Uyuşmazlık birincisinde idari, ikincisinde kural olarak adli yargıdadır.",
+      "İdari kolluk görevlisi 4483'e göre izinle, adli kolluk görevlisi doğrudan savcı tarafından soruşturulur."
+     ],
+     "olcut": [
+      {
+       "x": "Önleyici–bastırıcı ayrımı",
+       "p": 5
+      },
+      {
+       "x": "Bağlı makam ve yargı yolu",
+       "p": 5
+      },
+      {
+       "x": "Görevlinin soruşturulması",
+       "p": 5
+      }
+     ],
+     "kaynak": "Çıkmış vize 4 · metin sorusu"
+    },
+    {
+     "olay": "",
+     "s": "Kamu malından özel yararlanmanın özelliklerini ve türlerini yaz.",
+     "puan": 10,
+     "cevap": [
+      "Tekelcidir, izne tabidir, kural olarak bedellidir, geçicidir ve kazanılmış hak doğurmaz.",
+      "Özel-kural: tahsisi gerçekleştirmek için zorunludur (pazar yeri tezgâhı). Özel-istisnai: tahsisle bağdaşır (kaldırımdaki büfe)."
+     ],
+     "olcut": [
+      {
+       "x": "Özellikleri saydı",
+       "p": 5
+      },
+      {
+       "x": "İki türü örnekle ayırdı",
+       "p": 5
+      }
+     ],
+     "kaynak": "Çıkmış vize 1 · metin sorusu"
+    }
+   ]
+  }
+ ],
+ "test": [
+  {
+   "id": "s1",
+   "ad": "Test denemesi",
+   "sure": 30,
+   "not": "Çıkmış soru değil; ders notlarından üretildi",
+   "sorular": [
+    {
+     "id": "q1",
+     "olay": "",
+     "s": "Aşağıdakilerden hangisi CBK ile düzenlenebilir?",
+     "o": [
+      "Bakanlıkların teşkilat yapısı",
+      "Siyasi haklar",
+      "Kanunda açıkça düzenlenen bir konu",
+      "Münhasıran kanuna bırakılan bir konu",
+      "Kişi hakları"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: AY 106 bunu CBK'ya bırakır.",
+      "AY 104/17 yasaklar.",
+      "AY 104/17 yasaklar.",
+      "AY 104/17 yasaklar.",
+      "AY 104/17 yasaklar."
+     ],
+     "dk": "d1/b2",
+     "kaynak": "Sabah özeti · Konu 1"
+    },
+    {
+     "id": "q2",
+     "olay": "",
+     "s": "Hangisinin ayrı bir kamu tüzel kişiliği vardır?",
+     "o": [
+      "Kalkınma ajansı",
+      "Fakülte",
+      "Millî Savunma Bakanlığı",
+      "Sayıştay",
+      "Kaymakamlık"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: AYM kamu tüzel kişisi saymıştır.",
+      "Üniversitenin birimidir.",
+      "Devlet tüzel kişiliği içindedir.",
+      "Yardımcı kuruluştur, tüzel kişiliği yoktur.",
+      "Merkezin taşra teşkilatıdır."
+     ],
+     "dk": "d1/b4",
+     "kaynak": "Sabah özeti · Konu 2"
+    },
+    {
+     "id": "q3",
+     "olay": "",
+     "s": "Hiyerarşik üst hangi yetkiyi ancak kanunla ayrıca verilmişse kullanabilir?",
+     "o": [
+      "Emir vermek",
+      "Asta disiplin cezası vermek",
+      "Astın işlemini düzeltmek",
+      "Astın işlemini iptal etmek",
+      "İç düzen tedbiri almak"
+     ],
+     "a": 1,
+     "n": [
+      "Hiyerarşinin olağan yetkisidir.",
+      "Doğru: atama, görevden alma, ceza ve sicil kanunla verilir.",
+      "Olağan yetkidir.",
+      "Olağan yetkidir.",
+      "Olağan yetkidir."
+     ],
+     "dk": "d1/b6",
+     "kaynak": "Sabah özeti · Konu 3"
+    },
+    {
+     "id": "q4",
+     "olay": "",
+     "s": "İdari vesayet için hangisi yanlıştır?",
+     "o": [
+      "İki ayrı tüzel kişi arasındadır",
+      "Vesayet makamı işlemi kural olarak değiştirebilir",
+      "Kanunda açıkça öngörülmelidir",
+      "Kural olarak hukukilik denetimidir",
+      "İptal davası açma yetkisini içerebilir"
+     ],
+     "a": 1,
+     "n": [
+      "Doğru bir ifadedir.",
+      "İşaretlenecek: kural olarak değiştiremez; onaylar, reddeder, yargıya gider.",
+      "Doğru bir ifadedir.",
+      "Doğru bir ifadedir; yerindelik ancak kanunla.",
+      "Doğru bir ifadedir."
+     ],
+     "dk": "d1/b7",
+     "kaynak": "Sabah özeti · Konu 4"
+    },
+    {
+     "id": "q5",
+     "olay": "",
+     "s": "Yetki genişliği için hangisi doğrudur?",
+     "o": [
+      "Belediyelere tanınır",
+      "Bölge kuruluşlarına tanınır",
+      "Yalnız illere tanınır",
+      "Valiyi ayrı tüzel kişi yapar",
+      "Hiyerarşiyi sona erdirir"
+     ],
+     "a": 2,
+     "n": [
+      "Belediye yerinden yönetimdir.",
+      "AY 126 tanımaz.",
+      "Doğru: AY 126/2.",
+      "Ayrı tüzel kişilik doğmaz.",
+      "Vali merkezin hiyerarşisindedir."
+     ],
+     "dk": "d2/b2",
+     "kaynak": "Sabah özeti · Konu 5"
+    },
+    {
+     "id": "q6",
+     "olay": "",
+     "s": "Hangisi hizmet bakımından yerinden yönetimin sakıncasıdır?",
+     "o": [
+      "Bağışı özendirmesi",
+      "Halkın katılımını artırması",
+      "Bütçe ve muhasebe birliğini bozması",
+      "Merkezin talimatını beklemesi",
+      "Hizmetin hızlı görülmesi"
+     ],
+     "a": 2,
+     "n": [
+      "Faydasıdır.",
+      "Yer bakımından yerinden yönetimin faydasıdır.",
+      "Doğru: ayrı usuller bu birliği bozar.",
+      "Merkezden yönetimle ilgilidir.",
+      "Faydasıdır."
+     ],
+     "dk": "d2/b3",
+     "kaynak": "Sabah özeti · Konu 5"
+    },
+    {
+     "id": "q7",
+     "olay": "",
+     "s": "Cumhurbaşkanı hakkında soruşturma açılması için hangi çoğunluk aranır?",
+     "o": [
+      "Salt çoğunluk (301)",
+      "Üçte iki (400)",
+      "Toplantıya katılanların çoğunluğu",
+      "Beşte üç (360)",
+      "Dörtte üç (450)"
+     ],
+     "a": 3,
+     "n": [
+      "Önerge için aranır.",
+      "Yüce Divana sevk içindir.",
+      "Üye tamsayısı esas alınır.",
+      "Doğru: gizli oyla.",
+      "Böyle bir oran yoktur."
+     ],
+     "dk": "d2/b5",
+     "kaynak": "Sabah özeti · Konu 6"
+    },
+    {
+     "id": "q8",
+     "olay": "",
+     "s": "Kaymakam için hangisi doğrudur?",
+     "o": [
+      "İl özel idaresinin temsilcisidir",
+      "Seçimle göreve gelir",
+      "Doğrudan belediye başkanına bağlıdır",
+      "Ayrı tüzel kişiliği temsil eder",
+      "Valinin gözetim ve denetimi altında görev yapar"
+     ],
+     "a": 4,
+     "n": [
+      "Bu, validir.",
+      "Merkezin görevlisidir.",
+      "Belediye ile hiyerarşik bağı yoktur.",
+      "İlçe idaresinin ayrı tüzel kişiliği yoktur.",
+      "Doğru."
+     ],
+     "dk": "d2/b6",
+     "kaynak": "Sabah özeti · Konu 7"
+    },
+    {
+     "id": "q9",
+     "olay": "",
+     "s": "Bir hizmetin yerel olup olmadığını belirleyen ilk ölçüt hangisidir?",
+     "o": [
+      "Belediyenin bütçesi",
+      "Hizmetin bedelli olması",
+      "Personelin yerel olması",
+      "Hizmetin eskiliği",
+      "Hizmet yararının yayılma alanı"
+     ],
+     "a": 4,
+     "n": [
+      "Ölçüt değildir.",
+      "Ölçüt değildir.",
+      "Ölçüt değildir.",
+      "Ölçüt değildir.",
+      "Doğru: yarar o yörede kalıyorsa yereldir."
+     ],
+     "dk": "d3/b1",
+     "kaynak": "Sabah özeti · Konu 8"
+    },
+    {
+     "id": "q10",
+     "olay": "",
+     "s": "Belediye başkanlığı hangi hâlde kendiliğinden sona erer?",
+     "o": [
+      "25 gün mazeretsiz terk",
+      "Seçilme yeterliğini kaybetme",
+      "Feshe yol açan işleme katılma",
+      "İstifa",
+      "Görevle ilgili suçtan soruşturma"
+     ],
+     "a": 3,
+     "n": [
+      "Danıştay kararı gerekir.",
+      "Danıştay kararı gerekir.",
+      "Danıştay kararı gerekir.",
+      "Doğru: ölüm ve istifada kendiliğinden biter.",
+      "Yalnız geçici uzaklaştırma sebebi olabilir."
+     ],
+     "dk": "d3/b4",
+     "kaynak": "Sabah özeti · Konu 9"
+    },
+    {
+     "id": "q11",
+     "olay": "",
+     "s": "Kamu kurumu niteliğindeki meslek kuruluşları için hangisi yanlıştır?",
+     "o": [
+      "Organlarını merkezi idare atar",
+      "Kanunla kurulurlar",
+      "Üyelik kural olarak zorunludur",
+      "Amaç dışı faaliyet gösteremezler",
+      "Kamu gücü kullanırlar"
+     ],
+     "a": 0,
+     "n": [
+      "İşaretlenecek: organlar üyelerce, yargı gözetiminde gizli oyla seçilir.",
+      "Doğru bir ifadedir.",
+      "Doğru bir ifadedir.",
+      "Doğru bir ifadedir.",
+      "Doğru bir ifadedir."
+     ],
+     "dk": "d3/b7",
+     "kaynak": "Sabah özeti · Konu 10"
+    },
+    {
+     "id": "q12",
+     "olay": "",
+     "s": "657 s. Kanun'daki istihdam şekillerinden hangisi AY 128'deki “diğer kamu görevlileri”ne girer?",
+     "o": [
+      "Sözleşmeli personel",
+      "İşçi",
+      "Geçici personel",
+      "Stajyer",
+      "Hiçbiri"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru.",
+      "Özel hukuka tabidir.",
+      "Madde metninden çıkarılmıştır.",
+      "657'de istihdam şekli değildir.",
+      "Sözleşmeli personel girer."
+     ],
+     "dk": "d4/b1",
+     "kaynak": "Sabah özeti · Konu 11"
+    },
+    {
+     "id": "q13",
+     "olay": "",
+     "s": "Memurun kendi sınıfı içinde en yüksek dereceye kadar ilerleyebilmesi hangi ilkedir?",
+     "o": [
+      "Sınıflandırma",
+      "Kariyer",
+      "Liyakat",
+      "Tarafsızlık",
+      "Eşitlik"
+     ],
+     "a": 1,
+     "n": [
+      "Hizmetleri ve memurları sınıflara ayırır.",
+      "Doğru.",
+      "İşe en uygun kişinin seçilmesidir.",
+      "Memurun ödevidir.",
+      "Memurluğun üç temel ilkesinden değildir."
+     ],
+     "dk": "d4/b3",
+     "kaynak": "Sabah özeti · Konu 12"
+    },
+    {
+     "id": "q14",
+     "olay": "",
+     "s": "Kademe ilerlemesinin durdurulması cezasını kim verir?",
+     "o": [
+      "Disiplin amiri tek başına",
+      "Disiplin kurulu kararından sonra atamaya yetkili amir",
+      "Yüksek disiplin kurulu",
+      "Belediye meclisi",
+      "Cumhuriyet savcısı"
+     ],
+     "a": 1,
+     "n": [
+      "Uyarma, kınama ve aylıktan kesmeyi verir.",
+      "Doğru.",
+      "Memurluktan çıkarmayı verir.",
+      "Disiplin amiri değildir.",
+      "Disiplin cezası vermez."
+     ],
+     "dk": "d4/b5",
+     "kaynak": "Sabah özeti · Konu 13"
+    },
+    {
+     "id": "q15",
+     "olay": "",
+     "s": "Disiplin hukuku için hangisi doğrudur?",
+     "o": [
+      "Beraat eden memura disiplin cezası verilemez",
+      "Tekerrürde amirin takdiri vardır",
+      "Savunma için en az 7 gün verilir",
+      "Bütün cezalar 5 yılda silinir",
+      "Çıkarma için soruşturmaya 1 ayda başlanır"
+     ],
+     "a": 2,
+     "n": [
+      "Yalnız esastan beraat bağlar.",
+      "Bir üst ceza zorunludur.",
+      "Doğru; savunmasız ceza olmaz.",
+      "Uyarma ve kınama dışındakiler 10 yıl; çıkarma silinmez.",
+      "Çıkarmada süre 6 aydır."
+     ],
+     "dk": "d4/b6",
+     "kaynak": "Sabah özeti · Konu 13"
+    },
+    {
+     "id": "q16",
+     "olay": "",
+     "s": "Aşağıdakilerden hangisi hizmet malıdır?",
+     "o": [
+      "Meydan",
+      "Mera",
+      "Adliye binası",
+      "Kıyı",
+      "Belediyenin kiraya verdiği dükkân"
+     ],
+     "a": 2,
+     "n": [
+      "Orta malıdır.",
+      "Orta malıdır.",
+      "Doğru: yargı hizmetine özgülenmiştir.",
+      "Sahipsiz maldır.",
+      "Kamunun özel malıdır."
+     ],
+     "dk": "d5/b2",
+     "kaynak": "Sabah özeti · Konu 14"
+    },
+    {
+     "id": "q17",
+     "olay": "",
+     "s": "Kamu düzeninin klasik unsurları hangi seçenekte doğru verilmiştir?",
+     "o": [
+      "Güvenlik, sağlık, ekonomi",
+      "Güvenlik, ahlak, estetik",
+      "Sağlık, çevre, kamu yararı",
+      "Dirlik ve esenlik, güvenlik, sağlık",
+      "Dirlik ve esenlik, ahlak, ekonomi"
+     ],
+     "a": 3,
+     "n": [
+      "Ekonomi klasik unsur değildir.",
+      "Ahlak ve estetik klasik unsur değildir.",
+      "Kamu yararı genel amaçtır.",
+      "Doğru.",
+      "Ahlak ve ekonomi klasik unsur değildir."
+     ],
+     "dk": "d6/b1",
+     "kaynak": "Sabah özeti · Konu 15"
+    },
+    {
+     "id": "q18",
+     "olay": "",
+     "s": "Adli kolluk için hangisi yanlıştır?",
+     "o": [
+      "Bastırıcıdır",
+      "Adli makamların emrindedir",
+      "Suçtan sonra harekete geçer",
+      "Ceza uygulayamaz",
+      "Görevlisi 4483'e göre izinle soruşturulur"
+     ],
+     "a": 4,
+     "n": [
+      "Doğru bir ifadedir.",
+      "Doğru bir ifadedir.",
+      "Doğru bir ifadedir.",
+      "Doğru bir ifadedir; şüpheliyi ve delili teslim eder.",
+      "İşaretlenecek: savcı doğrudan soruşturur; 4483 idari kolluk içindir."
+     ],
+     "dk": "d6/b2",
+     "kaynak": "Sabah özeti · Konu 16"
+    },
+    {
+     "id": "q19",
+     "olay": "",
+     "s": "Kolluk usulleri için hangisi doğrudur?",
+     "o": [
+      "Bildirimde idare faaliyeti önceden onaylar",
+      "Yasaklama usulünde yasağı idare koyar",
+      "Toplantı izin usulüne tabidir",
+      "Usul somut ve geçicidir",
+      "İzin usulünde idare önceden denetler"
+     ],
+     "a": 4,
+     "n": [
+      "Bildirim onay istemez.",
+      "Yasağı kanun koyucu koyar.",
+      "Bildirim usulüne tabidir.",
+      "Bu, tedbirin özelliğidir.",
+      "Doğru."
+     ],
+     "dk": "d6/b5",
+     "kaynak": "Sabah özeti · Konu 17"
+    },
+    {
+     "id": "q20",
+     "olay": "",
+     "s": "Kolluk yetkilerinin yarışmasında hangisi doğrudur?",
+     "o": [
+      "Vali, Bakanın yasağını gevşetebilir",
+      "Özel usul varken genel kolluk yetkisi seçilebilir",
+      "Özel kolluklar arasında üst makam karar verir",
+      "Alt makam üst makamdan daha sıkı işlem yapabilir",
+      "Genel kolluk münhasır özel alanda da yetkilidir"
+     ],
+     "a": 3,
+     "n": [
+      "Üstün işlemine aykırı olur.",
+      "Özel usul öngörülmüşse özel kolluk uygulanır.",
+      "Yarışma yoktur; her biri kendi alanında yetkilidir.",
+      "Doğru; yerel şartlar gerektiriyorsa.",
+      "Münhasır özel alanda işlem yapamaz."
+     ],
+     "dk": "d6/b8",
+     "kaynak": "Sabah özeti · Konu 18"
+    }
+   ]
+  }
+ ]
+}
