@@ -1,0 +1,1246 @@
+{
+ "id": "d8",
+ "no": 8,
+ "ad": "Kast, taksir, ağır netice, teşebbüs",
+ "alt": "Failin iç dünyasını dış verilerden okuyup suçun adını maddesiyle koyabilecek; kast–taksir skalasında doğru basamağı seçebileceksin.",
+ "dk": 55,
+ "agirlik": 3,
+ "konular": [
+  20,
+  21,
+  22,
+  23
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Sürücüsüz tır",
+   "x": "Bir firma sahibi, masraf olmasın diye test aşamasındaki sürücüsüz tırı gece yola çıkarıyor. “Yazılım halleder” diyor. Tır, emniyet şeridinde lastiğini bekleyen adama çarpıyor. Yakındaki kamyoncu yaralıyı görüyor, “durursak kaçak yük ortaya çıkar” deyip gazlıyor. İkisi de kimse ölsün istemedi. Aynı şeyi mi yaptılar?",
+   "c": "Hayır: firma sahibi güvendi (bilinçli taksir, 85/1 + 22/3), kamyoncu kabullendi (olası kast, 83 + 21/2)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Kast–taksir skalası",
+   "adim": [
+    {
+     "s": "Netice failin amacı mı?",
+     "e": "1. derece doğrudan kast",
+     "h": "devam"
+    },
+    {
+     "s": "Amacın zorunlu, kaçınılmaz yan sonucu mu?",
+     "e": "2. derece doğrudan kast",
+     "h": "devam"
+    },
+    {
+     "s": "Öngördü ve kabullendi mi (“olursa olsun”)?",
+     "e": "Olası kast (21/2)",
+     "h": "devam"
+    },
+    {
+     "s": "Öngördü ama olmayacağına güvendi mi?",
+     "e": "Bilinçli taksir (22/3)",
+     "h": "devam"
+    },
+    {
+     "s": "Öngörmedi ama öngörebilir miydi?",
+     "e": "Basit taksir (22/2)",
+     "h": "Sorumluluk yok"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "“Umarım kimseye gelmez, gelirse de gelsin” diyerek kalabalığa ateş etti. Bu ne?",
+    "o": [
+     "Doğrudan kast",
+     "Olası kast",
+     "Bilinçli taksir",
+     "Basit taksir"
+    ],
+    "a": 1,
+    "x": "Öngördü ve kabullendi: olası kast.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Usta sürücü “bana bir şey olmaz” deyip kırmızıda geçti, birine çarptı. Bu ne?",
+    "o": [
+     "Doğrudan kast",
+     "Olası kast",
+     "Bilinçli taksir",
+     "Suç yok"
+    ],
+    "a": 2,
+    "x": "Öngördü ama olmayacağına güvendi: bilinçli taksir.",
+    "b": "b3"
+   },
+   {
+    "id": "w3",
+    "t": "sira",
+    "s": "Ağırdan hafife diz",
+    "o": [
+     "Doğrudan kast",
+     "Olası kast",
+     "Bilinçli taksir",
+     "Basit taksir"
+    ],
+    "x": "İster – kabullenir – güvenir – öngörmez.",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Kanunda taksirli hali yazmayan bir suç, taksirle işlenirse yine cezalandırılır.",
+    "d": false,
+    "x": "Taksir yalnız kanunun açıkça öngördüğü hallerde cezalandırılır (22/1).",
+    "b": "b1"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Kastettiğinden ağır neticeye yol açan kişi, o netice bakımından en az ____ hareket etmişse sorumludur.",
+    "a": "taksirle",
+    "o": [
+     "olası kastla",
+     "taksirle",
+     "doğrudan kastla"
+    ],
+    "x": "TCK 23: objektif sorumluluğu dışlar.",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "esle",
+    "s": "Yanılgıyı sonucuyla eşleştir",
+    "c": [
+     [
+      "Ölüye ateş etmek",
+      "İşlenemez suç"
+     ],
+     [
+      "Zinayı suç sanmak",
+      "Sözde suç"
+     ],
+     [
+      "Zehir dozunu az koymak",
+      "Teşebbüs"
+     ]
+    ],
+    "x": "Olgu yanılgısı, hukuk yanılgısı, nispi elverişsizlik.",
+    "b": "b7"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisi teşebbüs için aranmaz?",
+    "o": [
+     "Elverişli hareket",
+     "İcraya başlama",
+     "Mağdurun yaralanması",
+     "Elde olmayan neden"
+    ],
+    "a": 2,
+    "x": "Hiç isabet olmasa da teşebbüs olur; zarar cezayı etkiler.",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "dy",
+    "s": "Taksirli suça teşebbüs mümkündür.",
+    "d": false,
+    "x": "Teşebbüs belli bir suçu işleme kastı ister.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Hedef aldığı adamın yanında oturan kadını da görüyor, av tüfeğiyle 6 metreden 3 el ateş ediyor. Kadın bakımından?",
+    "o": [
+     "Olası kast",
+     "2. derece doğrudan kast",
+     "Bilinçli taksir",
+     "Kast yok"
+    ],
+    "a": 1,
+    "x": "İsabet amacın kaçınılmaz yan sonucuydu.",
+    "b": "b2"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kast: bilmek ve istemek",
+   "k": [
+    20
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Kast, suçun kanuni tanımındaki unsurların bilerek ve istenerek gerçekleştirilmesidir; fail öngörüp kabulleniyorsa olası kast vardır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İki unsur: **bilme** (unsurlar hakkında tasavvur) ve **isteme**. Kast **fiil anında** bulunmalı ve **bütün objektif unsurları** kapsamalıdır; unsurda hata kastı kaldırır (**30/1**)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Bilme / isteme",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**1. derece** doğrudan",
+       "Netice failin **amacı**",
+       "Hasmını öldürmek için ateş"
+      ],
+      [
+       "**2. derece** doğrudan",
+       "Amacın **zorunlu ve kaçınılmaz** yan sonucu",
+       "Hedefin yanında, cam kenarında oturana isabet"
+      ],
+      [
+       "**Olası** (21/2)",
+       "Öngörülür, **kabullenilir**",
+       "Kalabalığa rastgele ateş: “ölürse ölsün”"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olası kastta ceza (21/2)",
+      ""
+     ],
+     "sat": [
+      [
+       "Ağırlaştırılmış müebbet yerine",
+       "**Müebbet**"
+      ],
+      [
+       "Müebbet yerine",
+       "**20–25 yıl**"
+      ],
+      [
+       "Diğer suçlarda",
+       "Temel ceza **üçte birden yarısına** kadar indirilir"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 21",
+     "b": "Kast",
+     "x": "Madde özü: 21/1 suçun oluşması kasta bağlıdır, kast unsurların bilerek ve istenerek gerçekleştirilmesidir. 21/2 unsurların gerçekleşebileceğini öngörmesine rağmen fiili işleyen olası kastla hareket eder; ceza indirilir."
+    }
+   ],
+   "karistirma": [
+    "Olası kast da kasttır. “Tam istemedi, öyleyse taksir” deme."
+   ],
+   "kanca": "Amaç, kaçınılmaz, kabul.",
+   "sinav": "“Kastın türlerini örnekle açıklayınız.”",
+   "yokla": {
+    "q": "2. derece doğrudan kastı olası kasttan ne ayırır?",
+    "c": "Neticenin kaçınılmaz olması; olası kastta netice yalnız muhtemeldir."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Öldürmeye teşebbüs mü, yaralama mı?",
+   "k": [
+    20
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Failin iç dünyası dış verilerden okunur; öldürme kastı varsa ve ölüm olmadıysa öldürmeye teşebbüs, yoksa kasten yaralama vardır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Kullanılan **araç** ve elverişliliği",
+      "Atış ya da darbenin **sayısı ve şiddeti**",
+      "Hedef alınan **bölge**, **mesafe**",
+      "Taraflar arasındaki **husumet**",
+      "Eylemi kendiliğinden mi **bıraktı**, engellendi mi?",
+      "**Sonraki davranışı**"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yargıtay ve ağırlıklı görüşe göre **olası kastla teşebbüs olmaz**. Bu yüzden kastın türü sonucu değiştirir: doğrudan kast → **teşebbüs**; olası kast → gerçekleşen **yaralama**."
+    },
+    {
+     "t": "ornek",
+     "x": "CGK (okul pratiği): minibüste hedefi 1. derece kastla öldüren sanığın, cam kenarındaki katılana isabeti kaçınılmazdı: **2. derece doğrudan kastla** öldürmeye teşebbüs (81/1, 35). Cezalar ayrı verilir (**43/3**)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 43/3",
+     "b": "Ayrı ceza",
+     "x": "Madde özü: kasten öldürme ve yaralama gibi suçlarda zincirleme suç hükümleri uygulanmaz; her mağdur için ayrı ceza verilir."
+    }
+   ],
+   "karistirma": [
+    "Yaranın hafif olması öldürme kastını tek başına çürütmez."
+   ],
+   "kanca": "Araç, sayı, bölge, mesafe, husumet, bırakma, sonrası.",
+   "sinav": "Okul pratiği: “Karardaki hukuki uyuşmazlık nedir? Kim, hangi suçtan sorumludur?”",
+   "yokla": {
+    "q": "Olası kast kabul edilirse, yaralanan kişi için neden teşebbüs denemez?",
+    "c": "Olası kastla teşebbüs olmaz; yalnız gerçekleşen netice (yaralama) cezalandırılır."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Taksir ve bilinçli taksir",
+   "k": [
+    21
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Taksir, özen yükümlülüğüne aykırılıkla neticenin öngörülmeden gerçekleştirilmesidir; öngörüp istemeyen, olmayacağına güvenen bilinçli taksirlidir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Unsurlar: **özen yükümlülüğüne aykırılık**, neticenin **öngörülebilir** olması (ortalama dikkatli kişi), **öngörülmemesi** (basit taksir), nedensellik ve isnat. Taksir yalnız kanunda yazılıysa cezalı: **85**, **89** var; taksirle mala zarar verme **yok**."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Sınavın en kritik ayrımı",
+     "sol": "Olası kast (21/2)",
+     "sag": "Bilinçli taksir (22/3)",
+     "sat": [
+      [
+       "Öngörme",
+       "Var",
+       "Var"
+      ],
+      [
+       "Tavır",
+       "Kabullenme: “olursa olsun”",
+       "Güvenme: “olmaz, önlerim”"
+      ],
+      [
+       "Ceza",
+       "Kast cezasından indirim",
+       "Taksir cezası üçte birden yarısına kadar artar"
+      ],
+      [
+       "Teşebbüs",
+       "Ağırlıklı görüşe göre yok",
+       "Olmaz"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**22/4**: ceza failin **kusuruna** göre belirlenir.",
+      "**22/5**: birden çok kişinin taksirinde herkes **kendi kusurundan** sorumludur; taksirde iştirak yok.",
+      "**22/6**: netice münhasıran failin kişisel ve ailevi durumunu ceza gereksiz kılacak ölçüde **ağır** etkilemişse ceza verilmez; bilinçli taksirde indirilebilir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**85/2**: birden çok ölüm ya da ölümle birlikte yaralanma tek suçtur. Olası kastta ise **her ölen için** ayrı öldürme."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 22",
+     "b": "Taksir",
+     "x": "Madde özü: 22/1 yalnız açık hükümle cezalandırılır; 22/2 özen yükümlülüğüne aykırılıkla öngörülmeyen netice; 22/3 öngörülen ama istenmeyen netice, ceza üçte birden yarısına artar; 22/4–6 kusura göre ceza ve şahsi cezasızlık."
+    },
+    {
+     "m": "TCK 85",
+     "b": "Taksirle öldürme",
+     "x": "Madde özü: 85/1 bir ölüm (2–6 yıl); 85/2 birden çok ölüm ya da ölümle birlikte yaralanma (2–15 yıl)."
+    }
+   ],
+   "karistirma": [
+    "Öngörme ikisinde de vardır; “öngördü, öyleyse olası kast” eksik cevaptır. Tavrı yaz."
+   ],
+   "kanca": "İster – kabullenir – güvenir – öngörmez.",
+   "sinav": "Okul pratiği: “Kişilerin ceza sorumluluklarını suç sistematiğine göre inceleyiniz.”",
+   "yokla": {
+    "q": "Güvenmeyi gösteren dış veriler neler olabilir?",
+    "c": "Alınan önlemler, kendisinin de tehlikede olması; uyarıyı bastırma ve hiç önlem almama ise kabullenmeyi gösterir."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Örneklerle sınır: güvendi mi, kabullendi mi?",
+   "k": [
+    21
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Kararı öngörme değil, öngörünce ne yaptığı verir: önlem ve güven taksire, kayıtsızlık kasta götürür.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kişi",
+      "Ne düşündü?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Sürücüsüz tırı çıkaran (L)",
+       "Yazılıma **güvendi**",
+       "**85/1 + 22/3**"
+      ],
+      [
+       "Camı kırıp korkutmak isteyen (D)",
+       "İsabeti öngördü, **güvendi**",
+       "**89 + 22/3**"
+      ],
+      [
+       "Yaralıyı bırakan sürücü (K)",
+       "Ölümü **kabullendi**",
+       "**83 + 21/2**"
+      ],
+      [
+       "Vanayı açık unutan (Ş)",
+       "Öngörmedi",
+       "**85/2**"
+      ],
+      [
+       "Uyarılara rağmen önlemsiz üretim",
+       "**Kayıtsız**",
+       "Olası kast (Yargıtay)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kabullenme göstergeleri: önceki **kazalar**, tekrarlanan **uyarılar**, hiç **önlem** almama, uyarıyı **bastırma**. Güvenme göstergeleri: alınmış önlem, failin kendisinin de tehlikede olması. Olası kast **somut delile** dayanmalıdır."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kendi hayatının da tehlikede olması güvenmeyi destekler, ama tek başına ispatlamaz."
+   ],
+   "kanca": "“Olursa olsun” kast, “olmaz” taksir.",
+   "sinav": "“Kanaatinizi belirterek suç vasfını değerlendiriniz.” İki yöndeki veriyi de yaz.",
+   "yokla": {
+    "q": "Alkollü sürücü uyarıları duymamak için müziği açtı. Bu neyi gösterir?",
+    "c": "Kabullenmeyi; olası kast lehine güçlü bir veridir."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Neticesi sebebiyle ağırlaşmış suç",
+   "k": [
+    22
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "Kastedilenden ağır ya da başka bir netice doğarsa, fail ondan ancak en az taksirle hareket etmişse sorumlu olur (TCK 23).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Yapı**: **kasıtlı** temel suç + ağır netice + nedensellik ve isnat + ağır neticede **en az taksir**. Kusur ilkesinin kanundaki karşılığıdır."
+    },
+    {
+     "t": "fig",
+     "p": "ceza-k3_8",
+     "id": "cz020",
+     "cap": "Kastedilenden ağır netice"
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Gerçek ve görünüşte NSA",
+     "sol": "Gerçek NSA",
+     "sag": "Görünüşte NSA",
+     "sat": [
+      [
+       "Ağır netice",
+       "Yalnız taksirle",
+       "Kastla da olabilir"
+      ],
+      [
+       "Kastedilirse",
+       "Başka, daha ağır suç (81)",
+       "Aynı hüküm uygulanır"
+      ],
+      [
+       "Örnek",
+       "Yaralama sonucu ölüm (87/4)",
+       "Yüzde sabit iz (87/1-c), kemik kırığı (87/3)"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Örnekler: **87/4**, **87/1-c**, **98/2**.",
+      "**Taksirli** ilk fiil üzerine NSA kurulamaz: 87'ye gidilmez; **89, 85** uygulanır.",
+      "Kanunda NSA hükmü yoksa: kasıtlı suç + taksirli suç; tek fiilse fikri içtima (**44**)."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 23",
+     "b": "Netice sebebiyle ağırlaşmış suç",
+     "x": "Madde özü: fiil kastedilenden daha ağır veya başka bir netice doğurursa kişi bu neticeden ancak en azından taksirle hareket etmişse sorumlu tutulur."
+    },
+    {
+     "m": "TCK 87",
+     "b": "Neticesi sebebiyle ağırlaşmış yaralama",
+     "x": "Madde özü: 87/1-c yüzde sabit iz, 87/1-d yaşamı tehlikeye sokma, 87/3 kemik kırığı, 87/4 ölüm."
+    }
+   ],
+   "karistirma": [
+    "Ölüm istenmişse NSA değil doğrudan 81 uygulanır."
+   ],
+   "kanca": "Kastedilince suç değişiyorsa gerçek, değişmiyorsa görünüşte.",
+   "sinav": "Çift sınıf pratiği: “Gerçek ve görünüşte NSA suç ne anlama gelir?”",
+   "yokla": {
+    "q": "Aşırı hızla çarpıp ölüme yol açan sürücü 87/4'ten sorumlu olur mu?",
+    "c": "Hayır; temel fiil taksirlidir, 85 uygulanır."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Teşebbüs çekirdeği",
+   "k": [
+    23
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "İşlemeyi kastettiği suça elverişli hareketlerle doğrudan başlayıp elinde olmayan nedenle tamamlayamayan kişi teşebbüsten sorumludur.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Kast**: belli bir suçu işleme kastı (ağırlıklı görüş: doğrudan kast; taksirde olmaz).",
+      "**Elverişli hareket**: **nispi** elverişsizlikte (doz az, cep boş) teşebbüs var; **mutlak** elverişsizlikte yok.",
+      "**İcraya başlama**: **hazırlık** hareketi cezasız. Bileşik suçta, tipik hareketlerden birine başlanınca.",
+      "**Elde olmayan neden**: kendi iradesiyle vazgeçen teşebbüsten cezalandırılmaz (**gönüllü vazgeçme, 36**)."
+     ]
+    },
+    {
+     "t": "fig",
+     "p": "ceza-k3_16",
+     "id": "cz035",
+     "cap": "Teşebbüsün şartları (TCK 35)"
+    },
+    {
+     "t": "p",
+     "x": "**Ceza (35/2)**: 2025'te **7550** sayılı Kanunla değişti. Pratik çözümlerindeki sınırlar: ağırlaştırılmış müebbet yerine **14–21 yıl**, müebbet yerine **10–18 yıl**. Güncel metinden bir kez doğrula."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İhmali suça teşebbüs** mümkündür (doktor olayı).",
+      "Teşebbüste suç tarihi **son icra** hareketidir.",
+      "**Kabahate** teşebbüs cezalandırılmaz (KK 13)."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 35",
+     "b": "Teşebbüs",
+     "x": "Madde özü: elverişli hareketlerle doğrudan doğruya icraya başlayıp elinde olmayan nedenle tamamlayamayan teşebbüsten sorumludur; ceza meydana gelen zarar veya tehlikenin ağırlığına göre indirilir."
+    },
+    {
+     "m": "TCK 36",
+     "b": "Gönüllü vazgeçme",
+     "x": "Madde özü: icradan gönüllü vazgeçen ya da kendi çabasıyla neticeyi önleyen teşebbüsten cezalandırılmaz; tamamlanan kısım suçsa ondan sorumludur."
+    }
+   ],
+   "karistirma": [
+    "Bir görüş 207'de düzenlemeyi icraya başlama sayar; Yargıtay kullanmayı bekler. “Bileşik suçta ilk hareketle başlar” kuralını yazarken bunu belirt."
+   ],
+   "kanca": "Kast – elverişli – icra – elde değil.",
+   "sinav": "“Teşebbüsün şartlarını yazın.”",
+   "yokla": {
+    "q": "Boş cebe el atan yankesici cezasız mı?",
+    "c": "Hayır; nispi elverişsizlik, teşebbüs vardır."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "İşlenemez suç ve sözde suç",
+   "k": [
+    23
+   ],
+   "et": "tamamlama",
+   "onem": 3,
+   "oz": "İşlenemez suçta fail olguda, sözde suçta hukukta yanılır; ikisinde de objektif tipiklik yoktur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Zihindeki suç, gerçekteki boşluk",
+     "sol": "İşlenemez suç",
+     "sag": "Sözde (mefruz) suç",
+     "sat": [
+      [
+       "Fail ne sanıyor?",
+       "Gerçek bir suçu işlediğini",
+       "Suç olmayan fiili suç"
+      ],
+      [
+       "Yanılgı",
+       "Olgu: araç ya da konu",
+       "Hukuk: yasak"
+      ],
+      [
+       "Adı",
+       "Ters tipiklik hatası",
+       "Ters yasak hatası"
+      ],
+      [
+       "Örnek",
+       "Ölüye ateş, şekerle zehirleme, kendi malını çalma",
+       "Zinayı hâlâ suç sanma"
+      ],
+      [
+       "Sonuç",
+       "Mutlak elverişsizlikte cezasız",
+       "Her durumda cezasız (AY 38, TCK 2)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İşlenemez suçta tasavvur bir **suç tipine** uyar, ama **konu** ya da **araç** yüzünden netice baştan imkânsızdır; 35'teki “**elverişli hareket**” şartı karşılanmaz. **Nispi** elverişsizlikte ise teşebbüs vardır. Sözde suçta eksik olan **kanuni tipin** kendisidir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Hayalî silah değil, yanlış bilgi arıyorsun: “fail olguları doğru biliyor mu?” Biliyorsa sözde suç, bilmiyorsa işlenemez suç."
+   ],
+   "kanca": "Şeker zehir sanıldı: işlenemez. Yasal şey suç sanıldı: sözde.",
+   "sinav": "Okul pratiği (metin sorusu): iki kavramın farkı ve tipikliğe etkisi.",
+   "yokla": {
+    "q": "Dozu az zehir koyan ile şekeri zehir sanan arasında ne fark var?",
+    "c": "Az doz nispi elverişsizlik, teşebbüs; şeker mutlak elverişsizlik, işlenemez suç."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 7 · Olay (otonom tır) (08.12.2026)",
+   "b": "b4",
+   "baslik": "Otonom tır, kaçan kamyoncu, bijon anahtarı",
+   "olay": "(L), kaptan şoför zorunlu olduğu hâlde test aşamasındaki otonom tırı yazılıma güvenip sürücüsüz gece seferine çıkarır. Önde aşırı hızlı (K)'nin kamyonundan standarda aykırı sabitlenmiş çelik bobin düşer. Tır manevra yapıp emniyet şeridinde bekleyen (S)'ye çarpar; (S)'nin bacağı kopar. İlk yardım sertifikalı muavin (M) kanamayı görür; (K) “durursak kaçak yük ortaya çıkar” deyince birlikte kaçarlar. (S) ölür; turnike ve 112 ile kesinlikle yaşayacaktı. (S)'nin ortağı (D), kamyonu durdurup (K)'yi korkutmak için bijon anahtarıyla cama vurur; anahtar (K)'nin şakağına gelir, (K) beyin kanaması geçirir ama kurtulur.",
+   "sorular": [
+    {
+     "s": "(L)?",
+     "kural": "Hareket yalnız insandan çıkar. Öngörüp güvenen bilinçli taksirlidir (22/3).",
+     "uygula": "Fiil tırın çarpması değil, (L)'nin onu sürücüsüz trafiğe çıkarmasıdır. Şart var; başkalarının kurtarabilecek olması isnadı kaldırmaz. Yazılıma güvenmiştir.",
+     "sonuc": "Bilinçli taksirle öldürme (85/1, 22/3).",
+     "dikkat": ""
+    },
+    {
+     "s": "(K)?",
+     "kural": "Taksirli ilk fiilden NSA'ya (87) gidilemez. Önceki tehlikeli hareket garantör yapar (83/2-b).",
+     "uygula": "Aykırı yük ve hız yaralanmaya yol açtı. Tırın manevrası (K)'nin başlattığı seri içindedir. Sonra yardım etmeden kaçıp ölümü kabullendi.",
+     "sonuc": "Yaralama için 89 + 22/3; ölüm için olası kastla ihmali öldürme (83 + 21/2).",
+     "dikkat": ""
+    },
+    {
+     "s": "(M)?",
+     "kural": "Garantör değilse 98; ölümde 98/2.",
+     "uygula": "Sertifika garantörlük doğurmaz, sağlık mensubu değildir, önceki tehlikeli hareketi yoktur.",
+     "sonuc": "98/2 (1–3 yıl).",
+     "dikkat": ""
+    },
+    {
+     "s": "(D)?",
+     "kural": "Kast yoksa ve netice öngörülüp güvenilmişse bilinçli taksir.",
+     "uygula": "(K) ölmedi; netice yaşamı tehlikeye sokan yaralanmadır. (D) korkutmak istedi, isabeti öngördü, olmaz sandı.",
+     "sonuc": "Bilinçli taksirle nitelikli yaralama (89/1-2, 22/3).",
+     "dikkat": ""
+    },
+    {
+     "s": "(S)?",
+     "kural": "Hukuka uygun davranan kişinin sorumluluğu doğmaz.",
+     "uygula": "Emniyet şeridinde kurala uygun bekliyordu.",
+     "sonuc": "Mağdurdur; sorumluluğu yok.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "L güvendi, K kabullendi, M 98'de kaldı, D güvendi, S mağdur."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay I (CGK kararı) (01.12.2026)",
+   "b": "b2",
+   "baslik": "Minibüse üç el ateş",
+   "olay": "Sanık, kendisine hakaret eden kayınpederi (maktul) ile eşinin (katılan) bindiği minibüsü bekler. 6–7 metreden av tüfeğiyle ikisinin oturduğu koltuklara üç el ateş eder. Maktul ölür; cam kenarındaki katılan boynundan yaralanır. Sanık katılanı görerek ateş etmiştir. Yerel mahkeme katılan için öldürmeye teşebbüs, Özel Daire olası kastla yaralama der.",
+   "sorular": [
+    {
+     "s": "Hukuki uyuşmazlık nedir?",
+     "kural": "Kaçınılmaz yan sonuç 2. derece doğrudan kast, muhtemel sonuç olası kasttır. Olası kastla teşebbüs olmaz.",
+     "uygula": "Tartışma katılana yönelik eylemdedir; maktulün kasten öldürülmesi tartışmasızdır.",
+     "sonuc": "Uyuşmazlık: doğrudan kastla öldürmeye teşebbüs mü, olası kastla yaralama mı? CGK: direnme isabetli.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kim, hangi suçtan sorumlu?",
+     "kural": "Netice amaçsa 1. derece, zorunlu yan sonuçsa 2. derece doğrudan kast. Mağdurlar için ayrı ceza (43/3).",
+     "uygula": "Elverişli silah, üç atış, yakın mesafe, atış hattındaki katılan. Kısa süre ve süren öfke nedeniyle tasarlama yok.",
+     "sonuc": "Maktul için 81/1; katılan için 2. derece doğrudan kastla öldürmeye teşebbüs (81/1, 35). Haksız tahrik asgariye yakın uygulanır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Atış hattındaki kişiye isabet kaçınılmazsa teşebbüs."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay II (CGK kararı) (01.12.2026)",
+   "b": "b5",
+   "baslik": "Cama çarpan yüz",
+   "olay": "Sanık, iş yerinin yazıhanesinde katılanı darbeder. Katılan yüzünü cama çarpar, kırılan cam yüzünde sabit iz bırakır. Tarafların cama göre konumu ve mesafesi araştırılmadan doğrudan kast kabul edilip hüküm kurulur; CGK eksik araştırma nedeniyle bozmayı yerinde bulur.",
+   "sorular": [
+    {
+     "s": "Uyuşmazlık nedir?",
+     "kural": "Kastın türü dış olgulardan çıkarılır.",
+     "uygula": "Cama çarpma zorunlu sonuç muydu, muhtemel sonuç mu? Dosyadan anlaşılmamaktadır.",
+     "sonuc": "Yüzde sabit iz (87/1-c) bakımından kastın türü ve bunun araştırma yapılmadan belirlenip belirlenemeyeceği.",
+     "dikkat": ""
+    },
+    {
+     "s": "Karar isabetli mi?",
+     "kural": "TCK 23 en az taksiri yeterli sayar. Şüphe sanık lehinedir. Kusurun ağırlığı 61'de değerlendirilir.",
+     "uygula": "Zorunlu sonuç somut veriye dayanmalıdır: bozma yerinde. Ama “olası kast → 21/2 indirimi” öncülü, kastla hareket edeni taksirliden az cezalandırabilir.",
+     "sonuc": "Kısmen isabetli: usulden doğru, öncülü tartışmalı. Kanaat: her durumda 87/1-c, kusurun ağırlığı 61'de.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Görünüşte NSA: iz izdir, kast türü cezayı ayarlar."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Metin I (19.11.2026)",
+   "b": "b7",
+   "baslik": "İşlenemez suç ve sözde suç",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İki kavramın farkı nedir? Tasavvur ile gerçeklik nasıl ayrışır, tipiklik nasıl etkilenir?",
+     "cevap": [
+      "İşlenemez suç: fail gerçek bir suçu ister, ama araç ya da konu yüzünden netice baştan imkânsızdır. Yanılgı olgudadır: ters tipiklik hatası.",
+      "Sonuç: objektif tipiklik yok; “elverişli hareket” şartı karşılanmaz (35). Mutlak elverişsizlikte teşebbüs de yok.",
+      "Sözde suç: fail olguları doğru bilir, suç olmayan fiili suç sanır. Yanılgı hukuktadır: ters yasak hatası.",
+      "Sonuç: kanuni tip hiç yok; AY 38 ve TCK 2 gereği her durumda cezasız."
+     ],
+     "dikkat": "Nispi elverişsizlikte teşebbüs olduğunu bir cümleyle ekle."
+    }
+   ],
+   "akil": "Olgu hatası – hukuk hatası."
+  },
+  {
+   "id": "h5",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 22 (17.12.2026)",
+   "b": "b5",
+   "baslik": "NSA suçun yapısı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Neticesi sebebiyle ağırlaşmış suçun yapısını; gerçek ve görünüşte NSA'yı açıkla.",
+     "cevap": [
+      "Yapı: kasıtlı temel suç + ağır netice + en az taksir (23) + kanunda özel hüküm.",
+      "Gerçek NSA: ağır netice yalnız taksirle; kastedilirse başka suç (87/4 – 81).",
+      "Görünüşte NSA: netice kastla da olabilir, aynı hüküm uygulanır (87/2, 87/3).",
+      "Hüküm yoksa kasıtlı ve taksirli suç ayrı oluşur; tek fiilse 44.",
+      "Öngörülemeyen netice yüklenmez."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kast + en az taksir + özel hüküm."
+  },
+  {
+   "id": "h6",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 19 (03.12.2026)",
+   "b": "b3",
+   "baslik": "Direkte elektrik",
+   "olay": "Şirket yetkilisi (O), işçilere koruyucu malzeme vermez. Mühendis (K), elektriği kesme işini çaycı (A)'ya bırakır; (A) yanlış anahtarı kapatır. İşçi (M) malzeme ister; amir (L), “elektrik kesildi” deyip çıkmasını emreder. (M) akıma kapılıp ölür.",
+   "sorular": [
+    {
+     "s": "Ölümden kim, nasıl sorumludur?",
+     "kural": "Taksirde iştirak yoktur; herkes kendi kusurundan sorumludur (22/5). Tüzel kişiye ceza verilmez (20).",
+     "uygula": "(A) ehil olmadığı işi üstlendi, (K) görevini ehil olmayana bıraktı, (O) malzeme sağlamadı. (L) uyarıya rağmen güvenerek emretti.",
+     "sonuc": "(A), (K), (O): taksirle öldürme (85/1). (L): bilinçli taksirle öldürme (85/1, 22/3). Şirkete ceza yok.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Taksirde ortak yok; herkes kendi kusurunun faili."
+  },
+  {
+   "id": "h7",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 20 (03.12.2026)",
+   "b": "b4",
+   "baslik": "Patlayan fabrika",
+   "olay": "Piroteknik fabrikanın 25 yıllık yetkilisi, önceki patlamalara ve uyarılara rağmen önlem almaz, izinsiz barut üretimini sürdürür. Patlamada çok sayıda işçi ölür. İlk derece bilinçli taksir der; Daire olası kast diyerek bozar.",
+   "sorular": [
+    {
+     "s": "Uyuşmazlık ve kanaatin?",
+     "kural": "Öngörme ortaktır; kabullenme olası kast (21/2), güvenme bilinçli taksir (22/3).",
+     "uygula": "Tekrarlanan patlamalar, uyarılar, izinsiz üretim ve hiç önlem olmaması kayıtsızlığı gösterir. Karşı veri: kendi işletmesi de tehlikededir.",
+     "sonuc": "Uyuşmazlık suç vasfıdır. Olası kast nitelendirmesi isabetlidir; ölen sayısınca öldürme oluşur.",
+     "dikkat": "İlk patlama ve mevzuata uygun ama yetersiz önlem olsaydı bilinçli taksir güçlenirdi."
+    }
+   ],
+   "akil": "Önceki patlama + sıfır önlem = kabullenme."
+  },
+  {
+   "id": "h8",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 23 (17.12.2026)",
+   "b": "b5",
+   "baslik": "Yangın, sopa, el freni",
+   "olay": "(A), fabrikatörü fakirleştirmek için gece “kimse yoktur” diye fabrikayı yakar; beş işçi ölür. Sonra fabrikatörün oğlu (O)'nun yanına giderken el frenini çekmeyi unutur, (O)'yu sopayla dövüp kolunu kırar. Araba yokuştan inip durakta iki kişiyi öldürür, birini yaralar.",
+   "sorular": [
+    {
+     "s": "Beş işçinin ölümü?",
+     "kural": "NSA hükmü yoksa kasıtlı ve taksirli suç, tek fiilse 44.",
+     "uygula": "Kast mala zarar vermeyedir. İnsan bulunma ihtimalini düşünüp güvenmiştir.",
+     "sonuc": "152/2-a ile 85/2 + 22/3 fikri içtima; en ağır olandan ceza.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kol kırığı?",
+     "kural": "Kemik kırığı görünüşte NSA'dır (87/3).",
+     "uygula": "Sopa silahtır, kırık istenmiş ya da en az öngörülebilirdir.",
+     "sonuc": "86/1, 86/3-e, 87/3.",
+     "dikkat": ""
+    },
+    {
+     "s": "Duraktakiler?",
+     "kural": "Netice temel fiilden doğmuyorsa NSA yoktur.",
+     "uygula": "Ölümler yaralamadan değil el freninden doğmuştur.",
+     "sonuc": "Taksirle 85/2; yaralı için ayrıca 89 uygulanmaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Her netice için sor: hangi fiilden doğdu?"
+  },
+  {
+   "id": "h9",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 25 (17.12.2026)",
+   "b": "b4",
+   "baslik": "“Kırmızıda durmuyorum”",
+   "olay": "Alkollü sürücü ıslak yolda yaklaşık 140 km/s hızla makas atar, “kırmızı ışıklara takıntım var, durmuyorum” der. Yolcuların uyarısını duymamak için müziği sonuna kadar açar. Kavşakta çarptığı araçta iki kişi ölür, biri hafif yaralanır ve sonra şikâyetinden vazgeçer.",
+   "sorular": [
+    {
+     "s": "Manevi unsuru değerlendir.",
+     "kural": "Kabullenme olası kast (21/2), güvenme bilinçli taksir (22/3). İç durum dış olgulardan çıkarılır.",
+     "uygula": "Uyarıyı bilerek bastırması ve “durmuyorum” sözü kayıtsızlığı gösterir. Kendisinin de araçta olması bu veriler karşısında zayıftır.",
+     "sonuc": "Kanaat: olası kast; her ölen için 81 + 21/2, yaralı için 86/2 + 21/2 (vazgeçmeyle düşer).",
+     "dikkat": "Karşı görüş: tek suç, 85/2 + 22/3. Karar metninde Genel Kurulun sonucu yoktur."
+    }
+   ],
+   "akil": "Uyarıyı susturan, neticeye kapıyı açmıştır."
+  },
+  {
+   "id": "h10",
+   "tur": "not",
+   "kaynak": "Ders notu · NSA örnek olayı",
+   "b": "b5",
+   "baslik": "Hemofili hastası",
+   "olay": "(B), borçlusunun ayağına ateş eder. Kurşun kalabalıktan geçen (Z)'ye gelir. Hemofili hastası (Z) hastaneye yetiştirilemeden ölür.",
+   "sorular": [
+    {
+     "s": "(B) ölümden sorumlu mu?",
+     "kural": "Ağır neticeden sorumluluk için en az taksir gerekir (23).",
+     "uygula": "Yoldan geçen birinin hemofili hastası olduğu öngörülemez.",
+     "sonuc": "Taksir yok: ölümden sorumlu değil, yaralamadan sorumlu.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Öngörülemeyen ağır netice yüklenmez."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 7 · Olay (otonom tır) (08.12.2026)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(L), sürücüsüz çıkması yasak otonom tırı “yazılım halleder” diyerek yola çıkarır. Tır (S)'ye çarpar. Kaçan kamyoncu ile muavin yardım etseydi (S) yaşayacaktı.",
+   "s": "(L)'nin sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "Bilinçli taksirle yaralamadan sorumludur (89, 22/3). Ölüm, garantörün kurtarmamasından doğmuştur; [[başkasının kurtarabilecek olması isnadı keser]] ve (L)'ye yalnız çarpmanın doğrudan sonucu yüklenir.",
+     "d": false,
+     "n": "Hocanın çözümü: varsayımsal kurtarma imkânı isnadı kaldırmaz; ölüm (L)'nin yarattığı riskin gerçekleşmesidir."
+    },
+    {
+     "x": "Bilinçli taksirle öldürmeden sorumludur (85/1, 22/3). Fiil, tırı sürücüsüz trafiğe çıkarmaktır. Neticeyi öngörmüş ama yazılıma güvenmiştir. Başkalarının kurtarabilecek olması isnadı kaldırmaz.",
+     "d": true,
+     "n": "Fiili insana bağlar, tavrı ve isnadı açıklar."
+    },
+    {
+     "x": "Olası kastla öldürmeden sorumludur (81, 21/2). Mevzuatı bilerek ihlal etmiş ve kazayı öngörmüştür; [[neticeyi öngören kişi onu kabullenmiş sayılır]]. Yazılıma güvenmesi kastı etkilemez.",
+     "d": false,
+     "n": "Öngörme ikisinde de vardır; güvenme bilinçli taksiri gösterir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 7 · Olay (otonom tır) (08.12.2026)",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(K)'nin aşırı hızı ve gevşek yükü, (S)'nin ağır yaralanmasına yol açar. (K) durumu görür, “kaçak yük ortaya çıkar” deyip gider; (S) ölür.",
+   "s": "(K)'nin sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "Yaralama için bilinçli taksirle 89 + 22/3; ölüm için 83 + 21/2. Önceki tehlikeli hareketi onu garantör yapmış, kaçarak ölümü kabullenmiştir. İlk fiil taksirli olduğundan 87/4'e gidilemez.",
+     "d": true,
+     "n": "İki fiili ayırır, NSA tuzağını dışlar."
+    },
+    {
+     "x": "Yalnız 87/4'ten sorumludur. Aykırı yükleme yaralamaya, yaralama da ölüme yol açmıştır; [[temel fiil taksirli olsa da ağır netice NSA hükmüne göre yüklenir]] ve kaçma ceza tayininde dikkate alınır.",
+     "d": false,
+     "n": "NSA için temel fiil kasıtlı olmalıdır; taksirli fiilden 87'ye gidilmez."
+    },
+    {
+     "x": "89 + 22/3 ve 98/2'den sorumludur. (K) kazaya sebep olmuştur ama sağlık görevlisi değildir; [[yardım etmemesi genel yükümlülüğün ihlalidir]] ve ölüm bu yüzden ağırlaştırıcı sayılır.",
+     "d": false,
+     "n": "Önceki tehlikeli hareket (K)'yi garantör yapar; 98 değil 83 uygulanır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 6 · Olay I (CGK kararı) (01.12.2026)",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Sanık, minibüsteki maktulü hedef alır; atış hattında, cam kenarında oturan katılanı da görür. 6–7 m'den üç el ateş eder. Maktul ölür, katılan boynundan yaralanır.",
+   "s": "Katılan bakımından suç nedir?",
+   "c": [
+    {
+     "x": "Olası kastla yaralama. Sanığın amacı yalnız maktulü öldürmektir; [[amaç dışındaki her isabet olası kast sayılır]]. Olası kastla teşebbüs olmadığından yalnız gerçekleşen yaralama cezalandırılır.",
+     "d": false,
+     "n": "İsabet kaçınılmaz yan sonuçtu: 2. derece doğrudan kast."
+    },
+    {
+     "x": "Bilinçli taksirle yaralama. Sanık katılanın yaralanabileceğini öngörmüş ama [[onu vurmayacağına güvenmiştir]]; hayati tehlike doğmaması da bu güveni göstermektedir.",
+     "d": false,
+     "n": "6–7 m'den, atış hattındaki kişiye bilyeli fişekle üç atışta güvenmeden söz edilemez."
+    },
+    {
+     "x": "Öldürmeye teşebbüs (81/1, 35). Katılana isabet, amaçlanan neticenin zorunlu ve kaçınılmaz yan sonucudur: 2. derece doğrudan kast. Maktul için ayrıca 81/1; cezalar ayrı verilir (43/3).",
+     "d": true,
+     "n": "Kast derecesini ve ayrı cezayı yazar."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 3 · Metin I (19.11.2026)",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "İşlenemez suç ile sözde suç arasındaki fark nedir?",
+   "c": [
+    {
+     "x": "İşlenemez suçta fail olguda yanılır: araç ya da konu yüzünden netice imkânsızdır. Sözde suçta hukukta yanılır: suç olmayan fiili suç sanır. İlkinde mutlak elverişsizlikte, ikincisinde her zaman cezasızdır.",
+     "d": true,
+     "n": "Olgu/hukuk ayrımı ve iki sonuç."
+    },
+    {
+     "x": "İşlenemez suçta fail hukukta yanılır, sözde suçta olguda yanılır. [[İşlenemez suçta kanuni tip bulunmaz]]; sözde suçta ise tip vardır ama kullanılan araç neticeyi doğurmaya elverişli değildir.",
+     "d": false,
+     "n": "Tanımlar yer değiştirmiş."
+    },
+    {
+     "x": "İkisinde de fail suç işlediğini sanır ve [[ikisi de teşebbüs olarak cezalandırılır]]. Fark yalnız cezadadır: işlenemez suçta indirim daha azdır, çünkü failin kastı gerçek bir suça yöneliktir.",
+     "d": false,
+     "n": "Mutlak elverişsizlikte ve sözde suçta ceza yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Okul Pratiği 6 · Olay II (CGK kararı) (01.12.2026)",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Sanığın darbesiyle katılan cama çarpar, yüzünde sabit iz kalır. Mahkeme konum ve mesafeyi araştırmadan doğrudan kast kabul eder. CGK bozar.",
+   "s": "Okul çözümündeki değerlendirme nedir?",
+   "c": [
+    {
+     "x": "Bozma bütünüyle yanlıştır. Yüzde sabit iz için [[failin kusuru hiç aranmaz]]; yaralama kasten işlendiğine göre ağır netice kendiliğinden 87/1-c'ye girer ve araştırma gereksizdir.",
+     "d": false,
+     "n": "TCK 23 ağır neticede en az taksir arar; objektif sorumluluk yoktur."
+    },
+    {
+     "x": "Bozma usulden isabetlidir: kaçınılmaz sonuç somut veriye dayanmalıdır. Ancak olası kastta 21/2 indirimi öncülü tartışmalıdır; her durumda 87/1-c uygulanmalı, kusur 61'de değerlendirilmelidir.",
+     "d": true,
+     "n": "Usul yönünü ve öncül eleştirisini ayırır."
+    },
+    {
+     "x": "Bozma bütünüyle doğrudur. Olası kast saptanırsa 21/2 indirimi zorunludur; [[bu indirim taksirliye göre hiçbir çelişki doğurmaz]] ve çözüm de bu görüşü olduğu gibi benimser.",
+     "d": false,
+     "n": "Çözüm öncülü eleştirir: kastla hareket eden taksirliden az ceza alabilir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 19 (03.12.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Direğe çıkan işçi akıma kapılıp ölür. Çaycı yanlış anahtarı kapatmış, mühendis işi ona bırakmış, yetkili malzeme vermemiştir. Amir, işçinin uyarısına rağmen “elektrik kesildi” deyip emretmiştir.",
+   "s": "Sorumluluk nasıl belirlenir?",
+   "c": [
+    {
+     "x": "Dördü müşterek fail olarak taksirle öldürmeden sorumludur. [[Neticeye birlikte yol açanlar arasında iştirak vardır]]; cezaları katkılarına bakılmadan aynı şekilde belirlenir.",
+     "d": false,
+     "n": "Taksirde iştirak yoktur; herkes kendi kusurundan sorumludur (22/5)."
+    },
+    {
+     "x": "Yalnız amir sorumludur. Son emri o verdiği için [[önceki kusurlar isnat edilemez]]; ötekiler elektriğin kesileceğine güvenebilir ve güven ilkesinden yararlanır.",
+     "d": false,
+     "n": "Güven ilkesi özen gösterene tanınır; ötekiler kendi yükümlülüklerini ihlal etmiştir."
+    },
+    {
+     "x": "Herkes kendi kusurundan sorumludur (22/5). Çaycı, mühendis ve yetkili taksirle öldürmeden (85/1); uyarıya rağmen güvenen amir bilinçli taksirle öldürmeden (85/1, 22/3) sorumludur.",
+     "d": true,
+     "n": "22/5 ile bilinçli taksir ayrımını birleştirir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 20 (03.12.2026)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Yetkili, önceki patlamalara ve uyarılara rağmen hiçbir önlem almadan izinsiz barut üretimini sürdürür. Patlamada işçiler ölür.",
+   "s": "Suç vasfı nedir?",
+   "c": [
+    {
+     "x": "Olası kastla öldürme. Netice öngörülmüştür; önceki patlamalara ve uyarılara rağmen önlemsiz devam, kabullenmeyi gösterir. Her ölen için ayrı suç oluşur.",
+     "d": true,
+     "n": "Tavrı dış verilerden çıkarır, sonucu ayrı suçlar olarak yazar."
+    },
+    {
+     "x": "Bilinçli taksirle öldürme. Yetkili tecrübesine güvenmiştir; [[kimsenin ölmesini istememesi kastı dışlar]]. Birden çok ölüm olduğundan 85/2 uygulanır.",
+     "d": false,
+     "n": "Olası kast için istemek gerekmez; öngörüp kabullenmek yeter."
+    },
+    {
+     "x": "Basit taksirle öldürme. Patlama teknik bir olaydır ve [[yetkili onu öngörmüş sayılamaz]]. Önceki patlamalar yalnız cezanın belirlenmesinde dikkate alınır.",
+     "d": false,
+     "n": "Önceki patlama ve uyarılar öngörmeyi açıkça gösterir."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 7 · Olay (otonom tır) (08.12.2026)",
+   "b": "b4",
+   "on": "Sürücüsüz tırı yola çıkaran (L)?",
+   "arka": [
+    "Bilinçli taksirle öldürme (85/1, 22/3).",
+    "Fiil: tırı trafiğe çıkarmak; makine hareket etmez.",
+    "Başkasının kurtarabilecek olması isnadı kaldırmaz."
+   ],
+   "hatirla": "Güvendi"
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 7 · Olay (otonom tır) (08.12.2026)",
+   "b": "b4",
+   "on": "Yaralıyı bırakıp kaçan kamyoncu (K)?",
+   "arka": [
+    "Yaralama: 89 + 22/3.",
+    "Ölüm: 83 + 21/2; garantör ve kabullendi.",
+    "87/4 yok: ilk fiil taksirli."
+   ],
+   "hatirla": "Kabullendi"
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 7 · Olay (otonom tır) (08.12.2026)",
+   "b": "b5",
+   "on": "İlk yardım sertifikalı muavin (M)?",
+   "arka": [
+    "98/2 (1–3 yıl).",
+    "Garantör değil: sertifika yetmez, önceki tehlikeli hareketi yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 7 · Olay (otonom tır) (08.12.2026)",
+   "b": "b4",
+   "on": "Korkutmak için cama vuran, şakağa isabet ettiren (D)?",
+   "arka": [
+    "Bilinçli taksirle nitelikli yaralama (89/1-2, 22/3).",
+    "Öngördü ama güvendi; ölüm yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay I (CGK kararı) (01.12.2026)",
+   "b": "b2",
+   "on": "Hedefin yanındaki yolcu yaralandı; isabet kaçınılmazdı. Suç?",
+   "arka": [
+    "2. derece doğrudan kastla öldürmeye teşebbüs (81/1, 35).",
+    "Olası kast olsaydı yalnız yaralama.",
+    "Cezalar ayrı (43/3)."
+   ],
+   "hatirla": "Kaçınılmaz = doğrudan"
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay II (CGK kararı) (01.12.2026)",
+   "b": "b5",
+   "on": "Yüzde sabit izde kastın türü araştırılmadan belirlenebilir mi?",
+   "arka": [
+    "Hayır; konum ve mesafe araştırılır.",
+    "Kanaat: her durumda 87/1-c, kusurun ağırlığı 61'de."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Metin I (19.11.2026)",
+   "b": "b7",
+   "on": "İşlenemez suç ile sözde suç farkı?",
+   "arka": [
+    "İşlenemez: olgu hatası (ters tipiklik).",
+    "Sözde: hukuk hatası (ters yasak).",
+    "İkisinde de objektif tipiklik yok."
+   ],
+   "hatirla": "Şeker / zina"
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 22 (17.12.2026)",
+   "b": "b5",
+   "on": "Gerçek ve görünüşte NSA nasıl ayrılır?",
+   "arka": [
+    "Ağır netice kastedilince suç değişiyorsa gerçek (87/4 → 81).",
+    "Değişmiyorsa görünüşte (87/1-c, 87/3)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 19 (03.12.2026)",
+   "b": "b3",
+   "on": "Taksirde birden çok kusurlu kişi?",
+   "arka": [
+    "İştirak yok; herkes kendi kusurundan (22/5).",
+    "Uyarıya rağmen güvenen: bilinçli taksir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 23 (17.12.2026)",
+   "b": "b5",
+   "on": "Yakılan fabrikada işçiler öldü; “kimse yoktur” sanmıştı. Suç?",
+   "arka": [
+    "152/2-a + 85/2, 22/3; fikri içtima (44), en ağırı.",
+    "Yakmada ölüm için NSA hükmü yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 25 (17.12.2026)",
+   "b": "b4",
+   "on": "Uyarıyı bastırıp kırmızıda durmayan sürücü: kast mı, taksir mi?",
+   "arka": [
+    "Kanaat: olası kast (81 + 21/2, ölen sayısınca).",
+    "Karşı görüş: 85/2 + 22/3."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 21",
+   "b": "b3",
+   "on": "Olası kast ile bilinçli taksir?",
+   "arka": [
+    "Ortak: netice öngörülür.",
+    "Olası kast: kabullenir; kast cezasından indirim.",
+    "Bilinçli taksir: güvenir; taksir cezası artar."
+   ],
+   "hatirla": "Olursa olsun / olmaz"
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 23",
+   "b": "b6",
+   "on": "Teşebbüsün dört şartı?",
+   "arka": [
+    "Kast",
+    "Elverişli hareket",
+    "Doğrudan doğruya icraya başlama",
+    "Elde olmayan nedenle tamamlayamama"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 20",
+   "b": "b1",
+   "on": "Olası kastta ceza nasıl iner?",
+   "arka": [
+    "Ağırlaştırılmış müebbet → müebbet.",
+    "Müebbet → 20–25 yıl.",
+    "Diğerleri: üçte birden yarısına indirim (21/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · NSA",
+   "b": "b5",
+   "on": "Ayağından vurulan hemofili hastası öldü. Fail ölümden sorumlu mu?",
+   "arka": [
+    "Hayır; hastalık öngörülemez, taksir yok (23).",
+    "Yaralamadan sorumlu."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
