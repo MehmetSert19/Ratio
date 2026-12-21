@@ -1,0 +1,1001 @@
+{
+ "id": "d3",
+ "no": 3,
+ "ad": "Zaman: hangi kanun uygulanır?",
+ "alt": "Tarih verilen her olayda suç tarihini bulup lehe kanunu maddesiyle seçebileceksin.",
+ "dk": 45,
+ "agirlik": 3,
+ "konular": [
+  8,
+  9
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Kilitli kapının ardındaki hafta",
+   "x": "Takvim 30 Mayıs 2005. Biri, evlenmek istediği kadını zorla yazlığa götürüyor. İki gün sonra, 1 Haziran'da yepyeni bir ceza kanunu yürürlüğe giriyor. Polis kapıyı 6 Haziran'da açıyor. Suç eski kanunda başladı, yeni kanunda bitti. Hangisi uygulanacak? Yeni kanunu uygularsan geçmişe mi yürütmüş olursun?",
+   "c": "Yeni kanun uygulanır: kesintisiz suç kesinti anında işlenmiş sayılır; bu geriye yürüme değildir."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Tarih verilen olayda yol",
+   "adim": [
+    {
+     "s": "Suçun işlendiği an yeni kanun dönemine mi düşüyor?",
+     "e": "Yeni kanun uygulanır",
+     "h": "devam"
+    },
+    {
+     "s": "Fiil yeni kanunda hiçbir maddede suç değil mi?",
+     "e": "Ceza verilmez (7/1)",
+     "h": "devam"
+    },
+    {
+     "s": "Değişen kural infazın “nasıl”ına mı ilişkin?",
+     "e": "Derhal uygula (7/3)",
+     "h": "devam"
+    },
+    {
+     "s": "Eski kanun geçici ya da süreli miydi?",
+     "e": "O kanun uygulanır (7/4)",
+     "h": "devam"
+    },
+    {
+     "s": "Yeni kanun bütün olarak daha mı lehe?",
+     "e": "Yeni kanun geriye yürür (7/2)",
+     "h": "Suç tarihindeki kanun uygulanır"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Dün suç olmayan bir şey bugün suç yapıldı. Dün yapan da cezalandırılır.",
+    "d": false,
+    "x": "Aleyhe kanun geçmişe yürümez (AY 38/1, TCK 7/1).",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Hükümlünün cezasının bitmesine bir gün kala lehe kanun çıktı. Hükümlü yararlanır.",
+    "d": true,
+    "x": "Lehe kanun infaz bitene kadar uygulanır (TCK 7/2).",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Biri 31 Mayıs'ta ateş etti, mağdur 10 Haziran'da öldü. Kanun 5 Haziran'da değişti. Suç tarihi?",
+    "o": [
+     "31 Mayıs",
+     "5 Haziran",
+     "10 Haziran",
+     "Hüküm tarihi"
+    ],
+    "a": 0,
+    "x": "Hareket teorisi: hareketin yapıldığı an esastır.",
+    "b": "b5"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Suç türünü suç tarihiyle eşleştir",
+    "c": [
+     [
+      "Kesintisiz suç",
+      "Kesinti anı"
+     ],
+     [
+      "Zincirleme suç",
+      "Son suçun anı"
+     ],
+     [
+      "İhmali suç",
+      "Yapman gereken an"
+     ],
+     [
+      "Teşebbüs",
+      "Son icra hareketi"
+     ]
+    ],
+    "x": "Her türün kendi saati vardır.",
+    "b": "b5"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Eski kanun: 1 yıl hapis + 90 TL. Yeni kanun: 2 yıl hapis + 20 TL. Hâkim 1 yıl + 20 TL verebilir mi?",
+    "o": [
+     "Evet, ikisi de lehe",
+     "Hayır, bu karma uygulamadır",
+     "Evet, sanık isterse",
+     "Yalnız istinafta"
+    ],
+    "a": 1,
+    "x": "İki kanunun lehe yanlarını birleştirmek üçüncü bir kanun yaratmaktır.",
+    "b": "b2"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Cezaevindeki ziyaret süresi kısaltıldı. Bu infaz rejimi kuralıdır ve ____ uygulanır.",
+    "a": "derhal",
+    "o": [
+     "ancak lehe ise",
+     "derhal",
+     "yeni hükümlülere"
+    ],
+    "x": "İnfaz rejimi lehe aleyhe bakılmadan uygulanır (TCK 7/3).",
+    "b": "b1"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "TCK 7/3 bakımından hangisi ötekilerden farklı?",
+    "o": [
+     "Erteleme",
+     "Koşullu salıverilme",
+     "Ziyaret süresi",
+     "Tekerrür"
+    ],
+    "a": 2,
+    "x": "Ötekiler istisnadır ve lehe kanun ilkesine bağlıdır. Ziyaret derhal uygulanır.",
+    "b": "b4"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Lehe kanunu bulma sırası",
+    "o": [
+     "Suç tarihini belirle",
+     "Havuza bütün kanunları koy",
+     "Her kanunu olaya bütün olarak uygula",
+     "Sonuçları karşılaştır",
+     "En lehe olanı seç"
+    ],
+    "x": "Havuzda ara kanun da vardır.",
+    "b": "b2"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Bir madde yürürlükten kaldırılmışsa o fiil artık suç değildir.",
+    "d": false,
+    "x": "Fiil başka bir maddede suçsa suç olmaya devam eder. İlga, suç olmaktan çıkarma demek değildir.",
+    "b": "b3"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Dört temel kural",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kural olarak suç tarihindeki kanun uygulanır; aleyhe kanun geçmişe yürümez, lehe kanun infaz bitene kadar geçmişe yürür.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "İlke",
+      "İçerik",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "**Geçmişe yürüme yasağı**",
+       "Suç yaratan ya da cezayı ağırlaştıran kanun geçmişe uygulanmaz",
+       "AY 38/1, **TCK 7/1**"
+      ],
+      [
+       "**Lehe kanun**",
+       "Fiilden sonra çıkan lehe kanun geçmişe yürür; infaz bitmedikçe hükümlü de yararlanır",
+       "**TCK 7/2**"
+      ],
+      [
+       "**Derhal uygulama**",
+       "İnfaz rejimi lehe de aleyhe de hemen uygulanır",
+       "**TCK 7/3**"
+      ],
+      [
+       "**İleriye yürüme**",
+       "Geçici ve süreli kanunlar kendi dönemlerinin suçlarına uygulanmaya devam eder",
+       "**TCK 7/4**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yayımlanıp **yürürlüğe girmemiş** kanun dikkate alınmaz. Lehe kanun yargılama, kesinleşme, infaz ve koşullu salıverme aşamasında da uygulanır; infazın bitmesine **bir gün** kalsa bile hükümlü salıverilir."
+    },
+    {
+     "t": "p",
+     "x": "Geçici kanun neden ileriye yürür? Olayın ağırlığı **kendi zamanına** göre ölçülür, kanunun otoritesi korunur, **kaçabilen** fail yakalanandan avantajlı olamaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 38/1",
+     "b": "Geçmişe yürüme yasağı",
+     "x": "Madde özü: kimse işlediği zaman suç sayılmayan fiilden cezalandırılamaz, o zamanki cezadan ağırı verilemez."
+    },
+    {
+     "m": "TCK 7",
+     "b": "Zaman bakımından uygulama",
+     "x": "Madde özü: 7/1 suç sayılmayan ya da sayılmaktan çıkan fiile ceza yok; 7/2 lehe kanun uygulanır ve infaz olunur; 7/3 infaz rejimi derhal (erteleme, koşullu salıverilme, tekerrür hariç); 7/4 geçici ve süreli kanun."
+    }
+   ],
+   "karistirma": [
+    "Sonradan ilga edilmek bir kanunu geçici kanun yapmaz."
+   ],
+   "kanca": "7/1 yasak, 7/2 lehe, 7/3 infaz, 7/4 geçici.",
+   "sinav": "“TCK 7'deki dört kuralı birer cümleyle açıklayın.”",
+   "yokla": {
+    "q": "Lehe kanun hangi ana kadar uygulanır?",
+    "c": "İnfaz bitene kadar."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Lehe kanun nasıl bulunur?",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İki kanun somut olaya ayrı ayrı ve bütün olarak uygulanır, sonuçlar karşılaştırılır; hükümler karıştırılmaz.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Fiili **suç olmaktan çıkaran**, **adli para cezası** öngören ya da **daha az ceza** öngören kanun lehedir.",
+      "Üst sınır aynıysa **alt sınırı az** olan lehedir.",
+      "Alt sınır aynıysa **üst sınırı az** olan lehedir.",
+      "İki sınır da farklıysa tartışmalı; yazara göre **alt sınırı az** olan."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Havuz**: suç tarihindeki kanun ve sonraki bütün kanunlar, **ara kanun** dahil. Alt-üst sınırın yanında erteleme, HAGB, seçenek yaptırım ve zamanaşımına da bakılır."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Karma ve çapraz uygulama",
+     "sol": "Karma uygulama",
+     "sag": "Çapraz uygulama",
+     "sat": [
+      [
+       "Nedir?",
+       "Aynı aşamada iki kanunun lehe hükümlerini birleştirme",
+       "Hükme kadar bir kanun, infaz için öbürü"
+      ],
+      [
+       "İzin var mı?",
+       "Yasak (5252 s. K. 9/3)",
+       "Mümkün"
+      ],
+      [
+       "Neden?",
+       "Üçüncü bir kanun yaratmak olur",
+       "Aşamalar ayrıdır"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "5252 s. K. 9/3",
+     "b": "Karma uygulama yasağı",
+     "x": "Madde özü: lehe hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanıp ortaya çıkan sonuçlar karşılaştırılarak belirlenir."
+    }
+   ],
+   "karistirma": [
+    "Hapsi bir kanundan, para cezasını ötekinden alamazsın."
+   ],
+   "kanca": "Paket olarak al, paket olarak karşılaştır.",
+   "sinav": "Olayda iki kanunun ceza sınırları verilir: “Hangisi lehedir?”",
+   "yokla": {
+    "q": "Karma uygulama neden yasaktır?",
+    "c": "İki kanunun lehe parçalarını birleştirmek, kanun koyucunun yapmadığı üçüncü bir kanun yaratır."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "İlga başka, suç olmaktan çıkarma başka",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Bir hüküm kaldırılsa da aynı fiil başka bir maddede suçsa fiil suç olmaya devam eder; o zaman yalnız lehe kanun karşılaştırması yapılır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bunun adı **haksızlığın sürekliliğidir**: maddenin adı ya da yeri değişmiş olabilir, bakman gereken fiilin yeni kanunda **herhangi bir** suç tipine uyup uymadığıdır. Uyuyorsa TCK 7/1 (cezasızlık) değil **7/2** uygulanır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Çevre K. 20/A senaryosu",
+      "Lehe kanun",
+      "Yerel mahkeme (20/A, 5 yıl)",
+      "Yargıtay (181)"
+     ],
+     "sat": [
+      [
+       "20/A **2–5 yıl**, ilga",
+       "**TCK 181** (6 ay–2 yıl)",
+       "Hatalı",
+       "**İsabetli**"
+      ],
+      [
+       "20/A **3 ay–1 yıl**, ilga",
+       "**20/A** (kalkmış olsa da)",
+       "Kanun doğru, 5 yıl hatalı",
+       "İsabetsiz"
+      ],
+      [
+       "20/A 2006'da 3 ay–1 yıla **değiştirildi**",
+       "**Değişik 20/A**",
+       "Hatalı",
+       "İsabetsiz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kalkmış lehe kanun uygulanır; ağır olan yeni kanun **geriye yürüyemez**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 181/1",
+     "b": "Çevrenin kasten kirletilmesi",
+     "x": "Madde özü: teknik usullere aykırı ve çevreye zarar verecek şekilde atığı toprağa, suya, havaya kasten vermek; 6 ay–2 yıl hapis."
+    }
+   ],
+   "karistirma": [
+    "“İlga edildi, öyleyse ceza yok” deme. Önce “aynı fiil başka maddede suç mu?” diye sor."
+   ],
+   "kanca": "Madde ölür, suç başka maddede yaşar.",
+   "sinav": "Okul pratiği: “20/A'nın cezası 3 ay–1 yıl olsaydı cevabınız değişir miydi?”",
+   "yokla": {
+    "q": "İlga edilmiş kanun uygulanabilir mi?",
+    "c": "Evet, suç tarihindeki lehe kanunsa ve fiil suç olmaya devam ediyorsa."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Özel durumlar",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İnfaz, güvenlik tedbiri, kabahat, kovuşturma şartı ve zamanaşımı değişikliklerinin her birinin kendi zaman kuralı vardır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Değişiklik",
+      "Kural"
+     ],
+     "sat": [
+      [
+       "Genel infaz rejimi (**ziyaret**, disiplin)",
+       "**Derhal** uygulanır, aleyhe olsa da (7/3)"
+      ],
+      [
+       "**Koşullu salıverilme, erteleme, tekerrür**",
+       "7/3'ün istisnası: **lehe kanun** (7/2)"
+      ],
+      [
+       "Yeni **güvenlik tedbiri**",
+       "Aleyhedir; geçmişe yürümez. Tedbirin infaz rejimi derhal uygulanabilir"
+      ],
+      [
+       "**Kabahat**",
+       "İhdas, kaldırma, değiştirmede TCK kuralları; infazda derhal (KK 5/1)"
+      ],
+      [
+       "Kovuşturma şartı (**şikâyet**)",
+       "Lehe olan; şikâyet süresi yeni kanunla başlar"
+      ],
+      [
+       "**Zamanaşımı**",
+       "Yazara göre maddi hukuk; lehe olan (AY 38/2)"
+      ],
+      [
+       "**AYM iptali**",
+       "Geriye yürümez (AY 153/5)"
+      ],
+      [
+       "**İçtihat değişikliği**",
+       "Hükümlü lehine sonuç doğurmaz (eleştirilir)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ölçüt: değişiklik hükümlünün içeride **ne kadar** kalacağını etkiliyorsa lehe kanun, **nasıl** kalacağını etkiliyorsa derhal uygulama."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 7/3",
+     "b": "İnfazda derhal uygulama",
+     "x": "Madde özü: hapis cezasının ertelenmesi, koşullu salıverilme ve tekerrür dışında infaz rejimine ilişkin hükümler derhal uygulanır."
+    },
+    {
+     "m": "KK 5",
+     "b": "Kabahatte zaman",
+     "x": "Madde özü: TCK'nın zaman kuralları kabahatte de geçerlidir; yaptırımın yerine getirilmesinde derhal uygulama esastır."
+    },
+    {
+     "m": "AY 153/5",
+     "b": "İptal kararının etkisi",
+     "x": "Madde özü: AYM'nin iptal kararları geriye yürümez."
+    }
+   ],
+   "karistirma": [
+    "Yeni güvenlik tedbiri ile var olan tedbirin infaz rejimi farklıdır: birincisi geriye yürümez, ikincisi derhal uygulanabilir."
+   ],
+   "kanca": "Ne kadar → lehe. Nasıl → derhal.",
+   "sinav": "Okul pratiği: ziyaret süresi ve koşullu salıverilme oranı aynı anda değişir; ikisini ayır.",
+   "yokla": {
+    "q": "Koşullu salıverilme infaz kurumu değil mi, neden derhal uygulanmaz?",
+    "c": "İçeride geçecek süreyi belirler; 7/3 onu açıkça istisna tutar, 7/2 uygulanır."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Suç ne zaman işlenmiş sayılır?",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hangi kanunun uygulanacağını suçun işlendiği an belirler; kural hareket teorisidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Suç türü",
+      "Suç tarihi"
+     ],
+     "sat": [
+      [
+       "Ani suç",
+       "**Hareketin** yapıldığı an"
+      ],
+      [
+       "Hareket ile netice ayrık",
+       "**Hareket teorisi**: hareketin yapıldığı an"
+      ],
+      [
+       "Kesintisiz (mütemadi)",
+       "**Kesintinin** gerçekleştiği an"
+      ],
+      [
+       "Zincirleme",
+       "**Son suçun** işlendiği an"
+      ],
+      [
+       "İhmali",
+       "Harekette **bulunulması gereken** an"
+      ],
+      [
+       "Teşebbüs",
+       "**Son icra** hareketi"
+      ],
+      [
+       "Objektif cezalandırılabilme şartı",
+       "**Şartın** gerçekleştiği an (yazar ve Yargıtay)"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Okul pratiği: suç tarihi hangisi?",
+     "nokta": [
+      {
+       "z": "30.5.2005",
+       "b": "Kaçırma başlar",
+       "x": "765 s. eTCK yürürlükte"
+      },
+      {
+       "z": "1.6.2005",
+       "b": "5237 s. TCK yürürlüğe girer",
+       "x": "109/2: 2–7 yıl"
+      },
+      {
+       "z": "1–6.6.2005",
+       "b": "Alıkoyma sürüyor",
+       "x": "Fail durumu iradesiyle sürdürür"
+      },
+      {
+       "z": "6.6.2005",
+       "b": "Yakalanma",
+       "x": "Kesinti = suç tarihi"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kesintisiz suç yeni kanun döneminde biterse yeni kanun **aleyhe olsa bile** uygulanır. Bu **geriye yürüme değildir**; fail durumu yeni kanundan sonra da sürdürmüştür. Zamanaşımı da aynı mantıkla başlar (**TCK 66/6**)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 109",
+     "b": "Kişiyi hürriyetinden yoksun kılma",
+     "x": "Madde özü: temel şekil 1–5 yıl; cebir, tehdit veya hile kullanılırsa 109/2 uyarınca 2–7 yıl hapis."
+    },
+    {
+     "m": "TCK 66/6",
+     "b": "Zamanaşımının başlangıcı",
+     "x": "Madde özü: kesintisiz suçta kesinti günü, zincirleme suçta son suç günü, teşebbüste son hareket günü esas alınır."
+    }
+   ],
+   "karistirma": [
+    "Netice sonradan gerçekleşse de suç tarihi hareket anıdır: ateş 31 Mayıs, ölüm 10 Haziran → 31 Mayıs."
+   ],
+   "kanca": "Ani – hareket – kesinti – son suç – yükümlülük anı – son icra – şart.",
+   "sinav": "Okul pratiği: “(K)'nın fiilini zaman bakımından uygulama açısından değerlendiriniz.”",
+   "yokla": {
+    "q": "Kesintisiz suçta yeni kanun aleyhe ise uygulanır mı?",
+    "c": "Evet; suç yeni kanun döneminde işlenmiş sayılır, geriye yürüme yoktur."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I (27.10.2026)",
+   "b": "b3",
+   "baslik": "Tavuk çiftliği ve kaldırılan madde",
+   "olay": "Tavuk çiftliği işleten (A), atıkların dereye boşaltılması talimatını verir; işletmeyi 2004'te kapatır. Yerel mahkeme, 2002'de Çevre Kanunu'na eklenip 2006'da ilga edilen 20/A (2–5 yıl) uyarınca 5 yıl hapis verir. Yargıtay, yürürlükteki TCK 181'in (6 ay–2 yıl) lehe olduğu gerekçesiyle bozar.",
+   "sorular": [
+    {
+     "s": "Mahkemelerin kararlarını değerlendir.",
+     "kural": "Fiil sonraki kanunda da suçsa ilga suç olmaktan çıkarma değildir; lehe kanun uygulanır (TCK 7/2).",
+     "uygula": "TCK 181 aynı fiili suç sayar. Alt ve üst sınırı 20/A'dan düşüktür, öyleyse lehedir.",
+     "sonuc": "Yerel mahkeme hatalı, Yargıtay isabetli. Ceza 181'e göre belirlenir.",
+     "dikkat": ""
+    },
+    {
+     "s": "20/A'nın cezası 3 ay–1 yıl olsaydı?",
+     "kural": "Suç tarihindeki lehe kanun, kalkmış olsa da uygulanır; ağır kanun geriye yürüyemez (AY 38/1).",
+     "uygula": "20/A bu kez 181'den lehedir. İlga fiili suç olmaktan çıkarmaz.",
+     "sonuc": "Cevap değişir: 20/A uygulanır. Yerel mahkemenin kanun seçimi doğru, ama 5 yıl verilemez. Yargıtay'ın gerekçesi isabetsiz.",
+     "dikkat": ""
+    },
+    {
+     "s": "20/A ilga yerine 3 ay–1 yıla değiştirilseydi?",
+     "kural": "Suç tarihindeki kanun ile sonraki bütün kanunlar karşılaştırılır.",
+     "uygula": "Havuz: eski 20/A, TCK 181, değişik 20/A. En lehe olan değişik 20/A'dır.",
+     "sonuc": "Cevap değişir: değişik 20/A geriye yürür. İki mahkeme de isabetsizdir.",
+     "dikkat": "İkinci şıkta lehe olan suç tarihindeki kanun, üçüncüde sonradan gelen kanundur."
+    }
+   ],
+   "akil": "Havuza hepsini at, en hafifini bütün olarak çek."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay II (27.10.2026)",
+   "b": "b5",
+   "baslik": "Yazlıkta bir hafta",
+   "olay": "(K), evlenmek istediği (L)'yi 30 Mayıs 2005'te evinden kaçırıp zorla yazlığına götürür ve bir hafta tutar. 6 Haziran 2005'te yakalanırlar. eTCK 429: evlenme maksadıyla cebirle kadın kaçırma, 3–10 yıl ağır hapis. TCK 109/2: cebirle hürriyetten yoksun kılma, 2–7 yıl.",
+   "sorular": [
+    {
+     "s": "(K)'nın fiilini zaman bakımından uygulama açısından değerlendir.",
+     "kural": "Kesintisiz suç kesinti anında işlenmiş sayılır. Fiil yeni kanunda da suçsa suç olmaktan çıkma yoktur (TCK 7/1).",
+     "uygula": "Alıkoyma 6.6.2005'te bitti; o gün 1.6.2005'te yürürlüğe giren 5237 s. TCK uygulanıyordu. Fiil 109'un unsurlarını karşılar; “zorla” cebirdir.",
+     "sonuc": "TCK 109/2 (2–7 yıl) uygulanır. Bu geriye yürüme değildir.",
+     "dikkat": "109/2 zaten eTCK 429'dan lehedir; 7/2 de aynı sonucu verir."
+    }
+   ],
+   "akil": "Takvim kapının kapandığı güne değil, açıldığı güne bakar."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay III (27.10.2026)",
+   "b": "b4",
+   "baslik": "Ziyaret kısaldı, tahliye uzadı",
+   "olay": "12 yıl hapis cezası alan (H), infazın 5. yılındadır. Ziyaret süresinin üst sınırı 1,5 saatten 1 saate iner. Koşullu salıverilme oranı “yarısı”ndan “üçte ikisi”ne çıkar. Mahkeme, infazda derhal uygulama geçerli diyerek ikisini de (H)'ye uygular.",
+   "sorular": [
+    {
+     "s": "Ziyaret süresi kararı doğru mu?",
+     "kural": "İnfaz rejimi hükümleri derhal uygulanır (TCK 7/3).",
+     "uygula": "Ziyaret, kurumdaki yaşamı düzenler; kalınacak süreyi değiştirmez ve istisnalar arasında değildir.",
+     "sonuc": "Aleyhe olsa da derhal uygulanır. Mahkeme isabetli.",
+     "dikkat": ""
+    },
+    {
+     "s": "Koşullu salıverilme kararı doğru mu?",
+     "kural": "Koşullu salıverilme 7/3'te açıkça istisnadır; lehe kanun uygulanır (7/2).",
+     "uygula": "Eski kural 12 × 1/2 = 6 yıl, yeni kural 12 × 2/3 = 8 yıl. Yeni kural aleyhedir.",
+     "sonuc": "Eski kural uygulanır; (H) iyi hâlliyse 6 yıl sonra yararlanabilir. Mahkeme isabetsiz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Nasıl → derhal; ne kadar → lehe."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay II, c (10.11.2026)",
+   "b": "b1",
+   "baslik": "Yangından sonra çıkan kanun",
+   "olay": "Otel işleten (O), yangın sistemlerinin bakımını iki yıl yaptırmaz; o tarihte bu yalnız idari para cezası gereken bir kabahattir. Yangın çıkar, üç kişi ölür. Kısa süre sonra bu ihmali 1–3 yıl hapisle suç sayan yeni kanun yürürlüğe girer.",
+   "sorular": [
+    {
+     "s": "İlgililerin ceza sorumluluğu değişir mi?",
+     "kural": "İşlendiği zaman suç sayılmayan fiil sonraki kanunla cezalandırılamaz (AY 38/1, TCK 7/1).",
+     "uygula": "Bakımsızlık yeni kanundan öncedir; o gün kabahattir. Öldürme suçları ise fiil tarihinde zaten vardır.",
+     "sonuc": "Değişmez. (O)'ya bakımsızlık için yalnız kabahat hükmü uygulanır; herkesin öldürme suçlarından sorumluluğu aynı kalır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Yangından sonra yazılan kanun, yangını yargılamaz."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Son tekrar · Konu 2 olayı",
+   "b": "b2",
+   "baslik": "Kahvede “katil” sözü",
+   "olay": "Ali, 01.01.2007'de Veli'ye “katil” der. Suçun cezası o gün 1 yıl hapis ve 90 TL'dir; 05.01.2007'de yürürlüğe giren kanunla 2 yıl hapis ve 20 TL olur. Veli'nin iftira suçu ise resen kovuşturulurken 01.09.2007'de şikâyete bağlanır.",
+   "sorular": [
+    {
+     "s": "Ali'ye hangi kanun uygulanır?",
+     "kural": "Suç tarihindeki kanun ile sonraki farklıysa lehe olan uygulanır (TCK 7/2); karma uygulama yasaktır.",
+     "uygula": "Hapis bakımından eski, para cezası bakımından yeni kanun lehedir. Her kanun bütün olarak uygulanıp sonuçlar karşılaştırılır.",
+     "sonuc": "Hapsi birinden, parayı ötekinden almak yasaktır; lehe olan kanun bütün olarak uygulanır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Şikâyete bağlanma Veli'yi etkiler mi?",
+     "kural": "Kovuşturma şartında da lehe olan uygulanır.",
+     "uygula": "Şikâyet şartı Veli'nin lehinedir. Kovuşturma başlamamışsa şikâyetsiz başlanamaz; başlamışsa şikâyet beklenir.",
+     "sonuc": "Şikâyet olmazsa düşme kararı verilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Tek paket seç."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Son tekrar · Konu 1 olayı",
+   "b": "b5",
+   "baslik": "Bir yıl sonra ortaya çıkan hastalık",
+   "olay": "Faik, bulaşanlarda bir yıl sonra hastalığa yol açan bir virüs yayar. Kanun koyucu bunun üzerine yaralamaya “virüs yayma” nitelikli halini ekler. Hastalık, hüküm yürürlüğe girdikten çok sonra ortaya çıkar.",
+   "sorular": [
+    {
+     "s": "Faik yeni nitelikli halden cezalandırılır mı?",
+     "kural": "Aleyhe kanun geçmişe yürümez (AY 38, TCK 7). Suç tarihi hareketin yapıldığı andır.",
+     "uygula": "Virüs yeni hükümden önce yayılmıştır. Neticenin yeni kanun döneminde ortaya çıkması sonucu değiştirmez.",
+     "sonuc": "Yeni hükme göre cezalandırılamaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Netice gecikir, suç tarihi gecikmez."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Olay I (27.10.2026)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A) 2004'e kadar atıkları dereye boşaltır. O günkü Çevre K. 20/A'nın cezası 3 ay–1 yıldır; madde 2006'da ilga edilir. Yürürlükteki TCK 181 aynı fiile 6 ay–2 yıl öngörür.",
+   "s": "Hangi kanun uygulanır?",
+   "c": [
+    {
+     "x": "TCK 181 uygulanır. 20/A yürürlükten kalktığından [[ilga edilmiş bir kanuna dayanarak ceza verilemez]]. Fiil hâlâ suç olduğuna göre hâkim hüküm günündeki kanunla bağlıdır.",
+     "d": false,
+     "n": "İlga edilmiş olsa da suç tarihindeki lehe kanun uygulanır (7/2)."
+    },
+    {
+     "x": "20/A uygulanır. Fiil TCK 181'de suç olmaya devam ettiğinden ilga onu cezasız kılmaz. 20/A daha lehedir; ağır olan 181 geriye yürüyemez (TCK 7/2, AY 38/1).",
+     "d": true,
+     "n": "Haksızlığın sürekliliği + lehe kanun + geriye yürüme yasağı."
+    },
+    {
+     "x": "Hiçbiri uygulanmaz. 20/A ilga edildiği için [[fiil suç olmaktan çıkmıştır]] (TCK 7/1); TCK 181 ise suç tarihinden sonra yürürlüğe girdiğinden aleyhe olarak geriye yürütülemez.",
+     "d": false,
+     "n": "Aynı fiil 181'de suçtur; ilga suç olmaktan çıkarma değildir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Olay II (27.10.2026)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(K), (L)'yi 30.5.2005'te zorla kaçırır ve 6.6.2005'e kadar tutar. 5237 sayılı TCK 1.6.2005'te yürürlüğe girer.",
+   "s": "Hangi kanun uygulanır, neden?",
+   "c": [
+    {
+     "x": "5237 s. TCK uygulanır, çünkü [[lehe kanun geriye yürür]]. Suç 30.5.2005'te işlenmiştir; yeni kanun ağır olsaydı eski kanun uygulanır, (K) eTCK 429'dan cezalandırılırdı.",
+     "d": false,
+     "n": "Suç tarihi kesinti anıdır; yeni kanun aleyhe olsa da uygulanırdı."
+    },
+    {
+     "x": "eTCK 429 uygulanır. Suç, kaçırmanın yapıldığı [[30.5.2005'te tamamlanmıştır]]; yeni kanunun uygulanması geçmişe yürüme olur ve AY 38/1'e aykırı düşer.",
+     "d": false,
+     "n": "Kesintisiz suç başladığı anda değil, kesintinin gerçekleştiği anda işlenmiş sayılır."
+    },
+    {
+     "x": "5237 s. TCK uygulanır. Suç kesintisizdir ve kesintinin gerçekleştiği 6.6.2005'te işlenmiş sayılır. Bu geriye yürüme değildir. Cebir olduğu için 109/2 uygulanır.",
+     "d": true,
+     "n": "Suç tarihi, gerekçe ve doğru fıkra bir arada."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Olay III (27.10.2026)",
+   "b": "b4",
+   "zor": 2,
+   "olay": "12 yıl hapis cezasının 5. yılında ziyaret süresi kısaltılır ve koşullu salıverilme oranı 1/2'den 2/3'e çıkarılır.",
+   "s": "İki değişiklik (H)'ye uygulanır mı?",
+   "c": [
+    {
+     "x": "Ziyaret kısaltması derhal uygulanır, çünkü infaz rejimidir (TCK 7/3). Koşullu salıverilme ise 7/3'ün istisnasıdır; lehe olan eski oran uygulanır ve (H) 6 yıl sonra yararlanabilir.",
+     "d": true,
+     "n": "İki değişikliği ayrı kurala bağlıyor ve süreyi hesaplıyor."
+    },
+    {
+     "x": "İkisi de uygulanır. İnfaza ilişkin kurallarda [[lehe aleyhe ayrımı hiç yapılmaz]] (TCK 7/3); bu nedenle (H) hem kısa ziyaret süresine hem de 8 yıllık koşullu salıverilme eşiğine tabi olur.",
+     "d": false,
+     "n": "7/3 erteleme, koşullu salıverilme ve tekerrürü istisna tutar."
+    },
+    {
+     "x": "İkisi de uygulanmaz. Her iki değişiklik (H)'nin aleyhinedir ve [[aleyhe hiçbir kural geçmişe yürümez]] (TCK 7/1); (H) eski ziyaret süresinden ve eski orandan yararlanmaya devam eder.",
+     "d": false,
+     "n": "İnfaz rejimi (ziyaret) aleyhe olsa da derhal uygulanır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 3 · Olay II, c (10.11.2026)",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Yangın sistemlerinin bakımını yaptırmamak fiil tarihinde kabahattir. Yangında üç kişi ölür. Sonra çıkan kanun bu ihmali suç yapar.",
+   "s": "İşletmeci (O) yeni suçtan cezalandırılır mı?",
+   "c": [
+    {
+     "x": "Cezalandırılır. Fiil daha önce de hukuka aykırıydı; [[kabahatin suça dönüşmesi yeni bir yasak getirmez]]. Bu nedenle geçmişe yürüme yasağı değil, derhal uygulama kuralı geçerlidir.",
+     "d": false,
+     "n": "Kabahatin suça çevrilmesi aleyhe kanundur; geçmişe yürümez."
+    },
+    {
+     "x": "Cezalandırılmaz. Yeni suç tanımı önceki fiile uygulanamaz (AY 38/1, TCK 7/1); bakımsızlık için kabahat hükmü uygulanır. Ölümlerden doğan sorumluluk fiil tarihindeki kanuna göre aynen sürer.",
+     "d": true,
+     "n": "Yeni suçu dışlıyor, öldürme sorumluluğunu koruyor."
+    },
+    {
+     "x": "Cezalandırılmaz. Yeni kanun geriye yürümediğinden [[(O) olaydan hiçbir şekilde sorumlu tutulamaz]]; bakımsızlık o tarihte suç değildi ve ölümler de bu cezasız ihmalin sonucudur.",
+     "d": false,
+     "n": "Öldürme suçları fiil tarihinde vardı; o sorumluluk aynen kalır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Son tekrar · Konu 2 olayı",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Suç tarihinde ceza 1 yıl hapis ve 90 TL; sonradan 2 yıl hapis ve 20 TL olur.",
+   "s": "Hâkim ne yapar?",
+   "c": [
+    {
+     "x": "1 yıl hapis ve 20 TL'ye hükmeder. Lehe kanun ilkesi [[failin lehine olan her hükmün ayrı ayrı seçilmesini]] gerektirir; böylece hapis eski kanundan, para cezası yeni kanundan alınır.",
+     "d": false,
+     "n": "Bu karma uygulamadır; 5252 s. K. 9/3'e aykırıdır."
+    },
+    {
+     "x": "Her zaman yeni kanunu uygular. Kanun değişikliği [[kanun koyucunun son iradesini gösterdiğinden]] iki kanun arasında karşılaştırma yapılmaz; fail 2 yıl hapis ve 20 TL para cezası alır.",
+     "d": false,
+     "n": "Yeni kanun yalnız lehe ise uygulanır; karşılaştırma zorunludur."
+    },
+    {
+     "x": "Her iki kanunu olaya bütün olarak uygular, sonuçları karşılaştırır ve lehe olanı tümüyle seçer. Hapsi birinden, para cezasını ötekinden alamaz; bu yasak olan karma uygulamadır.",
+     "d": true,
+     "n": "Bütün olarak karşılaştırma + karma yasağı."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Suç tarihi",
+   "b": "b5",
+   "zor": 1,
+   "olay": "(A) 31 Mayıs'ta (B)'ye ateş eder. (B) 10 Haziran'da ölür. Öldürmenin cezası 5 Haziran'da ağırlaştırılır.",
+   "s": "Hangi kanun uygulanır?",
+   "c": [
+    {
+     "x": "31 Mayıs'taki kanun uygulanır. Hareket teorisine göre suç, hareketin yapıldığı anda işlenmiş sayılır. Neticenin sonra gerçekleşmesi ağır kanunun uygulanmasını sağlamaz.",
+     "d": true,
+     "n": "Hareket teorisi + aleyhe kanunun yürümemesi."
+    },
+    {
+     "x": "5 Haziran'daki kanun uygulanır. Öldürme neticeli suçtur ve [[ölüm gerçekleşmeden işlenmiş sayılmaz]]; netice yeni kanun döneminde doğduğundan geriye yürüme sorunu yoktur.",
+     "d": false,
+     "n": "Suç tarihi netice anı değil hareket anıdır."
+    },
+    {
+     "x": "5 Haziran'daki kanun uygulanır. Yaralama ile ölüm arasındaki süreç [[kesintisiz suç sayılır]] ve kesinti ölümle gerçekleşir; bu yüzden aleyhe olan yeni kanun uygulanabilir.",
+     "d": false,
+     "n": "Öldürme ani suçtur; kesintisizlik failin iradesiyle süren hukuka aykırı durum ister."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I (27.10.2026)",
+   "b": "b3",
+   "on": "20/A (2–5 yıl) ilga edildi, TCK 181 (6 ay–2 yıl) aynı fiili suç sayıyor. Hangisi?",
+   "arka": [
+    "TCK 181; lehedir (7/2).",
+    "İlga fiili suç olmaktan çıkarmaz.",
+    "20/A ile 5 yıl veren yerel mahkeme hatalı, bozan Yargıtay isabetli."
+   ],
+   "hatirla": "Madde ölür, suç yaşar"
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I, b (27.10.2026)",
+   "b": "b3",
+   "on": "20/A 3 ay–1 yıl olsaydı?",
+   "arka": [
+    "20/A uygulanır: kalkmış ama suç tarihindeki lehe kanun.",
+    "Ağır olan 181 geriye yürüyemez (AY 38/1).",
+    "5 yıl yine verilemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I, c (27.10.2026)",
+   "b": "b3",
+   "on": "20/A ilga yerine 3 ay–1 yıla değiştirilseydi?",
+   "arka": [
+    "Değişik 20/A geriye yürür.",
+    "Havuz: eski 20/A, 181, yeni 20/A; en lehe yenisi.",
+    "İki mahkeme de isabetsiz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay II (27.10.2026)",
+   "b": "b5",
+   "on": "30.5.2005'te kaçırma, 6.6.2005'te yakalanma. Hangi kanun?",
+   "arka": [
+    "TCK 109/2 (2–7 yıl).",
+    "Kesintisiz suç: suç tarihi kesinti anı, 6.6.2005.",
+    "Geriye yürüme değil; aleyhe olsa da uygulanırdı."
+   ],
+   "hatirla": "Kapının açıldığı gün"
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay III (27.10.2026)",
+   "b": "b4",
+   "on": "Ziyaret süresinin kısaltılması hükümlüye uygulanır mı?",
+   "arka": [
+    "Evet, derhal (TCK 7/3).",
+    "İnfaz rejimi; aleyhe olması önemsiz."
+   ],
+   "hatirla": "Nasıl → derhal"
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay III (27.10.2026)",
+   "b": "b4",
+   "on": "Koşullu salıverilme 1/2'den 2/3'e çıktı. 12 yıllık hükümlü ne zaman yararlanır?",
+   "arka": [
+    "6 yıl sonra; eski lehe oran uygulanır.",
+    "7/3'ün istisnası, 7/2 uygulanır."
+   ],
+   "hatirla": "Ne kadar → lehe"
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay II, c (10.11.2026)",
+   "b": "b1",
+   "on": "Kabahat, olaydan sonra suça çevrildi. Fail yeni suçtan cezalandırılır mı?",
+   "arka": [
+    "Hayır (AY 38/1, TCK 7/1).",
+    "Fiil tarihindeki kabahat hükmü uygulanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b4",
+   "on": "7/3'ün üç istisnası?",
+   "arka": [
+    "Erteleme",
+    "Koşullu salıverilme",
+    "Tekerrür"
+   ],
+   "hatirla": "Süreyi değiştiren üçlü"
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b2",
+   "on": "Karma ile çapraz uygulama?",
+   "arka": [
+    "Karma: aynı aşamada iki kanunun lehe hükümlerini birleştirme; yasak (5252 s. K. 9/3).",
+    "Çapraz: hükme kadar bir kanun, infazda öbürü; mümkün."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b5",
+   "on": "Kesintisiz, zincirleme, ihmali suç ve teşebbüste suç tarihi?",
+   "arka": [
+    "Kesintisiz: kesinti anı",
+    "Zincirleme: son suç",
+    "İhmali: yükümlülük anı",
+    "Teşebbüs: son icra hareketi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b1",
+   "on": "Geçici kanun neden ileriye yürür?",
+   "arka": [
+    "Olay kendi zamanına göre ölçülür.",
+    "Kanunun otoritesi korunur.",
+    "Kaçabilen fail avantajlı olamaz (TCK 7/4)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b4",
+   "on": "Yeni güvenlik tedbiri ve AYM iptali geçmişe yürür mü?",
+   "arka": [
+    "Yeni güvenlik tedbiri: hayır, aleyhedir.",
+    "AYM iptali: hayır (AY 153/5)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
