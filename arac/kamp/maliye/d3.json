@@ -276,7 +276,7 @@
     {
      "t": "ul",
      "items": [
-      "Ekonomiyi dengeye getiren **tanrısal bir düzen** vardır. Müdahale edilmezse kendiliğinden işler.",
+      "Ekonomiyi dengeye getiren **tanrısal bir güçtür**. Müdahale edilmezse kendiliğinden işler.",
       "Zenginliğin kaynağı dış ticaret fazlası değil **tarımsal üretimdir**. **Net hasıla** yalnız topraktan doğar.",
       "Öteki sektörler **kısırdır**. Bu yüzden **tarımdan tek ve dolaysız vergi** alınmalıdır.",
       "Yansıyan bütün vergiler sonunda **tarımsal üründe** kalır.",
@@ -394,7 +394,7 @@
     },
     {
      "t": "p",
-     "x": "**Jandarma devlet:** Devlet yalnız **savunma, adalet, iç ve dış güvenlik, diplomasi** görevlerini görür; **özel mülkiyeti** korur. Devlet **zorunlu bir fenadır**: kaynakları özel kesim kadar verimli kullanamaz, israf eder. Müdahale **en az düzeyde** kalmalıdır; temel rol **savunma, adalet ve yürütmenin** işleriyle sınırlıdır. Müdahale gerekirse **para politikası** tercih edilir."
+     "x": "**Jandarma devlet:** Devletin müdahalesi sınırlıdır, **yalnız güvenliği sağlar**. Tarafsız maliyede ona **diplomasi, adalet, iç ve dış güvenlik** bırakılır. **Yasa ve hukuk düzenini** sürdürerek **özel mülkiyeti** korur. Devlet **zorunlu bir fenadır**: kaynakları özel kesim kadar verimli kullanamaz, israf eder. Müdahale **en az düzeyde** kalmalıdır; temel rol **savunma, adalet ve yürütmenin** işleriyle sınırlıdır. Müdahale gerekirse **para politikası** tercih edilir."
     }
    ],
    "kanun": [],
@@ -500,10 +500,6 @@
       },
       {
        "b": "Özel yatırım azalır"
-      },
-      {
-       "b": "Kaynak verimsiz alana gider",
-       "x": "klasik görüş"
       }
      ]
     },
@@ -521,7 +517,7 @@
       "Kamu harcaması **düşük**",
       "Bütçe **denk**",
       "Harcamalar **dolaylı vergiyle** karşılanır",
-      "Borçlanma ekonomiyi **etkilemez**; açık gerekirse **uzun vadeli** borçla kapatılır"
+      "Borçlanma ekonomiyi **etkilemeyecek** biçimde yapılır; açık gerekirse **uzun vadeli** borçla kapatılır"
      ]
     },
     {
@@ -653,21 +649,22 @@
     },
     {
      "t": "sema",
-     "tip": "kars",
+     "tip": "harita",
      "ad": "Phillips eğrisi: enflasyon–işsizlik ilişkisi",
-     "sol": "Kısa dönem",
-     "sag": "Uzun dönem",
-     "sat": [
-      [
-       "Eğim",
-       "Negatif",
-       "Yatay eksene dik"
-      ],
-      [
-       "Enflasyon–işsizlik",
-       "Ters orantılı",
-       "Doğal işsizlik oranı vardır"
-      ]
+     "merkez": "Monetaristlere göre",
+     "kol": [
+      {
+       "b": "Kısa dönem",
+       "x": "negatif eğimli"
+      },
+      {
+       "b": "Uzun dönem",
+       "x": "yatay eksene dik"
+      },
+      {
+       "b": "Doğal işsizlik oranı",
+       "x": "stagflasyonu bununla açıklarlar"
+      }
      ]
     },
     {
@@ -932,7 +929,7 @@
       "Kamu harcaması düşük.",
       "Bütçe denk.",
       "Harcama dolaylı vergiyle karşılanır.",
-      "Borçlanma ekonomiyi etkilemez; açık gerekirse uzun vadeli borçla kapanır."
+      "Borçlanma ekonomiyi etkilemeyecek biçimde yapılır; açık gerekirse uzun vadeli borçla kapanır."
      ],
      "dikkat": ""
     }
@@ -1174,7 +1171,7 @@
      "n": "“Sabit” olan artış oranıdır; para arzı büyüme oranı kadar artar."
     },
     {
-     "x": "Enflasyon doğar. Bunun nedeni para arzı değil, özel sektörün istikrarsızlığıdır. Çözüm, [[harcamaları kısan ve vergileri artıran bir maliye politikasıdır]]; para arzı ikincil kalır.",
+     "x": "Enflasyon doğar. [[Bunun nedeni para arzı değil, özel sektörün istikrarsızlığıdır. Çözüm, harcamaları kısan ve vergileri artıran bir maliye politikasıdır]]; para arzı ikincil kalır.",
      "d": false,
      "n": "Monetariste göre özel sektör istikrarlıdır, neden para arzıdır; maliye politikası etkili araç değildir."
     }
@@ -1301,8 +1298,8 @@
    "b": "b3",
    "on": "Jandarma devlet ne yapar?",
    "arka": [
-    "Yalnız savunma, adalet, iç ve dış güvenlik, diplomasi.",
-    "Özel mülkiyeti korur, ekonomiye karışmaz."
+    "Müdahalesi sınırlıdır; yalnız güvenliği sağlar.",
+    "Klasiklerde devlete kalan işler: savunma, adalet, iç ve dış güvenlik, diplomasi; yasa düzenini ve özel mülkiyeti korur."
    ],
    "hatirla": ""
   },

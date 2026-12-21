@@ -22,7 +22,7 @@
    "kok": "Maliyenin amaçları",
    "dal": [
     {
-     "b": "Kıtlık",
+     "b": "Kıtlık: ilk üç soru",
      "x": "birincil ekonomik amaç",
      "alt": [
       "Ne? → tahsis",
@@ -32,7 +32,7 @@
     },
     {
      "b": "İstikrar",
-     "x": "ekonomik",
+     "x": "ekonomik; kıtlık sorularından",
      "alt": [
       "Tam istihdam",
       "Fiyat istikrarı"
@@ -40,7 +40,7 @@
     },
     {
      "b": "Büyüme ve kalkınma",
-     "x": "ekonomik",
+     "x": "ekonomik; kıtlık sorularından",
      "alt": [
       "Büyüme: sayı artar",
       "Kalkınma: yapı değişir"
@@ -89,7 +89,7 @@
       "Bölüşüm"
      ]
     ],
-    "x": "Üç soru da kıtlık sorununun parçasıdır.",
+    "x": "Kıtlık sorununu çözmek için aranan altı sorunun ilk üçüdür.",
     "b": "b1"
    },
    {
@@ -212,11 +212,15 @@
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Maliyenin birincil ekonomik amacı kıtlığı çözmektir; tahsis, teknoloji ve bölüşüm sorularında etkinlik aranır.",
+   "oz": "Maliyenin birincil ekonomik amacı kıtlığı çözmektir; bunun için altı soruya cevap aranır, ilk üçü burada.",
    "blocks": [
     {
      "t": "p",
      "x": "Ekonomik amaçta iki basamak vardır. **Birincil** amaç **kıtlık** sorununu çözmektir. **İkincil** amaçlar: kaynak tahsisi, üretim, bölüşüm, büyüme, kalkınma ve ekonomik istikrar."
+    },
+    {
+     "t": "p",
+     "x": "Kıtlığı çözmek için notta **altı soru** sıralanır: tahsis, teknoloji, bölüşüm, **istikrar**, **büyüme**, **kalkınma**. İlk üçünde etkinlik aranır; son üçü sonraki bölümlerde."
     },
     {
      "t": "tablo",
@@ -277,9 +281,9 @@
     "Tahsis “ne üretelim”, bölüşüm “kim alsın” sorusudur. Teşvik örneği tahsise girer."
    ],
    "kanca": "Ne–Nasıl–Kime → Tahsis–Teknoloji–Bölüşüm (T-T-B).",
-   "sinav": "Sınavda böyle sorulabilir: “Kıtlık sorununun çözümünde hangi sorulara cevap aranır?” Üç soru + her birinde etkinlik şartı.",
+   "sinav": "Sınavda böyle sorulabilir: “Kıtlık sorununun çözümünde hangi sorulara cevap aranır?” Altı soruyu say, ilk üçünde etkinlik şartını yaz.",
    "yokla": {
-    "q": "Kitaba bakmadan: üç soruda etkinlik ne zaman sağlanır?",
+    "q": "Kitaba bakmadan: ilk üç soruda etkinlik ne zaman sağlanır?",
     "c": "Tahsis: kaynak öncelikli ihtiyaca giderse. Teknoloji: en az maliyetle en çok hasıla. Bölüşüm: katkı oranında pay."
    }
   },
@@ -414,7 +418,7 @@
      "items": [
       "Tam istihdam **geniş anlamda**: **bütün** üretim faktörlerinin tam kullanımı.",
       "**Dar anlamda**: yalnız **emeğin** tam kullanımı.",
-      "Ölçü: **cari ücretle** çalışmak isteyen herkes iş buluyorsa, yani **gönülsüz işsizlik sıfırsa** tam istihdam vardır."
+      "Ölçü: **cari ücretle** çalışmak isteyen herkes iş buluyorsa, yani **gönülsüz (gayri iradi) işsizlik sıfırsa** tam istihdam vardır."
      ]
     },
     {
@@ -501,7 +505,7 @@
    "blocks": [
     {
      "t": "p",
-     "x": "**Fiyat istikrarı:** Fiyatlar **genel düzeyinin** düşme ya da yükselme eğiliminde olmamasıdır. Şartı **toplam talep = toplam arz**. Talep fazlası da talep eksikliği de **sıfır** olmalıdır."
+     "x": "**Fiyat istikrarı:** Fiyatlar **genel düzeyinin** düşme ya da yükselme eğiliminde olmamasıdır. Şartı **toplam talep = toplam arz**. Talep fazlası (arz eksikliği) da talep eksikliği (arz fazlası) da **sıfır** olmalıdır."
     },
     {
      "t": "tablo",
@@ -788,16 +792,17 @@
    "tur": "not",
    "kaynak": "Vize notu · s. 1–2",
    "b": "b1",
-   "baslik": "Kıtlık sorununun üç sorusu",
+   "baslik": "Kıtlık sorununun soruları",
    "olay": "",
    "sorular": [
     {
-     "s": "Kıtlık sorununu çözmek için hangi üç soruya cevap aranır? Her birinde etkinlik ne zaman sağlanır?",
+     "s": "Kıtlık sorununu çözmek için hangi sorulara cevap aranır? Etkinlik ne zaman sağlanır?",
      "cevap": [
       "**Tahsis (ne, ne kadar):** Kıt kaynak en öncelikli ihtiyaçlara dağıtılmışsa.",
       "**Teknoloji (nasıl):** En az maliyetle en çok hasıla sağlanıyorsa.",
       "**Bölüşüm (kimler için):** Her faktör katkısı oranında pay alıyorsa.",
-      "Üçü birden = iktisadi etkinlik = Pareto optimumu."
+      "**Öteki üç soru:** istikrar, büyüme, kalkınma.",
+      "Tahsis, üretim ve bölüşümde etkinlik aynı anda = iktisadi etkinlik = Pareto optimumu."
      ],
      "dikkat": "Devletin teşvik vermesi tahsisle ilgilidir."
     }
@@ -1161,7 +1166,7 @@
    "on": "Maliyenin birincil ekonomik amacı?",
    "arka": [
     "Kıtlık sorununu çözmek.",
-    "Üç soru: ne, nasıl, kimin için?"
+    "Altı soru: tahsis (ne), teknoloji (nasıl), bölüşüm (kimin için), istikrar, büyüme, kalkınma."
    ],
    "hatirla": "T-T-B: tahsis, teknoloji, bölüşüm"
   },
