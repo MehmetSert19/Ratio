@@ -15,6 +15,7 @@ sw.js DOSYALAR listesine kamp.js/kamp.css ekle; `paket/kamp*.json` paket önbell
    - **Kartlar:** ters çevirmeli (var olan çıkmış kartı destesinin görünümüyle tutarlı). Bilemedim/Zor/Bildim. **Sınava göre aralık:** Bilemedim → aynı oturumda tekrar + ertesi gün; Zor → 1 gün; Bildim → 3, sonra 6 gün; ama her zaman sınavdan önceki güne sığar (kalan güne göre sıkıştır; son 2 günde bütün "zor" ve "bilemedim"ler gelir).
 4. **Sınav sabahı:** sayılar (büyük rakamlı kutucuklar), maddeler, karıştırma, kancalar, olay sırası; Perde ve Dinle burada da. Yazdırılabilir (print css).
 5. **Yazılı deneme:** süre sayacı, sorular; "Kâğıda yaz" ya da kalemle (varsa KLM boş sayfa) ; bitince örnek cevap + ölçüt kutucukları (işaretledikçe puan toplanır), sonuç kaydı.
+5b. **Test denemesi** (genel.test; varsa): gerçek sınav gibi süreli 4–5 şıklı test; işaretle, soru atla, sonda gönder; sonuçta her seçeneğin gerekçesi (n), net/puan, yanlışların durak-bölüm bağlantısı (dk), yanlış defterine kayıt. Yol: `#kamp-<ders>-test`.
 6. **Yanlış defterim:** ders/durak süzgeci; ısınma, yokla, hap, dene ve kartlardan düşenler; iki kez üst üste doğru yapınca çıkar.
 
 ## Uyarlanır günlük plan (motor hesaplar)

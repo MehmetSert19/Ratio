@@ -31,7 +31,11 @@ ceza 2027-01-11T17:00 · genel-kamu 2027-01-12T17:00 · anayasa 2027-01-13T13:00
             "kancalar":["…"],                      // 4–12
             "sira":["Olay çözme sırası adımları"] },// yoksa []
   "deneme":[ { "id":"y1","ad":"Yazılı deneme 1","sure":45,            // 1–2 deneme; gerçek çıkmış/okul pratiği sorularından
-      "sorular":[{"olay":"…","s":"…","puan":30,"cevap":["paragraf", "…"],"olcut":[{"x":"MK 32'yi ve şartlarını yazdı","p":10}], "kaynak":"…"}] } ] }
+      "sorular":[{"olay":"…","s":"…","puan":30,"cevap":["paragraf", "…"],"olcut":[{"x":"MK 32'yi ve şartlarını yazdı","p":10}], "kaynak":"…"}] } ],
+
+  "test":[ { "id":"s1","ad":"Çıkmış vize · test","sure":40,"not":"Cevap anahtarı yoktu; cevaplar ders notlarından çıkarıldı",   // isteğe bağlı; [] olabilir
+      "sorular":[{"id":"q1","olay":"","s":"soru kökü","o":["a","b","c","d","e"],"a":2,"n":["her seçenek için tek cümle: neden doğru/yanlış", "…"],"dk":"d2/b3","kaynak":"Çıkmış vize S1"}] } ] }
+  (o: 4–5 seçenek; n uzunluğu = o; a = İŞARETLENECEK seçeneğin sırası (soru "hangisi yanlıştır" ise yanlış olan); dk = ilgili durak/bölüm)
 
 ### dN.json
 { "id":"d1","no":1,"ad":"Kaynaklar ve MK 1","alt":"Tek cümle: bu durak bitince ne yapabileceksin","dk":45,"agirlik":3,"konular":[4,5,6],

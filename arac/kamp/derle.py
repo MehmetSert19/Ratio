@@ -164,6 +164,16 @@ def ders(d, yaz, kesin):
         for s in x.get('sorular') or []:
             d.dolu('deneme', s, 's', 'puan', 'cevap', 'olcut', 'kaynak')
             if sum(c.get('p', 0) for c in s.get('olcut') or []) != s.get('puan'): d.hata('deneme ' + str(x.get('id')), 'ölçüt puanları soru puanına eşit değil')
+    for x in G.get('test') or []:
+        d.dolu('test', x, 'id', 'ad', 'sure', 'sorular'); gor = set()
+        for q in x.get('sorular') or []:
+            y = f"test {x.get('id')}.{q.get('id')}"; d.dolu(y, q, 'id', 's', 'o', 'n', 'dk', 'kaynak')
+            if q.get('id') in gor: d.hata(y, 'id tekrar')
+            gor.add(q.get('id'))
+            if len(q.get('o') or []) not in (4, 5) or len(q.get('n') or []) != len(q.get('o') or []): d.hata(y, 'o 4–5 seçenek, n aynı sayıda')
+            if not isinstance(q.get('a'), int) or not 0 <= q['a'] < len(q.get('o') or []): d.hata(y, 'a geçersiz')
+            dd, _, bb = (q.get('dk') or '').partition('/')
+            if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {q.get('dk')}")
     kon, say = collections.Counter(), collections.Counter()
     dz = [durak(d, o, kon, say) for o in DR]
     top = dict((s[0], s[2]) for s in SINAV).get(d.ders) or G.get('konuSayisi')
@@ -176,7 +186,7 @@ def ders(d, yaz, kesin):
     for x in d.h: print('  HATA ', x)
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], 'duraklar': DR}
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return dz
