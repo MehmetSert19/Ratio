@@ -1,0 +1,46 @@
+{ "v": 1, "ders": "ornek", "ad": "Medeni Hukuk (örnek)", "kisa": "Medeni",
+  "strateji": [
+    "Puanı **madde numarası**, sayı ve doğru yaptırım getirir: başlangıç hükümleri MK 1–7, kişiler hukuku MK 8–117.",
+    "Olayda sıra hep aynı: önce soru, sonra kural, uygulama, sonuç.",
+    "Hüküm bulamadıysan hemen “boşluk” deme; önce kanun bilerek mi susmuş, ona bak."
+  ],
+  "sabah": {
+    "sayilar": [
+      { "n": "1 yıl", "x": "Ölüm tehlikesinden sonra gaiplik için en az süre (MK 33)" }, { "n": "5 yıl", "x": "Uzun süre haber alınamamada gaiplik için süre (MK 33)" },
+      { "n": "6 ay", "x": "Gaiplikte en az ilân süresi" }, { "n": "18", "x": "Erginlik yaşı (MK 11)" }, { "n": "15", "x": "Ergin kılınma yaşı; vasiyetle vakıf (MK 502)" },
+      { "n": "7", "x": "Dernek kurucusu sayısı (MK 56)" }, { "n": "2/3", "x": "Fesih için katılım ve karar yeter sayısı (MK 78, 81)" }, { "n": "3 ay", "x": "Genel kurul kararına iptal davasında azami süre (MK 83)" },
+      { "n": "30 · 60", "x": "Doğum bildirimi günleri: yurt içi ve yurt dışı" }
+    ],
+    "maddeler": [
+      { "m": "MK 1", "x": "Kanun sözüyle ve özüyle uygulanır; yoksa örf ve âdet, o da yoksa hâkimin kuralı" }, { "m": "MK 2", "x": "Dürüstlük kuralı; hakkın açıkça kötüye kullanılması korunmaz" },
+      { "m": "MK 3", "x": "İyiniyet asıldır; özen göstermeyen iyiniyet iddia edemez" }, { "m": "MK 4", "x": "Takdir yetkisinde hukuka ve hakkaniyete göre karar" },
+      { "m": "MK 5", "x": "Genel nitelikli hükümler uygun düştüğü ölçüde bütün özel hukuka uygulanır" }, { "m": "MK 6", "x": "İddiasını olgulara dayandıran ispatla yükümlüdür" },
+      { "m": "MK 7", "x": "Resmî sicil ve senetler içeriklerinin doğruluğuna kanıttır" }, { "m": "MK 129", "x": "Evlenme yasağı olan hısımlar; sınırlı sayım" }
+    ],
+    "karistirma": [
+      "Takdir ≠ hukuk yaratma: MK 4'te **hüküm vardır**, MK 1/II'de uygulanabilir hüküm yoktur.",
+      "Bilinçli susma ≠ boşluk: sınırlı sayımda hüküm **zıt anlamıyla** uygulanır.",
+      "Ölüm karinesi ≠ gaiplik: MK 31'de mülki amir kaydeder, gaiplikte **mahkeme** karar verir."
+    ],
+    "kancalar": [ "Kanun, örf, hâkim; doktrin ve içtihat hep yanında.", "Yok, bâtıl, iptal, noksan.", "30 · 20 · 10: doğum, yer değiştirme, ölüm ve evlenme günleri." ],
+    "sira": [ "Sorun: kim, kimden neyi istiyor?", "Kural: madde numarası ve şartlar sayısıyla; hüküm yoksa MK 1 sırası.", "Uygulama: şartlar olayda var mı; görüş ayrılığını yaz.", "Sonuç: geçerli, kesin hükümsüz, iptal edilebilir ya da noksan; kim, hangi sürede?" ]
+  },
+  "deneme": [
+    { "id": "y1", "ad": "Yazılı deneme 1", "sure": 45, "sorular": [
+      { "olay": "A ile B süt kardeştir ve evlenmek istemektedir. Evlendirme memuru, süt kardeşliğin kanunda düzenlenmediğini söyleyerek tereddüt etmiştir.", "s": "A ile B evlenebilir mi? Kanunda boşluk bulunup bulunmadığını da tartış.", "puan": 60,
+        "cevap": [ "**Sorun:** Süt kardeşlerin evlenmesini yasaklayan bir kural var mı; yoksa bu bir kanun boşluğu mu?", "**Kural:** MK 129 evlenme yasağı olan hısımları sınırlı olarak sayar. Süt kardeşlik sayılmamıştır.", "**Uygulama:** Sınırlı sayım bilinçli susmadır; boşluk yoktur. Hüküm zıt anlamıyla uygulanır: sayılmayanlar arasında yasak yoktur.", "**Sonuç:** Evlenebilirler. Örf ve âdete ya da hâkimin kuralına geçilmez." ],
+        "olcut": [ { "x": "MK 129'daki sınırlı sayımı yazdı", "p": 20 }, { "x": "Bilinçli susma ile boşluğu ayırdı", "p": 25 }, { "x": "Zıt anlamla “evlenebilir” sonucuna vardı", "p": 15 } ], "kaynak": "Giriş son tekrar · örnek olay (a)" },
+      { "olay": "", "s": "Takdir yetkisi ile hâkimin hukuk yaratmasını karşılaştır.", "puan": 40,
+        "cevap": [ "Takdirde (MK 4) uygulanabilir bir **hüküm vardır**; kanun hükmün içini hâkime bırakmıştır. Hâkim hukuka ve hakkaniyete göre karar verir ve gerekçesini gösterir.", "Hukuk yaratmada (MK 1/II) uygulanabilir hüküm ve örf-âdet kuralı **yoktur**. Hâkim kanun koyucu gibi genel ve soyut bir kural koyar, onu olaya uygular." ],
+        "olcut": [ { "x": "MK 4: hüküm var, içinde boşluk var", "p": 20 }, { "x": "MK 1/II: hüküm yok, genel ve soyut kural", "p": 20 } ], "kaynak": "Giriş son tekrar · konu 8, 10" }
+    ] }
+  ],
+  "test": [ { "id": "s1", "ad": "Çıkmış vize · test", "sure": 40, "not": "Cevap anahtarı yoktu; cevaplar ders notlarından çıkarıldı.", "sorular": [
+    { "id": "q1", "olay": "", "s": "Hâkim, olaya uygulanabilir bir kanun hükmü bulamazsa ilk olarak neye göre karar verir?", "o": [ "Doktrindeki baskın görüşe", "Örf ve âdet hukukuna", "Kendi koyacağı kurala", "Yargıtay'ın olay kararına", "Hakkaniyete" ], "a": 1,
+      "n": [ "Doktrin ayrı bir basamak değildir; her basamakta yardımcıdır (MK 1/III).", "MK 1/II: kanunda hüküm yoksa önce örf ve âdet hukuku uygulanır.", "Hâkimin kuralı ancak örf ve âdet de yoksa devreye girer.", "Olay kararı yalnız o uyuşmazlığı çözer; bağlayıcı kaynak değildir.", "Hakkaniyet MK 4'teki takdir yetkisinin ölçüsüdür." ], "dk": "d1/b1", "kaynak": "Çıkmış vize S1" },
+    { "id": "q2", "olay": "Bir kanun hükmünde “durumun gereğine göre hâkim karar verir” denmektedir.", "s": "Bu hüküm karşısında aşağıdakilerden hangisi **yanlıştır**?", "o": [ "Hüküm içi boşluk vardır", "Hâkim hakkaniyeti gözetir", "Hâkim gerekçe göstermek zorundadır", "Hâkim yetkisini bilirkişiye devredebilir" ], "a": 3,
+      "n": [ "Doğru ifade: kanun hükmün içini bilerek hâkime bırakmıştır.", "Doğru ifade: MK 4 hukuka ve hakkaniyete göre karar vermeyi ister.", "Doğru ifade: takdirde gerekçe zorunludur.", "Yanlış ifade budur: takdir yetkisi, örneğin bilirkişiye, devredilemez." ], "dk": "d1/b2", "kaynak": "Çıkmış vize S2" },
+    { "id": "q3", "olay": "", "s": "Hangisi bütün mahkemeleri bağlar?", "o": [ "Prensip kararı", "Olay kararı", "Boşluk dolduran İçtihadı Birleştirme Kararı", "Hâkimin MK 1/II'ye göre koyduğu kural" ], "a": 2,
+      "n": [ "Emsal alınır ama bağlamaz.", "Yalnız o uyuşmazlığı çözer.", "Bağlayıcı kural yarattığı için yürürlük kaynağıdır (2797 s. K. 45/V).", "Yalnız önündeki olaya uygulanır; başka mahkemeyi bağlamaz." ], "dk": "d1/b4", "kaynak": "Çıkmış vize S3" }
+  ] } ]
+}

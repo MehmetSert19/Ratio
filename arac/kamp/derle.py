@@ -153,11 +153,14 @@ def durak(d, o, konular, sayac):
 def ders(d, yaz, kesin):
     kls = os.path.join(BURA, d.ders)
     try:
-        G = json.load(open(os.path.join(kls, 'genel.json'), encoding='utf-8'))
+        gf = os.path.join(kls, 'genel.json'); yarim = not kesin and not os.path.exists(gf)
+        G = {} if yarim else json.load(open(gf, encoding='utf-8'))
         DR = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(kls, 'd*.json')), key=lambda f: int(re.findall(r'd(\d+)', os.path.basename(f))[0]))]
-    except Exception as e: d.hata('dosya', str(e)); return None
-    d.dolu('genel', G, 'ders', 'ad', 'kisa', 'strateji', 'sabah', 'deneme'); d.metin('genel', G)
-    sb = G.get('sabah') or {}; d.dolu('genel.sabah', sb, 'sayilar', 'maddeler', 'karistirma', 'kancalar') if d.ders not in ('maliye', 'umumi', 'genel-kamu', 'hukuk-felsefesi', 'thl', 'roma') else d.dolu('genel.sabah', sb, 'sayilar', 'karistirma', 'kancalar')
+    except Exception as e: d.hata('dosya', str(e)); print(f'{d.ders}: DOSYA HATASI {e}'); return None
+    if yarim: d.uyari('genel', 'genel.json henüz yok (yarım ders, yalnız duraklar denetlendi)')
+    if not yarim: d.dolu('genel', G, 'ders', 'ad', 'kisa', 'strateji', 'sabah', 'deneme'); d.metin('genel', G)
+    sb = G.get('sabah') or {}
+    if not yarim: d.dolu('genel.sabah', sb, 'sayilar', 'maddeler', 'karistirma', 'kancalar') if d.ders not in ('maliye', 'umumi', 'genel-kamu', 'hukuk-felsefesi', 'thl', 'roma') else d.dolu('genel.sabah', sb, 'sayilar', 'karistirma', 'kancalar')
     for x in G.get('deneme') or []:
         d.dolu('deneme', x, 'id', 'ad', 'sure', 'sorular')
         if sum(s.get('puan', 0) for s in x.get('sorular') or []) != 100: d.hata('deneme ' + str(x.get('id')), 'puan toplamı 100 değil')
@@ -186,6 +189,7 @@ def ders(d, yaz, kesin):
     for x in d.h: print('  HATA ', x)
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
+    if yarim: return dz
     P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], 'duraklar': DR}
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -196,7 +200,7 @@ if __name__ == '__main__':
     hep = [s[0] for s in SINAV if os.path.isdir(os.path.join(BURA, s[0]))]
     kotu = False
     for x in (A or hep):
-        r = ders(D(x), not kuru and x != 'ornek', True); kotu |= r is None
+        r = ders(D(x), not kuru and x != 'ornek', not kuru); kotu |= r is None
     if not kuru:
         dizin = {'v': 1, 'dersler': []}
         for k, t, _ in SINAV:
