@@ -1,0 +1,1361 @@
+{
+ "id": "d7",
+ "no": 7,
+ "ad": "Başkasının malı üzerinde hak: intifa, irtifak, rehin",
+ "alt": "İntifa, geçit ve rehin olaylarında hakkın adını, nasıl kurulduğunu ve satış, ölüm, ödeme gibi olaylardan etkilenip etkilenmediğini yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  21
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Ev satıldı, kiracı çıktı, ama arkadaşın çıkmadı",
+   "x": "Marcus, arkadaşı Ovidius’a işyerini “kullan, kazan” diye bırakıyor; bunu magistra önünde yapıyor. Sonra parasız kalıp işyerini Horatius’a satıyor. Yeni malik kapıya dayanıyor: “Burası artık benim, on gün içinde çık!” Ovidius gülümsüyor ve yerinden kıpırdamıyor. Sözleşmesi Horatius’la değil, Marcus’laydı. Peki neye güveniyor?",
+   "c": "İntifa aynî haktır: malı izler, yeni malike karşı da ileri sürülür."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Iura in re aliena",
+   "kok": "Başkasının malı üzerinde hak",
+   "dal": [
+    {
+     "b": "Kişi lehine irtifak",
+     "x": "Ölümle biter",
+     "alt": [
+      "İntifa (ususfructus)",
+      "Oturma (habitatio)"
+     ]
+    },
+    {
+     "b": "Taşınmaz lehine irtifak",
+     "x": "Taşınmazı izler",
+     "alt": [
+      "Köy: geçit, su yolu",
+      "Şehir: su, duvar, ışık"
+     ]
+    },
+    {
+     "b": "Rehin",
+     "x": "Alacağa bağlı",
+     "alt": [
+      "Pignus: zilyetlik alacaklıda",
+      "Hypotheca: zilyetlik borçluda"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Dayın sana bağını “ömrün boyunca kullan, üzümünü al” diye bıraktı. Bağı satabilir misin?",
+    "o": [
+     "Evet, artık benim",
+     "Hayır, çıplak mülkiyet dayımda",
+     "Yalnız üzümle birlikte"
+    ],
+    "a": 1,
+    "x": "Usus ve fructus sende, abusus (tasarruf) malikte kalır.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "İntifa hakkı sahibi ölünce hak çocuklarına geçer.",
+    "d": false,
+    "x": "Kişiye bağlıdır; mirasçıya geçmez.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Teminatın adını bul",
+    "c": [
+     [
+      "Mülkiyet alacaklıya geçti",
+      "Fiducia"
+     ],
+     [
+      "Yalnız zilyetlik geçti",
+      "Pignus"
+     ],
+     [
+      "Hiçbiri geçmedi",
+      "Hypotheca"
+     ]
+    ],
+    "x": "Üç soru: mülkiyet nerede, zilyetlik nerede?",
+    "b": "b5"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Borcun yarısını ödeyince rehin arazinin yarısından kalkar.",
+    "d": false,
+    "x": "Rehin bölünmezdir; son kuruş ödenene kadar arazinin tamamı teminattır.",
+    "b": "b6"
+   },
+   {
+    "id": "w5",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "commodatum",
+     "depositum",
+     "pignus",
+     "mutuum"
+    ],
+    "a": 3,
+    "x": "Yalnız mutuum’da mülkiyet geçer; tek taraflı borç yükler.",
+    "b": "b7"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Komşunun arazisinden geçme hakkın var. Yolu kim yapar?",
+    "o": [
+     "Komşu yapmak zorunda",
+     "Komşu yalnız katlanır",
+     "Praetor yaptırır",
+     "Devlet"
+    ],
+    "a": 1,
+    "x": "Yüklü malikin yapma borcu yoktur.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "bosluk",
+    "s": "Kimse kendi malı üzerinde ____ sahibi olamaz.",
+    "a": "irtifak",
+    "o": [
+     "irtifak",
+     "mülkiyet",
+     "zilyetlik"
+    ],
+    "x": "Nemini res sua servit.",
+    "b": "b2"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Hypotheca olayını sırala",
+    "o": [
+     "Borç alınır",
+     "Arazi teminat gösterilir, borçluda kalır",
+     "Borç ödenmez",
+     "Alacaklı malı satar",
+     "Artanı borçluya verir"
+    ],
+    "x": "Satma yetkisi: ius distrahendi. Fazlası borçlunundur.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Rehinli evi satın aldın, haberin yoktu. Borç ödenmedi, alacaklı kapında. Ne olur?",
+    "o": [
+     "Rehin satışla bitti, güvendesin",
+     "Alacaklı evi senden isteyebilir",
+     "Alacaklı yalnız eski sahibe gider"
+    ],
+    "a": 1,
+    "x": "Rehin aynî haktır, malı izler; sen de satıcıya actio empti açarsın.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "İntifa hakkı: ne verir, nasıl kurulur?",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ususfructus, başkasının malını özünü koruyarak kullanma (usus) ve ürünlerinden yararlanma (fructus) hakkıdır; malikte çıplak mülkiyet (nuda proprietas) kalır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Kişisel irtifaktır**: belli kişi için kurulur, **devredilemez**, mirasçıya geçmez.",
+      "**Sınırlı aynî haktır**: herkese karşı ileri sürülür.",
+      "**Kullanımı** bırakılabilir: kiraya verilebilir.",
+      "Öz korunur: bağ sökülüp tarla yapılamaz, özel hamam halka açılamaz.",
+      "Ürünlere **toplama** (_perceptio_) ile malik olunur.",
+      "Hak sahibi **cautio usufructuaria** verir: iyi aile babası gibi kullanma ve iade teminatı."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kuruluş",
+      "Ne zaman?"
+     ],
+     "sat": [
+      [
+       "**In iure cessio**",
+       "Klasikte sağlararası olağan yol"
+      ],
+      [
+       "**Legatum per vindicationem**",
+       "Vasiyetle"
+      ],
+      [
+       "**Deductio**",
+       "Malik malı devrederken intifayı kendine ayırır"
+      ],
+      [
+       "**Pactiones et stipulationes**",
+       "Eyalet arazisinde"
+      ],
+      [
+       "Adiudicatio",
+       "Ortaklığı giderme davasında yargıç kararıyla"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İntifanın kurulduğu mal ne olursa olsun hak bakımından **res nec mancipi** sayılır: **mancipatio** ile kurulmaz. **Traditio** da elverişsizdir, çünkü hak maddi değildir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "D. 7.1.1",
+     "b": "İntifanın tanımı (Paulus)",
+     "x": "Başkasının eşyasını özünü koruyarak kullanma ve ondan yararlanma hakkı."
+    },
+    {
+     "m": "Gai. 2.30 – 2.31",
+     "b": "Kuruluş",
+     "x": "İntifa in iure cessio ile kurulur; eyalet arazisinde anlaşma ve stipulatio kullanılır."
+    }
+   ],
+   "karistirma": [
+    "İntifa ≠ oturma: habitatio yalnız konutta oturmak ve kiraya vermek içindir; işyerinde ya da taşınırda kurulmaz.",
+    "Hakkın devri ≠ kullanımın bırakılması: ilki yasak, ikincisi serbest."
+   ],
+   "kanca": "Usus + fructus sende, abusus malikte.",
+   "sinav": "2018 vizesinde altı boşluk; Okul Pratiği 1, Çalışma II.",
+   "yokla": {
+    "q": "İntifa neden traditio ile kurulamaz?",
+    "c": "Maddi olmayan bir haktır; teslim edilemez."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "İntifanın sona ermesi",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hak sahibinin ölümü, sürenin dolması, ehliyet kaybı, kullanmama, birleşme ve malın harap olması intifayı bitirir; malikin malı satması bitirmez.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "İntifa",
+      "Neden?"
+     ],
+     "sat": [
+      [
+       "Hak sahibinin **ölümü**",
+       "Biter",
+       "Kişiye bağlı"
+      ],
+      [
+       "**Süre** dolar",
+       "Biter",
+       "Süreli kurulmuş"
+      ],
+      [
+       "Hak ehliyeti kaybı",
+       "Biter",
+       "Capitis deminutio"
+      ],
+      [
+       "**Kullanmama**",
+       "Biter",
+       "Klasik: taşınmaz **2**, taşınır **1** yıl; Iustinianus: **10/20** ve **3** yıl"
+      ],
+      [
+       "**Birleşme** (consolidatio)",
+       "Biter",
+       "_Nemini res sua servit_"
+      ],
+      [
+       "Malın **harap** olması",
+       "Biter",
+       "Konu yok oldu"
+      ],
+      [
+       "Malike in iure cessio ile terk",
+       "Biter",
+       "Kurulduğu yolla kalkar"
+      ],
+      [
+       "**Malikin malı satması**",
+       "**Sürer**",
+       "Aynî hak malı izler"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Varsayım gelince üç soru",
+     "adim": [
+      {
+       "s": "Hakkın konusu duruyor mu?",
+       "e": "devam",
+       "h": "Biter: rei interitus"
+      },
+      {
+       "s": "Hak sahibi ile malik aynı kişi mi oldu?",
+       "e": "Biter: consolidatio",
+       "h": "devam"
+      },
+      {
+       "s": "Yalnız malik mi değişti?",
+       "e": "Sürer",
+       "h": "Süre, ölüm ve kullanmamaya bak"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yanan evin intifası **arsada da enkazda da** sürmez. Hak bitince usus ve fructus kendiliğinden malike döner."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "D. 7.4.5.2",
+     "b": "Yanan ev (Ulpianus)",
+     "x": "Ev yanınca intifa ne arsada ne enkazda devam eder."
+    }
+   ],
+   "karistirma": [
+    "Malik ölünce intifa bitmez. Ama hak sahibi tek mirasçıysa birleşmeyle biter ve hak sahibi tam malik olur."
+   ],
+   "kanca": "Ölüm, süre, status, sessizlik, birleşme, yangın.",
+   "sinav": "Okul Pratiği 1, Çalışma II, soru 3: yangın, satış, tek mirasçı.",
+   "yokla": {
+    "q": "16 ay kullanılmayan bahçede klasik dönem intifası biter mi?",
+    "c": "Bitmez; taşınmazda 2 yıl gerekir."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "İntifayı koruyan davalar",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "İntifa klasik dönemde vindicatio ususfructus, Iustinianus’ta actio confessoria ile korunur; ikisi de aynî davadır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İntifa ile kira",
+     "sol": "İntifa hakkı",
+     "sag": "Kiracının hakkı",
+     "sat": [
+      [
+       "Nitelik",
+       "Aynî, mutlak",
+       "Şahsi, nisbi"
+      ],
+      [
+       "Kime karşı",
+       "Herkese",
+       "Yalnız kiraya verene"
+      ],
+      [
+       "Kuruluş",
+       "In iure cessio (klasik)",
+       "Consensus"
+      ],
+      [
+       "Dava",
+       "actio confessoria",
+       "actio conducti"
+      ],
+      [
+       "Yeni malik gelirse",
+       "Katlanır",
+       "Kiracı ona hak ileri süremez"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Praetor ayrıca hakkın fiilen kullanılmasını (**quasi possessio**) yararlı (_utilis_) interdictum’larla korur.",
+      "Yeni malik topladığın ürünü alırsa, ürün senin olduğundan **rei vindicatio** açarsın.",
+      "Süre bittiği hâlde kullanmaya devam eden hak sahibine karşı malik **actio negatoria** ya da **rei vindicatio** açar."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Tullia üzümleri Cinna’ya sattı. Satıştan **şahsi** haklar doğar: Cinna’nın **actio empti**’si, Tullia’nın **actio venditi**’si. Üzüm res nec mancipi’dir; mülkiyet **traditio** ile geçer."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "İntifa sahibi Roma’da zilyet değildir; hâkimiyeti sonradan quasi possessio sayıldı."
+   ],
+   "kanca": "Klasik vindicatio, Iustinianus confessoria.",
+   "sinav": "“Yeni malik engel olabilir mi? Elinde hangi imkân var?”",
+   "yokla": {
+    "q": "Yeni malik Ovidius’u çıkarabilir mi?",
+    "c": "Hayır; intifa mutlak haktır, ona karşı da ileri sürülür."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Arazi irtifakları ve oturma hakkı",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Arazi irtifakı bir taşınmaz yararına komşu taşınmaza yüklenir; yüklü malik yalnız katlanır, yapma borcu yoktur.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Örnek",
+      "Mal grubu"
+     ],
+     "sat": [
+      [
+       "**Köy** irtifakları",
+       "Geçit, su yolu",
+       "**Res mancipi**"
+      ],
+      [
+       "**Şehir** irtifakları",
+       "Su, duvar, ışık",
+       "**Res nec mancipi**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Üç şart: **perpetua causa** (devamlılık), **vicinitas** (yakınlık), **utilitas** (objektif fayda). Manzara keyfi yetmez.",
+      "Taşınmazı izler: malikin ölümü ya da satış **sona erdirmez**. Birleşme ve klasikte **2 yıl** kullanmama sona erdirir.",
+      "Dava: klasik **vindicatio servitutis**, Iustinianus **actio confessoria**.",
+      "Örnek: _altius non tollendi_, komşunun belli yükseklikten fazla yapmaması (olumsuz irtifak)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Habitatio**: başkasının evinde **oturma** ve orayı kiraya verme. İntifa gibi kişiye bağlıdır; ama kullanmamakla ve hak ehliyeti kaybıyla **sona ermez**."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "İntifa kişiyle ölür, geçit irtifakı taşınmazla yaşar.",
+    "Köy irtifakı res mancipi’dir; şehir irtifakı ve intifa değildir."
+   ],
+   "kanca": "D-Y-F: Devamlılık, Yakınlık, Fayda.",
+   "sinav": "“Quartus yol yapmaya zorlanabilir mi?” Hayır.",
+   "yokla": {
+    "q": "Güzel manzara için irtifak kurulabilir mi?",
+    "c": "Kurulamaz; fayda objektif olmalıdır."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Teminat türleri: fiducia, pignus, hypotheca",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Mülkiyet geçtiyse fiducia, yalnız zilyetlik geçtiyse pignus, ikisi de borçluda kaldıysa hypotheca vardır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Mülkiyet",
+      "Zilyetlik",
+      "Kuruluş"
+     ],
+     "sat": [
+      [
+       "**Fiducia** cum creditore",
+       "Alacaklıda",
+       "Alacaklıda",
+       "Mancipatio / in iure cessio + pactum fiduciae"
+      ],
+      [
+       "**Pignus**",
+       "Borçluda",
+       "**Alacaklıda**",
+       "Teslim"
+      ],
+      [
+       "**Hypotheca**",
+       "Borçluda",
+       "**Borçluda**",
+       "Şekilsiz anlaşma"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Hangi teminat?",
+     "adim": [
+      {
+       "s": "Mülkiyet alacaklıya geçti mi?",
+       "e": "Fiducia",
+       "h": "devam"
+      },
+      {
+       "s": "Zilyetlik alacaklıya geçti mi?",
+       "e": "Pignus",
+       "h": "Hypotheca"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Pignus’ta alacaklı **zilyettir** ama zilyetliği **usucapio’ya elverişsizdir**; malı kullanamaz. Davalar: **actio pigneraticia directa** (rehin veren) ve **contraria** (rehin alan). Hypotheca’da borçlu malı kullanır; aynı mal **başka borçlara** da gösterilebilir, önce kurulan önce gelir (_prior tempore potior iure_)."
+    },
+    {
+     "t": "p",
+     "x": "Malik olmayanın verdiği rehinde **rehin hakkı doğmaz**, yalnız sözleşme kurulur."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Fiducia sabah özetinde yok, okul pratiğinde var: üçlü tabloda bir satır yaz."
+   ],
+   "kanca": "Mülkiyet mi, zilyetlik mi, hiçbiri mi?",
+   "sinav": "Olayda “zilyetliği kendisinde kalan” ifadesi hypotheca demektir.",
+   "yokla": {
+    "q": "Hypotheca nasıl kurulur?",
+    "c": "Şekilsiz anlaşmayla; teslim gerekmez."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Rehnin özellikleri ve lex commissoria",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Rehin aynî, fer’i ve bölünmez bir haktır; borç ödenmezse alacaklı malı satar, fazlasını borçluya verir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Özellik",
+      "Sonucu"
+     ],
+     "sat": [
+      [
+       "**Aynî**: malı izler",
+       "Arazi satılsa da rehin sürer; dava **yeni malike** karşı"
+      ],
+      [
+       "**Fer’i**: alacağa bağlı",
+       "Tam ödemede **kendiliğinden** biter"
+      ],
+      [
+       "**Bölünmez**",
+       "Kısmi ödemede malın **tamamı** üzerinde sürer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Koruyan dava **actio Serviana / hypothecaria in rem**’dir; malı elinde tutan **herkese** açılır. Satma yetkisi (**ius distrahendi**) ile alacaklı malı satar, artanı (_superfluum_) borçluya verir."
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Lex commissoria",
+     "nokta": [
+      {
+       "z": "Klasik dönem",
+       "b": "Geçerli",
+       "x": "Kayıt varsa borç ödenmeyince mal alacaklıya geçer"
+      },
+      {
+       "z": "MS 326",
+       "b": "Constantinus yasaklar",
+       "x": "Borçluyu korumak için"
+      },
+      {
+       "z": "Sonrası",
+       "b": "Yalnız satış yetkisi",
+       "x": "Fazlası borçluya; eksik alacak devam eder"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Rehinli malı bilmeden alan kişi malı kaybederse satıcıya **actio empti** açar (zapt)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 873/II ve 949",
+     "b": "Bugünkü lex commissoria yasağı",
+     "x": "Borç ödenmezse rehinli malın alacaklıya geçeceğine ilişkin anlaşma geçersizdir."
+    }
+   ],
+   "karistirma": [
+    "Klasikte bile mal kendiliğinden geçmez; bunun için taraflar lex commissoria kaydı koymuş olmalıdır."
+   ],
+   "kanca": "A-F-B: Aynî, Fer’i, Bölünmez.",
+   "sinav": "2018: “Constantinus’tan itibaren geçerli kurala …… denir.” Okul: tam ödeme, kısmi ödeme, satış.",
+   "yokla": {
+    "q": "Kısmi ödeme rehni nasıl etkiler?",
+    "c": "Etkilemez; kalan borç için malın tamamı teminat kalır."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Dört aynî sözleşme",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Mutuum, commodatum, depositum ve pignus anlaşma + teslimle kurulur; farkları teslimle neyin geçtiğidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Sözleşme",
+      "Teslimle geçen",
+      "Borç yükleme",
+      "Geri verilen"
+     ],
+     "sat": [
+      [
+       "**Mutuum** (tüketim ödüncü)",
+       "**Mülkiyet**",
+       "**Tek** taraflı",
+       "Aynı tür ve miktar"
+      ],
+      [
+       "**Commodatum** (kullanım ödüncü)",
+       "**Detentio**",
+       "Eksik iki taraflı",
+       "Aynen o mal"
+      ],
+      [
+       "**Depositum** (saklama)",
+       "**Detentio**",
+       "Eksik iki taraflı",
+       "Aynen o mal"
+      ],
+      [
+       "**Pignus** (rehin)",
+       "**Zilyetlik**",
+       "Eksik iki taraflı",
+       "Borç ödenince mal"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Eksik iki taraflı**: bir taraf her zaman, öteki ancak zarar ya da masraf çıkarsa borçlanır. Dördü de **ivazsızdır**; mutuum’da **faiz** ancak ayrı bir **stipulatio** ile istenir."
+    },
+    {
+     "t": "ornek",
+     "x": "Kolyeyi saklasın diye komşuya verdin: komşu **detentor**. Sonra ondan borç alıp kolyeyi rehin bıraktın: komşu **zilyet** oldu, kolye yerinden oynamadı. Bu **kısa elden teslimdir**."
+    },
+    {
+     "t": "fig",
+     "p": "roma-pc",
+     "id": "rc002",
+     "cap": "Çıkmış olay: aynı metindeki dört ayrı ilişki"
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Mutuum’da ödünç alan malik olur ve parayı harcar; commodatum’da aynı atı geri verir."
+   ],
+   "kanca": "Mülkiyet, elde tutma, elde tutma, zilyetlik.",
+   "sinav": "2018: atın ücretsiz bir haftalık kullanımı nasıl nitelendirilir?",
+   "yokla": {
+    "q": "Ödünç verilen paranın maliki kimdir?",
+    "c": "Ödünç alan."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026)",
+   "b": "b1",
+   "baslik": "Tullia’nın üzüm bağı",
+   "olay": "Makedo, kızı Tullia’ya üzüm bağını kullanması ve semerelerinden yararlanması için bir hak tesis etmiştir. Tullia bağ bozumunda elde ettiği üzümleri şarap üreticisi Cinna’ya satmıştır.",
+   "sorular": [
+    {
+     "s": "1. Tullia’nın hakkı nedir, özellikleri nelerdir?",
+     "kural": "Kullanma + yararlanma yetkisi ususfructus’tur (D. 7.1.1).",
+     "uygula": "Makedo bağın mülkiyetini değil, uti ve frui yetkilerini vermiştir.",
+     "sonuc": "İntifa: kişisel irtifak, aynî hak; devredilemez, mirasa geçmez; öz korunur; semere toplamayla kazanılır; cautio usufructuaria gerekir.",
+     "dikkat": ""
+    },
+    {
+     "s": "2. Makedo bu hakkı nasıl kurabilir?",
+     "kural": "Klasikte sağlararası in iure cessio (Gai. 2.30).",
+     "uygula": "Makedo sağdır. Eyalet arazisinde pactiones et stipulationes, ölüme bağlı olarak legatum per vindicationem.",
+     "sonuc": "In iure cessio ile; mancipatio ve traditio olmaz.",
+     "dikkat": ""
+    },
+    {
+     "s": "3a. Bağ tamamen yanarsa?",
+     "kural": "Konunun yok olması hakkı bitirir (D. 7.4.5.2 kıyasen).",
+     "uygula": "Bağ, bağ olarak yok olmuştur.",
+     "sonuc": "Hak sona erer; bağ yeniden kurulsa da canlanmaz.",
+     "dikkat": "Karşı görüş: hak bütün arazi üzerindeyse sürdüğü savunulabilir."
+    },
+    {
+     "s": "3b. Makedo bağı Gaius’a satıp devrederse?",
+     "kural": "Aynî hak malı izler.",
+     "uygula": "Gaius yalnız çıplak mülkiyeti kazanır.",
+     "sonuc": "Hak devam eder.",
+     "dikkat": ""
+    },
+    {
+     "s": "3c. Makedo ölür, tek mirasçı Tullia kalırsa?",
+     "kural": "Kimse kendi malı üzerinde irtifak sahibi olamaz.",
+     "uygula": "Tullia külli halef olarak bağın maliki olur.",
+     "sonuc": "Consolidatio ile sona erer; Tullia tam malik olur.",
+     "dikkat": ""
+    },
+    {
+     "s": "4. Tullia–Cinna satımından ne tür hak doğar?",
+     "kural": "Satım yalnız borç doğurur.",
+     "uygula": "Tullia toplamakla üzümlere malik olmuştur.",
+     "sonuc": "Şahsi (nisbi) haklar: actio empti ve actio venditi. Mülkiyet traditio ile geçer.",
+     "dikkat": ""
+    },
+    {
+     "s": "5. Gaius, Tullia’ya engel olabilir mi?",
+     "kural": "İntifa herkese karşı ileri sürülür.",
+     "uygula": "Gaius bağı intifayla yüklü almıştır.",
+     "sonuc": "Olamaz; Tullia vindicatio ususfructus (actio confessoria) ve yararlı interdictum’larla korunur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Yangın biter, satış sürer, tek mirasçı birleştirir."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma III (30.11.2026)",
+   "b": "b6",
+   "baslik": "Aquilius’un teminat arazisi",
+   "olay": "Aquilius, komşusu Varius’tan 2500 as ister. Varius parayı ancak arazisini teminat gösterirse vereceğini söyler. Aquilius kabul eder ve zilyetliği kendisinde kalan arazisini teminat gösterir.",
+   "sorular": [
+    {
+     "s": "1. Varius’un hakkı nedir, özellikleri nelerdir?",
+     "kural": "Mülkiyet de zilyetlik de borçludaysa hypotheca (pignus conventum) vardır; şekilsiz anlaşmayla kurulur.",
+     "uygula": "Arazi Aquilius’un mülkiyetinde ve elinde kalmıştır.",
+     "sonuc": "Hypotheca: aynî, fer’i, bölünmez. Ödenmezse actio hypothecaria ile araziyi alır, satar, artanı verir.",
+     "dikkat": ""
+    },
+    {
+     "s": "2a. Borcun tamamı ödenirse?",
+     "kural": "Fer’ilik: alacak bitince rehin biter.",
+     "uygula": "2500 as ödenmiştir.",
+     "sonuc": "Kendiliğinden sona erer.",
+     "dikkat": ""
+    },
+    {
+     "s": "2b. Borcun bir kısmı ödenirse?",
+     "kural": "Bölünmezlik.",
+     "uygula": "Alacak küçülür, rehin küçülmez.",
+     "sonuc": "Arazinin tamamı üzerinde devam eder.",
+     "dikkat": ""
+    },
+    {
+     "s": "2c. Arazi başkasına satılırsa?",
+     "kural": "Aynî hak malı izler.",
+     "uygula": "Aquilius maliktir, satabilir; alıcı araziyi yükle alır.",
+     "sonuc": "Devam eder; Varius actio hypothecaria’yı yeni malike açar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Tam: biter. Kısmi: bütünüyle sürer. Satış: peşinden gider."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S1–S6",
+   "b": "b1",
+   "baslik": "Ovidius’un işyeri",
+   "olay": "Marcus, çocukluk arkadaşı Ovidius’a, Capua’daki işyerini kullanma ve yararlanma yetkilerini in iure cessio ile devreder. Ovidius bu hakkı Lepidus’a devretmeyi düşünür. Marcus işyerini Horatius’a satıp devreder; Horatius, Ovidius’a çıkması için on gün verir.",
+   "sorular": [
+    {
+     "s": "Hangi hak kurulmuştur, niteliği nedir?",
+     "kural": "Kullanma ve yararlanma intifadır; ius in re aliena. Abusus malikte kalır.",
+     "uygula": "Konu işyeridir; oturma hakkı olamaz.",
+     "sonuc": "İntifa hakkı (ususfructus), sınırlı aynî hak.",
+     "dikkat": ""
+    },
+    {
+     "s": "In iure cessio isabetli mi, traditio olur muydu?",
+     "kural": "İntifada mal res nec mancipi sayılır; traditio maddi olmayan şeye elverişsizdir.",
+     "uygula": "In iure cessio yapılmıştır.",
+     "sonuc": "İsabetlidir; traditio elverişli değildir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Ovidius hakkını Lepidus’a devredebilir mi?",
+     "kural": "İntifa kişiye bağlıdır; kullanımı bırakılabilir.",
+     "uygula": "İstenen, hakkın kendisinin devridir.",
+     "sonuc": "Devredemez.",
+     "dikkat": ""
+    },
+    {
+     "s": "Horatius’un çıkma isteğini reddedebilir mi?",
+     "kural": "Mutlak hak herkese karşı ileri sürülür.",
+     "uygula": "Horatius yeni maliktir, yüke katlanır.",
+     "sonuc": "Reddedebilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Devredemez ama kimse de çıkaramaz."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S2",
+   "b": "b2",
+   "baslik": "Köle üzerinde intifa, ölen hak sahibi",
+   "olay": "Klasik dönemde (D), kölesi (E) üzerinde (F) lehine in iure cessio ile intifa hakkı kurar. (F) bir yıl sonra ölür. Mirasçısı (G) köleyi hizmetine alır ve (D)’nin iade isteğini reddeder.",
+   "sorular": [
+    {
+     "s": "(F) intifayı kazandı mı? (D) köleyi geri isteyebilir mi?",
+     "kural": "Köle üzerindeki intifa in iure cessio ile kurulur; kişiye bağlıdır, ölümle biter.",
+     "uygula": "Doğru işlem yapılmış, (F) hakkı kazanmıştır. (F) ölünce hak (G)’ye geçmemiştir; (G) köleyi haksız tutar.",
+     "sonuc": "(F) kazanmıştır; (D) haklıdır, rei vindicatio açar.",
+     "dikkat": "Sınavın cevap anahtarı yok; çözüm notlardaki kurallarla kuruldu."
+    }
+   ],
+   "akil": "İntifa ölür, çıplak mülkiyet tama döner."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 4, S3",
+   "b": "b6",
+   "baslik": "Ödenmeyen borç, rehinli at",
+   "olay": "Secundus, Primus’a olan borcuna teminat olarak atını rehnetmiştir. Borç ödenmez.",
+   "sorular": [
+    {
+     "s": "Primus’un malik olması için anlaşma gerekir mi? Constantinus’tan sonra imkânı nedir?",
+     "kural": "Klasikte malik olma ancak lex commissoria kaydıyla mümkündür; MS 326’da yasaklandı.",
+     "uygula": "Taraflar böyle bir kayıt koymamıştır.",
+     "sonuc": "Anlaşma aranır. Constantinus’tan itibaren Primus yalnız malı satıp bedelden alacağını alır: lex commissoria yasağı.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kayıt yoksa mülkiyet yok; 326’dan sonra kayıt da yok."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 13",
+   "b": "b7",
+   "baslik": "Kolye: saklamadan rehine",
+   "olay": "Carus, eşinin kolyesini saklaması için komşusu Varius’a verir. Sonra Varius’tan ödünç para alır; kolyenin Varius’ta teminat olarak kalması konusunda anlaşırlar. Carus borcunu vadede ödeyemez.",
+   "sorular": [
+    {
+     "s": "Üç sözleşmeyi nitelendir.",
+     "kural": "Depositum ve pignus eksik iki taraflı, mutuum tek taraflı; üçü de aynîdir.",
+     "uygula": "Kolye önce saklatılmış, para ödünç alınmış, kolye rehin bırakılmıştır.",
+     "sonuc": "Depositum (detentio), mutuum (mülkiyet), pignus (zilyetlik).",
+     "dikkat": ""
+    },
+    {
+     "s": "Varius’un kolye üzerindeki durumu nasıl değişti?",
+     "kural": "Mal eldeyken niyet değişirse kısa elden teslim.",
+     "uygula": "Saklayan detentor, rehinle zilyet olmuştur.",
+     "sonuc": "Traditio brevi manu ile zilyet oldu.",
+     "dikkat": ""
+    },
+    {
+     "s": "Borç ödenmezse ne yapar?",
+     "kural": "326’ya kadar lex commissoria kaydı geçerliydi; sonra yalnız satış.",
+     "uygula": "Dönem olayda yazmaz.",
+     "sonuc": "Dönemi ayırarak cevapla: kayıt varsa malik olma ya da satış; 326’dan sonra yalnız satış.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Detentor → zilyet; malik değil."
+  },
+  {
+   "id": "h7",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 14",
+   "b": "b6",
+   "baslik": "Rehinli evi satmak",
+   "olay": "MS I. yüzyılda Salvius, banker Maevius’tan 2500 as ödünç alır, Roma’daki evini teminat gösterir; zilyetlik Salvius’ta kalır. Ödeyemeyeceğini anlayınca evi Varius’a satıp devreder.",
+   "sorular": [
+    {
+     "s": "Salvius rehinli evi satabilir mi, Maevius ne yapar?",
+     "kural": "Malikte abusus kalır; rehin malı izler.",
+     "uygula": "Teminat hypotheca’dır; ev Varius’a geçmiştir.",
+     "sonuc": "Satabilir. Maevius Varius’a actio Serviana / hypothecaria in rem açar.",
+     "dikkat": ""
+    },
+    {
+     "s": "Varius evi kaybederse?",
+     "kural": "Satıcı zapttan sorumludur.",
+     "uygula": "Rehin, Varius’un hakkını eksik kılmıştır.",
+     "sonuc": "Salvius’a actio empti açar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Rehin eve yapışır, alıcı satıcıya döner."
+  },
+  {
+   "id": "h8",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 15",
+   "b": "b4",
+   "baslik": "Publicus’un geçit hakkı",
+   "olay": "Ana yola çıkışı olmayan arazinin maliki Publicus, Quartus’un arazisinde kendi arazisi lehine arabayla geçme hakkı elde eder. Quartus’tan yol yapmasını ve bitkileri kesmesini ister.",
+   "sorular": [
+    {
+     "s": "Quartus yol yapmaya zorlanabilir mi?",
+     "kural": "Yüklü malik yalnız katlanır.",
+     "uygula": "Publicus geçme hakkına sahiptir, yapma edimi isteyemez.",
+     "sonuc": "Zorlanamaz.",
+     "dikkat": ""
+    },
+    {
+     "s": "Publicus ölürse, Quartus araziyi satarsa, Publicus Quartus’un arazisini alırsa?",
+     "kural": "Arazi irtifakı taşınmazı izler; birleşmede sona erer.",
+     "uygula": "İlk ikisinde yalnız malik değişir, üçüncüsünde iki taşınmaz tek elde toplanır.",
+     "sonuc": "Sürer; sürer; sona erer.",
+     "dikkat": "Klasikte iki yıl geçmeme de bitirir."
+    }
+   ],
+   "akil": "Kişi ölür, geçit kalır."
+  },
+  {
+   "id": "h9",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 17",
+   "b": "b4",
+   "baslik": "Censor Carus’un ışığı",
+   "olay": "Tüccar Flavius, censor Carus’un bitişik iki arazisinden birini alıp üç katlı bina yapmak ister. Carus ışığının kesileceğinden endişelidir; ayrıca güzel manzara için araziye bahçe yapılmasını ister.",
+   "sorular": [
+    {
+     "s": "Carus ne yapmalı, manzara için irtifak kurabilir mi?",
+     "kural": "Altius non tollendi olumsuz irtifaktır; malik devrederken elindeki arsa lehine ayırabilir (deductio). Utilitas objektif olmalıdır.",
+     "uygula": "Carus araziyi henüz devretmektedir; ışık objektif, manzara sübjektif yarardır.",
+     "sonuc": "Işık için irtifakı devir sırasında saklı tutsun; manzara için kuramaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Işık olur, keyif olmaz."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026) · S3a",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Makedo, kızı Tullia’ya üzüm bağını kullanması ve semerelerinden yararlanması için bir hak tesis etmiştir. Tullia bağ bozumunda elde ettiği üzümleri şarap üreticisi Cinna’ya satmıştır. Sonra çıkan yangında bağ tamamen yanar.",
+   "s": "Tullia’nın hakkı ne olur?",
+   "c": [
+    {
+     "x": "Devam eder. Tullia’nın hakkı aynîdir ve herkese karşı ileri sürülür; [[malın başına gelen olaylar aynî hakkı etkilemez]]. Makedo bağı yeniden kurmak zorundadır.",
+     "d": false,
+     "n": "Aynî hak malik değişikliğinden etkilenmez; konunun yok olmasından etkilenir."
+    },
+    {
+     "x": "Sona erer. İntifa malın özünü koruyarak yararlanma hakkıdır; bağ, bağ olarak yok olunca hakkın konusu kalmaz. Bağ yeniden kurulsa da hak kendiliğinden canlanmaz.",
+     "d": true,
+     "n": "Rei interitus ve canlanmama birlikte yazılmış."
+    },
+    {
+     "x": "Askıya alınır. Konu geçici olarak yararlanılamaz hâle gelmiştir; [[bağ yeniden kurulunca hak kendiliğinden canlanır]] ve Tullia semereleri toplamaya devam eder.",
+     "d": false,
+     "n": "Hak sona erer; yeniden kurulması gerekir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026) · S5",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Makedo, kızı Tullia’ya üzüm bağını kullanması ve semerelerinden yararlanması için bir hak tesis etmiştir. Tullia bağ bozumunda elde ettiği üzümleri şarap üreticisi Cinna’ya satmıştır. Makedo bağı Gaius’a satıp devreder. Gaius, Tullia’nın bağa girmesini yasaklar.",
+   "s": "Tullia ne yapabilir?",
+   "c": [
+    {
+     "x": "Bağı terk etmek zorundadır. Hakkı Makedo ile yaptığı anlaşmaya dayanır ve [[yalnız ona karşı ileri sürülür]]; uğradığı zarar için Makedo’dan tazminat isteyebilir.",
+     "d": false,
+     "n": "Bu, kiracının şahsi hakkı için doğrudur; intifa aynî haktır."
+    },
+    {
+     "x": "Gaius’a karşı rei vindicatio açar. Usus ve fructus kendisinde olduğundan [[bağın maliki sayılır]]; davayı kazanınca Gaius hem çıkar hem bağı iade eder.",
+     "d": false,
+     "n": "İntifa sahibi malik değildir; bağın çıplak maliki Gaius’tur."
+    },
+    {
+     "x": "Gaius’a karşı vindicatio ususfructus (actio confessoria) açar. İntifa aynî haktır; Gaius bağı bu yükle almıştır ve Tullia’nın yararlanmasına katlanmak zorundadır.",
+     "d": true,
+     "n": "Doğru dava ve mutlaklık gerekçesi."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Çalışma III (30.11.2026) · S1",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Aquilius, komşusu Varius’tan 2500 as ister. Varius parayı ancak arazisini teminat gösterirse vereceğini söyler. Aquilius kabul eder ve zilyetliği kendisinde kalan arazisini teminat gösterir.",
+   "s": "Varius’un arazi üzerindeki hakkı nedir?",
+   "c": [
+    {
+     "x": "Hypotheca’dır. Mülkiyet de zilyetlik de Aquilius’ta kalmıştır; hak şekilsiz anlaşmayla kurulur. Aynî, fer’i ve bölünmezdir; borç ödenmezse Varius araziyi satabilir.",
+     "d": true,
+     "n": "İki soruluk teşhis ve üç özellik."
+    },
+    {
+     "x": "Pignus’tur. Arazi borca teminat gösterilmiş ve [[Varius arazinin zilyedi olmuştur]]. Hak aynî, fer’i ve bölünmezdir; borç ödenmezse Varius araziyi satabilir.",
+     "d": false,
+     "n": "Olay, zilyetliğin Aquilius’ta kaldığını açıkça söylüyor."
+    },
+    {
+     "x": "Hypotheca’dır. Zilyetlik Aquilius’ta kalmıştır. Hak [[şahsidir ve yalnız borçluya karşı]] ileri sürülür; borç ödenmezse Varius Aquilius’tan araziyi satmasını ister.",
+     "d": false,
+     "n": "Hypotheca aynî haktır, herkese karşı ileri sürülür."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 1 · Çalışma III (30.11.2026) · S2b",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Aquilius, komşusu Varius’tan 2500 as ister. Varius parayı ancak arazisini teminat gösterirse vereceğini söyler. Aquilius kabul eder ve zilyetliği kendisinde kalan arazisini teminat gösterir. Aquilius borcun 2000 as’ını öder.",
+   "s": "Varius’un hakkı ne olur?",
+   "c": [
+    {
+     "x": "Arazinin beşte dördünden kalkar. Rehin alacağa bağlı fer’i bir haktır; [[alacak ne kadar küçülürse rehin de o ölçüde küçülür]] ve kalan kısım için sürer.",
+     "d": false,
+     "n": "Fer’ilik tam ödemede etkilidir; kısmi ödemede bölünmezlik uygulanır."
+    },
+    {
+     "x": "Arazinin tamamı üzerinde sürer. Rehin bölünmezdir; alacağın her parçası arazinin bütünüyle güvence altındadır. Kalan 500 as ödenmezse Varius araziyi satabilir.",
+     "d": true,
+     "n": "Bölünmezlik doğru uygulanmış."
+    },
+    {
+     "x": "Tamamen sona erer. Borcun büyük kısmı ödendiğinden [[arazi teminattan kurtulur]]; Varius kalan 500 as’ı ancak alacak davasıyla Aquilius’tan isteyebilir.",
+     "d": false,
+     "n": "Rehin borcun tamamı ödenene kadar sona ermez."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S5–S6",
+   "b": "b1",
+   "zor": 1,
+   "olay": "Marcus, çocukluk arkadaşı Ovidius’a, Capua’daki işyerini kullanma ve yararlanma yetkilerini in iure cessio ile devreder. Ovidius bu hakkı Lepidus’a devretmeyi düşünür. Marcus işyerini Horatius’a satıp devreder; Horatius, Ovidius’a çıkması için on gün verir.",
+   "s": "Ovidius hakkını devredebilir ve Horatius’a direnebilir mi?",
+   "c": [
+    {
+     "x": "Devredemez, Horatius’a da direnemez. İntifa kişiye bağlıdır; [[malik değişince sona erer]]. Ovidius on gün içinde çıkmalı, zararını Marcus’tan istemelidir.",
+     "d": false,
+     "n": "Malikin malı satması intifayı sona erdirmez."
+    },
+    {
+     "x": "Devredebilir, Horatius’a da direnebilir. İntifa aynî haktır; [[malvarlığı değeri olduğundan serbestçe devredilir]] ve herkese karşı ileri sürülebilir.",
+     "d": false,
+     "n": "Aynî hak olması devredilebilir olduğunu göstermez; intifa kişiye bağlıdır."
+    },
+    {
+     "x": "Devredemez ama Horatius’a direnebilir. İntifa kişiye bağlı olduğundan devredilmez; aynî ve mutlak olduğundan yeni malike karşı da ileri sürülür.",
+     "d": true,
+     "n": "İki özellik (kişiye bağlı, mutlak) ayrı sonuçlara bağlanmış."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 4, S3",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Klasik dönemde Secundus atını borcuna karşılık Primus’a rehnetmiştir. Ödenmeme hâli için hiçbir kayıt konmamıştır. Borç vadede ödenmez.",
+   "s": "Primus atın maliki olur mu?",
+   "c": [
+    {
+     "x": "Olur. Klasik dönemde borç ödenmeyince rehinli mal [[kendiliğinden alacaklıya geçer]]; bu sonucu ancak MS 326’da Constantinus kaldırmıştır.",
+     "d": false,
+     "n": "Klasikte de bunun için lex commissoria kaydı gerekir."
+    },
+    {
+     "x": "Olmaz. Malik olması için lex commissoria kaydı gerekirdi; taraflar böyle bir kayıt koymamıştır. MS 326’dan sonra bu kayıt da yasaktır.",
+     "d": true,
+     "n": "Anlaşma şartı ve yasak doğru."
+    },
+    {
+     "x": "Olmaz. Lex commissoria klasik dönemde de [[her hâlde yasaktı]]; taraflar anlaşsaydı bile at Primus’a geçmezdi, yalnız satılabilirdi.",
+     "d": false,
+     "n": "Yasak MS 326’da geldi; klasikte kayıt geçerliydi."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Pratik notu · Olay 15",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Ana yola çıkışı olmayan arazinin maliki Publicus, Quartus’un arazisinde kendi arazisi lehine arabayla geçme hakkı elde eder. Quartus’tan yol yapmasını ve bitkileri kesmesini ister.",
+   "s": "Quartus bunları yapmak zorunda mıdır?",
+   "c": [
+    {
+     "x": "Zorundadır. Geçit irtifakı arabayla geçmeyi sağlamak içindir; [[yüklü malik hakkın kullanılabilmesi için gereken işleri yapar]] ve masrafı Publicus’tan ister.",
+     "d": false,
+     "n": "İrtifak yapma borcu doğurmaz."
+    },
+    {
+     "x": "Zorunda değildir. Yüklü taşınmaz maliki yalnız geçişe katlanır, yapma borcu yoktur. Geçişi engellerse Publicus vindicatio servitutis açar.",
+     "d": true,
+     "n": "Katlanma–yapma ayrımı ve doğru dava."
+    },
+    {
+     "x": "Zorunda değildir; çünkü [[geçit hakkı yalnız Publicus’un şahsına tanınmıştır]]. Publicus ölünce hak biter; Quartus’un araziyi satması da hakkı sona erdirir.",
+     "d": false,
+     "n": "Geçit taşınmaz lehinedir; ölüm ve satışla bitmez."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026) · S1",
+   "b": "b1",
+   "on": "“Bağı kullansın, semeresini alsın”: hangi hak, dört özelliği?",
+   "arka": [
+    "Ususfructus.",
+    "Kişiye bağlı; aynî; öz korunur; semere toplamayla kazanılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026) · S2",
+   "b": "b1",
+   "on": "İntifa klasik dönemde sağlararası nasıl kurulur?",
+   "arka": [
+    "In iure cessio (Gai. 2.30).",
+    "Eyalet arazisinde pactiones et stipulationes; vasiyetle legatum per vindicationem."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026) · S3",
+   "b": "b2",
+   "on": "Bağ yandı / satıldı / hak sahibi tek mirasçı oldu?",
+   "arka": [
+    "Biter (konu yok).",
+    "Sürer (aynî hak).",
+    "Biter (consolidatio), hak sahibi tam malik."
+   ],
+   "hatirla": "Yandı biter, satıldı sürer, birleşti biter."
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026) · S4",
+   "b": "b3",
+   "on": "İntifa sahibinin sattığı üzümden ne tür hak doğar?",
+   "arka": [
+    "Şahsi hak: actio empti, actio venditi.",
+    "Üzümün mülkiyeti traditio ile geçer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma II (30.11.2026) · S5",
+   "b": "b3",
+   "on": "Yeni malik intifa sahibini engellerse?",
+   "arka": [
+    "Engelleyemez; intifa herkese karşıdır.",
+    "Vindicatio ususfructus (actio confessoria)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma III (30.11.2026) · S1",
+   "b": "b5",
+   "on": "Teminat arazinin zilyetliği borçluda kaldı: hangi hak?",
+   "arka": [
+    "Hypotheca.",
+    "Aynî, fer’i, bölünmez."
+   ],
+   "hatirla": "A-F-B"
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma III (30.11.2026) · S2",
+   "b": "b6",
+   "on": "Hypotheca: tam ödeme, kısmi ödeme, satış?",
+   "arka": [
+    "Biter · tamamı üzerinde sürer · yeni malike karşı sürer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S1",
+   "b": "b1",
+   "on": "İşyerinde kullanma ve yararlanma hakkı neden oturma hakkı değildir?",
+   "arka": [
+    "Habitatio yalnız konutta kurulur.",
+    "İntifa taşınır, taşınmaz, işyeri üzerinde kurulabilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S4",
+   "b": "b1",
+   "on": "Traditio ile intifa kurulur mu?",
+   "arka": [
+    "Kurulmaz; traditio maddi olmayan şeye elverişli değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · S2",
+   "b": "b2",
+   "on": "İntifa sahibi öldü, mirasçısı köleyi vermiyor?",
+   "arka": [
+    "Hak mirasçıya geçmez.",
+    "Malik rei vindicatio açar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S3",
+   "b": "b6",
+   "on": "Constantinus’tan sonra rehinli alacaklının tek imkânı?",
+   "arka": [
+    "Malı satıp bedelden alacağını almak.",
+    "Kuralın adı: lex commissoria yasağı (MS 326)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 13",
+   "b": "b7",
+   "on": "Kolyeyi saklayan, sonra rehin alan komşu?",
+   "arka": [
+    "Önce detentor, sonra zilyet.",
+    "Kısa elden teslim."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 14",
+   "b": "b6",
+   "on": "Rehinli evi satın alan evi kaybederse?",
+   "arka": [
+    "Satıcıya actio empti.",
+    "Alacaklının davası: actio Serviana / hypothecaria in rem."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 15",
+   "b": "b4",
+   "on": "Geçit hakkı sahibi ölürse hak biter mi?",
+   "arka": [
+    "Bitmez; taşınmaza bağlıdır.",
+    "İntifa ise kişiye bağlıdır, biter."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 17",
+   "b": "b4",
+   "on": "Arazi irtifakının üç şartı?",
+   "arka": [
+    "Perpetua causa, vicinitas, utilitas.",
+    "Fayda objektif olmalı; manzara yetmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Ders notu · §21",
+   "b": "b7",
+   "on": "Dört aynî sözleşmede teslimle ne geçer?",
+   "arka": [
+    "Mutuum: mülkiyet. Commodatum ve depositum: detentio.",
+    "Pignus: zilyetlik."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Ders notu · §21",
+   "b": "b2",
+   "on": "Kullanmama ile intifanın sona erme süresi?",
+   "arka": [
+    "Klasik: taşınmaz 2, taşınır 1 yıl.",
+    "Iustinianus: 10/20 ve 3 yıl."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
