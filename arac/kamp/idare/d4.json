@@ -1,0 +1,1163 @@
+{
+ "id": "d4",
+ "no": 4,
+ "ad": "İdare personeli ve disiplin",
+ "alt": "Bir disiplin cezasını yetkili merci, süre, savunma ve tekerrür yönünden denetleyip hukuka uygun olup olmadığını yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  11,
+  12,
+  13
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Beraat etti ama işine dönemiyor",
+   "x": "Bir okul müdürü önce memurluktan çıkarılıyor. Üç yıl sonra ceza davası bitiyor: tanıklar çelişkili, delil yetersiz, beraat. Müdür kararı alıp idareye koşuyor: “Suçsuz çıktım, görevimi geri verin.” İdare oralı değil. Beraat kararı disiplin cezasını silmez mi?",
+   "c": "Delil yetersizliğinden beraat disiplini bağlamaz; yalnız fiilin işlenmediğini söyleyen esastan beraat bağlar."
+  },
+  "resim": {
+   "tip": "akis",
+   "ad": "Disiplin sürecinin süreleri",
+   "adim": [
+    {
+     "b": "Başla",
+     "x": "Öğrenmeden 1 ay; çıkarmada 6 ay"
+    },
+    {
+     "b": "Savunma",
+     "x": "En az 7 gün; alınmadan ceza yok"
+    },
+    {
+     "b": "Karar",
+     "x": "Amir 15 gün, kurul 30 gün, yüksek kurul 6 ay"
+    },
+    {
+     "b": "İtiraz",
+     "x": "Tebliğden 7 gün"
+    },
+    {
+     "b": "Silinme",
+     "x": "5 ya da 10 yıl sonra"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Memur, idareyle hizmet sözleşmesi imzalayarak göreve başlar.",
+    "d": false,
+    "x": "Memurun ilişkisi statüseldir; hak ve yükümlülükleri kanun belirler. Sözleşme sözleşmeli personeldedir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "esle",
+    "s": "Cezayı vereni eşleştir",
+    "c": [
+     [
+      "Kınama",
+      "Disiplin amiri"
+     ],
+     [
+      "Kademe ilerlemesinin durdurulması",
+      "Kurul kararıyla atamaya yetkili amir"
+     ],
+     [
+      "Memurluktan çıkarma",
+      "Yüksek disiplin kurulu"
+     ]
+    ],
+    "x": "Çıkmış olaylarda en çok yetki soruldu.",
+    "b": "b5"
+   },
+   {
+    "id": "w3",
+    "t": "sira",
+    "s": "Disiplin cezalarını hafiften ağıra diz",
+    "o": [
+     "Uyarma",
+     "Kınama",
+     "Aylıktan kesme",
+     "Kademe ilerlemesinin durdurulması",
+     "Memurluktan çıkarma"
+    ],
+    "x": "U-K-A-K-Ç. Bir üst ya da bir alt cezayı bulmak için bu sıra şart.",
+    "b": "b5"
+   },
+   {
+    "id": "w4",
+    "t": "sec",
+    "s": "Savunma için memura en az kaç gün verilir?",
+    "o": [
+     "3",
+     "7",
+     "10",
+     "15"
+    ],
+    "a": 1,
+    "x": "Savunma alınmadan ceza verilemez; süre 7 günden az olamaz.",
+    "b": "b6"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Dar anlamda ____, işe en uygun kişinin yarışma sınavıyla seçilmesidir.",
+    "a": "liyakat",
+    "o": [
+     "liyakat",
+     "kariyer",
+     "sınıflandırma"
+    ],
+    "x": "Kariyer ise sınıf içinde en yüksek dereceye ilerleme imkânıdır.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "dy",
+    "s": "Amir, aynı fiili ikinci kez işleyen memura takdirini kullanıp yine aynı cezayı verebilir.",
+    "d": false,
+    "x": "Tekerrürde bir üst ceza zorunludur; amirin takdiri yoktur.",
+    "b": "b6"
+   },
+   {
+    "id": "w7",
+    "t": "sec",
+    "s": "Kanundaki “diğer kamu görevlileri”ne 657'deki hangi grup girer?",
+    "o": [
+     "İşçiler",
+     "Geçici personel",
+     "Sözleşmeli personel",
+     "Hiçbiri"
+    ],
+    "a": 2,
+    "x": "İşçi özel hukuka tabidir; geçici personel madde metninden çıkarılmıştır.",
+    "b": "b1"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Çekilme",
+     "Emeklilik",
+     "Görevden uzaklaştırma",
+     "Ölüm"
+    ],
+    "a": 2,
+    "x": "Uzaklaştırma ihtiyati ve geçici tedbirdir; memurluğu sona erdirmez.",
+    "b": "b8"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Dövülen amir, kendisini döven memurun soruşturmasını yürütebilir mi?",
+    "o": [
+     "Evet, disiplin amiridir",
+     "Evet, tarafsız kaldığını yazarsa",
+     "Hayır, fiilin mağduru soruşturmacı olamaz",
+     "Hayır, soruşturmayı savcı yürütür"
+    ],
+    "a": 2,
+    "x": "Çıkmış vizede aranan usul hatalarından biri buydu.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kamu görevlisi ve istihdam şekilleri",
+   "k": [
+    11
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Genel idare esaslarına göre yürütülen hizmetlerin asli ve sürekli görevlerini memurlar ve diğer kamu görevlileri görür (AY 128).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İki şart: görev **asli ve sürekli** (kadroya bağlanmış) olmalı ve **genel idare esaslarına** göre yürütülen bir kamu hizmetine ait olmalı."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "657 m. 4",
+      "Özelliği"
+     ],
+     "sat": [
+      [
+       "**Memur**",
+       "**Statüsel** ilişki; sözleşme yok, hak ve yükümlülük kanundan"
+      ],
+      [
+       "**Sözleşmeli personel**",
+       "**Hizmet sözleşmesi**; önemli proje, zaruri ve istisnai hâl, süreli görev"
+      ],
+      [
+       "Geçici personel",
+       "Şekil olarak sayılır, metinden **çıkarılmıştır**"
+      ],
+      [
+       "**İşçi**",
+       "**Özel hukuka** tabi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "“**Diğer kamu görevlileri**”: 657'den yalnız **sözleşmeli personel**; ayrıca özel kanunu olan **hâkim ve savcılar, TSK personeli, emniyet mensupları, öğretim elemanları**."
+    },
+    {
+     "t": "p",
+     "x": "**1 s. CBK**: CB merkez teşkilatının kadroları CB kararıyla belirlenir. Beş statü: kadrolu, kadroya bağlı süreli, kadroya bağlı olmayan süreli, kısmi zamanlı, sözleşmeli."
+    },
+    {
+     "t": "fig",
+     "p": "idare-k2",
+     "id": "ik027",
+     "cap": "657 m. 4 istihdam şekilleri"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 128",
+     "b": "Kamu hizmeti görevlileri",
+     "x": "Asli ve sürekli görevleri memurlar ve diğer kamu görevlileri görür. Nitelik, atama, görev, hak, yükümlülük, aylık ve özlük işleri kanunla düzenlenir."
+    },
+    {
+     "m": "657 m. 4",
+     "b": "Dört istihdam şekli",
+     "x": "Memur, sözleşmeli personel, geçici personel, işçi."
+    }
+   ],
+   "karistirma": [
+    "Asli ve sürekli görev = kadroya bağlanmış hizmet; “önemli iş” demek değildir."
+   ],
+   "kanca": "Memur statüyle, sözleşmeli sözleşmeyle, işçi özel hukukla.",
+   "sinav": "Kısa soru: “Diğer kamu görevlileri kimlerdir?”",
+   "yokla": {
+    "q": "Hâkim 657'ye tabi değilse kamu görevlisi midir?",
+    "c": "Evet; özel kanunu olan diğer kamu görevlisidir."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Sözleşmeli personel ve fesih",
+   "k": [
+    11
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Sözleşmeli personel istisnai ve süreli çalışır; uygulamada statüsü memura yaklaşmıştır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Çalıştırma hâlleri: kalkınma planı ve programlardaki **önemli projeler**; **zaruri ve istisnai** hâller; özel meslek bilgisi ve uzmanlık; geçici işler."
+    },
+    {
+     "t": "p",
+     "x": "Süre asıl olarak **mali yılla** sınırlıdır. Sürekli uzatma, memurluğa geçiş yasaları ve boşlukta **DMK'nın uygulanması** ona statüter nitelik kazandırmış, memurla farkı azaltmıştır."
+    },
+    {
+     "t": "p",
+     "x": "**Fesih hâlleri (6)**:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Nitelik taşımadığının **sonradan anlaşılması**",
+      "Niteliği sonradan **kaybetme**",
+      "Mazeretsiz ve kesintisiz **3 gün** ya da toplam **10 gün** gelmeme",
+      "Yazılı uyarıya rağmen koşullara uymamanın **tekrarı**",
+      "Pozisyona **ihtiyaç kalmaması**",
+      "Projenin öngörülen süreden **önce bitmesi**"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fesih yetkisi sınırsız değildir: **kamu yararı** ve hizmet gerekleriyle sınırlıdır, yargı denetler."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "3 gün kesintisiz devamsızlık içindir; kesintili gelmeme için sınır sözleşme döneminde 10 gündür."
+   ],
+   "kanca": "3 kesintisiz, 10 toplam.",
+   "sinav": "Sayı sorusu: 3 ve 10 gün.",
+   "yokla": {
+    "q": "Sözleşmelinin kaç gün gelmemesi fesih sebebidir?",
+    "c": "Kesintisiz 3 gün ya da dönemde toplam 10 gün."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Memurluğun ilkeleri ve giriş",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Devlet memurluğuna üç ilke hâkimdir: sınıflandırma, kariyer, liyakat.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Memurun güvencesi, mesleğinin **kanunla** düzenlenmesidir: siyasal iktidar değişse de tarafsız biçimde görevini sürdürür."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İlke",
+      "İçeriği"
+     ],
+     "sat": [
+      [
+       "**Sınıflandırma**",
+       "Hizmetler ve memurlar nitelik ve mesleğe göre sınıflara ayrılır; memur kural olarak kendi sınıfında çalışır, nitelik taşırsa sınıf değiştirir"
+      ],
+      [
+       "**Kariyer**",
+       "Sınıf içinde **en yüksek dereceye** ilerleme: uzmanlaşma, kıdem ama liyakat da, ilerlemeyle bağdaşan ücret, güvence"
+      ],
+      [
+       "**Liyakat**",
+       "Dar: **yarışma sınavıyla** en uygun kişinin seçimi, kayırmanın önlenmesi. Geniş: etkin ve rasyonel personel rejimi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Giriş şartları (8)**: vatandaşlık, yaş, öğrenim, kamu haklarından mahrum olmamak, engel mahkûmiyet bulunmamak, askerlik, sağlık, güvenlik soruşturması."
+    },
+    {
+     "t": "p",
+     "x": "**İstisnai memur**: sınav, kademe ilerlemesi ve derece yükselmesi hükümlerine bağlı olmadan **dışarıdan** ve yüksek dereceden atanır. Yine memurdur; **liyakat** yine zorunludur."
+    },
+    {
+     "t": "ornek",
+     "x": "Memur yıllarca üst kadronun işini fiilen yapıyor ve atanmak istiyor. Kazanılmış hak doğmaz: görevde yükselme sınavı, boş kadro ve nitelik gerekir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 128/2",
+     "b": "Kanunla düzenleme",
+     "x": "Memurun nitelik, atama, görev, hak ve yükümlülükleri kanunla düzenlenir."
+    }
+   ],
+   "karistirma": [
+    "Yükselme sorusu kariyerle, sınav sonucu tartışması liyakatle çözülür.",
+    "Güvenlik soruşturması bugün herkes için değildir: 7315 s. Kanunla arşiv araştırması herkese, güvenlik soruşturması sayılan gruplara uygulanır."
+   ],
+   "kanca": "Sınıfa gir, basamak çık, hak et.",
+   "sinav": "Çıkmış vize 1–3: ilkeleri saymak yetmedi; olayı ilgili ilkeyle çözmek gerekti.",
+   "yokla": {
+    "q": "İstisnai memurlukta neyin istisnası vardır?",
+    "c": "Dışarıdan ve yüksek dereceden atanmanın; liyakatin değil."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Ödev, hak, yasak ve kusur",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Memurun ödevleri, hakları ve yasakları kanundan gelir; verdiği zarar için dava kural olarak idareye açılır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ödevler",
+      "Haklar",
+      "Yasaklar"
+     ],
+     "sat": [
+      [
+       "Sadakat, **tarafsızlık**, devlete bağlılık",
+       "Emeklilik, istifa, izin",
+       "**Toplu eylem, grev**"
+      ],
+      [
+       "Emre uyma (kanunsuz emir istisnası)",
+       "Şikâyet ve dava; isnat ve iftiraya karşı korunma",
+       "Ticaret ve kazanç getirici faaliyet"
+      ],
+      [
+       "**Mali sorumluluk**",
+       "Dernek, **sendika**; ilerleme ve yükselme",
+       "Hediye, menfaat; **siyasi partiye** girme"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Hizmet kusuru ile kişisel kusur",
+     "sol": "Hizmet kusuru",
+     "sag": "Kişisel kusur",
+     "sat": [
+      [
+       "Nedir?",
+       "Hizmet kötü, geç işler ya da hiç işlemez",
+       "Görevden ayrılabilen ağır ve kasıtlı hata"
+      ],
+      [
+       "Kime ait?",
+       "İdareye",
+       "Görevliye"
+      ],
+      [
+       "Yetki kullanılırken ise",
+       "Dava idareye",
+       "Dava yine yalnız idareye; idare rücu eder"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**AY 129/5**: yetki kullanılırken işlenen kusurdan doğan tazminat davası **yalnız idare aleyhine** açılır; idare ağır kusurlu memura **rücu** eder."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 129/5",
+     "b": "Tazminat davası ve rücu",
+     "x": "Memurun yetkisini kullanırken işlediği kusurdan doğan dava, kendisine rücu edilmek kaydıyla idareye açılır."
+    }
+   ],
+   "karistirma": [
+    "Yasak olan grev ve toplu eylemdir; sendika kurmak ve üye olmak haktır.",
+    "Sınav notundaki kısa cevap, hizmetten tamamen ayrılabilen kişisel kusurda memura karşı adli yargıyı gösterir. Yetki kullanılırken işlenen kusurda ise AY 129/5'i yaz."
+   ],
+   "kanca": "Dava idareye, rücu memura.",
+   "sinav": "Olay: “Zarar gören kime dava açar?” Önce kusurun yetki kullanılırken işlenip işlenmediğine bak.",
+   "yokla": {
+    "q": "Yetkisini kullanırken zarar veren memura doğrudan dava açılır mı?",
+    "c": "Hayır; idareye açılır, idare rücu eder."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Disiplin cezaları: kim verir?",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Uyarma, kınama ve aylıktan kesmeyi disiplin amiri; kademe durdurmayı kurul kararıyla atamaya yetkili amir; çıkarmayı yüksek disiplin kurulu verir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ceza",
+      "Yetkili",
+      "Karar süresi"
+     ],
+     "sat": [
+      [
+       "**Uyarma, kınama, aylıktan kesme**",
+       "**Disiplin amiri**",
+       "Soruşturma bitince **15 gün**"
+      ],
+      [
+       "**Kademe ilerlemesinin durdurulması**",
+       "**Disiplin kurulu** kararından sonra atamaya yetkili amir",
+       "Dosya kurula 15 gün; kurul **30 gün**"
+      ],
+      [
+       "**Devlet memurluğundan çıkarma**",
+       "Amirin isteğiyle **yüksek disiplin kurulu**",
+       "Dosyanın verilmesinden en geç **6 ay**"
+      ]
+     ]
+    },
+    {
+     "t": "fig",
+     "p": "idare-k2",
+     "id": "ik037",
+     "cap": "Disiplin cezasının verilme yolu"
+    },
+    {
+     "t": "p",
+     "x": "Kurul ayrı bir ceza belirleyemez; öneriyi **kabul** ya da **ret** eder. Ret hâlinde amir **15 gün** içinde başka ceza verebilir. Ama yeni ceza kademe durdurma ise yine **disiplin kurulu** kararı gerekir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "657 m. 125",
+     "b": "Beş ceza",
+     "x": "Uyarma, kınama, aylıktan kesme, kademe ilerlemesinin durdurulması, devlet memurluğundan çıkarma."
+    },
+    {
+     "m": "657 m. 126",
+     "b": "Yetki",
+     "x": "Her cezanın merciini gösterir; kurullar yalnız kabul ya da ret kararı verir."
+    }
+   ],
+   "karistirma": [
+    "Bakan da olsa atamaya yetkili amir, kurul kararı olmadan kademe durdurma veremez.",
+    "Belediye meclisi disiplin amiri değildir."
+   ],
+   "kanca": "U-K-A-K-Ç.",
+   "sinav": "Çıkmış vizelerde m. 125'teki fiillerin ezberi beklenmedi; usul ve yetki soruldu.",
+   "yokla": {
+    "q": "Yüksek disiplin kurulu çıkarmayı reddederse amir ne yapar?",
+    "c": "15 gün içinde başka ceza verebilir; kademe durdurma için yine kurul kararı alır."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Süreler, savunma, alt ceza ve tekerrür",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Disiplinde önce süreye, sonra savunmaya, sonra ceza derecesine bak.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Konu",
+      "Süre"
+     ],
+     "sat": [
+      [
+       "Soruşturmaya başlama (öğrenmeden)",
+       "Uyarma–kademe **1 ay**; çıkarma **6 ay**"
+      ],
+      [
+       "Ceza verme yetkisi (fiilden)",
+       "**2 yıl**; geçerse yetki düşer"
+      ],
+      [
+       "**Savunma**",
+       "En az **7 gün**; alınmadan ceza yok"
+      ],
+      [
+       "**İtiraz**",
+       "Tebliğden **7 gün**"
+      ],
+      [
+       "**Silinme**",
+       "Uyarma ve kınama **5 yıl**, ötekiler **10 yıl**; çıkarma silinmez"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Savunmayı soruşturma içinde, cezaya karar verecek merci alır. Silinme için **atamaya yetkili amire** başvurulur."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Alt ceza ile tekerrür",
+     "sol": "Alt ceza",
+     "sag": "Tekerrür",
+     "sat": [
+      [
+       "Yön",
+       "Bir derece hafif",
+       "Bir derece ağır"
+      ],
+      [
+       "Şart",
+       "Geçmişi olumlu, ödül ya da başarı belgesi",
+       "Aynı fiil 2. kez; farklı fiiller 3. kez"
+      ],
+      [
+       "Amirin takdiri",
+       "Var",
+       "Yok"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Memur geçen yıl bir gün, bu yıl iki gün mazeretsiz gelmedi. İkisi aynı fiildir. Geçen yılki cezanın kınamaya indirilmiş olması önemsizdir. Fiilin cezası aylıktan kesmedir; bir üstü olan kademe ilerlemesinin durdurulması verilir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "657 m. 127",
+     "b": "Zamanaşımı",
+     "x": "Soruşturmaya öğrenmeden 1 ay (çıkarmada 6 ay) içinde başlanır; fiilden 2 yıl geçince ceza verme yetkisi düşer."
+    },
+    {
+     "m": "657 m. 130",
+     "b": "Savunma",
+     "x": "Savunma alınmadan disiplin cezası verilemez; süre 7 günden az olamaz."
+    }
+   ],
+   "karistirma": [
+    "Müfettişe verilen ifade ile savunma aynı değildir (Danıştay 3. D.); 8. D. müfettişin aldığı savunmayı yeterli saymıştır. Görüş ayrılığını yaz.",
+    "Sözlü “uyarı” disiplin cezası olan “uyarma” değildir; tekerrüre esas olmaz."
+   ],
+   "kanca": "Başla: 1 ay (çıkarma 6 ay) · düş: 2 yıl · savunma 7, itiraz 7 · silinme 5–10 yıl.",
+   "sinav": "Çıkmış vize 11: tekerrürde fiile bakılır, önceki indirimli cezaya değil.",
+   "yokla": {
+    "q": "Farklı fiillerde tekerrür kaçıncı uygulamada olur?",
+    "c": "Aynı cezayı gerektiren farklı fiillerde üçüncüde."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Disiplin ile ceza soruşturması",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İki soruşturma aynı anda ve birbirinden bağımsız yürür; ceza davasından kurtulmak disiplinden kurtarmaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Nota göre disiplin hukukunda “**kanunsuz suç ve ceza olmaz**” ilkesi geçerli değildir. Disiplin için ceza davasının sonucu **beklenmez**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Beraatin gerekçesi",
+      "Disipline etkisi"
+     ],
+     "sat": [
+      [
+       "**Esastan**: fiil gerçekleşmemiş, suç yok",
+       "**Bağlar**"
+      ],
+      [
+       "**Delil yetersizliği**",
+       "**Bağlamaz**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**4483 s. Kanun**: **görev sebebiyle** suç (görevden doğan ya da yetki kullanılırken işlenen) için önce **soruşturma izni** gerekir; karara itiraz **10 gün**. **Kişisel suçta** uygulanmaz; notta **rüşvet ve zimmet** istisna olarak anılır."
+    },
+    {
+     "t": "p",
+     "x": "**Görevden uzaklaştırma** ceza değil, **ihtiyati tedbirdir**. Çıkmış vizede aranan sayılar: önce uzaklaştırılırsa **10 gün** içinde soruşturma; aylığın **2/3**'ü ödenir; disiplinde en çok **3 ay**, cezada **iki ayda bir** inceleme."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "4483 s. K.",
+     "b": "Soruşturma izni",
+     "x": "Memurun görev sebebiyle işlediği suçta yetkili merciin izni aranır; izin kararına 10 gün içinde itiraz edilir."
+    }
+   ],
+   "karistirma": [
+    "Savcının kovuşturmaya yer olmadığı kararı mahkeme kararı değildir; tek başına disiplin cezasını düşürmez."
+   ],
+   "kanca": "Esastan bağlar, delilden bağlamaz.",
+   "sinav": "Üç vizede soruldu (3, 8, 10): bağımsızlık + esastan beraat istisnası.",
+   "yokla": {
+    "q": "Delil yetersizliğinden beraat eden memurun cezası kalkar mı?",
+    "c": "Hayır; fiilin işlenmediği kesinleşmemiştir."
+   }
+  },
+  {
+   "id": "b8",
+   "ad": "Memurluğun sona ermesi",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Memurluk beş hâlde sona erer.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "Giriş şartını taşımadığının **sonradan anlaşılması** ya da şartın **kaybı**",
+      "Disiplin cezasıyla **çıkarılma**",
+      "İstek, yaş haddi ya da malullükle **emeklilik**",
+      "**Çekilme**",
+      "**Ölüm**"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Çekilme** haktır ve **yazılı** olmalıdır; sözlü beyan yetmez. **Çekilmiş sayılma** memurun kendi iradesiyle göreve gelmemesine dayanır: **tutuklu** memur gelemediği için çekilmiş sayılmaz."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Genel giriş şartları memurluk boyunca da taşınır; sonradan kayıp memurluğu bitirir."
+   ],
+   "kanca": "Şart, ceza, emekli, çekil, öl.",
+   "sinav": "Kısa soru: beş hâli say.",
+   "yokla": {
+    "q": "Tutuklanan memur çekilmiş sayılır mı?",
+    "c": "Hayır; irade dışı sebeptir. Tahliyeden sonra göreve başlamazsa sayılır."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · Soru 1 ve 2",
+   "b": "b6",
+   "baslik": "Mağdur amirin verdiği ceza",
+   "olay": "Memur (A), yıllardır fiilen yaptığı üst kadroya atanmak ister, istemi reddedilir. (A) amiri (B)'ye yumruk atar. (B) soruşturmayı kendisi yürütür ve (A)'nın memuriyetine son verir. (Olay özeti.)",
+   "sorular": [
+    {
+     "s": "Atanma isteminin reddinin gerekçesi ne olabilir?",
+     "kural": "Hâkim ilkeler sınıflandırma, kariyer, liyakattir. Yükselme kariyer ilkesiyle ilgilidir; sınav, boş kadro ve nitelik gerekir.",
+     "uygula": "Olayda görevde yükselme sınavından söz edilmez; (A) işi yalnız fiilen yapmıştır.",
+     "sonuc": "Fiilen üst kadroda çalışmak kazanılmış hak doğurmaz; ret bu gerekçeye dayanır.",
+     "dikkat": "Püf nokta: kazanılmış hak yok."
+    },
+    {
+     "s": "Çıkarma cezasını usul yönünden değerlendir.",
+     "kural": "Çıkarmayı yüksek disiplin kurulu verir ve son savunmayı alır.",
+     "uygula": "(B) fiilin mağdurudur, soruşturmacı olamaz. Cezayı tek başına vermiştir; kurul kararı ve son savunma yoktur.",
+     "sonuc": "Ceza usul ve yetki yönünden hukuka aykırıdır.",
+     "dikkat": "Dört usul unsurunun tamamı istendi."
+    }
+   ],
+   "akil": "Mağdur soruşturmaz; çıkarma kurulundur; son savunma şart."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 10 · Soru 1 ve 2",
+   "b": "b7",
+   "baslik": "Delil yetersizliğinden beraat",
+   "olay": "Hiç disiplin cezası almamış okul müdürü (B), 12.01.2015'te indirim yapılmadan memurluktan çıkarılır. Ceza davasında 27.11.2018'de tanık ifadeleri tutarsız olduğu için delil yetersizliğinden beraat eder. (Olay özeti.)",
+   "sorular": [
+    {
+     "s": "Beraat kararı disiplin cezasını etkiler mi?",
+     "kural": "İki soruşturma bağımsızdır; yalnız esastan beraat disiplini bağlar (Danıştay).",
+     "uygula": "Beraat delil yetersizliğindendir; fiilin işlenmediği kesin değildir.",
+     "sonuc": "Etkisi yoktur.",
+     "dikkat": ""
+    },
+    {
+     "s": "İndirim yapılmadan ceza verilmesini tartış.",
+     "kural": "Geçmişi olumlu, ödül ya da başarı belgesi almış memura bir alt ceza verilebilir; bu takdire bağlıdır.",
+     "uygula": "İsnat edilen fiil memurlukla bağdaşmaz: uygunluk yönü. (B) hiç ceza almamıştır: indirim gerektiği savunulabilir.",
+     "sonuc": "İki yön de yazılır; indirim yapılsaydı ceza kademe ilerlemesinin durdurulması olurdu.",
+     "dikkat": "“Tartışınız” diyorsa tek yön yazma."
+    }
+   ],
+   "akil": "Delil yetersizliği bağlamaz; alt ceza takdir."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay 2",
+   "b": "b6",
+   "baslik": "İki gün işe gelmeyen memur",
+   "olay": "Geçen yıl bir gün mazeretsiz göreve gelmeyen memurun cezası kınamaya indirilmiştir. Memur bu yıl iki gün mazeretsiz gelmez. (Olay özeti.)",
+   "sorular": [
+    {
+     "s": "Verilecek ceza nedir?",
+     "kural": "Aynı cezayı gerektiren aynı fiil silinme süresi içinde ikinci kez işlenirse bir üst ceza verilir.",
+     "uygula": "Bir ve iki gün gelmemek aynı fiildir; cezası aylıktan kesmedir. Önceki cezanın indirilmiş olması önemsizdir.",
+     "sonuc": "Kademe ilerlemesinin durdurulması verilir.",
+     "dikkat": "Amirin takdiri yoktur."
+    }
+   ],
+   "akil": "Fiile bak, indirimli cezaya değil."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · Soru 2 ve 3",
+   "b": "b5",
+   "baslik": "Belediye meclisinin kınaması",
+   "olay": "Belediye başkanı geç kalan personeli gün boyu binaya almaz. Belediye meclisi, bir hafta önce “uyarılan” personele tekerrür gerekçesiyle kınama verir. (Olay özeti.)",
+   "sorular": [
+    {
+     "s": "Binaya almama hukuka uygun mu?",
+     "kural": "Disiplin yaptırımı 657'de öngörülen ceza ve usulle uygulanır.",
+     "uygula": "Binaya almamak kanunda yaptırım olarak yoktur; çalışma hürriyetine ve güvenlik hakkına müdahaledir.",
+     "sonuc": "Hukuka aykırıdır; yapılması gereken disiplin soruşturmasıdır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kınama hukuka uygun mu?",
+     "kural": "Cezayı yetkili merci verir; tekerrür için önce verilmiş bir ceza gerekir.",
+     "uygula": "Meclis disiplin amiri değildir. Geç kalmanın cezası uyarmadır; önceki “uyarı” ceza değildir.",
+     "sonuc": "Yetki ve tekerrür yönünden hukuka aykırıdır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Uyarı ≠ uyarma; meclis ≠ disiplin amiri."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "İdare son tekrar · olay 2",
+   "b": "b5",
+   "baslik": "Bakanın kademe durdurması",
+   "olay": "Memur (A) hakkında yılda toplam 20 gün özürsüz gelmediği iddiasıyla çıkarma istenir. Yüksek disiplin kurulu teklifi reddeder. Bakan 10 gün sonra, disiplin kuruluna başvurmadan (A)'ya 1 yıl kademe ilerlemesinin durdurulması cezası verir. (A)'dan yalnız müfettiş ifade almıştır.",
+   "sorular": [
+    {
+     "s": "Ceza hukuka uygun mu?",
+     "kural": "Kademe durdurma, disiplin kurulu kararından sonra atamaya yetkili amirce verilir. Ret hâlinde amir 15 günde başka ceza verebilir (657 m. 126).",
+     "uygula": "10 gün süreye uygundur. Ama disiplin kurulu kararı alınmamıştır.",
+     "sonuc": "Ceza şekil yönünden hukuka aykırıdır; iptali gerekir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Savunma hakkına uyulmuş mu?",
+     "kural": "Savunma alınmadan ceza verilemez; en az 7 gün verilir (657 m. 130; AY 129/2).",
+     "uygula": "Yalnız ifade alınmıştır. 3. Daire ifadeyi savunma saymaz; 8. Daire müfettişin aldığı savunmayı yeterli görmüştür. Süre verildiği belli değildir.",
+     "sonuc": "Savunma yönündeki aykırılık ayrıca incelenmelidir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Süre tamam, kurul kararı yok: sakat."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Çıkmış vize 1 · Soru 2",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Memur (A), amiri (B)'ye yumruk atar. (B) soruşturmayı kendisi yürütür ve (A)'yı memurluktan çıkarır.",
+   "s": "Cezayı usul yönünden değerlendir.",
+   "c": [
+    {
+     "x": "Hukuka aykırıdır. (B) mağdur olduğundan soruşturmayı yürütemez. Çıkarma cezası [[disiplin kurulunun kararı üzerine atamaya yetkili amirce verilir]]; olayda bu karar alınmamıştır.",
+     "d": false,
+     "n": "Bu usul kademe ilerlemesinin durdurulması içindir; çıkarma yüksek kurulundur."
+    },
+    {
+     "x": "Hukuka aykırıdır. (B) fiilin mağdurudur, soruşturmacı olamaz. Çıkarma cezasını yüksek disiplin kurulu verir ve kurul önce son savunmayı alır.",
+     "d": true,
+     "n": "Dört usul unsurunu da yazar."
+    },
+    {
+     "x": "Hukuka uygundur. (B) disiplin amiridir ve fiili bizzat görmüştür. [[Amire saldırı açık olduğundan savunma almaya ve kurul kararına gerek yoktur]]; ceza fiille orantılıdır.",
+     "d": false,
+     "n": "Savunma her disiplin cezasında zorunludur; mağdur amir soruşturamaz."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Çıkmış vize 10 · Soru 1",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Memurluktan çıkarılan müdür, ceza davasında delil yetersizliğinden beraat eder.",
+   "s": "Beraat disiplin cezasını etkiler mi?",
+   "c": [
+    {
+     "x": "Etkilemez. İki soruşturma bağımsızdır. Yalnız fiilin gerçekleşmediğini saptayan esastan beraat disiplini bağlar; burada beraat delil yetersizliğindendir.",
+     "d": true,
+     "n": "Kuralı ve istisnayı ayırır."
+    },
+    {
+     "x": "Etkiler. [[Kesinleşen her beraat kararı idareyi bağlar]], çünkü ceza hâkiminin delile ulaşma imkânı daha geniştir. Bu nedenle disiplin cezası kendiliğinden ortadan kalkar.",
+     "d": false,
+     "n": "Bağlayan yalnız esastan beraattir."
+    },
+    {
+     "x": "Etkilemez. Disiplin ve ceza soruşturması bağımsızdır; [[ceza mahkemesinin hiçbir kararı disiplin cezasını etkilemez]]. Mahkeme fiilin işlenmediğini saptasa bile sonuç aynı kalır.",
+     "d": false,
+     "n": "Esastan beraat disiplini bağlar."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Çıkmış vize 11 · Olay 2",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Geçen yıl bir gün gelmediği için cezası kınamaya indirilen memur, bu yıl iki gün mazeretsiz gelmez. Fiilin cezası aylıktan kesmedir.",
+   "s": "Hangi ceza verilir?",
+   "c": [
+    {
+     "x": "Aylıktan kesme verilir. [[Geçen yılki ceza kınama olduğundan bir üst ceza aylıktan kesmedir]]. Tekerrürde önceki cezaya bakılır ve amirin takdir yetkisi yoktur.",
+     "d": false,
+     "n": "Bir üst ceza, indirimli cezaya göre değil fiilin cezasına göre bulunur."
+    },
+    {
+     "x": "Aylıktan kesme verilir. [[Bir gün ile iki gün gelmemek farklı fiillerdir]] ve farklı fiillerde tekerrür ancak üçüncü uygulamada olur; bu yüzden ceza ağırlaştırılamaz.",
+     "d": false,
+     "n": "“Bir veya iki gün gelmemek” tek ve aynı fiildir."
+    },
+    {
+     "x": "Kademe ilerlemesinin durdurulması verilir. Bir gün de iki gün de aynı fiildir; ikinci kez işlenmiştir. Tekerrürde fiilin cezasının bir üstü uygulanır, takdir yoktur.",
+     "d": true,
+     "n": "Tekerrürde fiili esas alır, indirimli cezayı değil."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "İdare son tekrar · olay 2",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Yüksek disiplin kurulu çıkarma teklifini reddeder. Bakan 10 gün sonra doğrudan kademe ilerlemesinin durdurulması cezası verir.",
+   "s": "Ceza hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Uygundur. Kurul teklifi reddedince amir [[15 gün içinde dilediği cezayı kendisi verebilir]]. Bakan atamaya yetkili amirdir ve 10 gün içinde davranmıştır; ayrıca kurul kararı aranmaz.",
+     "d": false,
+     "n": "Kademe durdurmada disiplin kurulu kararı her hâlde gerekir."
+    },
+    {
+     "x": "Aykırıdır. Bakan ret üzerine 15 gün içinde başka ceza verebilir ve süreye uymuştur. Ama kademe durdurma için disiplin kurulu kararı şarttır; bu karar yoktur.",
+     "d": true,
+     "n": "Süre ile kurul kararını ayrı ayrı denetler."
+    },
+    {
+     "x": "Aykırıdır. Kurul teklifi reddettiğine göre [[memura aynı fiilden artık hiçbir ceza verilemez]]. Ret kararı soruşturmayı kesin olarak bitirir; bakanın kararı yetkisizdir.",
+     "d": false,
+     "n": "Ret sonrası 15 gün içinde başka ceza verilebilir; sorun kurul kararının yokluğudur."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Çıkmış vize 7 · Soru 3",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Belediye meclisi, bir hafta önce sözlü olarak uyarılmış memura, geç kaldığı için tekerrür gerekçesiyle kınama verir.",
+   "s": "Ceza hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Aykırıdır. Meclis disiplin amiri değildir, yetkisi yoktur. Sözlü uyarı da disiplin cezası olan uyarma değildir; önce verilmiş ceza bulunmadığından tekerrür olmaz.",
+     "d": true,
+     "n": "Yetkiyi ve tekerrür şartını birlikte yazar."
+    },
+    {
+     "x": "Uygundur. Memur bir hafta önce uyarılmıştır. [[Aynı fiil ikinci kez işlendiğinden bir üst ceza olan kınama zorunludur]]; meclis de belediyenin karar organı olarak cezayı verebilir.",
+     "d": false,
+     "n": "Uyarı ceza değildir; meclis disiplin amiri değildir."
+    },
+    {
+     "x": "Aykırıdır. Tekerrür vardır, ama kınamayı [[meclis değil yüksek disiplin kurulu verebilir]]. Meclisin cezayı kurula önermesi gerekirdi; bu yapılmadığından karar yetki yönünden sakattır.",
+     "d": false,
+     "n": "Kınamayı disiplin amiri verir; ayrıca tekerrür de yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Sabah özeti · Konu 12",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Memur, yetkisini kullanırken ağır kusuruyla bir vatandaşa zarar verir.",
+   "s": "Vatandaş kime dava açar?",
+   "c": [
+    {
+     "x": "Davayı memura açar. [[Ağır kusur kişisel kusur sayıldığından idarenin sorumluluğu doğmaz]]. AY 129/5 yalnız hafif kusurlarda davanın idareye açılmasını öngörür.",
+     "d": false,
+     "n": "Yetki kullanılırken işlenen kusurda dava idareye açılır; ağırlık rücuyu etkiler."
+    },
+    {
+     "x": "Seçim yapabilir. AY 129/5 [[idare ile memuru birlikte sorumlu tutar]]; vatandaş davayı ikisinden dilediğine açar. İdare öderse memura rücu etme hakkı vardır.",
+     "d": false,
+     "n": "Hüküm davayı yalnız idareye yöneltir; seçimlik hak yoktur."
+    },
+    {
+     "x": "Davayı idareye açar. AY 129/5, yetki kullanılırken işlenen kusurdan doğan davanın yalnız idareye açılmasını öngörür. İdare sonra ağır kusurlu memura rücu eder.",
+     "d": true,
+     "n": "Davalıyı ve rücuyu maddesiyle yazar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · Soru 1",
+   "b": "b3",
+   "on": "Yıllarca üst kadronun işini yapan memur atanmayı isteyebilir mi?",
+   "arka": [
+    "Kazanılmış hak doğmaz.",
+    "Görevde yükselme sınavı, boş kadro ve nitelik gerekir (kariyer)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · Soru 2",
+   "b": "b6",
+   "on": "Mağdur amirin verdiği çıkarma cezasında üç hata?",
+   "arka": [
+    "Mağdur soruşturmacı olamaz.",
+    "Çıkarmayı yüksek disiplin kurulu verir.",
+    "Son savunma alınmamıştır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 3 · Soru 1",
+   "b": "b3",
+   "on": "Yalnız sözlü puana bakılıp yazılı sınav yok sayılırsa?",
+   "arka": [
+    "Liyakat ilkesiyle tartış.",
+    "Aykırı: yazılı sınavın yok sayılması.",
+    "Uygun: diğer adayların toplam puanı daha yüksek olabilir."
+   ],
+   "hatirla": "İki yön de yaz."
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 10 · Soru 1",
+   "b": "b7",
+   "on": "Hangi beraat disiplini bağlar?",
+   "arka": [
+    "Esastan beraat: fiil gerçekleşmemiş.",
+    "Delil yetersizliğinden beraat bağlamaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay 2",
+   "b": "b6",
+   "on": "Tekerrürde neye bakılır?",
+   "arka": [
+    "Fiile; önceki indirimli cezaya değil.",
+    "Aynı fiil 2. kez, farklı fiiller 3. kez: bir üst ceza.",
+    "Takdir yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 9 · metin sorusu",
+   "b": "b7",
+   "on": "Görevden uzaklaştırmanın sayıları?",
+   "arka": [
+    "Soruşturma 10 gün içinde açılır.",
+    "Aylığın 2/3'ü ödenir.",
+    "Disiplinde en çok 3 ay; cezada iki ayda bir inceleme."
+   ],
+   "hatirla": "Ceza değil, tedbir."
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · Soru 3",
+   "b": "b5",
+   "on": "Belediye meclisi memura ceza verebilir mi?",
+   "arka": [
+    "Hayır; disiplin amiri değildir.",
+    "Karar yetki yönünden sakattır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "İdare son tekrar · kart III-03",
+   "b": "b5",
+   "on": "Beş cezayı kim verir?",
+   "arka": [
+    "Uyarma, kınama, aylıktan kesme: disiplin amiri.",
+    "Kademe: kurul kararıyla atamaya yetkili amir.",
+    "Çıkarma: yüksek disiplin kurulu."
+   ],
+   "hatirla": "U-K-A-K-Ç"
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "İdare son tekrar · kart III-04",
+   "b": "b6",
+   "on": "Disiplin zamanaşımı?",
+   "arka": [
+    "Başlama: öğrenmeden 1 ay, çıkarmada 6 ay.",
+    "Ceza verme: fiilden 2 yıl."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 13",
+   "b": "b6",
+   "on": "Disiplin cezası ne zaman silinir?",
+   "arka": [
+    "Uyarma ve kınama: 5 yıl.",
+    "Aylıktan kesme ve kademe: 10 yıl.",
+    "Çıkarma silinmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "İdare son tekrar · olay 2",
+   "b": "b5",
+   "on": "Kurul çıkarmayı reddetti; bakan tek başına kademe durdurma verebilir mi?",
+   "arka": [
+    "Hayır; disiplin kurulu kararı şart.",
+    "15 günlük süreye uyması yetmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 11",
+   "b": "b1",
+   "on": "Diğer kamu görevlileri kimlerdir?",
+   "arka": [
+    "657'den sözleşmeli personel.",
+    "Özel kanunlu hâkim, savcı, TSK, emniyet, öğretim elemanı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 12",
+   "b": "b4",
+   "on": "Yetki kullanılırken verilen zararda dava kime?",
+   "arka": [
+    "İdareye (AY 129/5).",
+    "İdare ağır kusurlu memura rücu eder."
+   ],
+   "hatirla": "Dava idareye, rücu memura."
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 11",
+   "b": "b2",
+   "on": "Sözleşmeli personelin feshinde iki sayı?",
+   "arka": [
+    "Mazeretsiz kesintisiz 3 gün.",
+    "Sözleşme döneminde toplam 10 gün."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 13",
+   "b": "b8",
+   "on": "Memurluk hangi beş hâlde biter?",
+   "arka": [
+    "Şartı taşımama ya da kaybetme.",
+    "Çıkarılma.",
+    "Emeklilik.",
+    "Çekilme.",
+    "Ölüm."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
