@@ -1,0 +1,1231 @@
+{
+ "id": "d8",
+ "no": 8,
+ "ad": "Ehliyet: kim, neyi tek başına yapabilir?",
+ "alt": "Yaşı ve durumu verilen kişinin işleminin geçerli, askıda ya da kesin hükümsüz olduğunu yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  26,
+  27
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Sahte yaşlı müşteri",
+   "x": "16 yaşındaki Mehmet sakalını uzatmış, sesini kalınlaştırmış, sahafa giriyor. “20 yaşındayım” deyip servet değerinde bir el yazması alıyor. Akşam babası kitabı görünce “iade et” diyor. Sahaf öfkeli: “Ben nereden bileyim?” Sahaf parasını mı alır, kitabını mı?",
+   "c": "Kitabını alır; sözleşme onaysız kaldı. Ama Mehmet, onu yanılttığı için sahafın zararını da öder (TMK 452)."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Kim, ne kadar ehliyetli?",
+   "kok": "Kişi",
+   "dal": [
+    {
+     "b": "Tam ehliyetli",
+     "x": "Her işi tek başına"
+    },
+    {
+     "b": "Sınırlı ehliyetli",
+     "x": "Danışmanın oyu ya da yönetimi"
+    },
+    {
+     "b": "Sınırlı ehliyetsiz",
+     "x": "Temsilcinin rızası",
+     "alt": [
+      "Tek başına: bağış alma",
+      "Yasak: bağış, vakıf, kefalet"
+     ]
+    },
+    {
+     "b": "Tam ehliyetsiz",
+     "x": "Temsilci bizzat yapar"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Üç yaşındaki bir çocuk ev sahibi olabilir.",
+    "d": true,
+    "x": "Hak ehliyeti yaşa bağlı değildir (TMK 8). Evi kendisi satın alamaz, o fiil ehliyeti işidir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "16 yaşındasın. Teyzen sana bisiklet hediye ediyor. Annen babanın izni gerekir mi?",
+    "o": [
+     "Evet, her işlemde",
+     "Hayır, karşılıksız kazanıyorum",
+     "Yalnız pahalıysa",
+     "Mahkeme izni gerekir"
+    ],
+    "a": 1,
+    "x": "Karşılıksız kazanmayı tek başına yaparsın (TMK 16/I). Temsilcin yine de yasaklayabilir (TBK 287).",
+    "b": "b5"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Aynı bisikleti 16 yaşında satın alsaydın?",
+    "o": [
+     "Baştan geçerli",
+     "Askıda; onayı beklerdi",
+     "Suç olurdu",
+     "Kesin hükümsüz, onayla da düzelmez"
+    ],
+    "a": 1,
+    "x": "Borç altına giriyorsun. Rıza gelene kadar işlem askıdadır; onay gelirse baştan geçerli olur.",
+    "b": "b5"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Kişiyi grubuyla eşleştir",
+    "c": [
+     [
+      "18 yaş, akıllı, kısıtsız",
+      "Tam ehliyetli"
+     ],
+     [
+      "Yasal danışmanı var",
+      "Sınırlı ehliyetli"
+     ],
+     [
+      "17 yaş, mümeyyiz",
+      "Sınırlı ehliyetsiz"
+     ],
+     [
+      "Ayırt etme gücü yok",
+      "Tam ehliyetsiz"
+     ]
+    ],
+    "x": "“Sınırlı ehliyetli” ile “sınırlı ehliyetsiz” ayrı gruplardır.",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Fiil ehliyetinin üç şartı: erginlik, ____ ve kısıtlı olmama.",
+    "a": "ayırt etme gücü",
+    "o": [
+     "ayırt etme gücü",
+     "okuryazarlık",
+     "malvarlığı"
+    ],
+    "x": "EAK: Erginlik, Ayırt etme gücü, Kısıtlı olmama (TMK 10).",
+    "b": "b1"
+   },
+   {
+    "id": "w6",
+    "t": "dy",
+    "s": "15 yaşında mahkeme kararıyla ergin kılınan kişi hemen evlenebilir.",
+    "d": false,
+    "x": "Ergin kılınma evlenme yaşını öne çekmez. Olağan yaş 17, hâkim izniyle 16’dır (TMK 124).",
+    "b": "b2"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisini 17 yaşındaki biri velisinin izniyle bile yapamaz?",
+    "o": [
+     "Telefon almak",
+     "Kefil olmak",
+     "Bağış kabul etmek",
+     "Kira sözleşmesi yapmak"
+    ],
+    "a": 1,
+    "x": "Kefalet, vakıf kurma ve önemli bağış yasak işlemdir (TMK 449).",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Ehliyet olayında soruları sırala",
+    "o": [
+     "İşlem anında ayırt etme gücü var mı?",
+     "Küçük ya da kısıtlı mı?",
+     "İşlem yasak işlemlerden mi?",
+     "Temsilcinin rızası var mı?"
+    ],
+    "x": "İlk soruya “yok” dersen iş biter: kesin hükümsüz.",
+    "b": "b3"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Bilerek uyuşturucu alıp ayırt etme gücünü geçici kaybeden biri camları kırdı. Öder mi?",
+    "o": [
+     "Hayır, bilinci yoktu",
+     "Evet, bu duruma kendisi düştü",
+     "Yalnız 18 yaşındaysa",
+     "Yalnız ailesi öder"
+    ],
+    "a": 1,
+    "x": "Kendi kusuruyla düştüğü için sorumludur (TBK 59).",
+    "b": "b4"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Hak ehliyeti, fiil ehliyeti ve ayırt etme gücü",
+   "k": [
+    26
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hak ehliyeti haklara ve borçlara sahip olabilme, fiil ehliyeti kendi fiiliyle hak edinip borç altına girebilmedir (TMK 8, 9).",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki ehliyet",
+     "sol": "Hak ehliyeti",
+     "sag": "Fiil ehliyeti",
+     "sat": [
+      [
+       "Kimde var?",
+       "Her insanda",
+       "Üç şartı taşıyanda"
+      ],
+      [
+       "Niteliği",
+       "Pasif: insan olmak yeter",
+       "Aktif: kendi fiiliyle"
+      ],
+      [
+       "Davada karşılığı",
+       "Taraf ehliyeti",
+       "Dava ehliyeti"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Fiil ehliyeti** şartları (**TMK 10**): **erginlik**, **ayırt etme gücü**, **kısıtlı olmama**. Kuralları emredicidir ve korumak içindir."
+    },
+    {
+     "t": "p",
+     "x": "**Ayırt etme gücü** (**TMK 13**): makul hareket edebilme yeteneği; unsurları **idrak** ve **irade**. Onu kaldıran sebepler: yaş küçüklüğü, akıl hastalığı, akıl zayıflığı, sarhoşluk ve benzerleri. Varlığı **karinedir**; **nisbidir**, işleme göre değişir. Hâkim takdir eder, bilirkişi raporuyla bağlı değildir."
+    },
+    {
+     "t": "p",
+     "x": "Hak ehliyetindeki farklılıklar kanunla, bazen hâkim kararıyla da (TCK 53/II) gelir ve **dar yorumlanır**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 9",
+     "b": "Fiil ehliyeti",
+     "x": "Fiil ehliyetine sahip kişi, kendi fiilleriyle hak edinebilir ve borç altına girebilir."
+    },
+    {
+     "m": "TMK 10",
+     "b": "Şartları",
+     "x": "Ayırt etme gücü olan ve kısıtlı olmayan her ergin kişinin fiil ehliyeti vardır."
+    },
+    {
+     "m": "TMK 13",
+     "b": "Ayırt etme gücü",
+     "x": "Yaş küçüklüğü, akıl hastalığı, akıl zayıflığı, sarhoşluk ya da benzeri bir sebeple makul davranma yeteneğinden yoksun olmayan herkeste vardır."
+    }
+   ],
+   "karistirma": [
+    "**Tasarruf ehliyeti** kişiye, **tasarruf yetkisi** hakka ilişkindir: ehliyetli kişi, malı haczedilince yetkisini yitirebilir (İİK 86).",
+    "Hak ehliyeti olan herkes borç altına da girebilir; ama bunu temsilcisi aracılığıyla yapabilir."
+   ],
+   "kanca": "EAK: Erginlik, Ayırt etme gücü, Kısıtlı olmama.",
+   "sinav": "“Hak ehliyeti ile fiil ehliyetini karşılaştır.”",
+   "yokla": {
+    "q": "Bilirkişi “ayırt etme gücü yok” derse hâkim bağlı mıdır?",
+    "c": "Hayır; ayırt etme gücünü hâkim takdir eder."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Erginlik yolları ve yaş sınırları",
+   "k": [
+    26
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Erginlik yaşla, evlenmeyle ya da mahkeme kararıyla kazanılır; evlenme yaşı gibi özel yaş sınırları erginlikten ayrıdır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Yol",
+      "Şart"
+     ],
+     "sat": [
+      [
+       "**Yaş** (TMK 11/I)",
+       "**18** yaşın doldurulması"
+      ],
+      [
+       "**Evlenme** (11/II)",
+       "Evlenen ergin olur; evlilik geçersiz sayılsa da kural olarak **devam eder**"
+      ],
+      [
+       "**Ergin kılınma** (TMK 12)",
+       "**15** yaş + küçüğün **isteği** + velinin **rızası** + küçüğün yararı + mahkeme kararı"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Yaş çizgisi",
+     "nokta": [
+      {
+       "z": "12",
+       "b": "Çocuk derneğine üyelik",
+       "x": "İzinle"
+      },
+      {
+       "z": "15",
+       "b": "Vasiyetname, ergin kılınma",
+       "x": "Çocuk derneği kurma"
+      },
+      {
+       "z": "16",
+       "b": "Evlenme: hâkim izniyle",
+       "x": "Olağanüstü durum"
+      },
+      {
+       "z": "17",
+       "b": "Evlenme: olağan yaş",
+       "x": "Ergin değilse temsilci rızası"
+      },
+      {
+       "z": "18",
+       "b": "Erginlik",
+       "x": "TMK 11"
+      },
+      {
+       "z": "30",
+       "b": "Evlât edinme yaşı",
+       "x": "Tek başına"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Öteki özel hâller: kadının **300 gün** bekleme süresi · **vasi** olma (TMK 413) ve din seçme (TMK 341) erginlik ister."
+    },
+    {
+     "t": "p",
+     "x": "Evlenmede ayırt etme gücünün **sürekli** yokluğu **mutlak butlan** (TMK 145/b.2), **geçici** yokluğu **nisbi butlan** (TMK 148) sebebidir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 11",
+     "b": "Erginlik",
+     "x": "Erginlik on sekiz yaşın doldurulmasıyla başlar; evlenme kişiyi ergin kılar."
+    },
+    {
+     "m": "TMK 12",
+     "b": "Ergin kılınma",
+     "x": "On beş yaşını dolduran küçük, kendi isteği ve velisinin rızasıyla mahkemece ergin kılınabilir."
+    },
+    {
+     "m": "TMK 124",
+     "b": "Evlenme yaşı",
+     "x": "On yedi yaşını doldurmayan evlenemez; olağanüstü durumda ve pek önemli sebeple hâkim on altı yaşını doldurana izin verebilir."
+    }
+   ],
+   "karistirma": [
+    "15 yaşında ergin kılınan marangoz dükkânını tek başına işletir ama **evlenemez**. 17’yi doldurunca rızasız evlenir."
+   ],
+   "kanca": "15 mahkeme, 16 hâkim izni, 17 olağan, 18 ergin.",
+   "sinav": "Çıkmış testte yanlış şık: “Ergin kılınan Ahmet’in artık evlenmesinde bir sakınca yoktur.”",
+   "yokla": {
+    "q": "Ergin kılınmanın dört şartı nedir?",
+    "c": "15 yaş, küçüğün isteği, velinin rızası, küçüğün yararı; karar mahkemeden."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Dört grup ve sınırlı ehliyetliler",
+   "k": [
+    27
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kişiler tam ehliyetli, sınırlı ehliyetli, sınırlı ehliyetsiz ve tam ehliyetsiz diye ayrılır; işlemin kaderini grup belirler.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Grup",
+      "Kim?",
+      "İşlemi"
+     ],
+     "sat": [
+      [
+       "**Tam ehliyetli**",
+       "Ergin, mümeyyiz, kısıtsız",
+       "Tek başına geçerli"
+      ],
+      [
+       "**Sınırlı ehliyetli**",
+       "Yasal danışmanı olan",
+       "Bazı işlemler danışmana bağlı"
+      ],
+      [
+       "**Sınırlı ehliyetsiz**",
+       "Mümeyyiz küçük ya da kısıtlı",
+       "**Askıda**; temsilci rızası"
+      ],
+      [
+       "**Tam ehliyetsiz**",
+       "Ayırt etme gücü yok",
+       "**Kesin hükümsüz**"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Ehliyet kontrolü",
+     "adim": [
+      {
+       "s": "İşlem anında ayırt etme gücü var mı?",
+       "e": "devam",
+       "h": "Kesin hükümsüz: TMK 15"
+      },
+      {
+       "s": "Küçük ya da kısıtlı mı?",
+       "e": "devam",
+       "h": "Tam ehliyetli: geçerli"
+      },
+      {
+       "s": "Bağış, vakıf, kefalet mi?",
+       "e": "Rızayla da olmaz: TMK 449",
+       "h": "devam"
+      },
+      {
+       "s": "Karşılıksız kazanma ya da sıkı bağlı hak mı?",
+       "e": "Tek başına yapar",
+       "h": "Rızaya bağlı: TMK 16"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Danışmanlık (TMK 429)",
+      "Etkisi"
+     ],
+     "sat": [
+      [
+       "**Oy**",
+       "Sayılan **9 işlem** danışmanın oyuyla; danışman temsilci değil"
+      ],
+      [
+       "**Yönetim**",
+       "Malvarlığı yönetimi danışmanda; gelirler kişide"
+      ],
+      [
+       "**Karma**",
+       "İkisi birlikte"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 429",
+     "b": "Yasal danışman",
+     "x": "Kısıtlanması için yeterli sebep olmayan ama korunması gereken ergine, sayılan işlemler ya da malvarlığının yönetimi için danışman atanır."
+    }
+   ],
+   "karistirma": [
+    "Vakıf kurma TMK 429’daki 9 işlem arasında yoktur: oy danışmanı olan kişi vakıf kurabilir."
+   ],
+   "kanca": "Önce güç, sonra yaş, sonra yasak, sonra rıza.",
+   "sinav": "",
+   "yokla": {
+    "q": "Oy danışmanı kişi adına sözleşme yapabilir mi?",
+    "c": "Hayır; temsilci değildir, yalnız oyunu verir."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Tam ehliyetsiz: işlem ve haksız fiil",
+   "k": [
+    27
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ayırt etme gücü olmayanın işlemi kesin hükümsüzdür, onayla düzelmez; haksız fiilinden kural olarak sorumlu değildir ama üç kapı açıktır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "İşlem: **onay, icazet, zaman** düzeltmez; karşı tarafın **iyiniyeti korunmaz**. Kaybın geçici ya da kusurlu olması fark etmez.",
+      "İşlemlerini **temsilci bizzat** yapar; “izin verdim” demek yetmez.",
+      "**Nişanlanma, evlenme, ölüme bağlı tasarruf** yapamaz; temsilci de yapamaz. Mirasçı olmak için fiil ehliyeti **aranmaz**.",
+      "Taşınırı **rıza dışı** çıkmış sayılır: 5 yıl istenir (TMK 989). Taşınmazda tescile güvenen üçüncü kişi derhal kazanır (TMK 1023)."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Haksız fiil sorumluluğu",
+     "kok": "Tam ehliyetsiz zarar verdi",
+     "dal": [
+      {
+       "b": "Kural",
+       "x": "Sorumlu değil: kusur yeteneği yok"
+      },
+      {
+       "b": "Hakkaniyet: TBK 65",
+       "x": "Kusur aranmaz; varlık durumu tartılır"
+      },
+      {
+       "b": "Kendi kusuruyla geçici kayıp: TBK 59",
+       "x": "Sorumlu; kusursuzluğunu kendisi ispatlar"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Akıl hastası eş adına **boşanma davasını** yasal temsilcisi açabilir; dava sıkı bağlı haktır ama nisbi sayılır (Yargıtay)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 15",
+     "b": "Ayırt etme gücünün yokluğu",
+     "x": "Kanundaki ayrık durumlar saklı kalmak üzere ayırt etme gücü olmayanın fiilleri hukuki sonuç doğurmaz."
+    },
+    {
+     "m": "TBK 65",
+     "b": "Hakkaniyet sorumluluğu",
+     "x": "Hakkaniyet gerektiriyorsa hâkim, ayırt etme gücü olmayanın verdiği zararın tamamen ya da kısmen giderilmesine karar verir."
+    },
+    {
+     "m": "TBK 59",
+     "b": "Geçici kayıp",
+     "x": "Ayırt etme gücünü geçici olarak kaybeden, bu sırada verdiği zararı gidermekle yükümlüdür; duruma kusuru olmadan düştüğünü ispat ederse kurtulur."
+    }
+   ],
+   "karistirma": [
+    "İşlem ≠ haksız fiil: kendi kusuruyla sarhoş olanın **işlemi hükümsüz**, **zararı kendisinindir**.",
+    "“Akıl zayıfı hiçbir şekilde sorumlu tutulamaz” yanlıştır: TBK 65 vardır."
+   ],
+   "kanca": "Akit düşer, yumruk kalır.",
+   "sinav": "Okul pratiği: “TBK 65 ışığında simitçinin zararını değerlendir.”",
+   "yokla": {
+    "q": "TBK 59 ile 65 farkı nedir?",
+    "c": "59 kişinin kendi kusuruyla bu duruma düşmesine, 65 kusursuz hakkaniyete dayanır."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Sınırlı ehliyetsiz: rıza, istisna, yasak",
+   "k": [
+    27
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Mümeyyiz küçük ve kısıtlı, kural olarak temsilcisinin rızasıyla borçlanır (TMK 16); üç işi tek başına yapar, üç işi hiç yapamaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Rıza**: izin (önce), onay (sonra) ya da katılma. Şekle bağlı değildir. Rıza gelene kadar işlem **askıda hükümsüz**; onay **geçmişe etkili**; onay verilmezse baştan hükümsüz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tek başına yapar",
+      "Hiç yapamaz (TMK 449)"
+     ],
+     "sat": [
+      [
+       "**Karşılıksız kazanma** (bağışı kabul, ibra)",
+       "**Önemli bağış**"
+      ],
+      [
+       "**Kişiye sıkı bağlı hakları** kullanma",
+       "**Vakıf** kurma"
+      ],
+      [
+       "Başkasını **temsil**",
+       "**Kefalet**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Haksız fiilinden **kendisi sorumludur** (TMK 16/II).",
+      "İşlem geçersiz kalırsa yalnız **zenginleştiği ölçüde** iade eder.",
+      "Karşı tarafı **ehliyetli olduğuna inandırmışsa** onun geçersizlikten doğan **bütün zararından** sorumludur (**TMK 452**)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bazı sıkı bağlı haklarda temsilci de katılır: evlenme, ergin kılınma, ad değiştirme. Bağışta temsilci kabulü **yasaklayabilir** ya da **geri verdirebilir** (**TBK 287**)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 16/I",
+     "b": "Rıza kuralı",
+     "x": "Ayırt etme gücüne sahip küçük ve kısıtlı, temsilcisinin rızası olmadan kendi işlemiyle borç altına giremez; karşılıksız kazanmada ve kişiye sıkı bağlı haklarda rıza gerekmez."
+    },
+    {
+     "m": "TMK 449",
+     "b": "Yasak işlemler",
+     "x": "Vesayet altındaki kişi adına kefil olunamaz, vakıf kurulamaz, önemli bağış yapılamaz."
+    },
+    {
+     "m": "TMK 452",
+     "b": "Geri verme ve zarar",
+     "x": "Onay yoksa taraflar aldığını geri verir; ehliyetsiz elinde kalan zenginleşmeyle sorumludur, karşı tarafı yanıltmışsa zararı öder."
+    }
+   ],
+   "karistirma": [
+    "Küçüğün yaşına inanan satıcının iyiniyeti işlemi geçerli yapmaz; ona yalnız tazminat verir.",
+    "“Baştan itibaren geçersiz” demek için onayın reddini bekle: rıza gelene kadar işlem askıdadır.",
+    "Vakfı sağlararası kuramaz, ama 15 yaşında **vasiyetnameyle** kurar (TMK 502)."
+   ],
+   "kanca": "Al, kendin ol, temsil et; bağış, vakıf, kefalet yasak.",
+   "sinav": "Çıkmış testte üç soru: pahalı kitap, bireysel emeklilikle vakıf, yaşını büyük gösterme.",
+   "yokla": {
+    "q": "Kendini 20 yaşında gösteren 16’lık, sözleşmeyle bağlı mıdır?",
+    "c": "Hayır; ama satıcının geçersizlikten doğan zararını öder (TMK 452)."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Kısıtlama: sebepler ve ilân",
+   "k": [
+    27
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kısıtlama sebepleri sınırlı sayıdadır; kısıtlanan mümeyyiz kişi sınırlı ehliyetsiz olur, karar iyiniyetli üçüncü kişiye ilândan sonra ileri sürülür.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Sebep",
+      "Madde",
+      "Ek şart"
+     ],
+     "sat": [
+      [
+       "Akıl hastalığı, akıl zayıflığı",
+       "**TMK 405**",
+       "İşini görememe, sürekli bakım ya da tehlike; **resmî sağlık kurulu raporu**"
+      ],
+      [
+       "Savurganlık, bağımlılık, kötü yaşam, kötü yönetim",
+       "**TMK 406**",
+       "Darlık ya da yoksulluk tehlikesi; başkasını tehlikeye sokma"
+      ],
+      [
+       "**1 yıl** ya da uzun hapis",
+       "**TMK 407**",
+       "İnfaz başlayınca"
+      ],
+      [
+       "Kendi isteği",
+       "**TMK 408**",
+       "Yaşlılık, sakatlık, deneyimsizlik, ağır hastalık"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İlândan önce yapılan işlem",
+     "sol": "Ayırt etme gücü var",
+     "sag": "Ayırt etme gücü yok",
+     "sat": [
+      [
+       "Karar neyi değiştirir?",
+       "Tam ehliyetliyi sınırlı ehliyetsiz yapar",
+       "Ehliyeti değiştirmez, vasi atanır"
+      ],
+      [
+       "İlândan önce iyiniyet",
+       "Korunur (410/II)",
+       "Korunmaz (410/III)"
+      ],
+      [
+       "İşlem",
+       "Geçerli",
+       "Kesin hükümsüz"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 405–408",
+     "b": "Kısıtlama sebepleri",
+     "x": "Akıl hastalığı ve zayıflığı; savurganlık, bağımlılık, kötü yaşam ve yönetim; bir yıl ya da uzun hapis; kendi isteği. Başka sebeple kısıtlama olmaz."
+    },
+    {
+     "m": "TMK 410",
+     "b": "İlân",
+     "x": "Karar yerleşim yerinde ve nüfusa kayıtlı yerde ilân edilir; kısıtlama iyiniyetli üçüncü kişiye ilândan önce etkili olmaz. Ayırt etme gücü olmayanda bu koruma işlemez."
+    }
+   ],
+   "karistirma": [
+    "Kısıtlama kararı akıl hastasını “ehliyetsiz yapmaz”; o zaten tam ehliyetsizdir.",
+    "İyiniyet **küçükte** hiç korunmaz; yaş gizli bir kısıtlama değildir."
+   ],
+   "kanca": "Akıl, israf, hapis, istek.",
+   "sinav": "Çıkmış testte: “T hakkında verilen karar ehliyetinde bir değişikliğe sebep olmaz.” Doğru şık.",
+   "yokla": {
+    "q": "Savurganlıktan kısıtlanan kişiyle ilândan önce sözleşme yapan iyiniyetli kişi korunur mu?",
+    "c": "Evet; kısıtlama ona ilândan önce ileri sürülemez (TMK 410/II)."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 4 (25.11.2026)",
+   "b": "b4",
+   "baslik": "Simit arabası denizde",
+   "olay": "Ortaköy’de beş katlı apartmanın sahibi (A), ayırt etme gücünden yoksundur. Sokak kedilerinin elebaşı sandığı simitçi (B)’nin tek geçim kaynağı olan arabasını denize atar.",
+   "sorular": [
+    {
+     "s": "(A) zarardan sorumlu tutulabilir mi?",
+     "kural": "Ayırt etme gücü olmayanın fiili hukuki sonuç doğurmaz (TMK 15); kusur yeteneği olmadığından TBK 49 işlemez. TBK 65 kusur aramadan hakkaniyet sorumluluğu öngörür.",
+     "uygula": "(A) beş katlı apartman sahibidir, varlıklıdır. (B) masumdur ve tek geçim kaynağını kaybetmiştir.",
+     "sonuc": "(A) sorumludur; hakkaniyet zararın tamamen giderilmesini gerektirir.",
+     "dikkat": "“Ehliyetsiz, sorumlu değil” deyip durma; iki tarafın ekonomik durumunu tart."
+    }
+   ],
+   "akil": "15 → 49 yok → 65 → varlık tartısı → tam tazmin."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S11",
+   "b": "b2",
+   "baslik": "Babasının dükkânını işleten Ahmet",
+   "olay": "15 yaşını dolduran Ahmet’in babası ölür. Ahmet, onun marangoz dükkânını işletmeyi sürdürür.",
+   "sorular": [
+    {
+     "s": "Ahmet ergin kılınabilir mi, sonuçları nedir?",
+     "kural": "15 yaş, kendi isteği, velisinin rızası, yararı ve mahkeme kararı (TMK 12). Evlenme yaşı ayrıdır (TMK 124).",
+     "uygula": "Veli artık annesidir; onun rızası gerekir. Karardan sonra dükkân işlerini tek başına yürütür.",
+     "sonuc": "Ergin kılınır ama evlenemez; 16’yı doldurunca hâkim izniyle, 17’yi doldurunca olağan yolla evlenir.",
+     "dikkat": "16’da hâkim izniyle evlenseydi evlenmeyle de ergin olurdu (TMK 11/II)."
+    }
+   ],
+   "akil": "Ergin olmak ≠ evlenebilmek."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S12",
+   "b": "b5",
+   "baslik": "Yirmi yaşında görünen Mehmet",
+   "olay": "16 yaşını dolduran Mehmet kendini 20 yaşında göstererek pahalı bir el yazması kitap satın alır.",
+   "sorular": [
+    {
+     "s": "Sözleşmenin durumu ve Mehmet’in sorumluluğu nedir?",
+     "kural": "Sınırlı ehliyetsiz temsilcinin rızası olmadan borçlanamaz (TMK 16/I). Ehliyetli olduğuna inandıran, zararı öder (TMK 452).",
+     "uygula": "Satım borç yükler; ucuz ya da yararlı olması sonucu değiştirmez. Satıcının iyiniyeti korunmaz ama Mehmet onu yanıltmıştır.",
+     "sonuc": "İşlem onaya kadar askıdadır; onay gelmezse baştan hükümsüzdür. Mehmet satıcının geçersizlikten doğan zararını öder.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İyiniyet işlemi değil, tazminatı kurtarır."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S13",
+   "b": "b5",
+   "baslik": "Hasta Ayşe’nin vakfı",
+   "olay": "17 yaşını dolduran Ayşe kanserdir. Ailesinin onun adına yaptığı bireysel emeklilikten gelen gelirle vakıf kurmak ister.",
+   "sorular": [
+    {
+     "s": "Ayşe neyi, nasıl yapabilir?",
+     "kural": "TMK 16, 449, 124; TBK 287.",
+     "uygula": "Ayşe sınırlı ehliyetsizdir. Vakıf yasak işlemdir. Evlenme yaşındadır. Bağış karşılıksız kazanmadır.",
+     "sonuc": "Sağlararası vakıf kuramaz, temsilcisi de kuramaz. Rızayla evlenebilir. Bağışı tek başına kabul eder, temsilci itiraz edebilir. Haksız fiilinden sorumludur. Satım için rıza gerekir.",
+     "dikkat": "Vasiyetnameyle vakıf kurabilirdi (TMK 502): 15 yaş ve ayırt etme gücü yeter."
+    }
+   ],
+   "akil": "Senetle hayır, vasiyetle evet."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S16",
+   "b": "b6",
+   "baslik": "İlân edilmemiş kısıtlama",
+   "olay": "55 yaşındaki (T) akıl hastalığı sebebiyle kısıtlanır. Karar henüz ilân edilmeden televizyonunu iyiniyetli (Ü)’ye satar.",
+   "sorular": [
+    {
+     "s": "Satış geçerli mi?",
+     "kural": "Kısıtlama ilândan önce iyiniyetliye ileri sürülemez (TMK 410/II); ayırt etme gücü olmayanda bu koruma yoktur (410/III).",
+     "uygula": "(T) akıl hastalığı yüzünden karardan önce de ayırt etme gücünden yoksundur; tam ehliyetsizdir.",
+     "sonuc": "Satış kesin hükümsüzdür; (Ü)’nün iyiniyeti korunmaz, onay da düzeltmez. Karar ehliyetini değiştirmemiştir.",
+     "dikkat": "(T) savurganlıktan kısıtlansaydı (Ü) korunurdu."
+    }
+   ],
+   "akil": "Akıl hastasında ilân fark etmez."
+  },
+  {
+   "id": "h6",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S17",
+   "b": "b4",
+   "baslik": "Uyuşturucu etkisinde kırılan camlar",
+   "olay": "17 yaşını dolduran (B), kendi isteğiyle uyuşturucu alır; etkisindeyken garson (G)’nin arabasının camlarını kırar.",
+   "sorular": [
+    {
+     "s": "(B) sorumlu mu?",
+     "kural": "Mümeyyiz küçük haksız fiilinden sorumludur (TMK 16/II). Geçici kayıpta kişi, kusuru olmadan bu duruma düştüğünü ispatlamadıkça sorumludur (TBK 59).",
+     "uygula": "(B) maddeyi kendi almıştır.",
+     "sonuc": "(B) sorumludur; madde almasaydı da, 18’ini doldursaydı da sorumlu olurdu.",
+     "dikkat": "Akıl zayıflığı olsaydı bile TBK 65 hakkaniyet kapısı açıktı; “hiçbir şekilde” demek yanlıştır."
+    }
+   ],
+   "akil": "Kendi içti, kendi öder."
+  },
+  {
+   "id": "h7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S20",
+   "b": "b4",
+   "baslik": "Akıl hastası eş ve boşanma",
+   "olay": "40 yaşındaki (M), ayırt etme gücünü kaldıracak ölçüde akıl hastasıdır. Eşi ona kötü davranmaktadır.",
+   "sorular": [
+    {
+     "s": "Kim, (M) adına neyi yapabilir?",
+     "cevap": [
+      "Boşanma davası: yasal temsilcisi açabilir.",
+      "Önemli bağış: ne (M) ne temsilcisi yapabilir (TMK 449).",
+      "Öteki işlemler: temsilci bizzat yapar.",
+      "(M), temsilcinin izni ya da onayıyla da işlem yapamaz.",
+      "Başkasını temsil edemez; o işlem de geçersizdir."
+     ],
+     "dikkat": "Testin yanlış şıkkı “izin ya da onayla yapabilir” diyordu: o, sınırlı ehliyetsiz içindir."
+    }
+   ],
+   "akil": "Tam ehliyetsizde izin değil, temsil."
+  },
+  {
+   "id": "h8",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 16",
+   "b": "b5",
+   "baslik": "Kardeşine kefil olan 17’lik",
+   "olay": "(A), (B)’den 5.000 TL borç alır. 17 yaşındaki kardeşi (C), (B)’ye kefil olur; yasal temsilci (D) sonradan icazet verir.",
+   "sorular": [
+    {
+     "s": "Kefalet geçerli mi?",
+     "kural": "Kefalet yasak işlemdir; rızayla da yapılamaz (TMK 449).",
+     "uygula": "(C) sınırlı ehliyetsizdir. (D)’nin icazeti normalde işlemi baştan geçerli kılardı; ama işlem kefalettir.",
+     "sonuc": "Kefalet icazete rağmen kesin hükümsüzdür.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Yasak işlemde icazet boşa gider."
+  },
+  {
+   "id": "h9",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 18",
+   "b": "b4",
+   "baslik": "Yüksek dozda sakinleştirici",
+   "olay": "17 yaşındaki (A), bilerek yüksek dozda sakinleştirici alır ve ayırt etme gücünü geçici kaybeder. Bu sırada taşınırını iyiniyetli (B)’ye satar ve otobüste (C)’yi yaralar.",
+   "sorular": [
+    {
+     "s": "Satış geçerli mi?",
+     "kural": "Ehliyet işlem anına göre belirlenir; ayırt etme gücü yoksa kesin hükümsüzdür (TMK 15).",
+     "uygula": "Satış anında (A) tam ehliyetsizdir; kaybın iradi olması önemsizdir.",
+     "sonuc": "Satış kesin hükümsüzdür, (B) korunmaz.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A), (C)’nin zararından sorumlu mu?",
+     "kural": "Kendi kusuruyla geçici kayıp sorumluluğu kaldırmaz (TBK 59).",
+     "uygula": "(A) ilacı bilerek almıştır.",
+     "sonuc": "(A) sorumludur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Akit düştü, yumruk kaldı."
+  },
+  {
+   "id": "h10",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 19",
+   "b": "b6",
+   "baslik": "Kesinleşme ile ilân arasında",
+   "olay": "(C), ayırt etme gücünü kaldıran akıl hastalığı nedeniyle kısıtlanır: karar 27.06.2014’te kesinleşir, 07.07.2014’te ilân edilir. 01.07.2014’te taşınmazının kullanımını karşılıksız (D)’ye bırakmayı üstlenir. (D) de 17 yaşındaki (E)’ye taşınırını bağışlar.",
+   "sorular": [
+    {
+     "s": "(C) ile (D) arasındaki sözleşme geçerli mi?",
+     "kural": "TMK 410/II iyiniyetliyi ilândan önce korur; 410/III akıl hastasında korumaz.",
+     "uygula": "Sözleşme aradaki dönemdedir ama (C) karardan önce de tam ehliyetsizdir.",
+     "sonuc": "Kesin hükümsüzdür. (C) mümeyyiz olsaydı iyiniyetli (D) korunurdu.",
+     "dikkat": ""
+    },
+    {
+     "s": "(E) bağışı tek başına kabul edebilir mi?",
+     "kural": "Karşılıksız kazanmada rıza gerekmez (TMK 16/I); temsilcinin veto hakkı vardır (TBK 287).",
+     "uygula": "(E) borç altına girmez.",
+     "sonuc": "Bağış geçerlidir; temsilci yasaklar ya da geri verdirirse ortadan kalkar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Önce ayırt etme gücü, sonra ilân."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 2 · Olay 4 (25.11.2026)",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Ayırt etme gücünden yoksun, beş katlı apartman sahibi (A), simitçi (B)’nin tek geçim kaynağı olan arabasını denize atar.",
+   "s": "(A) sorumlu mudur?",
+   "c": [
+    {
+     "x": "Sorumlu değildir. TMK 15 uyarınca ayırt etme gücü olmayanın fiilleri hukuki sonuç doğurmaz. [[Kusur olmadığı için hiçbir sorumluluk kurulamaz]]; (B) zararına kendisi katlanır.",
+     "d": false,
+     "n": "Kusur aramayan TBK 65 unutulmuş."
+    },
+    {
+     "x": "Sorumludur. Kusur yeteneği olmadığından TBK 49 işlemez, ama TBK 65 hakkaniyet sorumluluğu öngörür. (A) varlıklı, (B) tek geçim kaynağını yitirmiş bir masumdur. Zarar tamamen giderilir.",
+     "d": true,
+     "n": "Kuralı, istisnayı ve ekonomik tartıyı yazar."
+    },
+    {
+     "x": "Sorumludur. (A) simit arabasını denize atarken [[ayırt etme gücünü kendi kusuruyla kaybetmiştir (TBK 59)]]. Aksini ispat edemediğinden (B)’nin bütün zararını haksız fiil hükümlerine göre öder.",
+     "d": false,
+     "n": "Kayıp geçici ve kusurlu değil; dayanak TBK 65’tir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Çıkmış vize (test) S12",
+   "b": "b5",
+   "zor": 2,
+   "olay": "16 yaşındaki Mehmet, kendini 20 yaşında göstererek satıcıyı inandırır ve pahalı bir kitap alır. Annesi babası onay vermez.",
+   "s": "Sonuç nedir?",
+   "c": [
+    {
+     "x": "Sözleşme geçerlidir. Satıcı Mehmet’in yaşını bilmiyordu ve [[iyiniyeti korunur (TMK 3)]]. Mehmet kendi yarattığı görünüşle bağlıdır ve bedelin tamamını öder.",
+     "d": false,
+     "n": "İyiniyet ehliyet eksikliğini gidermez."
+    },
+    {
+     "x": "Sözleşme onay verilmediği için hükümsüzdür. Mehmet küçük olduğundan [[yalnız elinde kalanı geri verir, tazminat ödemez]]; zarar satıcının özensizliğinin sonucudur.",
+     "d": false,
+     "n": "Karşı tarafı ehliyetli olduğuna inandıran zarardan da sorumludur (TMK 452)."
+    },
+    {
+     "x": "Onay verilmediği için sözleşme baştan hükümsüzdür (TMK 16). Alınanlar geri verilir. Mehmet, satıcıyı ehliyetli olduğuna inandırdığından onun geçersizlikten doğan zararını da karşılar (TMK 452).",
+     "d": true,
+     "n": "Askı, onayın reddi ve 452 sorumluluğu bir arada."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Çıkmış vize (test) S16",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Akıl hastalığı sebebiyle kısıtlanan (T), karar ilân edilmeden televizyonunu, durumu bilmeyen (Ü)’ye satar.",
+   "s": "Satış geçerli mi?",
+   "c": [
+    {
+     "x": "Geçersizdir. (T) ayırt etme gücünden yoksun olduğu için karardan önce de tam ehliyetsizdir; işlemi kesin hükümsüzdür (TMK 15). İlândan önceki iyiniyet bu durumda korunmaz (TMK 410/III).",
+     "d": true,
+     "n": "Koruma kuralını ve akıl hastası istisnasını ayırır."
+    },
+    {
+     "x": "Geçerlidir. Kısıtlama iyiniyetli üçüncü kişilere ancak ilândan sonra ileri sürülür (TMK 410/II). [[İlân yapılmadığından (T) o gün tam ehliyetlidir]]; (Ü) televizyonun maliki olur.",
+     "d": false,
+     "n": "410/II yalnız mümeyyiz kısıtlı içindir."
+    },
+    {
+     "x": "Askıda hükümsüzdür. Kısıtlanan (T) sınırlı ehliyetsiz olmuştur; [[vasisi onay verirse satış baştan geçerli olur]]. Onay verilmezse taraflar aldıklarını geri verir (TMK 16, 452).",
+     "d": false,
+     "n": "Ayırt etme gücü yoksa onay işlemi kurtarmaz."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Çıkmış vize (test) S17",
+   "b": "b4",
+   "zor": 2,
+   "olay": "17 yaşındaki (B), kendi isteğiyle uyuşturucu alır ve etkisindeyken (G)’nin arabasına zarar verir.",
+   "s": "(B) zarardan sorumlu mudur?",
+   "c": [
+    {
+     "x": "Sorumlu değildir. Zarar anında ayırt etme gücü yoktu ve [[kusurundan söz edilemez]]. Hakkaniyet gerektirmedikçe zararı (B) değil, onu gözetmekle yükümlü olan ailesi öder.",
+     "d": false,
+     "n": "Duruma kendi kusuruyla düşen TBK 59’a göre sorumludur."
+    },
+    {
+     "x": "Sorumludur. Ayırt etme gücünü geçici kaybeden, bu duruma kusuru olmadan düştüğünü ispatlamadıkça zararı öder (TBK 59). (B) maddeyi kendisi almıştır. Küçük olması da sorumluluğu kaldırmaz (TMK 16/II).",
+     "d": true,
+     "n": "İki soruyu da kapatır: geçici kayıp ve küçüklük."
+    },
+    {
+     "x": "Sorumludur, ancak [[17 yaşında olduğu için yalnız hakkaniyet ölçüsünde]] öder (TBK 65). Hâkim ailenin zenginliğine göre tazminatı belirler; tam tazminat için erginlik gerekir.",
+     "d": false,
+     "n": "Mümeyyiz küçük haksız fiilinden tam sorumludur; yaş indirim sebebi değildir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Çıkmış vize (test) S11",
+   "b": "b2",
+   "zor": 1,
+   "olay": "15 yaşını dolduran Ahmet, annesinin rızasıyla mahkemece ergin kılınır. Ertesi gün evlenmek ister.",
+   "s": "Evlenebilir mi?",
+   "c": [
+    {
+     "x": "Evlenebilir. Ergin kılınan kişi tam ehliyetlidir ve [[erginliğe bağlı bütün işlemleri yapar]]; evlenme de bunlardandır. Annesinin ayrıca rızası aranmaz.",
+     "d": false,
+     "n": "Evlenme erginliğe değil özel yaşa bağlıdır (TMK 124)."
+    },
+    {
+     "x": "Evlenemez. Evlenmek için [[18 yaşını doldurması gerekir]]. Ergin kılınma yalnız mesleki ve ticari işler için sonuç doğurur; aile hukukunda etkisi yoktur.",
+     "d": false,
+     "n": "Olağan evlenme yaşı 17’dir; hâkim izniyle 16."
+    },
+    {
+     "x": "Evlenemez. Evlenme yaşı erginlikten ayrı düzenlenmiştir: 17’yi doldurmak, olağanüstü durumda 16’yı doldurup hâkim izni almak gerekir (TMK 124). Ergin kılınma bu yaşı öne çekmez.",
+     "d": true,
+     "n": "İki yaşı da doğru yazar."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Pratik Hap Kitabı · Olay 16",
+   "b": "b5",
+   "zor": 2,
+   "olay": "17 yaşındaki (C) kefalet sözleşmesi yapar; velisi sonradan yazılı onay verir.",
+   "s": "Kefalet geçerli midir?",
+   "c": [
+    {
+     "x": "Geçerlidir. (C) sınırlı ehliyetsizdir; rızasız işlemi askıdadır. [[Velinin onayıyla kefalet yapıldığı andan itibaren geçerli olur]] (TMK 16), çünkü onay geçmişe etkilidir.",
+     "d": false,
+     "n": "Genel kural yasak işlemlerde uygulanmaz."
+    },
+    {
+     "x": "Geçersizdir. Kefalet, vakıf kurma ve önemli bağışla birlikte yasak işlemdir (TMK 449). Velinin izni ya da onayı sonucu değiştirmez; işlem kesin hükümsüzdür.",
+     "d": true,
+     "n": "Yasak üçlüyü ve onayın etkisizliğini yazar."
+    },
+    {
+     "x": "Geçersizdir. Kefalet için veli onayı yetmez; [[vesayet makamının izni de gerekir]]. Sulh hukuk mahkemesi sonradan izin verirse kefalet baştan itibaren geçerli hâle gelir.",
+     "d": false,
+     "n": "Hiçbir makamın izni yasak işlemi geçerli kılmaz."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 4 (25.11.2026)",
+   "b": "b4",
+   "on": "Varlıklı akıl hastası, simitçinin arabasını denize attı. Öder mi?",
+   "arka": [
+    "Evet: TBK 65, hakkaniyet sorumluluğu.",
+    "Kusur aranmaz; tarafların ekonomik durumu tartılır.",
+    "Sonuç: tam tazmin."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S11",
+   "b": "b2",
+   "on": "15 yaşında ergin kılınmanın şartları?",
+   "arka": [
+    "15 yaş, kendi isteği, velinin rızası, yararı.",
+    "Karar mahkemeden (TMK 12).",
+    "Evlenme yaşını öne çekmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S11",
+   "b": "b2",
+   "on": "16’da hâkim izniyle evlenen ne kazanır?",
+   "arka": [
+    "Erginlik (TMK 11/II).",
+    "Evlilik sona erse de kural olarak kaybetmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S12",
+   "b": "b5",
+   "on": "Yaşını büyük gösteren küçük neyle sorumludur?",
+   "arka": [
+    "Satıcının geçersizlikten doğan zararıyla (TMK 452).",
+    "Sözleşme yine geçerli olmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S13",
+   "b": "b5",
+   "on": "17 yaşındaki mümeyyiz, sağlararası vakıf kurabilir mi?",
+   "arka": [
+    "Hayır; velisiyle de olmaz (TMK 449).",
+    "Vasiyetnameyle kurabilir (TMK 502)."
+   ],
+   "hatirla": "Senet hayır, vasiyet evet."
+  },
+  {
+   "id": "k6",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S13",
+   "b": "b5",
+   "on": "Sınırlı ehliyetsizin tek başına yaptığı üç iş?",
+   "arka": [
+    "Karşılıksız kazanma.",
+    "Kişiye sıkı bağlı hakları kullanma.",
+    "Başkasını temsil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S16",
+   "b": "b6",
+   "on": "Akıl hastasının kısıtlanması ehliyetini değiştirir mi?",
+   "arka": [
+    "Hayır; zaten tam ehliyetsizdir.",
+    "Karar vasi atanmasını sağlar; ilândan önce iyiniyet korunmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S17",
+   "b": "b4",
+   "on": "Kendi isteğiyle uyuşturucu alan, verdiği zararı öder mi?",
+   "arka": [
+    "Evet (TBK 59).",
+    "Kurtulmak için kusuru olmadan bu duruma düştüğünü kendisi ispatlar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S17",
+   "b": "b4",
+   "on": "Akıl zayıflığı olan kişi zarardan hiç sorumlu olmaz mı?",
+   "arka": [
+    "Olabilir: TBK 65 hakkaniyet sorumluluğu."
+   ],
+   "hatirla": "“Hiçbir şekilde” gördün mü dur."
+  },
+  {
+   "id": "k10",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S20",
+   "b": "b4",
+   "on": "Tam ehliyetsiz, temsilcisinin izniyle sözleşme yapabilir mi?",
+   "arka": [
+    "Hayır; temsilci işlemi bizzat yapar.",
+    "İzin ve onay sınırlı ehliyetsiz içindir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S20",
+   "b": "b4",
+   "on": "Akıl hastası eş adına boşanma davasını kim açar?",
+   "arka": [
+    "Yasal temsilcisi açabilir (Yargıtay)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 16",
+   "b": "b5",
+   "on": "TMK 449 yasak üçlüsü?",
+   "arka": [
+    "Önemli bağış, vakıf, kefalet.",
+    "Rıza ve icazet de geçerli kılmaz."
+   ],
+   "hatirla": "B-V-K"
+  },
+  {
+   "id": "k13",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 19",
+   "b": "b6",
+   "on": "Savurganlıktan kısıtlananla ilândan önce işlem yapan iyiniyetli?",
+   "arka": [
+    "Korunur (TMK 410/II).",
+    "İşlem tam ehliyetliyle yapılmış gibi geçerlidir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 19",
+   "b": "b5",
+   "on": "17’lik bağışı kabul etti, babası istemiyor. Ne yapabilir?",
+   "arka": [
+    "Kabulü yasaklar ya da geri verilmesini ister (TBK 287)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Kısıtlama",
+   "b": "b6",
+   "on": "Kısıtlama sebepleri?",
+   "arka": [
+    "405: akıl hastalığı, zayıflığı.",
+    "406: savurganlık, bağımlılık, kötü yaşam, kötü yönetim.",
+    "407: 1 yıl ya da uzun hapis.",
+    "408: kendi isteği."
+   ],
+   "hatirla": "Akıl, israf, hapis, istek."
+  }
+ ]
+}

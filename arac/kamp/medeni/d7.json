@@ -1,0 +1,1079 @@
+{
+ "id": "d7",
+ "no": 7,
+ "ad": "Kişilik ne zaman başlar, ne zaman biter?",
+ "alt": "Ölüm karinesi, birlikte ölüm ve gaipliği ayırıp süreleri, evliliği ve mirası doğru yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  23,
+  24,
+  25
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Dönmeyen yelkenli",
+   "x": "Bir adam teknesiyle tek başına denize açılıyor. Fırtına çıkıyor. Ertesi gün tekne ters dönmüş bulunuyor, adam yok. Eşi altı ay sonra mahkemeye gidip “öldü, evliliğim bitti, mirası da alayım” diyor. Kaç şeyde yanılıyor?",
+   "c": "Üçünde de: ölüm kesin değil, gaiplik için 1 yıl gerekir; evlilik fesihsiz bitmez; miras güvenceyle geçer."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Kişi ortada yok: hangi yol?",
+   "adim": [
+    {
+     "s": "Ölüm kesin mi (kurtulma ihtimali yok mu)?",
+     "e": "Ölüm karinesi: TMK 31",
+     "h": "devam"
+    },
+    {
+     "s": "Ölüm tehlikesi içinde mi kayboldu?",
+     "e": "1 yıl sonra gaiplik: TMK 33",
+     "h": "devam"
+    },
+    {
+     "s": "Son haberden 5 yıl geçti mi?",
+     "e": "Gaiplik istenebilir",
+     "h": "Bekle; başvuru erken"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Doğar doğmaz iki dakika nefes alıp ölen bebek hiç kişi olmamıştır.",
+    "d": false,
+    "x": "Sağ ve tam doğdu; kişilik kazandı, sonra öldü. Yaşama kabiliyeti aranmaz.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Baba, eşi hamileyken ölür. Çocuk iki ay sonra sağ doğar. Babaya mirasçı olur mu?",
+    "o": [
+     "Hayır, o gün doğmamıştı",
+     "Evet, ana rahmine düştüğü andan ehildir",
+     "Yalnız vasiyet varsa",
+     "Yalnız annesi isterse"
+    ],
+    "a": 1,
+    "x": "Cenin, sağ doğmak şartıyla ana rahmine düştüğü andan hak ehliyetine sahiptir (TMK 28/II).",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Uçak havada patladı, kurtulan yok, cesedi bulunamayan bir yolcu var. Ailesi ne yapar?",
+    "o": [
+     "1 yıl bekler",
+     "5 yıl bekler",
+     "Beklemez; ölmüş sayılır",
+     "Boşanma davası açar"
+    ],
+    "a": 2,
+    "x": "Ölüm kesin sayılır: ölüm karinesi (TMK 31). Gaiplik kararı gerekmez.",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Durumu kurumla eşleştir",
+    "c": [
+     [
+      "Ölüm kesin, ceset yok",
+      "Ölüm karinesi"
+     ],
+     [
+      "Ölüm muhtemel, haber yok",
+      "Gaiplik"
+     ],
+     [
+      "Kim önce öldü, belli değil",
+      "Birlikte ölüm karinesi"
+     ]
+    ],
+    "x": "Üçünü ayırmak bu durağın en çok puan getiren işidir.",
+    "b": "b4"
+   },
+   {
+    "id": "w5",
+    "t": "sira",
+    "s": "Fırtınada tek başına kaybolan kişi için gaiplik yolunu sırala",
+    "o": [
+     "1 yılın dolması",
+     "Sulh hukuk mahkemesine başvuru",
+     "İlk ilân",
+     "En az 6 ay bekleme",
+     "Gaiplik kararı"
+    ],
+    "x": "Ölüm tehlikesinde 1 yıl, ilk ilândan sonra en az 6 ay: toplam en az 1,5 yıl.",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "dy",
+    "s": "Gaiplik kararı kesinleşince eş hemen başkasıyla evlenebilir.",
+    "d": false,
+    "x": "Karar evliliği bitirmez. Eş, evliliğin feshini istemelidir (TMK 131).",
+    "b": "b5"
+   },
+   {
+    "id": "w7",
+    "t": "bosluk",
+    "s": "Uzun süre haber alınamama sebebiyle gaiplikte mirasçıların güvencesi son haberden başlayarak ____ yıldır.",
+    "a": "15",
+    "o": [
+     "5",
+     "10",
+     "15"
+    ],
+    "x": "Ölüm tehlikesinde 5 yıl (teslimden), haber alınamamada 15 yıl (son haberden).",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi kişi olamaz?",
+    "o": [
+     "Yeni doğan bebek",
+     "Dernek",
+     "Çok sevilen bir kedi",
+     "Vakıf"
+    ],
+    "a": 2,
+    "x": "Hayvan hakkın konusu olabilir, kişi olamaz. Dernek ve vakıf tüzel kişidir.",
+    "b": "b2"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Karı koca aynı kazada öldü, kimin önce öldüğü bilinmiyor. Miras?",
+    "o": [
+     "Yaşlı olan önce ölmüş sayılır",
+     "Birbirine mirasçı olamazlar",
+     "Koca kadına mirasçı olur",
+     "Hazineye kalır"
+    ],
+    "a": 1,
+    "x": "Aynı anda ölmüş sayılırlar (TMK 29/II); her birinin mirası kendi hısımlarına gider.",
+    "b": "b3"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kişiliğin başlangıcı ve cenin",
+   "k": [
+    24
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kişilik sağ ve tam doğumla başlar, ölümle biter; cenin sağ doğmak şartıyla ana rahmine düştüğü andan hak ehliyetine sahiptir (TMK 28).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Şart",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "**Tam doğum**",
+       "Anadan tamamen ayrılma; kordonun kesilmesi aranmaz"
+      ],
+      [
+       "**Sağ doğum**",
+       "**Herhangi bir hayat belirtisi** yeter"
+      ],
+      [
+       "Aranmayan",
+       "**Yaşama kabiliyeti** (Fransız hukuku arar)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Cenin**: sağ doğum **geciktirici şarttır**; gerçekleşince sonuç **geçmişe etkilidir**. Cenin mirasçı olur; paylaştırma **doğuma kadar ertelenir** (TMK 582, 643)."
+    },
+    {
+     "t": "p",
+     "x": "Anne doğum sırasında ölür, çocuk sağ doğarsa çocuk annesine de **mirasçı olur**: annesinin ölümünde ana rahmindeydi ve sağ doğdu."
+    },
+    {
+     "t": "p",
+     "x": "Rahme düşmemiş çocuk için genel hüküm yoktur; dağınık hükümler vardır (**art mirasçı** atanabilir, TMK 583)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 28/I",
+     "b": "Başlangıç ve son",
+     "x": "Kişilik, çocuğun sağ olarak tamamıyla doğduğu anda başlar ve ölümle sona erer."
+    },
+    {
+     "m": "TMK 28/II",
+     "b": "Cenin",
+     "x": "Çocuk hak ehliyetini, sağ doğmak koşuluyla ana rahmine düştüğü andan başlayarak elde eder."
+    }
+   ],
+   "karistirma": [
+    "Ölü doğan çocuk hiç kişi olmamıştır; bir an yaşayan çocuk kişi olmuş ve ölmüştür. Miras sonucu tamamen değişir."
+   ],
+   "kanca": "Tam + sağ; kordon yok, kabiliyet yok.",
+   "sinav": "Çıkmış testte yanlış şık: “Doğumda ölen anneye çocuk mirasçı olamaz.”",
+   "yokla": {
+    "q": "Ceninin hak ehliyeti hangi şarta bağlıdır, ne zamana etkilidir?",
+    "c": "Sağ doğuma; ana rahmine düştüğü ana kadar geçmişe etkilidir."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Kişi, kişilik ve ilkeler",
+   "k": [
+    23
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Kişi hak ehliyetine sahip varlıktır; kişilik, kişiyle birlikte onun korunan hukuki ve manevi varlıklarının tümüdür.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kavram",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "**Kişi**",
+       "Hak ehliyetine sahip varlık: insan ya da belirli insan ve mal toplulukları"
+      ],
+      [
+       "**Kişilik**",
+       "Kişi + korunan hukuki ve manevi varlıkların tümü; hak ehliyetinden **geniş**"
+      ],
+      [
+       "**Tüzel kişi**",
+       "Belli bir amaca yönelmiş, kendisine başlı başına kişilik tanınmış topluluk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hak ehliyeti dar anlamda kişilikle eş anlamlıdır. Hayvan ve eşya yalnız **hakkın konusu** olur."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Eşitlik**: AY 10, TMK 8. Eylemli değil **hukuksal** eşitlik.",
+      "**Özgürlük**: TMK 23. Kimse özgürlüğünden vazgeçemez.",
+      "**Kişiye saygı**: TMK 23–26."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yer: gerçek kişiler **TMK 8–46**; tüzel kişiler **47–117** (genel 47–55, dernek 56–100, vakıf 101–117). Kişiler kitabında “ayırım” başlığı yoktur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 8",
+     "b": "Hak ehliyeti ve eşitlik",
+     "x": "Her insanın hak ehliyeti vardır; hukuk düzeninin sınırları içinde herkes haklara ve borçlara ehil olmada eşittir."
+    }
+   ],
+   "karistirma": [
+    "Eşitlik **ayniyet** değildir: aynı durumlar aynı, ayrı durumlar farklı kurala bağlanır."
+   ],
+   "kanca": "Eşitlik, özgürlük, saygı.",
+   "sinav": "“Kişi ile kişilik arasındaki fark nedir?”",
+   "yokla": {
+    "q": "Kişiler hukukunun üç ilkesi nedir?",
+    "c": "Eşitlik, özgürlük, kişiye saygı."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Ölüm, ölüm karinesi ve birlikte ölüm",
+   "k": [
+    24,
+    25
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ölümü iddia eden ispatlar; ceset yoksa ama ölüm kesinse kişi ölmüş sayılır (TMK 31); sıra belirsizse aynı anda ölmüş sayılırlar (TMK 29/II).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Ölüm anı**: beyin ölümüne **iki hekim** (biri nörolog ya da beyin cerrahı, biri anestezi ya da yoğun bakım uzmanı) **oybirliğiyle** karar verir (ONK 11). Alıcının hekimleri kurulda yer alamaz (ONK 12)."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki karine",
+     "sol": "Ölüm karinesi",
+     "sag": "Birlikte ölüm karinesi",
+     "sat": [
+      [
+       "Madde",
+       "TMK 31",
+       "TMK 29/II"
+      ],
+      [
+       "Neyi çözer?",
+       "Ölüm oldu mu?",
+       "Kim önce öldü?"
+      ],
+      [
+       "Şart",
+       "Ölüme kesin gözle bakılan olay, ceset yok",
+       "Önce ölen ispatlanamıyor"
+      ],
+      [
+       "Yol",
+       "Mülki amir emriyle ölü kaydı (TMK 44)",
+       "Karar gerekmez"
+      ],
+      [
+       "Sonuç",
+       "Evlilik biter, miras teminatsız geçer",
+       "Birbirine mirasçı olamazlar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İkisi de **adi karinedir**: **aksi ispatlanabilir**. İkisi aynı olayda birlikte çalışabilir: cesedi bulunamayan eş için 31, ölüm sırası için 29/II."
+    },
+    {
+     "t": "p",
+     "x": "Dava açılmadan **önce ölmüş** kimsenin kişiliği yoktur; ona karşı açılan dava **reddedilir** (İBK 4.5.1978)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 29/I",
+     "b": "Ölümün ispatı",
+     "x": "Bir hakkın kullanılması için kişinin sağ ya da ölü olduğunu ileri süren bunu ispatlar."
+    },
+    {
+     "m": "TMK 29/II",
+     "b": "Birlikte ölüm",
+     "x": "Birden fazla kişiden hangisinin önce öldüğü ispatlanamazsa aynı anda ölmüş sayılırlar."
+    },
+    {
+     "m": "TMK 31",
+     "b": "Ölüm karinesi",
+     "x": "Ölümüne kesin gözle bakılacak durumda kaybolan kişi, cesedi bulunmasa da gerçekten ölmüş sayılır."
+    }
+   ],
+   "karistirma": [
+    "Mirasçı olmak için mirasbırakanın ölümünde **sağ olmak** gerekir (TMK 580). Aynı anda ölen iki kişi bu yüzden birbirine mirasçı olamaz."
+   ],
+   "kanca": "31 ölümü, 29 sırayı çözer.",
+   "sinav": "Çıkmış testte: araba denize uçar, O’nun cesedi bulunur, L’ninki bulunmaz. İki karine birlikte işletilir.",
+   "yokla": {
+    "q": "Ölüm karinesinde kim karar verir?",
+    "c": "Mahkeme kararı gerekmez; kayıt mülki amirin emriyle düşülür."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Gaiplik: şartlar, süreler, ilân",
+   "k": [
+    25
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ölümü çok muhtemel ama kesin olmayan kişinin gaipliğine, hakları ölüme bağlı olanların istemiyle mahkeme karar verir (TMK 32 vd.).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Ölüm tehlikesi içinde kaybolma",
+      "Uzun süre haber alınamama"
+     ],
+     "sat": [
+      [
+       "En az süre (TMK 33)",
+       "Olaydan **1 yıl**",
+       "Son haberden **5 yıl**"
+      ],
+      [
+       "İlân",
+       "İlk ilândan en az **6 ay**",
+       "İlk ilândan en az **6 ay**"
+      ],
+      [
+       "En kısa toplam",
+       "**1,5 yıl**",
+       "**5,5 yıl**"
+      ],
+      [
+       "Örnek",
+       "Fırtınadan sonra dönmeyen denizci",
+       "Sebepsiz evden ayrılan kişi"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Gaiplik yolu",
+     "adim": [
+      {
+       "b": "Süre dolar",
+       "x": "1 ya da 5 yıl"
+      },
+      {
+       "b": "Başvuru",
+       "x": "Sulh hukuk; son yerleşim yeri"
+      },
+      {
+       "b": "İlk ilân",
+       "x": "En az 6 ay beklenir; uygulamada en az iki ilân"
+      },
+      {
+       "b": "Haber gelirse",
+       "x": "İstem düşer: TMK 34"
+      },
+      {
+       "b": "Karar",
+       "x": "10 günde nüfusa bildirilir"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Karar **geçmişe etkilidir**: ölüm tehlikesi ya da **son haber tarihine** gider (**TMK 35/II**). Mirasçılar **o tarihe** göre belirlenir, kararın kesinleştiği güne göre değil."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 32",
+     "b": "Gaiplik kararı",
+     "x": "Ölüm tehlikesi içinde kaybolan ya da uzun zamandır haber alınamayan kişinin ölümü hakkında kuvvetli olasılık varsa, hakları bu ölüme bağlı olanların başvurusuyla mahkeme karar verir."
+    },
+    {
+     "m": "TMK 33",
+     "b": "Süreler ve ilân",
+     "x": "Ölüm tehlikesinin üzerinden en az bir yıl ya da son haberin üzerinden en az beş yıl geçmelidir; ilân süresi ilk ilândan başlayarak en az altı aydır."
+    },
+    {
+     "m": "TMK 35/II",
+     "b": "Geçmişe etki",
+     "x": "Karar, ölüm tehlikesinin gerçekleştiği ya da son haberin alındığı günden başlayarak hüküm doğurur."
+    }
+   ],
+   "karistirma": [
+    "Havada patlayan uçak: ölüm karinesi. Bir kısmı kurtulan batan gemi: gaiplik. Ölçü, kurtulma ihtimalinin kalıp kalmadığıdır.",
+    "Erken yapılan başvuru **reddedilir**; süre sonradan dolunca yeniden başvurulur."
+   ],
+   "kanca": "1 ya da 5, artı 6.",
+   "sinav": "Çıkmış testte yanlış şık: “Mirasçılar kararın kesinleştiği ana göre belirlenir.”",
+   "yokla": {
+    "q": "Süre dolmadan ilân yapılabilir mi, karar ne zaman verilir?",
+    "c": "Önce 1 ya da 5 yıl dolmalı; karar ilk ilândan en az 6 ay sonra verilir."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Gaipliğin sonuçları: evlilik, miras, dönüş",
+   "k": [
+    25
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Gaiplik evliliği kendiliğinden bitirmez; tereke güvence karşılığı geçer; gaip dönerse karar kaldırılır ve mallar geri verilir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Konu",
+      "Ölüm karinesi",
+      "Gaiplik"
+     ],
+     "sat": [
+      [
+       "Evlilik",
+       "Kendiliğinden biter",
+       "**Bitmez**; eş **fesih** ister (**TMK 131**)"
+      ],
+      [
+       "Tereke",
+       "**Teminatsız** geçer",
+       "**Teminatla** geçer (**TMK 584**)"
+      ],
+      [
+       "Yol",
+       "İdari",
+       "Mahkeme kararı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fesih, gaiplik istemiyle **birlikte** ya da **ayrı davayla** istenir. Fesihsiz evlenilirse yeni evlilik **mutlak butlanla** sakattır (**TMK 145/b.1**)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Güvence süresi",
+      "Başlangıç"
+     ],
+     "sat": [
+      [
+       "Ölüm tehlikesi: **5 yıl**",
+       "Malların **tesliminden**"
+      ],
+      [
+       "Haber alınamama: **15 yıl**",
+       "**Son haber** tarihinden"
+      ],
+      [
+       "Her hâlde en çok",
+       "Gaibin **100 yaşına** varacağı süre"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Gaip dönerse**: karar kaldırılır; terekeyi alanlar malları **zilyetlik hükümlerine** göre geri verir (TMK 585). Fesih kararı yoksa evlilik **sürer**; varsa eski evlilik canlanmaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 131",
+     "b": "Gaiplik ve evlilik",
+     "x": "Gaibin eşi, mahkemece evliliğin feshine karar verilmedikçe yeniden evlenemez."
+    },
+    {
+     "m": "TMK 584",
+     "b": "Güvence",
+     "x": "Gaibin mirasçıları, malları ileride geri verme olasılığı için güvence göstermeden teslim alamaz."
+    },
+    {
+     "m": "TMK 585",
+     "b": "Geri verme",
+     "x": "Gaip ortaya çıkarsa terekeyi alanlar, aldıklarını zilyetlik hükümlerine göre geri verir."
+    }
+   ],
+   "karistirma": [
+    "Gaibin **mirasçı olması**: mirasbırakanın öldüğü gün kararın etki tarihinden **önceyse** gaip sağ sayılır ve mirasçı olur; sonraysa olamaz."
+   ],
+   "kanca": "Tehlike 5, haber 15, tavan 100.",
+   "sinav": "Okul pratiği: “(G), (B) ölmüş sayıldığına göre evliliğim bitti” diyor. Haklı mı?",
+   "yokla": {
+    "q": "Haber alınamama sebebiyle gaiplikte güvence ne kadar sürer?",
+    "c": "Son haberden başlayarak 15 yıl, en çok 100 yaşına kadar."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 1 (16.12.2026)",
+   "b": "b3",
+   "baslik": "Havada patlayan uçak",
+   "olay": "(A) ile eşi (E), 10.03.2023’te bindikleri uçağın Akdeniz üzerinde infilak etmesiyle kaybolur. Kurtulan yoktur; ikisinin cesedi bulunamaz. Uçağa bindikleri kayıtlarla sabittir. Çocukları (K), gaiplik kararı alınmadan mirasta işlem yapılamayacağını düşünür.",
+   "sorular": [
+    {
+     "s": "(K) haklı mı?",
+     "kural": "Ölümüne kesin gözle bakılan durumda kaybolan, ceset bulunmasa da ölmüş sayılır (TMK 31). Kayıt mülki amirin emriyle düşülür (TMK 44).",
+     "uygula": "Uçak havada infilak etmiş, kurtulan olmamıştır; ikisinin uçakta olduğu sabittir. Ölüm kesindir.",
+     "sonuc": "(K) haksızdır: gaiplik kararı gerekmez, miras 10.03.2023’te açılmıştır.",
+     "dikkat": "“Ceset yok, öyleyse gaiplik” deme; ölçü ölümün kesinliğidir."
+    }
+   ],
+   "akil": "Kurtulma ihtimali yok → 31."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 2 (16.12.2026)",
+   "b": "b3",
+   "baslik": "Üvey oğlun miras iddiası",
+   "olay": "(A) ile eşi (E), 10.03.2023’te bindikleri uçağın Akdeniz üzerinde infilak etmesiyle kaybolur. Kurtulan yoktur; ikisinin cesedi bulunamaz. Uçağa bindikleri kayıtlarla sabittir. (Z), (E)’nin ilk evliliğinden oğludur. (E)’nin (A)’ya mirasçı olduğunu, bu payın kendisine geçtiğini ileri sürer.",
+   "sorular": [
+    {
+     "s": "(Z)’nin iddiası yerinde mi?",
+     "kural": "Önce ölen ispatlanamazsa ikisi aynı anda ölmüş sayılır (TMK 29/II). Mirasçı olmak için o an sağ olmak gerekir (TMK 580/I).",
+     "uygula": "(A) ile (E)’den hangisinin önce öldüğü ispatlanamaz. (E), (A) öldüğünde sağ sayılmaz.",
+     "sonuc": "İddia yerinde değildir: eşler birbirine mirasçı olamaz. (Z), (A)’nın kendi mirasçısı da değildir.",
+     "dikkat": "(Z) annesi (E)’ye kendi adına mirasçıdır; bunu karıştırma."
+    }
+   ],
+   "akil": "Aynı an → sağ değil → mirasçı değil."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 3 (16.12.2026)",
+   "b": "b4",
+   "baslik": "Fırtınada kaybolan denizci",
+   "olay": "(B), 15.08.2024’te teknesiyle tek başına denize açılır; şiddetli fırtınadan sonra tekne alabora bulunur, (B)’ye ulaşılamaz. Yerleşim yeri Bodrum’dur. Eşi (G), 10.02.2025’te ölüm tespiti, olmazsa gaiplik ister; 01.09.2025’te Bodrum Sulh Hukuk’a yeniden başvurur. İlk ilân 01.10.2025, ikinci ilân 03.04.2026, karar 20.04.2026.",
+   "sorular": [
+    {
+     "s": "Başvuruları ve kararı değerlendir.",
+     "kural": "Ölüm muhtemelse gaiplik (TMK 32). Ölüm tehlikesinde 1 yıl, ilk ilândan en az 6 ay (TMK 33). Etki olay gününe gider (TMK 35).",
+     "uygula": "Ölüm kesin değildir; tekne bulunmuş, (B) bulunamamıştır. 10.02.2025’te 1 yıl dolmamıştır. 01.09.2025’te dolmuştur; ilk ilândan karara 6 aydan fazla geçmiştir. Mahkeme görevli ve yetkilidir.",
+     "sonuc": "İlk başvuru reddedilir; ikinci başvuru süresindedir, karar isabetlidir ve 15.08.2024’ten hüküm doğurur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Sebepsiz evden ayrılıp bir daha haber alınamasaydı?",
+     "kural": "Uzun süre haber alınamamada son haberden 5 yıl gerekir (TMK 33).",
+     "uygula": "Ölüm tehlikesi yoktur; süre 15.08.2029’da dolar.",
+     "sonuc": "İki başvuru da erkendir, reddedilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "1 yıl + 6 ay; tehlike yoksa 5 yıl + 6 ay."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 4 (16.12.2026)",
+   "b": "b5",
+   "baslik": "Gaibin eşi evlenmek istiyor",
+   "olay": "(B) hakkında gaiplik kararı verilir. Eşi (G), (B) ölmüş sayıldığı için evliliğin bittiğini söyleyerek (T) ile evlenmek üzere başvurur. Evliliğin feshini istememiştir.",
+   "sorular": [
+    {
+     "s": "Başvuru yerinde mi?",
+     "kural": "Gaibin eşi, evliliğin feshine karar verilmedikçe yeniden evlenemez (TMK 131).",
+     "uygula": "Fesih istenmemiş, karar verilmemiştir; (G) hâlâ evlidir.",
+     "sonuc": "Başvuru reddedilir.",
+     "dikkat": "Yine de evlenirse yeni evlilik mutlak butlanla sakattır (TMK 145/b.1)."
+    }
+   ],
+   "akil": "Gaiplik kapıyı aralar, fesih kapatır."
+  },
+  {
+   "id": "h5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 5 (16.12.2026)",
+   "b": "b5",
+   "baslik": "Gaip mirasçı olur mu, mal güvencesiz geçer mi?",
+   "olay": "Gaipliği 15.08.2024’ten hüküm doğuran (B), 10.03.2023’te ölen (A) ile (E)’nin çocuğudur. (K), (B)’nin mirasçı olamayacağını ve (B)’nin mallarının güvencesiz teslim edilmesi gerektiğini savunur.",
+   "sorular": [
+    {
+     "s": "(K)’nın iki iddiası yerinde mi?",
+     "kural": "Mirasçı, mirasbırakanın ölümünde sağ olmalıdır (TMK 580). Gaibin mirasçıları güvence gösterir (TMK 584).",
+     "uygula": "10.03.2023’te (B) sağdı; mirasçı oldu. Payı kendi mirasçılarına geçer: (G) 1/2, (K) 3/8, (Z) 1/8. Ölüm tehlikesinde güvence 5 yıldır.",
+     "sonuc": "İki iddia da yerinde değildir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Uçak kazası 10.03.2025’te olsaydı?",
+     "kural": "Gaiplik geçmişe etkilidir (TMK 35/II, 586).",
+     "uygula": "(B) 15.08.2024’ten ölmüş sayılır; kazada sağ değildir.",
+     "sonuc": "(B) mirasçı olamaz, birinci iddia yerinde olur; güvence yine gerekir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İki tarihi karşılaştır: ölüm günü ile gaipliğin etki günü."
+  },
+  {
+   "id": "h6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 6 (16.12.2026)",
+   "b": "b5",
+   "baslik": "Gaip geri döndü",
+   "olay": "Gaipliğine karar verilen (B), 01.11.2026’da sağ olarak ortaya çıkar. Evliliğin feshi istenmemiştir; mirasçıları terekeyi almıştır.",
+   "sorular": [
+    {
+     "s": "Hukuki durum nedir?",
+     "kural": "Gaip çıkınca karar kaldırılır; terekeyi alanlar malları zilyetlik hükümlerine göre geri verir (TMK 585).",
+     "uygula": "(B)’nin kişiliği hiç sona ermemiştir. Güvence süresi içindedir. Fesih kararı yoktur.",
+     "sonuc": "Kayıt düzeltilir, mallar geri verilir, (B) ile (G)’nin evliliği sürer.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Mallar geri, evlilik yerinde."
+  },
+  {
+   "id": "h7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S10",
+   "b": "b1",
+   "baslik": "Doğumda ölen anne",
+   "olay": "Anne, doğum sırasında ölür; çocuk sağ ve tam olarak doğar.",
+   "sorular": [
+    {
+     "s": "Çocuk annesine mirasçı olur mu?",
+     "kural": "Cenin, sağ doğmak şartıyla ana rahmine düştüğü andan hak ehliyetine sahiptir (TMK 28/II) ve mirasçı olur (TMK 582).",
+     "uygula": "Anne öldüğünde çocuk ana rahmindeydi; sağ doğdu, şart geçmişe etkili gerçekleşti.",
+     "sonuc": "Mirasçı olur. Testte “mümkün değildir” diyen şık yanlıştı.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Sağ doğdu → baştan ehil."
+  },
+  {
+   "id": "h8",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S14",
+   "b": "b4",
+   "baslik": "Suriye’de haber alınamayan muhabir",
+   "olay": "Savaş muhabiri (A), Suriye’den bir hafta her gün arar; sonra bir daha haber alınamaz.",
+   "sorular": [
+    {
+     "s": "Uzun süre haber alınamamaya göre süreleri ve etkileri yaz.",
+     "cevap": [
+      "Başvuru: son haberden 5 yıl sonra.",
+      "İlân: ilk ilândan en az 6 ay; ardından ikinci ilân ve karar.",
+      "Etki: son haber tarihinden başlar.",
+      "Mirasçılar: son haber tarihine göre belirlenir.",
+      "Güvence: 15 yıl, son haber tarihinden."
+     ],
+     "dikkat": "Testin yanlış şıkkı mirasçıları “kararın kesinleştiği ana göre” belirliyordu."
+    }
+   ],
+   "akil": "5 yıl, 6 ay, 15 yıl; hepsi son haberden bakar."
+  },
+  {
+   "id": "h9",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S15",
+   "b": "b3",
+   "baslik": "Denize uçan araba",
+   "olay": "(L) ile (O), gece arabayla giderken denize uçar. Ertesi gün araç parçaları ve (O)’nun cesedi bulunur; (L)’nin cesedi bulunamaz. Yeni evlidirler.",
+   "sorular": [
+    {
+     "s": "Mirasçılar nasıl belirlenir?",
+     "kural": "Ölüm kesin, ceset yoksa TMK 31. Sıra ispatlanamıyorsa TMK 29/II.",
+     "uygula": "(L) aynı araçtaydı; ölümüne kesin gözle bakılır. Kimin önce öldüğü bilinmez.",
+     "sonuc": "(L) için ölüm karinesi, (L) ile (O) için birlikte ölüm karinesi birlikte işletilir; birbirlerine mirasçı olamazlar.",
+     "dikkat": "(O)’nun ölümü kesindir; mirasçılarından güvence istenmez."
+    }
+   ],
+   "akil": "Önce 31, sonra 29/II."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 1 (16.12.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(A) ile eşi (E), 10.03.2023’te bindikleri uçağın Akdeniz üzerinde infilak etmesiyle kaybolur. Kurtulan yoktur; ikisinin cesedi bulunamaz. Uçağa bindikleri kayıtlarla sabittir.",
+   "s": "Mirasçılar mirası almak için ne yapmalıdır?",
+   "c": [
+    {
+     "x": "Ceset bulunmadığından ölüm tehlikesi içinde kaybolma vardır. [[Bir yıl bekleyip gaiplik kararı almalı]], altı aylık ilândan sonra terekeyi güvence göstererek teslim almalıdırlar (TMK 33, 584). Karar olmadan miras açılmaz.",
+     "d": false,
+     "n": "Ölüm muhtemel değil kesindir; TMK 31 uygulanır."
+    },
+    {
+     "x": "Gaiplik kararı gerekmez. Uçak havada infilak etmiş, kurtulan olmamıştır; ölüm karinesi uygulanır (TMK 31). Mülki amirin emriyle ölü kaydı düşülür. Miras kaza günü açılmıştır ve güvencesiz geçer.",
+     "d": true,
+     "n": "Ölümün kesinliğini, idari yolu ve güvencesiz geçişi yazar."
+    },
+    {
+     "x": "Ölüm karinesi uygulanır (TMK 31); ancak karinenin sonuç doğurması için [[sulh hukuk mahkemesinin ölümü tespit eden kararı şarttır]]. Karar kesinleşince kayıt düşülür ve miras karar tarihinde açılır.",
+     "d": false,
+     "n": "Mahkeme kararı gerekmez; kayıt mülki amirin emriyle düşülür."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 2 (16.12.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(A) ile eşi (E), 10.03.2023’te bindikleri uçağın Akdeniz üzerinde infilak etmesiyle kaybolur. Kurtulan yoktur; ikisinin cesedi bulunamaz. Uçağa bindikleri kayıtlarla sabittir. (Z), yalnız (E)’nin ilk evliliğinden oğludur.",
+   "s": "(Z), (A)’nın mirasından pay alabilir mi?",
+   "c": [
+    {
+     "x": "Alamaz. (A) ile (E)’den hangisinin önce öldüğü ispatlanamaz; aynı anda ölmüş sayılırlar (TMK 29/II). (E), (A)’ya mirasçı olmadığından (Z)’ye geçecek pay da yoktur.",
+     "d": true,
+     "n": "Birlikte ölüm karinesinden mirasa giden zinciri kurar."
+    },
+    {
+     "x": "Alır. Eşler birbirinin yasal mirasçısıdır. [[(E), kazada (A)’ya mirasçı olmuş]], kendisi de ölünce bu pay oğlu (Z)’ye geçmiştir; (Z) dolaylı olarak pay sahibidir.",
+     "d": false,
+     "n": "Aynı anda ölmüş sayılanlar birbirine mirasçı olamaz."
+    },
+    {
+     "x": "Alamaz, çünkü [[önce kadının öldüğü kabul edilir]]. (E) daha önce öldüğünden (A)’ya mirasçı olamaz; buna karşılık (A), (E)’nin mirasından eş payını alır.",
+     "d": false,
+     "n": "Öyle bir sıra varsayımı yoktur; ikisi aynı anda ölmüş sayılır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 3 (16.12.2026)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(B), 15.08.2024’te teknesiyle tek başına denize açılır; şiddetli fırtınadan sonra tekne alabora bulunur, (B)’ye ulaşılamaz. Eşi 10.02.2025’te gaiplik ister.",
+   "s": "Bu başvuru nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Kabul edilir. Tekne alabora bulunmuş, (B)’ye ulaşılamamıştır; ölüm tehlikesi açıktır. [[Ölüm tehlikesinde bekleme süresi aranmaz]]; mahkeme ilân yapıp altı ay sonra karar verir.",
+     "d": false,
+     "n": "Ölüm tehlikesinin üzerinden en az 1 yıl geçmelidir (TMK 33)."
+    },
+    {
+     "x": "Reddedilir. Gaiplik için [[son haberden beş yıl geçmelidir]]; bu süre 15.08.2029’da dolar. O tarihe kadar eş yalnız kayyım isteyebilir, gaiplik kararı alamaz.",
+     "d": false,
+     "n": "Beş yıl haber alınamama hâli içindir; burada ölüm tehlikesi var, süre 1 yıldır."
+    },
+    {
+     "x": "Reddedilir. Ölüm tehlikesi içinde kaybolma vardır; en az bir yıl gerekir (TMK 33) ve bu süre 15.08.2025’te dolacaktır. Ölüm kesin olmadığından ölüm tespiti de istenemez.",
+     "d": true,
+     "n": "Doğru sebep, doğru süre ve ölüm karinesinin elenmesi."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 5 (16.12.2026)",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(B)’nin gaipliği 15.08.2024’ten hüküm doğurur. Anne ve babası 10.03.2023’te ölmüştür.",
+   "s": "(B) anne ve babasına mirasçı olur mu?",
+   "c": [
+    {
+     "x": "Olamaz. Gaiplik kararıyla (B) ölmüş sayılır; [[ölmüş sayılan kişi mirasçı olamaz]]. Anne ve babanın mirası yalnız öteki çocuklara kalır ve (B)’nin mirasçıları bu mirastan pay isteyemez.",
+     "d": false,
+     "n": "Belirleyici olan mirasın açıldığı gündür; o gün (B) sağdı."
+    },
+    {
+     "x": "Olur. Mirasçı, mirasbırakanın ölümünde sağ olmalıdır (TMK 580). Gaiplik 15.08.2024’ten hüküm doğurur (TMK 35/II); 10.03.2023’te (B) sağdı. Payı kendi mirasçılarına geçer.",
+     "d": true,
+     "n": "İki tarihi karşılaştırır."
+    },
+    {
+     "x": "Olur, çünkü [[gaiplik kararı ancak kesinleştiği günden hüküm doğurur]]. Karar 2026’da verildiğinden (B) o güne kadar sağ sayılır ve arada açılan bütün mirasları kazanır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: karar 15.08.2024’e geçmişe etkilidir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Çıkmış vize (test) S14",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Savaş muhabiri (A)’dan son haberin alınmasının üzerinden uzun yıllar geçer; haber alınamama sebebiyle gaipliğine karar verilir.",
+   "s": "Mirasçılar malları ne kadar güvenceyle alır?",
+   "c": [
+    {
+     "x": "Malların tesliminden başlayarak [[beş yıl için güvence]] gösterirler. Bu süre dolunca güvence kalkar ve gaip dönse bile geri verme borcu kalmaz (TMK 584, 585).",
+     "d": false,
+     "n": "Beş yıl ölüm tehlikesi hâlidir; haber alınamamada 15 yıldır."
+    },
+    {
+     "x": "Güvence göstermezler. Gaiplik kararı ölüm karinesi doğurur; [[tereke ölümde olduğu gibi serbestçe geçer]]. Gaip dönerse yalnız ellerinde kalanı geri verirler.",
+     "d": false,
+     "n": "Teminatsız geçiş ölüm karinesindedir (TMK 31); gaiplikte güvence şarttır."
+    },
+    {
+     "x": "Son haber tarihinden başlayarak on beş yıl için güvence gösterirler; süre en çok gaibin yüz yaşına varmasına kadardır (TMK 584). Gaip dönerse malları zilyetlik hükümlerine göre geri verirler.",
+     "d": true,
+     "n": "Süreyi, başlangıcı ve üst sınırı yazar."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 4 (16.12.2026)",
+   "b": "b5",
+   "zor": 1,
+   "olay": "(B)’nin gaipliğine karar verilmiştir. Eşi (G), fesih istemeden (T) ile evlenmek ister.",
+   "s": "(G) evlenebilir mi?",
+   "c": [
+    {
+     "x": "Evlenebilir. Gaiplik kararı kişiyi ölmüş saydırır; [[ölümle evlilik kendiliğinden sona erdiğinden]] ayrıca mahkeme kararı gerekmez. (G)’nin yalnız gaiplik kararını nüfusa işletmesi yeterlidir.",
+     "d": false,
+     "n": "Kendiliğinden sona erme ölüm karinesindedir; gaiplikte fesih kararı gerekir."
+    },
+    {
+     "x": "Evlenemez. Gaiplik evliliği sona erdirmez; (G) önce mahkemeden evliliğin feshini istemelidir (TMK 131). Fesih olmadan evlenirse yeni evlilik mutlak butlanla sakattır (TMK 145/b.1).",
+     "d": true,
+     "n": "Kuralı ve yaptırımı birlikte yazar."
+    },
+    {
+     "x": "Evlenemez. Gaibin dönme ihtimali sürdüğünden [[(G) güvence süresi olan beş yıl boyunca bekler]]; süre dolunca evlilik kendiliğinden sona erer ve (G) yeniden evlenebilir.",
+     "d": false,
+     "n": "Güvence süresi malvarlığı içindir; evlilik ancak fesihle biter."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 1 (16.12.2026)",
+   "b": "b3",
+   "on": "Uçak havada infilak etti, ceset yok. Gaiplik gerekir mi?",
+   "arka": [
+    "Hayır: ölüm karinesi (TMK 31).",
+    "Mülki amirin emriyle ölü kaydı düşülür (TMK 44).",
+    "Miras güvencesiz geçer."
+   ],
+   "hatirla": "Kesinse 31."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 2 (16.12.2026)",
+   "b": "b3",
+   "on": "Aynı kazada ölen eşler birbirine mirasçı olur mu?",
+   "arka": [
+    "Önce ölen ispatlanamıyorsa hayır (TMK 29/II, 580).",
+    "Her birinin mirası kendi mirasçılarına gider."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 3 (16.12.2026)",
+   "b": "b4",
+   "on": "15.08.2024’te fırtınada kaybolan için en erken karar ne zaman?",
+   "arka": [
+    "1 yıl: 15.08.2025’te başvuru.",
+    "İlk ilândan en az 6 ay sonra karar.",
+    "Etki 15.08.2024’e gider."
+   ],
+   "hatirla": "1 + 6 ay."
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 4 (16.12.2026)",
+   "b": "b5",
+   "on": "Gaibin eşi ne yapmadan evlenemez?",
+   "arka": [
+    "Evliliğin feshini istemeden (TMK 131).",
+    "Yoksa yeni evlilik mutlak butlandır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 5 (16.12.2026)",
+   "b": "b5",
+   "on": "Gaip, kaybolmadan önce ölen babasına mirasçı olur mu?",
+   "arka": [
+    "Evet; mirasın açıldığı gün sağdı.",
+    "Payı kendi mirasçılarına geçer."
+   ],
+   "hatirla": "İki tarihi karşılaştır."
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 6 (16.12.2026)",
+   "b": "b5",
+   "on": "Gaip dönerse mallar ve evlilik?",
+   "arka": [
+    "Mallar zilyetlik hükümlerine göre geri verilir (TMK 585).",
+    "Fesih kararı yoksa evlilik sürer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S10",
+   "b": "b1",
+   "on": "Doğumda ölen anneye, sağ doğan çocuk mirasçı olur mu?",
+   "arka": [
+    "Evet; cenin sağ doğmak şartıyla ehildir (TMK 28/II)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S14",
+   "b": "b5",
+   "on": "Gaiplikte güvence süreleri?",
+   "arka": [
+    "Ölüm tehlikesi: teslimden 5 yıl.",
+    "Haber alınamama: son haberden 15 yıl.",
+    "Üst sınır: 100 yaş."
+   ],
+   "hatirla": "5 – 15 – 100"
+  },
+  {
+   "id": "k9",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S14",
+   "b": "b4",
+   "on": "Gaibin mirasçıları hangi güne göre belirlenir?",
+   "arka": [
+    "Ölüm tehlikesi ya da son haber gününe göre (TMK 35/II).",
+    "Kararın kesinleştiği gün önemsizdir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S15",
+   "b": "b3",
+   "on": "Araba denize uçtu; birinin cesedi var, ötekinin yok. Hangi karineler?",
+   "arka": [
+    "Cesedi olmayan için TMK 31.",
+    "İkisinin sırası için TMK 29/II."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S9",
+   "b": "b3",
+   "on": "Ölüm karinesinin aksi ispatlanabilir mi?",
+   "arka": [
+    "Evet; adi karinedir. Birlikte ölüm karinesi de öyle."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Kişiliğin sona ermesi",
+   "b": "b3",
+   "on": "Beyin ölümüne kim karar verir?",
+   "arka": [
+    "İki hekim, oybirliğiyle (ONK 11).",
+    "Biri nörolog ya da beyin cerrahı, biri anestezi ya da yoğun bakım uzmanı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · İlkeler",
+   "b": "b2",
+   "on": "Kişiler hukukunun ilkeleri?",
+   "arka": [
+    "Eşitlik (AY 10, TMK 8).",
+    "Özgürlük (TMK 23).",
+    "Kişiye saygı (TMK 23–26)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 15",
+   "b": "b5",
+   "on": "Fesihten ve yeni evlilikten sonra gaip dönerse?",
+   "arka": [
+    "Yeni evlilik etkilenmez.",
+    "Eski evlilik canlanmaz."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
