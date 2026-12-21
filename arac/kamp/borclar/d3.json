@@ -1,0 +1,1314 @@
+{
+ "id": "d3",
+ "no": 3,
+ "ad": "Geçersiz sözleşme: içerik, muvazaa, gabin, şekil, GİK",
+ "alt": "Bir sözleşmenin neden geçersiz olduğunu, kimin nasıl ispatlayacağını ve hangi hâlde geçersizliğe dayanılamayacağını yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  7,
+  12,
+  13,
+  14
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "El sıkıştınız, parayı da ödedin",
+   "x": "Komşundan arsa aldın. El sıkıştınız, 3 milyonu havale ettin, anahtarı verdi. Üstüne 400 bin liralık depo yaptın; komşun her gün izledi. Bir buçuk yıl sonra arsa değerlenince mektup geldi: “Noterde yazılı sözleşmemiz yok, satış geçersiz.” Haklı mı?",
+   "c": "Sözleşme şekilsizdir ve geçersizdir; ama bilerek ifa edildikten sonra komşun şekil eksikliğine dayanamaz (TMK 2/2)."
+  },
+  "resim": {
+   "tip": "harita",
+   "ad": "Geçerliliği bozan beş kapı",
+   "merkez": "Geçerli sözleşme",
+   "kol": [
+    {
+     "b": "Ehliyet ve içerik",
+     "x": "Ayırt etme gücü, TBK 27, başlangıçtaki imkânsızlık"
+    },
+    {
+     "b": "Muvazaa",
+     "x": "Görünüş istenmiyor: TBK 19"
+    },
+    {
+     "b": "Aşırı yararlanma",
+     "x": "İstismar: TBK 28"
+    },
+    {
+     "b": "Şekil",
+     "x": "Kanuni şekil: TBK 12"
+    },
+    {
+     "b": "Genel işlem koşulu",
+     "x": "Yazılmamış sayılma: TBK 20–25"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Dedenin evini torununa bağışlamak istiyorsun ama tapuda “satış” gösterdin. Görünüşteki satış ne olur?",
+    "o": [
+     "Geçerli",
+     "Kesin hükümsüz",
+     "İptal edilebilir",
+     "Askıda"
+    ],
+    "a": 1,
+    "x": "Taraflar satışı istememiştir; muvazaalı işlem hükümsüzdür (TBK 19).",
+    "b": "b3"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Borcuna teminat olsun diye evini gerçekten devretmek muvazaadır.",
+    "d": false,
+    "x": "Devir gerçekten isteniyor. Bu inançlı işlemdir; yanında iade taahhüdü vardır.",
+    "b": "b4"
+   },
+   {
+    "id": "w3",
+    "t": "bosluk",
+    "s": "Şekle uyulmadan kurulan sözleşme ____ doğurmaz.",
+    "a": "hüküm",
+    "o": [
+     "hüküm",
+     "ispat",
+     "kusur"
+    ],
+    "x": "Kanuni şekil kural olarak geçerlilik şeklidir (TBK 12/2).",
+    "b": "b6"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Sözleşmeyi şekliyle eşleştir",
+    "c": [
+     [
+      "Taşınmaz satışı",
+      "Tapu memuru"
+     ],
+     [
+      "Taşınmaz satış vaadi",
+      "Noter"
+     ],
+     [
+      "Alacağın devri",
+      "Adi yazılı"
+     ],
+     [
+      "Traktör kirası",
+      "Şekil serbest"
+     ]
+    ],
+    "x": "Şekil istisnadır; kanun söylemedikçe aranmaz.",
+    "b": "b6"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "Bir tablo satıldı; meğer sözleşmeden bir gün önce yanmış. Sözleşme kesin hükümsüzdür.",
+    "d": true,
+    "x": "Başlangıçtaki objektif imkânsızlık kesin hükümsüzlük sebebidir (TBK 27).",
+    "b": "b2"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Gece 03.00, hastan ölüyor, kayıkçı 4.000 yerine 12.000 istiyor. Kabul ettin. Bu sözleşme?",
+    "o": [
+     "Hiç kurulmadı",
+     "Geçerli; ama haklarını kullanabilirsin",
+     "Kesin hükümsüz",
+     "Kesin geçerli, hakkın yok"
+    ],
+    "a": 1,
+    "x": "Geçerli kurulur. Aşırı yararlanmada bağlı olmadığını bildirir ya da indirim istersin.",
+    "b": "b5"
+   },
+   {
+    "id": "w7",
+    "t": "sira",
+    "s": "GİK denetimini sırala",
+    "o": [
+     "GİK mi? (20)",
+     "Kapsama girdi mi? (21)",
+     "Yorum (23)",
+     "İçerik (24–25)"
+    ],
+    "x": "Kapsamdan geçemeyen koşulda yoruma ve içeriğe hiç geçilmez.",
+    "b": "b8"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Alacağın devri",
+     "Önalım sözleşmesi",
+     "Taşınmaz satışı",
+     "Taşınır bağışlama vaadi"
+    ],
+    "a": 2,
+    "x": "Taşınmaz satışı resmi şekle, ötekiler adi yazılı şekle tabidir.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Muvazaayı eşten mal kaçırılan kişi tanıkla ispat edebilir.",
+    "d": true,
+    "x": "Üçüncü kişi her türlü delile başvurur. Taraf ise kural olarak yazılı delil göstermelidir.",
+    "b": "b3"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Ehliyet ve içerik sınırları",
+   "k": [
+    7
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Taraflar ehil olmalı; içerik emredici hükümlere, ahlaka, kamu düzenine ve kişilik haklarına aykırı olmamalıdır, yoksa sözleşme kesin hükümsüzdür (TBK 27/1).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kişi",
+      "Ehliyet",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Ayırt etme gücü yok (o işlem için)",
+       "Yok",
+       "**Geçersiz** (TMK 15)"
+      ],
+      [
+       "Ayırt etme gücü + ergin + kısıtsız",
+       "Tam",
+       "Geçerli"
+      ],
+      [
+       "Ayırt etme gücü var, küçük ya da kısıtlı",
+       "Sınırlı",
+       "Borç altına sokan işlem yasal temsilcinin **izni ya da onamasıyla** (TMK 16/1)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yalnız konu değil **amaç** da denetlenir (randevu evi ortaklığı). **Kişilik hakkı**: din değiştirme taahhüdü, kardeşlerin evlenmeme taahhüdü, ömür boyu satmama taahhüdü geçersiz olabilir. **Ahlak**: topluma mal olmuş ahlak; başlık parası taahhüdü geçersiz. Kanunun izin verdiği sözleşme ahlaka aykırı sayılmaz."
+    },
+    {
+     "t": "p",
+     "x": "**Nisbi emredici** hüküm (işçi, tüketici) yalnız korunan taraf **aleyhine** değiştirilemez; lehine anlaşma geçerlidir. _Ultra vires_ (tüzel kişinin amaç dışı işlemi) büyük ölçüde eleştirilir."
+    },
+    {
+     "t": "p",
+     "x": "Ahlaka aykırı amacı **yalnız bir taraf** güdüyorsa: diğeri **biliyorsa** kural olarak geçersiz; bilip **teşvik ediyorsa** kesinlikle geçersiz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 26",
+     "b": "Sözleşme özgürlüğü",
+     "x": "Taraflar içeriği kanunda öngörülen sınırlar içinde özgürce belirler."
+    },
+    {
+     "m": "TBK 27/1",
+     "b": "Kesin hükümsüzlük",
+     "x": "Emredici hükümlere, ahlaka, kamu düzenine, kişilik haklarına aykırı ya da konusu imkânsız sözleşmeler kesin olarak hükümsüzdür."
+    },
+    {
+     "m": "TMK 15–16",
+     "b": "Ehliyet",
+     "x": "Ayırt etme gücü olmayanın işlemi kural olarak hüküm doğurmaz; sınırlı ehliyetsiz yasal temsilcisinin rızasıyla borç altına girer."
+    }
+   ],
+   "karistirma": [],
+   "kanca": "Emredici, ahlak, kamu düzeni, kişilik, imkânsız.",
+   "sinav": "",
+   "yokla": {
+    "q": "İşçi lehine kanundan ayrılan kayıt geçerli mi?",
+    "c": "Evet; nisbi emredici hüküm yalnız aleyhe değişikliği yasaklar."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Başlangıçtaki imkânsızlık",
+   "k": [
+    7
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kuruluşta herkes için var olan (objektif) imkânsızlık sözleşmeyi kesin hükümsüz kılar; yalnız borçlu için olan (sübjektif) imkânsızlık kılmaz.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Objektif mi, sübjektif mi?",
+     "sol": "Objektif",
+     "sag": "Sübjektif",
+     "sat": [
+      [
+       "Kim için?",
+       "Herkes (yanmış tablo, imara aykırı parsel)",
+       "Yalnız borçlu (başkasının malını satma)"
+      ],
+      [
+       "Kuruluşta varsa",
+       "Kesin hükümsüz",
+       "Geçerli; borçlu ifa etmemekten sorumlu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İfa zamanında mümkün olacağı** düşüncesiyle yapılmışsa sözleşme **geçerlidir**. İmkânsızlığı bilerek susan taraf _culpa in contrahendo_ ile **olumsuz zarardan** sorumludur."
+    },
+    {
+     "t": "p",
+     "x": "**Başlangıçtaki** objektif imkânsızlık geçerliliği (TBK 27), **sonraki** imkânsızlık ifayı etkiler (TBK 112 ya da 136). **Aşırı ifa güçlüğü** imkânsızlık değildir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Başkasının malını satmak **geçerlidir**; satıcı ifa edemezse tazminat öder."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Tablo satıştan sonra yanarsa TBK 27 uygulanır mı?",
+    "c": "Hayır; sonraki imkânsızlıktır, TBK 112 ya da 136."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Muvazaa",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Taraflar görünüşteki sözleşmenin hiç ya da başka bir sözleşme olarak hüküm doğurmasını kararlaştırır; görünüşteki işlem hükümsüz, gizli işlem şartlarını taşıyorsa geçerlidir (TBK 19).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Basit (mutlak)**",
+       "Hiç hüküm doğurmayacak satış; itibar için borç senedi"
+      ],
+      [
+       "**Nitelikli (nisbi)**",
+       "Satış görünümünde bağış"
+      ],
+      [
+       "**Kısmi**",
+       "Bedel düşük (harç) ya da yüksek (önalımı güçleştirme) gösterilmiş"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Anlaşma işlemden **önce ya da en geç işlemle aynı anda** yapılmalı; sonradan yapılan muvazaa değildir.",
+      "**İspat yükü** iddia edende. **Üçüncü kişiler** ve saklı paylı mirasçılar tanıkla, **taraf** kural olarak yazılı delille ispat eder.",
+      "Yaptırım: kesin hükümsüzlük (yazarlar: **butlan**)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Satış gösterilen bağış** (taşınmaz): görünüşteki satış **muvazaadan**, gizli bağış **resmi şekil eksikliğinden** hükümsüz (Yargıtay, çoğunluk); tescil **yolsuz**. Şekilsizlik iddiası hakkın kötüye kullanılmasıysa dinlenmez."
+    },
+    {
+     "t": "p",
+     "x": "**TBK 19/2**: **yazılı borç ikrarına** güvenerek alacağı kazanan **iyiniyetli** üçüncü kişiye muvazaa ileri sürülemez."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Muvazaalı taşınmaz elden çıktıysa",
+     "adim": [
+      {
+       "s": "Görünüşteki işlem istenmiş miydi?",
+       "e": "Muvazaa yok: geçerli",
+       "h": "devam"
+      },
+      {
+       "s": "Gizli işlem kendi şeklini taşıyor mu?",
+       "e": "Gizli işlem geçerli",
+       "h": "Tescil yolsuz (TMK 1024)"
+      },
+      {
+       "s": "Malı alan üçüncü kişi iyiniyetli mi?",
+       "e": "TMK 1023: kazanır",
+       "h": "Kazanamaz"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 19",
+     "b": "Yorum, muvazaalı işlemler",
+     "x": "Türü ve içeriği belirlerken sözcüklere değil gerçek ve ortak iradeye bakılır. Borçlu, yazılı borç tanımasına güvenerek alacağı kazanan üçüncü kişiye muvazaa savunması yapamaz."
+    },
+    {
+     "m": "TBK 288",
+     "b": "Bağışlama vaadinin şekli",
+     "x": "Bağışlama vaadi yazılı; taşınmaza ilişkinse resmi şekle bağlıdır."
+    },
+    {
+     "m": "TMK 1023–1024",
+     "b": "Sicile güven",
+     "x": "Tescile iyiniyetle dayanarak hak kazanan korunur. Bağlayıcı olmayan işleme dayanan tescil yolsuzdur."
+    }
+   ],
+   "karistirma": [
+    "Gizli işlem “muvazaadan” değil, **kendi şartı eksik olduğu için** düşer."
+   ],
+   "kanca": "Görünüş muvazaadan, gizli bağış şekilden düşer.",
+   "sinav": "Okul pratiği: “(E), söz konusu sözleşmeye karşı hangi hukuki yola başvurabilir?”",
+   "yokla": {
+    "q": "Satıştan sonra “aslında bağış olsun” demek muvazaa mı?",
+    "c": "Hayır; satış geçerli kalır, şekilsiz anlaşma onu bağışa çeviremez."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "İnançlı işlem",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hak gerçekten devredilir; devralan onu amaca göre kullanmayı ya da iade etmeyi taahhüt eder. Muvazaa değildir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Muvazaa ile inançlı işlem",
+     "sol": "Muvazaa",
+     "sag": "İnançlı işlem",
+     "sat": [
+      [
+       "Devir isteniyor mu?",
+       "Hayır, yalnız görünüş",
+       "Evet, gerçekten"
+      ],
+      [
+       "Geçerli mi?",
+       "Görünüşteki işlem hükümsüz",
+       "Sözleşme ve devir geçerli"
+      ],
+      [
+       "Malik kim?",
+       "Devreden kalır",
+       "Devralan (inanılan)"
+      ],
+      [
+       "Kötüniyetli üçüncü kişi",
+       "Kazanamaz",
+       "Kazanır: malikten alır"
+      ],
+      [
+       "Koruma",
+       "Tapu iptali, her delil (üçüncü kişi)",
+       "İnanılana karşı iade ya da tazminat, yazılı delil"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Yargıtay** (YİBK **5.2.1947**, 20/6): inanç sözleşmesi **şekle bağlı olmadan geçerli**, **yazılı delille** ispatlanır. Borcunu ödeyen inanan, geri devir için tapu iptali ve tescil (TMK 716) ya da tazminat ister."
+    },
+    {
+     "t": "p",
+     "x": "İnanç sözleşmesi yalnız **tarafları** bağlar (**nisbilik**). Üçüncü kişi, inanana **kasten zarar vermek** için davrandıysa TBK 49/2."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 716",
+     "b": "Tescile zorlama",
+     "x": "Mülkiyeti geçirme borcu yerine getirilmezse alacaklı, mülkiyetin hükmen kendisine geçirilmesini isteyebilir."
+    }
+   ],
+   "karistirma": [
+    "İnançlı devirde tescil **yolsuz değildir**; bu yüzden TMK 1023 ve üçüncü kişinin iyiniyeti hiç tartışılmaz."
+   ],
+   "kanca": "",
+   "sinav": "Okul pratiği: “sözleşmenin ve devrin geçerli olup olmadığını, Yargıtay kararlarına da değinerek açıklayınız.”",
+   "yokla": {
+    "q": "Kötüniyetli üçüncü kişi inanılandan taşınmazı kazanır mı?",
+    "c": "Kazanır; gerçek malikten almıştır."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Aşırı yararlanma (gabin)",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Açık oransızlık, zarar görenin zayıf durumu ve karşı tarafın bunu bilerek istismarı birleşirse zarar gören seçimlik hak kazanır (TBK 28).",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Açık oransızlık** (objektif): kuruluş anındaki değerlere göre göze çarpan.",
+      "**Zor durum, düşüncesizlik ya da deneyimsizlik** (sübjektif).",
+      "**İstismar**: karşı taraf **bilerek** yararlanmalı; bilmesi gerekmesi yetmez."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Zarar gören ya **bağlı olmadığını bildirir** ve edimini geri ister ya da sözleşmeyi koruyup **oransızlığın giderilmesini** ister. Dava şart değil. Nitelik: **bozulabilir geçerlilik** (baştan hüküm doğurur)."
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "TBK 28/2: iki süre",
+     "nokta": [
+      {
+       "z": "Kuruluş",
+       "b": "5 yıl başlar",
+       "x": "Üst süre"
+      },
+      {
+       "z": "Zor durum kalkar",
+       "b": "1 yıl başlar",
+       "x": "Zor durumda kalmada"
+      },
+      {
+       "z": "Öğrenme",
+       "b": "1 yıl başlar",
+       "x": "Düşüncesizlik, deneyimsizlik"
+      },
+      {
+       "z": "Sürenin sonu",
+       "b": "Hak düşer",
+       "x": "Hangisi önce dolarsa"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 28",
+     "b": "Aşırı yararlanma",
+     "x": "Zarar gören, sözleşmeyle bağlı olmadığını bildirip edimini geri ister ya da bağlı kalıp oransızlığın giderilmesini ister. Süre: öğrenmeden ya da zor durumun kalkmasından bir yıl, her hâlde kuruluştan beş yıl; hak düşürücü."
+    }
+   ],
+   "karistirma": [
+    "Aşırı yararlanmada ve aldatanın kastında “bilmesi gerekme” **yetmez**; üçüncü kişinin aldatmasında karşı tarafın bilmesi gerekmesi **yeter**.",
+    "**Yas süreci** süreyi uzatmaz; zor durum karşıya geçince biter."
+   ],
+   "kanca": "Oransız, zayıf, istismar; 1 ve 5.",
+   "sinav": "Okul pratiği: 8 ay sonraki ihtar ile 14 ay sonraki ihtar.",
+   "yokla": {
+    "q": "Zayıf duruma kendi kusuruyla düşen TBK 28'e dayanabilir mi?",
+    "c": "Evet; kusuru ve öneriyi kimin yaptığı önemsizdir."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Kanuni şekil",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Sözleşmeler kural olarak şekle bağlı değildir (TBK 12/1); kanunun öngördüğü şekil kural olarak geçerlilik şeklidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Şekil",
+      "Unsurlar",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Adi yazılı**",
+       "Metin + **borç altına girenlerin** elle atılmış imzası (14, 15)",
+       "Alacağın devri (183), önalım (237/3), taşınır bağışlama vaadi (288/1), kefalet (583)"
+      ],
+      [
+       "**Resmi**",
+       "Yetkili memurca kanuni usulle düzenlenen senet",
+       "Taşınmaz satışı (**tapu memuru**); satış vaadi, ölünceye kadar bakma, tescilli araç devri (**noter**)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yazılı şekil yerine geçer (14/2): imzalı mektup, asılları imzalı telgraf, teyitli faks, **güvenli elektronik imzalı** metin. **Kefalette** azami miktar, tarih ve müteselsillik kefilin **el yazısıyla**; sanal ortamda kefalet olmaz."
+    },
+    {
+     "t": "p",
+     "x": "İmza atamayan parmak izi ya da onaylı işaret kullanır (16; kambiyo senedinde olmaz). Şekil **bütün esaslı noktaları** kapsar; karma sözleşmede şekle tabi tipin karakteristik edimi şekle girmelidir."
+    },
+    {
+     "t": "p",
+     "x": "**Değişiklik** aynı şekle tabidir (13); **çelişmeyen tamamlayıcı yan hükümler** ve **ibra** (132) hariç."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 12",
+     "b": "Şekil kuralı",
+     "x": "Sözleşmelerin geçerliliği, kanunda aksi öngörülmedikçe şekle bağlı değildir. Öngörülen şekil kural olarak geçerlilik şeklidir; uyulmayan sözleşme hüküm doğurmaz."
+    },
+    {
+     "m": "TBK 13",
+     "b": "Değişiklikte şekil",
+     "x": "Yazılı şekle bağlı sözleşmenin değiştirilmesinde de yazılı şekil zorunludur; çelişmeyen tamamlayıcı yan hükümler hariç. Kural öteki geçerlilik şekillerine de uygulanır."
+    },
+    {
+     "m": "TBK 237/1 · TMK 706/1",
+     "b": "Taşınmaz satışı",
+     "x": "Geçerli olması için resmi şekilde düzenlenmelidir (Tapu K. 26)."
+    }
+   ],
+   "karistirma": [
+    "Noterde **düzenleme** resmi şekli sağlar; **imza tasdiki** sağlamaz."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Yazılı sözleşmede kimin imzası şart?",
+    "c": "Borç altına girenlerin."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Şekle aykırılık ve iradi şekil",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Şekle aykırılık kesin hükümsüzlüktür; tahvil ya da hakkın kötüye kullanılması yasağıyla aşılabilir. İradi şekilde taraflar, şekil gerçekleşmedikçe bağlanmaz (TBK 17).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Kurtuluş yolları**: (1) **tahvil**: noter senediyle taşınmaz satışı satış vaadine çevrilir; (2) **hakkın kötüye kullanılması** (TMK 2/2): edimler **bilerek ve serbestçe ifa edildikten sonra** şekil eksikliğine dayanma. **1988 İBK**: hâkim tescile karar verebilir. İki tarafın **ihmalinde** kötüye kullanma yok."
+    },
+    {
+     "t": "p",
+     "x": "Kötüye kullanmayı gösteren olgular (okul pratiği): bedelin **tamamının ödenmesi**, zilyetliğin devri, yatırımların bilinmesi, **değer artışı** üzerine dönme."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Kanuni şekil ile iradi şekil",
+     "sol": "Kanuni (TBK 12)",
+     "sag": "İradi (TBK 17)",
+     "sat": [
+      [
+       "Karine",
+       "Geçerlilik şekli",
+       "Geçerlilik şartı; ispat amacını iddia eden ispatlar"
+      ],
+      [
+       "Değişiklik",
+       "Aynı şekle tabi",
+       "TBK 13 uygulanmaz"
+      ],
+      [
+       "Kaldırma",
+       "Taraflar kaldıramaz",
+       "Örtülü de kaldırılabilir"
+      ],
+      [
+       "Yaptırım",
+       "Kesin hükümsüzlük",
+       "Taraflar bağlanmaz"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 17",
+     "b": "İradi şekil",
+     "x": "Kanunun şekle bağlamadığı sözleşmede şekil kararlaştırılmışsa, bu şekilde yapılmayan sözleşme tarafları bağlamaz."
+    },
+    {
+     "m": "TMK 2/2",
+     "b": "Kötüye kullanma yasağı",
+     "x": "Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz."
+    }
+   ],
+   "karistirma": [
+    "**Geçerlilik** şekline uyulmazsa hükümsüz; **ispat** şekline uyulmazsa sözleşme geçerli, yalnız tanıkla ispat edilemez (HMK 200)."
+   ],
+   "kanca": "",
+   "sinav": "Okul pratiği: “Hangi olgular bu değerlendirmeyi etkiler?”",
+   "yokla": {
+    "q": "Noterde yazılı yapılan traktör kirası adi yazılı değiştirilebilir mi?",
+    "c": "Evet; şekil iradidir, TBK 13 uygulanmaz."
+   }
+  },
+  {
+   "id": "b8",
+   "ad": "Genel işlem koşulları",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Düzenleyenin çok sayıda benzer sözleşmede kullanmak için önceden tek başına hazırlayıp sunduğu hükümler GİK'tir; geçersiz olmak zorunda değildir, denetlenir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Hangi norm?** Tüketicide TKHK 5 (haksız şart), tacirler arasında TTK, diğerlerinde TBK 20–25. Metinlerin **özdeş olması gerekmez**; “**tartışılarak kabul edildi**” kaydı tek başına GİK olmaktan çıkarmaz; izinle hizmet verenlere ve kamu kurumlarına da uygulanır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Madde",
+      "Ölçüt",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**21/1**",
+       "Bilgi verilmemiş, öğrenme imkânı sağlanmamış, kabul edilmemiş aleyhe koşul",
+       "**Yazılmamış** (ispat düzenleyende, süresiz, re'sen)"
+      ],
+      [
+       "**21/2**",
+       "İşin niteliğine **yabancı** (şaşırtıcı)",
+       "Yazılmamış"
+      ],
+      [
+       "**24**",
+       "Tek yanlı aleyhe **değiştirme yetkisi**",
+       "Yazılmamış"
+      ],
+      [
+       "**25**",
+       "**Dürüstlüğe aykırı** olarak aleyhe",
+       "**Geçersiz** (içerik)"
+      ],
+      [
+       "**23**",
+       "Açık olmayan, çok anlamlı",
+       "**Düzenleyen aleyhine** yorum"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kalan hükümler geçerlidir; düzenleyen “koşul olmasaydı yapmazdım” **diyemez** (22). **İltihaki** sözleşmede bütün hükümler önceden tek tarafça konmuştur. TBK 1.7.2012'den önceki sözleşmeye kural olarak uygulanmaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 20",
+     "b": "GİK tanımı",
+     "x": "Önceden, tek başına, çok sayıda benzer sözleşme için hazırlanıp sunulan hükümler. Yazı türü, özdeşlik ve “tartışıldı” kaydı niteliği değiştirmez."
+    },
+    {
+     "m": "TBK 21–22",
+     "b": "Yazılmamış sayılma",
+     "x": "Aleyhe koşul ancak açık bilgi, öğrenme imkânı ve kabulle kapsama girer; yabancı koşul da yazılmamış sayılır. Kalan hükümler geçerliliğini korur."
+    },
+    {
+     "m": "TBK 23–25",
+     "b": "Yorum ve içerik",
+     "x": "Belirsiz hüküm düzenleyen aleyhine yorumlanır; tek yanlı değiştirme yetkisi yazılmamış sayılır; dürüstlüğe aykırı ağırlaştırma konulamaz."
+    }
+   ],
+   "karistirma": [
+    "TBK 21 **kabul sürecine** bakar, menfaate aykırılık yeter. TBK 25 **içeriğe** bakar, dürüstlüğe aykırı ölçüde aleyhte olmalıdır."
+   ],
+   "kanca": "Tanım 20, kapsam 21, kalan 22, yorum 23, değiştirme 24, içerik 25.",
+   "sinav": "",
+   "yokla": {
+    "q": "Kapsama girmeyen koşulda TBK 25'e geçer misin?",
+    "c": "Hayır; zaten yazılmamış sayılmıştır."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (25.11.2026)",
+   "b": "b3",
+   "baslik": "Kızına satış gösterilen bağış",
+   "olay": "(D), evini kızı (P)'ye bağışlamak ister ama eşi (E)'den çekinir. Bağış konusunda anlaşıp tapuda 3.000.000 TL bedelli satış yaparlar; mülkiyet geçer.",
+   "sorular": [
+    {
+     "s": "Satış geçerli mi, (E) ne yapabilir?",
+     "kural": "Görünüşteki işlem gerçek iradeye uymaz, hükümsüzdür (TBK 19/1); gizli taşınmaz bağışı resmi şekil ister (TBK 288/2).",
+     "uygula": "Satış istenmemiştir (nisbi muvazaa); resmi senet bağışı göstermez. Tescil yolsuzdur (TMK 1024/2).",
+     "sonuc": "İkisi de kesin hükümsüzdür. (E) üçüncü kişi olarak tapu iptali ve tescil davası açar, tanık dahil her delille ispatlar.",
+     "dikkat": ""
+    },
+    {
+     "s": "Satıştan sonra fikir değiştirip bağış olsun deselerdi?",
+     "kural": "Muvazaa anlaşması en geç işlemle aynı anda yapılmalıdır.",
+     "uygula": "İşlem anında satış gerçekten istenmiştir.",
+     "sonuc": "Cevap değişir: satış ve tescil geçerlidir; şekilsiz anlaşma onu bağışa çeviremez.",
+     "dikkat": ""
+    },
+    {
+     "s": "(P) evi iyiniyetli (L)'ye satsaydı?",
+     "kural": "Tescile iyiniyetle dayanan kazanır (TMK 1023).",
+     "uygula": "(P)'nin tescili yolsuzdur ama (L) iyiniyetlidir.",
+     "sonuc": "(P)–(L) satışı geçerlidir, (L) malik olur; (E), (D) ve (P)'den TBK 49/2'ye göre tazminat isteyebilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Satış muvazaadan, bağış şekilden düşer; iyiniyetli alan kazanır."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay II (25.11.2026)",
+   "b": "b3",
+   "baslik": "İtibar için 700.000 TL'lik senet",
+   "olay": "(A), hiç borcu olmadığı hâlde arkadaşı (B)'ye ticari itibar kazandırmak için 700.000 TL borçlu olduğunu gösteren senet verir. Varsayım: (B) senedi (Ü)'ye devreder.",
+   "sorular": [
+    {
+     "s": "(A)–(B) arasındaki borç tanıması geçerli mi?",
+     "kural": "Sebebi yazılmamış borç tanıması geçerlidir (TBK 18); muvazaalıysa hükümsüzdür (TBK 19/1).",
+     "uygula": "Taraflar borç istememiş, üçüncü kişileri aldatan bir görünüş yaratmıştır: mutlak muvazaa.",
+     "sonuc": "Geçersizdir; borcun yokluğunu (A), kural olarak yazılı delille ispatlar.",
+     "dikkat": "“Sebep yok, o yüzden geçersiz” deme; gerekçe muvazaadır."
+    },
+    {
+     "s": "(Ü), 700.000 TL isteyebilir mi?",
+     "kural": "Borçlu savunmalarını devralana da ileri sürer (TBK 188); ama yazılı borç tanımasına güvenen iyiniyetliye muvazaa ileri sürülemez (TBK 19/2).",
+     "uygula": "(Ü) yazılı senede güvenerek alacağı kazanmıştır.",
+     "sonuc": "(Ü) iyiniyetliyse isteyebilir, (A) sonra (B)'ye rücu eder; muvazaayı biliyorsa (A) ödemekten kaçınır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Yazılı ikrar + iyiniyet = muvazaa savunması susar."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay III (25.11.2026)",
+   "b": "b4",
+   "baslik": "Teminat için devredilen daire",
+   "olay": "(A), (B)'den aldığı 3.000.000 TL borca teminat olarak dairesini (B) adına tescil ettirir; borç ödenince geri devredilecektir. (A) vadesinde öder, (B) devirden kaçınır.",
+   "sorular": [
+    {
+     "s": "Sözleşme ve devir geçerli mi?",
+     "kural": "Teminat amaçlı inanç sözleşmesi şekle bağlı olmadan geçerlidir, yazılı delille ispatlanır (YİBK 5.2.1947, 20/6).",
+     "uygula": "Taraflar devri gerçekten istemiştir; muvazaa yoktur, (B) gerçek maliktir.",
+     "sonuc": "İkisi de geçerlidir; (A) geri devir için tapu iptali ve tescil (TMK 716) ya da tazminat ister.",
+     "dikkat": ""
+    },
+    {
+     "s": "(B) daireyi kötüniyetli (C)'ye devrettiyse?",
+     "kural": "İnanç sözleşmesi nisbidir; malikten devralan kazanır.",
+     "uygula": "Tescil yolsuz olmadığından TMK 1023'e gerek yoktur, (C)'nin bilmesi önemsizdir.",
+     "sonuc": "(C) mülkiyeti kazanır; (A), (B)'ye başvurur.",
+     "dikkat": "(C) kasten zarar verdiyse TBK 49/2'den tazminat."
+    }
+   ],
+   "akil": "İnançlı devir gerçektir: (B) malik, (C) kazanır."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay I (16.12.2026)",
+   "b": "b7",
+   "baslik": "Noterde yapılmayan arsa satışı",
+   "olay": "(A), 120 m² arsasını (B)'ye sözlü olarak 3.000.000 TL'ye satar; notere gitmezler. (B) bedeli havale eder, anahtarı alır, (A)'nın bilgisi içinde 400.000 TL'lik depo yaptırır. Bir buçuk yıl sonra değer artınca (A) satışın geçersiz olduğunu bildirir.",
+   "sorular": [
+    {
+     "s": "Satış şekil bakımından geçerli mi?",
+     "kural": "Taşınmaz satışı resmi şekle tabidir (TBK 237/1, TMK 706/1, Tapu K. 26); bu geçerlilik şeklidir (TBK 12/2).",
+     "uygula": "Anlaşma sözlüdür; havale ve anahtar resmi şeklin yerini tutmaz.",
+     "sonuc": "Sözleşme geçersizdir.",
+     "dikkat": "Notere gitselerdi de satış olmazdı: yetkili tapu memurudur."
+    },
+    {
+     "s": "(A) şekil eksikliğine dayanabilir mi?",
+     "kural": "Edimler bilerek ve isteyerek ifa edildiyse şekle dayanmak hakkın kötüye kullanılmasıdır (TMK 2/2; 1988 İBK).",
+     "uygula": "Bedelin tamamı ödendi, zilyetlik geçti, (A) yatırımları bildi, değer artınca döndü. Süre kısa olsa da bu olgular ağır basar.",
+     "sonuc": "(A) dayanamaz.",
+     "dikkat": "Önce kuralı (geçersiz), sonra freni (TMK 2) yaz."
+    }
+   ],
+   "akil": "Şekilsiz = geçersiz; bilerek ifa edip dönen TMK 2'ye takılır."
+  },
+  {
+   "id": "h5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay II (16.12.2026)",
+   "b": "b5",
+   "baslik": "Gece kayığı",
+   "olay": "(M), gece 03.00'te yakını (Y)'nin hastaneye kaldırıldığını öğrenir. Vapur yoktur. Kayıkçı (N), tarife 4.000 TL iken 12.000 TL ister; (M) kabul edip peşin öder. (Y) iki hafta sonra ölür.",
+   "sorular": [
+    {
+     "s": "Sözleşme geçerli mi, (M)'nin hakları neler?",
+     "kural": "TBK 28/1: açık oransızlık + zor durum + bilerek yararlanma.",
+     "uygula": "Üç kat bedel; acil gece yolculuğu; (N) durumu dinleyip fiyatı yükseltmiştir.",
+     "sonuc": "Geçerli kurulmuştur. (M) bağlı olmadığını bildirip parasını ister ya da bağlı kalıp fazlanın iadesini ister.",
+     "dikkat": ""
+    },
+    {
+     "s": "8 ay ve 14 ay sonraki ihtar süresinde mi?",
+     "kural": "Zor durumda 1 yıl, durumun kalkmasından; her hâlde 5 yıl (TBK 28/2).",
+     "uygula": "Zor durum karşıya geçilen gece biter; yas süreci süreyi uzatmaz.",
+     "sonuc": "8 ay süresindedir; 14 ayda hak düşmüştür.",
+     "dikkat": "Beş yılın dolmamış olması 14 ayı kurtarmaz."
+    }
+   ],
+   "akil": "Üç kat fiyat, gece, bilerek; 1 yıl o gece başlar."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 2",
+   "b": "b7",
+   "baslik": "Tarla, traktör, intifa",
+   "olay": "(A) tarlasını (B)'ye adi yazılı satar, bedelin bir kısmı ödenir. (B) traktörü (C)'ye noterde kiralar, sonra adi yazılı ek sözleşmeyle bedeli değiştirir. (A), şekle aykırılığı bilerek (D) ile intifa sözleşmesini kendi aralarında yapar, sonra geçersizlik ileri sürer.",
+   "sorular": [
+    {
+     "s": "Tarla satışı düzelir mi?",
+     "kural": "Hâkim görüş: kesin hükümsüz. Karşı görüş: esnek geçersizlik, bilinçli tam ifayla düzelir.",
+     "uygula": "Bedelin yalnız ilk bölümü ödenmiştir.",
+     "sonuc": "İki görüşte de geçersizdir; verilenler iade edilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kira değişikliği geçerli mi?",
+     "kural": "TBK 13 yalnız kanuni şekil içindir; iradi şekilde uygulanmaz (TBK 17).",
+     "uygula": "Taşınır kirası kanunen şekilsizdir; noter tarafların tercihidir.",
+     "sonuc": "Adi yazılı değişiklik geçerlidir.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) intifada geçersizliğe dayanabilir mi?",
+     "kural": "İntifa resmi şekle tabidir (TMK 795/2); şekle aykırılığa bilerek sebep olan TMK 2/2'ye takılır.",
+     "uygula": "(A) ileride kurtulmak için bilerek şekilsiz yapmıştır.",
+     "sonuc": "Dayanamaz; sözleşme baştan geçerli gibi sayılır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kanun şekli kanun kadar, taraf şekli taraf kadar katıdır."
+  },
+  {
+   "id": "h7",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 4",
+   "b": "b8",
+   "baslik": "Oyuncuya dayatılan matbu sözleşme",
+   "olay": "Oyuncu (A), 08.10.2012'de ajansın matbu sözleşmesini imzalar: gelirin %60'ı ajansa, 1 yıl rekabet yasağı, ajansa tek yanlı değiştirme yetkisi, 350.000 TL ceza. Koşullar hakkında bilgi verilmemiştir.",
+   "sorular": [
+    {
+     "s": "Bu hükümler geçerli mi?",
+     "kural": "Önceden ve tek yanlı hazırlanan hüküm GİK'tir (TBK 20); aleyhe koşul bilgi + öğrenme + kabul ister (TBK 21).",
+     "uygula": "Hükümler matbu, (A)'nın aleyhine; bilgilendirme yok.",
+     "sonuc": "Yazılmamış sayılır; kalan sözleşme geçerlidir ve ajans “yapmazdım” diyemez (TBK 22).",
+     "dikkat": "Kapsamdan geçemeyen koşulda TBK 23–25'e hiç geçme."
+    },
+    {
+     "s": "Sözleşme 08.06.2012'de yapılsaydı?",
+     "kural": "TBK 01.07.2012'de yürürlüğe girdi; önceki işleme kural olarak o dönemin kanunu uygulanır.",
+     "uygula": "Sözleşme eski dönemde kurulmuş ve hüküm doğurmuştur.",
+     "sonuc": "Değişir: TBK 20 vd. uygulanmaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Bilgi yoksa yazılmamış; sıra 20-21-22-23-24-25."
+  },
+  {
+   "id": "h8",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 5",
+   "b": "b5",
+   "baslik": "Yalnız yaşlının evi",
+   "olay": "79 yaşında, bütün ailesini kazada kaybetmiş, okuma yazma bilmeyen (A)'nın evini, durumunu bilen emlakçı (B) piyasanın yarısından düşük bedelle satın alır.",
+   "sorular": [
+    {
+     "s": "Evi geri almanın yolu nedir?",
+     "kural": "TBK 28/1'in üç unsuru.",
+     "uygula": "Bedel yarının altında; manevi zor durum ve deneyimsizlik; (B) bilerek yaklaşmıştır.",
+     "sonuc": "Süresinde bağlı olmadığını bildirir, evini geri ister.",
+     "dikkat": ""
+    },
+    {
+     "s": "Yalnız bedelin artmasını istiyorsa?",
+     "kural": "Bağlı kalıp oransızlığın giderilmesini isteyebilir (TBK 28/1).",
+     "uygula": "(A) satıştan memnundur.",
+     "sonuc": "Tek taraflı beyanla kısmi iptal; bedel piyasaya göre belirlenir.",
+     "dikkat": "Evi (A) önermiş ya da borca kendi kusuruyla girmiş olsa da cevap değişmez."
+    }
+   ],
+   "akil": "Geri al ya da düzelt; kusur ve öneren önemsiz."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 3 · Olay I (25.11.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(D), evini kızına bağışlamak ister; eşinden çekindiği için tapuda satış gösterir.",
+   "s": "İşlemlerin akıbeti nedir?",
+   "c": [
+    {
+     "x": "Satış muvazaa nedeniyle hükümsüzdür. [[Gizli bağış ise geçerlidir, çünkü tapuda resmi senet düzenlenmiştir]]; tescil bağışa dayanır ve (P) malik olur. (E) ancak mal rejiminden doğan haklarını ister.",
+     "d": false,
+     "n": "Resmi senet satışı gösterir, bağışı göstermez; bağış kendi şeklini taşımaz (TBK 288/2)."
+    },
+    {
+     "x": "Satış istenmediğinden hükümsüzdür (TBK 19/1). Gizli bağış da resmi şekilde yapılmadığından hükümsüzdür (TBK 288/2). Tescil yolsuzdur; (E) tapu iptali davası açar, tanıkla ispatlayabilir.",
+     "d": true,
+     "n": "İki ayrı hükümsüzlük gerekçesi, yolsuz tescil ve ispat birlikte."
+    },
+    {
+     "x": "Satış muvazaalıdır ama [[muvazaa yalnız taraflar arasında ileri sürülebilir]]. (E) sözleşmenin tarafı olmadığından dava açamaz; (D) dilerse yazılı delille hükümsüzlüğü ispat edebilir.",
+     "d": false,
+     "n": "Üçüncü kişi hükümsüzlüğü ileri sürebilir, hem de her türlü delille."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 3 · Olay III (25.11.2026)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A) dairesini borcuna teminat olarak (B)'ye devreder. (B), borç ödendiği hâlde daireyi durumu bilen (C)'ye satar.",
+   "s": "(C) malik olur mu?",
+   "c": [
+    {
+     "x": "Olamaz. (B)'nin tescili teminat amaçlı olduğundan yolsuzdur ve [[kötüniyetli (C), TMK 1023'ün korumasından yararlanamaz]]. (A) tapu iptali ve tescil davasını (C)'ye karşı açar.",
+     "d": false,
+     "n": "İnançlı devirde tescil yolsuz değildir; (B) gerçek maliktir."
+    },
+    {
+     "x": "Olamaz. Teminat için devir gerçek iradeye uymaz; [[A–B işlemi muvazaalıdır ve hükümsüzdür]]. Mülkiyet (A)'da kaldığından (B) daireyi kimseye devredemez.",
+     "d": false,
+     "n": "Devir gerçekten istenmiştir; inançlı işlem muvazaa değildir."
+    },
+    {
+     "x": "Olur. İnançlı devir geçerlidir ve (B) gerçek maliktir; (C)'nin durumu bilmesi önemsizdir. İnanç sözleşmesi nisbi olduğundan (A) yalnız (B)'ye başvurur, kasıt varsa (C)'den TBK 49/2 ile tazminat ister.",
+     "d": true,
+     "n": "Malikten kazanma ve nisbilik gerekçesi doğru kurulmuş."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 3 · Olay II (25.11.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(A), itibar için (B)'ye gerçekte olmayan 700.000 TL'lik borcu gösteren senet verir. (B) senedi iyiniyetli (Ü)'ye devreder.",
+   "s": "(Ü), (A)'dan isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyebilir. (A)–(B) arasındaki tanıma muvazaalıdır; ama yazılı borç tanımasına güvenerek alacağı kazanan iyiniyetli üçüncü kişiye bu savunma yapılamaz (TBK 19/2). (A) sonra (B)'ye rücu eder.",
+     "d": true,
+     "n": "TBK 188'deki kuralın istisnasını (19/2) uygular."
+    },
+    {
+     "x": "İsteyemez. Devralan, devredenden fazla hak kazanamaz; [[(A) muvazaa savunmasını TBK 188 uyarınca (Ü)'ye de ileri sürer]]. (Ü) ancak (B)'ye başvurabilir.",
+     "d": false,
+     "n": "TBK 188 kuraldır; yazılı ikrara güvenen iyiniyetli için TBK 19/2 istisnadır."
+    },
+    {
+     "x": "İsteyebilir, çünkü [[sebebi yazılmayan borç tanıması soyut olduğundan (A)–(B) arasında da geçerlidir]]. (A) gerçekte borcu bulunmadığını hiç kimseye karşı ileri süremez.",
+     "d": false,
+     "n": "A–B arasında mutlak muvazaa vardır ve tanıma geçersizdir; (Ü)'yü iyiniyeti korur."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 6 · Olay I (16.12.2026)",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(A) arsasını sözlü olarak satar; bedel tamamen ödenir, anahtar verilir, alıcı (A)'nın gözü önünde depo yapar. 1,5 yıl sonra değer artınca (A) şekil eksikliğini ileri sürer.",
+   "s": "Sonuç nedir?",
+   "c": [
+    {
+     "x": "Sözleşme geçerlidir, çünkü [[bedelin ödenmesi ve teslim şekil eksikliğini iyileştirir]]. TBK 12/2 yalnız ifa edilmemiş sözleşmelerde uygulanır; (A) tescili yapmak zorundadır.",
+     "d": false,
+     "n": "Hâkim görüşte ifa kesin hükümsüzlüğü düzeltmez; engel TMK 2/2'dir."
+    },
+    {
+     "x": "Sözleşme resmi şekle uymadığından hükümsüzdür. [[(A) bunu her zaman ileri sürebilir]]; süre kısa olduğundan TMK 2 tartışılmaz. Alıcı yalnız bedeli ve depo giderini geri ister.",
+     "d": false,
+     "n": "Olgular ağırsa süre kısa olsa da şekle dayanmak kötüye kullanmadır."
+    },
+    {
+     "x": "Sözleşme resmi şekle uymadığından geçersizdir (TBK 12/2, 237/1). Ancak (A) edimler bilerek ifa edildikten sonra değer artışı üzerine dönmüştür; şekle dayanması TMK 2/2'ye aykırıdır.",
+     "d": true,
+     "n": "Önce geçersizliği, sonra kötüye kullanmayı olgularıyla kurar."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Okul Pratiği 6 · Olay II (16.12.2026)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(M), gece acil yolculuk için tarifenin üç katını öder. Yakını iki hafta sonra ölür. (M) 14 ay sonra fazlanın iadesini ister.",
+   "s": "Talep süresinde mi?",
+   "c": [
+    {
+     "x": "Süresindedir. Zor durum ölümle ve yasla sürmüştür; [[bir yıl yas sürecinin bitiminden hesaplanır]]. Ayrıca kuruluştan beş yıl geçmediği için hak hiçbir hâlde düşmez.",
+     "d": false,
+     "n": "Zor durum karşıya geçilen gece biter; yas süreyi uzatmaz."
+    },
+    {
+     "x": "Süresinde değildir. Zor durum karşıya geçilen gece kalkmıştır ve bir yıl o günden işler (TBK 28/2). Beş yıl yalnız üst süredir; dolmamış olması düşen hakkı geri getirmez.",
+     "d": true,
+     "n": "Başlangıcı ve iki sürenin ilişkisini doğru kurar."
+    },
+    {
+     "x": "Süresindedir. Aşırı yararlanmada [[beş yıllık süre esas alınır]]; bir yıllık süre yalnız sözleşmeden tamamen kurtulmak isteyen için geçerlidir, indirim isteyeni bağlamaz.",
+     "d": false,
+     "n": "İki seçimlik hak da bir yıllık süreye tabidir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 4",
+   "b": "b8",
+   "zor": 2,
+   "olay": "Ajans, oyuncuya matbu sözleşme imzalatır; içindeki aleyhe koşullar hakkında bilgi vermez.",
+   "s": "Koşulların akıbeti nedir?",
+   "c": [
+    {
+     "x": "Koşullar ve onlarla birlikte [[sözleşmenin tamamı kesin hükümsüzdür]]; çünkü ajans bu hükümler olmasa sözleşmeyi yapmazdı (TBK 27/2). Oyuncu aldığı ödemeleri iade eder.",
+     "d": false,
+     "n": "TBK 22: kalan hükümler geçerli, düzenleyen “yapmazdım” diyemez."
+    },
+    {
+     "x": "Bilgi verilmediği ve öğrenme imkânı sağlanmadığı için koşullar yazılmamış sayılır (TBK 21/1). Sözleşmenin kalanı geçerlidir; ajans bu koşullar olmasa yapmayacağını ileri süremez (TBK 22).",
+     "d": true,
+     "n": "Kapsam denetimi ve kalan sözleşmenin kaderi birlikte."
+    },
+    {
+     "x": "Koşullar geçerlidir. Oyuncu imzasıyla kabul etmiştir; [[yalnız dürüstlüğe aykırılık içerik denetimiyle (TBK 25) incelenir]] ve ispat yükü oyuncudadır.",
+     "d": false,
+     "n": "İmza yetmez: önce TBK 21 kapsam denetimi yapılır, ispat düzenleyendedir."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (25.11.2026)",
+   "b": "b3",
+   "on": "Satış gösterilen taşınmaz bağışında iki işlem neden düşer?",
+   "arka": [
+    "Satış: **muvazaa** (TBK 19/1)",
+    "Bağış: **resmi şekil eksik** (TBK 288/2)",
+    "Tescil yolsuz; üçüncü kişi tanıkla ispatlar"
+   ],
+   "hatirla": "Görünüş muvazaadan, gizli şekilden."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (25.11.2026)",
+   "b": "b3",
+   "on": "Geçerli satıştan sonra “bağış olsun” anlaşması?",
+   "arka": [
+    "Muvazaa **değil**: anlaşma en geç işlem anında olmalı",
+    "Satış ve tescil geçerli kalır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay I (25.11.2026)",
+   "b": "b3",
+   "on": "Muvazaalı alıcı evi iyiniyetli birine sattı. Kim malik?",
+   "arka": [
+    "**İyiniyetli alıcı** (TMK 1023)",
+    "Zarar gören, muvazaalı taraflardan TBK 49/2 ile tazminat ister"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay II (25.11.2026)",
+   "b": "b3",
+   "on": "İtibar için verilen borç senedi iyiniyetli kişiye devredildi. Öder misin?",
+   "arka": [
+    "**Evet** (TBK 19/2)",
+    "Sonra ilk alacaklıya rücu",
+    "Devralan biliyorsa ödemezsin"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay III (25.11.2026)",
+   "b": "b4",
+   "on": "Teminat için devredilen daire: devir geçerli mi, iade nasıl istenir?",
+   "arka": [
+    "**Geçerli**, inanılan malik",
+    "YİBK 1947: şekilsiz geçerli, yazılı delille ispat",
+    "TMK 716 tescil davası ya da tazminat"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay III (25.11.2026)",
+   "b": "b4",
+   "on": "İnanılan, daireyi kötüniyetli üçüncü kişiye sattı. Kazanır mı?",
+   "arka": [
+    "**Kazanır**: malikten aldı, TMK 1023'e gerek yok",
+    "İnanan, inanılana başvurur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay I (16.12.2026)",
+   "b": "b7",
+   "on": "Sözlü arsa satışı ifa edildi, satıcı şekle dayanıyor. İki cümlelik cevap?",
+   "arka": [
+    "Resmi şekil yok: **geçersiz** (TBK 12/2, 237/1)",
+    "Bilerek ifa + değer artışı: dayanamaz (**TMK 2/2**, 1988 İBK)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay II (16.12.2026)",
+   "b": "b5",
+   "on": "Gece kayığı: haklar ve süre?",
+   "arka": [
+    "Bağlı olmadığını bildir ya da fazlayı iste",
+    "1 yıl, karşıya geçilen geceden",
+    "8 ay olur, 14 ay olmaz"
+   ],
+   "hatirla": "Yas süreyi uzatmaz."
+  },
+  {
+   "id": "k9",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 2",
+   "b": "b7",
+   "on": "Noterde yapılan traktör kirası adi yazılı değiştirilebilir mi?",
+   "arka": [
+    "**Evet**: iradi şekil, TBK 13 uygulanmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 3",
+   "b": "b3",
+   "on": "Muvazaayı kim hangi delille ispatlar?",
+   "arka": [
+    "İddia eden ispatlar",
+    "**Taraf**: yazılı delil",
+    "**Üçüncü kişi**: tanık dahil her delil"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 4",
+   "b": "b8",
+   "on": "Bilgi verilmemiş aleyhe GİK?",
+   "arka": [
+    "**Yazılmamış sayılır** (TBK 21/1)",
+    "Kalan sözleşme geçerli (TBK 22)",
+    "TBK 23–25'e geçilmez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 7",
+   "b": "b2",
+   "on": "Başkasının malını satan sözleşme geçerli mi?",
+   "arka": [
+    "**Geçerli**: sübjektif imkânsızlık",
+    "İfa edemezse tazminat"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 7",
+   "b": "b1",
+   "on": "Ahlaka aykırı amacı yalnız bir taraf güdüyor. Sözleşme?",
+   "arka": [
+    "Diğeri biliyorsa kural olarak geçersiz",
+    "Bilip teşvik ediyorsa **kesinlikle** geçersiz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 13",
+   "b": "b6",
+   "on": "Kefalette el yazısıyla ne yazılır?",
+   "arka": [
+    "**Azami miktar, tarih, müteselsillik**",
+    "Sanal ortamda kefalet olmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 6, Kendini sına 2",
+   "b": "b7",
+   "on": "Noterde düzenlenen taşınmaz satışı ne olur?",
+   "arka": [
+    "Satış olarak kesin hükümsüz (yetki tapu memurunda)",
+    "**Tahvil**: satış vaadine çevrilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 14",
+   "b": "b8",
+   "on": "TBK 21 ile 25 farkı?",
+   "arka": [
+    "21: **kabul süreci**, sonuç yazılmamış sayılma",
+    "25: **içerik**, dürüstlüğe aykırılık, sonuç geçersizlik"
+   ],
+   "hatirla": ""
+  }
+ ]
+}

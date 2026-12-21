@@ -1,0 +1,1148 @@
+{
+ "id": "d4",
+ "no": 4,
+ "ad": "Hükümsüzlük, yorum, ödül sözü ve temsil",
+ "alt": "Bir işlemin yok mu, hükümsüz mü, iptal edilebilir mi, askıda mı olduğunu ayıracak; temsilci olayında kimin bağlandığını ve zararı kimin ödediğini yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Yetkisini aldın, o yine de imzaladı",
+   "x": "Kardeşine “dairemi kirala” dedin, sonra telefonda vazgeçtin. Kardeşin aldırmadı, senin adına kira sözleşmesini imzaladı. Kiracı bu eve güvenip çok daha iyi bir teklifi geri çevirdi. Ev kiralandı mı? Kiracının kaçırdığı fırsatı kim ödeyecek: sen mi, kardeşin mi?",
+   "c": "Sözleşme sen onaylamadıkça seni bağlamaz (TBK 46); kiracının olumsuz zararını kardeşin kusursuz öder (TBK 47)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Temsilci imzaladı: kim bağlı?",
+   "adim": [
+    {
+     "s": "Temsil olunan adına mı yapıldı?",
+     "e": "devam",
+     "h": "Temsilci bağlı (dolaylı temsil)"
+    },
+    {
+     "s": "Yetki var mıydı?",
+     "e": "Temsil olunan bağlı (TBK 40)",
+     "h": "devam"
+    },
+    {
+     "s": "Yetki üçüncü kişiye bildirilmiş, geri alma bildirilmemiş mi?",
+     "e": "İyiniyetliye karşı bağlı (TBK 42/3)",
+     "h": "devam"
+    },
+    {
+     "s": "Temsilci de üçüncü kişi de sona ermeyi bilmiyor mu?",
+     "e": "Bağlı (TBK 45)",
+     "h": "devam"
+    },
+    {
+     "s": "Temsil olunan onayladı mı?",
+     "e": "Geriye etkili geçerli (TBK 46)",
+     "h": "Hükümsüz; zararı temsilci öder (TBK 47)"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "esle",
+    "s": "Hükümsüzlüğü örneğiyle eşleştir",
+    "c": [
+     [
+      "Beyanlar hiç uyuşmamış",
+      "Yokluk"
+     ],
+     [
+      "Şekle aykırı satış",
+      "Kesin hükümsüzlük"
+     ],
+     [
+      "Aldatılan alıcı",
+      "İptal edilebilirlik"
+     ],
+     [
+      "Vesayet makamı izni bekleniyor",
+      "Noksanlık"
+     ]
+    ],
+    "x": "Dördünü ayırınca bütün geçersizlik soruları kolaylaşır.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Kaybolan köpeği ilandan habersiz bulan kişi ödülü alamaz.",
+    "d": false,
+    "x": "Ödül sözü tek taraflı beyandır; ilanı bilmek gerekmez (TBK 9).",
+    "b": "b5"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Arkadaşına “şu saati al ama benim adıma olduğunu söyleme” dedin. Ne verdin?",
+    "o": [
+     "Yalnız temsil yetkisi",
+     "Yalnız vekâlet",
+     "İkisini de",
+     "Hiçbirini"
+    ],
+    "a": 1,
+    "x": "İş görme borcu var, temsil yetkisi yok. Bu dolaylı temsildir.",
+    "b": "b6"
+   },
+   {
+    "id": "w4",
+    "t": "bosluk",
+    "s": "Yetkisiz temsilcinin yaptığı işlem, onaylanana kadar ____ durumdadır.",
+    "a": "askıda",
+    "o": [
+     "askıda",
+     "yok",
+     "iptal"
+    ],
+    "x": "Üçüncü kişi bağlıdır, temsil olunan değildir.",
+    "b": "b8"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "“Yetkini asla geri almayacağım” diyen kişi yetkiyi geri alamaz.",
+    "d": false,
+    "x": "Geri alma hakkından önceden feragat edilemez (TBK 42/2). Taahhüde aykırılık yalnız tazminat doğurur.",
+    "b": "b7"
+   },
+   {
+    "id": "w6",
+    "t": "sira",
+    "s": "Sözleşmeyi yorumlarken adımları diz",
+    "o": [
+     "Gerçek ortak arzu",
+     "Güven teorisiyle varsayımsal arzu",
+     "Yorumlayıcı kural",
+     "Şüphede düzenleyen aleyhine"
+    ],
+    "x": "Yardımcı kurallar son çaredir; önce tarafların ne istediğine bakılır.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "sec",
+    "s": "Kiraya kanuni sınırı aşan bedel yazıldı. Ne olur?",
+    "o": [
+     "Sözleşme bütünüyle düşer",
+     "Yalnız aşan kısım düşer",
+     "Kiraya veren iptal eder",
+     "Hiçbir şey olmaz"
+    ],
+    "a": 1,
+    "x": "Emredici kuralın amacı kiracıyı korumaktır; sözleşme kanuni bedelle sürer.",
+    "b": "b2"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Yokluk",
+     "Kesin hükümsüzlük",
+     "Noksanlık",
+     "İptal edilebilirlik"
+    ],
+    "a": 3,
+    "x": "Ötekileri hâkim kendiliğinden gözetir; iptal hakkı kullanılmadıkça iptal edilebilirliği gözetemez.",
+    "b": "b1"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Evlenme temsilciyle yapılabilir.",
+    "d": false,
+    "x": "Kişiye sıkı bağlı işlemlerde temsil olmaz: evlenme, vasiyetname.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Hükümsüzlük türleri",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yokluk, kesin hükümsüzlük, iptal edilebilirlik ve noksanlık; kurulup kurulmama, hâkimin gözetmesi ve düzelme bakımından ayrılır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Kuruldu mu?",
+      "Re'sen?",
+      "Düzelir mi?"
+     ],
+     "sat": [
+      [
+       "**Yokluk**",
+       "Hayır",
+       "Evet",
+       "Hayır; TMK 2 ile de düzelmez"
+      ],
+      [
+       "**Kesin hükümsüzlük** (butlan)",
+       "Evet, geçerlilik şartı eksik",
+       "Evet",
+       "Hayır; ifa, süre, düzeltme işe yaramaz"
+      ],
+      [
+       "**Düzelebilir hükümsüzlük** (39)",
+       "Evet; baştan bağlı değil",
+       "Hayır",
+       "Süre geçer ya da onanırsa"
+      ],
+      [
+       "**Bozulabilir geçerlilik** (28)",
+       "Evet; baştan hüküm doğurur",
+       "Hayır",
+       "İptal edilmezse geçerli kalır"
+      ],
+      [
+       "**Noksanlık**",
+       "Evet, **askıda**",
+       "Evet",
+       "Unsur tamamlanınca"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "TBK bunu sistematik düzenlemez (12, 17, 27, 28, 30, 36, 37, 39, 46). **Kesin hükümsüzlük sebepleri**: ayırt etme gücü yokluğu, TBK 27, başlangıçtaki imkânsızlık, şekle aykırılık, muvazaa. Tek fren: **hakkın kötüye kullanılması**."
+    },
+    {
+     "t": "p",
+     "x": "**Tamamlayıcı unsurlar** (eksikse askıda): yasal temsilcinin izni/onayı (TMK 16), yetkisiz temsilde onay (46), resmi makam izni (vesayet makamı), geciktirici koşul (170/2), **aile konutunda** eşin açık rızası (TMK 194), **kefalette** eşin rızası (584)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 170/2",
+     "b": "Geciktirici koşul",
+     "x": "Aksi kararlaştırılmadıkça sözleşme koşulun gerçekleştiği andan başlayarak hüküm ifade eder."
+    },
+    {
+     "m": "TMK 194 · TBK 584",
+     "b": "Eşin rızası",
+     "x": "Aile konutuyla ilgili işlemlerde ve kefalette eşin rızası tamamlayıcı unsurdur."
+    }
+   ],
+   "karistirma": [
+    "Butlana karşı **hakkın kötüye kullanılması** itirazı olur, yokluğa karşı olmaz."
+   ],
+   "kanca": "Yok, bâtıl, iptal, noksan.",
+   "sinav": "“Hükümsüzlüğün türlerini karşılaştırınız.”",
+   "yokla": {
+    "q": "Hâkim hangisini kendiliğinden gözetemez?",
+    "c": "İptal edilebilirliği (TBK 28, 39)."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Tahvil ve kısmi hükümsüzlük",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Sakatlık bir kısma ilişkinse yalnız o kısım düşer; kesin hükümsüz sözleşme şartlarını taşıdığı başka bir sözleşmeye çevrilebilir.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Tahvil**: kesin hükümsüz sözleşme var.",
+      "Başka sözleşmenin **bütün** maddi ve şekli unsurlarını taşıyor.",
+      "Taraflar **bilselerdi** onu yapacaktı."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kısmi hükümsüzlük** (27/2): o kısım olmadan sözleşmenin **yapılmayacağı açıkça anlaşılırsa** tamamı düşer. Şüphede sözleşme **ayaktadır**. **Emredici kuralın amacı** farazi iradeyi dışlar (sınırı aşan kira, faizin aşan kısmı)."
+    },
+    {
+     "t": "p",
+     "x": "**Sürekli sözleşmede** ifaya başlanmışsa: kesin hükümsüzlükte **fiili sözleşme ilişkisi** (394/3); iptal **ileriye** etkili, fesih gibi."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 27/2",
+     "b": "Kısmi hükümsüzlük",
+     "x": "Bazı hükümlerin hükümsüzlüğü ötekileri etkilemez; onlar olmaksızın sözleşmenin yapılmayacağı açıkça anlaşılırsa tamamı kesin hükümsüzdür."
+    }
+   ],
+   "karistirma": [],
+   "kanca": "",
+   "sinav": "“Kiralayan ‘bu bedel olmasa yapmazdım’ diyebilir mi?”",
+   "yokla": {
+    "q": "Kiraya veren aşan bedel düşünce sözleşmeyi yıkabilir mi?",
+    "c": "Hayır; emredici kuralın amacı farazi iradeyi dışlar."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Sözleşme yapma zorunluluğu ve ön sözleşme",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Sözleşme yapma özgürlüğünün istisnası kanundan ya da önceki taahhütten (ön sözleşme) doğar.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Kanundan**: kamu hizmeti görenler; **TKHK 6** (teşhir edilen mal ya da hizmetten kaçınılamaz); hüküm yoksa **TMK 2** (kasabanın tek fırını). Yazarlar: kaçınan öneriyi kabul borcunu ihlal eder, **tazminat**; aynen ifa kararı da düşünülebilir."
+    },
+    {
+     "t": "p",
+     "x": "**Ön sözleşme**: ileride belirli bir borç doğuran sözleşmeyi yapma taahhüdü. Asıl sözleşme tarafları **korumak için** şekle bağlıysa ön sözleşme de **aynı şekle** tabidir (29/2): taşınmaz **satış vaadi noterde**. Sonuç: yapmaya zorlama; satış vaadinde **tescil davası** (TMK 716)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 29",
+     "b": "Ön sözleşme",
+     "x": "Bir sözleşmenin ileride kurulmasına ilişkin sözleşme geçerlidir; geçerliliği, istisnalar dışında, ileride kurulacak sözleşmenin şekline bağlıdır."
+    }
+   ],
+   "karistirma": [
+    "“**Mülkiyeti devretmeyi** vaat” alım-satımın kendisidir; “**alım-satım yapmayı** vaat” ön sözleşmedir. Tasarruf işlemi vaadi ön sözleşme değildir."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Satış vaadi borçlusu sözleşmeden kaçınırsa?",
+    "c": "Alıcı tescil davası açar (TMK 716)."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Yorum ve tamamlama",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kurulmuş sözleşme ortak arzuya göre yorumlanır; ikinci derece noktalardaki boşluğu hâkim doldurur.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Gerçek ortak arzu** (19/1); yoksa **güven teorisiyle** varsayımsal arzu; sonra yorumlayıcı kural (91: ay ortası **15'i**).",
+      "**Yöntem**: deyimler, bütünlük, yapıldığı sıradaki şartlar, sonraki davranışlar.",
+      "**Son çare**: şüphede düzenleyen aleyhine, borç altına giren lehine, geçerliliği destekleyen anlam."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Tamamlama**: yalnız **ikinci derece** noktadaki boşluk doldurulur; esaslı noktada boşluk varsa sözleşme **kurulmamıştır**. Sıra: **yedek hukuk kuralı**, **örf ve âdet**, **işin niteliği** (2/2: makul ve dürüst kimseler ne kararlaştırırdı)."
+    },
+    {
+     "t": "p",
+     "x": "Sonradan değişen koşullara uyarlama ayrı konudur (TBK 138, durak 9)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 19/1",
+     "b": "Ortak irade",
+     "x": "Yanlışlıkla ya da gerçek amacı gizlemek için kullanılan sözcüklere değil, tarafların gerçek ve ortak iradesine bakılır."
+    }
+   ],
+   "karistirma": [
+    "Yorum **var olan** iradeyi bulur, tamamlama **boşluğu** doldurur."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Bedel hiç belirlenememişse hâkim tamamlar mı?",
+    "c": "Hayır; esaslı noktadır, sözleşme kurulmamıştır."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Ödül sözü ve soyut borç tanıması",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "İlanla ödül vaat eden, sonucu gerçekleştirene borçlanır (TBK 9); sebebi göstermeyen borç tanıması da geçerlidir ve ispat yükünü borçluya çevirir (TBK 18).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Tek taraflı beyanla sözleşme ilişkisi: **alım, önalım, gerialım** haklarının kullanılması ve **ödül sözü**. Ödülde ilandan **habersiz**, hatta ilandan önce yapan da kazanır. **Dönme** edim gerçekleşmeden, **ilan yoluyla**. Dönen ya da engelleyen iyiniyetli **makul masrafları ödül değerine kadar** öder; masraf yapanın sonuca ulaşamayacağını ispatlarsa ödemez (9/3). Ödüllü yarışma özel şeklidir; **belirli birkaç kişi** arasındaysa sözleşme hükümleri uygulanır."
+    },
+    {
+     "t": "p",
+     "x": "**Sebepler**: _causa credendi_ (karşı alacak), _causa donandi_ (bağışlama), _causa solvendi_ (önceki borcun ifası)."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Geçerli sebep yoksa: iki görüş",
+     "sol": "Yazarlar",
+     "sag": "İsviçre Federal Mahkemesi",
+     "sat": [
+      [
+       "Alacak",
+       "Doğar; sebepsiz zenginleşme (82/2)",
+       "Borç tanıması geçersiz"
+      ],
+      [
+       "Hâkim re'sen gözetir mi?",
+       "Hayır, borçlu ileri sürer",
+       "Evet"
+      ],
+      [
+       "Sebebi kim ispatlar?",
+       "Yokluğunu borçlu",
+       "Yokluğunu borçlu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Niteliği **sözleşmedir**; yazarlara göre şekle bağlı değildir. Kumar ve evlenme tellallığı ikrarı yine **eksik borç**; ahlaki ödev ya da zamanaşımlı borç ikrarı **tam alacak** doğurur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 9",
+     "b": "İlan yoluyla ödül sözü",
+     "x": "İlanla ödül duyuran sözünü yerine getirir. Cayar ya da engellerse dürüstlüğe uygun giderleri, toplamı ödülü aşmamak üzere öder; isteyenin sonuca ulaşamayacağını ispatlarsa kurtulur."
+    },
+    {
+     "m": "TBK 18",
+     "b": "Borç tanıması",
+     "x": "Borcun sebebini içermese bile geçerlidir."
+    }
+   ],
+   "karistirma": [
+    "**Sebep** causa donandi'dir; niçin bağışladığın (sevgi, acıma) **saiktir**."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Sebepsiz senede dayanan alacaklı sebebi ispatlar mı?",
+    "c": "Hayır; sebebin yokluğunu borçlu ispatlar."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Temsil: tür, şart, yetki",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Doğrudan temsilde temsilci işlemi temsil olunan adına ve yetki içinde yapar; sonuç doğrudan temsil olunanda doğar (TBK 40).",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki temsil",
+     "sol": "Dolaylı temsil",
+     "sag": "Doğrudan temsil",
+     "sat": [
+      [
+       "Kimin adına?",
+       "Temsilcinin",
+       "Temsil olunanın"
+      ],
+      [
+       "Sonuç kimde?",
+       "Temsilcide; devirle geçer",
+       "Doğrudan temsil olunanda"
+      ],
+      [
+       "Örnek",
+       "Komisyoncu (532)",
+       "Tezgâhtar"
+      ],
+      [
+       "TBK 40–48",
+       "Dışında (509: vekilin alacakları kanunen geçer)",
+       "Kapsamında"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Şartlar**: (A) temsil olunan **adına hareket ve bildirme**, (B) **yetki**. Bildirim yoksa işlem temsilci adınadır (40/2); istisna: üçüncü kişi temsili durumdan çıkarıyor ya da çıkarmalı, veya kiminle işlem yaptığı **farksız**. Yalnız hukuki işlem ve benzerlerinde olur; maddi fiilde olmaz (ifa yardımcısı 116). Evlenme ve vasiyetname temsille yapılamaz. **Haberci** beyan iletir, ehliyet aranmaz; **organ** tüzel kişinin kendisidir."
+    },
+    {
+     "t": "p",
+     "x": "**Türler**: rızai (40 vd.), kanuni (veli TMK 342), atama ile kanuni (vasi, kayyım), organ (TMK 50). **Rızai yetki** temsilciye yöneltilen **tek taraflı** beyanla doğar, kabul gerekmez, örtülü ve görünüşte temsille de olur; çoğunluğa göre şekilsiz, **kefalet yetkisi** kefalet şeklinde (583/2)."
+    },
+    {
+     "t": "p",
+     "x": "**Soyutluk**: iç ilişki hükümsüz olsa da yetki kalabilir (17 yaşındakinin izinsiz vekâleti hükümsüz, yetkisi geçerli). **Kötüye kullanma**: karşı taraf biliyor ya da bilmeliyse işlem TMK 2 ile geçersiz. **Özel yetki** (504/3): dava açma, sulh, tahkim, kambiyo, bağışlama, kefalet, taşınmaz devri ya da sınırlandırılması. Kapsam üçüncü kişiye bildirilmişse **bildirim** esas (41/2)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Söz",
+      "Vekâlet",
+      "Yetki"
+     ],
+     "sat": [
+      [
+       "“Saat al” + söz verir",
+       "Var",
+       "Var"
+      ],
+      [
+       "“Rastlarsan alabilirsin”",
+       "Yok",
+       "**Var**"
+      ],
+      [
+       "“Al ama benim adıma deme”",
+       "**Var**",
+       "Yok"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 40",
+     "b": "Yetkili temsil",
+     "x": "Yetkili temsilcinin başkası adına yaptığı işlemin sonuçları doğrudan temsil olunanı bağlar. Sıfat bildirilmezse işlem temsilciye aittir; karşı taraf durumdan çıkarıyor ya da farksızsa istisna."
+    },
+    {
+     "m": "TBK 504/3",
+     "b": "Özel yetki",
+     "x": "Vekil özel yetki olmadıkça dava açamaz, sulh olamaz, tahkime gidemez, kambiyo taahhüdünde bulunamaz, bağışlayamaz, kefil olamaz, taşınmazı devredemez ve sınırlandıramaz."
+    }
+   ],
+   "karistirma": [
+    "Vekâlet **iç** ilişki (sözleşme), temsil yetkisi **dış** ilişki (tek taraflı beyan)."
+   ],
+   "kanca": "Adına + yetki.",
+   "sinav": "",
+   "yokla": {
+    "q": "Komisyoncunun aldığı mal kime ait olur?",
+    "c": "Önce komisyoncuya; devirle temsil olunana geçer."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Yetkinin sınırları ve sona ermesi",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yetki her zaman geri alınabilir ve ölüm, gaiplik, kısıtlanma, iflasla kendiliğinden sona erer; bazı iyiniyetli kişiler korunur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Kendisiyle işlem ve çift temsil**: açık izin ya da **tehlike yokluğu** (borsada fiyatı belli mal) şart; yoksa onayla geçerli. **Müteselsil yetki**: her biri tek başına, ilk davrananınki geçerli. **Birlikte yetki**: ancak hepsi; kaydı içermeyen belgeye güvenen üçüncü kişiye eksiklik ileri sürülemez. **İkame** kural olarak yasak (zorunluluk ya da âdet hariç, 506/1)."
+    },
+    {
+     "t": "p",
+     "x": "**Geri alma** (42): her zaman, şekilsiz, temsilciye **ulaşınca** hüküm doğurur; önceden feragat yasak (42/2); temsilci yararına yetki de geri alınır. **Kendiliğinden** (43): iki taraftan birinin ölümü, gaipliği, kısıtlanması, iflası; tüzel kişiliğin sona ermesi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sona ermeden sonraki işlem",
+      "Hüküm"
+     ],
+     "sat": [
+      [
+       "Temsilci **de** üçüncü kişi **de** bilmiyor (**45**)",
+       "İşlem temsil olunanı bağlar; her sona erme sebebinde"
+      ],
+      [
+       "Yetki üçüncü kişiye bildirilmiş, geri alma bildirilmemiş (**42/3**)",
+       "İyiniyetliye karşı **geçerli**; yalnız geri alma ve sınırlamada"
+      ],
+      [
+       "Belge geri alınmamış (**44/2**)",
+       "Sözleşme kurulmaz; iyiniyetlinin **olumsuz zararı** (kusur, tali)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kimde aranır?** Temsilcide: ayırt etme gücü, irade sakatlığı, yorum, iyiniyet. Temsil olunanda: hak ehliyeti, tasarruf yetkisi, iyiniyet; **iptal hakkı onundur**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 42",
+     "b": "Sınırlama ve geri alma",
+     "x": "Yetki her zaman sınırlanır ya da geri alınır; bu haktan önceden feragat edilemez. Üçüncü kişilere bildirilen yetkinin geri alındığı bildirilmezse iyiniyetliye ileri sürülemez."
+    },
+    {
+     "m": "TBK 43–45",
+     "b": "Kendiliğinden sona erme",
+     "x": "Aksi kararlaştırılmadıkça ölüm, gaiplik, ehliyet kaybı ve iflasla biter. Temsilci sona ermeyi bilmedikçe işlem bağlar; üçüncü kişi biliyorsa bağlamaz. Belgeyi geri aldırmayan, iyiniyetlinin zararını giderir."
+    }
+   ],
+   "karistirma": [
+    "**İstifa** vekâleti (512), **geri alma** temsil yetkisini (42) ilgilendirir.",
+    "42/3'te işlem **geçerlidir**; 44/2'de sözleşme kurulmaz, zarar ödenir. Ders notunda belgenin **ibrazı bildirim** sayılır, o hâlde 42/3 uygulanır."
+   ],
+   "kanca": "42/3 bildirim, 44 belge, 45 çifte iyiniyet.",
+   "sinav": "Hap kitabı: hastanedeki temsilci geri alma e-postasını görmeden satışı imzalar.",
+   "yokla": {
+    "q": "Temsilci yetkisinin bittiğini biliyor, üçüncü kişi bilmiyor ve bildirim de yok. TBK 45 uygulanır mı?",
+    "c": "Hayır; çifte iyiniyet yoktur, yetkisiz temsildir."
+   }
+  },
+  {
+   "id": "b8",
+   "ad": "Yetkisiz temsil",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yetkisiz temsilcinin işlemi temsil olunan onaylamadıkça onu bağlamaz; temsilci üçüncü kişinin olumsuz zararından kusursuz sorumludur (TBK 46–47).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İşlem **askıda**: üçüncü kişi **bağlı**, temsil olunan değil. Üçüncü kişi **uygun süre** verebilir. **Onay**: yenilik doğuran, tek taraflı, koşulsuz, **geriye etkili**. Ret ya da sürede **susma** işlemi kesin hükümsüz kılar; sonradan onay kurtarmaz."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**47/1**: temsilci **olumsuz zararı kusursuz** öder; üçüncü kişinin bildiğini ya da bilmesi gerektiğini ispatla kurtulur.",
+      "**47/2**: **kusur + hakkaniyet** varsa fazlası.",
+      "**47/3**: verilenin iadesi (sebepsiz zenginleşme)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Temsil olunan ile temsilci arasında **vekâletsiz iş görme** (526)."
+    },
+    {
+     "t": "fig",
+     "p": "borclar-b9",
+     "id": "bs028",
+     "cap": "Ders notu · Yetkisiz temsil (TO: temsil olunan, TE: temsilci, Ü: üçüncü kişi)"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 46",
+     "b": "Onama",
+     "x": "İşlem ancak onanırsa temsil olunanı bağlar. Diğer taraf uygun süre içinde bildirim ister; onanmazsa bağlı olmaktan kurtulur."
+    },
+    {
+     "m": "TBK 47",
+     "b": "Onamama",
+     "x": "Zarar yetkisiz temsilciden istenir; karşı taraf yetkisizliği biliyor ya da bilmeliyse istenemez. Kusurlu temsilciden hakkaniyetle diğer zararlar da istenir."
+    }
+   ],
+   "karistirma": [
+    "Zararı **temsil olunan değil temsilci** öder."
+   ],
+   "kanca": "Askı, onay, olumsuz zarar.",
+   "sinav": "Deneme sınavı: yetkisiz araç kiralama, uygun süre, sessizlik.",
+   "yokla": {
+    "q": "Süre geçtikten sonra gelen onay işlemi kurtarır mı?",
+    "c": "Hayır; işlem hükümsüzleşmiştir, yeni işlem gerekir."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9",
+   "b": "b7",
+   "baslik": "Hastanedeki temsilci, aldırmayan kardeş",
+   "olay": "(A), (C)'den 15 makine alması için (B)'yi yetkilendirir; 03.12.2015'te mesai saatinde e-postayla geri alır. Hastanedeki (B) habersizdir, 04.12'de iyiniyetli (C) ile satışı imzalar. (A), dairesini kiralaması için kardeşi (D)'ye verdiği yetkiyi telefonla geri alır; (D) aldırmadan (E) ile kirayı imzalar. (E) daha iyi teklifi reddeder.",
+   "sorular": [
+    {
+     "s": "Makine satışı (A)'yı bağlar mı?",
+     "kural": "Geri alma ulaşınca yetki biter (TBK 42); ama temsilci de üçüncü kişi de bilmiyor ve bilmesi gerekmiyorsa işlem bağlar (TBK 45).",
+     "uygula": "E-posta mesaide ulaştı; hastanedeki (B) bilebilecek durumda değildi, (C) iyiniyetliydi.",
+     "sonuc": "Bağlar.",
+     "dikkat": "Yetki (C)'ye bildirilmediği için TBK 42/3 değil 45 uygulanır."
+    },
+    {
+     "s": "Kira (A)'yı bağlar mı?",
+     "kural": "Yetkisi bitmiş temsilcinin işlemi askıdadır (TBK 46/1).",
+     "uygula": "(D) geri almayı biliyordu: çifte iyiniyet yok, yetki (E)'ye bildirilmemişti.",
+     "sonuc": "Askıda; (A) onarsa geriye etkili geçerli, onamazsa kesin hükümsüz.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) yetkiyi (E)'ye bildirmiş olsaydı?",
+     "kural": "Bildirilen yetkinin geri alınması da bildirilmelidir (TBK 42/3).",
+     "uygula": "Geri alma bildirilmedi, (E) iyiniyetli.",
+     "sonuc": "Cevap değişir: kira (A)'yı bağlar; (D)'nin kötüniyeti önemsizdir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kira geçersizse (E) kimden ne ister?",
+     "kural": "Yetkisiz temsilci olumsuz zararı kusursuz öder (TBK 47/1); kusurluysa hakkaniyetle fazlası (47/2).",
+     "uygula": "Reddedilen teklif kaçan fırsattır; (D) bilerek davrandı.",
+     "sonuc": "(D)'den ister, (A)'dan isteyemez.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Çifte iyiniyet 45, bildirim 42/3, yoksa 46–47."
+  },
+  {
+   "id": "h2",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 8, Deneme sınavı Olay 5",
+   "b": "b8",
+   "baslik": "Yetkisiz araç kiralama",
+   "olay": "(TE), yetkisi olmadığı hâlde (TO) adına (Ü)'den araç kiralar. (Ü), (TO)'ya onay için uygun süre verir; (TO) susar. (Ü) masraflarını ve kaçırdığı kiralama fırsatını ister.",
+   "sorular": [
+    {
+     "s": "(Ü) kimden, neyi isteyebilir?",
+     "kural": "Sürede onay gelmezse diğer taraf bağlılıktan kurtulur (TBK 46/2); temsilci olumsuz zararı kusursuz öder (TBK 47/1).",
+     "uygula": "Sessizlik onamamadır, işlem hükümsüzdür. Masraf ve kaçan fırsat olumsuz zarardır.",
+     "sonuc": "(TE)'den ister; (TE) kusurluysa ve hakkaniyet gerektirirse fazlasını da. (TO) sorumlu değildir.",
+     "dikkat": "(TE), (Ü)'nün yetkisizliği bildiğini ispatlarsa kurtulur."
+    }
+   ],
+   "akil": "Sustu = onamadı; zararı temsilci öder."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 8, Kendini sına 1",
+   "b": "b5",
+   "baslik": "Köpeği bulana ödül",
+   "olay": "(A) gazetede, kaybolan köpeğini bulana ödül ilan eder. İlandan habersiz (B) köpeği bulup getirir. İlana güvenen bazıları da arama masrafı yapmıştır.",
+   "sorular": [
+    {
+     "s": "(B) ödülü alır mı?",
+     "kural": "Ödül sözü tek taraflı beyandır; sonucu gerçekleştiren hak kazanır (TBK 9/1).",
+     "uygula": "(B) köpeği teslim etmiştir; ilanı bilmemesi önemsizdir.",
+     "sonuc": "Alır.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) köpek bulunmadan ilanla dönseydi?",
+     "kural": "Dönen, iyiniyetli makul giderleri ödül değerini aşmadan öder (TBK 9/2).",
+     "uygula": "Toplam gider ödülle sınırlıdır.",
+     "sonuc": "Masraf yapanlara öder; sonuca ulaşamayacaklarını ispatladığına ödemez (9/3).",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Bilmek gerekmez, bulmak yeter."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 7, Kendini sına 3",
+   "b": "b2",
+   "baslik": "Sınırı aşan kira",
+   "olay": "Kira bedeli emredici sınırın üstünde kararlaştırılır. Kiraya veren, “bu bedel olmasa kiralamazdım” der.",
+   "sorular": [
+    {
+     "s": "Sözleşmenin tamamı düşer mi?",
+     "kural": "Kısmi hükümsüzlükte farazi irade aranır (TBK 27/2); emredici kuralın amacı bunu dışlayabilir.",
+     "uygula": "Sınır kiracıyı korur; bütünün düşmesi kiracıyı evsiz bırakırdı.",
+     "sonuc": "Yalnız aşan kısım düşer; sözleşme kanuni bedelle sürer.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Koruyan kural, koruduğunu cezalandırmaz."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 7, Genel tekrar 9",
+   "b": "b1",
+   "baslik": "Hükümsüzlüğün dört türü",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Yokluk, kesin hükümsüzlük, iptal edilebilirlik ve noksanlığı karşılaştır.",
+     "cevap": [
+      "Yokluk: uygun beyan yok, sözleşme kurulmadı; re'sen gözetilir, TMK 2 ile de aşılamaz.",
+      "Kesin hükümsüzlük: kuruldu ama geçerlilik şartı eksik; re'sen, düzelmez, tek sınır TMK 2.",
+      "İptal edilebilirlik: hak sahibi ister; düzelebilir hükümsüzlük (39) ve bozulabilir geçerlilik (28).",
+      "Noksanlık: tamamlayıcı unsur bekler, askıdadır; re'sen gözetilir."
+     ],
+     "dikkat": "39'da baştan bağlı değil, 28'de baştan geçerli."
+    }
+   ],
+   "akil": "Yok, bâtıl, iptal, noksan."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 8, Kendini sına 2 ve Genel tekrar 11",
+   "b": "b5",
+   "baslik": "Sebepsiz senet ve yetki–vekâlet farkı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Sebebi gösterilmeyen borç tanımasında geçerli sebep yoksa ne olur?",
+     "cevap": [
+      "Yazarlar: alacak doğar ama sebepsiz zenginleşmedir (82/2); borçlu ileri sürer.",
+      "İsviçre FM: tanıma geçersizdir, hâkim re'sen gözetir.",
+      "İki görüşte de sebebin yokluğunu borçlu ispatlar."
+     ],
+     "dikkat": ""
+    },
+    {
+     "s": "Temsil yetkisini vekâletten ayır.",
+     "cevap": [
+      "Yetki: tek taraflı, varması gereken, soyut beyan; dış ilişki.",
+      "Vekâlet: sözleşme; iç ilişki.",
+      "Biri olmadan öteki olabilir (“rastlarsan alabilirsin”; “al ama benim adıma deme”)."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Yetki dışarıya, vekâlet içeriye bakar."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(A) yetkiyi e-postayla geri alır. Hastanedeki temsilci (B) bunu bilmez ve ertesi gün iyiniyetli (C) ile satışı imzalar. (C)'ye yetki hiç bildirilmemiştir.",
+   "s": "Satış (A)'yı bağlar mı?",
+   "c": [
+    {
+     "x": "Bağlar. E-posta (B)'ye ulaşınca yetki bitmiştir; ama ne (B) ne (C) bunu bilmekte ya da bilebilecek durumdadır. Bu çifte iyiniyet hâlinde işlem temsil olunanı bağlar (TBK 45).",
+     "d": true,
+     "n": "Yetkinin bittiğini söyleyip yine de TBK 45'e ulaşır."
+    },
+    {
+     "x": "Bağlamaz. Geri alma e-postayla ulaştığı anda yetki bitmiştir; [[yetkisiz temsilcinin iyiniyeti hiçbir hâlde önem taşımaz]]. Satış askıdadır ve (A) onaylamazsa kesin hükümsüz olur (TBK 46).",
+     "d": false,
+     "n": "TBK 45 tam da temsilcinin ve üçüncü kişinin iyiniyetini korur."
+    },
+    {
+     "x": "Bağlar. (A) geri almayı (C)'ye bildirmemiştir; [[TBK 42/3 uyarınca geri alma iyiniyetli (C)'ye ileri sürülemez]]. (B)'nin durumu bilip bilmemesi bu sonucu etkilemez.",
+     "d": false,
+     "n": "42/3 için yetkinin üçüncü kişiye bildirilmiş olması gerekir; burada bildirilmemiştir, dayanak 45'tir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · Bölüm 8, Deneme sınavı Olay 5",
+   "b": "b8",
+   "zor": 2,
+   "olay": "(TE), yetkisiz olarak (TO) adına (Ü)'den araç kiralar. (Ü)'nün verdiği uygun sürede (TO) susar.",
+   "s": "(Ü)'nün zararını kim öder?",
+   "c": [
+    {
+     "x": "(TO) öder. Verilen uygun sürede sessiz kalması, dürüstlük kuralı gereği [[işlemi onadığı anlamına gelir]]; kira sözleşmesi (TO)'yu bağlar ve (TO) ifa etmediği için tazminat borçlusudur.",
+     "d": false,
+     "n": "Sürede susma onamamadır (TBK 46/2)."
+    },
+    {
+     "x": "(TE) öder; ama [[yalnız kusurlu olduğu ispatlanırsa]]. Haksız fiil benzeri bu sorumlulukta (Ü), (TE)'nin yetkisizliği bildiğini kanıtlamalıdır; masraf ve kaçan fırsat ancak o zaman istenir.",
+     "d": false,
+     "n": "TBK 47/1 sorumluluğu kusursuzdur; kusur yalnız fazlası için aranır."
+    },
+    {
+     "x": "(TE) öder. Susma onamama sayılır, işlem hükümsüzdür. (TE) olumsuz zararı kusursuz karşılar: masraflar ve kaçan fırsat (TBK 47/1). (TO) sorumlu değildir.",
+     "d": true,
+     "n": "Susmanın anlamı, sorumlu kişi ve zarar türü doğru."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · Bölüm 8, Kendini sına 1",
+   "b": "b5",
+   "zor": 1,
+   "olay": "(A), köpeğini bulana ödül ilan eder. İlanı görmeyen (B) köpeği bulup getirir.",
+   "s": "(B) ödülü isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. Ödül sözü bir öneridir ve [[ancak öneriyi bilen kişi kabul edebilir]]. (B) ilandan habersiz olduğundan sözleşme kurulmamıştır; yalnız masraflarını vekâletsiz iş görmeden ister.",
+     "d": false,
+     "n": "Çoğunluğa göre ödül sözü tek taraflı beyandır; kabul ve bilgi gerekmez."
+    },
+    {
+     "x": "İsteyebilir. Ödül sözü tek taraflı irade beyanıdır; sonucu gerçekleştiren, ilandan habersiz olsa da hak kazanır (TBK 9). (A) sonuç gerçekleştikten sonra dönemez.",
+     "d": true,
+     "n": "Niteliği ve habersizliğin önemsizliğini yazar."
+    },
+    {
+     "x": "İsteyebilir, fakat (A) dilerse [[köpeği aldıktan sonra da ilan yoluyla sözünden dönüp yalnız masrafları ödeyebilir]]; çünkü TBK 9 ödül değerine kadar gider ödemeyi yeterli sayar.",
+     "d": false,
+     "n": "Dönme ancak sonuç gerçekleşmeden mümkündür."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Bölüm 8, Kendini sına 4",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(TO), (TE)'ye “(Ü)'den şu saati al ama benim adıma aldığını söyleme” der. (TE) kabul eder ve saati alır.",
+   "s": "Hukuki durum nedir?",
+   "c": [
+    {
+     "x": "Vekâlet sözleşmesi vardır, temsil yetkisi yoktur. (TE) saati kendi adına alır: dolaylı temsil. Haklar önce (TE)'de doğar, devirle (TO)'ya geçer.",
+     "d": true,
+     "n": "İç ve dış ilişkiyi ayırır, sonucun kimde doğduğunu söyler."
+    },
+    {
+     "x": "Vekâlet de temsil yetkisi de vardır; [[işlemin (TO) adına yapıldığını gizlemek yalnız bir talimattır]]. Bu yüzden satışın sonuçları doğrudan (TO)'da doğar ve (TE) borçlu olmaz.",
+     "d": false,
+     "n": "Adına hareket yasaklanınca temsil yetkisi verilmemiştir."
+    },
+    {
+     "x": "Temsil yetkisi vardır ama vekâlet yoktur; [[(TO) yalnız izin vermiştir, (TE) iş görme borcu altına girmemiştir]]. (TE) saati almasa da sorumlu olmaz, alırsa sonuç (TO)'da doğar.",
+     "d": false,
+     "n": "Bu “rastlarsan alabilirsin” örneğidir; burada (TE) kabul edip borçlanmıştır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Bölüm 7, Kendini sına 1",
+   "b": "b1",
+   "zor": 3,
+   "olay": "",
+   "s": "Yokluk ile kesin hükümsüzlük arasındaki pratik fark nedir?",
+   "c": [
+    {
+     "x": "Yokluğu yalnız taraflar ileri sürer; [[hâkim yokluğu re'sen dikkate alamaz]]. Kesin hükümsüzlüğü ise herkes her zaman ileri sürebilir ve hâkim kendiliğinden gözetir.",
+     "d": false,
+     "n": "İkisini de herkes ileri sürer ve hâkim ikisini de re'sen gözetir."
+    },
+    {
+     "x": "İkisini de herkes ileri sürer, hâkim re'sen gözetir. Fark şuradadır: kesin hükümsüzlüğü ileri sürmek hakkın kötüye kullanılması sayılıp engellenebilir, yokluğu ileri sürmek engellenemez.",
+     "d": true,
+     "n": "Tek pratik farkı, yani TMK 2 frenini söyler."
+    },
+    {
+     "x": "Kesin hükümsüz sözleşme [[tarafların ifasıyla ya da zamanın geçmesiyle geçerli hâle gelir]]; yok olan sözleşme ise hiçbir zaman düzelmez. İkisini de hâkim kendiliğinden gözetir.",
+     "d": false,
+     "n": "Kesin hükümsüzlük ifa ya da süreyle düzelmez."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Bölüm 9, Kendini sına 4",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Temsilci (TE), satışta karşı taraf (Ü)'yü aldatır. (TO)'nun haberi yoktur.",
+   "s": "(Ü) sözleşmeyi iptal edebilir mi?",
+   "c": [
+    {
+     "x": "Edemez. (TE) sözleşmenin tarafı değil üçüncü kişidir; [[(TO) aldatmayı bilmediğinden TBK 36/2 uyarınca sözleşme geçerli kalır]]. (Ü) zararını yalnız (TE)'den haksız fiille ister.",
+     "d": false,
+     "n": "Temsilci üçüncü kişi sayılmaz; aldatması tarafın aldatmasıdır."
+    },
+    {
+     "x": "Edebilir. Temsilcinin aldatması üçüncü kişinin değil tarafın aldatması sayılır; (TO)'nun bilmesi aranmaz. (Ü) 1 yıl içinde iptal beyanını (TO)'ya yöneltir.",
+     "d": true,
+     "n": "Temsilcinin üçüncü kişi olmadığını ve muhatabı doğru saptar."
+    },
+    {
+     "x": "Edebilir; ancak [[iptal beyanını sözleşmeyi yapan (TE)'ye yöneltmelidir]], çünkü irade sakatlığı temsilcide aranır. Beyan (TO)'ya yapılırsa hüküm doğurmaz ve bir yıllık süre işlemeye devam eder.",
+     "d": false,
+     "n": "Beyan kural olarak temsil olunana yöneltilir."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9",
+   "b": "b7",
+   "on": "Temsilci de üçüncü kişi de yetkinin bittiğini bilmiyor. İşlem?",
+   "arka": [
+    "Temsil olunanı **bağlar** (TBK 45)",
+    "Her sona erme sebebinde uygulanır"
+   ],
+   "hatirla": "Çifte iyiniyet bağlar."
+  },
+  {
+   "id": "k2",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9",
+   "b": "b7",
+   "on": "Yetki üçüncü kişiye bildirildi, geri alma bildirilmedi. İşlem?",
+   "arka": [
+    "İyiniyetliye karşı **geçerli** (TBK 42/3)",
+    "Temsilcinin kötüniyeti önemsiz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9",
+   "b": "b8",
+   "on": "Yetkisiz temsil yüzünden kaçan teklifi kim öder?",
+   "arka": [
+    "**Yetkisiz temsilci**, kusursuz (TBK 47/1)",
+    "Kusur + hakkaniyet: fazlası (47/2)",
+    "Temsil olunan ödemez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 9, Kendini sına 3",
+   "b": "b8",
+   "on": "Süre geçtikten sonra gelen onay?",
+   "arka": [
+    "İşlemi **kurtarmaz**; onay hakkı düşmüştür",
+    "Yeni işlem gerekir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 9, Kendini sına 1",
+   "b": "b7",
+   "on": "Temsilci kendisiyle sözleşme yapabilir mi?",
+   "arka": [
+    "Açık izin varsa ya da **tehlike yoksa** (borsada fiyatı belli mal)",
+    "Yoksa onayla geçerli olur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 9, Kendini sına 2",
+   "b": "b7",
+   "on": "“Yetkini hiç geri almam” taahhüdü?",
+   "arka": [
+    "Yine **geri alabilir** (TBK 42/2)",
+    "Taahhüde aykırılıktan tazminat"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 15",
+   "b": "b1",
+   "on": "Hâkim neyi re'sen gözetir, neyi gözetemez?",
+   "arka": [
+    "Gözetir: yokluk, butlan, noksanlık",
+    "Gözetemez: iptal edilebilirlik"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 15",
+   "b": "b1",
+   "on": "Altı tamamlayıcı unsur?",
+   "arka": [
+    "Yasal temsilci onayı · yetkisiz temsilde onay",
+    "Makam izni · geciktirici koşul",
+    "Aile konutunda ve kefalette eşin rızası"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 15",
+   "b": "b2",
+   "on": "Tahvilin üç şartı?",
+   "arka": [
+    "Kesin hükümsüz sözleşme",
+    "Başka sözleşmenin bütün unsurlarını taşıma",
+    "Taraflar bilseydi onu yapardı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 16",
+   "b": "b3",
+   "on": "Ön sözleşme hangi şekle tabidir?",
+   "arka": [
+    "Asıl sözleşmenin şekli tarafları koruyorsa **aynı şekle** (TBK 29/2)",
+    "Taşınmaz satış vaadi: noter"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 16",
+   "b": "b4",
+   "on": "Hâkim boşluğu hangi sırayla doldurur?",
+   "arka": [
+    "Yedek hukuk kuralı",
+    "Örf ve âdet",
+    "İşin niteliği (TBK 2/2)"
+   ],
+   "hatirla": "Yalnız ikinci derece noktada."
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 17",
+   "b": "b5",
+   "on": "Üç hukuki sebep?",
+   "arka": [
+    "_Causa credendi_: karşı alacak",
+    "_Causa donandi_: bağış",
+    "_Causa solvendi_: önceki borcun ifası"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 18",
+   "b": "b6",
+   "on": "Özel yetki gereken işler (TBK 504/3)?",
+   "arka": [
+    "Dava, sulh, tahkim, kambiyo",
+    "Bağışlama, kefalet",
+    "Taşınmaz devri ya da sınırlandırılması"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 18",
+   "b": "b6",
+   "on": "17 yaşındakinin izinsiz vekâleti ve temsil yetkisi?",
+   "arka": [
+    "Vekâlet hükümsüz, **yetki geçerli**",
+    "Yetki soyuttur"
+   ],
+   "hatirla": ""
+  }
+ ]
+}

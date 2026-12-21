@@ -1,0 +1,1217 @@
+{
+ "id": "d1",
+ "no": 1,
+ "ad": "Borç, sözleşme ve sözleşmenin kurulması",
+ "alt": "Bir yazışmada kimin öneri, kimin kabul yaptığını, sözleşmenin hangi gün kurulduğunu ve hangi günden hüküm doğurduğunu yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  1,
+  2,
+  4,
+  5,
+  6
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Kapına bırakılan saç boyası",
+   "x": "Kuaförsün. Sabah dükkânın kapısında 50 TL etiketli bir boya ve bir broşür buluyorsun. Boyayı kullanıyorsun. Ertesi gün firma geliyor: “Ya parasını ver ya da ürünü iade et.” Ürün senin değildi, üstelik kullandın. Borçlandın mı?",
+   "c": "Hayır: ısmarlanmamış şeyi göndermek öneri sayılmaz (TBK 7); öneri yoksa kullanman da kabul olamaz."
+  },
+  "resim": {
+   "tip": "akis",
+   "ad": "Sözleşme nasıl doğar?",
+   "adim": [
+    {
+     "b": "Davet",
+     "x": "Bağlamaz"
+    },
+    {
+     "b": "Öneri",
+     "x": "Esaslı noktalar + bağlanma niyeti"
+    },
+    {
+     "b": "Kabul gönderilir",
+     "x": "Hüküm bu andan (TBK 11)"
+    },
+    {
+     "b": "Kabul ulaşır",
+     "x": "Sözleşme kurulur"
+    },
+    {
+     "b": "Borç ilişkisi",
+     "x": "Talep, dava, cebri icra"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Vitrinde fiyat etiketiyle duran çanta, kural olarak öneridir.",
+    "d": true,
+    "x": "Fiyatını göstererek mal sergilemek, aksi açıkça ve kolayca anlaşılmadıkça öneri sayılır (TBK 8/2).",
+    "b": "b4"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Camda “50.000 TL'ye kiralık daire” yazısı var. İçeri girip “tuttum” dedin. Ne oldu?",
+    "o": [
+     "Kira sözleşmesi kuruldu",
+     "Sen öneri yaptın",
+     "Sen kabul ettin",
+     "Ev sahibi bağlandı"
+    ],
+    "a": 1,
+    "x": "Kiraya veren kiracının kişiliğine önem verir; ilan davettir. “Tuttum” sözün öneridir, kabul bekler.",
+    "b": "b4"
+   },
+   {
+    "id": "w3",
+    "t": "sira",
+    "s": "Mektupla kurulan sözleşmede olayları sırala",
+    "o": [
+     "Öneri ulaşır",
+     "Kabul mektubu postaya verilir",
+     "Kabul önerene ulaşır",
+     "Öneren mektubu okur"
+    ],
+    "x": "Hüküm gönderme anından, kurulma ulaşma anından. Okuma anının önemi yoktur.",
+    "b": "b6"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Kabul mektubunu önerenin yardımcısı teslim aldı, önerene üç gün sonra verdi. Sözleşme üç gün geç kurulur.",
+    "d": false,
+    "x": "Beyan, hâkimiyet alanına girince ulaşmış sayılır. Öğrenme aranmaz.",
+    "b": "b6"
+   },
+   {
+    "id": "w5",
+    "t": "esle",
+    "s": "Edimi türüyle eşleştir",
+    "c": [
+     [
+      "Plakası belli araba",
+      "Parça borcu"
+     ],
+     [
+      "On ton pamuk",
+      "Tür borcu"
+     ],
+     [
+      "Şu depodaki buğdaydan bir ton",
+      "Sınırlı tür borcu"
+     ],
+     [
+      "Ya at ya inek",
+      "Seçimlik borç"
+     ]
+    ],
+    "x": "Tür, imkânsızlıkta hangi hükmün uygulanacağını belirler.",
+    "b": "b1"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Tür borcu kural olarak imkânsızlaşmaz: genus non ____.",
+    "a": "perit",
+    "o": [
+     "perit",
+     "debet",
+     "dolus"
+    ],
+    "x": "Cins yok olmaz; borçlu başka yerden bulup verir. Vermezse temerrüt hükümleri uygulanır.",
+    "b": "b1"
+   },
+   {
+    "id": "w7",
+    "t": "sec",
+    "s": "Arkadaşına zamanaşımına uğramış borcunu bilmeden ödedin. Geri alabilir misin?",
+    "o": [
+     "Evet, borç yoktu",
+     "Hayır, borç vardı",
+     "Yalnız bir yıl içinde",
+     "Yalnız yarısını"
+    ],
+    "a": 1,
+    "x": "Zamanaşımı borcu bitirmez. Eksik borcun ifası geçerlidir, geri istenemez.",
+    "b": "b2"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Bağışlama vaadi",
+     "Kefalet",
+     "Satım",
+     "Ödül sözü"
+    ],
+    "a": 2,
+    "x": "Satımda iki taraf da borçlanır. Ötekilerde yalnız bir taraf borç altına girer.",
+    "b": "b3"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "“7 gün içinde cevap vermezsen kabul etmiş sayarım” yazısına susan kişi sözleşme yapmış olur.",
+    "d": false,
+    "x": "Öneren sana cevap borcu yükleyemez. Susma kural olarak kabul değildir; istisna TBK 6 ve 503'tür.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Borç, edim ve edim türleri",
+   "k": [
+    1
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Borç, borçluyu alacaklıya karşı bir edimi (verme, yapma, yapmama) yerine getirmekle yükümlü kılan hukuki bağdır; edimin türü hangi hükmün uygulanacağını belirler.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Dar anlamda** borç ilişkisi tek alacak–borç bağıdır (sona erme, borcun üstlenilmesi). **Geniş anlamda** borçların kaynağı olan ilişkidir (TBK 27, irade sakatlığı, şekil). **Asli borç** ilişkiyi nitelendirir (teslim, semen); **yan borç** tamamlar (ambalajlama, aydınlatma). Yenilik doğuran hak, def'i ve yetki borç değildir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Edim",
+      "Konu",
+      "İmkânsızlık"
+     ],
+     "sat": [
+      [
+       "**Parça borcu**",
+       "Ferden belirli şey",
+       "Olur: sorumluysa TBK 112, değilse TBK 136"
+      ],
+      [
+       "**Tür borcu**",
+       "Cins + miktar",
+       "Kural olarak olmaz (_genus non perit_): temerrüt"
+      ],
+      [
+       "**Sınırlı tür** (stok)",
+       "Belli stoktan cins + miktar",
+       "Olur: stok tümüyle telef olursa"
+      ],
+      [
+       "**Seçimlik borç**",
+       "Birden çok edim, biri ifa edilir",
+       "Kalan edim ifa edilir"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Ani edim**: alacaklının çıkarı bir anda gerçekleşir (satım, eser teslimi).",
+      "**Sürekli edim**: kira, hizmet. Haklı sebeple fesih, feshi ihbar, temerrütte TBK 126.",
+      "**Dönemli edim**: amaca göre ani ya da sürekli sayılır.",
+      "**Edim yükümü içermeyen borç** (özen, koruma): ifa davası, temerrüt, imkânsızlık yok; yalnız TBK 112 tazminatı (halıyı kirleten badanacı)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tür–parça ayrımı **tarafların iradesine**, misli–gayrimisli ayrımı **eşyanın niteliğine** bağlıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 646",
+     "b": "TMK'nın tamamlayıcısı",
+     "x": "TBK, TMK'nın beşinci kitabı ve tamamlayıcısıdır."
+    },
+    {
+     "m": "TMK 5",
+     "b": "Genel hükümlerin alanı",
+     "x": "BK'nın genel hükümleri, TMK'da hüküm yoksa ve kurumun bünyesine aykırı değilse bütün özel hukuk ilişkilerine uygulanır."
+    }
+   ],
+   "karistirma": [
+    "Seçimlik borçta birden çok edim **borcun konusudur**. _Facultas alternativa_'da tek asıl edim vardır; borçlu yerine başkasını verebilir."
+   ],
+   "kanca": "Parça ölür, tür ölmez, stok biterse ölür.",
+   "sinav": "“Tür borcu ile misli eşya aynı şey midir? Tür borcu imkânsızlaşır mı?”",
+   "yokla": {
+    "q": "Badanacı halıyı kirletti. Hangi davayı açarsın?",
+    "c": "İfa davası olmaz; koruma yükümü ihlali için TBK 112'den tazminat isterim."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Borç ilişkisinin nitelikleri, eksik borç, nisbilik",
+   "k": [
+    2
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Borç alacaklıya talep, dava ve cebri icra yetkisi verir ve yalnız taraflar arasında hüküm doğurur; hâkim ilke irade serbestisidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Borç",
+      "Hukuki vazife",
+      "Yüklenti"
+     ],
+     "sat": [
+      [
+       "Dava, icra",
+       "**Var**",
+       "Yok",
+       "Yok"
+      ],
+      [
+       "Aykırılık",
+       "İfaya zorlama, tazminat",
+       "Başka sonuç (boşanma)",
+       "**Hak kaybı**"
+      ],
+      [
+       "Örnek",
+       "Semen",
+       "Eşlerin vazifeleri",
+       "Ayıp ihbarı (223), zararı azaltma (52)"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Eksik borç: dava yok, ifa geçerli",
+     "kok": "Eksik borç",
+     "dal": [
+      {
+       "b": "Tabii borç",
+       "x": "Kumar-bahis (604–606), evlenme tellallığı (524)",
+       "alt": [
+        "İkrar, kefalet, rehin geçersiz",
+        "Hâkim re'sen dikkate alır"
+       ]
+      },
+      {
+       "b": "Ahlaki görev",
+       "x": "İfa geri alınamaz (78/2), bağış sayılmaz",
+       "alt": [
+        "İfa taahhüdü ve teminat geçerli"
+       ]
+      },
+      {
+       "b": "Zamanaşımlı borç",
+       "x": "Borç sürer, borçluda def'i var",
+       "alt": [
+        "Hâkim re'sen dikkate almaz"
+       ]
+      },
+      {
+       "b": "Hukuka/ahlaka aykırı amaçla verilen",
+       "x": "Geri istenemez (81)"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Alacak ve talep ayrıdır**: vadeli borçta alacak baştan vardır, talep **vadede** doğar. Sorumluluk iki anlamlıdır: **malvarlığıyla** (cebri icraya katlanma) ve **zarardan** (tazmin)."
+    },
+    {
+     "t": "p",
+     "x": "**Nisbilik**: üçüncü kişi ifa edilmemekten sorumlu değildir (çifte satış). İstisna: **sırf zarar vermek için** davranmışsa TBK 49/2. Borçlu da üçüncü kişinin zararından kural olarak sorumlu değildir (istisna TBK 417/3)."
+    },
+    {
+     "t": "p",
+     "x": "**Tapuya şerh** hakkın niteliğini değiştirmez, etkisini genişletir: **munzam etki** ile sonraki hak sahiplerine de ileri sürülür. Yalnız kanunda öngörülen haklar şerh edilir (önalım, satış vaadi, kira 312)."
+    },
+    {
+     "t": "p",
+     "x": "**İrade serbestisi**: sözleşme yapma, tip, içerik, şekil serbestisi. Sınırları: sözleşme yapma zorunluluğu, emredici hükümler, GİK denetimi (20–25), TKHK 5–6, kira artış sınırı (344)."
+    },
+    {
+     "t": "p",
+     "x": "**Kaynaklar**: TBK 6098 (yürürlük **1.7.2012**), TTK, TKHK. Hüküm yoksa örf ve âdet (TMK 1/2: maddi + manevi unsur). İçtihadı birleştirme kararı bağlar, doktrin yardımcıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 78/2",
+     "b": "Eksik borcun ifası",
+     "x": "Zamanaşımına uğramış borcun ya da ahlaki ödevin ifası geri istenemez."
+    },
+    {
+     "m": "TBK 81",
+     "b": "Aykırı amaçla verilen",
+     "x": "Hukuka ya da ahlaka aykırı bir sonucun gerçekleşmesi için verilen geri istenemez."
+    }
+   ],
+   "karistirma": [
+    "Yüklentiye uymayan tazminat ödemez, **hakkını kaybeder**."
+   ],
+   "kanca": "",
+   "sinav": "“Ayıp ihbarı bir borç mudur?”",
+   "yokla": {
+    "q": "Kumar borcuyla zamanaşımlı borcun hâkim bakımından farkı ne?",
+    "c": "Kumar borcunu hâkim re'sen gözetir; zamanaşımını borçlu ileri sürmelidir."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Sözleşme türleri",
+   "k": [
+    4
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Sözleşme, karşılıklı ve birbirine uygun irade beyanlarıyla kurulan hukuki işlemdir (TBK 1); borç yüklediği taraf ve kanunda düzenlenip düzenlenmemesi bakımından ayrılır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Borç",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Tek tarafa** borç yükleyen",
+       "Yalnız biri borçlanır",
+       "Bağışlama vaadi, kefalet"
+      ],
+      [
+       "**Tam iki taraflı** (sinallagmatik)",
+       "Borçlar birbirinin karşılığı",
+       "Satım, kira, hizmet, faizli ödünç"
+      ],
+      [
+       "**Eksik iki taraflı**",
+       "Biri hep, diğeri şarta ya da teslime bağlı",
+       "Ücretsiz vekâlette masraf (510), kullanım ödüncünde iade (379)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Aynî sözleşme** tasarruf işlemidir, ifası söz konusu olmaz. Satım mülkiyeti geçirmez: taşınırda **teslim** (TMK 763), taşınmazda **tescil** (TMK 705) gerekir."
+    },
+    {
+     "t": "p",
+     "x": "_Animus contrahendi_ yoksa sözleşme yoktur (yemek daveti, centilmen anlaşması). Çok taraflı sözleşme (ortaklık) ile bir tarafı çok kişili sözleşme (üç öğrenci birlikte kiracı) ayrıdır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Bileşik**: bağımsız sözleşmeler birbirine bağlı (birahane kirası + bira alımı).",
+      "**Karma**: tiplerin unsurları yeni tarzda birleşir (arsa payı karşılığı inşaat).",
+      "_Sui generis_: kanuni unsur yok."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Süreye göre: ani edimli, sürekli, **elden sözleşme** (kurulma ve ifa aynı anda: elden bağışlama). TAMAMLAMA: **ivazlı** (satım) ve **ivazsız** (bağışlama, ücretsiz vekâlet) ayrımı; ivazsızda borçlunun sorumluluğu hafifler (TBK 294)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 1",
+     "b": "Sözleşmenin kurulması",
+     "x": "Sözleşme, tarafların karşılıklı ve birbirine uygun irade açıklamalarıyla kurulur; açıklama açık ya da örtülü olabilir."
+    }
+   ],
+   "karistirma": [
+    "Tek taraflı **sözleşme** yine iki iradeyle kurulur, borç bir taraftadır. Tek taraflı **hukuki işlem** tek beyandır (ödül sözü, vasiyet)."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Kefalet neden “tek taraflı” ama yine sözleşmedir?",
+    "c": "İki iradeyle kurulur; borç yalnız kefildedir."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Öneri mi, öneriye davet mi?",
+   "k": [
+    5
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Öneri, kabulle sözleşmenin kurulmasını isteyen ve esaslı noktaları içeren beyandır, bağlar; öneriye davet bağlamaz.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "Nitelik",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "Fiyatlı mal sergileme; tarife, **fiyat listesi** gönderme",
+       "**Öneri** (aksi açıkça ve kolayca anlaşılmadıkça)",
+       "TBK 8/2"
+      ],
+      [
+       "**Ismarlanmamış şey** gönderme",
+       "Öneri değil; iade ve saklama yükümü yok",
+       "TBK 7"
+      ],
+      [
+       "İlan, internet sitesi",
+       "**Davet**; tıklama öneri, onay ya da tahsil kabul",
+       "—"
+      ],
+      [
+       "Arttırma",
+       "Arttırmaya çıkarma davet, **pey öneri**, ihale kabul",
+       "TBK 275"
+      ],
+      [
+       "“Bağlı olmamak kaydıyla”",
+       "Davet",
+       "TBK 8/1"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Öneri mi, davet mi?",
+     "adim": [
+      {
+       "s": "Ismarlanmadan mı gönderildi?",
+       "e": "Öneri yok (TBK 7)",
+       "h": "devam"
+      },
+      {
+       "s": "Esaslı noktalar var mı?",
+       "e": "devam",
+       "h": "Davet"
+      },
+      {
+       "s": "Bağlı olmama kaydı ya da işin özelliği (kişilik, tek mal) var mı?",
+       "e": "Davet (TBK 8/1)",
+       "h": "Öneri: bağlar"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 7",
+     "b": "Ismarlanmayan şey",
+     "x": "Göndermek öneri sayılmaz; alan kişi geri göndermek ya da saklamakla yükümlü değildir."
+    },
+    {
+     "m": "TBK 8",
+     "b": "Bağlayıcı olmayan ve herkese açık öneri",
+     "x": "Bağlanma niyeti olmadığı anlaşılıyorsa öneri bağlamaz. Fiyatlı sergileme, tarife ve fiyat listesi gönderme, aksi açıkça ve kolaylıkla anlaşılmadıkça öneri sayılır."
+    }
+   ],
+   "karistirma": [
+    "Alan kişi **tüketici değilse** TKHK 7 değil TBK 7 uygulanır (okul pratiği: kuaför)."
+   ],
+   "kanca": "Vitrin öneri, ilan davet, bedava paket hiçbir şey.",
+   "sinav": "Okul pratiği: “(M) ile (K)'nın beyanlarını nitelendirerek kira sözleşmesinin kurulup kurulmadığını tespit ediniz.”",
+   "yokla": {
+    "q": "Kiralık ilanı fiyat içerdiği hâlde neden davettir?",
+    "c": "Kiracının kişiliği önemlidir ve tek daire vardır; bağlanma niyeti anlaşılmaz."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Önerinin bağlayıcılığı ve süresi",
+   "k": [
+    5
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Öneren önerisinden dönemez; bağlılık red, sürenin geçmesi ve kimliği önemli tarafın ölümü ya da ehliyet kaybıyla biter.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Geri alma**: hazıra yapılan öneri geri alınamaz. Hazır olmayana öneri, geri alma **önce ya da aynı anda ulaşır** ya da sonra ulaşıp **önce öğrenilirse** yapılmamış sayılır (TBK 10). Aynı kural kabulün geri alınmasında da geçerlidir."
+    },
+    {
+     "t": "p",
+     "x": "**Sona erme**: red (şartlı kabul = **red + yeni öneri**), sürenin geçmesi, kimliği önemli tarafın ölümü ya da ehliyet kaybı (vekâlet, hizmet). Satımda **mirasçılar bağlıdır**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Öneri",
+      "Kabul ne zaman ulaşmalı?"
+     ],
+     "sat": [
+      [
+       "**Süreli** (TBK 3)",
+       "Süre içinde ulaşmalı; süre uzatılabilir, kısaltılamaz"
+      ],
+      [
+       "**Hazıra süresiz** (TBK 4)",
+       "Hemen, görüşme kesilene kadar; telefon ve chat hazır, **e-posta değil**"
+      ],
+      [
+       "**Hazır olmayana süresiz** (TBK 5/1)",
+       "Ulaşma + düşünme + cevabın dönüş süresi"
+      ],
+      [
+       "**Zamanında gönderildi, geç ulaştı** (TBK 5/3)",
+       "Öneren **hemen bildirmezse** sözleşme kurulur"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 5",
+     "b": "Süresiz öneri, hazır olmayanlar",
+     "x": "Öneren, zamanında gönderilmiş bir yanıtın ulaşmasının beklenebileceği ana kadar bağlıdır. Zamanında gönderilen kabul geç ulaşır ve öneren bağlı kalmak istemezse durumu hemen bildirmelidir."
+    },
+    {
+     "m": "TBK 10",
+     "b": "Geri alma",
+     "x": "Geri alma öneriden önce ya da aynı anda ulaşır yahut önce öğrenilirse öneri yapılmamış sayılır; kabulde de aynı kural."
+    }
+   ],
+   "karistirma": [
+    "Telefonla öneri TBK 4 bakımından **hazırlar arasıdır**; telefonla kurulan tüketici sözleşmesi TKHK 48 anlamında **mesafeli** sözleşmedir.",
+    "**Temsilci** hazır sayılır, **haberci** sayılmaz."
+   ],
+   "kanca": "3 süreli · 4 hazır · 5 hazır olmayan (f. 2 öneri geç gitti, f. 3 kabul geç geldi) · 10 geri alma · 11 yürürlük.",
+   "sinav": "Okul pratiği: kabul mektubu postada gecikseydi cevap değişir miydi?",
+   "yokla": {
+    "q": "Geri alma yazısı öneriden sonra ulaştı ama önce okundu. Sonuç?",
+    "c": "Öneri yapılmamış sayılır; önce öğrenilmesi yeter."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Kabul, uygunluk ve kurulma anı",
+   "k": [
+    6
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kabul öneriye uygun ve kesin beyandır; hazır olmayanlar arasında sözleşme kabulün ulaşmasıyla kurulur, gönderildiği andan hüküm doğurur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kabul **şekilsizdir**, **örtülü** olabilir (işe başlama, malı gönderme). **Susma kabul değildir**. İstisna: TBK 503 (resmi sıfat ya da meslek gereği vekâlet: aksi ispat edilemeyen **varsayım**) ve TBK 6 (açık kabul beklenmiyorsa uygun sürede red yoksa kurulur: yazarlara göre aksi ispat edilebilen **karine**)."
+    },
+    {
+     "t": "p",
+     "x": "**Objektif esaslı noktalarda** (satımda mal ve bedel) uyuşma şarttır, belirlenebilir olması yeter (TBK 233: bedel yoksa cari fiyat). **İkinci derece noktalar** engel değildir, hâkim tamamlar (TBK 2). Bir tarafın şart koştuğu nokta **sübjektif esaslıdır**."
+    },
+    {
+     "t": "p",
+     "x": "Anlaştıklarını sanıp beyanları uyuşmayan taraflar arasında **gizli uyuşmazlık** vardır: sözleşme kurulmaz. **Güven teorisi**: beyana, karşı tarafın dürüstlükle vermesi gereken anlam verilir; bunu kastetmeyen yanılmayla iptal eder (dolar örneği)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "Kurulma",
+      "Hüküm"
+     ],
+     "sat": [
+      [
+       "Kabul hazıra",
+       "Kabul anı",
+       "Aynı an"
+      ],
+      [
+       "Kabul hazır olmayana",
+       "Kabulün **ulaşması** (öğrenme aranmaz)",
+       "Kabulün **gönderilmesi** (TBK 11/1)"
+      ],
+      [
+       "Açık kabul gerekmez",
+       "**Red süresinin bitmesi**",
+       "Önerinin **ulaşması** (TBK 11/2)"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Okul pratiği 1: tablo satışı",
+     "nokta": [
+      {
+       "z": "10.10",
+       "b": "A öneri mektubunu yollar",
+       "x": ""
+      },
+      {
+       "z": "12.10",
+       "b": "Öneri B'ye ulaşır",
+       "x": "Bağlılık başlar"
+      },
+      {
+       "z": "13.10",
+       "b": "B kabulü yollar",
+       "x": "Hüküm bu günden"
+      },
+      {
+       "z": "16.10",
+       "b": "Kabul atölyeye ulaşır",
+       "x": "Sözleşme kurulur"
+      },
+      {
+       "z": "19.10",
+       "b": "A öğrenir",
+       "x": "Önemsiz"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 2",
+     "b": "İkinci derece noktalar",
+     "x": "Esaslı noktalarda uyuşma varsa ikinci derece noktalar konuşulmasa da sözleşme kurulmuş sayılır; uyuşmazlığı hâkim işin özelliğine göre çözer."
+    },
+    {
+     "m": "TBK 6",
+     "b": "Örtülü kabul",
+     "x": "Kanun, işin özelliği ya da durum açık kabulü gerektirmiyorsa uygun sürede reddedilmeyen öneriyle sözleşme kurulur."
+    },
+    {
+     "m": "TBK 11",
+     "b": "Hüküm anı",
+     "x": "Hazır olmayanlar arasında sözleşme kabulün gönderildiği andan; açık kabul gerekmiyorsa önerinin ulaştığı andan hüküm doğurur."
+    }
+   ],
+   "karistirma": [
+    "Kurulma anı **ulaşma**, yürürlük anı **gönderme**.",
+    "TBK 11'in geriye etkisi, **hiç kurulmamış** sözleşmeyi ayakta tutmaz."
+   ],
+   "kanca": "Ulaşınca kurulur, gönderildiği günden yürür.",
+   "sinav": "Okul pratiği: “Kurulma tarihi ile hüküm ifade etme tarihini tespit ediniz.”",
+   "yokla": {
+    "q": "Kabul 13.10'da yollandı, 16.10'da ulaştı, 19.10'da okundu. Kurulma ve hüküm?",
+    "c": "Kurulma 16.10, hüküm 13.10."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Teyit mektubu, görüşme yükümlülükleri, yokluk",
+   "k": [
+    6
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Görüşmeye başlayanlar dürüst davranmalıdır (TMK 2); öneri ve kabul hiç yoksa sözleşme yoktur, varsa ama geçerlilik şartı eksikse kesin hükümsüzdür.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Teyit mektubu** (TTK 21/3): tacirler arasında **8 gün** içinde itiraz edilmezse mektup sözleşmeye uygun sayılır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Ciddi niyet**: yapmayacaksan görüşme.",
+      "**Aldatmama** ve **aydınlatma**.",
+      "**Yanılgıda uyarma**.",
+      "Kişiyi ve malı **koruma**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Aldatmada sözleşme kurulmuşsa **iptal** (TBK 36). _Culpa in contrahendo_ için kurulmuş sözleşme **gerekmez**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TTK 21/3",
+     "b": "Teyit mektubu",
+     "x": "Teyit mektubunu alan tacir sekiz gün içinde itiraz etmezse, mektubun yapılan sözleşmeye uygun olduğunu kabul etmiş sayılır."
+    }
+   ],
+   "karistirma": [
+    "Beyan yok ya da uyuşmuyor: **yokluk**. Beyan var, geçerlilik şartı eksik: **kesin hükümsüzlük**."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Sözleşme hiç kurulmadan culpa in contrahendo olur mu?",
+    "c": "Olur; dayanak TMK 2'den doğan görüşme yükümlülükleridir."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
+   "b": "b6",
+   "baslik": "Ressamın tablosu",
+   "olay": "Ressam (A), galerici (B)'ye 10.10.2026'da postayla son tablosunu 100.000 TL'ye satmaya hazır olduğunu yazar; mektup 12.10'da ulaşır. (B) 13.10'da uygun bulduğunu ve almak istediğini yazar; mektup 16.10'da atölyeye gelir. Yardımcı (C) mektubu (A)'ya 19.10'da verir.",
+   "sorular": [
+    {
+     "s": "Kurulma ve hüküm tarihi nedir?",
+     "kural": "Hazır olmayanlar arasında sözleşme kabulün ulaşmasıyla kurulur (TBK 1, 5); gönderildiği andan hüküm doğurur (TBK 11/1).",
+     "uygula": "(A)'nın mektubu süresiz öneri, (B)'ninki uygun ve zamanında kabuldür. Kabul 16.10'da atölyeye, yani hâkimiyet alanına girmiştir.",
+     "sonuc": "Kurulma 16.10.2026, hüküm 13.10.2026.",
+     "dikkat": "(C)'nin geç teslimi sonucu değiştirmez; öğrenme aranmaz."
+    },
+    {
+     "s": "Mektup postadaki aksaklıkla 23.10'da ulaşsaydı?",
+     "kural": "Zamanında gönderilen kabul geç ulaşırsa, bağlı kalmak istemeyen öneren hemen bildirmelidir (TBK 5/3).",
+     "uygula": "Kabul zamanında gönderilmiş, bağlılık süresinden sonra gelmiştir.",
+     "sonuc": "(A) hemen bildirirse sözleşme kurulmaz; susarsa 23.10'da kurulur, 13.10'dan hüküm doğurur.",
+     "dikkat": ""
+    },
+    {
+     "s": "(B) 15.10'da e-postayla vazgeçseydi?",
+     "kural": "Kabulün geri alınması kabulden önce ulaşırsa kabul yapılmamış sayılır (TBK 10/2).",
+     "uygula": "E-posta 15.10'da, kabul mektubu 16.10'da ulaşır.",
+     "sonuc": "Sözleşme kurulmaz.",
+     "dikkat": "“Hüküm 13.10'dan başladı” deme: TBK 11 kurulmamış sözleşmeyi ayakta tutmaz."
+    }
+   ],
+   "akil": "Ulaşma kurar, gönderme yürütür, erken gelen vazgeçme siler."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
+   "b": "b4",
+   "baslik": "Kiralık ilanı ve kapıya bırakılan boya",
+   "olay": "(M), dairesinin camına “50.000 TL'YE SAHİBİNDEN KİRALIK DAİRE” yazar; evi gezen (K) tuttuğunu bildirir. (Z) firması kuaförlere ve kuaför (M)'nin kapısına 50 TL etiketli boya ile fiyat broşürü bırakır. (M) boyayı kullanır; firma ücret ya da iade ister.",
+   "sorular": [
+    {
+     "s": "(M) ile (K) arasında kira kuruldu mu?",
+     "kural": "Bağlanma niyeti olmadığı işin özelliğinden anlaşılırsa beyan davettir (TBK 8/1).",
+     "uygula": "Kiracının kişiliği önemlidir ve tek daire vardır: ilan davet, “tuttum” öneridir. (M) kabul etmemiştir.",
+     "sonuc": "Kira sözleşmesi kurulmamıştır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Broşür dağıtmanın hukuki sonucu var mı?",
+     "kural": "Fiyat listesi göndermek, aksi açıkça ve kolaylıkla anlaşılmadıkça öneridir (TBK 8/2).",
+     "uygula": "Broşür diğer boyaların fiyatını gösterir.",
+     "sonuc": "Evet, herkese açık öneridir; sipariş kabul olur ve (Z) bağlanır.",
+     "dikkat": ""
+    },
+    {
+     "s": "(M) boya parasını öder mi?",
+     "kural": "Ismarlanmamış şeyi göndermek öneri değildir; alan iade ya da saklama yükümü altında değildir (TBK 7).",
+     "uygula": "(M) tüketici değildir, TKHK değil TBK uygulanır. Öneri olmadığından kullanma da kabul sayılmaz; riski (Z) almıştır.",
+     "sonuc": "(M) ne bedel öder ne iade eder.",
+     "dikkat": "“Kullandı, örtülü kabul” tuzağına düşme."
+    }
+   ],
+   "akil": "İlan davet, broşür öneri, bırakılan boya hiçbiri."
+  },
+  {
+   "id": "h3",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
+   "b": "b5",
+   "baslik": "İndirim pazarlığı ve susan otel",
+   "olay": "(A) borçlularına “faizde indirim karşılıklı değerlendirilecek” diye ihtarname yollar. (B) hemen ödeyeceğini yazar. (C) %55 indirimle 18 ay planı önerir; (A) bunu okuyup kabulünü yollar; sonra (C)'nin %60 isteyen ikinci yazısı gelir. (A) bir otele de 20 makineyi “7 günde olumsuz yanıt yoksa kurulmuş sayarım” diye önerir; otel susar.",
+   "sorular": [
+    {
+     "s": "(A) ile (B) arasında sözleşme kuruldu mu?",
+     "kural": "Kesin ve bağlayıcı “son söz” olmayan beyan davettir (TBK 8/1).",
+     "uygula": "“Değerlendirilecek” ifadesi görüşmeye çağırır.",
+     "sonuc": "Kurulmadı; ihtarname öneriye davettir.",
+     "dikkat": ""
+    },
+    {
+     "s": "(C) ile hangi koşulda, ne zaman?",
+     "kural": "Öğrenilmiş öneri geri alınamaz (TBK 10); kabul ulaşınca kurulur (TBK 11/1).",
+     "uygula": "(A) ilk yazıyı okumuş ve seçmiştir; %60'lık yazı geç kalmış geri almadır.",
+     "sonuc": "%55 indirim ve 18 ayla, kabul (C)'ye ulaşınca kurulur; gönderildiği andan hüküm doğurur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Otelin susması kabul mü?",
+     "kural": "Susma kabul değildir; istisna TBK 6'daki hâllerdir.",
+     "uygula": "Kanun, işin özelliği ya da durum açık kabulü gereksiz kılmıyor.",
+     "sonuc": "Satış kurulmadı.",
+     "dikkat": "Önerenin “susarsan kabul” kaydı hiçbir şeyi değiştirmez."
+    }
+   ],
+   "akil": "Okunan öneri geri alınmaz, susan razı sayılmaz."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 1, Kendini sına 4",
+   "b": "b2",
+   "baslik": "Kiralık otomobil garajda çarpılıyor",
+   "olay": "(A), (Ü)'den kiraladığı otomobili (B)'nin garajına bırakır. (B) park ederken otomobile çarpar.",
+   "sorular": [
+    {
+     "s": "(Ü), (B)'den ne isteyebilir?",
+     "kural": "Borç ilişkisi nisbidir; yalnız taraflar dayanır. Mülkiyete kusurlu tecavüz haksız fiildir (TBK 49).",
+     "uygula": "(Ü), (A)–(B) sözleşmesinin dışındadır; ama otomobilin malikidir.",
+     "sonuc": "Sözleşmeye dayanamaz, haksız fiilden tazminat ister.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Sözleşme yabancıya kapalı, mülkiyet herkese açık."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bölüm 1, Kendini sına 3 ve Genel tekrar 1",
+   "b": "b2",
+   "baslik": "Eksik borç ve yüklenti",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Eksik borç nedir, ayıp ihbarı bir borç mudur?",
+     "cevap": [
+      "Eksik borçta alacaklı dava ve cebri icra yetkisinden yoksundur; ifa geçerlidir ve geri istenmez.",
+      "Örnekler: kumar-bahis, evlenme tellallığı, ahlaki ödev, zamanaşımına uğramış borç, TBK 81.",
+      "Ayıp ihbarı borç değil yüklentidir (TBK 223): dava edilemez, yapılmazsa hak kaybedilir.",
+      "Hukuki vazifede de dava yoktur, sonuç başkadır (eşlerin vazifesi: boşanma)."
+     ],
+     "dikkat": "Kumar borcunun ikrarı da eksik borçtur; ahlaki ödevin ifa taahhüdü ise geçerlidir."
+    }
+   ],
+   "akil": "Eksik borç: zorlayamazsın ama verdiğini alamazsın."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
+   "b": "b6",
+   "zor": 1,
+   "olay": "(B)'nin kabul mektubu 13.10'da postaya verilir, 16.10'da (A)'nın atölyesine gelir. Yardımcı (C) mektubu (A)'ya 19.10'da verir.",
+   "s": "Sözleşme ne zaman kurulur, ne zaman hüküm doğurur?",
+   "c": [
+    {
+     "x": "Sözleşme, önerenin kabulü fiilen öğrenmesiyle, yani [[19.10'da kurulur]]; çünkü irade beyanı ancak öğrenilince sonuç doğurur. Hüküm ise TBK 11/1 uyarınca kabulün gönderildiği 13.10'dan başlar.",
+     "d": false,
+     "n": "Öğrenme aranmaz; hâkimiyet alanına ulaşma yeter: 16.10."
+    },
+    {
+     "x": "Kabul 16.10'da atölyeye ulaştığından sözleşme o gün kurulur; (C)'nin gecikmesi önemsizdir. TBK 11/1 uyarınca hüküm, kabulün gönderildiği 13.10'dan başlar.",
+     "d": true,
+     "n": "Ulaşma ile göndermeyi ayırır ve yardımcının gecikmesini önemsiz sayar."
+    },
+    {
+     "x": "Kabul 16.10'da ulaştığından sözleşme o gün kurulur. Hazır olmayanlar arasında da [[hüküm kurulma anından başlar]]; geriye etki için tarafların bunu ayrıca kararlaştırması gerekirdi.",
+     "d": false,
+     "n": "TBK 11/1 geriye etkiyi kendisi öngörür: hüküm 13.10'dan."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(B) kabulü 13.10'da yollar. 15.10'da (A)'ya e-postayla almaktan vazgeçtiğini bildirir. Mektup 16.10'da ulaşır.",
+   "s": "Sözleşme kuruldu mu?",
+   "c": [
+    {
+     "x": "Kuruldu. Kabul mektubu 13.10'da gönderilmiş ve [[sözleşme o andan hüküm doğurmaya başlamıştır]] (TBK 11/1). Sonradan gelen e-posta kurulmuş ilişkiyi tek taraflı bitiremez.",
+     "d": false,
+     "n": "TBK 11 yalnız kurulmuş sözleşmenin hüküm anını belirler; ulaşmadan sözleşme yoktur."
+    },
+    {
+     "x": "Kuruldu, çünkü mektupla yapılan kabul [[ancak aynı araçla, yani mektupla geri alınabilir]]. E-posta geçerli bir geri alma beyanı değildir; mektup 16.10'da ulaşınca sözleşme kurulmuştur.",
+     "d": false,
+     "n": "Geri alma şekle bağlı değildir; önemli olan önce ulaşmasıdır."
+    },
+    {
+     "x": "Kurulmadı. E-posta kabulün geri alınmasıdır ve kabulden önce ulaşmıştır; bu yüzden kabul yapılmamış sayılır (TBK 10/2). TBK 11 kurulmamış bir sözleşmeye uygulanmaz.",
+     "d": true,
+     "n": "Geri almanın kabulden önce ulaştığını ve TBK 11'in sınırını gösterir."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(Z) firması kuaför (M)'nin kapısına 50 TL etiketli boya bırakır. (M) boyayı kullanır. (Z) bedel ister.",
+   "s": "(M) bedel öder mi?",
+   "c": [
+    {
+     "x": "Öder. Fiyat etiketli ürünün bırakılması TBK 8/2 anlamında öneridir; [[(M) boyayı kullanarak örtülü kabulde bulunmuştur]]. Böylece 50 TL üzerinden satış sözleşmesi kurulmuştur.",
+     "d": false,
+     "n": "Ismarlanmamış şey öneri değildir (TBK 7); öneri yoksa kabul de olmaz."
+    },
+    {
+     "x": "Ödemez. Ismarlanmamış şeyin gönderilmesi öneri sayılmaz (TBK 7); öneri olmayınca kullanma da kabul değildir. (M) iade ya da saklama yükümü altında da değildir, riski (Z) üstlenmiştir.",
+     "d": true,
+     "n": "TBK 7'yi ve “öneri yoksa kabul yok” zincirini kurar."
+    },
+    {
+     "x": "Bedel ödemez, ama [[ürünü aynen ya da değeriyle iade etmek zorundadır]]. TBK 7 yalnız sözleşmenin kurulmasını engeller; (M) boyayı saklamalı ve istendiğinde geri vermelidir.",
+     "d": false,
+     "n": "TBK 7 iade ve saklama yükümünü de kaldırır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
+   "b": "b4",
+   "zor": 1,
+   "olay": "(M) dairenin camına “50.000 TL'ye sahibinden kiralık” yazar. (K) evi gezer ve “tuttum” der.",
+   "s": "Kira sözleşmesi kuruldu mu?",
+   "c": [
+    {
+     "x": "Kurulmadı. Kiracının kişiliği önemli olduğundan ilan bağlanma niyeti taşımaz, öneriye davettir (TBK 8/1). (K)'nın sözü öneridir ve (M) bunu kabul etmemiştir.",
+     "d": true,
+     "n": "Davet ile öneriyi işin özelliğinden ayırır ve kabulün eksik olduğunu söyler."
+    },
+    {
+     "x": "Kuruldu. İlan fiyatı ve malı göstermektedir; [[TBK 8/2 uyarınca herkese açık öneridir]]. (K)'nın “tuttum” demesi kabul olduğundan sözleşme hazırlar arasında o anda kurulmuştur.",
+     "d": false,
+     "n": "Aksi durumdan anlaşılır: kişilik önemli, daire tek."
+    },
+    {
+     "x": "Kurulmadı, çünkü [[kira sözleşmesi yazılı şekle bağlıdır]] ve taraflar yalnız sözlü konuşmuştur. İlan öneri, “tuttum” kabul olsa da şekil eksikliği sözleşmenin kurulmasını engeller.",
+     "d": false,
+     "n": "Sorun şekil değil, ilanın davet olmasıdır; sözleşmeler kural olarak şekle bağlı değildir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(A), otele 20 makineyi 60.000 TL'ye önerir ve “7 gün içinde olumsuz yanıt yoksa sözleşmeyi kurulmuş sayarım” diye ekler. Otel susar.",
+   "s": "Satış kuruldu mu?",
+   "c": [
+    {
+     "x": "Kuruldu. Öneren yanıt süresini açıkça belirlemiş, otel de süreyi sessiz geçirmiştir. [[Bu kayıt karşısında susma TBK 6 anlamında örtülü kabuldür]] ve sözleşme yedinci günün sonunda doğar.",
+     "d": false,
+     "n": "TBK 6'nın hâllerini öneren tek taraflı yaratamaz."
+    },
+    {
+     "x": "Kurulmadı. Susma kural olarak kabul değildir. TBK 6'daki kanun, işin özelliği ya da durumun gereği hâllerinden hiçbiri yoktur; önerenin kaydı otele yanıt yükümü yüklemez.",
+     "d": true,
+     "n": "Kuralı, istisnayı ve kaydın etkisizliğini birlikte yazar."
+    },
+    {
+     "x": "Kurulmadı, çünkü (A)'nın yazısı [[esaslı noktaları içermediğinden öneriye davettir]]. Otelin susması da ancak gerçek bir öneri karşısında kabul sayılabilirdi.",
+     "d": false,
+     "n": "Mal, sayı ve bedel belli: yazı tam bir öneridir; sorun kabulün olmamasıdır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Bölüm 1, Kendini sına 1",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Tür borcu imkânsızlaşır mı; tür borcu ile misli eşya aynı şey midir?",
+   "c": [
+    {
+     "x": "İkisi aynıdır: [[misli eşya her zaman tür borcunun, gayrimisli eşya her zaman parça borcunun konusudur]]. Tür borcu da cins tükenmedikçe imkânsızlaşmaz ve temerrüt hükümlerine tabi olur.",
+     "d": false,
+     "n": "Biri tarafların iradesine, öteki eşyanın niteliğine bakar; plakası belli araba misli ama parça borcudur."
+    },
+    {
+     "x": "Ayrımlar farklıdır. Tür borcunda [[borçlunun elindeki mal telef olursa ifa imkânsızlaşır]] ve kusuru yoksa TBK 136 ile kurtulur; misli–gayrimisli ayrımı ise eşyanın niteliğine bakar.",
+     "d": false,
+     "n": "Tür borcunda borçlu başka yerden bulur; yalnız sınırlı türde stok tükenirse imkânsızlık olur."
+    },
+    {
+     "x": "Aynı değildir: tür–parça ayrımı iradeye, misli–gayrimisli ayrımı eşyanın niteliğine bağlıdır. Tür borcu kural olarak imkânsızlaşmaz (genus non perit); sınırlı türde stok bütünüyle telef olursa imkânsızlaşır.",
+     "d": true,
+     "n": "İki ölçütü ve stok istisnasını yazar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
+   "b": "b6",
+   "on": "Kabul 13.10'da yollandı, 16.10'da ulaştı, 19.10'da öğrenildi. Kurulma ve hüküm tarihi?",
+   "arka": [
+    "**Kurulma 16.10**, **hüküm 13.10**",
+    "Ulaşma teorisi; öğrenme aranmaz",
+    "TBK 1, 5, 11/1"
+   ],
+   "hatirla": "Ulaşınca kurulur, gönderildiği günden yürür."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
+   "b": "b5",
+   "on": "Zamanında yollanan kabul geç ulaştı. Öneren ne yapmalı?",
+   "arka": [
+    "Bağlı kalmak istemiyorsa **hemen bildirir**: sözleşme kurulmaz",
+    "Susarsa sözleşme ulaştığı gün kurulur",
+    "TBK 5/3"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
+   "b": "b5",
+   "on": "Vazgeçme e-postası kabul mektubundan önce ulaştı. Sonuç?",
+   "arka": [
+    "Kabul **yapılmamış sayılır**, sözleşme kurulmaz",
+    "TBK 10/2",
+    "TBK 11 kurulmamış sözleşmeyi ayakta tutmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
+   "b": "b4",
+   "on": "Camdaki fiyatlı kiralık ilanı ne sayılır?",
+   "arka": [
+    "**Öneriye davet**",
+    "Kiracının kişiliği önemli, daire tek (TBK 8/1)",
+    "“Tuttum” diyen öneri yapar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
+   "b": "b4",
+   "on": "Kuaförlere dağıtılan fiyat broşürü ne sayılır?",
+   "arka": [
+    "**Herkese açık öneri** (TBK 8/2)",
+    "Sipariş kabuldür, firma bağlanır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
+   "b": "b4",
+   "on": "Kapıya bırakılan boyayı kullanan kuaför öder mi?",
+   "arka": [
+    "**Hayır**; TBK 7: öneri yok, kabul yok",
+    "İade ve saklama yükümü de yok",
+    "Tüketici olmadığından TKHK uygulanmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
+   "b": "b5",
+   "on": "Öneren, öneriyi okuyup kabul eden kişiye sonradan yeni koşul yolladı. Hangisi geçerli?",
+   "arka": [
+    "**İlk öneri**: öğrenilmiş öneri geri alınamaz (TBK 10)",
+    "Sözleşme ilk koşullarla kurulur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
+   "b": "b6",
+   "on": "“7 gün susarsan kabul sayarım” kaydı işe yarar mı?",
+   "arka": [
+    "**Hayır**, susma kabul değildir",
+    "İstisna: TBK 6 (kanun, işin özelliği, durum) ve TBK 503"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 1",
+   "b": "b1",
+   "on": "Dört edim türünün imkânsızlıktaki kaderi?",
+   "arka": [
+    "Parça: olur (112 / 136)",
+    "Tür: kural olarak olmaz, temerrüt",
+    "Sınırlı tür: stok tümüyle telef olursa",
+    "Seçimlik: kalan edim ifa edilir"
+   ],
+   "hatirla": "_Genus non perit_"
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 2",
+   "b": "b2",
+   "on": "Borç, hukuki vazife ve yüklenti nasıl ayrılır?",
+   "arka": [
+    "Borç: dava ve icra var",
+    "Vazife: dava yok, başka sonuç (boşanma)",
+    "Yüklenti: dava yok, **hak kaybı** (ayıp ihbarı)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 2",
+   "b": "b2",
+   "on": "Aynı malı ikinci kez satın alan üçüncü kişi ilk alıcıya karşı sorumlu mu?",
+   "arka": [
+    "Kural olarak **hayır**: nisbilik",
+    "Sırf zarar vermek için davranmışsa TBK 49/2",
+    "Şerh varsa munzam etki"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 4",
+   "b": "b3",
+   "on": "Karma, bileşik, sui generis sözleşme farkı?",
+   "arka": [
+    "**Bileşik**: ayrı sözleşmeler birbirine bağlı",
+    "**Karma**: tip unsurları tek sözleşmede (arsa payı karşılığı inşaat)",
+    "**Sui generis**: kanuni unsur yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 6",
+   "b": "b6",
+   "on": "Açık kabul gerekmeyen hâlde kurulma ve hüküm anı?",
+   "arka": [
+    "Kurulma: **red süresinin bitmesi**",
+    "Hüküm: **önerinin ulaşması** (TBK 11/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 6",
+   "b": "b7",
+   "on": "Tacir teyit mektubuna kaç gün içinde itiraz etmeli?",
+   "arka": [
+    "**8 gün** (TTK 21/3)",
+    "İtiraz etmezse mektup sözleşmeye uygun sayılır"
+   ],
+   "hatirla": ""
+  }
+ ]
+}

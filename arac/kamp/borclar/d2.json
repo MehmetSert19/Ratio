@@ -1,0 +1,1076 @@
+{
+ "id": "d2",
+ "no": 2,
+ "ad": "İrade sakatlıkları: yanılma, aldatma, korkutma",
+ "alt": "Olaydaki sakatlığı teşhis edip iptal hakkını, 1 yılın başlangıcını ve kimin hangi zararı ödeyeceğini rakamıyla yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  8,
+  9,
+  10,
+  11
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "1001 yerine 1004 yazdın",
+   "x": "Müzayedede bayıldığın manzara tablosunun kodu 1001. Formu doldururken elin 1004'e gidiyor. Üç gün sonra kargodan ressamın asık suratlı otoportresi çıkıyor. Galerici formu gösteriyor: “El yazın, 1004.” Manzarayı isteyebilir misin? Yoksa otoportreyle mi yaşayacaksın?",
+   "c": "Otoportreyle bağlı kalmazsın: esaslı açıklama yanılmasıyla iptal edersin; ama galerici razı olmadıkça manzarayı isteyemezsin (TBK 31, 34)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Hangi irade sakatlığı?",
+   "adim": [
+    {
+     "s": "Beyan bilerek mi arzudan farklı?",
+     "e": "Zihni kayıt, latife ya da muvazaa",
+     "h": "devam"
+    },
+    {
+     "s": "Beyan arzuyu yanlış mı yansıtıyor?",
+     "e": "Açıklama yanılması (TBK 31)",
+     "h": "devam"
+    },
+    {
+     "s": "Yanlış düşünceyi biri kasten mi uyandırdı?",
+     "e": "Aldatma (TBK 36)",
+     "h": "devam"
+    },
+    {
+     "s": "İrade tehditle mi oluştu?",
+     "e": "Korkutma (TBK 37–38)",
+     "h": "devam"
+    },
+    {
+     "s": "Yanlış saik sözleşmenin zorunlu temeli mi?",
+     "e": "Temel yanılması (TBK 32)",
+     "h": "Önemsiz saik yanılması"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Yanılan kişi kusurluysa sözleşmeyi iptal edemez.",
+    "d": false,
+    "x": "Kusur iptali engellemez; yalnız karşı tarafın zararını ödetir (TBK 35).",
+    "b": "b3"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "“İngilizce bilir” sandığın avukata vekâlet verdin, bilmiyormuş. Hangi yanılma?",
+    "o": [
+     "Kişide yanılma",
+     "Miktarda yanılma",
+     "Saik yanılması",
+     "Nitelikte açıklama yanılması"
+    ],
+    "a": 2,
+    "x": "Kişiyi karıştırmadın, niteliğinde yanıldın. Bu saiktir; yalnız TBK 32 şartlarıyla esaslıdır.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Olayı kurumla eşleştir",
+    "c": [
+     [
+      "500 yazacakken 300 yazdın",
+      "Açıklama yanılması"
+     ],
+     [
+      "Satıcı kilometreyi düşürdü",
+      "Aldatma"
+     ],
+     [
+      "Galerici silahını gösterdi",
+      "Korkutma"
+     ],
+     [
+      "Arsaya inşaat yasağı varmış",
+      "Temel yanılması"
+     ]
+    ],
+    "x": "Önce teşhis, sonra madde. Puanın yarısı buradadır.",
+    "b": "b1"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Seni üçüncü kişi korkuttuysa, karşı taraf bunu bilmese de sözleşmeyle bağlı değilsin.",
+    "d": true,
+    "x": "Korkutmada karşı tarafın bilmesi aranmaz (TBK 37/1). Aldatmada aranır.",
+    "b": "b5"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Yanılan, sözleşmeyi öğrenmeden başlayarak ____ içinde iptal edebilir.",
+    "a": "bir yıl",
+    "o": [
+     "bir yıl",
+     "iki yıl",
+     "altı ay"
+    ],
+    "x": "TBK 39: bir yıllık hak düşürücü süre. Susarsan onamış sayılırsın.",
+    "b": "b6"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Faturada 3 × 100 = 400 yazıyor. Ne yaparsın?",
+    "o": [
+     "Sözleşmeyi iptal ederim",
+     "Hesabı düzeltirim",
+     "400 öderim",
+     "Aldatmaya dayanırım"
+    ],
+    "a": 1,
+    "x": "Basit hesap yanlışlığı iptal ettirmez; hesap düzeltilir.",
+    "b": "b1"
+   },
+   {
+    "id": "w7",
+    "t": "sira",
+    "s": "Temel yanılmasında şartları sırayla kontrol et",
+    "o": [
+     "Geçmiş ya da şimdiki hususta yanılma",
+     "Bilseydi yapmazdı",
+     "Karşı taraf temel olduğunu bilebilir",
+     "Dürüstlük kuralı temel sayar"
+    ],
+    "x": "Dördü birlikte gerekir. Biri eksikse saik yanılması önemsiz kalır.",
+    "b": "b2"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Yanılma",
+     "Aldatma",
+     "Korkutma",
+     "Zorla parmak bastırma"
+    ],
+    "a": 3,
+    "x": "Maddi cebirde irade hiç yoktur; sözleşme kurulmaz. Ötekilerde kurulur ama sakattır.",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Aldatılan kişi sözleşmeyi onarsa artık tazminat isteyemez.",
+    "d": false,
+    "x": "Onama tazminattan vazgeçme değildir (TBK 39/2).",
+    "b": "b4"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Açıklama yanılması",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Farkında olmadan arzusundan farklı beyanda bulunan, yanılma esaslıysa sözleşmeyle bağlı olmaz (TBK 30); TBK 31 esaslı hâlleri “özellikle” diyerek, yani sınırlamadan sayar.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Uyumsuzluk",
+      "Bilerek mi?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Zihni kayıt**",
+       "Evet",
+       "Güven teorisine göre kurulur; yanılmaya dayanılamaz"
+      ],
+      [
+       "**Latife**",
+       "Evet, ciddiye alınmaz sanır",
+       "Karşı taraf anlamalıysa sonuç yok; haklı olarak ciddiye aldıysa kurulur, latife eden yanılmaya dayanabilir"
+      ],
+      [
+       "**Açıklama yanılması**",
+       "Hayır",
+       "Şartlarıyla iptal"
+      ],
+      [
+       "**Ortak yanılma**",
+       "İki taraf",
+       "**Ortak arzu** esas: 3 yazıldı, 8 numaralı daire kiralanmış sayılır"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "TBK 31",
+      "Yanılma",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "b. 1",
+       "**Niteliğinde** (_in negotio_)",
+       "Kira sanırken adi ortaklık"
+      ],
+      [
+       "b. 2",
+       "**Konusunda** (_in corpore_)",
+       "Katalogda 135 yerine 153"
+      ],
+      [
+       "b. 3",
+       "**Karşı tarafta** (_in persona_)",
+       "B'ye öneri yanlışlıkla Ü'ye gitti"
+      ],
+      [
+       "b. 4",
+       "**Kimliği önemli kişide**",
+       "Dadı D yerine C'nin adı"
+      ],
+      [
+       "b. 5",
+       "**Miktarda** (_in quantitate_)",
+       "500.000 yerine 300.000"
+      ],
+      [
+       "son",
+       "Basit **hesap yanlışlığı**",
+       "İptal yok, düzeltilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Önce yorum, sonra yanılma**: karşı taraf yanılmayı biliyor ya da bilmeliyse **gerçek arzu** geçerlidir. Haklı olarak güvendiyse beyana göre kurulur, yanılan iptal eder."
+    },
+    {
+     "t": "p",
+     "x": "**İletmede yanılma** (TBK 33): haberci, çevirmen, araç. **Kasten** yanlış iletmede de iptal hakkı var; **temsilcinin** hatası girmez."
+    },
+    {
+     "t": "p",
+     "x": "**Okumadan imza**: karşı taraf bilmiyorsa metne göre kurulur, yanılma esaslıysa iptal. “İçerik ne olursa olsun” kabullenen yanılmaya dayanamaz. **Açığa imza** bile bile aykırı doldurulursa sözleşme kurulmaz; iyiniyetli üçüncü kişiye ileri sürülemez (TBK 19/2)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 30",
+     "b": "Yanılmanın hükmü",
+     "x": "Sözleşme kurulurken esaslı yanılmaya düşen taraf sözleşmeyle bağlı olmaz."
+    },
+    {
+     "m": "TBK 31",
+     "b": "Açıklamada yanılma",
+     "x": "Nitelik, konu, karşı taraf, kimliği önemli kişi ve miktarda yanılma özellikle esaslıdır; basit hesap yanlışlığı düzeltilir."
+    },
+    {
+     "m": "TBK 33",
+     "b": "İletmede yanılma",
+     "x": "İradenin haberci, çevirmen ya da araçla yanlış iletilmesinde de yanılma hükümleri uygulanır."
+    }
+   ],
+   "karistirma": [
+    "**Kişide** yanılma (31/b. 3–4) kişiyi başkasıyla karıştırmaktır. Kişinin **niteliğinde** yanılma saik yanılmasıdır (TBK 32)."
+   ],
+   "kanca": "Nitelik, konu, taraf, kişi, miktar; hesap düzeltilir.",
+   "sinav": "Okul pratiği: “Manzarayı koleksiyonuna eklemek isteyen (A)'nın başvurabileceği hukuki imkân var mıdır?”",
+   "yokla": {
+    "q": "Karşı taraf yanılmayı biliyorsa iptale gerek var mı?",
+    "c": "Yok; sözleşme gerçek arzuya göre kurulmuştur."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Temel yanılması",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Saik yanılması kural olarak esaslı değildir; dürüstlük kuralına göre sözleşmenin zorunlu temeli olan ve karşı tarafça bilinebilen hususta yanılan iptal hakkı kazanır (TBK 32).",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Geçmiş ya da şimdiki** bir hususta yanılma: olgu (tayin), maddi nitelik (ünlü ressamın eseri), kişinin niteliği, hukuki nitelik (inşaat yasaklı arsa).",
+      "_Condicio sine qua non_: bilseydi hiç ya da bu şartlarla yapmazdı (**sübjektif esaslılık**).",
+      "**Bilinebilirlik**: karşı taraf saikin temel olduğunu bilmeli ya da bilebilmeli; yanılmayı bilmesi gerekmez.",
+      "İş ilişkilerinde **dürüstlük kuralı** o hususu temel saymalı (**objektif esaslılık**)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Geleceğe** ilişkin yanılma (taç giyme töreni): yazarlar yanılma değil, **uyarlama** sorunu sayar (TBK 138)."
+    },
+    {
+     "t": "p",
+     "x": "**Ayıp ile yanılma yarışır** (yazarlar, Yargıtay): muayene ve ihbar kaçırılsa da öğrenmeden 1 yıl içinde TBK 39 ile iptal edilir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 32",
+     "b": "Saikte yanılma",
+     "x": "Saik yanılması esaslı sayılmaz. Yanılan saiki sözleşmenin temeli sayar, bu iş ilişkilerinde dürüstlük kuralına uygun düşer ve karşı tarafça bilinebilirse esaslıdır."
+    }
+   ],
+   "karistirma": [
+    "Karşı tarafın **yanılmayı** değil, saikin **temel olduğunu** bilebilmesi aranır."
+   ],
+   "kanca": "Bugün, bilseydi, bilinebilir, dürüstlük.",
+   "sinav": "Okul pratiği: lokanta için alınan taşınmaza ruhsat çıkmaması.",
+   "yokla": {
+    "q": "Yarın yapılacak törenin iptali temel yanılması mı?",
+    "c": "Yazarlara göre hayır; gelecek olgudur, TBK 138 konusudur."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "İptalin sınırı ve yanılanın tazminatı",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yanılan dürüstlüğe aykırı davranamaz (TBK 34); kusurluysa karşı tarafın olumsuz zararını öder (TBK 35).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**TBK 34/2**: karşı taraf sözleşmeyi yanılanın **kastettiği anlamda** kabul ederse o anlamda kurulur (300 yazan iptal eder, karşı taraf 500'e razı olur)."
+    },
+    {
+     "t": "p",
+     "x": "**TBK 35**: kusurlu yanılan **olumsuz zararı** öder; hakkaniyet gerektirirse **olumlu zarara kadar** (üst sınır). Karşı taraf yanılmayı **biliyor ya da bilmeliyse** tazminat yok."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "A 1500 yerine 1300 yazdı; B reddettiği teklif 1400, sonra 1600'e aldı",
+      "Hesap",
+      "Tazminat"
+     ],
+     "sat": [
+      [
+       "**Olumsuz zarar** (kural)",
+       "1600 − 1400",
+       "**200**"
+      ],
+      [
+       "**Olumlu zarar** (üst sınır)",
+       "1600 − 1300",
+       "**300**"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Okul pratiği 10: satıcı 5,5 milyonluk teklifi reddetti, taşınmaz 4,3 milyona düştü. Olumsuz zarar 5,5 − 4,3 = **1,2 milyon TL**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 34",
+     "b": "Dürüstlük sınırı",
+     "x": "Yanıldığını dürüstlüğe aykırı ileri süremez; karşı taraf kastedilen anlama razı olursa sözleşme o anlamda kurulmuş sayılır."
+    },
+    {
+     "m": "TBK 35",
+     "b": "Yanılmada kusur",
+     "x": "Kusurlu yanılan hükümsüzlükten doğan zararı giderir. Karşı taraf yanılmayı biliyor ya da bilmeliyse istenemez. Hakkaniyetle, ifadan beklenen yararı aşmadan daha fazlasına hükmedilebilir."
+    }
+   ],
+   "karistirma": [
+    "İptali engelleyen **kusur değil**, dürüstlük kuralıdır."
+   ],
+   "kanca": "Kusur ödetir, dürüstlük durdurur.",
+   "sinav": "Rakam verilen olayda iki hesabı da yaz; hangisinin kural olduğunu söyle.",
+   "yokla": {
+    "q": "Olumsuz zararı bulurken neyi neyle karşılaştırırsın?",
+    "c": "Kaçan teklifi bugünkü durumla; sözleşme bedeliyle değil."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Aldatma",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kasten uyandırılan ya da sürdürülen yanlış düşünceyle sözleşme yapan, yanılması esaslı olmasa bile bağlı değildir (TBK 36).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Aktif** (yalan ilan, kilometreyi değiştirme) ya da **pasif** (dürüstlük gereği açıklanması gerekeni susma). **Asli** aldatma (hiç yapmazdı) da **fer'i** aldatma (bu şartlarla yapmazdı) da yeter. **Kast** şart: olası kast yeter, ihmal yetmez. Alelade illiyet yeter."
+    },
+    {
+     "t": "p",
+     "x": "**Üçüncü kişi** aldattıysa karşı tarafın bunu **bilmesi ya da bilmesi gerekmesi** şarttır (36/2). **Yardımcı kişi** üçüncü kişi değildir."
+    },
+    {
+     "t": "p",
+     "x": "Aldatan, iptal edilsin edilmesin zararı öder; onama tazminattan feragat değildir (39/2). **Taraf** aldattıysa _culpa in contrahendo_ (TBK 146: **10 yıl**), **üçüncü kişi** aldattıysa haksız fiil (TBK 72). Aldatılanın kusuru önemsizdir; aldatan ondan tazminat isteyemez."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 36",
+     "b": "Aldatma",
+     "x": "Aldatılan, yanılması esaslı olmasa bile bağlı değildir. Aldatan üçüncü kişiyse, karşı tarafın sözleşme kurulurken bunu bilmesi ya da bilecek durumda olması gerekir."
+    }
+   ],
+   "karistirma": [],
+   "kanca": "Kast varsa esaslılık aranmaz.",
+   "sinav": "Hap kitabı: “Kilometre göstergesiyle oynanan araçta alıcının kusuru haklarını etkiler mi?”",
+   "yokla": {
+    "q": "Tamirciye baktırmayı ihmal eden alıcı yine iptal edebilir mi?",
+    "c": "Evet; aldatılanın kusuru iptali ve tazminatı etkilemez."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Korkutma",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ağır ve yakın tehlike tehdidiyle sözleşme yapan bağlı değildir; tehdit üçüncü kişiden gelse ve karşı taraf bilmese de sonuç aynıdır (TBK 37–38).",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Tehdit**.",
+      "**Ağır ve yakın** tehlike kanısı (boş tabanca da yeter).",
+      "Tehlike **kendisine ya da yakınlarına** (kişilik ya da malvarlığı).",
+      "**Hukuka aykırılık**: hakkın kullanılması tehdidi, **aşırı menfaat** için kullanılırsa aykırıdır.",
+      "**İlliyet**."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Üç sakatlık, iki uç",
+     "sol": "Aldatma",
+     "sag": "Korkutma",
+     "sat": [
+      [
+       "Esaslılık",
+       "Şart değil",
+       "Tehlike ağır ve yakın"
+      ],
+      [
+       "Üçüncü kişiden gelirse",
+       "Karşı taraf bilmeli ya da bilebilmeli",
+       "Her durumda etkili"
+      ],
+      [
+       "1 yıl ne zaman başlar?",
+       "Öğrenme",
+       "Korkunun kalkması"
+      ],
+      [
+       "İptal eden tazminat öder mi?",
+       "Hayır",
+       "Üçüncü kişi korkuttu ve karşı taraf iyiniyetliyse hakkaniyetle; korkutana rücu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Manevi cebir** (_vis compulsiva_): irade var ama sakat, sözleşme kurulur ve iptal edilebilir. **Maddi cebir** (_vis absoluta_: zorla parmak bastırma): irade yok, sözleşme **kurulmaz**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 37",
+     "b": "Korkutmanın hükmü",
+     "x": "Karşı tarafın ya da üçüncü kişinin korkutmasıyla sözleşme yapan bağlı değildir. Üçüncü kişi korkutmuş ve karşı taraf bilmiyorsa, hakkaniyet gerektirirse korkutulan ona tazminat öder."
+    },
+    {
+     "m": "TBK 38",
+     "b": "Koşulları",
+     "x": "Kendisinin ya da yakınlarının kişilik haklarına veya malvarlığına ağır ve yakın zarar tehlikesi doğduğuna inanmakta haklı olmalıdır. Hakkın kullanılacağı korkutması, aşırı menfaat sağlanırsa korkutma sayılır."
+    }
+   ],
+   "karistirma": [
+    "Üçüncü kişi: aldatmada **bilme aranır**, korkutmada **aranmaz**."
+   ],
+   "kanca": "Tehdit, ağır-yakın, yakınlar, aykırı, illiyet.",
+   "sinav": "Okul pratiği: galericinin silahını göstererek başkasının aracını sattırması.",
+   "yokla": {
+    "q": "İcra takibi tehdidi ne zaman korkutmadır?",
+    "c": "Aşırı menfaat sağlamak için kullanıldığında."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "İptal hakkı",
+   "k": [
+    11
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Sözleşme sakat iradeli için düzelebilir hükümsüzdür; bir yıl içinde bağlı olmadığını bildirmezse sözleşmeyi onamış sayılır (TBK 39).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Nitelik**: yenilik doğuran hak. Görüşler: iptal edilebilir geçerlilik / nisbi butlan / yazarlar: **bölünmüş geçersizlik**. Hâkim kendiliğinden **dikkate alamaz**."
+    },
+    {
+     "t": "p",
+     "x": "**Kullanma**: tek taraflı, **varması gereken** beyan; şekilsiz, kural olarak şarta bağlanamaz, **dava gerekmez**, ulaşınca dönülemez."
+    },
+    {
+     "t": "p",
+     "x": "**Sonuç**: **geriye etkili** kesin hükümsüzlük; verilen istihkak ya da sebepsiz zenginleşmeyle geri istenir. **Sürekli** ilişkide iptal anına kadarki edimler etkilenmez."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Bir yıl içinde ne olur?",
+     "adim": [
+      {
+       "b": "Öğrenme ya da korkunun kalkması",
+       "x": "Süre başlar"
+      },
+      {
+       "b": "İptal beyanı",
+       "x": "Baştan hükümsüz"
+      },
+      {
+       "b": "Onama",
+       "x": "Açık ya da örtülü (ifa, kabul)"
+      },
+      {
+       "b": "Bir yıl sessizlik",
+       "x": "Onamış sayılır"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yazarlar: 10 yıllık üst süre **yok**. **Daimi def'i** (TBK 72/2): aldatılan ya da korkutulan, ifa etmemişse süre geçse de ifadan **kaçınabilir**."
+    },
+    {
+     "t": "p",
+     "x": "**Sebebe bağlı** tasarruf, borç işlemi iptal edilince kendiliğinden düşer (tescil yolsuzlaşır). **Soyut** tasarruf (temlik, ibra) ancak kendisi sakatsa iptal edilir."
+    },
+    {
+     "t": "p",
+     "x": "**Temsilde** sakatlık temsilcide aranır, iptal hakkı **temsil olunanındır**. Sakatlık yalnız temsil olunandaysa yazarlara göre o, yetki vermeyi iptal eder."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 39",
+     "b": "Onama ve süre",
+     "x": "Öğrenmeden ya da korkutmanın etkisinin kalkmasından başlayarak bir yıl içinde bağlı olmadığını bildirmez ya da verdiğini istemezse onamış sayılır. Aldatma ve korkutmada onama tazminat hakkını kaldırmaz."
+    },
+    {
+     "m": "TBK 72/2",
+     "b": "Daimi def'i",
+     "x": "Haksız fiille borç altına giren, tazminat istemi zamanaşımına uğrasa bile bu borcu ifadan her zaman kaçınabilir."
+    }
+   ],
+   "karistirma": [
+    "Süre sözleşme tarihinden değil, **öğrenmeden** ya da **korkunun kalkmasından** başlar."
+   ],
+   "kanca": "Öğren–bildir–1 yıl; susarsan onadın.",
+   "sinav": "Okul pratiği: “başvurabileceği hukuki imkânı, şartlarını ve süresini de belirterek açıklayınız.”",
+   "yokla": {
+    "q": "İptal için dava açman gerekir mi?",
+    "c": "Hayır; karşı tarafa ulaşan şekilsiz beyan yeter."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay I (02.12.2026)",
+   "b": "b1",
+   "baslik": "Müzayedede 1001 yerine 1004",
+   "olay": "(A), ressam (R)'nin 1001 kodlu manzarasını almak ister; formu doldururken 1004 yazar. Üç gün sonra evine 1004 kodlu otoportre gelir. Galerici (G), formdaki el yazısını göstererek yanlışlık olmadığını söyler.",
+   "sorular": [
+    {
+     "s": "Satış geçerli mi, (A) ne yapabilir?",
+     "kural": "Beyan güven ilkesine göre yorumlanır. Konuda yanılma esaslıdır (TBK 30, 31/b. 2); 1 yıl içinde iptal edilir (TBK 39/1).",
+     "uygula": "Dürüst bir galerici formu 1004 diye anlar. (A) manzarayı isterken farkında olmadan otoportreyi yazmıştır.",
+     "sonuc": "Sözleşme 1004 üzerinden kurulmuş ama düzelebilir hükümsüzdür. (A) öğrenmeden 1 yıl içinde şekilsiz beyanla kurtulur; kusurlu olduğundan (G)'nin olumsuz zararını öder (TBK 35/1).",
+     "dikkat": "Manzarayı isteyemez; ancak (G) razı olursa o anlamda kurulur (TBK 34/2)."
+    },
+    {
+     "s": "(A), (G)'ye manzarayı istediğini söylemiş olsaydı?",
+     "kural": "Gerçek ve ortak irade esastır; yanlış tanımlama önemsizdir (TBK 19/1).",
+     "uygula": "(G) manzarayı istediğini biliyorsa “1004” yalnız yanlış addır.",
+     "sonuc": "Cevap değişir: sözleşme 1001 üzerinden kurulur, (A) manzaranın teslimini ister.",
+     "dikkat": "(G) bilmiyor ama bilmesi gerekiyorsa (A) iptal eder ve tazminat ödemez (TBK 35/1)."
+    }
+   ],
+   "akil": "Önce yorum, sonra yanılma; bilen satıcı gerçeğe bağlanır."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay II (02.12.2026)",
+   "b": "b2",
+   "baslik": "Lokanta ruhsatı çıkmayan taşınmaz",
+   "olay": "(A), Foça'da lokanta açmak için (B)'nin taşınmazını 5.000.000 TL'ye alır, tescil edilir. Ertesi gün (B) 5.500.000 TL'lik teklifi reddeder. İmar sorunu yüzünden ruhsat verilmez. (A) noter ihtarıyla vazgeçtiğini bildirir, parasını ister, anahtarı yollar. Taşınmazın değeri 4.300.000 TL'ye düşmüştür.",
+   "sorular": [
+    {
+     "s": "İhtar ve anahtar yollama ne anlama gelir, sözleşmeye etkisi nedir?",
+     "kural": "Temel yanılmasında dört şart aranır (TBK 32). İptal, varması gereken şekilsiz beyandır (TBK 39/1); irade örtülü de açıklanır (TBK 1/2).",
+     "uygula": "İmar durumu mevcut bir olgudur, (A) için ve iş hayatında temeldir, (B) lokanta amacını bilebilir. İhtar iptal beyanı, anahtar aldığını geri verme iradesidir.",
+     "sonuc": "İptal geçerlidir; sözleşme geçmişe etkili olarak kesin hükümsüz olur.",
+     "dikkat": "Dava ve şekil gerekmez."
+    },
+    {
+     "s": "(B) tazminat isteyebilir mi?",
+     "kural": "Kusurlu yanılan olumsuz zararı öder; karşı taraf yanılmayı bilmemelidir (TBK 35/1).",
+     "uygula": "(A) imar durumunu araştırmamıştır; (B) engeli bilmiyor. Kaçan teklif 5,5, bugünkü değer 4,3 milyon.",
+     "sonuc": "(B) 1.200.000 TL olumsuz zararını ister.",
+     "dikkat": "5 milyonla karşılaştırma: o olumlu zarar mantığıdır."
+    }
+   ],
+   "akil": "İhtar = iptal; kaçan teklif − bugünkü değer = 1,2 milyon."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay III (02.12.2026)",
+   "b": "b5",
+   "baslik": "Silahını gösteren galerici",
+   "olay": "Galerici (C), (B)'ye ait düz vitesli otomobili (A)'ya gösterir. (A) istemeyince (C) onu kolundan tutup oturtur, belindeki silahı işaret ederek almamanın pahalıya patlayacağını söyler. (A) razı olur ve (B) ile satışı tamamlar.",
+   "sorular": [
+    {
+     "s": "Sözleşme geçerli mi?",
+     "kural": "Korkutma ağır ve yakın tehlike tehdididir (TBK 38/1); korkutan üçüncü kişi olsa da bağlamaz (TBK 37/1).",
+     "uygula": "(A) razı olduğundan maddi cebir yoktur, irade tehditle oluşmuştur. Üçüncü kişi (C)'dir; (B)'nin bilmemesi önemsizdir.",
+     "sonuc": "Sözleşme kurulmuştur, (A) bakımından sakattır; (A) bağlı değildir.",
+     "dikkat": "“Kesin hükümsüz” yazma."
+    },
+    {
+     "s": "(A)'nın yolu, şartları, süresi?",
+     "kural": "Korkutmanın etkisi kalkınca 1 yıl içinde iptal (TBK 39/1). Karşı taraf bilmiyorsa hakkaniyetle tazminat (TBK 37/2).",
+     "uygula": "Etki, (A) galeriden ayrılınca kalkar. (B) korkutmayı bilmemektedir.",
+     "sonuc": "(A) 1 yıl içinde (B)'ye bildirir ya da bedeli ister; hakkaniyet gerekirse (B)'ye denkleştirme öder; zararını (C)'den haksız fiille ister.",
+     "dikkat": "Süre geçse de tazminat hakkı saklıdır (TBK 39/2)."
+    }
+   ],
+   "akil": "Üçüncü kişi korkuttu: bilme aranmaz, 1 yıl, hakkaniyet."
+  },
+  {
+   "id": "h4",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 6",
+   "b": "b2",
+   "baslik": "Yanlış parsel ve çürük zemin",
+   "olay": "(A) 26 no'lu parseli satmak isterken görüşmelerde hep 25'ten söz edilir ve 11.01.2016'da tapuda 25 satılır; 09.04.2016'da fark eder. Müteahhit (B) ise kâr amacını (C)'ye söyleyerek arsa alır; önceden tespit edilemeyen zemin bozukluğu çıkar.",
+   "sorular": [
+    {
+     "s": "(A)–(B) satışı geçerli mi?",
+     "kural": "Konuda yanılma esaslıdır (TBK 31/b. 2); 1 yıl öğrenmeden işler (TBK 39).",
+     "uygula": "(A) 26 yerine 25 için beyanda bulunmuştur; öğrenme 09.04.2016'dır.",
+     "sonuc": "(A) 09.04.2017'ye kadar iptal edebilir; susarsa onamış sayılır. Kusurlu olduğundan olumsuz zararı öder.",
+     "dikkat": "Tek başına 26'ya çeviremez; (B)'nin rızası gerekir (TBK 34/2)."
+    },
+    {
+     "s": "(B) zemin için ne yapabilir?",
+     "kural": "Temel yanılması: saik + sübjektif + objektif + bilinebilirlik (TBK 32).",
+     "uygula": "Uygunluk (B) için olmazsa olmazdır, amacı (C)'ye söylemiştir; bozukluk önceden tespit edilemediğinden temel sayması haklıdır.",
+     "sonuc": "Öğrenmeden 1 yıl içinde iptal edebilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Yanlış parsel açıklama, çürük zemin temel yanılması."
+  },
+  {
+   "id": "h5",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 7",
+   "b": "b4",
+   "baslik": "Kilometresi düşürülen araç",
+   "olay": "(A), 100.000 km'lik aracının göstergesini 15.000'e düşürtür, “az kullanıldı” der. (C) kontrol ettirmesi gerektiğini bildiği hâlde tatile yetişmek için ettirmeden alır. Dönüşte gerçeği öğrenir.",
+   "sorular": [
+    {
+     "s": "(C) aracı iade edebilir mi; kusuru etkiler mi?",
+     "kural": "Aldatmada esaslılık aranmaz (TBK 36/1); süre öğrenmeden 1 yıl (TBK 39/1). TBK 35'e benzer hüküm yoktur.",
+     "uygula": "(A) kasten yanıltmış, (C) bu yüzden almıştır (asli aldatma). (C) dikkatsizdir ama aldatan korunmaz.",
+     "sonuc": "1 yıl içinde iptal eder; kusuru haklarını etkilemez, (A) ondan tazminat isteyemez.",
+     "dikkat": ""
+    },
+    {
+     "s": "Aracı bu hâliyle kabul ederse tazminat isteyebilir mi?",
+     "kural": "Onama tazminat hakkını kaldırmaz (TBK 39/2).",
+     "uygula": "Kabul örtülü onamadır.",
+     "sonuc": "Evet; culpa in contrahendo ve haksız fiil yarışır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Aldatılanın kusuru sayılmaz, onaması tazminatı silmez."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 8",
+   "b": "b5",
+   "baslik": "İcra tehdidiyle kiralanan dükkân",
+   "olay": "Alacaklı (B), borçlunun oğlu (C)'ye “dükkânını bana kiralamazsan babana takip başlatırım” der. (C) emsalinin çok altında bedelle kiralar. Sonra baba borcu öder.",
+   "sorular": [
+    {
+     "s": "Kira (C)'yi bağlar mı?",
+     "kural": "Hakkın kullanılması tehdidi, aşırı menfaat sağlanmışsa korkutmadır (TBK 38/2).",
+     "uygula": "Tehlike yakınının malvarlığınadır; (B) çok düşük bedelle aşırı menfaat sağlamıştır. Etki borç ödenince kalkar.",
+     "sonuc": "Bağlamaz; (C) ödemeden itibaren 1 yıl içinde iptal eder.",
+     "dikkat": "İcra tehdidi tek başına korkutma değildir."
+    },
+    {
+     "s": "(B) silah doğrultup imzalatsaydı?",
+     "kural": "Maddi zorlama iradeyi ortadan kaldırır (TBK 1).",
+     "uygula": "Kaynak, silahın doğrultulduğu imzada açıklanmış irade bulunmadığını kabul eder.",
+     "sonuc": "Sözleşme hiç kurulmamıştır (yokluk).",
+     "dikkat": "Okul pratiğinde silah yalnız gösterilip (A) razı olduğundan sonuç korkutmadır."
+    }
+   ],
+   "akil": "Hak tehdidi + aşırı menfaat = korkutma."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 4 · Olay I (02.12.2026)",
+   "b": "b1",
+   "zor": 2,
+   "olay": "(A), 1001 kodlu manzarayı isterken forma 1004 yazar ve otoportre gelir. Galerici (G), (A)'nın niyetini bilmemektedir.",
+   "s": "(A) ne yapabilir?",
+   "c": [
+    {
+     "x": "Esaslı yanılma nedeniyle sözleşme gerçek iradeye göre düzeltilir. [[(A), otoportreyi iade edip 1001 kodlu manzaranın teslimini isteyebilir]]; (G) buna katlanmak zorundadır (TBK 30–31).",
+     "d": false,
+     "n": "Yanılan sözleşmeyi tek başına değiştiremez; TBK 34/2 için (G)'nin rızası gerekir."
+    },
+    {
+     "x": "Konuda esaslı yanılmıştır (TBK 31/b. 2). Öğrenmeden 1 yıl içinde şekilsiz beyanla iptal eder ve kusurlu olduğundan (G)'nin olumsuz zararını öder. Manzarayı ise ancak (G) razı olursa alır.",
+     "d": true,
+     "n": "İptal, süre, tazminat ve “manzarayı isteyemez” noktalarının dördü de var."
+    },
+    {
+     "x": "Yanılma (A)'nın dikkatsizliğinden doğmuştur; [[kendi kusuruyla yanılan sözleşmeyi iptal edemez]]. Form güven ilkesine göre 1004 anlaşılacağından (A) otoportrenin bedelini ödemekle yükümlüdür.",
+     "d": false,
+     "n": "Kusur iptali engellemez, yalnız TBK 35 tazminatını doğurur."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 4 · Olay II (02.12.2026)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A) taşınmazı 5.000.000 TL'ye alır, temel yanılmasıyla iptal eder. (B) ertesi gün 5.500.000 TL'lik teklifi reddetmişti; bugünkü değer 4.300.000 TL.",
+   "s": "(B) ne kadar tazminat ister?",
+   "c": [
+    {
+     "x": "1.200.000 TL. (A) imar durumunu araştırmadığı için kusurludur ve TBK 35/1 uyarınca olumsuz zararı öder: kaçan 5,5 milyonluk teklif ile bugünkü 4,3 milyonluk değer arasındaki fark.",
+     "d": true,
+     "n": "Olumsuz zararı kaçan fırsatla hesaplar ve kusuru gösterir."
+    },
+    {
+     "x": "700.000 TL. İptal edilen sözleşme bedeli 5 milyon, bugünkü değer 4,3 milyondur. TBK 35/1 uyarınca [[tazminat sözleşme bedeli ile değer arasındaki farktır]]; reddedilen teklif varsayıma dayandığından hesaba katılmaz.",
+     "d": false,
+     "n": "Bu, ifa çıkarıdır; olumsuz zararda kaçan teklif esas alınır."
+    },
+    {
+     "x": "İsteyemez. İptal hakkını kullanan taraf kanunun verdiği bir yetkiye dayanmaktadır; [[geçerli iptal karşı tarafa tazminat hakkı vermez]]. (B) yalnız taşınmazı ve anahtarı geri alır, bedeli iade eder.",
+     "d": false,
+     "n": "Kusurlu yanılan TBK 35 uyarınca tazminat öder."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 4 · Olay III (02.12.2026)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Galerici (C), silahını göstererek (A)'ya (B)'nin otomobilini aldırır. (B) olanlardan habersizdir.",
+   "s": "(A) sözleşmeyle bağlı mı?",
+   "c": [
+    {
+     "x": "Bağlıdır. Korkutan üçüncü kişidir ve [[karşı taraf (B) korkutmayı bilmediği için sözleşme etkilenmez]]. (A) yalnız (C)'den haksız fiil hükümlerine göre tazminat isteyebilir.",
+     "d": false,
+     "n": "Bu şart üçüncü kişinin aldatmasında aranır; korkutmada aranmaz (TBK 37/1)."
+    },
+    {
+     "x": "Bağlı değildir; silahla tehdit iradeyi ortadan kaldırdığından [[sözleşme hiç kurulmamıştır]]. (A) herhangi bir süreye bağlı olmadan yokluğu ileri sürer ve bedelin tamamını geri alır.",
+     "d": false,
+     "n": "(A) razı olmuştur: irade var ama sakattır; iptal ve 1 yıl gerekir."
+    },
+    {
+     "x": "Bağlı değildir; (B)'nin bilmemesi önemsizdir (TBK 37/1). Korkunun etkisi kalkınca 1 yıl içinde (B)'ye bildirir (TBK 39/1). Hakkaniyet gerektirirse (B)'ye tazminat öder.",
+     "d": true,
+     "n": "Üçüncü kişi, süre başlangıcı ve hakkaniyet tazminatı birlikte."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 6",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Satış 11.01.2016'da yapılır. (A) yanlış parseli sattığını 09.04.2016'da öğrenir.",
+   "s": "İptal süresi ne zaman biter?",
+   "c": [
+    {
+     "x": "11.01.2017'de biter. TBK 39'daki bir yıllık süre [[sözleşmenin yapıldığı tarihten başlar]] ve hak düşürücü olduğundan hâkim kendiliğinden dikkate alır.",
+     "d": false,
+     "n": "Süre sözleşmeden değil öğrenmeden başlar."
+    },
+    {
+     "x": "09.04.2017'de biter. TBK 39 uyarınca bir yıl yanılmanın öğrenildiği günden işler. (A) bu sürede bağlı olmadığını bildirmezse sözleşmeyi onamış sayılır.",
+     "d": true,
+     "n": "Başlangıcı, sonu ve sessizliğin sonucunu yazar."
+    },
+    {
+     "x": "09.04.2018'de biter. Yanılmada [[haksız fiildeki iki yıllık süre kıyasen uygulanır]] ve öğrenmeden işler; her hâlde on yıl geçince iptal hakkı düşer.",
+     "d": false,
+     "n": "Süre bir yıldır (TBK 39); yazarlara göre üst süre de yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 7",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(C), kilometresi düşürülmüş aracı kontrol ettirmeden alır; kontrol ettirseydi hile anlaşılacaktı.",
+   "s": "(C)'nin kusuru haklarını etkiler mi?",
+   "c": [
+    {
+     "x": "Etkiler. (C) iptal edebilir ama [[kusurlu olduğundan TBK 35 uyarınca (A)'nın olumsuz zararını ödemelidir]]. Kusur, irade sakatlıklarının hepsinde aynı sonucu doğurur.",
+     "d": false,
+     "n": "TBK 35 yalnız yanılmaya özgüdür; aldatan korunmaz."
+    },
+    {
+     "x": "Etkiler. Basit bir kontrolle anlaşılacak hususta [[aldatma yoktur, sıradan bir saik yanılması vardır]]. Yanılma da esaslı olmadığından (C) sözleşmeyle bağlı kalır.",
+     "d": false,
+     "n": "Kasten yanıltma aldatmadır; kontrol ihmali bunu değiştirmez, esaslılık da aranmaz."
+    },
+    {
+     "x": "Etkilemez. Aldatmada TBK 35 benzeri bir hüküm yoktur ve aldatan korunmaya değer değildir. (C) öğrenmeden 1 yıl içinde iptal eder; onasa bile tazminat isteyebilir (TBK 39/2).",
+     "d": true,
+     "n": "Kusurun önemsizliğini gerekçesiyle açıklar."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 8",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Alacaklı (B), borçlunun oğluna “dükkânı kiralamazsan babana icra takibi yaparım” der. Dükkân emsalin çok altında kiralanır.",
+   "s": "Korkutma var mı?",
+   "c": [
+    {
+     "x": "Yoktur. İcra takibi kanunun verdiği bir yetkidir; [[bir hakkın kullanılacağını söylemek hiçbir hâlde korkutma sayılmaz]]. Kira bedelinin düşüklüğü en çok aşırı yararlanma sorunudur.",
+     "d": false,
+     "n": "TBK 38/2: hak tehdidiyle aşırı menfaat sağlanırsa korkutma vardır."
+    },
+    {
+     "x": "Vardır. Hakkın kullanılması tehdidi kural olarak korkutma değildir; ama (B) bununla aşırı menfaat sağlamıştır (TBK 38/2). Tehlikenin yakınına yönelmesi yeterlidir.",
+     "d": true,
+     "n": "İstisnayı ve “yakını” unsurunu kurar."
+    },
+    {
+     "x": "Yoktur. Tehlike (C)'nin kendisine değil babasına yöneliktir; [[TBK 38 yalnız sözleşmeyi yapanın kendi malvarlığına yönelik tehdidi kapsar]]. Bu nedenle (C) kirayla bağlıdır.",
+     "d": false,
+     "n": "TBK 38 yakınlara yönelik tehlikeyi de kapsar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay I (02.12.2026)",
+   "b": "b1",
+   "on": "1001 isterken 1004 yazdın, satıcı niyetini bilmiyor. Sözleşme?",
+   "arka": [
+    "1004 üzerinden **kurulmuş**, düzelebilir hükümsüz",
+    "1 yıl içinde iptal (TBK 31/b. 2, 39)",
+    "Kusurluysan olumsuz zararı ödersin (TBK 35)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay I (02.12.2026)",
+   "b": "b1",
+   "on": "Aynı olay; satıcı manzarayı istediğini biliyordu. Sözleşme?",
+   "arka": [
+    "**1001 üzerinden** kurulur (TBK 19/1)",
+    "Teslim istersin, iptale gerek yok"
+   ],
+   "hatirla": "Yanlış ad gerçeği bozmaz."
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay II (02.12.2026)",
+   "b": "b2",
+   "on": "Lokanta için alınan taşınmaza ruhsat çıkmadı. Dayanak?",
+   "arka": [
+    "**Temel yanılması** (TBK 32)",
+    "Mevcut olgu, sübjektif + objektif temel, bilinebilir",
+    "İhtar iptal beyanı, anahtar örtülü irade"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay II (02.12.2026)",
+   "b": "b3",
+   "on": "Satış 5 M, reddedilen teklif 5,5 M, bugünkü değer 4,3 M. Olumsuz zarar?",
+   "arka": [
+    "**1,2 milyon TL** (5,5 − 4,3)",
+    "TBK 35/1: yanılan kusurlu, karşı taraf bilmiyor"
+   ],
+   "hatirla": "Kaçan teklif − bugün."
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay III (02.12.2026)",
+   "b": "b5",
+   "on": "Üçüncü kişi korkuttu, karşı taraf bilmiyor. Bağlı mısın?",
+   "arka": [
+    "**Hayır** (TBK 37/1)",
+    "Hakkaniyetle karşı tarafa tazminat (TBK 37/2)",
+    "Zararını korkutandan haksız fiille istersin"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay III (02.12.2026)",
+   "b": "b6",
+   "on": "Korkutmada bir yıl ne zaman başlar?",
+   "arka": [
+    "Korkutmanın **etkisinin kalktığı** an (TBK 39/1)",
+    "Yanılma ve aldatmada: **öğrenme**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 7",
+   "b": "b4",
+   "on": "Aldatılan sözleşmeyi onadı. Tazminat?",
+   "arka": [
+    "**İsteyebilir** (TBK 39/2)",
+    "Taraf aldattıysa culpa in contrahendo, 10 yıl",
+    "Üçüncü kişi aldattıysa TBK 72"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 8",
+   "b": "b5",
+   "on": "Hak kullanma tehdidi ne zaman korkutmadır?",
+   "arka": [
+    "**Aşırı menfaat** sağlanmışsa (TBK 38/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 9",
+   "b": "b2",
+   "on": "Temel yanılmasının dört şartı?",
+   "arka": [
+    "Geçmiş ya da şimdiki husus",
+    "Sübjektif esaslılık (bilseydi yapmazdı)",
+    "Bilinebilirlik",
+    "Objektif esaslılık (dürüstlük)"
+   ],
+   "hatirla": "Bugün, bilseydi, bilinebilir, dürüstlük."
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 9",
+   "b": "b3",
+   "on": "1500 yerine 1300 yazıldı; reddedilen teklif 1400, yeni alım 1600. İki zarar?",
+   "arka": [
+    "Olumsuz: 1600 − 1400 = **200** (kural)",
+    "Olumlu: 1600 − 1300 = **300** (üst sınır)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 8",
+   "b": "b1",
+   "on": "Zihni kayıt ile latife farkı?",
+   "arka": [
+    "Zihni kayıt: kurulur, yanılmaya **dayanılamaz**",
+    "Latife: karşı taraf haklı ciddiye aldıysa kurulur, yanılmaya **dayanılabilir**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 10",
+   "b": "b4",
+   "on": "Üçüncü kişinin aldatması ne zaman etkili?",
+   "arka": [
+    "Karşı taraf **biliyor ya da bilmeliyse** (TBK 36/2)",
+    "Yardımcı kişi üçüncü kişi sayılmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 11",
+   "b": "b6",
+   "on": "İptal beyanının nitelikleri?",
+   "arka": [
+    "Yenilik doğuran, tek taraflı, varması gerekir",
+    "Şekilsiz, davasız, şartsız, dönülmez",
+    "Geriye etkili; sürekli ilişkide ileriye"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 11",
+   "b": "b6",
+   "on": "1 yıl geçti ama aldatılan henüz ifa etmedi. Ne yapar?",
+   "arka": [
+    "**Daimi def'i** ile ifadan kaçınır (TBK 72/2)"
+   ],
+   "hatirla": ""
+  }
+ ]
+}
