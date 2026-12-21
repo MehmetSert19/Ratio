@@ -137,9 +137,46 @@ function vadeli(key) {
 }
 const vadeliler = d => Object.keys(R.o).filter(k => R.o[k].v && (!d || k.startsWith(d + '/')) && vadeli(k)).sort((a, b) => R.o[a].v - R.o[b].v);
 
+/* ================= PROGRAMA GÖRE PLAN =================
+   D.program: { 'YYYY-AA-GG': [[ders, dk, tür], …] }; tür: c çalış, k kısa blok, t son tekrar, s son okuma, b son bakış.
+   Her bloğa o dersin sıradaki durakları düşer; yapılmayan durak dersin sonraki bloğuna kayar. */
+const gunKey = t => { const d = new Date(t), p = x => String(x).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
+const programGun = t => (D.program || {})[gunKey(t)];
+const programVar = () => !U.oto && !!programGun(Date.now());
+function programPlan() {
+  const bas = gunBas(Date.now()), bugun = gunKey(Date.now()), G = [], Q = {}, tek = {};
+  const yap = k => ((R.o[k] || {}).t || 0) >= bas, ilk = (k, g) => { if (tek[k]) return false; tek[k] = 1; G.push(g); return true; };
+  const v = vadeliler(); if (v.length) G.push({ tip: 'kart', n: v.length, dk: Math.max(2, Math.round(v.length * .6)) });
+  const hazirla = e => {   // dersin gün başındaki kuyruğu ve sınava kadarki temposu
+    if (Q[e.id]) return Q[e.id];
+    const L = e.duraklar.filter(k => { const t = durakBitT(e.id, k.id); return !t || t >= bas; });
+    let kap = 0; for (const g in D.program) if (g >= bugun) D.program[g].forEach(b => { if (b[0] === e.id && (b[2] === 'c' || b[2] === 't')) kap += b[1]; });
+    return (Q[e.id] = { L, hiz: Math.min(1.6, Math.max(1, L.reduce((s, k) => s + k.dk, 0) / Math.max(45, kap))) });
+  };
+  const son = e => {   // duraklar bittiyse sınava dönük iş: deneme, test, yanlışlar, sınav sabahı
+    const y = k => Object.keys(R.o).filter(x => x.startsWith(e.id + '/' + k + '/')), yz = y('yazili'), ts = y('test');
+    if ((!yz.length || yz.some(yap)) && ilk(e.id + 'y', { tip: 'yazili', d: e.id, dk: 45, ok: yz.some(yap) })) return;
+    if (e.test && (!ts.length || ts.some(yap)) && ilk(e.id + 't', { tip: 'test', d: e.id, dk: 30, ok: ts.some(yap) })) return;
+    const n = defterKeys(e.id).length; if (n && ilk(e.id + 'd', { tip: 'defter', d: e.id, n, dk: Math.max(3, n) })) return;
+    ilk(e.id + 's', { tip: 'sabah', d: e.id, dk: 25, ok: yap(e.id + '/sabah/~') });
+  };
+  for (const [d, dk, tur] of programGun(Date.now())) {
+    const e = dersE(d); if (!e || gecti(e)) continue;
+    if (!e.hazir) { ilk(d + 'b', { tip: 'bekle', d, dk }); continue; }
+    const q = hazirla(e);
+    if (tur === 'b') { ilk(d + 's', { tip: 'sabah', d, dk: 25, ok: yap(d + '/sabah/~') }); const n = defterKeys(d).length; if (n) ilk(d + 'd', { tip: 'defter', d, n, dk: Math.max(3, n) }); continue; }
+    if (!q.L.length) { son(e); continue; }
+    const hedef = tur === 'k' ? 1 : dk * q.hiz;
+    for (let t = 0; q.L.length && t < hedef - 20 || !t;) { const k = q.L.shift(); if (!k) break; t += k.dk; G.push({ tip: 'durak', d, k, dk: k.dk, ok: durakN(d, k.id) === 5 }); }
+  }
+  const y = programGun(bas + GUN * 1.5);
+  return { G, program: true, yarin: y ? [...new Set(y.map(b => b[0]))].filter(d => dersE(d) && T(dersE(d)) > bas + GUN).map(kisa) : [] };
+}
+
 /* ================= GÜNLÜK PLAN =================
    Yalnız sınav tarihleri ve ilerleme. Gün başındaki duruma göre kurulur; bugün bitenler listede tikli kalır. */
 function plan() {
+  if (programVar()) return programPlan();
   const bas = gunBas(Date.now()), G = [];
   const L = D.dersler.filter(e => e.hazir && !gecti(e)).map(e => ({ e, g: gunFark(T(e)), kal: e.duraklar.filter(k => { const t = durakBitT(e.id, k.id); return !t || t >= bas; }) }));
   const v = vadeliler(); if (v.length) G.push({ tip: 'kart', n: v.length, dk: Math.max(2, Math.round(v.length * .6)) });
@@ -172,6 +209,8 @@ function gorevAd(g) {
   const a = kisa(g.d);
   if (g.tip === 'sabah') return { a: a + ': Sınav sabahı', x: 'Sayılar, maddeler, karıştırılanlar', href: `#kamp-${g.d}-sabah` };
   if (g.tip === 'defter') return { a: a + ': yanlışların', x: g.n + ' soru', act: `data-act="km-defter-coz" data-d="${g.d}"` };
+  if (g.tip === 'test') return { a: a + ': test denemesi', x: 'Süreli, her şıkkın gerekçesiyle', href: `#kamp-${g.d}-test` };
+  if (g.tip === 'bekle') return { a, x: 'Kampı hazırlanıyor; şimdilik Dersler’deki konulardan çalış', href: `#ders-${g.d}` };
   if (g.tip === 'yazili') return { a: a + ': yazılı deneme', x: 'Süreli, ölçütle puanlanır', href: `#kamp-${g.d}-yazili` };
   const n = durakN(g.d, g.k.id), u = U.d[g.d + '/' + g.k.id];
   return { a: `${a} ${g.k.no}. durak`, x: g.k.ad, href: `#kamp-${g.d}-${g.k.id}`, sur: n > 0 && n < 5 || !!(u && u.wi) };
@@ -342,9 +381,11 @@ function vAna() {
   };
   return `<section class="km km-ana"><header class="km-ust"><h1 class="eyebrow">Vize Kampı</h1>${ilk ? `<p class="km-say"><span data-kalan="${T(ilk)}" class="tnum">${kalanAd(T(ilk))}</span></p><p class="km-sayx">${ayni.map(e => `<b>${esc(kisa(e.id))}</b> ${e.sinav.slice(11, 16)}`).join(', ')} · ${fmtDate(new Date(ilk.sinav), { day: 'numeric', month: 'long', weekday: 'long' })}</p>` : '<p class="km-say">Vizeler bitti</p><p class="km-sayx">Kamp burada durur; finalde tekrar için açabilirsin.</p>'}</header>
     <div class="km-iki-s"><div>
-    ${pl.G.length ? `<section class="card km-plan" aria-label="Bugünün planı"><div class="km-ph"><h2>Bugün</h2><span class="muted small tnum">${kalan.length ? 'yaklaşık ' + (dk >= 60 ? Math.floor(dk / 60) + ' sa ' + (dk % 60 ? dk % 60 + ' dk' : '') : dk + ' dk') : 'tamamlandı'}</span></div>
+    ${pl.G.length ? `<section class="card km-plan" aria-label="Bugünün planı"><div class="km-ph"><h2>Bugün${pl.program ? '<span class="km-pet">programına göre</span>' : ''}</h2><span class="muted small tnum">${kalan.length ? 'yaklaşık ' + (dk >= 60 ? Math.floor(dk / 60) + ' sa ' + (dk % 60 ? dk % 60 + ' dk' : '') : dk + ' dk') : 'tamamlandı'}</span></div>
       <ol>${pl.G.map(g => { const a = gorevAd(g), ic = `<span class="km-gt${g.ok ? ' ok' : g === nx ? ' akt' : ''}">${g.ok ? ik('tik') : ''}</span><span class="km-gm"><b>${esc(a.a)}</b><span>${esc(a.x)}</span></span><span class="tnum muted small">${g.dk} dk</span>`; return `<li${g.ok ? ' class="ok"' : ''}>${a.href ? `<a href="${a.href}">${ic}</a>` : `<button ${a.act}>${ic}</button>`}</li>`; }).join('')}</ol>
       ${nx ? (na.href ? `<a class="btn pri km-gen" href="${na.href}">${na.sur ? 'Devam et' : 'Başla'}</a>` : `<button class="btn pri km-gen" ${na.act}>Başla</button>`) : '<p class="km-bitti">Bugünün planı bitti. Dinlenmek de çalışmanın parçası.</p>'}
+      ${pl.program && pl.yarin.length ? `<p class="small muted km-yarin">Yarın: ${pl.yarin.map(esc).join(', ')}</p>` : ''}
+      ${programGun(Date.now()) ? `<button class="km-link small" data-act="km-oto">${U.oto ? 'Çalışma programıma göre sırala' : 'Yalnız sınav tarihine göre sırala'}</button>` : ''}
       ${pl.tempo > 4 ? `<p class="small muted">Bütün duraklara yetişmek için günde ${Math.ceil(pl.tempo)} durak gerekiyor. Önce ağırlığı yüksek (üç noktalı) durakları bitir.</p>` : ''}</section>` : ''}
     <div class="km-hiz"><button data-act="km-bes">${ik('simsek')}<span><b>5 dakikam var</b><span>8 soruluk karışık tur</span></span></button><a href="#kamp-defter">${ik('defter')}<span><b>Yanlış defterim</b><span class="tnum">${nd ? nd + ' soru' : 'boş'}</span></span></a></div>
     </div><section class="km-dersler" aria-label="Dersler"><h2>Sınav sırasıyla dersler</h2><ul>${gel.concat(gec).map(satir).join('')}</ul></section></div></section>`;
@@ -600,6 +641,7 @@ function bolumeGit(k) {
 function yerinde(key) { const el = document.querySelector(`.km-metin [data-oge="${key}"]`), B = bul(key); if (el && B) { el.innerHTML = yoklaIc(key, B.x, durum(key)); return true; } return false; }
 Object.assign(ACT, {
   'km-yeniden': () => { dHata = false; for (const k in pHata) delete pHata[k]; render(); },
+  'km-oto': () => { U.oto = U.oto ? 0 : 1; uiYaz(); render(); },
   'km-vade': () => turBasla('Vadesi gelen kartlar', '#kamp', vadeliler().slice(0, 40)),
   'km-bes': () => besTur(),
   'km-deste': el => deste(el.dataset.v),

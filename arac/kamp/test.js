@@ -143,6 +143,25 @@ async function hesap(b, url) {
     g(1); o.plan = T.plan().G.map(x => x.tip + ':' + (x.d || '')); return o;
   });
   ok(r.bir, 'birleştirme'); ok(r.uc === 3 && r.zor === 1 && r.alti === 6 && r.sikis === 2 && r.iki === 1 && r.bir1[0] === null && r.bir1[1] === 1, 'aralık ' + JSON.stringify(r)); ok(r.son2 && !r.son10, 'son iki gün'); ok(r.plan.includes('sabah:medeni') && !r.plan.some(x => /maliye|durak/.test(x)), 'sınav öncesi plan ' + r.plan);
+  /* çalışma programı: gerçek paketle, tarihleri ileri sararak bütün günler gezilir; her ders kendi bloklarında biter */
+  const gercek = JSON.parse(fs.readFileSync(path.join(ROOT, 'paket', 'kamp.json'), 'utf8'));
+  if (gercek.program) {
+    const s2 = await pg.evaluate(D2 => {
+      const T = window.RATIO_KAMP_T, D = T.D(), R = T.R(), U = T.U(), N = Date.now, son = {}, sira = []; Object.assign(D, D2); R.o = {}; U.oto = 0; const bos = [];
+      for (const g of Object.keys(D2.program).sort()) {
+        const t0 = new Date(g + 'T07:00').getTime(); Date.now = () => t0; const pl = T.plan();
+        if (!pl.program) { bos.push(g); continue; } if (!pl.G.length) bos.push(g + ' boş');
+        sira.push(g.slice(5) + ' ' + pl.G.map(x => (x.d || '') + '·' + x.tip + (x.k ? x.k.no : '')).join(' '));
+        if (g < '2026-12-22') continue;
+        pl.G.forEach(x => { if (x.k) { for (let i = 1; i < 6; i++) R.o[`${x.d}/${x.k.id}/~${i}`] = { t: t0 + 36e5, d: 1 }; son[x.d] = g; } if (x.tip === 'yazili') R.o[x.d + '/yazili/y1'] = { t: t0 + 36e5, p: 70 }; if (x.tip === 'test') R.o[x.d + '/test/s1'] = { t: t0 + 36e5, p: 70 }; });
+        const pl2 = T.plan(); if (pl2.G.length !== pl.G.length || pl2.G.some((x, i) => x.k && !x.ok)) bos.push(g + ' tikli liste değişti');
+      }
+      Date.now = N; const eks = D2.dersler.filter(e => e.hazir && e.duraklar.some(k => !R.o[`${e.id}/${k.id}/~5`])).map(e => e.id);
+      return { bos, eks, son, sira, sinav: Object.fromEntries(D2.dersler.map(e => [e.id, e.sinav.slice(0, 10)])) };
+    }, gercek);
+    if (process.argv.includes('--program')) console.log(s2.sira.join('\n'), s2.son);
+    ok(!s2.bos.length, 'program boş gün ' + s2.bos); ok(!s2.eks.length, 'programda bitmeyen ders ' + s2.eks); ok(Object.keys(s2.son).every(d => s2.son[d] < s2.sinav[d]), 'durak sınav gününe kaldı ' + JSON.stringify(s2.son));
+  }
   await ctx.close();
 }
 /* eşlik (sahte bulut belgesi), yedekten geri alma, çevrimdışı açılış */
