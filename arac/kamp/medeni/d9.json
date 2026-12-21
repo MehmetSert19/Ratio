@@ -1,0 +1,1250 @@
+{
+ "id": "d9",
+ "no": 9,
+ "ad": "Kişilik hakkı, ad, hısımlık, yerleşim yeri",
+ "alt": "Bir kişilik ihlalinde açılacak davaları şartlarıyla sayabilecek, derece ve yerleşim yeri sorularını çözebileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Panodan billboarda",
+   "x": "Kulübün istedi, fotoğraf çektirdin: “Yalnız duvardaki başarı panosu için.” Üç ay sonra şehrin her yerinde yüzün var, altında bir enerji içeceği sloganı. Şirket 3 milyon kazanmış. Üstelik “izin var sanıyorduk” diyorlar. Ne isteyebilirsin?",
+   "c": "Reklamın durdurulmasını, kazancın sana verilmesini ve manevi tazminatı: rızan yalnız pano içindi (TMK 24, 25)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Kişilik hakkına saldırı: hangi dava?",
+   "adim": [
+    {
+     "s": "Hukuka uygunluk sebebi var mı?",
+     "e": "Dava yok",
+     "h": "devam"
+    },
+    {
+     "s": "Saldırı başladı mı?",
+     "e": "devam",
+     "h": "Ciddi tehlike varsa önleme"
+    },
+    {
+     "s": "Saldırı sürüyor mu?",
+     "e": "Durdurma",
+     "h": "Etkisi sürüyorsa tespit"
+    },
+    {
+     "s": "Zarar ya da kazanç doğdu mu?",
+     "e": "Tazminat ya da kazancın devri",
+     "h": "Yalnız koruyucu dava"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Gazete, seans notlarının gelecek hafta yayımlanacağını duyurdu. Bugün hangi davayı açarsın?",
+    "o": [
+     "Tazminat",
+     "Tespit",
+     "Önleme",
+     "Beklemem gerekir"
+    ],
+    "a": 2,
+    "x": "Saldırı başlamadı ama ciddi tehlike var: önleme davası (TMK 25/I). Kusur ve zarar aranmaz.",
+    "b": "b3"
+   },
+   {
+    "id": "w2",
+    "t": "esle",
+    "s": "Saldırının aşamasını davayla eşleştir",
+    "c": [
+     [
+      "Yaklaşıyor",
+      "Önleme"
+     ],
+     [
+      "Sürüyor",
+      "Durdurma"
+     ],
+     [
+      "Bitti, etkisi kaldı",
+      "Tespit"
+     ],
+     [
+      "Fail para kazandı",
+      "Kazancın devri"
+     ]
+    ],
+    "x": "ÖDT: Önle, Durdur, Tespit et. Kazanç için vekâletsiz iş görme.",
+    "b": "b3"
+   },
+   {
+    "id": "w3",
+    "t": "dy",
+    "s": "Bir sözleşmeyi özgür iradenle imzaladıysan, seni 20 yıl bağlasa da geçerlidir.",
+    "d": false,
+    "x": "Kişi kendine karşı da korunur: aşırı bağlanma TMK 23/II’ye aykırıdır.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "fazla",
+    "s": "Hangisi için rıza tek başına yetmez?",
+    "o": [
+     "Fotoğrafının panoya asılması",
+     "Kan bağışı",
+     "Kalbinin sağken nakledilmesi",
+     "Ameliyat"
+    ],
+    "a": 2,
+    "x": "Hayati organ bağışlanamaz (ONK 8). Hayat üzerinde rıza geçerli değildir.",
+    "b": "b1"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Kardeşin ile sen ____ derece kan hısımısın.",
+    "a": "2.",
+    "o": [
+     "1.",
+     "2.",
+     "3."
+    ],
+    "x": "Bir doğum ana babaya, bir doğum kardeşe: iki doğum, 2. derece (TMK 17).",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "dy",
+    "s": "Boşanınca eski kayınvalidenle hısımlığın biter.",
+    "d": false,
+    "x": "Kayın hısımlığı evlilik bitse de sürer (TMK 18/II).",
+    "b": "b5"
+   },
+   {
+    "id": "w7",
+    "t": "sec",
+    "s": "Vesayet altındaki kişinin yerleşim yeri neresidir?",
+    "o": [
+     "Vasinin evi",
+     "Doğduğu yer",
+     "Vesayet makamının bulunduğu yer",
+     "Hastane"
+    ],
+    "a": 2,
+    "x": "Vesayet makamı sulh hukuk mahkemesidir; onun bulunduğu yerdir (TMK 21/II).",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Bildirim sürelerini uzundan kısaya diz",
+    "o": [
+     "Yurt dışında doğum: 60 gün",
+     "Türkiye’de doğum: 30 gün",
+     "Yer değiştirme: 20 gün",
+     "Ölüm ve evlenme: 10 gün"
+    ],
+    "x": "30 · 20 · 10; yurt dışı doğum iki katı.",
+    "b": "b7"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Adını daha modern bulduğun bir adla değiştirmek haklı sebeptir.",
+    "d": false,
+    "x": "Beğenmemek yetmez. Çevrende başka adla tanınmak ise haklı sebep sayılır (TMK 27).",
+    "b": "b4"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kişilik hakkı ve vücut bütünlüğü",
+   "k": [
+    28
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kişilik hakkı, kişisel değerler üzerindeki mutlak, devredilemez ve vazgeçilemez haktır; vücuda müdahale kural olarak rıza ister.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kanun değerleri tek tek saymaz; **tek ve genel** bir kişilik hakkı tanır (çerçeve hüküm: TMK 24, TBK 58). Beş niteliği: **şahısvarlığı** hakkı · **mutlak** · kişiye sıkı bağlı · **devredilemez** · **vazgeçilemez**. Temel haklar özel kişiler arasında da etkilidir (AY 11/I)."
+    },
+    {
+     "t": "p",
+     "x": "**Tıbbi müdahale**: rıza **somut, serbest, aydınlatılmış** olmalı. Acil durumda aranmayabilir. Hasta tedaviyi reddedebilir. **Ötanazi yasaktır** (HHY 13)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Organ bağışı",
+      "Kural"
+     ],
+     "sat": [
+      [
+       "Yaş, ehliyet",
+       "**18** yaş ve ayırt etme gücü (ONK 5); 17’sinde evlenip ergin olan bağışlayamaz"
+      ],
+      [
+       "Şekil",
+       "**Yazılı** rıza (saç, deri, kan dahil) (ONK 6)"
+      ],
+      [
+       "Yasak",
+       "**Hayati organ** (ONK 8)"
+      ],
+      [
+       "Vazgeçme",
+       "Rıza geri alınır; ne ifa ne tazminat istenir (TMK 23/III)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Cinsiyet değişikliği** (TMK 40): 18 yaş, evli olmama, sağlık kurulu raporu, mahkeme izni. Üreme yeteneğinden yoksunluk şartını AYM 2017’de iptal etti."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 23/III",
+     "b": "Biyolojik madde ve organ",
+     "x": "İnsan kökenli madde alınması, aşılanması ve nakli yazılı rızayla olur; rıza veren ifaya zorlanamaz, tazminat ödemez."
+    },
+    {
+     "m": "TMK 40",
+     "b": "Cinsiyet değişikliği",
+     "x": "On sekiz yaşını doldurmuş, evli olmayan kişi raporla mahkemeden izin alır; ameliyattan sonra sicil düzeltilir."
+    }
+   ],
+   "karistirma": [
+    "Hukuka uygunluk **sorumsuzluk değildir**: rızayla yapılan ameliyatta da kusurlu hekim sorumludur."
+   ],
+   "kanca": "Mutlak, bağlı, devredilmez, vazgeçilmez.",
+   "sinav": "",
+   "yokla": {
+    "q": "17 yaşında evlenip ergin olan kişi böbreğini bağışlayabilir mi?",
+    "c": "Hayır; ONK 5 erginlik değil 18 yaş arar."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "TMK 23 ve 24: kendine karşı, başkasına karşı",
+   "k": [
+    30,
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "TMK 23 kişiyi kendi sözleşmesine karşı, TMK 24 başkasının saldırısına karşı korur; saldırı, uygunluk sebebi yoksa hukuka aykırıdır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki koruma hattı",
+     "sol": "TMK 23",
+     "sag": "TMK 24",
+     "sat": [
+      [
+       "Tehlike kimden?",
+       "Kişinin kendi işleminden",
+       "Üçüncü kişiden"
+      ],
+      [
+       "Örnek",
+       "20 yıl feshedilemez menajerlik",
+       "Fotoğrafın izinsiz reklamda kullanılması"
+      ],
+      [
+       "Yaptırım",
+       "Kesin hükümsüzlük (TBK 27)",
+       "Koruyucu davalar + tazminat"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**TMK 23**: hak ve fiil ehliyetinden **kısmen de** vazgeçilemez; özgürlükler hukuka ya da ahlâka aykırı sınırlanamaz. “Ömür boyu evlenmeyeceğim” taahhüdü ve **boğazlama sözleşmeleri** hükümsüzdür."
+    },
+    {
+     "t": "p",
+     "x": "**Hukuka uygunluk sebepleri** (24/II, dört): **rıza** · üstün **özel** yarar · üstün **kamu** yararı · **kanunun verdiği yetki**. İddia eden ispatlar. Rızanın **kapsamı ve amacı** aşılırsa aykırılık sürer."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hayat alanı",
+      "İçeriği"
+     ],
+     "sat": [
+      [
+       "**Kamuya açık**",
+       "Herkesin bilebileceği olaylar"
+      ],
+      [
+       "**Özel alan**",
+       "Sınırlı kişilerin bilmesi istenen olaylar"
+      ],
+      [
+       "**Gizlilik alanı**",
+       "Yalnız açıklananların bildiği; öğrenmek bile ihlal"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Basın** için dört sınır: **gerçeklik, kamu yararı, toplumsal ilgi, güncellik**; anlatım ölçülü olmalı. **Resim** rızayla yayımlanır (**FSEK 86**); kalabalıkta ayrıntı olan kişi için rıza aranmaz. **Boykot** kural olarak aykırıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 23/I–II",
+     "b": "Kişinin kendine karşı korunması",
+     "x": "Kimse hak ve fiil ehliyetinden kısmen de olsa vazgeçemez; özgürlüklerinden vazgeçemez, onları hukuka ya da ahlâka aykırı sınırlayamaz."
+    },
+    {
+     "m": "TMK 24",
+     "b": "Saldırıya karşı koruma",
+     "x": "Kişilik hakkına yapılan her saldırı; rıza, üstün özel ya da kamusal yarar veya kanunun verdiği yetki yoksa hukuka aykırıdır."
+    }
+   ],
+   "karistirma": [
+    "Hak ehliyetinden vazgeçme yasaktır; **doğmuş** bir haktan vazgeçme mümkündür.",
+    "Basının iyiniyeti aykırılığı kaldırmaz, yalnız tazminatı engeller.",
+    "Tacirin mallarını kötülemek kişilik ihlali değil **haksız rekabettir**."
+   ],
+   "kanca": "23 aynadaki tehlike, 24 kapıdaki.",
+   "sinav": "Okul pratiği: “Sözleşmeyi özgür iradesiyle imzaladı” savunmasını değerlendir.",
+   "yokla": {
+    "q": "Eleştiri ne zaman hukuka uygundur?",
+    "c": "Gerçek olaylara dayanıyor ve haysiyet kırıcı değilse; yazının bütünü ve orta okuyucu esas alınır."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "TMK 25: hangi dava, hangi şart?",
+   "k": [
+    30
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Saldırının aşaması davayı belirler; koruyucu davalarda kusur ve zarar aranmaz, tazminatta aranır, kazancın devrinde zarar aranmaz.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Dava",
+      "Ne zaman?",
+      "Kusur / zarar"
+     ],
+     "sat": [
+      [
+       "**Önleme**",
+       "Ciddi ve yakın tehlike",
+       "Aranmaz"
+      ],
+      [
+       "**Durdurma**",
+       "Saldırı sürüyor",
+       "Aranmaz"
+      ],
+      [
+       "**Tespit**",
+       "Bitti, etkisi sürüyor",
+       "Aranmaz"
+      ],
+      [
+       "**Maddi tazminat**",
+       "Malvarlığı zararı",
+       "İkisi de aranır"
+      ],
+      [
+       "**Manevi tazminat** (TBK 58)",
+       "Manevi zarar",
+       "Zarar ve hâkim görüşe göre kusur"
+      ],
+      [
+       "**Kazancın devri** (TBK 530)",
+       "Fail kazandı",
+       "Zarar yok; kusur tartışmalı"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Kararın **yayımı** ya da bildirimi istenebilir; hâkim re’sen veremez (25/II).",
+      "**Manevi tazminat** istemi karşı tarafça **kabul edilmedikçe devredilemez**; mirasbırakan **ileri sürmedikçe** mirasçıya geçmez (**25/IV**).",
+      "Yetki: **davacının ya da davalının** yerleşim yeri (25/V). Görev: asliye hukuk.",
+      "Manevi tazminatta davacı yalnız **para** ister; hâkim kınama ya da yayım da seçebilir (TBK 58/II) ama miktarı aşamaz."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kazanç sınırı**: kişi o kazancı kendisi elde edebilecekse maddi tazminat; istemediği ya da elde edemeyeceği kazançta **vekâletsiz iş görme**. Yazar 5.000 basacakken fail 25.000 satarsa: 5.000 tazminat, 20.000 kazanç devri; aynı adet iki kez istenmez."
+    },
+    {
+     "t": "p",
+     "x": "**Tartışmalar**: kazancın devrinde bir görüş kusur aramaz, Antalya **kötüniyet** arar. Mümeyyiz küçüğün maddi tazminat ve kazanç davasını Serozan’a göre kendisi açar; karşı görüş temsilcinin iznini arar."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 25/I",
+     "b": "Koruyucu davalar",
+     "x": "Davacı; tehlikenin önlenmesini, süren saldırıya son verilmesini, sona ermiş ama etkisi süren saldırının hukuka aykırılığının tespitini ister."
+    },
+    {
+     "m": "TMK 25/III–IV",
+     "b": "Tazminat, kazanç, geçiş",
+     "x": "Maddi ve manevi tazminat ile kazancın verilmesi istemi saklıdır. Manevi tazminat istemi kabul edilmedikçe devredilemez, ileri sürülmedikçe mirasçılara geçmez."
+    },
+    {
+     "m": "TBK 58",
+     "b": "Manevi tazminat",
+     "x": "Kişilik hakkı zedelenen, manevi zararına karşılık bir miktar para ister; hâkim başka bir giderim de seçebilir ya da ekleyebilir."
+    }
+   ],
+   "karistirma": [
+    "Önleme davasıyla birlikte aynı saldırı için tazminat istenmez: zarar henüz yoktur.",
+    "Ölenin yakınları **kendi** kişilik haklarına dayanarak da dava açabilir (TBK 56)."
+   ],
+   "kanca": "ÖDT: Önle, Durdur, Tespit et.",
+   "sinav": "Okul pratiği: “(A)’nın (E)’ye karşı başvurabileceği hukuki imkânlar?” Davaları tek tek, şartıyla yaz.",
+   "yokla": {
+    "q": "Reklam sürüyor ve fail 3 milyon kazandı. Hangi istemler?",
+    "c": "Durdurma, önleme, kararın yayımı, kazancın devri, manevi tazminat."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Ad ve korunması",
+   "k": [
+    31
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Ad kişiyi ayırır ve belirler; haksız kullanılırsa TMK 26, değiştirilmesi için haklı sebeple TMK 27 uygulanır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Korunma** (TMK 26): çekişmede **tespit**; haksız kullanmada **durdurma, önleme, tazminat**.",
+      "**Değiştirme** (TMK 27): **haklı sebep** + mahkeme kararı (asliye hukuk). Kaydedilir ve ilân edilir. Zarar gören öğrenmeden **1 yıl** içinde itiraz eder. **Kişisel durum değişmez**.",
+      "**Haklı sebep**: başka adla tanınmak, küçük düşürücü ad, karışıklık. **Değil**: beğenmemek, modern ad istemek."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soyadı",
+      "Kural"
+     ],
+     "sat": [
+      [
+       "Evlilik içi çocuk",
+       "Ailenin soyadı (TMK 321)"
+      ],
+      [
+       "Evlenen kadın",
+       "Kocanın soyadı; önünde önceki soyadını kullanabilir (TMK 187)"
+      ],
+      [
+       "Boşanan kadın",
+       "Önceki soyadına döner; menfaati var ve kocaya zarar yoksa hâkim **izin vermek zorundadır** (**TMK 173**)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Müstear ad**: kişi kendisi seçer, gerçek adını gizler (FSEK 11). Ayırt edici olmuşsa **TMK 26** korur. **Lakap**: başkaları takar. Komşunun adını köpeğe takmak hâkim görüşe göre haksız kullanmadır (Ataay: TMK 25)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 26",
+     "b": "Adın korunması",
+     "x": "Adının kullanılması çekişmeli olan hakkının tespitini; adı haksız kullanılan buna son verilmesini, kusur varsa tazminat isteyebilir."
+    },
+    {
+     "m": "TMK 27",
+     "b": "Adın değiştirilmesi",
+     "x": "Ad ancak haklı sebeple hâkimden istenerek değiştirilir; kişisel durumu etkilemez; zarar gören bir yıl içinde dava açabilir."
+    }
+   ],
+   "karistirma": [
+    "**Değiştirme**: kütükte doğru yazılmış adın yerine yenisi. **Düzeltme**: yalnız yanlış yazılmış ad."
+   ],
+   "kanca": "Müstear kendinden, lakap başkasından.",
+   "sinav": "",
+   "yokla": {
+    "q": "Boşanan kadın eski eşinin soyadını hangi şartla taşır?",
+    "c": "Menfaati varsa ve kocaya zarar gelmiyorsa, hâkim izniyle."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Hısımlık",
+   "k": [
+    32
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Hısımlık kan, evlenme ya da evlât edinmeyle doğar; derece, hısımları bağlayan doğum sayısıdır (TMK 17).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Nasıl doğar?",
+      "Örnek ve derece"
+     ],
+     "sat": [
+      [
+       "**Kan**, üstsoy-altsoy",
+       "Biri ötekinden gelir",
+       "Ana-baba **1.**, büyükanne 2."
+      ],
+      [
+       "**Kan**, yansoy",
+       "Ortak kökten gelir",
+       "Kardeş **2.**, amca ve yeğen **3.**, kuzen 4."
+      ],
+      [
+       "**Kayın**",
+       "Evlenmeyle (TMK 18)",
+       "Eşin kardeşi 2. derece"
+      ],
+      [
+       "**Evlât edinme**",
+       "Mahkeme kararıyla",
+       "Evlât edinen ile evlâtlık ve altsoyu"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Eşler birbirinin **hısımı değildir**.",
+      "Kayın hısımlığı evlilik bitse de **sürer**; ama sonradan **yenisi kurulmaz**.",
+      "Evlâtlık evlât edinene mirasçı olur; **evlât edinen evlâtlığa olamaz**. Evlâtlık kendi kan hısımlarının mirasçısı kalır."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sonuç",
+      "Sınır"
+     ],
+     "sat": [
+      [
+       "Evlenme yasağı (TMK 129)",
+       "Üstsoy-altsoy sınırsız; yansoy **3. derece**"
+      ],
+      [
+       "Mirasçılık",
+       "Eş, evlâtlık ve devlet dışında yalnız kan hısımları"
+      ],
+      [
+       "Dernekte oy yasağı (TMK 82)",
+       "Kendisi, eşi, üstsoyu, altsoyu"
+      ],
+      [
+       "Hâkim (HMK 34, 36)",
+       "3. dereceye kadar bakamaz; 4. dereceye kadar ret"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 17",
+     "b": "Kan hısımlığı",
+     "x": "Derece, hısımları birbirine bağlayan doğum sayısıyla belli olur."
+    },
+    {
+     "m": "TMK 18",
+     "b": "Kayın hısımlığı",
+     "x": "Eşlerden birinin kan hısımları, ötekinin aynı tür ve derecede kayın hısımı olur; evliliğin bitmesi hısımlığı kaldırmaz."
+    }
+   ],
+   "karistirma": [
+    "Bizde **Roma sistemi**: iki koldaki bütün doğumlar sayılır. **Kilise ve Cermen** sistemi yalnız ortak soya kadar sayar."
+   ],
+   "kanca": "Yukarı çık, aşağı in, doğumları say.",
+   "sinav": "“Amcanla kaçıncı derece hısımsın, hangi sistemle?”",
+   "yokla": {
+    "q": "Kuzenler neden evlenebilir?",
+    "c": "4. derece yansoydurlar; yasak 3. dereceye kadardır."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Yerleşim yeri",
+   "k": [
+    33
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Yerleşim yeri, sürekli kalma niyetiyle oturulan yerdir (TMK 19); velâyet ve vesayet altındakilerinkini kanun belirler.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "İlke",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "**Teklik** (19/II)",
+       "Aynı anda tek yer; **ticari ve sınai kuruluşlar** hariç"
+      ],
+      [
+       "**Zorunluluk** (20)",
+       "Herkesin bir yeri vardır; belli değilse oturduğu yer"
+      ],
+      [
+       "**Süreklilik** (20)",
+       "Yenisi edinilene kadar **eskisi** devam eder"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Kimin yerleşim yeri neresi?",
+     "kok": "Kişi",
+     "dal": [
+      {
+       "b": "Bağımsız kişi",
+       "x": "Sürekli kalma niyetiyle oturduğu yer"
+      },
+      {
+       "b": "Velâyetteki çocuk",
+       "x": "Ana babanın ortak yeri; yoksa yanında kaldığı ebeveynin yeri"
+      },
+      {
+       "b": "Vesayetteki kişi",
+       "x": "Vesayet makamının bulunduğu yer"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yerleşme niyeti irade açıklaması değil **hukuki fiildir**. Okul, hastane, cezaevi **kendiliğinden** yerleşim yeri olmaz (**TMK 22**). Evli kadın **ayrı** yerleşim yeri edinebilir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 19",
+     "b": "Tanım ve teklik",
+     "x": "Yerleşim yeri bir kimsenin sürekli kalma niyetiyle oturduğu yerdir; aynı anda birden fazla olamaz."
+    },
+    {
+     "m": "TMK 21",
+     "b": "Yasal yerleşim yeri",
+     "x": "Velâyetteki çocuğunki ana babanın, vesayet altındakininki vesayet makamının bulunduğu yerdir."
+    }
+   ],
+   "karistirma": [
+    "Vesayette **vasinin evini** yazmak sık hatadır.",
+    "Alman hukuku birden fazla yerleşim yerine izin verir (BGB § 7); bizde teklik vardır."
+   ],
+   "kanca": "Tek, zorunlu, sürekli.",
+   "sinav": "Test: “Yerini terk eden ama yenisini edinmeyen kişi?” Eski yer sürer.",
+   "yokla": {
+    "q": "Üniversite için şehir değiştiren öğrencinin yerleşim yeri değişir mi?",
+    "c": "Kendiliğinden değişmez; orada sürekli kalma niyeti varsa değişir."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Kişisel durum sicili",
+   "k": [
+    34
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Doğum, ölüm, evlenme gibi hâllerin yazıldığı resmî sicildir; yanlış tutulmasından devlet kusursuz sorumludur (TMK 38).",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Kayıt resmî belgedir ama **kesin delil değildir**: aksi ispatlanana kadar geçerlidir (TMK 7).",
+      "Kayıtlar **gizlidir**; mahkemeler bunun dışındadır.",
+      "Devlet **doğrudan ve kusursuz** sorumludur, kusurlu memura **rücu** eder. Dava sicilin tutulduğu yer mahkemesinde açılır."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İşlem",
+      "Ne?",
+      "Mahkeme"
+     ],
+     "sat": [
+      [
+       "Kayıt **düzeltme** (NHK 35)",
+       "Anlamı değiştiren düzeltme",
+       "**Gerekir**"
+      ],
+      [
+       "**Maddi hata** (NHK 38)",
+       "Belgede doğru, kütükte yanlış",
+       "**Gerekmez**"
+      ],
+      [
+       "Kayıt **iptali** (NHK 40)",
+       "Usule aykırı belge",
+       "**Gerekir**"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "ad": "Bildirim süreleri (gün)",
+     "sat": [
+      {
+       "b": "Yurt dışında doğum",
+       "n": 60,
+       "x": "60 gün"
+      },
+      {
+       "b": "Türkiye’de doğum",
+       "n": 30,
+       "x": "30 gün"
+      },
+      {
+       "b": "Yer değiştirme",
+       "n": 20,
+       "x": "20 gün"
+      },
+      {
+       "b": "Ölüm, evlenme, tanıma, evlât edinme",
+       "n": 10,
+       "x": "10 gün"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 38",
+     "b": "Devletin sorumluluğu",
+     "x": "Kişisel durum sicilinin tutulmasından doğan zarardan devlet sorumludur; kusurlu görevliye rücu eder."
+    }
+   ],
+   "karistirma": [
+    "Ölüm karinesinde kayıt **mülki amirin emriyle** düşülür; gaiplikte **mahkeme** kararını bildirir.",
+    "Yer değiştirme bildirimi düzen kuralıdır: yapılmasa da yeni yer yerleşim yeridir."
+   ],
+   "kanca": "30 · 20 · 10.",
+   "sinav": "",
+   "yokla": {
+    "q": "Belgede “Ayşe”, kütükte “Ayşa” yazıyor. Dava gerekir mi?",
+    "c": "Hayır; maddi hatadır, nüfus müdürlüğü düzeltir (NHK 38)."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 1 (09.12.2026)",
+   "b": "b2",
+   "baslik": "Yirmi yıllık menajerlik",
+   "olay": "Millî yüzücü (A), (M) A.Ş. ile sözleşme imzalar: 20 yıl yalnız (M) temsil edecek, (A) hiçbir sebeple feshedemeyecek, (M) dilediğinde feshedecektir. (A) süre boyunca evlenmeyecek, izinsiz sosyal medya paylaşımı yapmayacak, yarışma dönemlerinde gece hayatına katılmayacaktır.",
+   "sorular": [
+    {
+     "s": "(M)’nin sözleşmeye uyulmasını istemesi yerinde mi?",
+     "kural": "Kimse özgürlüğünü hukuka ya da ahlâka aykırı sınırlayamaz (TMK 23/II); aykırı kayıt hükümsüzdür (TBK 27).",
+     "uygula": "20 yıl tek taraflı feshedilemez münhasırlık, evlenmeme ve mutlak paylaşım yasağı aşırı bağlanmadır. Yarışma dönemiyle sınırlı gece hayatı kaydı makul sayılabilir.",
+     "sonuc": "İstem yerinde değildir. “Özgür iradeyle imzaladı” savunması emredici sınırı aşamaz.",
+     "dikkat": "Bütün kayıtları aynı kefeye koyma; makul olanı ayır."
+    }
+   ],
+   "akil": "Süre + tek yanlı fesih + özel hayat = aşırı bağlanma."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 2 (09.12.2026)",
+   "b": "b3",
+   "baslik": "Pano için verilen fotoğraf reklamda",
+   "olay": "Millî yüzücü (A), fotoğrafının yalnız kulüp panosuna asılmasına izin verir. Kulüp fotoğrafı sponsoru (E) A.Ş.’ye verir. (E) onu reklamlarında kullanır; reklam sürmektedir ve 3.000.000 TL kazanç sağlamıştır. (A) reklamda yer almak istemediğini açıklamıştır.",
+   "sorular": [
+    {
+     "s": "Kullanım hukuka aykırı mı, (A) ne isteyebilir?",
+     "kural": "Rızanın kapsamı aşılırsa saldırı hukuka aykırıdır (TMK 24). Davalar TMK 25, TBK 58, TBK 530.",
+     "uygula": "Rıza yalnız pano içindi. Saldırı sürmektedir ve (E) kazanç elde etmiştir. (A) reklam istemediğinden kazanç onun zararı değildir.",
+     "sonuc": "Durdurma, önleme, kararın yayımı, kazancın devri ve manevi tazminat isteyebilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "(E) izin var sansaydı?",
+     "kural": "Koruyucu davalarda kusur aranmaz. Tazminat kusur ister. Tacir basiretli davranır (TTK 18/II).",
+     "uygula": "Reklamveren tacirin sormadan izin var sanması kural olarak ihmaldir.",
+     "sonuc": "Koruyucu davalar etkilenmez. Yalnız gerçekten kusursuz iyiniyette tazminat düşer, kazanç yerine sebepsiz zenginleşme istenir.",
+     "dikkat": "Kazancın devrinde kusur tartışmalıdır: bir görüş aramaz, Antalya kötüniyet arar."
+    }
+   ],
+   "akil": "Rıza bir kapıdır, duvar değil."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 3 (09.12.2026)",
+   "b": "b2",
+   "baslik": "Doping haberi ve hasta kayıtları",
+   "olay": "(G) Gazetesi 10.11.2026’da (A) hakkında iki haber yayımlar. İlki, federasyonun bir gün önce gerçekten açtığı doping soruşturmasını bildirir. İkincisi, klinik çalışanından alınan kayıtlarla (A)’nın psikolojik destek aldığını açıklar; gizlice çekilmiş fotoğraf kullanır ve seans notlarını haftaya yayımlayacağını duyurur. (A)’nın doping yapmadığı sonra anlaşılır.",
+   "sorular": [
+    {
+     "s": "Birinci haber hukuka uygun mu?",
+     "kural": "Basın ölçütleri: gerçeklik, güncellik, kamu yararı, toplumsal ilgi, ölçülülük.",
+     "uygula": "Soruşturma gerçekten açılmıştır; haber savunmanın alınacağını da belirtir.",
+     "sonuc": "Yayım anında hukuka uygundur. (A), Basın K. 14’e göre 10.01.2027’ye kadar sonucu içeren cevap ve düzeltme gönderebilir.",
+     "dikkat": "Sonradan aklanma, haberi geriye dönük aykırı yapmaz."
+    },
+    {
+     "s": "İkinci haber?",
+     "kural": "Sağlık bilgisi gizlilik alanındadır; açıklanması uygunluk sebebi ister (TMK 24).",
+     "uygula": "Kayıtlar gizlice alınmış, fotoğraf gizlice çekilmiştir; kamu yararı yoktur. Haber hâlen erişimdedir, seans notları sıradadır.",
+     "sonuc": "Hukuka aykırıdır: seans notları için önleme (ihtiyati tedbirle), haber için durdurma, kararın yayımı, muhabir (H) ve (G)’den müteselsil manevi tazminat.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Gerçek + güncel + ölçülü: uygun. Gizli alan: aykırı."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 4 (09.12.2026)",
+   "b": "b3",
+   "baslik": "Dava açılmadan ölen yüzücü",
+   "olay": "Millî yüzücü (A), (E)’ye manevi tazminat davası açacağını antrenörüne söyler ve avukata vekâlet verir. Dava açılmadan trafik kazasında ölür. Tek mirasçısı annesi (N)’dir.",
+   "sorular": [
+    {
+     "s": "(N) davayı açabilir mi?",
+     "kural": "Manevi tazminat istemi, mirasbırakan ileri sürmüşse mirasçıya geçer (TMK 25/IV).",
+     "uygula": "Baskın görüşe göre dava açmak şart değildir; antrenöre açıklama ve avukata vekâlet yeterlidir. Dar görüş aksi yöndedir.",
+     "sonuc": "(N) davayı açabilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) iradesini hiç açıklamamış olsaydı?",
+     "kural": "İleri sürülmeyen istem geçmez. Malvarlığına ilişkin istemler geçer.",
+     "uygula": "Kazancın devri ve maddi tazminat mirasçıya geçer; (N)’nin kendi kişilik hakkı da vardır.",
+     "sonuc": "Manevi tazminat davasını (A) adına açamaz; kazancın devrini, maddi tazminatı ve kendi hakkına dayanan istemleri ileri sürebilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Söylediyse geçer, sustuysa geçmez."
+  },
+  {
+   "id": "h5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 5 (09.12.2026)",
+   "b": "b3",
+   "baslik": "Yüzücü 17 yaşında olsaydı",
+   "olay": "Millî yüzücü (A) 17 yaşında ve ayırt etme gücüne sahiptir.",
+   "sorular": [
+    {
+     "s": "İkinci ve üçüncü sorudaki yanıtlar değişir mi?",
+     "kural": "Sınırlı ehliyetsiz kişiye sıkı bağlı haklarını tek başına kullanır (TMK 16/I).",
+     "uygula": "Koruyucu davalar ve baskın görüşe göre manevi tazminat sıkı bağlıdır. Kazancın devri ve maddi tazminat malvarlığına ilişkindir.",
+     "sonuc": "Hukuka aykırılık değişmez. Koruyucu davaları ve manevi tazminatı kendisi, malvarlığı istemlerini velisi açar. Geçerli reklam izni için velinin rızası da gerekirdi.",
+     "dikkat": "Serozan’a göre malvarlığı istemlerini de kendisi açabilir; tartışmayı yaz."
+    }
+   ],
+   "akil": "Esas aynı, davayı açan değişir."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 20, S2",
+   "b": "b2",
+   "baslik": "Kar haberinde bir yolcu",
+   "olay": "Gazete, “İstanbul Yoğun Kar Yağışı Altında” haberinde, Taksim’de otobüs bekleyen birçok kişiyle birlikte (B)’nin görüntüsünü yayımlar. (B) manevi tazminat ister.",
+   "sorular": [
+    {
+     "s": "Kişilik hakkına saldırı var mı?",
+     "kural": "Resim TMK 24 ve FSEK 86 ile korunur. Kişi ana manzaranın tamamlayıcısıysa rıza aranmaz.",
+     "uygula": "Haberin konusu kar altındaki meydandır; (B) yalnız bir ayrıntıdır, kullanım haberin amacına uygundur.",
+     "sonuc": "Saldırı yoktur; istem yerinde değildir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kalabalıkta sen manzarasın."
+  },
+  {
+   "id": "h7",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 22",
+   "b": "b4",
+   "baslik": "Takma ad herkesin mi?",
+   "olay": "(C), “(D)” takma adıyla yazıp ünlenir. Gerçek kimliği ortaya çıkınca (F) aynı adla yazmaya başlar ve “(D)’nin Yayımlanmamış Yazıları” kitabı için yayıneviyle görüşür.",
+   "sorular": [
+    {
+     "s": "(C) ne yapabilir?",
+     "kural": "Hukuka uygun seçilmiş ve ayırt edici olmuş müstear ad TMK 26 ile korunur. Durdurma ve önlemede kusur aranmaz.",
+     "uygula": "(D) adı (C) ile özdeşleşmiştir. Yazılar sürmektedir, kitap yoldadır.",
+     "sonuc": "Yazılar için durdurma, kitap için önleme davası; kusur ve zarar varsa tazminat. “Herkes kullanabilir” savunması yersizdir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Ünlenen takma ad da korunur."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 1 (09.12.2026)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Millî yüzücü (A), 20 yıl boyunca feshedemeyeceği, evlenmesini ve sosyal medya kullanmasını yasaklayan bir menajerlik sözleşmesi imzalar. (M) sözleşmeyi dilediğinde feshedebilir.",
+   "s": "(A) bağlı mıdır?",
+   "c": [
+    {
+     "x": "Bağlıdır. (A) ergindir ve sözleşmeyi özgür iradesiyle imzalamıştır; ahde vefa asıldır. [[İradesi sakatlanmadıkça sözleşme geçerlidir]] ve (A) yalnız koşullar değişirse uyarlama isteyebilir.",
+     "d": false,
+     "n": "TMK 23 kişiyi kendi özgür iradesine karşı da korur."
+    },
+    {
+     "x": "Bağlı değildir. Tek yanlı feshedilemezlik, evlenme ve paylaşım yasağı özgürlüğü ahlâka aykırı ölçüde sınırlar (TMK 23/II). Bu kayıtlar TBK 27’ye göre hükümsüzdür; özgür irade savunması sonucu değiştirmez.",
+     "d": true,
+     "n": "Aşırı bağlanmayı ve yaptırımını olaydaki kayıtlara bağlar."
+    },
+    {
+     "x": "Bağlı değildir. Sözleşme (A)’nın [[kişilik hakkına üçüncü kişinin saldırısıdır (TMK 24)]]; bu yüzden (A), (M)’ye karşı durdurma davası açar ve karar kesinleşince sözleşme sona erer.",
+     "d": false,
+     "n": "Kişinin kendi işlemine karşı korunması TMK 23’tür; yaptırım kendiliğinden hükümsüzlüktür."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 2 (09.12.2026)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(E) A.Ş., kulüp panosu için çekilen fotoğrafı reklamda kullanır ve 3.000.000 TL kazanır. (A) hiçbir reklamda yer almak istemediğini açıklamıştır.",
+   "s": "(A) kazancı isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyebilir. Bu para (A)’nın [[yoksun kaldığı kazançtır ve maddi tazminat olarak]] istenir (TBK 49). (E)’nin kusuru ve (A)’nın zararı ispatlanınca 3.000.000 TL’nin tamamına hükmedilir.",
+     "d": false,
+     "n": "(A) reklam yapmayacaktı; o kazancı kaybetmedi, zararı yoktur."
+    },
+    {
+     "x": "İsteyemez. (A) reklamdan para kazanmayı düşünmediği için [[zararı yoktur; zarar yoksa malvarlığı istemi de olmaz]]. Yalnız manevi tazminat ve durdurma davası açılabilir.",
+     "d": false,
+     "n": "Kazancın devrinde zarar aranmaz."
+    },
+    {
+     "x": "İsteyebilir. Kendisi elde etmeyeceği bu kazanç zarar değildir; ama vekâletsiz iş görmeye göre devri istenir (TMK 25/III, TBK 530). Zarar aranmaz. Manevi tazminat ve durdurma da istenebilir.",
+     "d": true,
+     "n": "Tazminat ile kazancın devrini doğru ayırır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 3 (09.12.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Gazete, (A)’nın psikolojik destek aldığını hasta kayıtlarıyla yayımlar ve seans notlarını haftaya yayımlayacağını duyurur. Haber internette durmaktadır.",
+   "s": "(A) hangi koruyucu davaları açar?",
+   "c": [
+    {
+     "x": "Yalnız tespit davası açar. Haber yayımlanmış, [[saldırı tamamlanıp sona ermiştir]]; geriye hukuka aykırılığın tespiti ve kararın yayımı kalır. Seans notları için yayımın gerçekleşmesi beklenir.",
+     "d": false,
+     "n": "Haber hâlen erişimde: saldırı sürüyor. Notlar için de önleme davası var."
+    },
+    {
+     "x": "İki dava açar. Erişimde olan haber için durdurma, henüz yayımlanmamış seans notları için önleme davası (TMK 25/I). Kusur ve zarar aranmaz; önleme için ihtiyati tedbir de isteyebilir.",
+     "d": true,
+     "n": "Her parçayı kendi aşamasına göre ayırır."
+    },
+    {
+     "x": "Önleme ve durdurma davası açar, ancak [[gazetenin kusurunu ispatlaması gerekir]]. Gazete haberin doğru olduğunu gösterirse davalar reddedilir ve (A) yalnız cevap hakkını kullanabilir.",
+     "d": false,
+     "n": "Koruyucu davalarda kusur aranmaz; doğru bilgi de gizlilik alanını ihlal eder."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 4 (09.12.2026)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A), manevi tazminat davası açacağını antrenörüne söyler, avukata vekâlet verir ve dava açılmadan ölür. Annesi (N) tek mirasçıdır.",
+   "s": "(N) bu davayı açabilir mi?",
+   "c": [
+    {
+     "x": "Açabilir. İstem, mirasbırakan ileri sürmüşse mirasçıya geçer (TMK 25/IV). Baskın görüşe göre dava açılması şart değildir; antrenöre açıklama ve avukata vekâlet yeterlidir.",
+     "d": true,
+     "n": "“İleri sürme” şartını olaya uygular ve görüşü belirtir."
+    },
+    {
+     "x": "Açamaz. Manevi tazminat kişiye sıkı sıkıya bağlıdır; [[mirasçılara hiçbir hâlde geçmez]]. (N) yalnız kendi acısı için TBK 56’ya göre tazminat isteyebilir.",
+     "d": false,
+     "n": "İleri sürülmüşse geçer; kanun açıkça düzenler."
+    },
+    {
+     "x": "Açabilir. Mirasçılar mirasbırakanın bütün alacaklarına sahip olur; [[iradesini açıklamış olması gerekmez]]. (A) kimseye bir şey söylemeseydi de (N) davayı açabilirdi.",
+     "d": false,
+     "n": "İrade hiç açıklanmamışsa istem mirasçıya geçmez."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Kişiler son tekrar · Yerleşim yeri",
+   "b": "b6",
+   "zor": 1,
+   "olay": "Vesayet altındaki (V), Bursa’da yaşayan vasisinin yanında kalmaktadır. Vesayet kararını veren ve denetleyen sulh hukuk mahkemesi Ankara’dadır.",
+   "s": "(V)’nin yerleşim yeri neresidir?",
+   "c": [
+    {
+     "x": "Bursa’dır. (V) orada [[sürekli kalma niyetiyle oturmaktadır]] (TMK 19/I). Yerleşim yeri fiilen yaşanan yerdir; vesayet kararı yalnız malların yönetimine ilişkindir.",
+     "d": false,
+     "n": "Vesayette niyet değil kanun belirler (TMK 21/II)."
+    },
+    {
+     "x": "Bursa’dır. Vesayet altındaki kişi, [[vasisinin yerleşim yerine bağlıdır]]; velâyetteki çocuğun ana babasına bağlı olması gibi. Vasi taşınırsa yerleşim yeri de değişir.",
+     "d": false,
+     "n": "Sık hata: vasinin değil vesayet makamının yeri."
+    },
+    {
+     "x": "Ankara’dır. Vesayet altındaki kişinin yerleşim yeri, vesayet makamının bulunduğu yerdir (TMK 21/II). Vesayet makamı sulh hukuk mahkemesidir; vasinin nerede yaşadığı önemli değildir.",
+     "d": true,
+     "n": "Makamı ve maddeyi doğru yazar."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Kişiler son tekrar · Hısımlık",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Kadın, kocasından boşanır. Eski koca, kadının sonraki evliliğinden doğan kızıyla evlenmek ister.",
+   "s": "Kayın hısımlığı engel midir?",
+   "c": [
+    {
+     "x": "Engeldir. [[Kayın hısımlığı evlilik bitse de sürer]] (TMK 18/II); eski koca, eski eşinin bütün altsoyuyla kayın hısımıdır ve üstsoy-altsoy arasında evlenme sınırsız yasaktır.",
+     "d": false,
+     "n": "Sürmek ayrı, yeni kurulmak ayrı: kız evlilik bittikten sonra doğdu."
+    },
+    {
+     "x": "Engel değildir. Var olan kayın hısımlığı evlilik bitince de sürer, ama sonradan yenisi kurulmaz. Kız, evlilik sona erdikten sonra doğduğu için eski kocayla arasında hısımlık doğmamıştır.",
+     "d": true,
+     "n": "“Sürer” ile “yeni kurulmaz” ayrımını yapar."
+    },
+    {
+     "x": "Engel değildir, çünkü [[boşanmayla kayın hısımlığı bütünüyle sona erer]]. Eski koca bu yüzden eski eşinin önceki ya da sonraki her çocuğuyla evlenebilir.",
+     "d": false,
+     "n": "Kayın hısımlığı sona ermez (TMK 18/II)."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 1 (09.12.2026)",
+   "b": "b2",
+   "on": "20 yıl feshedilemez, evlenmeyi yasaklayan sözleşme geçerli mi?",
+   "arka": [
+    "Hayır: aşırı bağlanma (TMK 23/II, TBK 27).",
+    "“Özgür iradeyle imzaladı” savunması işlemez.",
+    "Yarışma dönemiyle sınırlı kayıt makul olabilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 2 (09.12.2026)",
+   "b": "b3",
+   "on": "Pano için verilen fotoğraf reklamda. Hangi istemler?",
+   "arka": [
+    "Durdurma, önleme, kararın yayımı.",
+    "Kazancın devri (TBK 530), manevi tazminat (TBK 58).",
+    "Rızanın kapsamı aşıldı (TMK 24)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 2 (09.12.2026)",
+   "b": "b3",
+   "on": "“İzin var sanıyordum” savunması neyi etkiler?",
+   "arka": [
+    "Koruyucu davaları etkilemez.",
+    "Tacirde kural olarak ihmaldir (TTK 18/II).",
+    "Gerçekten kusursuzsa tazminat düşer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 3 (09.12.2026)",
+   "b": "b2",
+   "on": "Sonradan aklanan sporcu hakkındaki doping soruşturması haberi aykırı mı?",
+   "arka": [
+    "Hayır: yayım anında gerçek, güncel, kamu yararına ve ölçülü.",
+    "Cevap ve düzeltme hakkı vardır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 4 (09.12.2026)",
+   "b": "b3",
+   "on": "Manevi tazminat istemi mirasçıya ne zaman geçer?",
+   "arka": [
+    "Mirasbırakan ileri sürmüşse (TMK 25/IV).",
+    "Baskın görüş: avukata vekâlet yeter, dava şart değil."
+   ],
+   "hatirla": "Söylediyse geçer."
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 5 (09.12.2026)",
+   "b": "b3",
+   "on": "17 yaşındaki mümeyyiz hangi davaları kendisi açar?",
+   "arka": [
+    "Koruyucu davalar ve manevi tazminat.",
+    "Maddi tazminat ve kazanç: tartışmalı; okul çözümünde veli."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Korunma",
+   "b": "b2",
+   "on": "Dört hukuka uygunluk sebebi?",
+   "arka": [
+    "Rıza.",
+    "Üstün özel yarar.",
+    "Üstün kamu yararı.",
+    "Kanunun verdiği yetki (TMK 24/II)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Kişilik hakkı",
+   "b": "b1",
+   "on": "Organ bağışında yaş, şekil, yasak?",
+   "arka": [
+    "18 yaş ve ayırt etme gücü.",
+    "Yazılı rıza.",
+    "Hayati organ bağışlanamaz; rıza geri alınır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 20, S1",
+   "b": "b2",
+   "on": "Ücret karşılığı tehlikeli deneysel tedavi sözleşmesi?",
+   "arka": [
+    "TMK 23’e aykırı, kesin hükümsüz.",
+    "Kişi devama zorlanamaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 21",
+   "b": "b3",
+   "on": "Yalnız koleksiyonunu tanıtmak için röportaj verdin, özel hayatın haftaya yayımlanacak?",
+   "arka": [
+    "Önleme davası (TMK 25/I).",
+    "Zarar yok, henüz tazminat istenmez.",
+    "Ayırt etme gücünü yitirirsen temsilcin açar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 22",
+   "b": "b4",
+   "on": "Ad değiştirmede haklı sebep olan ve olmayan?",
+   "arka": [
+    "Olur: başka adla tanınmak, küçük düşürücü ad.",
+    "Olmaz: beğenmemek, modern ad istemek."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Hısımlık",
+   "b": "b5",
+   "on": "Kardeş, yeğen, kuzen kaçıncı derece?",
+   "arka": [
+    "Kardeş 2, yeğen 3, kuzen 4.",
+    "Evlenme yasağı yansoyda 3. dereceye kadar."
+   ],
+   "hatirla": "Doğumları say."
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Yerleşim yeri",
+   "b": "b6",
+   "on": "Yerleşim yerinin üç ilkesi?",
+   "arka": [
+    "Teklik, zorunluluk, süreklilik."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Sicil",
+   "b": "b7",
+   "on": "Hangi kayıt işleminde mahkeme gerekmez?",
+   "arka": [
+    "Maddi hatada (NHK 38); müdürlük düzeltir.",
+    "Düzeltme ve iptalde mahkeme kararı gerekir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Sicil",
+   "b": "b7",
+   "on": "Bildirim süreleri?",
+   "arka": [
+    "Doğum 30 (yurt dışı 60) gün.",
+    "Yer değiştirme 20 gün.",
+    "Ölüm, evlenme, tanıma, evlât edinme 10 gün."
+   ],
+   "hatirla": "30 · 20 · 10"
+  }
+ ]
+}

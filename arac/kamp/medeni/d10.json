@@ -1,0 +1,1175 @@
+{
+ "id": "d10",
+ "no": 10,
+ "ad": "Tüzel kişiler: dernek ve vakıf",
+ "alt": "Derneğin ve vakfın doğumunu, yeter sayılarını, dava sürelerini ve sonunu sayılarıyla yazabileceksin.",
+ "dk": 45,
+ "agirlik": 2,
+ "konular": [
+  35,
+  36,
+  37,
+  38
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Kapatılamayan dernek",
+   "x": "20 üyeli mahalle derneği yıllardır kavgalı. Başkan “artık kapatalım” diyor. Toplantıya 14 kişi geliyor; 9’u “evet” diyor. Başkan tokmağı vuruyor: “Çoğunluk sağlandı, dernek kapanmıştır.” Doğru mu?",
+   "c": "Yanlış: fesih için katılanların üçte ikisi, yani en az 10 oy gerekirdi (TMK 81)."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Tüzel kişiler",
+   "kok": "Özel hukuk tüzel kişisi",
+   "dal": [
+    {
+     "b": "Dernek",
+     "x": "Kişi topluluğu",
+     "alt": [
+      "Belgelerin verilmesiyle doğar",
+      "Genel kurul, yönetim, denetleme"
+     ]
+    },
+    {
+     "b": "Vakıf",
+     "x": "Mal topluluğu",
+     "alt": [
+      "Tescille doğar",
+      "Yönetim organı"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Altı arkadaşınla bir dernek kurmak istiyorsun. Tüzel kişilik ne zaman doğar?",
+    "o": [
+     "Kütüğe kayıtla",
+     "İzin gelince",
+     "Belgeleri mülki amire verince",
+     "İlk genel kurulda"
+    ],
+    "a": 2,
+    "x": "Serbest kuruluş: belgeler en büyük mülki amire verildiği anda (TMK 59).",
+    "b": "b2"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Vakfın üyeleri genel kurulda yönetimi seçer.",
+    "d": false,
+    "x": "Vakıf mal topluluğudur; üyesi ve genel kurulu yoktur. Tek zorunlu organı yönetim organıdır (TMK 109).",
+    "b": "b5"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Tüzel kişiyi doğum anıyla eşleştir",
+    "c": [
+     [
+      "Dernek",
+      "Belgelerin verilmesi"
+     ],
+     [
+      "Vakıf",
+      "Sicile tescil"
+     ],
+     [
+      "Kamu tüzel kişisi",
+      "Kanun ya da idari işlem"
+     ]
+    ],
+    "x": "Serbest kuruluş, tescil, izin: üç sistem.",
+    "b": "b1"
+   },
+   {
+    "id": "w4",
+    "t": "bosluk",
+    "s": "Dernek en az ____ kişiyle kurulur.",
+    "a": "yedi",
+    "o": [
+     "üç",
+     "beş",
+     "yedi"
+    ],
+    "x": "TMK 56: en az yedi gerçek ya da tüzel kişi.",
+    "b": "b2"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "20 üyeli dernekte 14 üye toplandı, 9’u “feshedelim” dedi. Dernek biter mi?",
+    "o": [
+     "Evet, çoğunluk",
+     "Hayır, en az 10 oy gerekirdi",
+     "Hayır, 14 üye yetmez",
+     "Evet, 20’nin yarısı kadar"
+    ],
+    "a": 1,
+    "x": "Fesihte katılanların üçte ikisi gerekir: 14 kişide en az 10.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "sira",
+    "s": "Genel kurul kararına karşı dava sürelerini diz",
+    "o": [
+     "Karar alınır",
+     "Katılmayan üye öğrenir",
+     "Öğrenmeden 1 ay içinde dava",
+     "Her hâlde karardan 3 ay dolunca hak düşer"
+    ],
+    "x": "Süre hak düşürücüdür; hâkim re’sen gözetir (TMK 83).",
+    "b": "b3"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisi vakfın kuruluşunda yeterli değildir?",
+    "o": [
+     "Noterin düzenlediği resmî senet",
+     "Vasiyetname",
+     "Noterde onaylatılmış imza",
+     "Mahkeme siciline tescil"
+    ],
+    "a": 2,
+    "x": "İmza onayı yetmez; senedin noterce düzenlenmesi gerekir (TMK 102).",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "dy",
+    "s": "Olumlu oy veren üye, sonradan karara karşı iptal davası açabilir.",
+    "d": false,
+    "x": "Kararı benimseyen üyenin dava hakkı yoktur (TMK 83).",
+    "b": "b4"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Tüzel kişi: unsur, kuruluş, organ, sorumluluk",
+   "k": [
+    35
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Tüzel kişi, belli ve sürekli bir amaca yönelmiş, örgütlenmiş ve hukukça tanınmış topluluktur; insana özgü haklar dışında her hakka ehildir (TMK 48).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Unsurlar** (3): sürekli ve belirli **amaç** · amaca uygun **örgütlenme** · hukuk düzeninin **tanıması** (sınırlı sayı ilkesi). Kamu tüzel kişileri TMK’nın dışındadır (TMK 55)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sistem",
+      "Ne zaman doğar?",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Serbest kuruluş**",
+       "İrade açıklaması ve belgelerin verilmesi",
+       "Dernek, sendika, siyasi parti"
+      ],
+      [
+       "**Tescil**",
+       "Kurucu tescil",
+       "Vakıf, ticaret şirketi"
+      ],
+      [
+       "**İzin**",
+       "Kanun ya da idari işlem",
+       "Kamu tüzel kişisi"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Organ ve temsilci",
+     "sol": "Organ",
+     "sag": "Temsilci",
+     "sat": [
+      [
+       "Açıkladığı irade",
+       "Tüzel kişinin iradesi",
+       "Kendi iradesi"
+      ],
+      [
+       "Yetkinin kaynağı",
+       "Kanun, organ sıfatı",
+       "Temsil olunanın iradesi"
+      ],
+      [
+       "Geri alma",
+       "Sıfat sürdükçe alınamaz",
+       "Her zaman alınır"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Fiil ehliyeti** zorunlu organlar oluşunca kazanılır (**TMK 49**).",
+      "Organ **görev sırasında** haksız fiil işlerse tüzel kişi sorumludur; kusurlu organ da **kişisel** olarak sorumludur: **müteselsil** (**TMK 50**).",
+      "Görev dışı fiilden yalnız kişi sorumludur: vakıf işine giderken trafikte kavga eden yönetici.",
+      "Amacı hukuka, ahlâka aykırı ya da imkânsız topluluk tüzel kişilik kazanamaz (**TMK 47/II**); **adi ortaklık** sayılır, üyeler kişisel malvarlığıyla sorumludur.",
+      "Tüzel kişilik amacından saptırılırsa **perdesi kaldırılabilir**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Teori**: TMK’da varsayım değil **gerçeklik** teorisinin izleri vardır. Hak ehliyeti amaçla sınırlı mı? Bazı yazarlar evet (**ultra vires**); Kişiler notuna göre hayır, sınır ancak kanunla olur."
+    },
+    {
+     "t": "p",
+     "x": "**Kalan mallar** (TMK 54): ana statü → organ kararı → amaca uygun kamu tüzel kişisi. Amacı hukuka aykırı olduğu için mahkemece kapatılanda mallar doğrudan **kamu tüzel kişisine** gider."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 48",
+     "b": "Hak ehliyeti",
+     "x": "Tüzel kişiler, cins, yaş, hısımlık gibi insana özgü niteliklere bağlı olanlar dışındaki bütün hak ve borçlara ehildir."
+    },
+    {
+     "m": "TMK 50",
+     "b": "Organların fiili",
+     "x": "Organ, hukuki işlemleri ve öteki bütün fiilleriyle tüzel kişiyi borç altına sokar; kusurlu organ ayrıca kişisel sorumludur."
+    }
+   ],
+   "karistirma": [
+    "Tüzel kişinin hayatı ve sağlığı yoktur ama **şerefi, saygınlığı, sırrı** vardır; TMK 24–25 onu da korur."
+   ],
+   "kanca": "Amaç, örgüt, tanınma.",
+   "sinav": "Pratik: “Manevi tazminat davası kime karşı açılır?” Tüzel kişiye ve organ üyelerine.",
+   "yokla": {
+    "q": "Derneğin aracıyla kişisel tatile giden başkan kaza yaparsa dernek TMK 50’ye göre sorumlu mudur?",
+    "c": "Hayır; fiil organ sıfatıyla ve görev çerçevesinde değildir."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Derneğin kuruluşu",
+   "k": [
+    36
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "En az yedi kişi, kazanç paylaşma dışında ortak bir amaçla dernek kurar; belgeler mülki amire verildiği anda tüzel kişilik kazanılır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Kuruluş çizgisi",
+     "adim": [
+      {
+       "b": "Belgeler verilir",
+       "x": "Tüzel kişilik doğar: TMK 59"
+      },
+      {
+       "b": "İnceleme",
+       "x": "Eksik varsa 30 gün içinde giderilir"
+      },
+      {
+       "b": "Uygunluk yazıyla bildirilir",
+       "x": "6 aylık süre başlar"
+      },
+      {
+       "b": "İlk genel kurul",
+       "x": "6 ay içinde: TMK 62"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Belgeler: **kuruluş bildirisi, tüzük**, ekler. Yer: yerleşim yerinin **en büyük mülki amiri**. İnceleme ve kütüğe kayıt şart **değildir**.",
+      "**Kurucu**: fiil ehliyetli gerçek ve **tüzel** kişiler; yerleşme hakkı olan **yabancılar** da. Şartı taşımayan biri olmadan yediye ulaşılmıyorsa dernek doğmaz.",
+      "**Çocuk derneği**: **12** yaşında üye, **15** yaşında kurucu; temsilcinin yazılı izniyle. 12’lik üye yönetimde görev alamaz.",
+      "**5** dernek federasyon, **3** federasyon konfederasyon kurar. **Platform** tüzel kişi değildir.",
+      "Kurma işlemi çok taraflı, kendine özgü sözleşmedir; tüzük **objektif normdur**."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İnceleme sonucu",
+      "Ne olur?"
+     ],
+     "sat": [
+      [
+       "Amaç yasak ya da ahlâka aykırı",
+       "Tüzel kişilik **hiç** kazanılmamıştır"
+      ],
+      [
+       "Başka eksiklik",
+       "**30 gün** içinde giderilmezse savcı **fesih davası** açar (TMK 60/II)"
+      ],
+      [
+       "Aykırılık yok",
+       "Yazıyla bildirilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kamu yararına çalışan dernek**: en az **1 yıl** faaliyet ve topluma yararlı sonuç (DK 27). Ek bilgi: statüyü notta Bakanlar Kurulu verir; 2018’den beri yetki **Cumhurbaşkanındadır**. Dernek, amacı için ticari işletme işletebilir; o zaman **tacir** sayılır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 56",
+     "b": "Dernek",
+     "x": "En az yedi gerçek ya da tüzel kişinin kazanç paylaşma dışında ortak amaç için bilgi ve çalışmalarını sürekli birleştirdiği kişi topluluğudur."
+    },
+    {
+     "m": "TMK 59",
+     "b": "Kazanma anı",
+     "x": "Kuruluş bildirimi, tüzük ve gerekli belgeler yerleşim yerinin en büyük mülki amirine verildiği anda tüzel kişilik kazanılır."
+    }
+   ],
+   "karistirma": [
+    "2 Mart’ta belge veren derneğin 5 Mart’taki kira sözleşmesi **dernek adınadır**; incelemenin bitmesi beklenmez."
+   ],
+   "kanca": "7 kurar, 15 çocuk derneği kurar, 12 katılır.",
+   "sinav": "Test: “Tüzel kişilik mahkeme tesciliyle kazanılır.” O, vakıftır.",
+   "yokla": {
+    "q": "Derneğe izin gerekir mi?",
+    "c": "Hayır; önceden izin almadan kurulur, belgelerin verilmesi yeter."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Genel kurul: sayılar ve iptal davası",
+   "k": [
+    37
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Genel kurul en üst organdır; tüzük değişikliği ve fesihte hem katılım hem karar için üçte iki aranır, karara karşı bir ay ve üç ay içinde dava açılır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Zorunlu organlar**: genel kurul · yönetim kurulu (**5 asıl + 5 yedek**) · denetleme kurulu (**3 + 3**). Olağan genel kurul en geç **3 yılda bir**; çağrı en az **15 gün** önce. Olağanüstü: YK ya da DK gerekli görünce veya üyelerin **beşte biri** yazılı isteyince."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Konu",
+      "Toplantı (TMK 78)",
+      "Karar (TMK 81)"
+     ],
+     "sat": [
+      [
+       "**Genel**",
+       "Üyelerin **salt çoğunluğu**; ikinci toplantıda YK + DK asıl üye sayısının **iki katı**",
+       "Katılanların salt çoğunluğu"
+      ],
+      [
+       "**Tüzük değişikliği, fesih**",
+       "Üyelerin **2/3**’ü",
+       "Katılanların **2/3**’ü"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İptal davası (TMK 83)",
+      "Süre"
+     ],
+     "sat": [
+      [
+       "Katılıp **aleyhte** oy veren",
+       "Karardan **1 ay**"
+      ],
+      [
+       "**Katılmayan**",
+       "Öğrenmeden **1 ay**, her hâlde karardan **3 ay**"
+      ],
+      [
+       "**Lehte** oy veren, benimseyen",
+       "Dava hakkı **yok**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Süre **hak düşürücüdür**; hâkim re’sen gözetir. Üye kendisi, eşi, üstsoyu ve altsoyu ile ilgili işte **oy kullanamaz** (TMK 82)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 78, 81",
+     "b": "Yeter sayılar",
+     "x": "Toplantı için kural salt çoğunluk; tüzük değişikliği ve fesihte üçte iki katılım ve katılanların üçte iki oyu."
+    },
+    {
+     "m": "TMK 83",
+     "b": "İptal davası",
+     "x": "Kanuna ya da tüzüğe aykırı genel kurul kararına, katılmayan üye öğrenmeden bir ay ve her hâlde üç ay, katılıp karşı çıkan üye karardan bir ay içinde dava açar."
+    }
+   ],
+   "karistirma": [
+    "Fesih için “bütün üyelerin üçte iki **oyu**” gerekmez: 2/3 **katılım** ve katılanların 2/3 **oyu**."
+   ],
+   "kanca": "GYD: Genel kurul, Yönetim, Denetleme.",
+   "sinav": "Hesap sorusu: 20 üye, 14 katılım, 9 lehte oy. Fesih geçer mi?",
+   "yokla": {
+    "q": "30 üyeli dernekte 21 kişi katıldı. Fesih için kaç oy?",
+    "c": "21’in üçte ikisi: 14 oy."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Üyelikten çıkarma ve derneğin sonu",
+   "k": [
+    37
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Üye serbestçe çıkar; dernek ise tüzükteki ya da haklı sebeple, savunma alarak çıkarır; dernek beş hâlde kendiliğinden sona erer.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Çıkma ve çıkarma",
+     "sol": "Çıkma",
+     "sag": "Çıkarma",
+     "sat": [
+      [
+       "Kimin beyanı?",
+       "Üyenin",
+       "Derneğin"
+      ],
+      [
+       "Gerekçe",
+       "Gerekmez; hak kaldırılamaz (TMK 66)",
+       "Tüzükteki sebep; yoksa haklı sebep (TMK 67)"
+      ],
+      [
+       "Güvence",
+       "Yazılı bildirim yeter",
+       "Savunma hakkı; itiraz ve iptal davası"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**TMK 67**: sebep tüzükte yazılıysa yalnız **gerçekleşmediği** ileri sürülür (67/II). Tüzük susuyorsa ancak **haklı sebep** (67/III). Genel kurul dışı organ çıkarmışsa önce **genel kurula itiraz**, sonra iptal davası."
+    },
+    {
+     "t": "p",
+     "x": "**Kendiliğinden sona erme** (**TMK 87**):"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Sürekli **aciz** (iflas da aciz gösterir).",
+      "Yönetim kurulunun **kurulamaması**.",
+      "İlk genel kurulun **6 ayda** yapılamaması.",
+      "Olağan genel kurulun **üst üste iki kez** yapılamaması.",
+      "Amaca ulaşılması, imkânsızlaşması ya da tüzükteki **sürenin** dolması."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Karar gerekmez; her ilgili sulh mahkemesinden **tespit** ister. Dernek ayrıca genel kurul feshiyle ve mahkeme kararıyla biter (TMK 88–89)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 66",
+     "b": "Çıkma",
+     "x": "Hiç kimse dernekte üye kalmaya zorlanamaz; her üye yazılı bildirimle çıkabilir."
+    },
+    {
+     "m": "TMK 67",
+     "b": "Çıkarma",
+     "x": "Tüzük çıkarma sebeplerini gösterebilir; göstermemişse üye ancak haklı sebeple çıkarılır."
+    },
+    {
+     "m": "TMK 87",
+     "b": "Kendiliğinden sona erme",
+     "x": "Kanunda sayılan hâl gerçekleşince dernek karar gerekmeden sona erer; her ilgili tespitini isteyebilir."
+    }
+   ],
+   "karistirma": [
+    "Fesih bir **karardır**; kendiliğinden sona ermede karar değil **tespit** vardır."
+   ],
+   "kanca": "Yazılıysa “olmadı”, yazılı değilse “haklı değil”.",
+   "sinav": "",
+   "yokla": {
+    "q": "6 ay içinde ilk genel kurul yapılmazsa fesih kararı almak gerekir mi?",
+    "c": "Hayır; dernek kendiliğinden sona ermiştir, tespit istenir."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Vakfın kuruluşu",
+   "k": [
+    38
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Vakıf, yeterli mal ve hakkın belirli ve sürekli bir amaca özgülenmesiyle oluşan mal topluluğudur; asliye mahkemesi siciline tescille doğar.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Dernek ve vakıf",
+     "sol": "Dernek",
+     "sag": "Vakıf",
+     "sat": [
+      [
+       "Temeli",
+       "Kişi topluluğu",
+       "Mal topluluğu"
+      ],
+      [
+       "Üye, genel kurul",
+       "Var",
+       "Yok"
+      ],
+      [
+       "Doğum",
+       "Belgelerin verilmesi",
+       "Tescil (kurucu)"
+      ],
+      [
+       "Kurma işlemi",
+       "Çok taraflı",
+       "Tek taraflı"
+      ],
+      [
+       "Kendi kararıyla bitme",
+       "Olur",
+       "Olmaz"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Sağlararası",
+      "Ölüme bağlı"
+     ],
+     "sat": [
+      [
+       "**Şekil**",
+       "Noterce **düzenleme** resmî senet; imza onayı yetmez (**TMK 102**)",
+       "**Vasiyetname**"
+      ],
+      [
+       "**Ehliyet**",
+       "**Tam** fiil ehliyeti; rızayla da olmaz (**TMK 449**)",
+       "**15** yaş + ayırt etme gücü (**TMK 502**)"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Senet** (5): ad · amaç · özgülenen malvarlığı · örgüt · yerleşim yeri (TMK 106). Eksiklik **ret sebebi değildir**; mahkeme tamamlatır (TMK 107).",
+      "**Mallar** tescille, ayrı işleme gerek kalmadan vakfa geçer (**TMK 105/I**). Merkezî sicil ve RG ilânı kurucu değildir.",
+      "Mallar yetersizse tüzel kişilik doğmaz: vakfeden itiraz etmezse mallar benzer amaçlı vakfa gider; ederse kendisinde kalır (107/III).",
+      "Ölüme bağlı vakfın borç sorumluluğu özgülenen mallarla sınırlıdır (105/III)."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 101",
+     "b": "Vakıf",
+     "x": "Gerçek ya da tüzel kişilerin yeterli mal ve hakları belirli ve sürekli bir amaca özgülemesiyle oluşan tüzel kişiliğe sahip mal topluluğudur."
+    },
+    {
+     "m": "TMK 102",
+     "b": "Kuruluş",
+     "x": "Vakıf kurma iradesi resmî senetle ya da ölüme bağlı tasarrufla açıklanır; vakıf, yerleşim yeri mahkemesindeki sicile tescille tüzel kişilik kazanır."
+    },
+    {
+     "m": "TMK 105",
+     "b": "Malların geçişi",
+     "x": "Özgülenen malların mülkiyeti ve haklar, tüzel kişiliğin kazanılmasıyla vakfa geçer."
+    }
+   ],
+   "karistirma": [
+    "17’lik mümeyyiz: resmî senetle **kuramaz**, vasiyetnameyle **kurar**."
+   ],
+   "kanca": "Senetle küçük kuramaz, vasiyetle kurar; vakıf doğunca mallar kendi yürür.",
+   "sinav": "Çıkmış testte: 17 yaşındaki Ayşe bireysel emeklilik geliriyle vakıf kurabilir mi?",
+   "yokla": {
+    "q": "Özgülenen taşınmaz vakfa hangi anda geçer?",
+    "c": "Vakfın sicile tescil edildiği anda; tapudaki kayıt sonradan açıklayıcıdır."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Vakfın yaşamı ve sonu",
+   "k": [
+    38
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Vakfın amacı ancak mahkemece, iki koşul birlikte varsa değişir; amaç imkânsızlaşır ve değiştirilemezse vakıf kendiliğinden sona erer.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Amaç değişikliği** (**TMK 113/I**): **objektif** koşul (amaç anlamını yitirmiş) + **sübjektif** koşul (bağlı kalmak vakfedenin arzusuna açıkça aykırı). Yönetim organı ya da denetim makamı başvurur, ötekinin **yazılı görüşü** alınır."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Vakfın akıbeti",
+     "adim": [
+      {
+       "s": "Amaç gerçekleşebiliyor mu?",
+       "e": "Vakıf sürer",
+       "h": "devam"
+      },
+      {
+       "s": "Ekonomik güç yeni bir amaca yeter mi?",
+       "e": "devam",
+       "h": "Kendiliğinden biter, sicilden silinir"
+      },
+      {
+       "s": "Objektif ve sübjektif koşul var mı?",
+       "e": "Mahkeme amacı değiştirir",
+       "h": "Amaç korunur"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Denetim**: Vakıflar Genel Müdürlüğü (VGM), en az **iki yılda bir**.",
+      "Vakıf **kendi iradesiyle** sona ermez.",
+      "Vakıf malları **zilyetlikle kazanılamaz** (TMK 117/I).",
+      "**Kalan mallar**: senede göre ya da benzer amaçlı vakfa; yasak amaçta senet olsa da **VGM’ye** (VK 27)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Türler**: olağan · vergi muafiyeti tanınan (gelirinin en az **üçte ikisini** amaca harcar) · personele yardım (TMK 110) · aile vakfı (TMK 372). Yalnız ticari işletme işletmek için vakıf kurulamaz; yardımcı iktisadi işletme kurulabilir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 113/I",
+     "b": "Amaç değişikliği",
+     "x": "Durum ve koşulların değişmesiyle amaca bağlı kalmak vakfedenin arzusuna açıkça uymuyorsa mahkeme amacı değiştirebilir."
+    },
+    {
+     "m": "TMK 116/I",
+     "b": "Sona erme",
+     "x": "Amacın gerçekleşmesi olanaksızlaşır ve değiştirilemezse vakıf kendiliğinden sona erer ve mahkeme kararıyla sicilden silinir."
+    }
+   ],
+   "karistirma": [
+    "**Aciz** için amaç değişikliği çare değildir: parası olmayan vakıf yeni amacı da gerçekleştiremez."
+   ],
+   "kanca": "Parası biten ölür, gölü kuruyan yön değiştirir.",
+   "sinav": "Test: “Vakfın amacı yönetim organının kararıyla değiştirilebilir.” Yanlış.",
+   "yokla": {
+    "q": "Vakıf yönetimi “vakfı kapatıyoruz” kararı alabilir mi?",
+    "c": "Hayır; vakıf kendi iradesiyle sona ermez."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 23",
+   "b": "b2",
+   "baslik": "Yedi kişi, bir şirket, bir kafe",
+   "olay": "(A) ve sekiz arkadaşı (B) Derneği’ni kurmak ister; (C) tüzel kişisi kurucu olmak koşuluyla para verir. Yönetim Kadıköy’dedir. Dernek, gelir için “X-Cafe”yi açar. 17 yaşındaki yedi arkadaş temsilcilerinin yazılı izniyle (E) Derneği’ni kurar; 14 yaşındaki (F) üye olmak ister.",
+   "sorular": [
+    {
+     "s": "(C) kurucu olabilir mi, (B) ne zaman doğar?",
+     "kural": "Fiil ehliyetli tüzel kişi kurucu olur (TMK 57, 49). Belgeler en büyük mülki amire verilince tüzel kişilik doğar (59).",
+     "uygula": "(C) zorunlu organlarına sahipse ehildir. Yerleşim yeri Kadıköy’dür (51).",
+     "sonuc": "(C) kurucu olabilir; dernek, belgeler Kadıköy Kaymakamlığı’na verilince doğar.",
+     "dikkat": ""
+    },
+    {
+     "s": "(F) üye olabilir mi?",
+     "kural": "15 yaş kurar, 12 yaş izinle üye olur (DK 3).",
+     "uygula": "(E) çocuk derneğidir, (F) 14 yaşındadır.",
+     "sonuc": "İzinle üye olur; yönetim ve denetimde görev alamaz.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kafe işletmek derneği bozar mı?",
+     "kural": "Yasak olan kazanç paylaşmaktır (TMK 56).",
+     "uygula": "Gelir ideal amaca harcanmaktadır.",
+     "sonuc": "Bozmaz; dernek tacir sayılır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kazan ama paylaşma."
+  },
+  {
+   "id": "h2",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 24",
+   "b": "b4",
+   "baslik": "Çıkarılan üye ve sahte kimlik iddiası",
+   "olay": "(A) Derneği (B)’yi genel kurul kararıyla çıkarır; tüzükte sebep yoktur. Toplantıya katılmayan (B) kararı 21.12.2009’da öğrenir, 27.01.2010’da iptal davası açar. Yönetim kurulu haftalık açıklamada (C)’nin sahte kimlikle oy kullandığını gerçeğe aykırı ileri sürer.",
+   "sorular": [
+    {
+     "s": "(B)’nin davası nasıl sonuçlanır?",
+     "kural": "Katılmayan üye öğrenmeden 1 ay içinde dava açar; süre hak düşürücüdür (TMK 83).",
+     "uygula": "Süre 21.01.2010’da dolmuştur; dava altı gün geçtir.",
+     "sonuc": "Dava reddedilir; hâkim süreyi re’sen gözetir.",
+     "dikkat": "Süresinde açsaydı haklı sebep bulunmadığını ileri sürerdi (67/III)."
+    },
+    {
+     "s": "(C) kime karşı manevi tazminat davası açar?",
+     "kural": "Organın görev sırasındaki haksız fiilinden tüzel kişi ve organ üyeleri sorumludur (TMK 50).",
+     "uygula": "Açıklama, üyeleri bilgilendirme görevi sırasında yapılmıştır.",
+     "sonuc": "Hem derneğe hem yönetim kurulu üyelerine; müteselsilen sorumludurlar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "1 ay kaçarsa hâkim kendisi kapatır."
+  },
+  {
+   "id": "h3",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 25",
+   "b": "b4",
+   "baslik": "Toplanamayan dernek",
+   "olay": "(B) Derneği’ne uygunluk 01.09.2008’de bildirilir; bir yıl geçmesine rağmen ilk genel kurul yapılmaz. (A) fesih kararı aldırmak ister. Başka bir olayda (F), 15.01.2010 tarihli genel kurulda kararları benimser, 12.02.2010’da iptal davası açar.",
+   "sorular": [
+    {
+     "s": "Fesih kararı gerekir mi?",
+     "kural": "İlk genel kurul bildirimden 6 ay içinde yapılmazsa dernek kendiliğinden sona erer (TMK 62, 87).",
+     "uygula": "Süre 01.03.2009’da dolmuştur.",
+     "sonuc": "Fesih gerekmez; (A) sulh mahkemesinden tespit ister.",
+     "dikkat": ""
+    },
+    {
+     "s": "(F)’nin davası?",
+     "kural": "Katılan üye karardan 1 ay içinde, ancak karara karşı çıkmışsa dava açar (TMK 83).",
+     "uygula": "Süre dolmamıştır; ama (F) kararları benimsemiştir.",
+     "sonuc": "Dava hakkı yoktur, dava reddedilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "“Evet” diyen “iptal” diyemez."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Dernek yeter sayıları",
+   "b": "b3",
+   "baslik": "Dokuz oy yeter mi?",
+   "olay": "20 üyeli dernekte olağanüstü genel kurula 14 üye katılır; 9 üye fesih lehine oy verir.",
+   "sorular": [
+    {
+     "s": "Fesih kararı alınmış mıdır?",
+     "kural": "Fesih için üyelerin 2/3’ü katılır, katılanların 2/3’ü lehte oy verir (TMK 78, 81).",
+     "uygula": "20’nin üçte ikisi için en az 14 kişi gerekir: tamam. 14’ün üçte ikisi için en az 10 oy gerekir; 9 oy vardır.",
+     "sonuc": "Toplantı geçerlidir ama fesih kararı alınmamıştır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Önce katılımı, sonra oyu hesapla."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S13",
+   "b": "b5",
+   "baslik": "Küçüğün vakfı: iki yol",
+   "olay": "17 yaşını dolduran Ayşe, geliriyle vakıf kurmak ister. Ailesi razıdır.",
+   "sorular": [
+    {
+     "s": "Vakıf kurabilir mi?",
+     "kural": "Sağlararası vakıf tam ehliyet ister; yasak işlemdir (TMK 449). Vasiyetnameyle vakıf için 15 yaş ve ayırt etme gücü yeter (TMK 502).",
+     "uygula": "Ayşe sınırlı ehliyetsizdir; ailenin rızası sonucu değiştirmez.",
+     "sonuc": "Resmî senetle kuramaz, temsilcisi de kuramaz. Vasiyetnameyle kurabilir; vakıf ölümünden sonra doğar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Senet: 18+. Vasiyet: 15+."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 26, S3",
+   "b": "b5",
+   "baslik": "Özgülenen taşınmaz ve alacak",
+   "olay": "(D), resmî senetle (E) Vakfı’nı kurar; Beyoğlu’ndaki taşınmazını ve bir yayınevinden olan 10.000 TL alacağını özgüler.",
+   "sorular": [
+    {
+     "s": "Mallar vakfa ne zaman, nasıl geçer?",
+     "kural": "Genelde taşınmaz tescille (TMK 705), alacak devir sözleşmesiyle (TBK 183) geçer. Vakıfta tüzel kişilikle birlikte geçer (TMK 105/I).",
+     "uygula": "Vakıf asliye mahkemesi siciline tescil edilir.",
+     "sonuc": "İkisi de tescil anında geçer; tapu kaydı açıklayıcıdır, devir sözleşmesi aranmaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Vakıf doğar, mallar arkasından yürür."
+  },
+  {
+   "id": "h7",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 27",
+   "b": "b6",
+   "baslik": "Parası biten vakıf, gölü kuruyan vakıf",
+   "olay": "(A) Vakfı’nın sermayesi tükenmiş, geliri yok, 175.000 TL borcu vardır. (B) Vakfı bir gölü korumak için kurulmuştur; göl tamamen kurur ve yönetim organı amaç değişikliği ister.",
+   "sorular": [
+    {
+     "s": "(A) Vakfı ne olur?",
+     "kural": "Amaç olanaksızlaşır ve değiştirilemezse vakıf kendiliğinden biter (TMK 116/I).",
+     "uygula": "Aciz hâlindedir; yeni bir amacı da gerçekleştiremez.",
+     "sonuc": "Kendiliğinden sona ermiştir; yönetim organı ya da VGM sicilden silinmesini ister.",
+     "dikkat": ""
+    },
+    {
+     "s": "(B) Vakfı’nın istemi?",
+     "kural": "Objektif ve sübjektif koşul birlikte aranır (TMK 113/I).",
+     "uygula": "Göl kuruyunca amaç anlamını yitirmiştir; ona bağlı kalmak vakfedenin arzusuna açıkça aykırıdır.",
+     "sonuc": "VGM’nin yazılı görüşü alınır; olumluysa istem kabul edilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Aciz: ölüm. Anlam kaybı: yeni yön."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Kişiler son tekrar · Dernek yeter sayıları",
+   "b": "b3",
+   "zor": 2,
+   "olay": "20 üyeli dernekte olağanüstü genel kurula 14 üye katılır, 9 üye fesih lehine oy kullanır.",
+   "s": "Dernek feshedilmiş midir?",
+   "c": [
+    {
+     "x": "Feshedilmiştir. Toplantıya üyelerin üçte ikisi katılmıştır. [[Karar için katılanların salt çoğunluğu yeterlidir]]; 14 kişiden 9’u lehte oy verdiğine göre fesih kararı geçerlidir (TMK 81).",
+     "d": false,
+     "n": "Fesihte karar yeter sayısı da üçte ikidir."
+    },
+    {
+     "x": "Feshedilmemiştir. Katılım yeterlidir; 14 üye, 20 üyenin üçte ikisini aşar. Ancak karar için katılanların üçte ikisi, yani en az 10 oy gerekir (TMK 81). 9 oy yetmez.",
+     "d": true,
+     "n": "İki yeter sayıyı ayrı hesaplar."
+    },
+    {
+     "x": "Feshedilmemiştir. Fesih için [[bütün üyelerin üçte ikisinin lehte oyu gerekir]]; 20 üyeli dernekte bu 14 oydur. Toplantıya katılanların hepsi lehte oy kullanmalıydı (TMK 81).",
+     "d": false,
+     "n": "Oran bütün üyelere değil katılanlara uygulanır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Pratik Hap Kitabı · Olay 24, S2",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Genel kurula katılmayan (B), çıkarılma kararını 21.12.2009’da öğrenir ve 27.01.2010’da iptal davası açar.",
+   "s": "Dava nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Esastan incelenir. Katılmayan üye için süre [[karardan başlayarak üç aydır]] ve henüz dolmamıştır. Mahkeme, tüzükte sebep olmadığı için haklı sebep bulunup bulunmadığına bakar.",
+     "d": false,
+     "n": "Üç ay üst sınırdır; öğrenmeden itibaren bir ay da aşılmamalıdır."
+    },
+    {
+     "x": "Süre geçmiştir, çünkü öğrenmeden bir ay dolmuştur. Ancak [[dernek bunu ileri sürmezse hâkim süreyi dikkate almaz]] ve davayı esastan inceler; süre bir zamanaşımı süresidir.",
+     "d": false,
+     "n": "Süre hak düşürücüdür; hâkim re’sen gözetir."
+    },
+    {
+     "x": "Reddedilir. Katılmayan üye, kararı öğrendikten sonra bir ay içinde dava açmalıdır (TMK 83). Süre 21.01.2010’da dolmuştur. Hak düşürücü olduğundan hâkim bunu re’sen gözetir.",
+     "d": true,
+     "n": "Başlangıcı, bitişi ve sürenin niteliğini yazar."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Pratik Hap Kitabı · Olay 24, S3",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Yönetim kurulu, üyeleri bilgilendiren haftalık açıklamada (C)’nin sahte kimlikle oy kullandığını gerçeğe aykırı ileri sürer.",
+   "s": "(C) kime karşı dava açabilir?",
+   "c": [
+    {
+     "x": "Yalnız derneğe karşı. Organın iradesi tüzel kişinin iradesidir; [[organ üyeleri ayrıca kişisel olarak sorumlu tutulamaz]]. Dernek ödediği tazminat için üyelere rücu edebilir.",
+     "d": false,
+     "n": "Kusurlu organ üyeleri kişisel olarak da sorumludur (TMK 50/III)."
+    },
+    {
+     "x": "Hem derneğe hem yönetim kurulu üyelerine karşı. Açıklama görev sırasında yapılmıştır; organ fiiliyle tüzel kişiyi borç altına sokar, kusurlu üyeler ayrıca kişisel olarak sorumludur (TMK 50). Sorumluluk müteselsildir.",
+     "d": true,
+     "n": "Görev bağlantısını ve iki katmanlı sorumluluğu yazar."
+    },
+    {
+     "x": "Yalnız yönetim kurulu üyelerine karşı. [[Tüzel kişi haksız fiil işleyemez]], çünkü kusur insana özgüdür. Dernek ancak genel kurul açıklamayı onaylamışsa sorumlu olur.",
+     "d": false,
+     "n": "Organın görev içindeki fiili tüzel kişinin fiilidir."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Kişiler son tekrar · Dernek kuruluşu",
+   "b": "b2",
+   "zor": 1,
+   "olay": "Dernek kurucuları belgeleri 2 Mart’ta mülki amire verir. İnceleme sürerken 5 Mart’ta dernek adına büro kiralanır.",
+   "s": "Kira sözleşmesinin tarafı kimdir?",
+   "c": [
+    {
+     "x": "Dernektir. Tüzel kişilik, belgelerin en büyük mülki amire verildiği 2 Mart’ta kazanılmıştır (TMK 59). İncelemenin bitmesi ya da kütüğe kayıt şart değildir; 5 Mart’ta dernek vardı.",
+     "d": true,
+     "n": "Kazanma anını doğru saptar."
+    },
+    {
+     "x": "Kuruculardır. [[Dernek, inceleme bitip uygunluk yazıyla bildirilince tüzel kişilik kazanır]]. 5 Mart’ta dernek henüz yoktu; adi ortaklık hükümlerine göre kurucular birlikte borçludur.",
+     "d": false,
+     "n": "İnceleme kurucu değildir."
+    },
+    {
+     "x": "Kuruculardır. Dernek, [[mahkeme siciline tescille doğar]]; tescilden önceki işlemlerden onu yapanlar kişisel olarak sorumludur. Dernek sözleşmeyi sonradan üstlenebilir.",
+     "d": false,
+     "n": "Tescil vakıf içindir; dernekte serbest kuruluş vardır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Çıkmış vize (test) S13 · Pratik Hap Kitabı · Olay 26",
+   "b": "b5",
+   "zor": 2,
+   "olay": "17 yaşında, ayırt etme gücü olan (A), velisinin yazılı rızasıyla noterde düzenlenen resmî senetle vakıf kurar.",
+   "s": "Vakıf kurma işlemi geçerli mi?",
+   "c": [
+    {
+     "x": "Geçerlidir. (A) sınırlı ehliyetsizdir ve işlem için yasal temsilcinin rızası yeterlidir (TMK 16). [[Rıza yazılı verildiği]] ve senet noterce düzenlendiği için vakıf tescil edilir.",
+     "d": false,
+     "n": "Vakıf kurma yasak işlemdir; rıza yetmez (TMK 449)."
+    },
+    {
+     "x": "Geçersizdir. 18 yaşını doldurmayan kişi [[hiçbir yolla vakıf kuramaz]]. (A) erginliği beklemeli ya da vakfı velisi kendi adına kurup (A)’nın mallarını özgülemelidir.",
+     "d": false,
+     "n": "15 yaşındaki mümeyyiz vasiyetnameyle kurabilir (TMK 502)."
+    },
+    {
+     "x": "Geçersizdir. Sağlararası vakıf tam fiil ehliyeti ister; sınırlı ehliyetsiz rızayla da kuramaz (TMK 449). İşlem kesin hükümsüzdür. (A) bunu vasiyetnameyle yapabilirdi; onun için 15 yaş yeter.",
+     "d": true,
+     "n": "Yasağı ve açık kalan yolu birlikte gösterir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Pratik Hap Kitabı · Olay 27",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Sermayesi tükenmiş, geliri olmayan ve ağır borcu bulunan vakfın yöneticileri, daha ucuz bir amaca geçmek için mahkemeden amaç değişikliği ister.",
+   "s": "İstem kabul edilir mi?",
+   "c": [
+    {
+     "x": "Edilir. Koşullar değişmiştir ve vakıf eski amacını gerçekleştiremez. [[Ekonomik güçsüzlük objektif koşulu karşılar]]; mahkeme VGM’nin görüşünü alıp daha ucuz bir amaç belirler.",
+     "d": false,
+     "n": "Objektif koşul amacın anlamını yitirmesidir; parasızlık değil."
+    },
+    {
+     "x": "Edilmez. Amaç anlamını yitirmemiş, vakıf güçsüz kalmıştır; yeni amacı da gerçekleştiremez. Amaç olanaksızlaşıp değiştirilemediğinde vakıf kendiliğinden sona erer (TMK 116/I) ve sicilden silinir.",
+     "d": true,
+     "n": "Aciz ile amaç sorununu ayırır."
+    },
+    {
+     "x": "Edilmez. Vakfın amacı vakfedenin iradesidir ve [[hiçbir durumda değiştirilemez]]. Yöneticiler genel kurulu toplayıp fesih kararı almalı ve kalan malları benzer bir vakfa devretmelidir.",
+     "d": false,
+     "n": "Amaç TMK 113 şartlarıyla değişebilir; vakfın genel kurulu yoktur, kendi iradesiyle bitmez."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S13",
+   "b": "b5",
+   "on": "Sağlararası ve ölüme bağlı vakıfta ehliyet?",
+   "arka": [
+    "Resmî senet: tam fiil ehliyeti, rızayla da olmaz (TMK 449).",
+    "Vasiyetname: 15 yaş + ayırt etme gücü (TMK 502)."
+   ],
+   "hatirla": "Senet 18, vasiyet 15."
+  },
+  {
+   "id": "k2",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 23",
+   "b": "b2",
+   "on": "Dernek ne zaman tüzel kişilik kazanır?",
+   "arka": [
+    "Belgeler en büyük mülki amire verilince (TMK 59).",
+    "İzin, inceleme, kütük kaydı kurucu değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 23",
+   "b": "b2",
+   "on": "14 yaşındaki çocuk derneğe üye olabilir mi?",
+   "arka": [
+    "Çocuk derneğine, izinle evet (12 yaş).",
+    "Yönetim ve denetimde görev alamaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 24",
+   "b": "b3",
+   "on": "Toplantıya katılmayan üye iptal davasını ne zaman açar?",
+   "arka": [
+    "Öğrenmeden 1 ay, her hâlde karardan 3 ay (TMK 83).",
+    "Hak düşürücüdür."
+   ],
+   "hatirla": "1 ay / 3 ay"
+  },
+  {
+   "id": "k5",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 24",
+   "b": "b1",
+   "on": "Organın görev sırasındaki haksız fiilinden kim sorumlu?",
+   "arka": [
+    "Tüzel kişi ve kusurlu organ üyeleri, müteselsilen (TMK 50).",
+    "Görev dışındaysa yalnız kişi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 25",
+   "b": "b4",
+   "on": "İlk genel kurul 6 ayda yapılmazsa?",
+   "arka": [
+    "Dernek kendiliğinden sona erer (TMK 87).",
+    "Sulh mahkemesinden tespit istenir; fesih kararı gerekmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 25",
+   "b": "b4",
+   "on": "Kararı benimseyen üye iptal davası açabilir mi?",
+   "arka": [
+    "Hayır; süresi içinde olsa da dava hakkı yoktur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Dernek yeter sayıları",
+   "b": "b3",
+   "on": "Fesih için iki yeter sayı?",
+   "arka": [
+    "Katılım: üyelerin 2/3’ü.",
+    "Karar: katılanların 2/3’ü."
+   ],
+   "hatirla": "20 üye → 14 → 10"
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Dernek organları",
+   "b": "b3",
+   "on": "Dernek organlarının sayıları?",
+   "arka": [
+    "Yönetim 5 + 5, denetleme 3 + 3.",
+    "Olağan genel kurul en geç 3 yılda bir; çağrı 15 gün önce."
+   ],
+   "hatirla": "GYD"
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Dernek sona erme",
+   "b": "b4",
+   "on": "Kendiliğinden sona erme hâlleri?",
+   "arka": [
+    "Aciz.",
+    "Yönetim kurulunun kurulamaması.",
+    "İlk genel kurul 6 ayda yok.",
+    "Olağan genel kurul üst üste 2 kez yok.",
+    "Sürenin dolması, amacın bitmesi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Tüzel kişi",
+   "b": "b1",
+   "on": "Tüzel kişinin unsurları ve kazanma sistemleri?",
+   "arka": [
+    "Amaç, örgüt, tanınma.",
+    "Serbest kuruluş, tescil, izin."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 26",
+   "b": "b5",
+   "on": "Özgülenen mallar vakfa ne zaman geçer?",
+   "arka": [
+    "Vakıf sicile tescil edilince, kendiliğinden (TMK 105/I).",
+    "Tapu tescili açıklayıcıdır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 27",
+   "b": "b6",
+   "on": "Vakıfta amaç değişikliğinin iki koşulu?",
+   "arka": [
+    "Objektif: amaç anlamını yitirmiş.",
+    "Sübjektif: bağlı kalmak vakfedenin arzusuna açıkça aykırı.",
+    "Karar mahkemenin; öteki makamın yazılı görüşü alınır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Kişiler son tekrar · Vakıf",
+   "b": "b5",
+   "on": "Vakıf senedindeki beş unsur?",
+   "arka": [
+    "Ad, amaç, malvarlığı, örgüt, yerleşim yeri (TMK 106).",
+    "Eksikse mahkeme tamamlatır (TMK 107)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
