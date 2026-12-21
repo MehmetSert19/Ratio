@@ -401,7 +401,7 @@ function aTekrar(e, p, o, k, u) {
       ${arr(b.kanun).length ? `<div class="km-kanun" data-bi="kn"><span class="km-et">Kanun</span><div class="km-mc">${b.kanun.map((m, i) => `<button data-act="km-madde" aria-expanded="false" data-i="${i}">${esc(m.m)}</button>`).join('')}</div>${b.kanun.map(m => `<div class="km-mx" hidden><b>${esc(m.m)} · ${mt(m.b)}</b><p>${mt(m.x)}</p></div>`).join('')}</div>` : ''}
       ${arr(b.karistirma).length ? `<div class="km-kr1" data-bi="kr"><span class="km-et">Karıştırma</span>${b.karistirma.length > 1 ? `<ul>${b.karistirma.map(x => `<li>${mt(x)}</li>`).join('')}</ul>` : `<p>${mt(b.karistirma[0])}</p>`}</div>` : ''}
       ${b.kanca ? `<div class="km-ka1" data-bi="ka"><span class="km-et">Kanca</span><p>${mt(b.kanca)}</p></div>` : ''}
-      ${b.sinav ? `<div class="km-si1" data-bi="si"><span class="km-et">Sınavda böyle sorulur</span><p>${mt(b.sinav)}</p></div>` : ''}
+      ${b.sinav ? `<div class="km-si1" data-bi="si"><span class="km-et">Sınavda böyle sorulabilir</span><p>${mt(b.sinav)}</p></div>` : ''}
       ${yoklaV(key, b, durum(key))}</div></article>`;
   };
   return { g: `<div class="km-tk"><aside class="km-bl"><div>${nav}</div></aside><div class="km-tm">
@@ -548,7 +548,7 @@ function bolumMetin(b) {
   b.blocks.forEach(x => { if (x.t === 'p' || x.t === 'ornek') L.push(x.x); else if (x.items) L.push(...x.items); else if (x.t === 'tablo') x.sat.forEach(r => L.push(r.map((c, i) => i ? x.bas[i] + ': ' + c : c).join(', '))); else if (x.t === 'sema') L.push(...semaMetin(x)); });
   arr(b.kanun).forEach(m => L.push(m.m + ', ' + m.b + '. ' + m.x));
   if (arr(b.karistirma).length) L.push('Karıştırma.', ...b.karistirma);
-  if (b.kanca) L.push('Kanca: ' + b.kanca); if (b.sinav) L.push('Sınavda böyle sorulur: ' + b.sinav);
+  if (b.kanca) L.push('Kanca: ' + b.kanca); if (b.sinav) L.push('Sınavda böyle sorulabilir: ' + b.sinav);
   return L;
 }
 /* uzun metin tarayıcıda kesilir: cümle cümle, en çok ~200 harf */

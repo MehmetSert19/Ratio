@@ -62,7 +62,7 @@ Tekrar bölümü:
   "oz":"Tek cümlelik öz",
   "blocks":[ … ],                                                                 // kısa; 80–260 kelime
   "kanun":[{"m":"TMK 1","b":"Hukukun uygulanması","x":"Maddenin özü: şartları ve sonucu, 1–3 cümle"}],   // ilgili her madde; [] olabilir
-  "karistirma":["…"], "kanca":"ezber dizisi ya da \"\"", "sinav":"Sınavda böyle sorulur: … ya da \"\"",
+  "karistirma":["…"], "kanca":"ezber dizisi ya da \"\"", "sinav":"Sınavda böyle sorulabilir: … ya da \"\"",
   "yokla":{"q":"Kitaba bakmadan: …?","c":"kısa cevap"} }
 blocks türleri: {"t":"p","x":""} · {"t":"ul"|"ol","items":[""]} · {"t":"tablo","bas":["",""],"sat":[["",""]]} (2–4 sütun, hücre kısa) · {"t":"sema", …şema} · {"t":"fig","p":"borclar-b5","id":"bs043","cap":""} (var olan vektör şema; durak başına en çok 2) · {"t":"ornek","x":"mini örnek"}
 Metin biçimi: **kalın** = perdede gizlenecek anahtar kavram (bölüm başına 5–14 tane; sınavda puan getiren kelimeler, süreler, sayılar), _italik_ = Latince/eser adı. HTML yok.
