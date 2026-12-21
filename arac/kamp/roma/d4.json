@@ -1,0 +1,1417 @@
+{
+ "id": "d4",
+ "no": 4,
+ "ad": "Hukuki muamele: kur, şarta bağla, sakatlığını bul",
+ "alt": "Bir işlemi sekiz ölçüte göre nitelendirip şart mı vade mi, batıl mı geçerli mi olduğunu ve praetorun hangi aracını kullanacağını yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  14,
+  15,
+  16,
+  17
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Kandırıldın ama sözleşme geçerli",
+   "x": "Kuyumcu “saf altın” diyor, parayı veriyorsun. Akşam kolyenin boyası çıkıyor: gümüş. Roma’nın medenî hukuku sana şunu söylüyor: “Sen kolyeyi istedin, o da sattı. Sözleşme geçerli.” Tek kurtuluşun başka bir kapı: praetor. Sana bir değil, üç ayrı araç veriyor. Parayı henüz ödemediysen hangisi, ödediysen hangisi?",
+   "c": "Ödemediysen exceptio doli, ödediysen in integrum restitutio ve condictio; ayrıca bir yıl içinde actio doli."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "İşlem sakat mı?",
+   "adim": [
+    {
+     "s": "İrade hiç var mı?",
+     "e": "devam",
+     "h": "Maddi cebir: işlem doğmaz"
+    },
+    {
+     "s": "Taraf ehil mi, şekil tam mı?",
+     "e": "devam",
+     "h": "Butlan"
+    },
+    {
+     "s": "Konu mümkün, hukuka ve ahlaka uygun mu?",
+     "e": "devam",
+     "h": "Butlan"
+    },
+    {
+     "s": "İradeler uyuşuyor mu?",
+     "e": "devam",
+     "h": "Dissensus: butlan"
+    },
+    {
+     "s": "Hile ya da tehdit var mı?",
+     "e": "Geçerli ama praetor korur",
+     "h": "Geçerli"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Kasaptan et istedin, kasap “tamam” dedi, sonra eti uzattı. Kaç hukuki işlem oldu?",
+    "o": [
+     "Bir: satış",
+     "İki: satış ve teslim",
+     "Hiç, yazılı değil",
+     "Üç: soru, cevap, imza"
+    ],
+    "a": 1,
+    "x": "Satış borç doğurur, teslim mülkiyeti geçirir. Aynı anda olsa da ayrıdır.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "“Babam öldüğünde evimi vereceğim” sözü şarta bağlıdır.",
+    "d": false,
+    "x": "Ölüm kesindir, yalnız zamanı belirsizdir; bu vadedir.",
+    "b": "b3"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Sözü adıyla eşleştir",
+    "c": [
+     [
+      "Evlenirsen",
+      "Şart"
+     ],
+     [
+      "Baban ölünce",
+      "Vade"
+     ],
+     [
+      "Ev senin, ama annene bak",
+      "Modus"
+     ]
+    ],
+    "x": "Şüpheli olay, kesin olay, yüklenen davranış.",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Beş yerine iki tanıkla yapılan mancipatio, eksik ama geçerlidir.",
+    "d": false,
+    "x": "Şekle aykırı işlem batıldır.",
+    "b": "b4"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "“2500 verir misin?” – “1000 veririm.” Roma’ya göre ne oldu?",
+    "o": [
+     "1000 üzerinden anlaşıldı",
+     "2500 üzerinden anlaşıldı",
+     "Dissensus: stipulatio batıl",
+     "Praetor ortalama bulur"
+    ],
+    "a": 2,
+    "x": "Stipulatioda soru ile cevap tam uymalıdır.",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Aldatılan kişi, aldatana karşı ____ içinde actio doli açar.",
+    "a": "1 yıl",
+    "o": [
+     "1 yıl",
+     "4 yıl",
+     "10 yıl"
+    ],
+    "x": "Dört kat, tehditteki davanın miktarıdır; süreyle karıştırma.",
+    "b": "b6"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "mancipatio",
+     "in iure cessio",
+     "acceptilatio",
+     "traditio"
+    ],
+    "a": 3,
+    "x": "İlk üçü actus legitimi’dir, şart ve vade kabul etmez; traditio eder.",
+    "b": "b3"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Tehditle senet imzaladın. Praetor hukukunda kendini koruma sırası",
+    "o": [
+     "Dava açılırsa: exceptio metus",
+     "Praetordan: in integrum restitutio",
+     "Sen dava açarsan: actio quod metus causa"
+    ],
+    "x": "Defi, eski hâle iade, dava.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Senin adına değil, kendi adına ama senin hesabına mal alan komisyoncu ne yapmış olur?",
+    "o": [
+     "Doğrudan temsil",
+     "Dolaylı temsil",
+     "Habercilik",
+     "Vesayet"
+    ],
+    "a": 1,
+    "x": "Sonuç önce onda doğar, sonra sana geçirir.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Hukuki muamele ve unsurları",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Hukuki muamele belli bir hukuki sonuca yönelmiş irade beyanıdır; teorisi XIX. yy Pandekt ilminin eseridir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Romalılar genel teori kurmadı, _actus_ ve _negotium_ dedi. Kavramlar genişten dara: **hukuki olay** → **hukuki fiil** (uygun, aykırı) → **hukuki muamele**."
+    },
+    {
+     "t": "p",
+     "x": "İrade beyanı açık ya da **zımnidir** (_facta concludentia_). Susma kural olarak **anlamsızdır**; istisnaen kabul sayılır (TBK 6)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Unsur",
+      "Anlamı",
+      "Satışta"
+     ],
+     "sat": [
+      [
+       "**essentialia**",
+       "Olmazsa olmaz",
+       "Mal ve bedel"
+      ],
+      [
+       "**naturalia**",
+       "Aksi kararlaştırılmadıkça kendiliğinden",
+       "Satıcının ayıptan sorumluluğu"
+      ],
+      [
+       "**accidentalia**",
+       "Taraflar eklerse",
+       "**Şart, vade, modus**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Contractus** dava ile korunan sözleşmedir; **pactum** kural olarak davasız anlaşma."
+    },
+    {
+     "t": "ornek",
+     "x": "Kasaptan et almak **borçlandırıcı** işlemdir (satış), eti teslim etmek **tasarruf** işlemidir. Aynı anda olsalar da ayrıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 6",
+     "b": "Susmanın kabul sayılması",
+     "x": "İşin özelliği ya da durum gereği açık kabul beklenmiyorsa, uygun sürede reddedilmeyen öneriyle sözleşme kurulmuş sayılabilir."
+    }
+   ],
+   "karistirma": [
+    "“Susan kabul etmiş görünür” (qui tacet consentire videtur) genel kural değildir."
+   ],
+   "kanca": "Esas, tabii, arızi.",
+   "sinav": "Genel tekrar sorusu: “Unsurları örnekleyiniz.”",
+   "yokla": {
+    "q": "Satıcının ayıptan sorumluluğu hangi unsurdur?",
+    "c": "Naturalia negotii."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Ayrımlar: sekiz ölçütlük kontrol listesi",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Olayda işlem görünce onu sekiz ölçütten geçir; satış borçlandırıcı ve kazandırıcı, tam iki taraflı, rızai, ivazlı ve şekilsizdir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Seçenekler",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Malvarlığına etki",
+       "**Borçlandırıcı** · **tasarruf** · kazandırıcı",
+       "Satış · mancipatio, traditio · bağışın alınması"
+      ],
+      [
+       "Borç yükleme",
+       "Tek · eksik iki · **tam iki taraflı**",
+       "Mutuum, stipulatio · commodatum, depositum, pignus · satış, kira"
+      ],
+      [
+       "Kuruluş",
+       "**Rızai** · **aynî** · sözlü",
+       "Satış, kira · mutuum, commodatum, depositum, pignus · stipulatio"
+      ],
+      [
+       "Hüküm anı",
+       "Sağlararası · ölüme bağlı",
+       "Sözleşmeler · legatum"
+      ],
+      [
+       "Karşılık",
+       "İvazlı · ivazsız",
+       "Satış, kira · ödünç, saklama"
+      ],
+      [
+       "Sebebe bağlılık",
+       "**İlli** · **mücerret**",
+       "Traditio · mancipatio, in iure cessio"
+      ],
+      [
+       "Şekil",
+       "Bağlı · şekilsiz",
+       "Stipulatio, mancipatio · satış, kira"
+      ],
+      [
+       "Causa",
+       "_solvendi, credendi, donandi, mortis causa_",
+       "İfa · ödünç · bağış · ölüm"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Stipulatio** ikisi de olabilir. **İlli** ise sebep metinde yazar, sebep yoksa borç yoktur. **Mücerret** ise sebepten bağımsızdır; sebebin olmadığını **borçlu ispat eder**."
+    },
+    {
+     "t": "p",
+     "x": "Şekil tarihi: iç şekilcilik (sözler, hareketler) → dış şekilcilik → yazılılık. Roma şekil serbestisine ulaşmadı. **Contrarius actus**: işlem kurulduğu şekille kalkar; stipulatio’yu **acceptilatio** (soru–cevap) bitirir, in iure cessio ile kurulan intifa yine onunla sona erer."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Satışın iki taraf için de hem borçlandırıcı hem kazandırıcı olduğunu unutma; tasarruf işlemi değildir."
+   ],
+   "kanca": "Kim borçlu, nasıl kuruldu, karşılık var mı, sebep şart mı?",
+   "sinav": "2018 vizesinde satışın niteliği üç boşlukla soruldu.",
+   "yokla": {
+    "q": "Traditio ile mancipatio’nun sebep bakımından farkı?",
+    "c": "Traditio illi (sebebe bağlı), mancipatio mücerrettir."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Şart, vade, modus",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Şart gerçekleşmesi şüpheli, vade gerçekleşmesi kesin olaya bağlar; modus kazandırmadan yararlanana yüklenen davranıştır ve ivaz değildir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Şart (condicio)",
+      "Vade (dies)"
+     ],
+     "sat": [
+      [
+       "Olay",
+       "**Şüpheli**",
+       "**Kesin**; zamanı belirsiz olabilir (_certus an, incertus quando_)"
+      ],
+      [
+       "Geciktirici",
+       "_suspensiva_: gerçekleşince hüküm doğar, o ana dek **borç yok**",
+       "_dies a quo_: **hak doğar**, talep ertelenir"
+      ],
+      [
+       "Sona erdirici",
+       "_resolutiva_: gerçekleşince hükümden düşer",
+       "_dies ad quem_: hüküm derhal doğar, tarihte biter"
+      ],
+      [
+       "Erken ifa",
+       "Geri **istenebilir**",
+       "Geri **istenemez**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Türler: **potestativa** (iradeye), **casualis** (tesadüfe), **mixta** (ikisine; Iustinianus); olumlu–olumsuz; mümkün–imkânsız.",
+      "Ahlaka aykırı ya da imkânsız şart işlemi **etkisiz** kılar; ölüme bağlı tasarrufta **yazılmamış** sayılır (_favor testamenti_).",
+      "**Actus legitimi** (mancipatio, in iure cessio, acceptilatio) şart ve vade kabul etmez; eklenirse **batıl**.",
+      "Askıda taraflar bağlıdır; şartlı alacak devredilir, mirasçıya geçer. Dürüstlüğe aykırı engellenen şart **gerçekleşmiş** sayılır (TBK 175).",
+      "Etki: Roma, BGB ve TBK’da **ex nunc**; Code Civil’de **ex tunc**. Romalılar bozucu şarta rücu anlaşmasıyla dolaylı ulaştı.",
+      "**Cautio Muciana**: “evlenmezse” gibi olumsuz şartlı vasiyette lehtar malı hemen alır, aykırı davranırsa geri vereceğine **teminat** verir.",
+      "**Modus** kazandırmayı geciktirmez, bozmaz; Iustinianus’ta _actio praescriptis verbis_ ile istenir."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 175",
+     "b": "Şartın engellenmesi",
+     "x": "Bir taraf şartın gerçekleşmesini dürüstlük kuralına aykırı engellerse şart gerçekleşmiş sayılır."
+    }
+   ],
+   "karistirma": [
+    "“X öldüğünde” vadedir; “X bir ay içinde ölürse” şarttır."
+   ],
+   "kanca": "Olur mu? Şart. Ne zaman olur? Vade.",
+   "sinav": "2018 vizesi: “kız kardeşiyle evlendiğinde” → şart.",
+   "yokla": {
+    "q": "Vadeli borç erken ödenirse geri istenir mi?",
+    "c": "İstenemez; hak doğmuştur."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Hükümsüzlüğün dereceleri",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hükümsüzlük üçe ayrılır: yokluk (kurucu unsur eksik), butlan (geçerlilik şartı sakat), iptal edilebilme (başta geçerli).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Derece",
+      "Özelliği",
+      "Roma örneği"
+     ],
+     "sat": [
+      [
+       "**Yokluk**",
+       "İşlem hiç doğmamış",
+       "Magistra önünde yapılmayan in iure cessio"
+      ],
+      [
+       "**Butlan**",
+       "Ölü doğmuş; **düzelmez, re’sen** dikkate alınır, **herkes** ileri sürer",
+       "Infans’ın ya da akıl hastasının işlemi, şekle aykırılık"
+      ],
+      [
+       "**İptal edilebilme**",
+       "Geçerli; bir tarafın iradesiyle düşer ya da onayla kesinleşir",
+       "Fraus creditorum, gabin"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Butlan sebepleri: **dissensus** · temyiz kudretsizliği · **lex perfecta**’ya aykırılık · başlangıçta **objektif imkânsızlık** (_impossibilium nulla obligatio_) · **şekle** aykırılık · hukuka ve **ahlaka** aykırılık (_contra bonos mores_) · actus legitimi’ye şart ya da vade."
+    },
+    {
+     "t": "p",
+     "x": "Kasti uygunsuzluk: **zihni kayıt** (beyanla bağlı) · **şaka** (muhatap anladıysa geçersiz) · **muvazaa** (_simulatio_): mutlakta hiç işlem istenmez; nisbide gizli işlem şartlarını taşıyorsa geçerlidir."
+    },
+    {
+     "t": "ornek",
+     "x": "Alacaklıdan kaçırmak için yapılan sözde satış hükümsüzdür. Ama devir **mancipatio** ile yapıldıysa mülkiyet geçer (mücerret); **traditio** ile yapıldıysa geçmez (illi). Alacaklı klasik dönemde _in integrum restitutio_ ya da interdictum, Iustinianus’ta **actio Pauliana** kullanır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 19",
+     "b": "Muvazaa",
+     "x": "Sözleşmenin yorumunda tarafların kullandığı söze değil gerçek ve ortak iradeye bakılır."
+    }
+   ],
+   "karistirma": [
+    "Yokluk ≠ butlan: ilkinde kurucu unsur yok, ikincisinde unsur var ama geçerlilik şartı sakat."
+   ],
+   "kanca": "Doğmadı, ölü doğdu, yaşıyor ama ölebilir.",
+   "sinav": "Pratik olayında dört ayrı geçersizlik sebebi yan yana sorulur.",
+   "yokla": {
+    "q": "Ölmüş atın satışı neden batıl?",
+    "c": "Kuruluş anında objektif imkânsızlık vardır."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Hata (error)",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Roma’da hata dissensus sayılır: esaslı hatada iradeler uyuşmamıştır ve işlem batıldır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Roma’da **irade teorisi** hâkimdi (XIX. yy’a kadar); modern hukuk **beyan** ve **güven** teorisine yöneldi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hata",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**in negotio** (tür), **in persona** (önemliyse kişi), **in corpore** (konu)",
+       "**Esaslı**: dissensus, batıl"
+      ],
+      [
+       "**in quantitate** (miktar)",
+       "Bozmaz; **azda** uyuşulmuştur"
+      ],
+      [
+       "**in substantia** (nitelik)",
+       "Tartışmalı"
+      ],
+      [
+       "**Saik** hatası",
+       "Kural olarak önemsiz; mirasta kabul (_favor testamenti_)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Nitelikte tartışma: şarap yerine sirke. **Marcellus** geçerli der. **Ulpianus**, sözleşme anında sirkeyse geçersiz der. **Iulianus**, gümüş kaplama masada batıl der."
+    },
+    {
+     "t": "ornek",
+     "x": "Teklif 1.000.000, sen 100.000 okuyup “100.000’e kabul” yazdın: **dissensus**. Yalnız “kabul ediyorum” yazdıysan beyanlar uyuşur, akit **1.000.000** üzerinden kurulur; modern hukukta esaslı hata ile iptal edersin."
+    },
+    {
+     "t": "p",
+     "x": "_Falsa demonstratio non nocet_: konuda uyuşma varsa yanlış ad zarar vermez. **Error facti** mazur görülür, **error iuris** görülmez."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 30 ve 39",
+     "b": "Modern hukukta yanılma",
+     "x": "Esaslı yanılan sözleşmeyle bağlı değildir; bir yıl içinde bildirmezse onaylamış sayılır."
+    }
+   ],
+   "karistirma": [
+    "Roma: hata → batıl. Bugün: hata → sözleşme kurulur, yanılan iptal eder.",
+    "Stipulatioda miktar farkı (2500–1000) pratik notunda dissensus ve batıl; genel miktar hatasında ise “azda uyuşma” kuralı yazılır."
+   ],
+   "kanca": "Tür, kişi, konu: batıl.",
+   "sinav": "Kadın köleyi erkek sanma olayı: error in substantia, geçersiz.",
+   "yokla": {
+    "q": "Yanlış nitelendirme ne zaman zarar vermez?",
+    "c": "Taraflar konuda gerçekten uyuşmuşsa."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Hile ve tehdit: praetorun üçlüsü",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hile ve tehditte irade vardır, bu yüzden işlem ius civile’ye göre geçerlidir; praetor defi, eski hâle iade ve dava ile korur.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Hile (dolus)",
+      "Tehdit (metus)"
+     ],
+     "sat": [
+      [
+       "Ius civile",
+       "**Geçerli**",
+       "**Geçerli**"
+      ],
+      [
+       "Defi",
+       "**exceptio doli**",
+       "**exceptio metus**"
+      ],
+      [
+       "Dava",
+       "**actio doli**: **1 yıl**, tali, mahkûm olan _infamis_",
+       "**actio quod metus causa**: 1 yılda **4 kat**, sonra zarar kadar"
+      ],
+      [
+       "Kime karşı",
+       "Aldatana",
+       "**In rem scripta**: üçüncü kişiye de"
+      ],
+      [
+       "Ayrıca",
+       "in integrum restitutio",
+       "in integrum restitutio"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Hangi aracı seç?",
+     "adim": [
+      {
+       "b": "Henüz ifa etmedin",
+       "x": "Defi: exceptio doli ya da metus"
+      },
+      {
+       "b": "İfa ettin",
+       "x": "In integrum restitutio"
+      },
+      {
+       "b": "Verdiğini geri al",
+       "x": "Condictio"
+      },
+      {
+       "b": "Ceza da istiyorsan",
+       "x": "Actio doli ya da actio quod metus causa"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Maddi cebirde** (_vis absoluta_: elini zorla tutup imzalatma) irade **hiç yoktur**, işlem doğmaz. Tehdit ise **manevi cebirdir** (_vis compulsiva_): kişinin ya da yakınının hayatına, vücuduna, hürriyetine, şerefine ya da malına yönelik ciddi korku."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Hilede işlem “batıl” yazma: ius civile’ye göre geçerlidir, çünkü consensus vardır.",
+    "Actio doli’de süre 1 yıl; dört kat yalnız tehdit davasındadır."
+   ],
+   "kanca": "Defi – eski hâle iade – dava.",
+   "sinav": "2018 vizesinde kolye olayı, 2020 vizesinde tehditle bağış taahhüdü.",
+   "yokla": {
+    "q": "Tehdit davası üçüncü kişiye neden açılabilir?",
+    "c": "Dava in rem scripta’dır."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Temsil: Roma neden doğrudan temsili tanımadı?",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Roma kural olarak doğrudan temsili tanımaz; işlemin sonucu yalnız onu yapan taraflar arasında doğar.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki temsil",
+     "sol": "Doğrudan",
+     "sag": "Dolaylı",
+     "sat": [
+      [
+       "Kimin adına",
+       "Başkası adına",
+       "Kendi adına"
+      ],
+      [
+       "Kimin hesabına",
+       "Başkası",
+       "Başkası"
+      ],
+      [
+       "Sonuç kimde",
+       "Hemen temsil edilende",
+       "Önce temsilcide"
+      ],
+      [
+       "Bugün",
+       "TBK 40",
+       "Komisyon, TBK 532 vd."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Temsil üçlü ilişkidir: temsil edilen, temsilci, üçüncü kişi. **İradi** ya da **kanuni** (ehliyetsizlikte) olur; yetki akitten veya tek taraflı beyandan (**iussum**) doğar."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Neden yok? Obligatio **şahsi bağdır** (_iuris vinculum_); şekilci sözleri taraflar söyler; **alteri stipulari nemo potest**: kimse başkası için stipulatio yapamaz.",
+      "İstisna: hür **procurator** ile zilyetlik ve mülkiyet kazanılır. Haberci (**nuntius**) temsilci değil, “konuşan mektup”tur. Köle ve aile evladı **iktisap organıdır**.",
+      "**Ratihabitio mandato comparatur**: icazet, baştan verilen yetkiye eşittir (TBK 38)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Temsili tabii hukuk (**Grotius**) savundu; Prusya, Avusturya, Fransız, sonra Alman ve İsviçre kanunları kabul etti."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 40",
+     "b": "Doğrudan temsil",
+     "x": "Yetkili temsilcinin başkası adına yaptığı işlemin sonuçları doğrudan temsil olunanda doğar."
+    },
+    {
+     "m": "TBK 38",
+     "b": "İcazet",
+     "x": "Yetkisiz yapılan işlem, temsil olunan onaylarsa onu bağlar. Kaynak bu karşılığı icazet için gösterir."
+    }
+   ],
+   "karistirma": [
+    "Nuntius iradeyi taşır, temsilci kendi iradesini açıklar."
+   ],
+   "kanca": "Adına: doğrudan. Hesabına ama kendi adına: dolaylı.",
+   "sinav": "Genel tekrar sorusu: “Doğrudan ve dolaylı temsili karşılaştırınız; Roma’nın hangi yollarla yaklaştığını açıklayınız.”",
+   "yokla": {
+    "q": "Alteri stipulari nemo potest ne demek?",
+    "c": "Kimse başkası için stipulatio yapamaz."
+   }
+  },
+  {
+   "id": "b8",
+   "ad": "Munzam davalar",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Praetor, köle veya aile evladının işlemlerinden aile reisini ve iş sahibini ek olarak sorumlu tuttu (actiones adiecticiae qualitatis).",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Dava",
+      "Neden sorumlu?"
+     ],
+     "sat": [
+      [
+       "**actio de peculio** (et de in rem verso)",
+       "**Peculium** miktarınca; ayrıca malvarlığına giren **fayda** ölçüsünde"
+      ],
+      [
+       "**actio quod iussu**",
+       "Talimat ya da izin verdiği işlem için **tamamen**"
+      ],
+      [
+       "**actio institoria**",
+       "İşletmenin başına koyduğu **institor**’un işlemleri"
+      ],
+      [
+       "**actio exercitoria**",
+       "Gemi kaptanının (_magister navis_) işlemleri; **armatör** sorumlu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Asıl borçlu **köle ya da aile evladıdır**; aile reisinin sorumluluğu buna **eklenir**. “Munzam” ek demektir."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Kölenin işinden efendi nasıl sorumlu?",
+     "adim": [
+      {
+       "s": "Haksız fiil mi?",
+       "e": "Actio noxalis",
+       "h": "devam"
+      },
+      {
+       "s": "Efendi izin ya da talimat verdi mi?",
+       "e": "Actio quod iussu: tamamen",
+       "h": "devam"
+      },
+      {
+       "s": "İşletmenin başında mı?",
+       "e": "Actio institoria",
+       "h": "devam"
+      },
+      {
+       "s": "Gemi kaptanı mı?",
+       "e": "Actio exercitoria",
+       "h": "Actio de peculio: peculium ve fayda kadar"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kölenin haksız fiili → **actio noxalis**: efendi öder ya da köleyi verir. Munzam davalar yalnız hukuki işlemler içindir."
+   ],
+   "kanca": "Cep kadar (peculio), emir verdiyse tamamen (iussu), dükkân (institoria), gemi (exercitoria).",
+   "sinav": "Köleyle alışveriş olaylarının son sorusu genelde budur.",
+   "yokla": {
+    "q": "Efendi talimat verdiyse ne kadar sorumludur?",
+    "c": "Tamamen; actio quod iussu."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S7–S8",
+   "b": "b6",
+   "baslik": "Altın sanılan kolye",
+   "olay": "Decimus, kuyumcu Gaius’un altın olduğunu söylediği bir kolyeyi satın ve teslim alır. Sonra kolyenin sarıya boyanmış gümüş olduğunu fark eder.",
+   "sorular": [
+    {
+     "s": "Durum nasıl nitelenir, sözleşme geçerli mi?",
+     "kural": "Satıcının yalan beyanıyla yaratılan yanılma hiledir (dolus). Ius civile’de işlem geçerli kalır.",
+     "uygula": "Gaius “altın” demiştir; iki taraf aynı kolye ve bedelde uyuşmuştur.",
+     "sonuc": "Hile vardır; sözleşme geçerlidir, çünkü consensus mevcuttur.",
+     "dikkat": "Cevap anahtarı hata değil hile istiyor."
+    },
+    {
+     "s": "Parayı nasıl geri alır?",
+     "kural": "In integrum restitutio işlemi yapılmamış sayar; ardından condictio.",
+     "uygula": "Decimus bedeli ödemiştir.",
+     "sonuc": "Eski hâle iade ister, verdiğini condictio ile geri alır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Bedeli ödememiş olsaydı, başka hangi imkânı var?",
+     "kural": "Ödememişse exceptio doli specialis; ayrıca ceza niteliğinde actio doli.",
+     "uygula": "Gaius bedel için dava açar.",
+     "sonuc": "Özel hile defiyle ödemekten kaçınır; actio doli de açabilir.",
+     "dikkat": "Actio doli 1 yıllıktır."
+    }
+   ],
+   "akil": "Ödemedin: defi. Ödedin: eski hâle iade + condictio. Ceza: actio doli."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S9",
+   "b": "b3",
+   "baslik": "“Kız kardeşimle evlenince at senin”",
+   "olay": "Decimus, arkadaşı Ulpianus’a, kız kardeşiyle evlendiğinde atını vereceğini stipulatio ile taahhüt eder.",
+   "sorular": [
+    {
+     "s": "Taahhüt şarta mı vadeye mi bağlıdır?",
+     "kural": "Gerçekleşmesi şüpheli olay şart, kesin olay vadedir.",
+     "uygula": "Evlenmenin gerçekleşeceği kesin değildir.",
+     "sonuc": "Geciktirici şarta bağlıdır; evlenmeye kadar borç doğmaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Evlenme şüpheli → şart; ölüm kesin → vade."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 3, S1",
+   "b": "b2",
+   "baslik": "Köle satışının nitelikleri",
+   "olay": "Klasik dönemde Aurelius, kölesi Roscius’u 100 as karşılığında Ulpianus’a devretmeyi kabul eder.",
+   "sorular": [
+    {
+     "s": "Sözleşmeyi borçlu sayısı ve malvarlığına etki bakımından nitelendir.",
+     "kural": "Satış tam iki taraflıdır; her iki taraf için hem borçlandırıcı hem kazandırıcıdır.",
+     "uygula": "Aurelius köleyi, Ulpianus bedeli borçlanır; ikisi de alacak kazanır.",
+     "sonuc": "Satış; tam iki taraflı; borçlandırıcı ve kazandırıcı.",
+     "dikkat": "Satış tasarruf işlemi değildir."
+    }
+   ],
+   "akil": "İkisi de borçlanır, ikisi de alacaklanır."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S4",
+   "b": "b6",
+   "baslik": "Tehditle alınan bağış sözü",
+   "olay": "(G), azat ettiği (E)’yi, özgürlük belgelerini yakmakla tehdit ederek yüklüce bir bağış taahhüdünde bulunmaya zorlar. (E) ifa etmeyince (G) dava açar.",
+   "sorular": [
+    {
+     "s": "Dava nasıl sonuçlanır, (E)’nin imkânı var mı?",
+     "kural": "Tehdit altında irade vardır, taahhüt ius civile’de geçerlidir; praetor exceptio metus tanır.",
+     "uygula": "Hürriyetine yönelik ciddi bir tehdit vardır; (E) henüz ifa etmemiştir.",
+     "sonuc": "(E), exceptio metus ile mahkûmiyetten kurtulur; dava (G) lehine sonuçlanmaz.",
+     "dikkat": "Sınavın cevap anahtarı yok; çözüm ders notundaki kurallarla kuruldu. (E)’nin hürriyetini ve ehliyetini de bir cümleyle tartış."
+    }
+   ],
+   "akil": "İfa etmedin → defi: exceptio metus."
+  },
+  {
+   "id": "h5",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 20",
+   "b": "b3",
+   "baslik": "“Babam öldüğünde”",
+   "olay": "Titus, arkadaşı Severus’a “babam Carus öldüğünde sana Roma’daki evimi bağışlayacağım” diye stipulatio ile taahhütte bulunur.",
+   "sorular": [
+    {
+     "s": "“Babam Carus öldüğünde” kaydı nedir?",
+     "kural": "Olay kesin, zamanı belirsizse vade (dies certus an, incertus quando).",
+     "uygula": "Ölüm kesindir.",
+     "sonuc": "Geciktirici vadedir (dies a quo): alacak doğmuştur, yalnız talebi ertelenir.",
+     "dikkat": ""
+    },
+    {
+     "s": "“Babam bir ay içinde ölürse” olsaydı?",
+     "kural": "Gerçekleşmesi şüpheli olay şarttır.",
+     "uygula": "Bir ay içinde ölüm kesin değildir.",
+     "sonuc": "Geciktirici şarttır; borç henüz doğmamıştır, ama Titus tek taraflı cayamaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Ölünce: vade. Bir ayda ölürse: şart."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 21",
+   "b": "b3",
+   "baslik": "Praetorun şartlı kirası",
+   "olay": "İlk İmparatorluk döneminde, Dalmaçya eyaletine vali atanacağını düşünen praetor Macrinus, Carus’un Roma’daki evini “vali atanırsa taşınacağı şartıyla” kiralar.",
+   "sorular": [
+    {
+     "s": "Kira sözleşmesinin özelliği nedir?",
+     "kural": "Sona ermeyi şüpheli olaya bağlayan kayıt bozucu şarttır (condicio resolutiva).",
+     "uygula": "Vali atanması şüphelidir; o ana kadar bedel ödenir, ev kullanılır.",
+     "sonuc": "Bozucu şarta bağlıdır; atanma anında kira kendiliğinden hükümden düşer.",
+     "dikkat": "Kira rızai, tam iki taraflı, ivazlı, şekilsizdir; davalar actio locati ve actio conducti."
+    }
+   ],
+   "akil": "Atanana kadar kira yaşar."
+  },
+  {
+   "id": "h7",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 22",
+   "b": "b4",
+   "baslik": "Marcus’un şanssız günü",
+   "olay": "Marcus üç katırını Carus’a satar, ama devir için yalnız iki tanıkla mancipatio yapar. Haberi olmadan yangında ölmüş üç atını Publicius’a satar. Banker Titus’a “2500 denarius vermeyi taahhüt ediyor musun?” diye sorar; Titus “1000 denarius vermeyi taahhüt ediyorum” der. Numa’dan bir tapınağı soymasını ister; Numa taahhüt eder.",
+   "sorular": [
+    {
+     "s": "Carus katırlara malik oldu mu?",
+     "kural": "Mancipatio’da beş tanık ve terazi tutan gerekir.",
+     "uygula": "Yalnız iki tanık vardır.",
+     "sonuc": "Olmadı; şekle aykırı mancipatio geçersizdir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Ölmüş atların satışı geçerli mi?",
+     "kural": "Başlangıçta objektif imkânsızlık borç doğurmaz.",
+     "uygula": "Atlar satıştan önce ölmüştür.",
+     "sonuc": "Geçersizdir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Titus ile stipulatio geçerli mi?",
+     "kural": "Soru ile cevap tam uymalıdır.",
+     "uygula": "Soru 2500, cevap 1000’dir.",
+     "sonuc": "Dissensus vardır; stipulatio batıldır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Numa’nın taahhüdü borç doğurur mu?",
+     "kural": "Hukuka ve ahlaka aykırı konu borç doğurmaz.",
+     "uygula": "Tapınak soymak ikisine de aykırıdır.",
+     "sonuc": "Borç doğmaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Şekil, imkânsızlık, dissensus, ahlak: dört butlan bir günde."
+  },
+  {
+   "id": "h8",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 23",
+   "b": "b4",
+   "baslik": "Alacaklıdan kaçırılan arazi",
+   "olay": "Banker Titus’a borcunu ödeyemeyen Marcus, icra takibini etkisiz kılmak için Ostia’daki arazisini, satışın hiç hüküm doğurmayacağı konusunda anlaştığı arkadaşı Carus’a satar ve mancipatio ile devreder.",
+   "sorular": [
+    {
+     "s": "Satış geçerli mi?",
+     "kural": "Hiç hüküm istenmeyen görünürdeki işlem mutlak muvazaadır.",
+     "uygula": "Taraflar satışın hüküm doğurmayacağında anlaşmıştır.",
+     "sonuc": "Hükümsüzdür.",
+     "dikkat": ""
+    },
+    {
+     "s": "Carus malik olur mu?",
+     "kural": "Mancipatio mücerrettir; sebebin geçersizliğinden etkilenmez.",
+     "uygula": "Devir mancipatio ile yapılmıştır.",
+     "sonuc": "Malik olur.",
+     "dikkat": "Devir traditio ile yapılsaydı malik olmazdı."
+    },
+    {
+     "s": "Titus ne yapabilir?",
+     "kural": "Klasik: in integrum restitutio ya da interdictum. Iustinianus: actio Pauliana.",
+     "uygula": "Şartlar: alacaklının zararı, borçlunun aczi bilmesi, yararlananın durumu bilmesi.",
+     "sonuc": "Titus bu yollarla devri etkisiz kılar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Satış yok, mülkiyet var; çare Pauliana."
+  },
+  {
+   "id": "h9",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 24, S1",
+   "b": "b5",
+   "baslik": "Kadın köle, erkek köle",
+   "olay": "Priscus tarla açmak için bir erkek köle almak ister; satıcı Refulus’un gösterdiği gruptan bir kadın köleyi erkek sanarak satın alır.",
+   "sorular": [
+    {
+     "s": "Satış geçerli mi?",
+     "kural": "Malın lüzumlu niteliğinde yanılma error in substantia’dır; yanılanlar anlaşmış sayılmaz.",
+     "uygula": "Erkek köle isteği açıktır ve işlem için olmazsa olmazdır.",
+     "sonuc": "Geçersizdir.",
+     "dikkat": "Nitelik hatasında hukukçular ayrılıktadır; bu olayda çözüm geçersizliktir."
+    }
+   ],
+   "akil": "Olmazsa olmaz nitelik → geçersiz."
+  },
+  {
+   "id": "h10",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 25",
+   "b": "b6",
+   "baslik": "Silahla imzalanan senet",
+   "olay": "Evine gizlice giren silahlı Varius’un, kendisini ve karısını öldürme tehdidiyle korkuya kapılan Probus, 1000 sestertius borçlu olduğunu belirten belgeyi imzalar.",
+   "sorular": [
+    {
+     "s": "Taahhüt geçerli mi?",
+     "kural": "Manevi cebirde (metus) irade vardır; ius civile geçerli sayar.",
+     "uygula": "Probus ölüm tehdidiyle ama kendi eliyle imzalamıştır.",
+     "sonuc": "Geçerlidir; praetor üç araç verir: exceptio metus, in integrum restitutio, actio quod metus causa (1 yılda 4 kat).",
+     "dikkat": ""
+    },
+    {
+     "s": "Varius elini zorla tutup imzalatsaydı?",
+     "kural": "Maddi cebirde irade yoktur.",
+     "uygula": "El, Varius’un elinin aletidir.",
+     "sonuc": "İşlem hiç doğmaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Korktu: geçerli. Eli tutuldu: yok."
+  },
+  {
+   "id": "h11",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 17",
+   "b": "b7",
+   "baslik": "Temsil",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Doğrudan ve dolaylı temsili karşılaştır; Roma doğrudan temsile nasıl yaklaştı?",
+     "cevap": [
+      "Doğrudan: başkası adına ve hesabına; sonuç hemen temsil edilende.",
+      "Dolaylı: kendi adına, başkası hesabına; sonuç önce temsilcide.",
+      "Roma’da kural olarak doğrudan temsil yok: obligatio şahsi bağdır.",
+      "Yaklaşma yolları: nuntius, munzam davalar, procurator istisnası, icazet (ratihabitio)."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Haberci, munzam dava, procurator, icazet."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S7–S8",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Decimus, kuyumcu Gaius’un altın olduğunu söylediği bir kolyeyi satın ve teslim alır. Sonra kolyenin sarıya boyanmış gümüş olduğunu fark eder. Decimus bedeli ödemiştir.",
+   "s": "Sözleşme geçerli midir, Decimus parasını nasıl alır?",
+   "c": [
+    {
+     "x": "Sözleşme batıldır; çünkü Decimus kolyenin niteliğinde yanılmış, [[iradeler uyuşmamıştır]]. Ortada satış bulunmadığından ödediğini doğrudan condictio ile geri ister.",
+     "d": false,
+     "n": "Cevap anahtarına göre hile vardır ve consensus mevcuttur; sözleşme ius civile’de geçerlidir."
+    },
+    {
+     "x": "Hile vardır; sözleşme ius civile’ye göre geçerlidir, çünkü iradeler uyuşmuştur. Praetordan in integrum restitutio ister, ardından bedeli condictio ile geri alır.",
+     "d": true,
+     "n": "Geçerlilik + eski hâle iade + condictio zinciri."
+    },
+    {
+     "x": "Hile vardır; sözleşme ius civile’ye göre geçerlidir, çünkü iradeler uyuşmuştur. Decimus [[exceptio doli ileri sürerek]] ödediği bedeli Gaius’tan geri alır.",
+     "d": false,
+     "n": "Defi yalnız savunmadır; ödenmiş bedeli geri almaya yaramaz."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Pratik notu · Olay 20",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Titus, arkadaşı Severus’a “babam Carus öldüğünde sana Roma’daki evimi bağışlayacağım” diye stipulatio ile taahhütte bulunur.",
+   "s": "Severus’un hukuki durumu nedir?",
+   "c": [
+    {
+     "x": "Taahhüt geciktirici vadeye bağlıdır. Ölüm kesin, yalnız zamanı belirsizdir. Severus’un alacağı şimdiden doğmuştur; ifayı ancak Carus ölünce isteyebilir.",
+     "d": true,
+     "n": "Vade nitelendirmesi ve hakkın şimdiden doğduğu yazılmış."
+    },
+    {
+     "x": "Taahhüt geciktirici şarta bağlıdır. [[Carus’un ne zaman öleceği belli olmadığından]] olay şüphelidir. Severus’un alacağı ancak ölümle doğar, o ana kadar borç yoktur.",
+     "d": false,
+     "n": "Zamanın belirsizliği şart yapmaz; gerçekleşeceği kesinse vadedir."
+    },
+    {
+     "x": "Taahhüt geciktirici vadeye bağlıdır. Ölüm kesin, yalnız zamanı belirsizdir. [[Severus’un alacağı ancak ölümle doğar]]; Titus o ana kadar ödeme yaparsa geri isteyebilir.",
+     "d": false,
+     "n": "Vadede hak hemen doğar, talep ertelenir; erken ifa geri istenemez."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Pratik notu · Olay 23",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Banker Titus’a borcunu ödeyemeyen Marcus, icra takibini etkisiz kılmak için Ostia’daki arazisini, satışın hiç hüküm doğurmayacağı konusunda anlaştığı arkadaşı Carus’a satar ve mancipatio ile devreder.",
+   "s": "Carus araziye malik olmuş mudur?",
+   "c": [
+    {
+     "x": "Olmamıştır. Satış mutlak muvazaa yüzünden hükümsüzdür; [[sebep geçersizse mancipatio da geçersizdir]]. Arazi hâlâ Marcus’undur, Titus doğrudan haciz isteyebilir.",
+     "d": false,
+     "n": "Mancipatio mücerrettir; sebebin geçersizliği onu etkilemez."
+    },
+    {
+     "x": "Olmuştur; çünkü [[satış geçerlidir]]. Tarafların kendi aralarındaki gizli anlaşma üçüncü kişileri bağlamaz; Titus’un yapabileceği tek şey Marcus’u takip etmektir.",
+     "d": false,
+     "n": "Mutlak muvazaada satış herkes için hükümsüzdür; ayrıca Titus’un praetor korumaları vardır."
+    },
+    {
+     "x": "Olmuştur. Satış mutlak muvazaa yüzünden hükümsüzdür, ama mancipatio mücerret olduğundan mülkiyeti geçirir. Titus klasik dönemde in integrum restitutio ister.",
+     "d": true,
+     "n": "Satışın kaderi ile devrin kaderi ayrılmış."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Pratik notu · Olay 22",
+   "b": "b4",
+   "zor": 1,
+   "olay": "Marcus, haberi olmadan yangında ölmüş olan üç atını Publicius’a satar.",
+   "s": "Satış geçerli midir?",
+   "c": [
+    {
+     "x": "Geçerlidir. Marcus atların öldüğünü bilmediğinden iyi niyetlidir; [[satış borç doğurur]] ve teslim edemediği için Publicius’a tazminat öder.",
+     "d": false,
+     "n": "İyi niyet imkânsızlığı gidermez; borç hiç doğmamıştır."
+    },
+    {
+     "x": "Geçersizdir. Borcun konusu sözleşme kurulurken herkes için imkânsızdır; impossibilium nulla obligatio gereği bu satıştan borç doğmaz.",
+     "d": true,
+     "n": "Başlangıçtaki objektif imkânsızlık → butlan."
+    },
+    {
+     "x": "Geçersizdir. Publicius atların varlığında yanılmıştır; [[esaslı hata nedeniyle iptal hakkı]] vardır ve bu hakkı kullanana kadar satış geçerli sayılır.",
+     "d": false,
+     "n": "Sebep imkânsızlıktır; ayrıca Roma’da hata iptal değil butlan sonucu doğurur."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Pratik notu · Olay 25",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Evine gizlice giren silahlı Varius’un, kendisini ve karısını öldürme tehdidiyle korkuya kapılan Probus, 1000 sestertius borçlu olduğunu belirten belgeyi imzalar.",
+   "s": "Varius borç için dava açarsa ne olur?",
+   "c": [
+    {
+     "x": "Senet batıldır; [[korkutma iradeyi ortadan kaldırdığı]] için borç hiç doğmamıştır. Yargıç bunu re’sen dikkate alır, Probus’un ayrıca bir savunma yapması gerekmez.",
+     "d": false,
+     "n": "Manevi cebirde irade vardır; yalnız maddi cebirde yoktur."
+    },
+    {
+     "x": "Senet ius civile’ye göre geçerlidir, çünkü irade vardır. Probus exceptio metus ile mahkûmiyetten kurtulur; isterse in integrum restitutio da talep eder.",
+     "d": true,
+     "n": "Geçerlilik ile praetor koruması ayrılmış."
+    },
+    {
+     "x": "Senet ius civile’ye göre geçerlidir, çünkü irade vardır. Probus önce parayı öder, sonra [[her zaman dört katını]] actio quod metus causa ile geri alır.",
+     "d": false,
+     "n": "Dört kat yalnız 1 yıl içindedir; ayrıca ödemeden defi ile kurtulabilir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · §17",
+   "b": "b8",
+   "zor": 2,
+   "olay": "Bir efendi, dükkânının başına kölesini koyar. Köle dükkân için toptancıdan mal alır, bedeli ödemez.",
+   "s": "Toptancı hangi davayı açar?",
+   "c": [
+    {
+     "x": "Efendiye karşı actio institoria açar. Efendi, işletmesinin başına koyduğu kişinin işletmeyle ilgili işlemlerinden ek olarak sorumludur; asıl borçlu köle kalır.",
+     "d": true,
+     "n": "Institor + ek sorumluluk doğru."
+    },
+    {
+     "x": "Efendiye karşı [[actio noxalis]] açar. Köle bedeli ödemeyerek zarar vermiştir; efendi borcu ödeyebilir ya da köleyi toptancıya teslim ederek kurtulabilir.",
+     "d": false,
+     "n": "Actio noxalis haksız fiil içindir, sözleşme borcu için değil."
+    },
+    {
+     "x": "Efendiye karşı [[actio exercitoria]] açar. Efendi, işin başına geçirdiği kişinin işletmeyle ilgili işlemlerinden ek olarak sorumludur; asıl borçlu köle kalır.",
+     "d": false,
+     "n": "Actio exercitoria gemi kaptanının işlemleri içindir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S9",
+   "b": "b3",
+   "zor": 1,
+   "olay": "Decimus, kız kardeşiyle evlenirse atını vereceğini Ulpianus’a stipulatio ile taahhüt eder. Düğünden önce atı yanlışlıkla teslim eder.",
+   "s": "Decimus atı geri isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. Taahhüt geciktirici [[vadeye bağlıdır]]; alacak stipulatio anında doğmuştur. Erken yapılan ifa geçerlidir ve sebepsiz zenginleşme oluşturmaz.",
+     "d": false,
+     "n": "Evlenme şüphelidir; bu şarttır, vade değil."
+    },
+    {
+     "x": "İsteyemez. Taahhüt geciktirici şarta bağlıdır, ama [[askı döneminde borç doğmuş sayılır]]. Decimus kendi iradesiyle ödediği için sonucuna katlanır.",
+     "d": false,
+     "n": "Geciktirici şartta gerçekleşmeye kadar borç yoktur."
+    },
+    {
+     "x": "İsteyebilir. Taahhüt geciktirici şarta bağlıdır; evlenme gerçekleşene kadar borç doğmaz. Erken ifa sebepsizdir ve geri istenir.",
+     "d": true,
+     "n": "Şart + borç yok + sebepsiz ifa."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S7",
+   "b": "b6",
+   "on": "Kuyumcu gümüşe “altın” dedi. Satış geçerli mi?",
+   "arka": [
+    "Ius civile’ye göre geçerli; iradeler uyuşmuştur.",
+    "Nitelendirme: hile (dolus)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S8",
+   "b": "b6",
+   "on": "Aldatılan alıcı ödediyse, ödemediyse ne yapar?",
+   "arka": [
+    "Ödediyse: in integrum restitutio, sonra condictio.",
+    "Ödemediyse: exceptio doli specialis.",
+    "Ceza: actio doli (1 yıl)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S9",
+   "b": "b3",
+   "on": "“Kız kardeşimle evlenince” şart mı vade mi?",
+   "arka": [
+    "Şart; evlenme şüphelidir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S1",
+   "b": "b2",
+   "on": "Satışın borçlu sayısı ve malvarlığına etkisi?",
+   "arka": [
+    "Tam iki taraflı.",
+    "Her iki taraf için hem borçlandırıcı hem kazandırıcı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · S4",
+   "b": "b6",
+   "on": "Tehditle verilen bağış sözü dava edilirse?",
+   "arka": [
+    "Exceptio metus; mahkûmiyet önlenir.",
+    "Taahhüt ius civile’ye göre geçerlidir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 20",
+   "b": "b3",
+   "on": "“Babam öldüğünde” ile “babam bir ay içinde ölürse” farkı?",
+   "arka": [
+    "İlki vade: hak doğmuştur.",
+    "İkincisi şart: borç henüz yoktur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 21",
+   "b": "b3",
+   "on": "“Vali atanırsam çıkarım” kaydı nedir?",
+   "arka": [
+    "Bozucu şart (condicio resolutiva).",
+    "Atanma anında kira kendiliğinden biter."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 22",
+   "b": "b4",
+   "on": "İki tanıkla mancipatio?",
+   "arka": [
+    "Geçersiz; beş tanık ve terazi tutan gerekir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 23",
+   "b": "b4",
+   "on": "Muvazaalı satıştan sonra mancipatio: mülkiyet geçer mi?",
+   "arka": [
+    "Geçer; mancipatio mücerrettir.",
+    "Traditio olsaydı geçmezdi.",
+    "Alacaklı: in integrum restitutio; Iustinianus’ta actio Pauliana."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 25",
+   "b": "b6",
+   "on": "Maddi cebir ile manevi cebir?",
+   "arka": [
+    "Maddi: irade yok, işlem doğmaz.",
+    "Manevi: geçerli, praetor korur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 14",
+   "b": "b1",
+   "on": "Muamelenin üç unsuru ve satıştan örnek?",
+   "arka": [
+    "Essentialia: mal ve bedel. Naturalia: ayıptan sorumluluk.",
+    "Accidentalia: şart, vade, modus."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 15",
+   "b": "b3",
+   "on": "Cautio Muciana nedir?",
+   "arka": [
+    "Olumsuz şartlı vasiyette lehtar malı hemen alır.",
+    "Şarta aykırı davranırsa geri vereceğine teminat verir."
+   ],
+   "hatirla": "“Evlenmezse” → teminat."
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 16",
+   "b": "b5",
+   "on": "Hata: Roma ile bugün?",
+   "arka": [
+    "Roma: hata = dissensus, batıl.",
+    "Bugün: sözleşme kurulur, yanılan iptal eder."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · §15",
+   "b": "b3",
+   "on": "Actus legitimi hangileri, özelliği ne?",
+   "arka": [
+    "Mancipatio, in iure cessio, acceptilatio.",
+    "Şart ve vade eklenirse batıl."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · §17",
+   "b": "b8",
+   "on": "Dört munzam dava?",
+   "arka": [
+    "de peculio: kesim kadar · quod iussu: tamamen",
+    "institoria: işletme · exercitoria: gemi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 17",
+   "b": "b7",
+   "on": "Nuntius temsilci midir?",
+   "arka": [
+    "Hayır; “konuşan mektup”tur, iradeyi taşır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Ders notu · §14",
+   "b": "b2",
+   "on": "Mücerret stipulatioda ispat yükü?",
+   "arka": [
+    "Borçluda: sebebin bulunmadığını o ispat eder.",
+    "İllide sebep yoksa borç da yoktur."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
