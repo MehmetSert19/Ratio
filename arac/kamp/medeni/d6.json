@@ -1,0 +1,786 @@
+{
+ "id": "d6",
+ "no": 6,
+ "ad": "Dürüstlük kuralı: hakkın da bir sınırı var",
+ "alt": "Bir hakkın kötüye kullanılıp kullanılmadığını gerekçesiyle yazabilecek, uyarlamanın dört şartını sayabileceksin.",
+ "dk": 35,
+ "agirlik": 3,
+ "konular": [
+  19,
+  20
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Kıskançlık duvarı",
+   "x": "Komşunun arsasına kültür varlığı çıktı, inşaat izni verilmedi. Senin apartmanın ise deniz manzarasıyla satılıyor. Bir sabah komşu, kendi arsasına yüksek ve hiçbir işe yaramayan bir duvar örüyor: “Ben kazanamıyorsam sen de kazanma.” Duvar onun toprağında. Yıktırabilir misin?",
+   "c": "Evet: hakkı var ama yalnız zarar vermek için kullanıyor; hukuk düzeni bunu korumaz (TMK 2/II) ve duvar yıkılır."
+  },
+  "resim": {
+   "tip": "harita",
+   "ad": "TMK 2 nerede çalışır?",
+   "merkez": "Dürüstlük kuralı",
+   "kol": [
+    {
+     "b": "Hakkı kullanırken",
+     "x": "Kötüye kullanma yasağı"
+    },
+    {
+     "b": "Görüşmelerde",
+     "x": "Culpa in contrahendo"
+    },
+    {
+     "b": "Sözleşme boşluğunda",
+     "x": "Farazi irade"
+    },
+    {
+     "b": "Koşul değişince",
+     "x": "Uyarlama: TBK 138"
+    },
+    {
+     "b": "Yasak dolanılınca",
+     "x": "Kanuna karşı hile"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Kendi bahçene, hiçbir işe yaramayan ama komşunun manzarasını kapatan bir duvar örüyorsun. Tek sebep kıskançlık. Yapabilir misin?",
+    "o": [
+     "Evet, mülk benim",
+     "Hayır, hakkımı kötüye kullanıyorum",
+     "Evet, tazminat ödersem",
+     "Yalnız belediye izniyle"
+    ],
+    "a": 1,
+    "x": "Mülkiyet hakkın var ama onu amacına aykırı kullanıyorsun. Hukuk düzeni korumaz (TMK 2/II).",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Hakkın kötüye kullanılmasında kişinin aslında bir hakkı yoktur.",
+    "d": false,
+    "x": "Tersine: hakkı vardır ve sınırları içindedir, ama amacına aykırı kullanır. Hak yoksa doğrudan hukuka aykırılık vardır.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Davranışı durum grubuyla eşleştir",
+    "c": [
+     [
+      "Manzara kapatan işlevsiz duvar",
+      "Meşru menfaat yok"
+     ],
+     [
+      "Ağır hasta kiracıyı hemen çıkarmak",
+      "Aşırı oransızlık"
+     ],
+     [
+      "Önce “istemem” deyip sonra istemek",
+      "Çelişkili davranış"
+     ],
+     [
+      "Kendi ahlâksızlığına dayanmak",
+      "Nemo auditur"
+     ]
+    ],
+    "x": "Dört grubu tanırsan olayı hemen adlandırırsın.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Kötüye kullanmayı hâkim, ancak davalı ileri sürerse dikkate alır.",
+    "d": false,
+    "x": "Hâkim re’sen gözetir. Çıkmış testin yanlış şıkkı buydu.",
+    "b": "b1"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Alacaklın sana “merak etme, istemeyeceğim” dedi. Sen de işini buna göre kurdun. Yıllar sonra istiyor; 10 yıl dolmadı. Ne dersin?",
+    "o": [
+     "Zamanaşımı doldu",
+     "Güvenimi boşa çıkardı, isteyemez",
+     "Mecburen öderim",
+     "Borç hiç doğmadı"
+    ],
+    "a": 1,
+    "x": "Uyandırdığı güvene aykırı davranıyor: çelişkili davranış yasağı (TMK 2/II).",
+    "b": "b2"
+   },
+   {
+    "id": "w6",
+    "t": "sira",
+    "s": "Sözleşmede boşluk var. Hâkim hangi sırayla doldurur?",
+    "o": [
+     "Tamamlayıcı (yedek) hukuk kuralı",
+     "Örf ve âdet",
+     "Tarafların farazi iradesi"
+    ],
+    "x": "Farazi irade en sondadır ve dürüstlük kuralına göre bulunur.",
+    "b": "b3"
+   },
+   {
+    "id": "w7",
+    "t": "bosluk",
+    "s": "Aşırı ifa güçlüğünde borçlu önce sözleşmenin ____ ister.",
+    "a": "uyarlanmasını",
+    "o": [
+     "uyarlanmasını",
+     "iptalini",
+     "yokluğunu"
+    ],
+    "x": "Uyarlama mümkün değilse dönme, sürekli edimde fesih gelir (TBK 138).",
+    "b": "b4"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi TBK 138’in şartlarından değildir?",
+    "o": [
+     "Olağanüstü ve öngörülemez durum",
+     "Borçludan kaynaklanmayan sebep",
+     "Alacaklının kusuru",
+     "Borcun henüz ifa edilmemiş olması"
+    ],
+    "a": 2,
+    "x": "Alacaklının kusuru aranmaz. Dördüncü şart, dengenin borçlu aleyhine aşırı bozulmasıdır.",
+    "b": "b4"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Dürüstlük kuralı ve kötüye kullanma: TMK 2",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Herkes haklarını kullanırken ve borçlarını yerine getirirken dürüst davranır; hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "TMK 2 bir **güvenlik supabıdır**: genel kural somut olayda adaletsiz sonuç verirse devreye girer. Bu yüzden **istisnaidir**."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Kötüye kullanma var mı?",
+     "adim": [
+      {
+       "s": "Geçerli bir hak var mı?",
+       "e": "devam",
+       "h": "Kötüye kullanma değil, doğrudan hukuka aykırılık"
+      },
+      {
+       "s": "Hak sınırları içinde mi kullanılıyor?",
+       "e": "devam",
+       "h": "Hakkın aşılması: hukuka aykırılık"
+      },
+      {
+       "s": "Kullanım amacına açıkça aykırı mı?",
+       "e": "Korunmaz: TMK 2/II",
+       "h": "Hak serbestçe kullanılır"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hâkim **re’sen** ve gerekçesiyle gözetir; tarafın ileri sürmesi gerekmez.",
+      "**Kast** şart değildir.",
+      "**Zarar** şartı tartışmalı: eski dönemde çoğunluk ve HGK arardı; yazarlara göre yeni metin karşısında dayanaksızdır.",
+      "Sonuç: **talep ya da savunma dinlenmez**. Geçersiz sözleşme geçerli hâle gelmez; yalnız **geçerliymiş gibi** sonuç doğurur."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 2/I",
+     "b": "Dürüst davranma",
+     "x": "Herkes haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kuralına uymak zorundadır."
+    },
+    {
+     "m": "TMK 2/II",
+     "b": "Kötüye kullanma yasağı",
+     "x": "Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz."
+    }
+   ],
+   "karistirma": [
+    "TMK 2 ilişkide **nasıl davranılacağını**, TMK 3 bir eksikliğin **bilinip bilinmediğini** konu alır.",
+    "Velâyeti olmayan kişinin çocuğu alıkoyması kötüye kullanma değildir: ortada **hak yoktur**."
+   ],
+   "kanca": "Hak var + sınır içinde + amaç dışı.",
+   "sinav": "Çıkmış testte: “Kötüye kullanmanın yaptırımı için taraflarca ileri sürülmesi gerekir.” Yanlış.",
+   "yokla": {
+    "q": "Hâkim kötüye kullanmayı neden kendiliğinden gözetir?",
+    "c": "Hukuk düzeni bu kullanımı korumaz; tarafın savunmasına bağlı değildir."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Dört durum grubu ve sessiz kalma",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kötüye kullanma dört tipik görünümde çıkar: meşru menfaat yokluğu, aşırı oransızlık, nemo auditur, çelişkili davranış.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Durum grupları",
+     "kok": "Kötüye kullanma",
+     "dal": [
+      {
+       "b": "Meşru menfaat yokluğu",
+       "x": "Yalnız zarar vermek için: manzarayı kesen duvar"
+      },
+      {
+       "b": "Aşırı oransızlık",
+       "x": "Küçük yarar, büyük zarar: ağır hasta kiracının derhal tahliyesi"
+      },
+      {
+       "b": "Nemo auditur",
+       "x": "Kendi ahlâka aykırı davranışına dayanamaz"
+      },
+      {
+       "b": "Venire contra factum proprium",
+       "x": "Uyandırdığı güvene aykırı davranamaz"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Örnek: Ayırt etme gücü olmayan kişi kendini **ehliyetli gösterip** kredi kartı alır, uzun süre kullanır, vade gelince geçersizliği ileri sürer. Savunması **dinlenmez** (**İBK 9.3.1955**): TMK 15’in koruma amacı ortadan kalkmıştır."
+    },
+    {
+     "t": "p",
+     "x": "**Geç dava açmak** tek başına kötüye kullanma değildir; TMK 2 zamanaşımını kısaltmaz (yazarlar). Yargıtay uzun hareketsizliği **sessiz kalma yoluyla hak kaybı** sayar. Güven yaratan bir **beyan** da varsa sonuç güçlenir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 683/I",
+     "b": "Mülkiyetin sınırı",
+     "x": "Malik, hukuk düzeninin sınırları içinde dilediği gibi kullanır; dürüstlük kuralı bu sınırlardandır."
+    },
+    {
+     "m": "TMK 730",
+     "b": "Malikin sorumluluğu",
+     "x": "Taşınmaz mülkiyetinin kanuni sınırlarına aykırı kullanımından zarar gören, eski hâle getirmeyi isteyebilir."
+    },
+    {
+     "m": "TBK 146",
+     "b": "Genel zamanaşımı",
+     "x": "Kanunda aksi yoksa her alacak on yılda zamanaşımına uğrar."
+    }
+   ],
+   "karistirma": [
+    "**Şikane** meşru menfaat yokluğudur: hakkı yalnız zarar vermek için kullanmak.",
+    "Zamanaşımı dolmadan da alacak istenemez hâle gelebilir; sebebi süre değil TMK 2’dir."
+   ],
+   "kanca": "Yarar yok, oran yok, yüz yok, tutarlılık yok.",
+   "sinav": "Okul pratiği: “Kendinizi hâkim yerine koyarak TMK 683 ışığında değerlendirin.”",
+   "yokla": {
+    "q": "Uzun süre istenmeyen alacakta hangi üç olgu birlikte kötüye kullanmayı kurar?",
+    "c": "Güven yaratan beyan, borçlunun buna göre düzen kurması ve uzun sürenin geçmesi."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Sözleşme öncesi ve sözleşme içinde dürüstlük",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Dürüstlük kuralı görüşme sürecini, sözleşmenin yorumunu ve boşluğunun doldurulmasını yönetir; kanuna karşı hileyi de engeller.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Boşluk sırası**: tamamlayıcı (yedek) hukuk kuralı → örf ve âdet → tarafların **farazi iradesi**.",
+      "**Culpa in contrahendo**: görüşmelerde dürüst davranma, **bilgi verme** ve ciddi sürdürme yükümünün ihlâlinden doğan sorumluluk; dayanağı **TMK 2**.",
+      "**Kanuna karşı hile**: emredici kuralın yaptırımından kaçmak için başka yolla aynı sonuca ulaşmak. **Dolanılan hükmün** yaptırımı uygulanır."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kurum",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Culpa in contrahendo",
+       "Niyeti olmadan görüşüp birden çekilmek"
+      ],
+      [
+       "Kanuna karşı hile",
+       "Avukat olmayanın alacağı temlik alıp davayı kendisi takip etmesi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "TMK 2’yi sözleşmeyle bertaraf etmek kural olarak mümkündür; ama **kişilik haklarına** aykırıysa **kesin hükümsüzdür**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 2/I",
+     "b": "Görüşme ve yorum",
+     "x": "Dürüst davranma yükümü sözleşme kurulmadan, görüşmelerle birlikte başlar; yorum ve tamamlama da bu ölçüyle yapılır."
+    }
+   ],
+   "karistirma": [
+    "Muvazaada taraflar işlemi gerçekte istemez; kanuna karşı hilede işlemi isterler ama yasak sonucu dolanırlar."
+   ],
+   "kanca": "Yedek, örf, farazi irade.",
+   "sinav": "“Sözleşme boşluğu nasıl doldurulur?” Üç basamağı sırasıyla yaz.",
+   "yokla": {
+    "q": "Kanuna karşı hilenin yaptırımı nedir?",
+    "c": "Dolanılan emredici hükmün yaptırımı uygulanır."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Değişen koşullar: aşırı ifa güçlüğü",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Ahde vefa kuraldır; ifa istemek dürüstlüğe aykırı hâle gelecek kadar koşul değişirse borçlu uyarlama ister (TBK 138).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Ahde vefa** korunur: her fiyat artışı uyarlama sebebi değildir. TBK 138 dört şart arar:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Öngörülmeyen** ve öngörülmesi beklenmeyen **olağanüstü** durum.",
+      "Sebep **borçludan kaynaklanmamalı**.",
+      "İfayı istemek **dürüstlüğe aykırı** olacak ölçüde borçlu aleyhine değişiklik.",
+      "Borç henüz **ifa edilmemiş** ya da haklar **saklı tutularak** ifa edilmiş."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Sonuçların sırası",
+     "adim": [
+      {
+       "b": "Uyarlama",
+       "x": "Önce hâkimden istenir"
+      },
+      {
+       "b": "Dönme",
+       "x": "Uyarlama mümkün değilse"
+      },
+      {
+       "b": "Fesih",
+       "x": "Sürekli edimli sözleşmede"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Yabancı para** borçlarına da uygulanır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 138",
+     "b": "Aşırı ifa güçlüğü",
+     "x": "Dört şart gerçekleşmişse borçlu hâkimden sözleşmenin yeni koşullara uyarlanmasını, olmazsa dönmeyi; sürekli edimli sözleşmede feshi ister."
+    }
+   ],
+   "karistirma": [
+    "Çekincesiz ödeyen borçlu dördüncü şartı kaybeder: “haklarımı saklı tutuyorum” yaz."
+   ],
+   "kanca": "Beklenmedik, benden değil, dayanılmaz, ödenmemiş.",
+   "sinav": "“Döviz borcunda uyarlama istenebilir mi?” Dört şartı tek tek uygula.",
+   "yokla": {
+    "q": "TBK 138’de ilk talep nedir, son çare nedir?",
+    "c": "İlk talep uyarlama; olmazsa dönme, sürekli edimde fesih."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 2 (25.11.2026)",
+   "b": "b2",
+   "baslik": "Manzarayı kesen duvar",
+   "olay": "(A)’nın apartmanındaki daireler manzarası sayesinde pahalıya satılacaktır. Kendi arsasına inşaat izni alamayan komşu (B), hiçbir işlevi olmayan yüksek bir duvar örerek manzarayı keser. Arkadaşlarına “kıskanıyorum ne olacak” der. (A) duvarın yıkılmasını ister; (B) taşınmazında dilediğini yapabileceğini savunur.",
+   "sorular": [
+    {
+     "s": "Kendini hâkim yerine koy: TMK 683 ışığında karar nedir?",
+     "kural": "Malik ancak hukuk düzeninin sınırları içinde dilediği gibi kullanır (TMK 683). Dürüstlük kuralı ve kötüye kullanma yasağı bu sınırlardandır (TMK 2).",
+     "uygula": "Duvarın hiçbir işlevi yoktur; amacı yalnız (A)’nın kazancını düşürmektir. “Kıskanıyorum” sözü bunu açıkça gösterir. Bu, şikanedir.",
+     "sonuc": "(B)’nin savunması dinlenmez; hâkim TMK 730 uyarınca duvarın yıkılmasına karar verir.",
+     "dikkat": "Yalnız TMK 2 yazma; 683’teki “hukuk düzeninin sınırları” ile bağla."
+    }
+   ],
+   "akil": "683 → sınır → 2/II → şikane → 730 yıkım."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 5 (25.11.2026)",
+   "b": "b2",
+   "baslik": "“Merak etme, istemeyeceğim”",
+   "olay": "(A), 2017’de (B)’ye bilgisayar satıp teslim eder. (B) maddi sıkıntı yüzünden bedeli ödemez. (A), borcu istemeyeceğini söyler ve uzun süre istemez. (B) işini buna güvenerek düzenler. (A) uzun zaman sonra bedeli ister.",
+   "sorular": [
+    {
+     "s": "Alacak talep edilebilir mi?",
+     "kural": "“İstemeyeceğim” beyanı kesin ibra sayılırsa alacak biter (TBK 132). İbra değilse 10 yıllık zamanaşımına (TBK 146) ve TMK 2/II’ye bakılır.",
+     "uygula": "10 yıl dolmamıştır. Ama (A) açık beyanla güven yaratmış, (B) işini buna göre kurmuş, uzun süre geçmiştir. Talep çelişkili davranıştır.",
+     "sonuc": "Alacak talep edilemez: hakkın açıkça kötüye kullanılmasıdır.",
+     "dikkat": "“Zamanaşımı doldu” yazma; dolmadı. Yalnız geç kalmak da yetmez, güven yaratan beyan belirleyicidir."
+    }
+   ],
+   "akil": "İbra mı? Değilse güven + düzen + süre = TMK 2."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S7",
+   "b": "b1",
+   "baslik": "Hangisi kötüye kullanma değil?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kötüye kullanma sayılan ve sayılmayan örnekleri ayır.",
+     "cevap": [
+      "Değil: velâyeti olmayan babanın çocuğu zorla alıkoyması. Hakkı yoktur; davranış doğrudan hukuka aykırıdır.",
+      "Var: tanıyacağım deyip babalık davasının süresini kaçırtmak (çelişkili davranış).",
+      "Var: ehliyetli görünüp kredi kartı kullandıktan sonra ehliyetsizliğe dayanmak (İBK 9.3.1955).",
+      "Var: ağır hasta kiracıyı derhal çıkarmak (aşırı oransızlık).",
+      "Var: taşınmazını bile bile el senediyle satıp yıllar sonra şekil eksikliğine dayanmak."
+     ],
+     "dikkat": "İlk soru hep aynı: ortada bir hak var mı?"
+    }
+   ],
+   "akil": "Hak yoksa kötüye kullanma da yok."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S8",
+   "b": "b1",
+   "baslik": "Kötüye kullanmanın özellikleri",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Hakkın kötüye kullanılmasının şartı, tipik hâlleri ve sonucu nedir?",
+     "cevap": [
+      "İlk şart: geçerli biçimde kazanılmış bir hak.",
+      "Tipik hâller: meşru menfaat yokluğu ve aşırı orantısızlık.",
+      "Sonuç: hukuk düzeni korumaz, kişi istediği sonuca ulaşamaz.",
+      "Hâkim re’sen gözetir; davada ileri sürülmesi şart değildir."
+     ],
+     "dikkat": "Testin yanlış şıkkı “mutlaka taraflarca ileri sürülmelidir” diyordu."
+    }
+   ],
+   "akil": "Hak var, koruma yok, hâkim re’sen."
+  },
+  {
+   "id": "h5",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 16, S3",
+   "b": "b2",
+   "baslik": "Daha ucuzunu bulan alıcı",
+   "olay": "(A), geçici olarak ayırt etme gücünü kaybettiği sırada taşınırını (E)’ye satar. (E) aynı malı daha ucuza bulunca, (A)’nın ehliyetsizliğini ileri sürerek sözleşmeden kurtulmak ister.",
+   "sorular": [
+    {
+     "s": "(E) hükümsüzlüğü ileri sürebilir mi?",
+     "kural": "Kesin hükümsüzlüğü herkes ileri sürer, hâkim re’sen gözetir (TMK 15). Ama dürüstlüğe aykırı ileri sürülemez (TMK 2/II).",
+     "uygula": "Kural (A)’yı korumak içindir. (E) onu kendi ucuz alımı için kullanmaktadır.",
+     "sonuc": "İstem dinlenmez; hakkın kötüye kullanılmasıdır.",
+     "dikkat": "Aynı denetim ehliyetsizin temsilcisi için de geçerlidir."
+    }
+   ],
+   "akil": "Hükümsüzlük kalkandır, kılıç değil."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 2 · Olay 2 (25.11.2026)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(B), hiçbir işlevi olmayan duvarı yalnız (A)’nın manzarasını kesmek için kendi taşınmazına örer ve bunu arkadaşlarına söyler.",
+   "s": "(A)’nın yıkım talebi nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Reddedilir. (B) maliktir ve taşınmazını dilediği gibi kullanır (TMK 683). [[Manzara hukuken korunan bir hak olmadığından]] amacı ne olursa olsun duvar yıktırılamaz; (A) buna katlanır.",
+     "d": false,
+     "n": "683’ün “hukuk düzeninin sınırları” kaydı ve TMK 2/II atlanmış."
+    },
+    {
+     "x": "Kabul edilir. TMK 683 yetkiyi hukuk düzeninin sınırları içinde verir; TMK 2 bu sınırlardandır. Duvarın tek amacı zarar vermektir (şikane). Hâkim TMK 730 uyarınca yıkıma karar verir.",
+     "d": true,
+     "n": "683, 2 ve 730 zinciri olayla bağlanmış."
+    },
+    {
+     "x": "Yıkım istenemez ama tazminat verilir. Duvar (B)’nin mülkündedir; [[kötüye kullanmanın yaptırımı yalnız tazminattır]]. (A), dairelerin değer kaybını (B)’den TBK 49’a göre ister.",
+     "d": false,
+     "n": "Hukuk düzeni kullanımı korumaz; aykırı durum yıkımla giderilir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 2 · Olay 5 (25.11.2026)",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(A), 2017’de sattığı bilgisayarın bedelini istemeyeceğini (B)’ye söyler. (B) işini buna göre kurar. (A) uzun süre sonra bedeli ister.",
+   "s": "Alacak talep edilebilir mi?",
+   "c": [
+    {
+     "x": "Edilemez. On yıllık zamanaşımı dolmamıştır; ama (A) açık beyanıyla güven yaratmış, (B) düzenini buna göre kurmuştur. Talep çelişkili davranıştır ve TMK 2/II korumaz. Beyan ibra sayılırsa alacak zaten sona ermiştir.",
+     "d": true,
+     "n": "İbra olasılığını ve TMK 2’yi birlikte yazar; süre hatası yapmaz."
+    },
+    {
+     "x": "Edilemez. [[Alacak uzun süre istenmediği için zamanaşımına uğramıştır]]. Taşınır satımında bedel alacağı sözleşme tarihinden işler; (B) bu defiyi ileri sürerse hâkim davayı reddeder.",
+     "d": false,
+     "n": "Süre 10 yıldır ve dolmamıştır (TBK 146)."
+    },
+    {
+     "x": "Edilebilir. Zamanaşımı 10 yıldır ve dolmamıştır (TBK 146). [[TMK 2 kanuni süreyi kısaltamayacağından]] (A)’nın beyanı ve geçen süre önemsizdir; (B) bedeli ödemek zorundadır.",
+     "d": false,
+     "n": "Geç kalmak tek başına yetmez; ama burada güven yaratan beyan ve buna dayanan düzen de var."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Çıkmış vize (test) S7",
+   "b": "b1",
+   "zor": 3,
+   "olay": "(A), velâyeti eski eşine verilmiş ortak çocuğu, eski eşini kontrol altında tutmak için zorla alıkoyar.",
+   "s": "Bu, hakkın kötüye kullanılması mıdır?",
+   "c": [
+    {
+     "x": "Evet. (A) babalık hakkını [[amacına aykırı kullanmaktadır]]; meşru menfaati yoktur ve tek amacı eski eşine zarar vermektir. Hukuk düzeni bu kullanımı korumaz (TMK 2/II).",
+     "d": false,
+     "n": "Alıkoyma için bir hak yoktur; kötüye kullanılacak hak bulunmaz."
+    },
+    {
+     "x": "Hayır. Kötüye kullanma, var olan bir hakkın amacına aykırı kullanılmasıdır. (A)’nın velâyeti yoktur; çocuğu alıkoyma hakkı da yoktur. Davranış doğrudan hukuka aykırıdır.",
+     "d": true,
+     "n": "İlk şartı, yani hakkın varlığını denetler."
+    },
+    {
+     "x": "Hayır. Kötüye kullanma için [[kişinin zarar verme kastıyla davrandığı ispatlanmalıdır]]. (A)’nın amacı çocuğunu görmek de olabilir; kastı kanıtlanmadıkça TMK 2/II uygulanmaz.",
+     "d": false,
+     "n": "Kast şart değildir; asıl eksik olan haktır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Pratik Hap Kitabı · Olay 16, S3 · İBK 9.3.1955",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Ayırt etme gücü olmayan (B), kendini ehliyetli gösterip kredi kartı alır ve limiti dolana kadar kullanır. Vade gelince ehliyetsiz olduğunu ileri sürer.",
+   "s": "Savunma dinlenir mi?",
+   "c": [
+    {
+     "x": "Dinlenir. Ayırt etme gücü olmayanın işlemi kesin hükümsüzdür (TMK 15). [[Emredici kural karşısında dürüstlük kuralı uygulanmaz]]; banka iyiniyetli olsa da borcu isteyemez.",
+     "d": false,
+     "n": "Hükümsüzlük dürüstlüğe aykırı ileri sürülemez (İBK 9.3.1955)."
+    },
+    {
+     "x": "Dinlenmez. (B) ehliyetli göründüğü için [[sözleşme baştan geçerli hâle gelmiştir]]. Bankanın iyiniyeti ehliyet eksikliğini giderir ve (B) kart borcunun tamamını sözleşmeye göre öder.",
+     "d": false,
+     "n": "TMK 2 sözleşmeyi geçerli yapmaz; yalnız geçerliymiş gibi sonuç doğurur."
+    },
+    {
+     "x": "Dinlenmez. İşlem TMK 15’e göre hükümsüzdür; fakat (B) onu uzun süre kullanıp yararlanmıştır. Hükümsüzlüğe dayanması TMK 2/II’ye aykırıdır. Sözleşme geçerliymiş gibi sonuç doğurur.",
+     "d": true,
+     "n": "Hükümsüzlük ile TMK 2 engelini ayrı ayrı kurar."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Giriş son tekrar · Dürüstlük kuralının uygulamaları",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Yabancı parayla borçlanan (K), beklenmedik bir kur sıçramasından sonra taksitlerini çekince koymadan öder. Sonra ödenmiş taksitler için uyarlama ister.",
+   "s": "İstem yerinde midir?",
+   "c": [
+    {
+     "x": "Ödenmiş taksitler için değildir. TBK 138, borcun ifa edilmemiş ya da haklar saklı tutularak ifa edilmiş olmasını arar. (K) çekince koymamıştır. Gelecek taksitler için öteki şartlar varsa uyarlama isteyebilir.",
+     "d": true,
+     "n": "Dördüncü şartı yakalar ve geleceği ayırır."
+    },
+    {
+     "x": "Değildir. [[Yabancı para borçlarında uyarlama istenemez]]; kur riskini borçlu baştan üstlenmiştir. Ahde vefa ilkesi gereği (K) bütün taksitleri kararlaştırılan parayla ödemeye devam eder.",
+     "d": false,
+     "n": "TBK 138 yabancı para borçlarına da uygulanır."
+    },
+    {
+     "x": "Yerindedir. Kur sıçraması olağanüstüdür ve borçludan kaynaklanmaz. [[Ödeme yapılmış olması uyarlamayı engellemez]]; hâkim geçmiş ve gelecek bütün taksitleri yeni koşullara göre indirir.",
+     "d": false,
+     "n": "Çekincesiz ifa uyarlama hakkını o borç için ortadan kaldırır."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 2 (25.11.2026)",
+   "b": "b2",
+   "on": "Kıskançlıktan örülen işlevsiz duvar yıktırılabilir mi?",
+   "arka": [
+    "Evet: şikane, TMK 2/II.",
+    "683: yetki hukuk düzeninin sınırları içindedir.",
+    "730: hâkim yıkıma karar verir."
+   ],
+   "hatirla": "683 – 2 – 730"
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 5 (25.11.2026)",
+   "b": "b2",
+   "on": "“Alacağımı istemeyeceğim” diyen alacaklı yıllar sonra isterse?",
+   "arka": [
+    "İsteyemez: çelişkili davranış (TMK 2/II).",
+    "Beyan ibra ise alacak zaten bitmiştir (TBK 132).",
+    "Zamanaşımı 10 yıldır; gerekçe o değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S8",
+   "b": "b1",
+   "on": "Kötüye kullanmada hâkim kendiliğinden davranır mı?",
+   "arka": [
+    "Evet, re’sen gözetir.",
+    "Tarafın ileri sürmesi şart değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S8",
+   "b": "b1",
+   "on": "Kötüye kullanmanın ilk şartı nedir?",
+   "arka": [
+    "Geçerli biçimde kazanılmış bir hakkın varlığı.",
+    "Hak yoksa davranış doğrudan hukuka aykırıdır."
+   ],
+   "hatirla": "Önce hak ara."
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S7",
+   "b": "b2",
+   "on": "Taşınmazını bilerek el senediyle satan, yıllar sonra şekil eksikliğine dayanırsa?",
+   "arka": [
+    "Kötüye kullanmadır; kendi yarattığı duruma dayanamaz.",
+    "Satış geçerli hâle gelmez, savunması dinlenmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Dürüstlük kuralı",
+   "b": "b2",
+   "on": "Kötüye kullanmanın dört durum grubu?",
+   "arka": [
+    "Meşru menfaat yokluğu.",
+    "Aşırı oransızlık.",
+    "Nemo auditur.",
+    "Venire contra factum proprium."
+   ],
+   "hatirla": "Yarar, oran, yüz, tutarlılık."
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Dürüstlük kuralı",
+   "b": "b2",
+   "on": "Geç dava açmak kötüye kullanma mıdır?",
+   "arka": [
+    "Yazarlara göre tek başına hayır; TMK 2 zamanaşımını kısaltmaz.",
+    "Yargıtay: uzun hareketsizlik sessiz kalma yoluyla hak kaybıdır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Uygulamalar",
+   "b": "b3",
+   "on": "Sözleşme boşluğu hangi sırayla doldurulur?",
+   "arka": [
+    "1) Tamamlayıcı hukuk kuralı",
+    "2) Örf ve âdet",
+    "3) Dürüstlüğe göre farazi irade"
+   ],
+   "hatirla": "Yedek, örf, farazi."
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Uygulamalar",
+   "b": "b3",
+   "on": "Culpa in contrahendo nedir?",
+   "arka": [
+    "Sözleşme görüşmelerindeki kusurdan doğan sorumluluk.",
+    "Dayanağı TMK 2; örnek: niyetsiz görüşüp birden çekilmek."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Uygulamalar",
+   "b": "b4",
+   "on": "TBK 138’in dört şartı?",
+   "arka": [
+    "Öngörülemez olağanüstü durum.",
+    "Borçludan kaynaklanmayan sebep.",
+    "İfayı istemeyi dürüstlüğe aykırı kılan değişiklik.",
+    "İfa edilmemiş ya da haklar saklı tutulmuş."
+   ],
+   "hatirla": "Beklenmedik, benden değil, dayanılmaz, ödenmemiş."
+  },
+  {
+   "id": "k11",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 16, S3",
+   "b": "b2",
+   "on": "Daha ucuzunu bulan alıcı, satıcının ehliyetsizliğine sığınabilir mi?",
+   "arka": [
+    "Hayır; TMK 2/II.",
+    "Kural ehliyetsizi korumak içindir."
+   ],
+   "hatirla": "Kalkan, kılıç değil."
+  }
+ ]
+}

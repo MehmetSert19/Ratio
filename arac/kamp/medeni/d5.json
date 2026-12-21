@@ -1,0 +1,1253 @@
+{
+ "id": "d5",
+ "no": 5,
+ "ad": "İyiniyet: kim korunur?",
+ "alt": "Bir eşyanın elden ele geçtiği olayda kimin malik olduğunu, süresini ve bedelini maddesiyle yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  18
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Taksideki bilgisayar",
+   "x": "Bilgisayarını takside unuttun. Taksici onu bir mağazaya ucuza sattı. Mağaza vitrine koydu, bir öğrenci piyasa fiyatına aldı. Beş ay sonra bilgisayarını onun elinde gördün. Öğrenci “parasını verdim, benim” diyor. Kim haklı?",
+   "c": "Sen geri alırsın: eşya rıza dışı çıktı, 5 yıl dolmadı. Ama öğrenciye mağazaya ödediği bedeli verirsin (TMK 989/II)."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Malik olmayandan alan ne kazanır?",
+   "kok": "Alan iyiniyetli",
+   "dal": [
+    {
+     "b": "Eşya rızayla bırakılmıştı",
+     "x": "Derhal malik: TMK 988"
+    },
+    {
+     "b": "Eşya çalındı, kayboldu",
+     "x": "5 yıl geri istenir: TMK 989",
+     "alt": [
+      "Dükkândan aldıysa bedel ödenir",
+      "5 yıl zilyetlikle malik: TMK 777"
+     ]
+    },
+    {
+     "b": "Para, hamiline senet",
+     "x": "Geri istenmez: TMK 990"
+    },
+    {
+     "b": "Taşınmaz, yolsuz kayıt",
+     "x": "Derhal malik: TMK 1023"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "İyiniyetli olduğunu ileri süren kişi, iyiniyetini kendisi ispatlamak zorundadır.",
+    "d": false,
+    "x": "Kanun iyiniyetin varlığını asıl sayar (TMK 3/I). Aksini iddia eden ispatlar.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Kameranı arkadaşına ödünç verdin. Arkadaşın onu “benim” diyerek iyiniyetli birine sattı. Kamera kimin?",
+    "o": [
+     "Hâlâ senin",
+     "İyiniyetli alıcının",
+     "Arkadaşının",
+     "5 yıl sonra alıcının"
+    ],
+    "a": 1,
+    "x": "Eşyayı sen kendi rızanla verdin. Arkadaşın emin sıfatıyla zilyettir; iyiniyetli alıcı hemen malik olur (TMK 988).",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Aynı kamera bu kez senden çalındı ve hırsız onu iyiniyetli birine sattı. Ne yaparsın?",
+    "o": [
+     "Hiçbir şey, alıcı malik oldu",
+     "5 yıl içinde geri isterim",
+     "10 yıl içinde geri isterim",
+     "Yalnız hırsızdan para isterim"
+    ],
+    "a": 1,
+    "x": "Eşya rızan dışında çıktı. İyiniyetli kişiye karşı da 5 yıl taşınır davası açarsın (TMK 989/I).",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Eşyanın çıkış yolunu adıyla eşleştir",
+    "c": [
+     [
+      "Ödünç verildi",
+      "Rızayla"
+     ],
+     [
+      "Takside unutuldu",
+      "Rıza dışı: kaybolma"
+     ],
+     [
+      "Kasadan alındı",
+      "Rıza dışı: çalınma"
+     ],
+     [
+      "Banknot verildi",
+      "Para: ayrı kural"
+     ]
+    ],
+    "x": "Unutma ve kaybetme de rıza dışıdır. Para ve hamiline senet için TMK 990 geçerlidir.",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Çalınmış da olsa ____ iyiniyetli kişiden geri istenemez.",
+    "a": "para ve hamiline senet",
+    "o": [
+     "para ve hamiline senet",
+     "antika eşya",
+     "altın takı"
+    ],
+    "x": "Para elden ele dolaşmak içindir; kanun iyiniyetli alanı tam korur (TMK 990).",
+    "b": "b2"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Çalınan objektifi, fotoğraf dükkânından iyiniyetle aldın. Sahibi geldi. Ne olur?",
+    "o": [
+     "Vermem, malik oldum",
+     "Veririm, param yanar",
+     "Veririm ama ödediğim bedeli alırım",
+     "Yarısını öderiz"
+    ],
+    "a": 2,
+    "x": "Benzeri eşya satandan aldın. Malik geri alır ama sana ödediğin bedeli verir (TMK 989/II).",
+    "b": "b3"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Sahte vekâletle satılan evi, vekâletin sahte olduğunu bilmeden alan kişi tescille malik olur.",
+    "d": false,
+    "x": "Tapu kaydı doğruydu; alıcı kayda değil sahte belgeye güvendi. TMK 1023 onu korumaz.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Çalınan saatin yolculuğunu sırala",
+    "o": [
+     "Saat çalınır: 5 yıllık dava süresi başlar",
+     "İyiniyetli kişi saati alır: kazandırıcı zamanaşımı başlar",
+     "Taşınır davası süresi dolar",
+     "Alıcı zamanaşımıyla malik olur"
+    ],
+    "x": "İki beş yıl farklı günlerde başlar: biri çalınmayla, öteki iyiniyetli zilyetlikle.",
+    "b": "b4"
+   },
+   {
+    "id": "w9",
+    "t": "fazla",
+    "s": "Hangisinde iyiniyet kişiyi korumaz?",
+    "o": [
+     "Ödünç alandan kamera almak",
+     "Tapudaki yanlış kayda güvenmek",
+     "Ayırt etme gücü olmayandan araba almak",
+     "Çalıntı banknotla ödeme almak"
+    ],
+    "a": 2,
+    "x": "Ehliyetsizle işlem yapan, durumu bilmese de korunmaz (TMK 15).",
+    "b": "b1"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "İyiniyet kuralı: TMK 3",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İyiniyet, durumun gerektirdiği özeni gösterdiği hâlde hak kazanmaya engel bir eksikliği bilmemektir; ancak kanunun öngördüğü hâllerde sonuç doğurur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İyiniyet **sübjektif** bir durumdur: kişi eksikliği bilmez. Özen ise **objektif** ölçüyle belirlenir: aynı durumdaki makul kişi anlar mıydı?"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Cevap"
+     ],
+     "sat": [
+      [
+       "İyiniyeti kim ispatlar?",
+       "Kimse; iyiniyet **asıldır**. Aksini iddia eden ispatlar"
+      ],
+      [
+       "Özen göstermeyen?",
+       "İyiniyet **iddiasında bulunamaz** (3/II)"
+      ],
+      [
+       "Kötüniyet itiraz mı, defi mi?",
+       "**İtiraz**: her zaman ileri sürülür, hâkim **re’sen** gözetir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Özensizliğin iki tipik işareti: malı **piyasa fiyatının çok altında** almak, **tacirin** faturasız malı sormadan alması."
+    },
+    {
+     "t": "p",
+     "x": "Yazarlara göre f. 1 gerçek bir karine değil, ispat yükünü düzenleyen **özel ispat hükmüdür**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 3/I",
+     "b": "İyiniyet asıldır",
+     "x": "Kanun iyiniyete hukuki sonuç bağlamışsa kişinin iyiniyetli olduğu kabul edilir."
+    },
+    {
+     "m": "TMK 3/II",
+     "b": "Özen şartı",
+     "x": "Durumun gereklerine göre beklenen özeni göstermeyen kimse iyiniyet iddiasında bulunamaz."
+    }
+   ],
+   "karistirma": [
+    "Eski kanundaki objektif hüsnüniyet bugünkü **dürüstlük kuralıdır** (TMK 2); sübjektif hüsnüniyet ise iyiniyettir (TMK 3).",
+    "Her iyiniyetli korunmaz: ehliyetsizle işlem yapan, ayırt etme gücünün yokluğunu bilmese de korunmaz (TMK 15)."
+   ],
+   "kanca": "Bilmedim + özen gösterdim + kanun koruyor.",
+   "sinav": "Testte: “İyiniyetin varlığını iddia eden ispatlamak zorundadır.” Yanlış.",
+   "yokla": {
+    "q": "İyiniyet karinesi kimi ispat yükünden kurtarır?",
+    "c": "İyiniyet iddia edeni; aksini ileri süren ispatlar."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Tam koruma: emin sıfatıyla zilyet, para, hamiline senet",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Malik eşyayı kendi rızasıyla birine bırakmışsa, ondan iyiniyetle alan derhal malik olur; para ve hamiline senette çalınma bile bunu engellemez.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Emin sıfatıyla zilyet**: malikin **rızasıyla** eşyayı bıraktığı kişi. Kiracı, ödünç alan, tamirci bunlardandır. Bu kişi eşyayı satarsa iyiniyetli alıcı teslimle **derhal** malik olur (**TMK 988**). İyiniyetli kişi **rehin** hakkını da kazanır (TMK 939/II)."
+    },
+    {
+     "t": "p",
+     "x": "Neden? Görünüşü malik kendi iradesiyle yarattı; riski o taşır."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Emin sıfatıyla zilyet kimdir?",
+     "sol": "Emin sıfatıyla zilyet",
+     "sag": "Emin sıfatıyla zilyet değil",
+     "sat": [
+      [
+       "Eşyayı kim verdi?",
+       "Malik, rızasıyla",
+       "Hırsız ya da bulan"
+      ],
+      [
+       "Örnek",
+       "Kiracı, ödünç alan",
+       "Hırsızın saat bıraktığı tamirci"
+      ],
+      [
+       "İyiniyetli alıcı",
+       "Derhal malik",
+       "Derhal malik olamaz: TMK 989"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Para ve hamiline yazılı senet** çalınmış olsa da **iyiniyetli** edinenden geri istenemez (**TMK 990**). Edinen kötüniyetliyse koruma yoktur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 988",
+     "b": "Emin sıfatıyla zilyetten kazanım",
+     "x": "Emin sıfatıyla zilyetten taşınırın mülkiyetini ya da sınırlı ayni hakkını iyiniyetle edinen korunur; zilyedin tasarruf yetkisi olmasa da kazanır."
+    },
+    {
+     "m": "TMK 990",
+     "b": "Para ve hamiline senet",
+     "x": "Zilyedin elinden rızası dışında çıkmış olsa da iyiniyetle edinene karşı taşınır davası açılamaz."
+    }
+   ],
+   "karistirma": [
+    "TMK 988 kısıtlamayı da silebilir: intifa yükünü bilmeyen alıcı yüksüz mülkiyet kazanır.",
+    "“Para derhal kazanılır, iyiniyet aranmaz” yanlıştır; iyiniyet burada da şarttır."
+   ],
+   "kanca": "Rızayla verdin, riski aldın.",
+   "sinav": "Çıkmış testte üç soruda “X emin sıfatıyla zilyettir” ifadesi vardı. İlk iş: eşyayı ona malik mi bıraktı?",
+   "yokla": {
+    "q": "Hırsızın saati bıraktığı tamirci neden emin sıfatıyla zilyet değildir?",
+    "c": "Saati ona malik bırakmadı; eşya malikin elinden rıza dışı çıktı."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Rıza dışı çıkan eşya: 5 yıl ve bedel",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Çalınan, kaybolan ya da unutulan taşınırı malik, iyiniyetli kişiden 5 yıl içinde geri ister; pazardan ya da benzeri eşya satandan alınmışsa bedelini öder.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Taşınırı kim alır?",
+     "adim": [
+      {
+       "s": "Para ya da hamiline senet mi?",
+       "e": "İyiniyetliyse geri verilmez: TMK 990",
+       "h": "devam"
+      },
+      {
+       "s": "Eşya malikin rızasıyla mı çıktı?",
+       "e": "İyiniyetli derhal malik: TMK 988",
+       "h": "devam"
+      },
+      {
+       "s": "Alan iyiniyetli mi?",
+       "e": "devam",
+       "h": "Her zaman geri istenir: TMK 991"
+      },
+      {
+       "s": "Çıkıştan 5 yıl geçti mi?",
+       "e": "Taşınır davası düşer; TMK 777’ye bak",
+       "h": "devam"
+      },
+      {
+       "s": "Açık artırma, pazar ya da benzeri eşya satandan mı aldı?",
+       "e": "Geri alınır ama bedeli ödenir: TMK 989/II",
+       "h": "Bedelsiz geri alınır: TMK 989/I"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**5 yıl** eşyanın **elden çıktığı** gün başlar; el değiştirmek süreyi yeniden başlatmaz.",
+      "**Kötüniyetli** kişiye karşı süre yoktur, **her zaman** istenir (TMK 991/I); tazminat da öder (TMK 995).",
+      "**Bedeli** edinen istemelidir; istemezse hâkim re’sen dikkate almaz.",
+      "Davacı malik olmak zorunda değildir: kendisinden çalınan **kiracı ya da ödünç alan** da taşınır davası açar."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 989/I",
+     "b": "Taşınır davası",
+     "x": "Taşınırı çalınan, kaybolan ya da iradesi dışında elinden çıkan zilyet, onu elinde bulunduran herkese karşı beş yıl içinde dava açabilir."
+    },
+    {
+     "m": "TMK 989/II",
+     "b": "Bedel iadesi",
+     "x": "Eşya açık artırmadan, pazardan ya da benzeri eşya satandan iyiniyetle alınmışsa ancak ödenen bedel geri verilerek istenir."
+    },
+    {
+     "m": "TMK 991/I",
+     "b": "Kötüniyetli zilyet",
+     "x": "Zilyetliği iyiniyetle edinmeyen kişiye karşı önceki zilyet her zaman dava açabilir."
+    }
+   ],
+   "karistirma": [
+    "Bedel iadesi yalnız **iyiniyetli** alanın hakkıdır ve satıcının **benzeri eşya satan** biri olması gerekir: tamirci bu değildir.",
+    "Emin sıfatıyla zilyetten çalınan eşya malikin elinden de rıza dışı çıkmış sayılır; malik de dava açabilir."
+   ],
+   "kanca": "Rıza dışı: 5 yıl. Dükkândan: bedelle. Kötüniyetli: her zaman.",
+   "sinav": "Test tuzağı: “bedelin ödenmesi koşuluyla **her zaman**” yanlıştır; iyiniyetliye karşı süre 5 yıldır.",
+   "yokla": {
+    "q": "Unutulan eşya hangi gruba girer?",
+    "c": "Rıza dışı çıkan eşya; TMK 989 uygulanır."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "İki beş yıl: TMK 989 ve TMK 777",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "TMK 989’daki 5 yıl malikin dava hakkını bitirir, TMK 777’deki 5 yıl iyiniyetli zilyedi malik yapar; başlangıçları farklıdır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki süreyi ayır",
+     "sol": "TMK 989/I",
+     "sag": "TMK 777",
+     "sat": [
+      [
+       "Niteliği",
+       "Hak düşürücü süre",
+       "Kazandırıcı zamanaşımı"
+      ],
+      [
+       "Başlangıcı",
+       "Eşya elden çıkınca",
+       "İyiniyetli zilyetlik başlayınca"
+      ],
+      [
+       "Şartı",
+       "Edinen iyiniyetli olsun",
+       "Davasız, aralıksız, iyiniyetle, malik sıfatıyla"
+      ],
+      [
+       "Dolunca",
+       "Taşınır davası biter",
+       "Zilyet malik olur"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Ders tablosundaki örnek",
+     "nokta": [
+      {
+       "z": "01.03.2020",
+       "b": "Saat çalınır",
+       "x": "989 süresi başlar"
+      },
+      {
+       "z": "01.03.2023",
+       "b": "İyiniyetli Ü alır",
+       "x": "777 süresi başlar"
+      },
+      {
+       "z": "01.03.2025",
+       "b": "989 süresi dolar",
+       "x": "Taşınır davası biter"
+      },
+      {
+       "z": "01.03.2028",
+       "b": "777 süresi dolar",
+       "x": "Ü malik olur"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Arada kalan dönem **tartışmalıdır**. **Birinci görüş** (Oğuzman/Barlas): malik, 777 dolana kadar **istihkak davası** açabilir. **İkinci görüş**: 989 süresi dolunca iyiniyetli zilyet malik olur, istihkak davası da açılamaz."
+    },
+    {
+     "t": "p",
+     "x": "Kötüniyetli kişi (eşyayı **bulan**, hırsız) **hiçbir zaman** zamanaşımıyla kazanamaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 777/I",
+     "b": "Taşınırda kazandırıcı zamanaşımı",
+     "x": "Başkasının taşınırını beş yıl davasız, aralıksız, iyiniyetle ve malik sıfatıyla zilyetliğinde bulunduran malik olur."
+    },
+    {
+     "m": "TMK 683/II",
+     "b": "İstihkak davası",
+     "x": "Malik, eşyasını haksız olarak elinde bulundurana karşı süreye bağlı olmadan dava açabilir."
+    }
+   ],
+   "karistirma": [
+    "Taşınır davası **önceki zilyetliğe**, istihkak davası **mülkiyete** dayanır.",
+    "“5 aydır zilyedim” savunması yetmez: 5 ay ≠ 5 yıl."
+   ],
+   "kanca": "989 maliki susturur, 777 zilyedi malik yapar.",
+   "sinav": "Çıkmış testte kolye sorusu: iyiniyetli alıcıların süreleri **eklenerek** 5 yıla bakıldı (A 2 yıl + B 1 yıl → 2 yıl daha).",
+   "yokla": {
+    "q": "Eşya üç kez satılırsa TMK 989’daki süre yeniden başlar mı?",
+    "c": "Hayır; süre eşyanın ilk elden çıktığı gün başlar ve kesilmeden sürer."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Taşınmaz: tapuya güven ve sahte vekâlet",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yolsuz kayda iyiniyetle güvenip ayni hak kazanan üçüncü kişi derhal korunur (TMK 1023); sahte vekâlete güvenen korunmaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**TMK 1023** üç şart ister: sicilde **yolsuz tescil** var · üçüncü kişi bu **kayda** iyiniyetle güveniyor · kazandığı hak **ayni hak** ve kazanım **cüz’i halefiyetle** (satış gibi)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kişi",
+      "Korunur mu?",
+      "Neden?"
+     ],
+     "sat": [
+      [
+       "Sahte vekâletle ilk alan",
+       "**Hayır**",
+       "Kayıt doğruydu; belgeye güvendi"
+      ],
+      [
+       "Onun iyiniyetli **mirasçısı**",
+       "**Hayır**",
+       "Külli halef"
+      ],
+      [
+       "Mirasçıdan iyiniyetle satın alan",
+       "**Evet**, derhal",
+       "Artık yolsuz kayda güveniyor"
+      ],
+      [
+       "Şerhli alım hakkı kazanan",
+       "**Hayır**",
+       "Hak nisbi"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Sahte vekâlet zinciri",
+     "adim": [
+      {
+       "b": "B: gerçek malik",
+       "x": "Kayıt doğru"
+      },
+      {
+       "b": "D: sahte vekâletle alır",
+       "x": "Tescil yolsuz, malik değil"
+      },
+      {
+       "b": "Ü: mirasçı",
+       "x": "Külli halef, malik değil"
+      },
+      {
+       "b": "C: iyiniyetli alıcı",
+       "x": "Yolsuz kayda güvendi: malik"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Gerçek malik, iyiniyetli üçüncü kişi araya girene kadar **düzeltme davası** açar (**TMK 1025**). Bu dava süreye bağlı değildir. İyiniyetli kişi malik olduktan sonra ondan alan kötüniyetli de malik olur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 1023",
+     "b": "Tapu siciline güven",
+     "x": "Tapu kütüğündeki tescile iyiniyetle dayanarak mülkiyet ya da başka bir ayni hak kazanan üçüncü kişinin kazanımı korunur."
+    },
+    {
+     "m": "TMK 1024",
+     "b": "Yolsuz tescil",
+     "x": "Geçerli hukuki sebebe dayanmayan tescil yolsuzdur; bunu bilen ya da bilmesi gereken üçüncü kişi tescile dayanamaz."
+    },
+    {
+     "m": "TMK 1025/I",
+     "b": "Düzeltme davası",
+     "x": "Yolsuz tescil yüzünden ayni hakkı zedelenen, sicilin düzeltilmesini dava eder."
+    }
+   ],
+   "karistirma": [
+    "Sahte vekâletname ≠ yolsuz kayıt. İlk alıcıyı değil, ikinci alıcıyı kurtarır.",
+    "Taşınmazda iyiniyetli üçüncü kişi için 10 yıl beklenmez; tescille **hemen** kazanır."
+   ],
+   "kanca": "Belgeye güvenen kaybeder, kayda güvenen kazanır.",
+   "sinav": "Çıkmış testte: daireyi sahte vekâletle alan D ölür, oğlu Ü iyiniyetli C’ye satar. Kim malik?",
+   "yokla": {
+    "q": "Sahte vekâletle alan D neden TMK 1023’ten yararlanamaz?",
+    "c": "Kayıt gerçek maliki gösteriyordu; D kayda değil sicil dışı belgeye güvendi."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Koruma dereceleri ve tamamlayıcı noktalar",
+   "k": [
+    18
+   ],
+   "et": "tamamlama",
+   "onem": 2,
+   "oz": "İyiniyet kimini tam, kimini kısmen, kimini hiç korumaz; hangi derece olduğunu eşyanın türü ve elden çıkış biçimi belirler.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Derece",
+      "Hâl",
+      "Madde"
+     ],
+     "sat": [
+      [
+       "**Tam**",
+       "Para, hamiline senet (çalıntı da olsa)",
+       "TMK 990"
+      ],
+      [
+       "**Tam**",
+       "Emin sıfatıyla zilyetten kazanım",
+       "TMK 988"
+      ],
+      [
+       "**Tam**",
+       "Yolsuz tapu kaydına güven",
+       "TMK 1023"
+      ],
+      [
+       "**Kısmi**",
+       "Rıza dışı çıkan taşınır: 5 yıl dava",
+       "TMK 989/I"
+      ],
+      [
+       "**Kısmi**",
+       "Açık artırma, pazar, benzeri eşya satan: bedel iadesi",
+       "TMK 989/II"
+      ],
+      [
+       "**Yok**",
+       "Ehliyetsizle işlem",
+       "TMK 15"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ek bilgi: Yolsuz tescille malik görünen iyiniyetli kişi, kendisi 1023’ten yararlanamasa da davasız ve aralıksız **10 yıl** zilyet kalırsa **olağan kazandırıcı zamanaşımıyla** kazanabilir (**TMK 712**). İyiniyetli mirasçının tek yolu budur."
+    },
+    {
+     "t": "p",
+     "x": "Ek bilgi: Kazandırıcı zamanaşımında önceki **iyiniyetli** zilyedin süresi sonrakinin süresine **eklenir** (**TMK 996**)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 712",
+     "b": "Olağan zamanaşımı",
+     "x": "Geçerli hukuki sebep olmadan tapuda malik görünen kişi, taşınmazı on yıl davasız, aralıksız ve iyiniyetle elinde tutarsa kazanımına itiraz edilemez."
+    },
+    {
+     "m": "TMK 996",
+     "b": "Sürelerin eklenmesi",
+     "x": "Zamanaşımından yararlanan zilyet, önceki zilyet de aynı yetkiye sahipse onun süresini kendi süresine ekleyebilir."
+    }
+   ],
+   "karistirma": [
+    "“Taşınmazda iyiniyet yalnız TMK 1023’te korunur” fazla geniştir: 712 de iyiniyet arar."
+   ],
+   "kanca": "Üç tam, iki yarım, bir hiç.",
+   "sinav": "Çıkmış testte doğru şık 712’ye dayanıyordu: “Külli halef Ü ancak kazandırıcı zamanaşımıyla kazanabilir.”",
+   "yokla": {
+    "q": "İyiniyetli mirasçı yolsuz tescilli evi hangi yolla kazanabilir?",
+    "c": "Olağan kazandırıcı zamanaşımı: 10 yıl davasız, aralıksız, iyiniyetli zilyetlik."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 1 (02.12.2026)",
+   "b": "b2",
+   "baslik": "Kiralanan kamera satıldı",
+   "olay": "Fotoğrafçı (A), kamerasını 6 aylığına (B)’ye kiralar. (B) onu kendi malı diyerek 60.000 TL’ye iyiniyetli (C)’ye satıp teslim eder. Kameranın değeri yaklaşık 65.000 TL’dir.",
+   "sorular": [
+    {
+     "s": "(C) malik oldu mu?",
+     "kural": "Emin sıfatıyla zilyetten iyiniyetle edinen malik olur (TMK 988, 3/I).",
+     "uygula": "(A) kamerayı rızasıyla kiracı (B)’ye bıraktı. (C), (B)’nin malik olduğuna inanıyordu; fiyat da piyasaya yakındı.",
+     "sonuc": "(C) teslimle malik oldu.",
+     "dikkat": ""
+    },
+    {
+     "s": "(C) ikinci el ekipman alıp satsaydı, (B) “fatura kayboldu” deseydi ve (C) belge istemeseydi?",
+     "kural": "Gereken özeni göstermeyen iyiniyet iddia edemez (TMK 3/II). Kötüniyetliye karşı her zaman dava açılır (TMK 991).",
+     "uygula": "Tacirden faturasız pahalı ekipmanı araştırması beklenir; hiçbir belge istememiştir.",
+     "sonuc": "(C) malik olamaz; (A) kamerayı her zaman geri alır.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A), (B)’den ne isteyebilir?",
+     "kural": "Sözleşmeye aykırılık ve haksız fiilden tazminat (TBK 112, 49); satış bedeli için TBK 77 ya da 530.",
+     "uygula": "Zarar kameranın değeridir; (B)’nin eline geçen bedel ise 60.000 TL’dir.",
+     "sonuc": "Seçimlik olarak yaklaşık 65.000 TL tazminat ya da 60.000 TL satış bedeli.",
+     "dikkat": "İkisini birlikte isteyemez."
+    }
+   ],
+   "akil": "Rıza → emin zilyet → 988; tacirde özen ağır."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 2 (02.12.2026)",
+   "b": "b2",
+   "baslik": "Ödünç drone rehin verildi",
+   "olay": "(A), drone’unu bir haftalığına (E)’ye ödünç verir. (E), 20.000 TL borcunun güvencesi olarak drone’u iyiniyetli (F)’ye rehin verip teslim eder.",
+   "sorular": [
+    {
+     "s": "(F) rehin hakkı kazandı mı? (A) drone’u nasıl geri alır?",
+     "kural": "İyiniyet, emin sıfatıyla zilyetten rehin kazanımını da korur (TMK 939/II, 988).",
+     "uygula": "Drone (A)’nın rızasıyla (E)’dedir; (F), (E)’nin malik olduğuna inanmaktadır.",
+     "sonuc": "Rehin geçerlidir. (A), 20.000 TL’yi ve fer’ilerini ödeyerek drone’u kurtarır ve (F)’nin (E)’ye karşı alacağına halef olur (TBK 127).",
+     "dikkat": "“Rehin yok, hemen geri alır” deme."
+    }
+   ],
+   "akil": "988 yalnız mülkiyeti değil rehni de kazandırır."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 3 ve 6 (02.12.2026)",
+   "b": "b4",
+   "baslik": "İnternetten alınan çalıntı makine",
+   "olay": "(H), 10.01.2021’de (A)’nın antika fotoğraf makinesini çalar. 15.01.2021’de internet ilanıyla (K)’ye satıp teslim eder. (K) çalıntı olduğunu bilmez ve bilmesi gerekmez.",
+   "sorular": [
+    {
+     "s": "(A) makineyi 01.12.2025’te isterse?",
+     "kural": "Rıza dışı çıkan taşınır, iyiniyetliden 5 yıl içinde istenir (TMK 989/I).",
+     "uygula": "Süre 10.01.2026’da dolar; talep süresindedir. İnternet ilanı pazar ya da benzeri eşya satan yer değildir; bedel şartı yoktur.",
+     "sonuc": "(A) bedelsiz geri alır; (K) malik değildir.",
+     "dikkat": ""
+    },
+    {
+     "s": "01.03.2026’da isterse?",
+     "kural": "5 yıl davasız, aralıksız, iyiniyetli zilyetlik mülkiyet kazandırır (TMK 777).",
+     "uygula": "989 süresi 10.01.2026’da, 777 süresi 15.01.2026’da dolmuştur.",
+     "sonuc": "(K) maliktir; talep reddedilir.",
+     "dikkat": "10.01–15.01.2026 arası tartışmalıdır; bu tarihler o aralığa düşmez."
+    },
+    {
+     "s": "(K) çalıntı olduğunu bilseydi, 01.03.2026 tarihli talep?",
+     "kural": "Kötüniyetli zilyede karşı her zaman dava açılır (TMK 991/I); 777 de iyiniyet ister.",
+     "uygula": "(K) biliyordu; ne süre işler ne mülkiyet geçer.",
+     "sonuc": "Talep bedelsiz kabul edilir; (K) ayrıca tazminat öder (TMK 995).",
+     "dikkat": ""
+    }
+   ],
+   "akil": "989 çalınmadan, 777 zilyetlikten sayar."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 4 (02.12.2026)",
+   "b": "b3",
+   "baslik": "Dükkândan alınan çalıntı objektif",
+   "olay": "(H), çaldığı objektifi ikinci el ekipman satan (M)’ye satar. (M), bir hafta sonra dükkânında 30.000 TL’ye iyiniyetli (N)’ye satar. (A), 01.12.2025’te objektifi ister.",
+   "sorular": [
+    {
+     "s": "Talep nasıl sonuçlanır? (M) malik olmuş muydu?",
+     "kural": "Benzeri eşya satandan iyiniyetle alınan eşya, ancak ödenen bedel verilerek istenir (TMK 989/II).",
+     "uygula": "Hırsızlık 10.01.2021’dedir, 5 yıl dolmamıştır. (N) objektifi bu tür eşya satan (M)’nin dükkânından almıştır. (M) hırsızdan edindiği için malik olmamıştır.",
+     "sonuc": "(A), 30.000 TL’yi ödeyerek geri alır ve bu bedeli (M) ile (H)’den ister. (M) malik değildir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Dükkândan alan malik olmaz ama parasını alır."
+  },
+  {
+   "id": "h5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 5 (02.12.2026)",
+   "b": "b2",
+   "baslik": "Çalınan para ve çek",
+   "olay": "(H), çaldığı 15.000 TL ile (P)’den telefon alır; para kasadaki paralara karışır. Çaldığı hamiline çeki borcuna karşılık iyiniyetli (R)’ye verir.",
+   "sorular": [
+    {
+     "s": "(A) parayı (P)’den, çeki (R)’den isteyebilir mi?",
+     "kural": "Para ve hamiline senet, çalınmış da olsa iyiniyetli edinenden istenemez (TMK 990; çek için TTK 792).",
+     "uygula": "(P) ve (R) iyiniyetlidir; para ayrıca karışmıştır.",
+     "sonuc": "İkisi de geri istenemez; (A) yalnız (H)’den tazminat ya da sebepsiz zenginleşme isteyebilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Para dolaşır, iyiniyetlide kalır."
+  },
+  {
+   "id": "h6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 7 (02.12.2026)",
+   "b": "b6",
+   "baslik": "Neden sonuçlar farklı?",
+   "olay": "Kamerayı alan (C) hemen malik olur; çalıntı makineyi alan (K) olamaz; dükkândan alan (N) bedelini alır; parayı alan (P) tam korunur.",
+   "sorular": [
+    {
+     "s": "Bu farkın gerekçesi nedir?",
+     "cevap": [
+      "Ölçü: eşya malikin rızasıyla mı çıktı?",
+      "(C): malik görünüşü kendisi yarattı, riski taşır; anında kazanım.",
+      "(K): malik rızası dışında kaybetti, 5 yıl korunur.",
+      "(N): meslekî satıcıdan aldı; bedel güvencesi vardır.",
+      "(P): para dolaşmak zorundadır; mutlak koruma."
+     ],
+     "dikkat": "Cevabı “rıza / rıza dışı” ekseninde kur."
+    }
+   ],
+   "akil": "Rıza: 988. Rıza dışı: 989. Para: 990."
+  },
+  {
+   "id": "h7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S4",
+   "b": "b3",
+   "baslik": "Sınıfta unutulan kitap",
+   "olay": "(M), Medeni Hukuk kitabını sınıfta unutur. Görevli (E) kitabı bulur ve tanıdığı (Ö)’ye satar.",
+   "sorular": [
+    {
+     "s": "(Ö) malik olur mu?",
+     "kural": "Unutulan eşya rıza dışı çıkmıştır (TMK 989). İyiniyetli kişi ancak 5 yıllık zamanaşımıyla kazanır (TMK 777).",
+     "uygula": "(E) emin sıfatıyla zilyet değildir. (Ö) iyiniyetliyse 5 yıl beklemesi gerekir; kitabın (M)’ye ait olduğunu biliyorsa zamanaşımı hiç işlemez.",
+     "sonuc": "İyiniyetli (Ö) derhal malik olamaz; kötüniyetli (Ö) hiçbir zaman olamaz.",
+     "dikkat": "Kitapçıdan alsaydı bedel ödenirdi ama süre yine 5 yıldı, “her zaman” değil."
+    }
+   ],
+   "akil": "Bulan emin zilyet değildir."
+  },
+  {
+   "id": "h8",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S5",
+   "b": "b3",
+   "baslik": "Ödünç telefon kabinden çalındı",
+   "olay": "(Y), telefonunu (N)’ye ödünç verir. (Z), kabinde unutulan çantadan telefonu ve (N)’nin 250 TL’sini alır. Parayla (X)’ten mont alır, telefonu (Ü)’ye satar.",
+   "sorular": [
+    {
+     "s": "Kim, kimden neyi isteyebilir?",
+     "kural": "Çalınan taşınır için önceki zilyet 5 yıl içinde dava açar (TMK 989/I). Kötüniyetliye karşı her zaman (991). Para iyiniyetliden istenmez (990).",
+     "uygula": "(N) emin sıfatıyla zilyettir ama telefonu satan o değildir; telefon (N)’den çalınmıştır. Eşya (Y)’nin elinden de rıza dışı çıkmış sayılır.",
+     "sonuc": "(N) de (Y) de (Ü)’den 5 yıl içinde telefonu isteyebilir; iyiniyetli (X)’ten para istenemez.",
+     "dikkat": "“Telefon (Y)’nin rızasıyla çıktı, dava açamaz” ifadesi testin yanlış şıkkıydı."
+    }
+   ],
+   "akil": "Emanetçiden çalınan, malikten de çalınmıştır."
+  },
+  {
+   "id": "h9",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S6",
+   "b": "b5",
+   "baslik": "Sahte vekâlet, mirasçı, iyiniyetli alıcı",
+   "olay": "(A), (B)’nin dairesini sahte vekâletle (D)’ye satar; (D) adına tescil yapılır. (D) ölür, tek mirasçısı (Ü) daireyi iyiniyetli (C)’ye satar.",
+   "sorular": [
+    {
+     "s": "(D), (Ü) ve (C) malik olur mu?",
+     "kural": "TMK 1023 yolsuz kayda güvenip cüz’i halefiyetle ayni hak kazananı korur.",
+     "uygula": "(D) kayda değil sahte belgeye güvendi. (Ü) külli haleftir. (C) ise yolsuz kayda güvenerek satın aldı.",
+     "sonuc": "(D) ve (Ü) malik olamaz; (C) tescille derhal malik olur. (B) artık daireyi (C)’den geri alamaz.",
+     "dikkat": "(Ü) iyiniyetliyse kendisi için tek yol 10 yıllık zamanaşımıydı."
+    }
+   ],
+   "akil": "İlk alıcı belgeye, son alıcı kayda güvenir."
+  },
+  {
+   "id": "h10",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S18",
+   "b": "b2",
+   "baslik": "Hırsızın tamirciye bıraktığı saat",
+   "olay": "(H), (Z)’nin saatini çalar, bir yıl saklar, tamirci (T)’ye bırakır. (T) saati (E)’ye satar. (E) saati altı yıl kullanır.",
+   "sorular": [
+    {
+     "s": "(T) emin sıfatıyla zilyet mi? (E) nasıl kazanır?",
+     "kural": "Emin sıfatıyla zilyet, eşyayı malikin rızasıyla elinde tutandır (TMK 988). Rıza dışı çıkan eşya 777 ile kazanılır.",
+     "uygula": "Saati (T)’ye malik (Z) değil hırsız bırakmıştır. (T) tamircidir, benzeri eşya satan değildir.",
+     "sonuc": "(T) emin sıfatıyla zilyet değildir; (E) saati ancak kazandırıcı zamanaşımı şartlarıyla kazanır.",
+     "dikkat": "(E) iyiniyetliyse altı yılda şart dolmuştur; kötüniyetliyse hiç kazanamaz."
+    }
+   ],
+   "akil": "Kim bıraktı? Malik değilse 988 yok."
+  },
+  {
+   "id": "h11",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S19",
+   "b": "b4",
+   "baslik": "Kaybolan kolyenin yolculuğu",
+   "olay": "(S), kolyesini düşürür. (D) bulur, bir yıl kullanır, kuyumcu (K)’ye satar. İyiniyetli (A) aynı gün kuyumcudan alır, iki yıl sonra iyiniyetli (B)’ye satar. (B) bir yıl kullanır.",
+   "sorular": [
+    {
+     "s": "(S)’nin ne kadar süresi kaldı? (B) ne zaman malik olur?",
+     "kural": "989 süresi kaybolma günü başlar. 777 için 5 yıl iyiniyetli zilyetlik gerekir; iyiniyetli önceki zilyedin süresi eklenir.",
+     "uygula": "Kayıptan bu yana 1 + 2 + 1 = 4 yıl geçti. İyiniyetli zilyetlik (A) 2 + (B) 1 = 3 yıldır.",
+     "sonuc": "(S)’nin 1 yılı kalmıştır; (B)’nin malik olması için 2 yıl daha gerekir. (B) satın aldığı anda malik olmamıştır.",
+     "dikkat": "Kolye (A)’da kalsaydı (S), kuyumcuya ödenen bedeli vererek isterdi. Bulan (D) hiçbir zaman malik olamaz."
+    }
+   ],
+   "akil": "Dava saati kayıptan, mülkiyet saati iyiniyetten işler."
+  },
+  {
+   "id": "h12",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 11",
+   "b": "b5",
+   "baslik": "Yanlış kişiye tescil",
+   "olay": "(D), taşınmazını (E)’ye satar; tescil yanlışlıkla (E)’nin babası (F) adına yapılır. (F) taşınmazı (M)’ye, (M) de kötüniyetli (N)’ye satar.",
+   "sorular": [
+    {
+     "s": "(M) ve (N) malik olur mu?",
+     "kural": "Hukuki sebepten yoksun tescil yolsuzdur (TMK 1024/II). Yolsuz kayda iyiniyetle güvenen korunur (1023).",
+     "uygula": "(F)’nin kaydı yolsuzdur, (M) ona güvenir. (M) malik olduysa (N) gerçek malikten alır.",
+     "sonuc": "(M) iyiniyetliyse malik olur; o zaman kötüniyetli (N) de malik olur. (M) kötüniyetliyse ikisi de olamaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İyiniyet ilk güvenende aranır."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 1 (02.12.2026)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Fotoğrafçı (A), kamerasını 6 aylığına (B)’ye kiralar. (B) onu kendi malı diyerek 60.000 TL’ye iyiniyetli (C)’ye satıp teslim eder. Kameranın değeri yaklaşık 65.000 TL’dir. (C), ikinci el ekipman alıp satan biridir; (B) faturanın kaybolduğunu söylemiş, (C) hiçbir belge istememiştir.",
+   "s": "(A) kamerayı geri alabilir mi?",
+   "c": [
+    {
+     "x": "Alamaz. (B) emin sıfatıyla zilyettir ve (C) kameranın onun olduğuna inanmıştır. [[İyiniyet asıl olduğundan (C)’nin mesleği ve belge istememesi önemsizdir]]; (C) teslimle malik olmuştur (TMK 988).",
+     "d": false,
+     "n": "TMK 3/II atlanmış: tacirden beklenen özeni göstermeyen iyiniyet iddia edemez."
+    },
+    {
+     "x": "Alabilir. (B) emin sıfatıyla zilyettir ama 988 iyiniyet ister. Bu işle uğraşan (C) faturasız kamerayı araştırmamıştır; iyiniyet iddia edemez (TMK 3/II). (A) her zaman geri isteyebilir (TMK 991).",
+     "d": true,
+     "n": "Özen ölçüsünü tacire göre kurar ve sonucu 991’e bağlar."
+    },
+    {
+     "x": "Alabilir. (C) özensizdir ve iyiniyetli sayılmaz. Ancak kamera [[(A)’nın rızası dışında çıkmış sayılır]]; bu yüzden (A)’nın davası beş yıllık süreye bağlıdır (TMK 989/I).",
+     "d": false,
+     "n": "Kamera kirayla, yani rızayla çıktı; kötüniyetliye karşı süre yoktur (TMK 991)."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 3 ve 6 (02.12.2026)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Makine 10.01.2021’de çalınır. (K) onu 15.01.2021’de internet ilanından iyiniyetle alır. (A) makineyi 01.12.2025’te ister.",
+   "s": "Talep nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Kabul edilir. Makine rıza dışı çıkmıştır; iyiniyetli (K)’ye karşı 5 yıl içinde istenir (TMK 989/I). Süre 10.01.2026’da dolacaktır. İnternet ilanı pazar sayılmadığından bedel de ödenmez.",
+     "d": true,
+     "n": "Süreyi çalınma gününden hesaplar ve bedel şartını doğru eler."
+    },
+    {
+     "x": "Kabul edilir. Süre dolmamıştır. Ancak (K) makineyi iyiniyetle ve bedel ödeyerek aldığından [[(A) ona ödediği bedeli vermek zorundadır]] (TMK 989/II); aksi hâlde iade istenemez.",
+     "d": false,
+     "n": "Bedel şartı yalnız açık artırma, pazar ya da benzeri eşya satandan alımda vardır."
+    },
+    {
+     "x": "Reddedilir. (K) iyiniyetlidir ve makineyi teslim almıştır. [[İyiniyetli kişi taşınırın mülkiyetini teslimle kazanır]] (TMK 988); (A) zararını yalnız hırsız (H)’den tazminat olarak isteyebilir.",
+     "d": false,
+     "n": "988 rızayla bırakılan eşya içindir; burada eşya çalıntıdır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Çıkmış vize (test) S6",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(A), (B)’nin dairesini sahte vekâletle iyiniyetli (D)’ye satar ve (D) adına tescil yapılır. (D) daireyi iyiniyetli (C)’ye satar, (C) adına tescil yapılır.",
+   "s": "Daire kimindir?",
+   "c": [
+    {
+     "x": "(B)’nindir. Sahte vekâletle başlayan zincirde bütün tesciller yolsuzdur. [[İyiniyet sahtecilik karşısında korunmaz]]; (B) süreye bağlı olmadan düzeltme davası açarak daireyi (C)’den geri alır.",
+     "d": false,
+     "n": "(C) yolsuz kayda güvenen üçüncü kişidir; TMK 1023 onu korur."
+    },
+    {
+     "x": "(D) iyiniyetli olduğundan [[tescille malik olmuştur (TMK 1023)]]. (C) de gerçek malikten satın almıştır. (B) yalnız sahte vekâleti düzenleyen (A)’dan tazminat isteyebilir.",
+     "d": false,
+     "n": "Sonuç doğru görünür ama (D) malik olmadı: kayda değil sahte belgeye güvendi."
+    },
+    {
+     "x": "(C)’nindir. (D) sahte belgeye güvendiği için malik olmadı, tescili yolsuzdu. (C) ise bu yolsuz kayda iyiniyetle güvenip mülkiyet kazandı (TMK 1023). (B) daireyi ondan geri alamaz.",
+     "d": true,
+     "n": "İki alıcının neye güvendiğini ayırır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Çıkmış vize (test) S5",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(Y), telefonunu (N)’ye ödünç verir. Telefon (N)’nin çantasından çalınır ve iyiniyetli (Ü)’ye satılır.",
+   "s": "(Y) ve (N) telefonu (Ü)’den isteyebilir mi?",
+   "c": [
+    {
+     "x": "Yalnız (N) isteyebilir. [[Telefon (Y)’nin elinden rızasıyla çıktığı için]] (Y)’nin (Ü)’ye karşı taşınır davası yoktur; o ancak ödünç sözleşmesine dayanarak (N)’ye başvurabilir.",
+     "d": false,
+     "n": "Eşya emin sıfatıyla zilyetten çalındı; malikin elinden de rıza dışı çıkmış sayılır."
+    },
+    {
+     "x": "İkisi de isteyebilir. Telefon (N)’den çalınmıştır; rıza dışı çıkan eşyada önceki zilyet malik olmasa da 5 yıl içinde dava açar (TMK 989/I). (Ü)’nün iyiniyeti bu süre içinde onu korumaz.",
+     "d": true,
+     "n": "Davacının malik olması gerekmediğini ve süreyi yazar."
+    },
+    {
+     "x": "İsteyemezler. (N) emin sıfatıyla zilyettir; [[ondan çıkan eşyayı iyiniyetle alan (Ü) derhal malik olur]] (TMK 988). (Y) yalnız hırsızdan ve özensiz davranan (N)’den tazminat isteyebilir.",
+     "d": false,
+     "n": "988 için eşyayı emin sıfatıyla zilyedin kendisi devretmelidir; burada hırsız sattı."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 4 (02.12.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Çalınan objektifi, ikinci el fotoğraf ekipmanı satan (M)’nin dükkânından 30.000 TL’ye iyiniyetle alan (N)’den, (A) 5 yıl dolmadan geri ister.",
+   "s": "(N) ne yapmalıdır?",
+   "c": [
+    {
+     "x": "Vermemelidir. Dükkândan ve iyiniyetle aldığı için [[teslimle malik olmuştur]]. (A), zararını hırsız (H) ile çalıntı malı satan (M)’den tazminat olarak isteyebilir; (N) ile ilgisi yoktur.",
+     "d": false,
+     "n": "Dükkândan alım mülkiyet kazandırmaz, yalnız bedel güvencesi verir."
+    },
+    {
+     "x": "Geri vermelidir, ama ödediği 30.000 TL’yi isteyebilir. Benzeri eşya satandan iyiniyetle aldığı için (A) objektifi ancak bu bedeli ödeyerek alır (TMK 989/II). (N) malik olmamıştır.",
+     "d": true,
+     "n": "Kısmi korumayı doğru sınırlar: iade var, bedel karşılığı."
+    },
+    {
+     "x": "Bedelsiz geri vermelidir. Eşya çalıntıdır ve 5 yıl dolmamıştır. [[(N) ödediği bedeli yalnız satıcı (M)’den isteyebilir]]; (A)’nın ona para ödemesi gerekmez.",
+     "d": false,
+     "n": "989/II bu alıcıya bedelin malikçe ödenmesini sağlar."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Giriş son tekrar · İyiniyet kartı",
+   "b": "b1",
+   "zor": 2,
+   "olay": "(E), ayırt etme gücü olmayan (A)’dan taşınır satın alır. (A)’nın durumunu bilmez ve dışarıdan anlaşılmaz.",
+   "s": "(E) iyiniyetine dayanabilir mi?",
+   "c": [
+    {
+     "x": "Dayanamaz. İyiniyet yalnız kanunun öngördüğü hâllerde korunur; ehliyetsizlik bunlardan değildir (TMK 15). Satış ve devir kesin hükümsüzdür. (E) ancak şartları varsa 777 ile kazanabilir.",
+     "d": true,
+     "n": "İyiniyetin sınırını ve kalan tek yolu gösterir."
+    },
+    {
+     "x": "Dayanabilir. İyiniyet asıldır (TMK 3/I) ve (E) gereken özeni göstermiştir. [[Bu nedenle satış geçerli sayılır]] ve (E) teslimle malik olur; (A)’nın temsilcisi iptal isteyemez.",
+     "d": false,
+     "n": "İyiniyet ehliyet eksikliğini gidermez."
+    },
+    {
+     "x": "Dayanamaz, çünkü [[iyiniyetini kendisi ispatlamalıdır]] ve ayırt etme gücünün yokluğunu bilmediğini kanıtlaması mümkün değildir. İspat edebilseydi satış geçerli olur, mülkiyeti kazanırdı.",
+     "d": false,
+     "n": "İyiniyet asıldır, ispatı istenmez; koruma olmamasının sebebi ehliyetsizliktir."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 1 (02.12.2026)",
+   "b": "b2",
+   "on": "Kiraladığın kamerayı kiracı iyiniyetli birine sattı. Kamera kimin?",
+   "arka": [
+    "Alıcının; teslimle malik oldu (TMK 988).",
+    "Kiracı emin sıfatıyla zilyetti.",
+    "Sen kiracıdan tazminat ya da satış bedeli istersin."
+   ],
+   "hatirla": "Rızayla verdin, riski aldın."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 1 (02.12.2026)",
+   "b": "b1",
+   "on": "Tacir, faturasız pahalı kamerayı sormadan aldı. İyiniyetli mi?",
+   "arka": [
+    "Hayır (TMK 3/II).",
+    "Malik kamerayı her zaman geri alır (TMK 991)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 2 (02.12.2026)",
+   "b": "b2",
+   "on": "Ödünç alan, eşyayı iyiniyetli birine rehin verdi. Malik ne yapar?",
+   "arka": [
+    "Rehin geçerlidir (TMK 939/II, 988).",
+    "Borcu ödeyerek eşyayı kurtarır, alacağa halef olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 3 ve 6 (02.12.2026)",
+   "b": "b4",
+   "on": "TMK 989 ve TMK 777’deki 5 yıllar ne zaman başlar?",
+   "arka": [
+    "989: eşyanın elden çıktığı gün; dava hakkını bitirir.",
+    "777: iyiniyetli zilyetliğin başladığı gün; mülkiyet kazandırır."
+   ],
+   "hatirla": "Çalınma günü / alma günü."
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 4 (02.12.2026)",
+   "b": "b3",
+   "on": "Çalıntı objektifi fotoğraf dükkânından iyiniyetle aldın. Malik isterse?",
+   "arka": [
+    "Verirsin ama ödediğin bedeli alırsın (TMK 989/II).",
+    "Bedeli sen istemelisin; hâkim re’sen bakmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 5 (02.12.2026)",
+   "b": "b2",
+   "on": "Hırsız çaldığı parayla telefon aldı. Para satıcıdan istenir mi?",
+   "arka": [
+    "Satıcı iyiniyetliyse hayır (TMK 990).",
+    "Hamiline çekte de aynı (TTK 792).",
+    "Malik yalnız hırsıza başvurur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S4",
+   "b": "b3",
+   "on": "Unutulan kitabı bulandan iyiniyetle alan ne zaman malik olur?",
+   "arka": [
+    "Derhal değil; 5 yıl sonra (TMK 777).",
+    "Çünkü unutulan eşya rıza dışı çıkmıştır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S5",
+   "b": "b3",
+   "on": "Emin sıfatıyla zilyetten eşya çalındı. Kim dava açabilir?",
+   "arka": [
+    "Hem malik hem emin sıfatıyla zilyet; 5 yıl içinde.",
+    "Taşınır davasında davacının malik olması gerekmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S6",
+   "b": "b5",
+   "on": "Sahte vekâletle alan mı, ondan iyiniyetle alan mı malik olur?",
+   "arka": [
+    "İkincisi (TMK 1023).",
+    "İlki sicile değil sahte belgeye güvendi."
+   ],
+   "hatirla": "Belge değil kayıt."
+  },
+  {
+   "id": "k10",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S6",
+   "b": "b5",
+   "on": "Yolsuz tescilli malikin iyiniyetli mirasçısı TMK 1023’ten yararlanır mı?",
+   "arka": [
+    "Hayır; külli haleftir.",
+    "Tek yolu 10 yıllık olağan zamanaşımıdır (TMK 712)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S18",
+   "b": "b2",
+   "on": "Hırsızın saat bıraktığı tamirci emin sıfatıyla zilyet midir?",
+   "arka": [
+    "Hayır; saati ona malik bırakmadı.",
+    "Ondan alan ancak 777 ile kazanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S19",
+   "b": "b4",
+   "on": "Kolyeyi 2 yıl iyiniyetli A, 1 yıl iyiniyetli B kullandı. B’nin kaç yılı kaldı?",
+   "arka": [
+    "2 yıl; iyiniyetli zilyetlik süreleri eklenir.",
+    "Bulan kişinin süresi sayılmaz, o kötüniyetlidir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S19",
+   "b": "b4",
+   "on": "Kaybettiği eşyayı bulan kişi zamanaşımıyla malik olur mu?",
+   "arka": [
+    "Hayır; malın başkasına ait olduğunu bilir.",
+    "777 iyiniyet ister."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 12",
+   "b": "b5",
+   "on": "Yolsuz kayda dayanarak alım hakkı şerh ettiren korunur mu?",
+   "arka": [
+    "Hayır; alım hakkı nisbidir.",
+    "TMK 1023 yalnız ayni hak kazananı korur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 13",
+   "b": "b1",
+   "on": "Çok ucuza mal alan mağaza sahibi iyiniyet iddia edebilir mi?",
+   "arka": [
+    "Hayır; piyasa fiyatını bilir, araştırmalıydı (TMK 3/II)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
