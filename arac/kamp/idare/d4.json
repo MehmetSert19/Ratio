@@ -413,6 +413,11 @@
        "Yetki kullanılırken ise",
        "Dava idareye",
        "Dava yine yalnız idareye; idare rücu eder"
+      ],
+      [
+       "Yetkiyle ilgisi yoksa",
+       "—",
+       "Dava memura, adli yargı"
       ]
      ]
     },
@@ -430,7 +435,7 @@
    ],
    "karistirma": [
     "Yasak olan grev ve toplu eylemdir; sendika kurmak ve üye olmak haktır.",
-    "Sınav notundaki kısa cevap, hizmetten tamamen ayrılabilen kişisel kusurda memura karşı adli yargıyı gösterir. Yetki kullanılırken işlenen kusurda ise AY 129/5'i yaz."
+    "Sınavda yaz: yetki kullanılırken işlenen kusurda, ağır ya da kasıtlı da olsa, dava idareye açılır (AY 129/5). Yalnız görevle ilgisi olmayan kusurda memura, adli yargıda dava açılır."
    ],
    "kanca": "Dava idareye, rücu memura.",
    "sinav": "Olay: “Zarar gören kime dava açar?” Önce kusurun yetki kullanılırken işlenip işlenmediğine bak.",
@@ -587,9 +592,9 @@
      "x": "Soruşturmaya öğrenmeden 1 ay (çıkarmada 6 ay) içinde başlanır; fiilden 2 yıl geçince ceza verme yetkisi düşer."
     },
     {
-     "m": "657 m. 130",
+     "m": "AY 129/2 · 657 m. 130",
      "b": "Savunma",
-     "x": "Savunma alınmadan disiplin cezası verilemez; süre 7 günden az olamaz."
+     "x": "Savunma alınmadan disiplin cezası verilemez; süre 7 günden az olamaz. Süresinde savunma yapmayan vazgeçmiş sayılır."
     }
    ],
    "karistirma": [
@@ -615,7 +620,15 @@
    "blocks": [
     {
      "t": "p",
-     "x": "Nota göre disiplin hukukunda “**kanunsuz suç ve ceza olmaz**” ilkesi geçerli değildir. Disiplin için ceza davasının sonucu **beklenmez**."
+     "x": "Notta “**kanunsuz suç ve ceza olmaz**” ilkesi disiplinde geçerli sayılmaz: 657 m. 125 sayılan fiillere **benzer eylemlere** de aynı cezayı verir. Danıştay 12. D. ise disiplin cezalarını AY 38'e tabi görür. Vize 7'nin cevabı da **kanunda yazılı fiil ve ceza** aramıştır. İkisi şöyle uzlaşır: esneklik **fiilde**, katılık **cezada**."
+    },
+    {
+     "t": "ornek",
+     "x": "Sınavda yaz: “Disiplinde fiil bakımından katı kanunilik aranmaz, benzer eylem de cezalandırılabilir; ama yalnız kanunda yazılı ceza, yetkili merci ve usulle verilebilir.”"
+    },
+    {
+     "t": "p",
+     "x": "İki soruşturma **bağımsızdır**; disiplin için ceza davasının sonucu **beklenmez**."
     },
     {
      "t": "tablo",
@@ -640,7 +653,7 @@
     },
     {
      "t": "p",
-     "x": "**Görevden uzaklaştırma** ceza değil, **ihtiyati tedbirdir**. Çıkmış vizede aranan sayılar: önce uzaklaştırılırsa **10 gün** içinde soruşturma; aylığın **2/3**'ü ödenir; disiplinde en çok **3 ay**, cezada **iki ayda bir** inceleme."
+     "x": "**Görevden uzaklaştırma** ceza değil, **ihtiyati tedbirdir**. Çıkmış vizede aranan sayılar: önce uzaklaştırılırsa **10 iş günü** içinde soruşturma (vize cevabında “10 gün”); aylığın **2/3**'ü ödenir; disiplinde en çok **3 ay**, cezada **iki ayda bir** inceleme."
     }
    ],
    "kanun": [
@@ -786,7 +799,7 @@
      "kural": "Cezayı yetkili merci verir; tekerrür için önce verilmiş bir ceza gerekir.",
      "uygula": "Meclis disiplin amiri değildir. Geç kalmanın cezası uyarmadır; önceki “uyarı” ceza değildir.",
      "sonuc": "Yetki ve tekerrür yönünden hukuka aykırıdır.",
-     "dikkat": ""
+     "dikkat": "Yol: 7 gün içinde disiplin kuruluna itiraz; idare mahkemesinde dava da kabul edildi."
     }
    ],
    "akil": "Uyarı ≠ uyarma; meclis ≠ disiplin amiri."
@@ -1040,7 +1053,7 @@
    "b": "b7",
    "on": "Görevden uzaklaştırmanın sayıları?",
    "arka": [
-    "Soruşturma 10 gün içinde açılır.",
+    "Soruşturma 10 iş günü içinde açılır (vize cevabında “10 gün”).",
     "Aylığın 2/3'ü ödenir.",
     "Disiplinde en çok 3 ay; cezada iki ayda bir inceleme."
    ],
