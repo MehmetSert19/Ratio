@@ -1,0 +1,190 @@
+// Vize Kampı testi. Kullanım: node arac/kamp/test.js [--gercek]
+// Varsayılan: arac/kamp/ornek verisi (medeni ve maliye yerine sanal paket; depoya yazılmaz), sınav tarihleri bugüne göre.
+// --gercek: paket/kamp.json ve hazır paketlerle her durağın her adımı gezilir (taşma ve hata denetimi).
+// Ekran görüntüleri: arac/cikti/kamp-*.png
+const http = require('http'), fs = require('fs'), path = require('path');
+const { chromium } = require('playwright');
+const ROOT = path.join(__dirname, '..', '..'), OUT = path.join(ROOT, 'arac', 'cikti'); fs.mkdirSync(OUT, { recursive: true });
+const GERCEK = process.argv.includes('--gercek');
+const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.woff2': 'font/woff2', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
+const oku = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'ornek', f), 'utf8'));
+const G = oku('genel.json'), D1 = oku('d1.json');
+const gun = n => { const d = new Date(Date.now() + n * 864e5), p = x => String(x).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T09:00`; };
+const DUR = [1, 2, 3].map(n => Object.assign({}, D1, { id: 'd' + n, no: n, ad: n === 1 ? D1.ad : n === 2 ? 'Yorum, boşluk ve dürüstlük kuralı' : 'Kişilik ve ehliyet', agirlik: 4 - n }));
+const paket = (d, ad, kisa) => Object.assign({}, G, { ders: d, ad, kisa, duraklar: DUR });
+const dz = DUR.map(o => ({ id: o.id, no: o.no, ad: o.ad, dk: o.dk, agirlik: o.agirlik, n: [8, 4, 3, 5, 8] }));
+const SANAL = GERCEK ? {} : {
+  '/paket/kamp.json': { v: 1, dersler: [{ id: 'medeni', ad: 'Medeni Hukuk', kisa: 'Medeni', sinav: gun(13), hazir: true, duraklar: dz }, { id: 'maliye', ad: 'Maliye', kisa: 'Maliye', sinav: gun(13).replace('09:00', '13:00'), hazir: true, duraklar: dz }, { id: 'borclar', ad: 'Borçlar Hukuku Genel Hükümler', sinav: gun(14), hazir: false }, { id: 'thl', ad: 'Türk Hukuk Tarihi', sinav: gun(24), hazir: false, not: 'TEK 15:00 · ÇİFT 17:00' }, { id: 'roma', ad: 'Roma Hukuku', sinav: gun(-2), hazir: false }] },
+  '/paket/kamp-medeni.json': paket('medeni', 'Medeni Hukuk', 'Medeni'), '/paket/kamp-maliye.json': paket('maliye', 'Maliye', 'Maliye')
+};
+const srv = http.createServer((q, r) => {
+  if (srvKapali) return q.socket.destroy();
+  let p = decodeURIComponent(q.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html';
+  if (SANAL[p]) { r.writeHead(200, { 'Content-Type': MIME['.json'] }); return r.end(JSON.stringify(SANAL[p])); }
+  const f = path.join(ROOT, p);
+  if (!f.startsWith(ROOT) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, { 'Content-Type': MIME[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r);
+});
+let gecen = 0, srvKapali = false; const err = [];
+const ok = (k, m) => { if (k) gecen++; else err.push(m); };
+
+async function sayfa(b, w, h, tema) {
+  const ctx = await b.newContext({ viewport: { width: w, height: h }, serviceWorkers: 'block', deviceScaleFactor: w < 500 ? 2 : 1, hasTouch: true, colorScheme: tema === 'koyu' ? 'dark' : 'light' });
+  await ctx.addInitScript(() => {   // sahte Türkçe ses: başsız tarayıcıda ses yok
+    window.__soz = []; const s = { cancel() {}, getVoices: () => [], speak(u) { window.__soz.push(u.text); setTimeout(() => u.onend && u.onend(), 400); } };
+    Object.defineProperty(window, 'speechSynthesis', { value: s, configurable: true }); window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+  });
+  const pg = await ctx.newPage(); pg.setDefaultTimeout(5000);
+  pg.on('pageerror', e => err.push(`${w} pageerror: ${e.message}`));
+  pg.on('console', m => { if (m.type() === 'error' && !/firebase|favicon|net::ERR/i.test(m.text())) err.push(`${w} console: ${m.text()}`); });
+  return { ctx, pg };
+}
+/* taşma: sayfa yana kaymaz, hiçbir düğme 44 px'in altında değil, metin 12,5 px altına inmez */
+async function denet(pg, ad) {
+  const r = await pg.evaluate(() => {
+    const W = document.documentElement.clientWidth, tas = [], kucuk = [], ince = [];
+    document.querySelectorAll('.km *, .km-ses *').forEach(e => {
+      const q = e.getBoundingClientRect(); if (!q.width || !q.height || e.closest('#klm-yer,.klm-yer')) return;
+      if (q.right > W + 1 && !e.closest('.tbl-wrap,.tl')) tas.push((e.className.baseVal || e.className || e.tagName) + ' ' + Math.round(q.right));
+      if (e.matches('button,summary') && !e.matches('.km-link') && q.height < 43.5) kucuk.push(e.className + ' ' + e.textContent.slice(0, 20) + ' ' + Math.round(q.height));
+      if (e.childNodes.length && [...e.childNodes].some(n => n.nodeType === 3 && n.data.trim()) && parseFloat(getComputedStyle(e).fontSize) < 12.5) ince.push(e.className + ' ' + getComputedStyle(e).fontSize);
+      if (e.scrollWidth > e.clientWidth + 2 && getComputedStyle(e).overflowX === 'visible' && e.clientWidth && getComputedStyle(e).display !== 'inline' && !e.closest('.km-akis,.km-iki-s,.km-harita,.km-agac')) tas.push('içerik ' + (e.className || e.tagName) + ' ' + e.scrollWidth + '>' + e.clientWidth);
+    });
+    return { tas: [...new Set(tas)].slice(0, 4), kucuk: [...new Set(kucuk)].slice(0, 4), ince: [...new Set(ince)].slice(0, 4), yatay: document.documentElement.scrollWidth > W };
+  });
+  ok(!r.yatay && !r.tas.length, `${ad}: taşma ${r.tas.join(' | ')}`); ok(!r.kucuk.length, `${ad}: küçük dokunma hedefi ${r.kucuk.join(' | ')}`); ok(!r.ince.length, `${ad}: küçük yazı ${r.ince.join(' | ')}`);
+}
+async function tur(b, url, w, h, tema) {
+  const { ctx, pg } = await sayfa(b, w, h, tema), et = `${w}${tema ? '-' + tema : ''}`;
+  const git = async h2 => { await pg.evaluate(x => { location.hash = x; }, h2); await pg.waitForTimeout(350); };
+  const foto = async (ad, tam) => { await pg.waitForTimeout(260); await denet(pg, `${et} ${ad}`); await pg.screenshot({ path: path.join(OUT, `kamp-${et}-${ad}.png`), fullPage: !!tam }); };
+  const tik = async s => { await pg.locator(s).first().click(); await pg.waitForTimeout(50); };
+  const pri = () => tik('.km-bar .btn.pri'), kay = k => pg.evaluate(x => (JSON.parse(localStorage.getItem('ratio.kamp.v1') || '{"o":{}}').o || {})[x], k);
+  await pg.goto(url + '#bugun'); await pg.waitForTimeout(1300);
+  ok(await pg.locator('.km-bugun').count() === 1, et + ' Bugün kartı yok'); await pg.screenshot({ path: path.join(OUT, `kamp-${et}-bugun.png`) });
+  await git('#kamp'); await foto('ana', true);
+  ok(await pg.locator('.km-plan li').count() >= 2, et + ' plan boş');
+  ok(new Set(await pg.locator('.km-plan li b').allTextContents().then(L => L.map(x => x.split(' ')[0]))).size >= 2, et + ' planda iki ders yok');
+  await git('#kamp-medeni'); await foto('ders', true);
+  /* ısınma: bütün türler; w1 ve w3 bilerek yanlış */
+  await git('#kamp-medeni-d1'); await foto('w-kanca'); await tik('[data-act="km-kanca"]'); await pri(); await foto('w-resim'); await pri();
+  for (const q of D1.isinma.sorular) {
+    const yan = q.id === 'w1' || q.id === 'w3';
+    if (q.t === 'dy') await tik(`.km-dy [data-v="${(q.d ? 1 : 0) ^ (yan ? 1 : 0)}"]`);
+    else if (q.t === 'sec' || q.t === 'fazla') await tik(`.km-secler [data-v="${q.a}"]`);
+    else if (q.t === 'bosluk') { await foto('w-bosluk'); await tik(`.km-secler [data-v="${q.o.indexOf(q.a)}"]`); }
+    else {
+      const n = (q.c || q.o).length, sr = [...Array(n).keys()]; if (yan) [sr[0], sr[1]] = [sr[1], sr[0]];
+      for (let i = 0; i < n; i++) { await tik(`.km-havuz [data-v="${sr[i]}"]`); if (i === 1) await foto('w-' + q.t); }
+      await pri();
+    }
+    ok(await pg.locator(`.km-geri.${yan ? 'no' : 'ok'}`).count() === 1, `${et} ${q.id} geri bildirimi yanlış`);
+    if (['w1', 'w2', 'w3'].includes(q.id)) await foto('w-' + q.id + '-cvp');
+    await pri();
+  }
+  await foto('w-sonuc'); ok((await pg.locator('.km-buyuk').textContent()) === '6/8', et + ' ısınma puanı ' + await pg.locator('.km-buyuk').textContent());
+  ok((await kay('medeni/d1/w1')).y === 1 && (await kay('medeni/d1/~1')).d === 1, et + ' ısınma kaydı');
+  /* tekrar */
+  await pri(); await pg.waitForTimeout(500); await foto('tekrar'); await foto('tekrar-tam', true);
+  ok(await pg.locator('.km-b .pill.warn').count() === 2, et + ' "Isınmada kaçırdın" işareti');
+  ok(await pg.locator('.km-fig img').count() === 1, et + ' fig şeması yüklenmedi');
+  await tik('[data-act="km-perde"]'); ok(await pg.evaluate(() => getComputedStyle(document.querySelector('.km-metin strong')).color) === 'rgba(0, 0, 0, 0)', et + ' perde kapanmadı');
+  await foto('perde'); await tik('.km-metin strong'); ok(await pg.evaluate(() => getComputedStyle(document.querySelector('.km-metin strong')).color) !== 'rgba(0, 0, 0, 0)', et + ' perde kelimesi açılmadı');
+  await tik('[data-act="km-perde"]'); await tik('#sec-b1 [data-act="km-madde"]'); ok(await pg.locator('#sec-b1 .km-mx:visible').count() === 1, et + ' madde çipi');
+  await pg.locator('#sec-b1 .km-mx').first().scrollIntoViewIfNeeded(); await foto('madde');
+  await tik('#sec-b1 [data-act="km-yokla"]'); await tik('#sec-b1 [data-act="km-bil"][data-v="0"]'); ok((await kay('medeni/d1/b1')).y === 1, et + ' yokla deftere düşmedi');
+  await pg.evaluate(() => scrollTo(0, 0)); await tik('[data-act="km-dinle"]'); await pg.waitForTimeout(1300); ok((await pg.evaluate(() => window.__soz.length)) > 2 && await pg.locator('.km-ses').count() === 1, et + ' dinle'); await foto('dinle'); await tik('.km-ses [data-v="kapat"]');
+  /* kalem: b1 öz satırına bir çizgi, yenileyince kalır */
+  await pg.evaluate(() => scrollTo(0, 0)); await tik('.oki-bar [data-k="ac"]'); await pg.waitForTimeout(300);
+  await pg.evaluate(() => document.querySelector('#sec-b1 .km-oz').scrollIntoView({ block: 'center' })); await pg.waitForTimeout(200);
+  const r = await pg.locator('#sec-b1 .km-oz').boundingBox(), cdp = await ctx.newCDPSession(pg);
+  const kl = (type, x, y) => cdp.send('Input.dispatchMouseEvent', { type, x, y, button: 'left', buttons: type === 'mouseReleased' ? 0 : 1, clickCount: 1, pointerType: 'pen', force: .5 });
+  await kl('mousePressed', r.x + 24, r.y + 14); for (let i = 1; i <= 12; i++) await kl('mouseMoved', r.x + 24 + i * 14, r.y + 14); await kl('mouseReleased', r.x + 192, r.y + 14); await pg.waitForTimeout(1500);
+  const cz = () => pg.evaluate(() => { const n = window.RATIO_OKI.KLM.notlar['kamp-medeni-d1/oku/b1']; return n ? n.s.length : 0; });
+  ok(await cz() === 1, et + ' OKI çizgisi yok'); await pg.screenshot({ path: path.join(OUT, `kamp-${et}-kalem.png`) }); await tik('.oki-bar [data-k="bitti"]');
+  await pg.reload(); await pg.waitForTimeout(1600); ok(await cz() === 1, et + ' OKI çizgisi yenileyince kayboldu'); ok(await pg.locator('.km-adim [aria-current]').getAttribute('data-i') === '1', et + ' adım belleği');
+  /* hap */
+  await tik('[data-act="km-adim-bitir"]'); await foto('hap-kapali');
+  for (const x of D1.hap) { for (let i = 0; i < x.sorular.length; i++) await pri(); if (x.id !== 'h3') await foto('hap-' + x.id, true); await tik(`.km-bar [data-act="km-bil"][data-v="${x.id === 'h2' ? 0 : 1}"]`); await pri(); }
+  await foto('hap-son'); ok((await kay('medeni/d1/h2')).y === 1 && (await kay('medeni/d1/~3')).d === 1, et + ' hap kaydı');
+  /* dene: t1 yanlış, t2 kararsız doğru, kalanı doğru */
+  await pri(); await foto('dene'); ok(!(await pg.locator('.km-sag').textContent()).includes('[['), et + ' [[ ]] cevaptan önce görünüyor');
+  for (const t of D1.dene) {
+    const dg = t.c.findIndex(c => c.d), v = t.id === 't1' ? (dg + 1) % 3 : dg; ok(await pg.locator('.km-hata').count() === 0, et + ' hata işareti erken');
+    await tik(`.km-kagit[data-v="${v}"]`); await tik(t.id === 't2' ? '.km-bar .btn:not(.pri)' : '.km-bar .btn.pri');
+    ok(await pg.locator('.km-hata').count() === 2, `${et} ${t.id} hata işareti`); if (t.id === 't1') await foto('dene-cvp', true); await pri();
+  }
+  await foto('dene-son'); ok((await kay('medeni/d1/t1')).y === 1 && (await kay('medeni/d1/t2')).y === 1 && !(await kay('medeni/d1/t3')).y, et + ' dene defteri');
+  /* kartlar: ilki bilemedim → oturumda geri gelir */
+  await pri(); await foto('kart'); let n = 0;
+  while (await pg.locator('.km-kart').count() && n < 20) { await tik('.km-bar [data-act="km-cevir"]'); if (!n) await foto('kart-arka'); await tik(`.km-not [data-g="${n === 0 ? 1 : n === 1 ? 2 : 3}"]`); n++; }
+  ok(n === 9, `${et} kart sayısı ${n} (8 + 1 yeniden)`); await foto('kart-son'); ok((await kay('medeni/d1/~5')).d === 1, et + ' durak bitmedi'); ok((await pg.locator('.km-sonuc h2').textContent()) === 'Durak tamam', et + ' durak sonu');
+  await git('#kamp-medeni-defter'); await foto('defter', true); ok(await pg.locator('.km-ylist li').count() === 7, et + ' defter sayısı ' + await pg.locator('.km-ylist li').count());
+  await tik('[data-act="km-tek"]'); await pg.waitForTimeout(300); ok(await pg.locator('.km-tur').count() === 1, et + ' defterden tur'); await foto('tur');
+  await git('#kamp'); await tik('[data-act="km-bes"]'); await pg.waitForTimeout(400); ok(await pg.locator('.km-ilr').textContent().then(x => /1\/8/.test(x)), et + ' 5 dakikalık tur 8 öğe değil');
+  await git('#kamp-medeni-kartlar'); await foto('kartlar'); await git('#kamp-medeni-sabah'); await foto('sabah', true); await tik('[data-act="km-perde"]'); await foto('sabah-perde'); await tik('[data-act="km-perde"]');
+  /* yazılı */
+  await git('#kamp-medeni-yazili'); await foto('yazili-bas'); await tik('[data-act="km-y-basla"]'); await foto('yazili'); await tik('[data-act="km-y-kalem"][data-v="k"]'); await pg.waitForTimeout(700); await foto('yazili-kalem', true); ok(await pg.locator('#klm-yer canvas').count() > 0, et + ' kalem sayfası yok');
+  await pri(); await pri(); await tik('[data-act="km-y-olcut"]'); await foto('yazili-olcut', true); await pri(); await pri(); ok((await kay('medeni/yazili/y1')).p === 20, et + ' yazılı puanı');
+  /* test */
+  await git('#kamp-medeni-test'); await tik('[data-act="km-s-basla"]'); await tik('.km-sec[data-v="1"]'); await foto('test'); await pri(); await tik('.km-sec[data-v="0"]'); await pri(); await tik('[data-act="km-s-onay"]'); await foto('test-onay'); await tik('[data-act="km-s-gonder"]'); await foto('test-sonuc', true);
+  ok((await kay('medeni/test/s1')).p === 33, et + ' test puanı'); await tik('.km-ylist button'); await foto('test-cozum', true); await tik('[data-act="km-bolum"]'); await pg.waitForTimeout(600); ok(await pg.locator('#sec-b2').count() === 1, et + ' testten bölüme dönüş');
+  await git('#dersler'); ok(await pg.locator('.km').count() === 0, et + ' kamptan çıkış');
+  await ctx.close();
+}
+/* hesaplar: birleştirme, sınava göre aralık, sınav öncesi plan */
+async function hesap(b, url) {
+  const { ctx, pg } = await sayfa(b, 390, 800); await pg.goto(url + '#kamp'); await pg.waitForTimeout(1200);
+  const r = await pg.evaluate(() => {
+    const T = window.RATIO_KAMP_T, o = {}, e = T.D().dersler[0], g = n => { const d = new Date(Date.now() + n * 864e5); d.setHours(23, 59); e.sinav = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}T23:59`; };
+    const a = T.temiz({ o: { x: { t: 1, d: 0 }, z: { t: 9, d: 1 } } }), b = T.temiz({ j: JSON.stringify({ x: { t: 5, d: 1 }, z: { t: 2, d: 0 } }) }), m = T.birlestir(a, b), m2 = T.birlestir(b, a); o.bir = m.o.x.d === 1 && m.o.z.d === 1 && JSON.stringify(m.o.x) === JSON.stringify(m2.o.x);
+    const k = 'medeni/d1/k1'; g(13); o.uc = T.aralik(k, 3); o.zor = T.aralik(k, 2); T.kartNot(k, 3); o.alti = T.aralik(k, 3); g(4); o.sikis = T.aralik(k, 3); g(2); o.iki = T.aralik(k, 3); g(1); o.bir1 = [T.aralik(k, 3), T.aralik(k, 1)];
+    T.R().o['medeni/d1/k2'] = { t: Date.now() - 2 * 864e5, g: 2, v: 9e15 }; o.son2 = T.vadeli('medeni/d1/k2'); g(10); o.son10 = T.vadeli('medeni/d1/k2');
+    g(1); o.plan = T.plan().G.map(x => x.tip + ':' + (x.d || '')); return o;
+  });
+  ok(r.bir, 'birleştirme'); ok(r.uc === 3 && r.zor === 1 && r.alti === 6 && r.sikis === 2 && r.iki === 1 && r.bir1[0] === null && r.bir1[1] === 1, 'aralık ' + JSON.stringify(r)); ok(r.son2 && !r.son10, 'son iki gün'); ok(r.plan.includes('sabah:medeni') && !r.plan.some(x => /maliye|durak/.test(x)), 'sınav öncesi plan ' + r.plan);
+  await ctx.close();
+}
+/* eşlik (sahte bulut belgesi), yedekten geri alma, çevrimdışı açılış */
+async function eslik(b, url) {
+  const ctx = await b.newContext({ viewport: { width: 390, height: 800 } }), pg = await ctx.newPage(); pg.on('pageerror', e => err.push('eşlik pageerror: ' + e.message));
+  await ctx.addInitScript(() => { let f; Object.defineProperty(window, 'RATIO_KAMP', { get: () => f && (k => (window.__k = f(k))), set: v => { f = v; } }); });
+  await pg.goto(url + '#kamp'); await pg.waitForTimeout(1500);
+  const r = await pg.evaluate(async () => {
+    const T = window.RATIO_KAMP_T, X = window.RATIO_KOPRU.DBX, bek = n => new Promise(r => setTimeout(r, n)); let belge = { v: 1, t: 5, j: JSON.stringify({ 'medeni/d1/w1': { t: 50, d: 1 }, 'medeni/d1/w2': { t: 9e12, d: 0, y: 1 } }) }, cb = null, ad = '';
+    T.yaz('medeni/d1/w1', { d: 0, y: 1 }); T.yaz('medeni/d1/w2', { d: 1 });
+    const snap = () => cb && cb({ exists: !!belge, data: () => belge, metadata: { fromCache: false } });
+    X.db = { collection: p => ({ doc: id => { ad = p + '/' + id; return { set: async v => { belge = v; snap(); }, onSnapshot: n => { cb = n; setTimeout(snap, 10); return () => {}; } }; } }) }; X.uid = 'u'; window.__k.bagla(); await bek(1800);
+    const o = JSON.parse(belge.j), y = T.R().o, s = { ad, uzak: o['medeni/d1/w1'].d === 0 && o['medeni/d1/w2'].d === 0, yerel: y['medeni/d1/w1'].d === 0 && y['medeni/d1/w2'].y === 1 };
+    window.__k.birak(); window.__k.ice({ v: 1, o: { 'medeni/d1/w3': { t: 7, d: 1 } } }); s.ice = T.R().o['medeni/d1/w3'].d === 1 && T.R().o['medeni/d1/w1'].d === 0; s.indir = await window.__k.indir(); return s;
+  });
+  ok(r.ad.endsWith('/ratio-kamp') && r.uzak && r.yerel && r.ice && r.indir, 'eşlik/yedek/indir ' + JSON.stringify(r));
+  await pg.evaluate(() => navigator.serviceWorker.ready); await pg.waitForTimeout(2500); await pg.reload(); await pg.waitForTimeout(1200);
+  await ctx.setOffline(true); srvKapali = true; await pg.goto(url + '#kamp-maliye-d1'); await pg.reload(); await pg.waitForTimeout(1800); ok(await pg.locator('.km-kanca').count() === 1, 'çevrimdışı durak açılmadı'); srvKapali = false; await ctx.close();
+}
+async function gercek(b, url) {
+  const { ctx, pg } = await sayfa(b, 390, 800); await pg.goto(url + '#kamp'); await pg.waitForTimeout(1200);
+  const L = await pg.evaluate(() => window.RATIO_KAMP_T.D().dersler.filter(e => e.hazir).map(e => [e.id, e.duraklar.map(d => [d.id, d.n])])); let say = 0;
+  for (const w of [360, 820]) {
+    await pg.setViewportSize({ width: w, height: 800 });
+    for (const [d, ds] of L) {
+      for (const a of ['', '-sabah', '-yazili', '-test', '-kartlar']) { await pg.evaluate(x => { location.hash = x; }, `#kamp-${d}${a}`); await pg.waitForTimeout(200); await denet(pg, `${w} ${d}${a}`); say++; }
+      for (const [dk, n] of ds) {
+        for (let a = 0; a < 5; a++) for (let i = 0; i < (a === 0 ? n[0] + 2 : a === 2 ? n[2] : a === 3 ? n[3] : 1); i++) {
+          await pg.evaluate(([k, a, i]) => { const u = window.RATIO_KAMP_T.U(), P = window.RATIO_KAMP_T.P; const o = P[k.split('/')[0]].duraklar.find(z => z.id === k.split('/')[1]), c = {}; o.hap.forEach(h => { c[h.id] = { n: 9, v: 1, ok: 1 }; }); o.dene.forEach(t => { c[t.id] = { c: 0, v: 1, ok: 0 }; }); u.d[k] = { a, wi: i, hi: i, di: i, c, r: 'x', t: Date.now() }; location.hash = '#kamp'; setTimeout(() => { location.hash = '#kamp-' + k.replace('/', '-'); }, 15); }, [d + '/' + dk, a, i]);
+          await pg.waitForTimeout(a === 1 ? 300 : 90); await denet(pg, `${w} ${d}/${dk} adım ${a + 1}.${i}`); say++;
+          if (i === 0 || a === 0 && i === 1) await pg.screenshot({ path: path.join(OUT, `kamp-g-${w}-${d}-${dk}-${a}${i}.png`), fullPage: a > 0 });
+        }
+      }
+    }
+  }
+  console.log('gerçek: ' + L.map(x => x[0]).join(', ') + ` · ${say} ekran`); await ctx.close();
+}
+srv.listen(0, async () => {
+  const url = 'http://127.0.0.1:' + srv.address().port + '/', b = await chromium.launch();
+  const dene = async (ad, f) => { try { await f(); } catch (e) { err.push(ad + ' durdu: ' + String(e.message).split('\n').slice(0, 4).join(' ')); } };
+  if (GERCEK) await dene('gerçek', () => gercek(b, url));
+  else { await Promise.all([[390, 844], [360, 740], [820, 1180], [1180, 820], [390, 844, 'koyu']].map(([w, h, t]) => dene(w + (t || ''), () => tur(b, url, w, h, t)))); await dene('hesap', () => hesap(b, url)); await dene('eşlik', () => eslik(b, url)); }
+  await b.close(); srv.close();
+  console.log(gecen + ' denetim geçti' + (err.length ? ', ' + err.length + ' HATA:\n' + err.join('\n') : ', hata yok')); process.exit(err.length ? 1 : 0);
+});
