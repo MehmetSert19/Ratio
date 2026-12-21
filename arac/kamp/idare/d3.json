@@ -1,0 +1,1075 @@
+{
+ "id": "d3",
+ "no": 3,
+ "ad": "Mahalli idareler ve kamu kurumları",
+ "alt": "Mahalli idarelerin organlarını eksiksiz sayacak, seçilmiş organın sıfatını kimin sona erdirdiğini kimin geçici uzaklaştırdığını ayıracak ve bir hizmetin yerel olup olmadığını tartışabileceksin.",
+ "dk": 45,
+ "agirlik": 2,
+ "konular": [
+  8,
+  9,
+  10
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Başkan görevden alındı mı, uzaklaştırıldı mı?",
+   "x": "Akşam haberlerinde iki başlık var. Birinde bir belediye başkanı görevinden uzaklaştırılmış; öbüründe bir başkanın başkanlığı düşmüş. İlkinde imza İçişleri Bakanının, ikincisinde bir yüksek mahkemenin. Seçimle gelen birini bakan gerçekten görevinden edebilir mi?",
+   "c": "Bakan yalnız geçici olarak uzaklaştırabilir; seçilmiş organın sıfatı ancak yargı kararıyla (belediyede Danıştay) sona erer."
+  },
+  "resim": {
+   "tip": "harita",
+   "ad": "Yerinden yönetim haritası",
+   "merkez": "Merkez dışındaki kamu tüzel kişileri",
+   "kol": [
+    {
+     "b": "İl özel idaresi",
+     "x": "İl genel meclisi · il encümeni · vali"
+    },
+    {
+     "b": "Belediye",
+     "x": "Meclis · encümen · başkan"
+    },
+    {
+     "b": "Köy",
+     "x": "Köy derneği · ihtiyar meclisi · muhtar"
+    },
+    {
+     "b": "Kamu kurumu",
+     "x": "Belirli bir hizmet: üniversite, TRT"
+    },
+    {
+     "b": "Meslek kuruluşu",
+     "x": "Zorunlu üyelik: baro, oda (AY 135)"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "İçişleri Bakanı, hakkında görevle ilgili suçtan soruşturma açılan belediye başkanının başkanlığını sona erdirir.",
+    "d": false,
+    "x": "Bakan yalnız geçici tedbir olarak uzaklaştırır. Sıfatı sona erdiren yargıdır.",
+    "b": "b4"
+   },
+   {
+    "id": "w2",
+    "t": "esle",
+    "s": "İdareyi karar organıyla eşleştir",
+    "c": [
+     [
+      "Belediye",
+      "Belediye meclisi"
+     ],
+     [
+      "İl özel idaresi",
+      "İl genel meclisi"
+     ],
+     [
+      "Köy (icrai karar)",
+      "İhtiyar meclisi"
+     ]
+    ],
+    "x": "Çıkmış vizede organları saymak tek tek puanlandı.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Hangisi mahalli müşterek ihtiyaç değildir?",
+    "o": [
+     "Kent içi otobüs",
+     "Su dağıtımı",
+     "Şehirlerarası karayolu",
+     "Çöp toplama"
+    ],
+    "a": 2,
+    "x": "Karayolunun yararı o yörede kalmaz; ülkeye yayılır.",
+    "b": "b1"
+   },
+   {
+    "id": "w4",
+    "t": "sec",
+    "s": "Belediye başkanı 25 gün mazeretsiz ve kesintisiz ortada yok. Başkanlık nasıl biter?",
+    "o": [
+     "Kendiliğinden",
+     "İçişleri Bakanı kararıyla",
+     "Meclis kararıyla",
+     "Danıştay kararıyla"
+    ],
+    "a": 3,
+    "x": "20 günü aşan terk mülki amirce belirlenir, İçişleri başvurur, Danıştay karar verir.",
+    "b": "b4"
+   },
+   {
+    "id": "w5",
+    "t": "sira",
+    "s": "Belediye hizmeti ciddi biçimde aksıyor. Adımları sırala",
+    "o": [
+     "İçişleri Bakanlığının talebi",
+     "Sulh hukuk hâkiminin aksamayı belirlemesi",
+     "Başkana makul süre verilmesi",
+     "Hizmetin validen istenmesi"
+    ],
+    "x": "Önce hâkim belirler, sonra başkana fırsat verilir; en son vali devreye girer.",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Yerelliğin ilk ölçütü, hizmet ____ yayılma alanıdır.",
+    "a": "yararının",
+    "o": [
+     "yararının",
+     "bedelinin",
+     "personelinin"
+    ],
+    "x": "Yarar o coğrafyada kalıyorsa hizmet yereldir. Tamamlayıcı ölçüt örgütlenebilirliktir.",
+    "b": "b1"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Baro",
+     "Tabip odası",
+     "Ticaret odası",
+     "TRT"
+    ],
+    "a": 3,
+    "x": "TRT kamu kurumudur. Ötekiler kamu kurumu niteliğinde meslek kuruluşudur.",
+    "b": "b7"
+   },
+   {
+    "id": "w8",
+    "t": "dy",
+    "s": "Devlet hastanesi ile üniversite hastanesi aynı tüzel kişiye bağlıdır.",
+    "d": false,
+    "x": "Devlet hastanesi bakanlığa, yani Devlete; üniversite hastanesi ayrı tüzel kişi olan üniversiteye bağlıdır.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Köydeki bütün seçmenlerden oluşan organ hangisidir?",
+    "o": [
+     "İhtiyar meclisi",
+     "Köy derneği",
+     "Köy sandığı",
+     "Muhtarlık"
+    ],
+    "a": 1,
+    "x": "Köy derneği doğrudan demokrasinin örneğidir.",
+    "b": "b5"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Mahalli idare, özerklik ve yerellik",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Mahalli idareler; il, belediye veya köy halkının mahalli müşterek ihtiyaçları için kurulan, karar organları seçimle oluşan kamu tüzel kişileridir (AY 127).",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "Kuruluş esasları ve karar organları **kanunla** belirtilir; kuruluş, görev ve yetki **yerinden yönetim** ilkesine uygun düzenlenir.",
+      "**Birlik** kurabilirler; görevleriyle orantılı **gelir kaynağı** sağlanır.",
+      "Merkez **vesayet** yetkisine sahiptir. Vesayet sınırsız ve takdire bağlı değildir; derecesini belirleme takdiri **TBMM**'dedir.",
+      "**İmar** konusunda belediyeler yetkilidir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İdari özerklik**, kanunun tanıdığı yetkileri serbestçe kullanmaktır; **siyasi özerklik değildir**. Yerinden yönetimin üç öğesi: **tüzel kişilik**, **organlarını seçme hakkı**, organlara **karar yetkisi**."
+    },
+    {
+     "t": "fig",
+     "p": "idare-k1",
+     "id": "ik014",
+     "cap": "Bir hizmetin yerelliğinin tespiti"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yerellik ölçütü",
+      "Soru"
+     ],
+     "sat": [
+      [
+       "**Yararın yayılma alanı** (ilk ölçüt)",
+       "Yarar o coğrafyada mı kalıyor?"
+      ],
+      [
+       "**Örgütlenebilirlik** (tamamlayıcı)",
+       "Hizmet ekonomik ve teknolojik olarak o alanda örgütlenebiliyor mu?"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kent içi otobüs yereldir, şehirlerarası karayolu değildir. AYM: **okul öncesi eğitim** kurumu açmak mahalli müşterek ihtiyaç değildir; millî eğitim ulusaldır. Yerel hizmeti merkeze, ulusal hizmeti yerel yönetime bırakmak Anayasaya aykırıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 127",
+     "b": "Mahalli idareler",
+     "x": "Mahalli müşterek ihtiyaç için kurulur, karar organını seçmen seçer, kanunla düzenlenir; merkez vesayet yetkisine sahiptir, organ sıfatı yargı kararıyla sona erer."
+    }
+   ],
+   "karistirma": [
+    "İdari özerklik ≠ siyasi özerklik."
+   ],
+   "kanca": "Yararı kalıyor mu, orada örgütlenir mi?",
+   "sinav": "Tartışmalı soru: “Bu hizmet belediyeye bırakılabilir mi?” İki ölçütü sırayla uygula.",
+   "yokla": {
+    "q": "Yerinden yönetim ilkesinin üç öğesi?",
+    "c": "Tüzel kişilik, organlarını seçme hakkı, organlara karar yetkisi."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "İl özel idaresi ve organ sayımı",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İl özel idaresi, ilin kurulmasına ilişkin kanunla tüzel kişilik kazanan, idari ve mali özerk bir kamu tüzel kişisidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Organ",
+      "Rolü"
+     ],
+     "sat": [
+      [
+       "**İl genel meclisi**",
+       "**Karar** organı"
+      ],
+      [
+       "**İl encümeni**",
+       "Karar alan ve yürütmeye **yardımcı** organ"
+      ],
+      [
+       "**Vali**",
+       "İl özel idaresinin **başı** ve tüzel kişiliğinin **temsilcisi**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hizmet önceliği üç şeye göre belirlenir: **mali durum**, hizmetin **ivediliği**, yerin **gelişmişlik düzeyi**."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Mahalli idareler ve organları",
+     "kok": "Yer bakımından yerinden yönetim",
+     "dal": [
+      {
+       "b": "Belediye",
+       "x": "3 organ",
+       "alt": [
+        "Meclis: karar",
+        "Encümen",
+        "Başkan: yürütme"
+       ]
+      },
+      {
+       "b": "İl özel idaresi",
+       "x": "3 organ",
+       "alt": [
+        "İl genel meclisi: karar",
+        "İl encümeni",
+        "Vali: baş ve temsilci"
+       ]
+      },
+      {
+       "b": "Köy",
+       "x": "Organlar",
+       "alt": [
+        "Köy derneği",
+        "İhtiyar meclisi",
+        "Muhtar: yürütme"
+       ]
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Vali iki şapka takar: ilde merkezin temsilcisi (taşra), il özel idaresinin başı (yerinden yönetim)."
+   ],
+   "kanca": "Meclis, encümen, baş.",
+   "sinav": "Çıkmış vize 3, metin sorusu: “Mahalli idarelerin organlarını sayınız.” Her tür 2, her organ 1 puan. Cevapta köy için muhtar, ihtiyar heyeti, köy sandığı sayılmıştı.",
+   "yokla": {
+    "q": "İl özel idaresinin temsilcisi kimdir?",
+    "c": "Vali."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Belediyenin görevleri ve organları",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Belediye, belde sakinlerinin mahalli müşterek ihtiyaçları için kurulan, karar organı seçimle gelen, idari ve mali özerk kamu tüzel kişisidir.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Kentsel altyapı**: imar, su, kanalizasyon, ulaşım; şehir içi trafik.",
+      "**Çevre ve güvenlik**: temizlik, **zabıta**, itfaiye, acil yardım, defin, park ve yeşil alan.",
+      "**Sosyal**: konut, kültür, sanat, turizm, gençlik ve spor, sosyal hizmet, evlendirme.",
+      "**Yapabilir**: okul binası yapımı, sağlık tesisi, tarihî dokunun korunması, **kentsel dönüşüm**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Organlar: **belediye meclisi** (karar), **belediye encümeni**, **belediye başkanı** (yürütme). Büyükşehirde de aynı üçlü vardır."
+    },
+    {
+     "t": "p",
+     "x": "Meclis ile başkan arasında ne hiyerarşi ne vesayet vardır: belediye **tek tüzel kişidir**, aralarında emir ilişkisi yoktur."
+    },
+    {
+     "t": "p",
+     "x": "**Denetim**: mali işlemler dışındaki idari işlemler, idarenin **bütünlüğüne** ve **kalkınma planına** uygunluk açısından İçişleri Bakanlığınca da denetlenir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "5393 m. 14–15",
+     "b": "Görev ve yetkiler",
+     "x": "Belediye mahalli müşterek nitelikteki hizmetleri yapar; ihtiyaç için faaliyet ve girişimde bulunabilir."
+    }
+   ],
+   "karistirma": [
+    "Tek tüzel kişi içinde vesayet olmaz. Ama her iç ilişki de hiyerarşi değildir: meclis–başkan."
+   ],
+   "kanca": "",
+   "sinav": "Çıkmış vize 7: “Belediye başkanı ile meclis arasındaki ilişki nedir?” Karar–yürütme; geri gönderme, toplantıya başkanlık, dava açma örnekleri istendi.",
+   "yokla": {
+    "q": "Belediyenin karar ve yürütme organları?",
+    "c": "Karar: meclis. Yürütme: başkan."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Organlık sıfatının sona ermesi ve uzaklaştırma",
+   "k": [
+    8,
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Seçilmiş organ sıfatını yargı kararıyla kaybeder; İçişleri Bakanı yalnız geçici olarak görevden uzaklaştırır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Meclis görevini ihmal edip işleri aksatır ya da **görev dışı siyasi karar** alır (BK 30)",
+       "İçişleri bildirir, **Danıştay** fesheder"
+      ],
+      [
+       "Başkanın **ölümü, istifası**",
+       "Başkanlık **kendiliğinden** biter"
+      ],
+      [
+       "Mazeretsiz ve kesintisiz **20 günden fazla** terk · seçilme yeterliğini kaybetme · raporlu engel hastalık · feshe yol açan işleme katılma",
+       "İçişleri başvurur, **Danıştay** kararıyla biter"
+      ],
+      [
+       "Hizmet ciddi aksar; İçişleri talebiyle **sulh hukuk hâkimi** belirler",
+       "Bakan başkana makul süre verir; giderilmezse hizmeti **validen** ister"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Sıfatın kaybı ile geçici uzaklaştırma",
+     "sol": "Organlık sıfatının kaybı",
+     "sag": "Geçici uzaklaştırma",
+     "sat": [
+      [
+       "Kim karar verir?",
+       "Danıştay",
+       "İçişleri Bakanı"
+      ],
+      [
+       "Sebep",
+       "Kanundaki hâller",
+       "Görevle ilgili suçtan soruşturma ya da kovuşturma"
+      ],
+      [
+       "Süre",
+       "Kesin",
+       "Kesin hükme kadar; geçici tedbir"
+      ],
+      [
+       "Sıfat",
+       "Sona erer",
+       "Sürer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Encümende** bu tedbir yalnız **seçilmiş üyeleri** kapsar. Öteki üyeler belediye görevlisidir; onları **başkan** uzaklaştırır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 127/4",
+     "b": "Organın durumu",
+     "x": "Seçilmiş organın sıfatını kaybetmesine yargı karar verir. Görevle ilgili suçta İçişleri Bakanı geçici tedbirle kesin hükme kadar uzaklaştırabilir."
+    },
+    {
+     "m": "5393 m. 30",
+     "b": "Meclisin feshi",
+     "x": "İhmalle işleri aksatma ya da görevle ilgisiz siyasi karar: İçişleri bildirimi, Danıştay kararı."
+    }
+   ],
+   "karistirma": [
+    "Terk 20 günü aşmalı; mazeretsiz ve kesintisiz olmalı. Üçü birden aranır."
+   ],
+   "kanca": "Fesih de bitiş de Danıştay; geçici uzaklaştırma İçişleri; aksamayı sulh hukuk belirler.",
+   "sinav": "Olay: “Başkan, bakanın kendisini görevden uzaklaştırmasının Anayasaya aykırı olduğunu söylüyor.”",
+   "yokla": {
+    "q": "Uzaklaştırılan başkanın sıfatı biter mi?",
+    "c": "Hayır; geçici tedbirdir, kesin hükme kadar sürer."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Büyükşehir, ilçe belediyesi ve köy",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Büyükşehir ile ilçe belediyesi iki ayrı kamu tüzel kişisidir; büyükşehir ilçenin imar uygulamasını denetler.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Büyükşehir**: ilçe ve ilk kademe belediyelerinin **imar uygulamalarını denetler**; kendi imar yetkisini planlara uygun kullanıp ilgili belediyeye **bildirir**.",
+      "**İlçe belediyesi**: münhasıran büyükşehire verilmemiş görevler; **katı atığı** toplayıp aktarma istasyonuna taşıma; **umuma açık** istirahat ve eğlence yerlerine ruhsat ve denetim; otopark, park, spor, sosyal hizmet, defin."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Köy",
+      ""
+     ],
+     "sat": [
+      [
+       "Kuruluş",
+       "**İçişleri Bakanlığının** idari kararıyla"
+      ],
+      [
+       "**Köy derneği**",
+       "Bütün seçmenler; **doğrudan demokrasi**"
+      ],
+      [
+       "**İhtiyar meclisi**",
+       "İcrai karar alır, işleri denetler; köy derneğince seçilir"
+      ],
+      [
+       "**Muhtar**",
+       "Köyün başı ve yürütme organı; aynı zamanda **merkezin** köydeki görevlisi"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Büyükşehir meclisi ilçenin bütçesini gerekçesiz %15 azaltıyor. İki ayrı tüzel kişi: hiyerarşi yoktur. Azaltma ancak 5216 m. 25'teki sebeplerle olur; ilçe başkanı 10 gün içinde Danıştay'a itiraz eder."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "5216 m. 25",
+     "b": "İlçe bütçesi",
+     "x": "Büyükşehir meclisi bütçeyi aynen ya da değiştirerek kabul eder. Azaltma: mevzuata aykırı madde ya da tahsili mümkün olmayan gelir. İtiraz 10 gün, Danıştay kararı 30 gün."
+    }
+   ],
+   "karistirma": [
+    "Köy İçişleri Bakanlığı kararıyla, il ve ilçe kanunla kurulur."
+   ],
+   "kanca": "",
+   "sinav": "Çıkmış vize 11: büyükşehir–ilçe ilişkisi “kesinlikle hiyerarşi değildir”; hem “denetim yetkisi” hem “vesayet” diyen tam puan aldı.",
+   "yokla": {
+    "q": "Muhtarın iki sıfatı?",
+    "c": "Köyün yürütme organı ve merkezin köydeki görevlisi."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Kamu kurumları",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Belirli bir kamu hizmetinin ayrı kamu tüzel kişisi eliyle görülmesi hizmet bakımından yerinden yönetimdir.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Kanunla** ya da kanunun açıkça verdiği yetkiyle kurulur. **YÖK, TRT**, Atatürk Kültür, Dil ve Tarih Yüksek Kurumu **Anayasadadır**; ancak Anayasa değişikliğiyle kalkar.",
+      "Görev alanı göreceği **hizmetle sınırlıdır**.",
+      "Anayasa yalnız üniversitelerin **bilimsel özerkliğini**, **TRT**'nin ve kamu yardımı alan **haber ajanslarının** özerkliğini güvenceye alır.",
+      "Vesayetin **anayasal düzenlemesi yoktur**; derecesi kuruma göre değişir. En önemli yetki **yöneticilerin atanmasıdır**. Yönetici, atayanın hukuk dışı talebini karşılamamalıdır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kamu idaresi**: merkezi idare ve yerel yönetimler. **Kamu kurumu**: belirli bir hizmet için kurulan kamu tüzel kişisi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Devlet okulu, hastanesi",
+      "Üniversite hastanesi"
+     ],
+     "sat": [
+      [
+       "Tüzel kişilik",
+       "**Yok**; Devletin gövdesinde",
+       "**Üniversitenin** ayrı kişiliği var"
+      ],
+      [
+       "Bağlı yer",
+       "Merkezin **taşra** teşkilatı",
+       "**Rektörlük**"
+      ],
+      [
+       "İlişki",
+       "**Hiyerarşi**: bakan–başhekim, ilçe müdürü–okul müdürü",
+       "Hizmet bakımından yerinden yönetim"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kamu kurumlarındaki vesayeti AY 127'ye dayandırma; o hüküm mahalli idareler içindir."
+   ],
+   "kanca": "Bilim üniversitede, yayın TRT'de.",
+   "sinav": "Karşılaştırma sorusu: devlet hastanesi – üniversite hastanesi.",
+   "yokla": {
+    "q": "TRT kanunla kaldırılabilir mi?",
+    "c": "Hayır; Anayasada yer aldığından Anayasa değişikliği gerekir."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Kamu kurumu niteliğindeki meslek kuruluşları",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Meslek kuruluşu, mensuplarının ortak ihtiyacı, mesleğin gelişmesi ve meslek ahlakı için kanunla kurulan, üyelerince yönetilen kamu tüzel kişisidir (AY 135).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Belirli bir kamu hizmetini görmek için kurulmamışlardır. Organlarını üyeler, **yargı gözetiminde gizli oyla** seçer. Örnek: **barolar ve TBB**, ticaret ve sanayi odaları ve **TOBB**, tabip odaları ve **TTB**."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Kamu tüzel kişiliği**",
+      "**Kanunla** kurulma",
+      "**Kamu gücü** kullanma",
+      "**Zorunlu üyelik**",
+      "Organların **kendi üyelerince** seçilmesi",
+      "**Amaç dışı** (siyasi) faaliyet yasağı",
+      "**Özerk bütçe**"
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 135",
+     "b": "Meslek kuruluşları",
+     "x": "Ortak ihtiyaç, mesleki faaliyet, gelişme, disiplin ve ahlak için kanunla kurulur; organları üyelerince yargı gözetiminde gizli oyla seçilir; amaç dışı faaliyet gösteremez."
+    }
+   ],
+   "karistirma": [
+    "Dernek değildir: üyelik zorunludur, kanunla kurulur ve kamu gücü kullanır."
+   ],
+   "kanca": "Kişi, kanun, güç, üyelik, seçim, yasak, bütçe.",
+   "sinav": "Çıkmış vize 1, metin sorusu: amaçlar, kanunla kuruluş, üyelerce seçim, kamu tüzel kişiliği, zorunlu üyelik arandı.",
+   "yokla": {
+    "q": "Meslek kuruluşunun yedi özelliği?",
+    "c": "Kamu tüzel kişiliği, kanun, kamu gücü, zorunlu üyelik, üyelerce seçim, amaç dışı faaliyet yasağı, özerk bütçe."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay 1",
+   "b": "b5",
+   "baslik": "Büyükşehir ilçe bütçesini kesti",
+   "olay": "(A) Büyükşehir Belediyesi meclisi, (S) İlçe Belediyesinin bütçesini gerekçe göstermeden %15 azaltarak kabul eder. (Olay özeti.)",
+   "sorular": [
+    {
+     "s": "İki belediye arasındaki ilişki nedir?",
+     "kural": "Hiyerarşi aynı tüzel kişide, vesayet ayrı tüzel kişiler arasında ve kanunda yazan istisnai yetkidir.",
+     "uygula": "İkisi de yer bakımından yerinden yönetim kuruluşudur ve ayrı kamu tüzel kişisidir.",
+     "sonuc": "Hiyerarşi kesinlikle yoktur. “Denetim yetkisi” de “idari vesayet” de gerekçeyle kabul edildi.",
+     "dikkat": ""
+    },
+    {
+     "s": "Bütçenin azaltılması hukuka uygun mu, ilçe ne yapabilir?",
+     "kural": "Azaltma ancak mevzuata aykırı maddeleri çıkarma ya da tahsil edilemeyecek geliri düzeltme sebebiyle olur; 10 gün içinde Danıştay'a itiraz edilir (5216 m. 25).",
+     "uygula": "Azaltma gerekçesizdir. Bu sebeplere dayanıyorsa uygun, başka sebebe dayanıyorsa kanun dışıdır.",
+     "sonuc": "Kanundaki sebepler yoksa aykırıdır. İlçe başkanı 10 gün içinde Danıştay'a itiraz eder; Danıştay 30 günde karar verir.",
+     "dikkat": "İlçeyi belediye başkanı temsil eder (5393 m. 37)."
+    }
+   ],
+   "akil": "İki tüzel kişi: hiyerarşi asla; azaltma m. 25'le; itiraz 10 gün."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · Soru 1",
+   "b": "b3",
+   "baslik": "Başkan ile meclis",
+   "olay": "(K) Belediyesinde başkan, geç kalan personeli binaya almaz; belediye meclisi de bu personele kınama cezası verir. (Olay özeti.)",
+   "sorular": [
+    {
+     "s": "Belediye başkanı ile meclis arasındaki ilişki nedir?",
+     "kural": "Vesayet iki ayrı tüzel kişi ister; hiyerarşi emir–talimat ilişkisi ister.",
+     "uygula": "Belediye tek tüzel kişidir. Başkan meclise emir veremez, meclis de başkanın amiri değildir.",
+     "sonuc": "Ne vesayet ne hiyerarşi vardır: meclis karar, başkan yürütme organıdır.",
+     "dikkat": "Üç yetki örneği yaz: kararı geri gönderme, meclise başkanlık, dava açma."
+    }
+   ],
+   "akil": "Tek kişi, iki organ, eş konum."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 3 · metin sorusu",
+   "b": "b2",
+   "baslik": "Organları say",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Mahalli idarelerin organlarını say.",
+     "cevap": [
+      "Belediye: meclis, encümen, başkan.",
+      "İl özel idaresi: il genel meclisi, il encümeni, vali.",
+      "Köy: köy derneği, ihtiyar meclisi, muhtar."
+     ],
+     "dikkat": "Vize cevabında köy için muhtar, ihtiyar heyeti ve köy sandığı sayılmıştı."
+    }
+   ],
+   "akil": "Üç tür, üçer organ."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · metin sorusu",
+   "b": "b7",
+   "baslik": "Meslek kuruluşu",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kamu kurumu niteliğindeki meslek kuruluşunu tanımla.",
+     "cevap": [
+      "Amaç: ortak ihtiyaç, mesleki faaliyet, mesleğin gelişmesi, meslek disiplini ve ahlakı (AY 135).",
+      "Kanunla kurulur, kamu tüzel kişiliği vardır.",
+      "Organlarını kendi üyeleri, yargı gözetiminde gizli oyla seçer.",
+      "Üyelik zorunludur; amaç dışı faaliyet yasaktır."
+     ],
+     "dikkat": "Birebir Anayasa metni beklenmedi; unsurlar puanlandı."
+    }
+   ],
+   "akil": "Baro: kanunla, zorunlu, seçimle."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Tekrar soruları · Kısım 1",
+   "b": "b4",
+   "baslik": "Görevden uzaklaştırılan başkan",
+   "olay": "(A) Belediye Başkanı hakkında görevleriyle ilgili bir suç nedeniyle soruşturma açılır. İçişleri Bakanı başkanı geçici olarak görevden uzaklaştırır. Başkan, organlık sıfatını kaybettiğini ve kararın Anayasaya aykırı olduğunu ileri sürer.",
+   "sorular": [
+    {
+     "s": "Başkanın iddiası yerinde mi?",
+     "kural": "Organlık sıfatının kaybına yargı karar verir. Görevle ilgili suçta soruşturma açılan organı İçişleri Bakanı geçici tedbir olarak kesin hükme kadar uzaklaştırabilir (AY 127).",
+     "uygula": "Soruşturma görevle ilgili suçtandır ve karar geçicidir. Bu tedbir sıfatı sona erdirmez.",
+     "sonuc": "İddia yerinde değildir; uzaklaştırma Anayasaya uygundur.",
+     "dikkat": "Karar iki ayda bir gözden geçirilir; beraat gibi hâllerde kaldırılır."
+    }
+   ],
+   "akil": "Bakan uzaklaştırır, Danıştay bitirir."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "İdare son tekrar · kart II-03 ve II-04",
+   "b": "b4",
+   "baslik": "Siyasi karar ve 25 gün",
+   "olay": "Belediye meclisi görevleriyle ilgisi olmayan siyasi bir konuda karar alır. Aynı belediyenin başkanı mazeretsiz ve kesintisiz 25 gün görevine gelmez.",
+   "sorular": [
+    {
+     "s": "Meclise ne olur?",
+     "kural": "Görevle ilgisiz siyasi karar fesih sebebidir (5393 m. 30).",
+     "uygula": "Karar belediye görevleriyle ilgisizdir.",
+     "sonuc": "İçişleri Bakanlığının bildirimi üzerine Danıştay kararıyla feshedilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Başkanlığa ne olur?",
+     "kural": "Mazeretsiz ve kesintisiz 20 günden fazla terk, mülki amirce belirlenirse başkanlık Danıştay kararıyla biter.",
+     "uygula": "25 gün 20 günü aşar, mazeret yoktur.",
+     "sonuc": "İçişleri Bakanlığının başvurusu üzerine Danıştay kararıyla sona erer.",
+     "dikkat": "Kendiliğinden bitiş yalnız ölüm ve istifadadır."
+    }
+   ],
+   "akil": "İkisinde de İçişleri ister, Danıştay karar verir."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Çıkmış vize 11 · Olay 1",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Büyükşehir meclisi, ilçe belediyesinin bütçesini gerekçesiz %15 azaltır.",
+   "s": "İlişki nedir ve ilçe ne yapabilir?",
+   "c": [
+    {
+     "x": "Büyükşehir, ilçe belediyesinin [[hiyerarşik üstüdür ve bütçesini dilediği gibi değiştirebilir]]. İlçe belediyesi bu karara uymak zorundadır; ancak karar kanuna aykırıysa 10 gün içinde Danıştay'a itiraz edebilir.",
+     "d": false,
+     "n": "Ayrı tüzel kişiler arasında hiyerarşi olmaz; azaltma m. 25 sebeplerine bağlıdır."
+    },
+    {
+     "x": "İki ayrı kamu tüzel kişisi olduklarından hiyerarşi yoktur; kanunla sınırlı bir denetim vardır. Azaltma ancak 5216 m. 25'teki sebeplerle yapılabilir. İlçe başkanı 10 gün içinde Danıştay'a itiraz eder.",
+     "d": true,
+     "n": "İlişkiyi, kanuni sebebi ve itiraz yolunu birlikte yazar."
+    },
+    {
+     "x": "İki ayrı kamu tüzel kişisi olduklarından hiyerarşi yoktur. Azaltma m. 25'teki sebeplere bağlıdır. Sebep yoksa ilçe başkanı 10 gün içinde [[İçişleri Bakanlığına itiraz eder ve Bakanlığın kararı kesindir]].",
+     "d": false,
+     "n": "İtiraz mercii Danıştay'dır; 30 günde karar verir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Çıkmış vize 7 · Soru 1",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "Belediye başkanı ile belediye meclisi arasındaki ilişki nedir?",
+   "c": [
+    {
+     "x": "Hiyerarşi de vesayet de yoktur. Belediye tek tüzel kişidir; meclis karar, başkan yürütme organıdır. Başkan kararı geri gönderebilir, meclise başkanlık eder, dava açabilir.",
+     "d": true,
+     "n": "İki bağın neden olmadığını açıklar, yetki örneği verir."
+    },
+    {
+     "x": "Aralarında idari vesayet vardır. [[Meclis başkanın işlemlerini denetlediğinden vesayet makamı sayılır]]; başkan ise yürütme organıdır. Meclis başkanın kararlarını onaylayabilir ya da reddedebilir.",
+     "d": false,
+     "n": "Vesayet iki ayrı tüzel kişi ister; belediye tek tüzel kişidir."
+    },
+    {
+     "x": "Aralarında hiyerarşi vardır, çünkü [[ikisi de aynı tüzel kişinin içindedir ve başkan belediyenin başıdır]]. Başkan bu sıfatla meclise emir verebilir ve meclisin kararını değiştirebilir.",
+     "d": false,
+     "n": "Aynı tüzel kişide olmak yetmez; emir–talimat ilişkisi yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Tekrar soruları · Kısım 1",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Görevle ilgili bir suçtan soruşturma açılan başkanı İçişleri Bakanı geçici olarak görevden uzaklaştırır.",
+   "s": "Karar Anayasaya aykırı mı?",
+   "c": [
+    {
+     "x": "Aykırıdır. AY 127'ye göre seçilmiş organların [[görevden uzaklaştırılmasına da ancak Danıştay karar verebilir]]. Bakanın yapabileceği tek şey Danıştay'a başvurmaktır; karar bu yüzden yetkisizdir.",
+     "d": false,
+     "n": "Yargı kararı sıfatın kaybı içindir; geçici uzaklaştırma Bakandadır."
+    },
+    {
+     "x": "Aykırı değildir. AY 127 Bakana bu yetkiyi verir. [[Uzaklaştırmayla başkanlık sıfatı sona erer]] ve meclis yeni başkanı seçer; başkan beraat ederse yalnız tazminat isteyebilir.",
+     "d": false,
+     "n": "Tedbir geçicidir; sıfatı sona erdirmez."
+    },
+    {
+     "x": "Aykırı değildir. AY 127, görevle ilgili suçtan soruşturma açılınca Bakana geçici uzaklaştırma yetkisi verir. Tedbir kesin hükme kadar sürer ve organlık sıfatını sona erdirmez.",
+     "d": true,
+     "n": "Geçici tedbir ile sıfatın kaybını ayırır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "İdare son tekrar · kart II-04",
+   "b": "b4",
+   "zor": 1,
+   "olay": "Belediye başkanı mazeretsiz ve kesintisiz 25 gün görevine gelmez.",
+   "s": "Başkanlık nasıl sona erer?",
+   "c": [
+    {
+     "x": "Terk 20 günü aştığından başkanlık [[kendiliğinden sona erer]]. Mülki amir yalnız durumu belirler ve İçişleri Bakanlığına bildirir; ayrıca bir yargı kararı gerekmez.",
+     "d": false,
+     "n": "Kendiliğinden bitiş ölüm ve istifadadır; burada Danıştay kararı şarttır."
+    },
+    {
+     "x": "Terk 20 günü aştığından mahallin mülki amiri durumu belirler. İçişleri Bakanlığı başvurur ve başkanlık Danıştay kararıyla sona erer.",
+     "d": true,
+     "n": "Süre, belirleme, başvuru ve karar zincirini kurar."
+    },
+    {
+     "x": "Terk [[30 günü aşmadığından henüz hiçbir sonuç doğmaz]]. Süre dolduğunda mülki amir durumu belirler, İçişleri Bakanlığı başvurur ve Danıştay başkanlığın sona ermesine karar verir.",
+     "d": false,
+     "n": "Kanundaki sınır 20 gündür; 25 gün yeterlidir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Sabah özeti · Konu 8",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Bir kanun, okul öncesi eğitim kurumu açma işini belediyelere görev olarak verir.",
+   "s": "Mahalli müşterek ihtiyaç ölçütlerine göre değerlendir.",
+   "c": [
+    {
+     "x": "Yerellikte önce yararın yayılma alanına, sonra örgütlenebilirliğe bakılır. Millî eğitim ulusal niteliktedir. AYM bu hizmeti mahalli müşterek ihtiyaç saymamıştır; düzenleme Anayasaya aykırıdır.",
+     "d": true,
+     "n": "İki ölçütü ve AYM'nin sonucunu yazar."
+    },
+    {
+     "x": "Yerellikte yararın yayılma alanına bakılır. Çocuklar aynı beldede oturduğundan [[yarar beldede kalır ve hizmet mahalli müşterek ihtiyaçtır]]. Kanun koyucu bu görevi belediyeye bırakabilir; düzenleme uygundur.",
+     "d": false,
+     "n": "AYM millî eğitimi ulusal nitelikte görür."
+    },
+    {
+     "x": "Yerellikte ölçüt [[belediyenin mali gücünün yeterli olmasıdır]]. Bütçesi yeten belediyeler bu hizmeti görebilir, ötekiler için merkez devreye girer. Bu yüzden düzenleme büyük belediyeler bakımından uygundur.",
+     "d": false,
+     "n": "Ölçüt yararın yayılma alanıdır; örgütlenebilirlik yalnız tamamlayıcıdır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "İdare son tekrar · kart II-06",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Devlet hastanesi ile üniversite hastanesini teşkilat bakımından ayır.",
+   "c": [
+    {
+     "x": "Devlet hastanesi bakanlığın taşra teşkilatındadır. Üniversite hastanesi ise [[kendi başına ayrı bir kamu tüzel kişisidir]] ve rektörlükle arasında idari vesayet ilişkisi bulunur; başhekim bağımsız karar alır.",
+     "d": false,
+     "n": "Tüzel kişilik hastanenin değil üniversitenindir."
+    },
+    {
+     "x": "İkisi de sağlık hizmeti gördüğünden [[Sağlık Bakanlığının taşra teşkilatında yer alır]]. Aralarındaki tek fark, üniversite hastanesinde başhekimi rektörün önermesidir; ikisi de hiyerarşiye tabidir.",
+     "d": false,
+     "n": "Üniversite hastanesi rektörlüğe bağlıdır; hizmet bakımından yerinden yönetimdir."
+    },
+    {
+     "x": "Devlet hastanesinin tüzel kişiliği yoktur; bakanlığın taşra teşkilatındadır ve hiyerarşiye tabidir. Üniversite hastanesi ise ayrı kamu tüzel kişisi olan üniversitenin rektörlüğüne bağlıdır.",
+     "d": true,
+     "n": "Tüzel kişilik, bağlı yer ve ilişki üçlüsünü yazar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay 1",
+   "b": "b5",
+   "on": "Büyükşehir ile ilçe belediyesi arasında hiyerarşi var mı?",
+   "arka": [
+    "Hayır; iki ayrı kamu tüzel kişisi.",
+    "Kanunla sınırlı denetim vardır; “vesayet” diyen de puan aldı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay 1",
+   "b": "b5",
+   "on": "İlçe başkanı bütçe değişikliğine nasıl karşı çıkar?",
+   "arka": [
+    "10 gün içinde Danıştay'a itiraz.",
+    "Danıştay 30 günde karar verir (5216 m. 25)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · Soru 1",
+   "b": "b3",
+   "on": "Başkan–meclis ilişkisi neden vesayet değildir?",
+   "arka": [
+    "Belediye tek tüzel kişidir.",
+    "Hiyerarşi de yok: emir ilişkisi bulunmaz.",
+    "Meclis karar, başkan yürütme."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 3 · metin sorusu",
+   "b": "b2",
+   "on": "Mahalli idarelerin organları?",
+   "arka": [
+    "Belediye: meclis, encümen, başkan.",
+    "İl özel idaresi: il genel meclisi, il encümeni, vali.",
+    "Köy: köy derneği, ihtiyar meclisi, muhtar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · metin sorusu",
+   "b": "b7",
+   "on": "Meslek kuruluşunda puan getiren unsurlar?",
+   "arka": [
+    "Kanunla kuruluş, kamu tüzel kişiliği.",
+    "Organların üyelerce seçimi.",
+    "Zorunlu üyelik.",
+    "Meslek disiplini ve ahlakı amacı (AY 135)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Tekrar soruları · Kısım 1",
+   "b": "b4",
+   "on": "İçişleri Bakanı başkanı ne zaman uzaklaştırabilir?",
+   "arka": [
+    "Görevle ilgili suçtan soruşturma ya da kovuşturma açılınca.",
+    "Geçici tedbir; kesin hükme kadar.",
+    "Sıfat sona ermez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "İdare son tekrar · kart II-03",
+   "b": "b4",
+   "on": "Belediye meclisi ne zaman feshedilir?",
+   "arka": [
+    "Görevini ihmal edip işleri aksatırsa.",
+    "Görevle ilgisiz siyasi karar alırsa.",
+    "İçişleri bildirir, Danıştay karar verir (5393 m. 30)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 9",
+   "b": "b4",
+   "on": "Hizmetin ciddi aksadığını kim belirler, sonra ne olur?",
+   "arka": [
+    "Sulh hukuk hâkimi, İçişleri talebiyle.",
+    "Başkana makul süre verilir.",
+    "Giderilmezse hizmet validen istenir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 8",
+   "b": "b1",
+   "on": "Yerellik ölçütleri?",
+   "arka": [
+    "Hizmet yararının yayılma alanı.",
+    "Tamamlayıcı: örgütlenebilirlik."
+   ],
+   "hatirla": "Yarar kalıyor mu?"
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 8",
+   "b": "b1",
+   "on": "İdari özerklik ile siyasi özerklik farkı?",
+   "arka": [
+    "İdari özerklik kanunun tanıdığı yetkiyi serbestçe kullanmaktır.",
+    "Siyasi özerklik değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 10",
+   "b": "b6",
+   "on": "Anayasa hangi kurumların özerkliğini güvenceye alır?",
+   "arka": [
+    "Üniversite: bilimsel özerklik.",
+    "TRT ve kamu yardımı alan haber ajansları."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "İdare son tekrar · kart II-06",
+   "b": "b6",
+   "on": "Devlet okulunun tüzel kişiliği var mı?",
+   "arka": [
+    "Yok; bakanlığın taşra teşkilatındadır.",
+    "İlişki hiyerarşidir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sabah özeti · Konu 9",
+   "b": "b5",
+   "on": "Köyü kim kurar, köy derneği nedir?",
+   "arka": [
+    "İçişleri Bakanlığının idari kararıyla kurulur.",
+    "Köy derneği bütün seçmenlerdir; doğrudan demokrasi örneği."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
