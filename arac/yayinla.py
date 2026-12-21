@@ -10,7 +10,7 @@ for f in sorted(glob.glob('paket/*.json')):
     ad = os.path.basename(f)
     b = open(f, 'rb').read(); json.loads(b)  # bozuk JSON'da durur
     if ad in ('index.json',): continue
-    if ad == 'katalog.json': continue
+    if ad in ('katalog.json', 'kamp.json'): continue  # kabuk paketi: aşağıdaki özete girer
     dos[ad] = sha(b)
 idx = json.load(open('paket/index.json'))
 idx['dosyalar'] = dos
@@ -20,7 +20,7 @@ surum = now.strftime('%Y.%m.%d-%H%M')
 h = open('index.html', encoding='utf-8').read()
 h = re.sub(r"window\.RATIO_SURUM = '[^']*'", "window.RATIO_SURUM = '%s'" % surum, h)
 open('index.html', 'w', encoding='utf-8').write(h)
-kabuk = b''.join(open(f, 'rb').read() for f in ['index.html', 'paket/index.json', 'paket/katalog.json', 'fonts.css', 'manifest.webmanifest'])
+kabuk = b''.join(open(f, 'rb').read() for f in ['index.html', 'kamp.js', 'kamp.css', 'paket/index.json', 'paket/katalog.json', 'paket/kamp.json', 'fonts.css', 'manifest.webmanifest'] if os.path.exists(f))
 sw = open('sw.js', encoding='utf-8').read()
 sw = re.sub(r"const SURUM = 'ratio-[0-9a-f]+';", "const SURUM = 'ratio-%s';" % sha(kabuk), sw)
 open('sw.js', 'w', encoding='utf-8').write(sw)

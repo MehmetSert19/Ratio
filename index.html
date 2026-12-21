@@ -14,7 +14,7 @@
 <link rel="icon" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="stylesheet" href="fonts.css">
-<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.12-1215';</script>
+<script>window.RATIO_PWA = true; window.RATIO_SURUM = '2026.12.22-0047';</script>
 <script src="firebase-config.js"></script>
 <script src="vendor/firebase-app-compat.js"></script>
 <script src="vendor/firebase-auth-compat.js"></script>
@@ -1156,9 +1156,11 @@ body.oki-acik .toast{bottom:calc(var(--tab-h) + var(--oki-h,100px) + 26px + env(
 .tm-sw .tema-on{padding:0;display:grid;place-items:center}
 .tm-sw i{display:block;width:7px;height:7px;border-radius:50%;background:var(--accent)}
 </style>
+<link rel="stylesheet" href="kamp.css">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-bugun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></symbol>
   <symbol id="i-dersler" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></symbol>
+  <symbol id="i-kamp" viewBox="0 0 24 24"><path d="M2.5 20h19M12 5.5L4 20M12 5.5L20 20M12 5.5L10.4 3M12 5.5L13.6 3M12 13l-3.4 7M12 13l3.4 7"/></symbol>
   <symbol id="i-konu" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6"/></symbol>
   <symbol id="i-gelisim" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
   <symbol id="i-ileri" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
@@ -1172,6 +1174,7 @@ body.oki-acik .toast{bottom:calc(var(--tab-h) + var(--oki-h,100px) + 26px + env(
     <span class="course">Hukuk çalışma sistemi</span>
     <nav class="tabs-top" aria-label="Bölümler">
       <a href="#bugun" data-tab="bugun"><svg class="ic" aria-hidden="true"><use href="#i-bugun"/></svg>Bugün</a>
+      <a href="#kamp" data-tab="kamp"><svg class="ic" aria-hidden="true"><use href="#i-kamp"/></svg>Kamp</a>
       <a href="#dersler" data-tab="dersler"><svg class="ic" aria-hidden="true"><use href="#i-dersler"/></svg>Dersler</a>
       <a href="#dersler" data-tab="konu" hidden><svg class="ic" aria-hidden="true"><use href="#i-konu"/></svg>Konu</a>
       <a href="#gelisim" data-tab="gelisim"><svg class="ic" aria-hidden="true"><use href="#i-gelisim"/></svg>Gelişim</a>
@@ -1183,12 +1186,14 @@ body.oki-acik .toast{bottom:calc(var(--tab-h) + var(--oki-h,100px) + 26px + env(
 <main class="shell" id="view" tabindex="-1"></main>
 <nav class="tabbar" aria-label="Bölümler">
   <a href="#bugun" data-tab="bugun"><svg class="ic" aria-hidden="true"><use href="#i-bugun"/></svg>Bugün</a>
+  <a href="#kamp" data-tab="kamp"><svg class="ic" aria-hidden="true"><use href="#i-kamp"/></svg>Kamp</a>
   <a href="#dersler" data-tab="dersler"><svg class="ic" aria-hidden="true"><use href="#i-dersler"/></svg>Dersler</a>
   <a href="#dersler" data-tab="konu" hidden><svg class="ic" aria-hidden="true"><use href="#i-konu"/></svg>Konu</a>
   <a href="#gelisim" data-tab="gelisim"><svg class="ic" aria-hidden="true"><use href="#i-gelisim"/></svg>Gelişim</a>
 </nav>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <div class="gor-pnl" id="gor-pnl" role="dialog" aria-label="Görünüm ve okuma" hidden></div>
+<script src="kamp.js"></script>
 <script>
 (function () {
 'use strict';
@@ -1198,6 +1203,8 @@ const DAY = 864e5;
 let AKTIF = null, DERS = null, KONU = null, DOC_ID = null, LS_STATE = null, LS_DRAFT = null;
 let PAKET = null, KAYNAK = {}, KAYNAK_KISA = {}, SEC_AD = {}, CARD = {}, QMAP = {};
 let KATALOG = null;
+/* Vize Kampı (kamp.js): kamp.js yüklenemezse null kalır, uygulamanın geri kalanı aynen çalışır. Kurulum en sonda (RATIO_KOPRU). */
+let KAMP = null;
 const PAKET_CACHE = {};
 const LS_GENEL = 'ratio.genel.v1', LS_SON = 'ratio.son';
 const STEPS = [
@@ -1628,6 +1635,7 @@ async function initSync() {
   GS.bind('ratio-genel');
   if (DOC_ID) TS.bind(DOC_ID);
   if (CK.ders) CKS.bind(ckDoc(CK.ders));
+  if (KAMP) KAMP.bagla();
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') [TS, GS, CKS].forEach(R => { if (R.ref && R.timer) R.flush(); }); });
 
@@ -1904,12 +1912,13 @@ function render() {
   const crs = $('.course'); if (crs) crs.textContent = PAKET ? konuAd() : 'Hukuk çalışma sistemi';
   SEMA_N = 0;
   const view = $('#view');
-  view.innerHTML = S.loading || (v === 'konu' && S.hata) ? vYukleniyor() : v === 'dersler' ? vDersler() : v === 'ders' ? vDers() : v === 'yol' ? vYol() : v === 'karisik' ? vKarisik() : v === 'ck' ? vCk() : v === 'oyun' ? (KATALOG ? vOyun() : vYukleniyor()) : v === 'hesap' ? vHesap() : v === 'gelisim' ? (PAKET ? vGelisim() : vGelisimBos()) : v === 'konu' ? (PAKET ? vKonu() : vYukleniyor()) : vBugun();
+  view.innerHTML = S.loading || (v === 'konu' && S.hata) ? vYukleniyor() : v === 'kamp' && KAMP ? KAMP.gorunum() : v === 'dersler' ? vDersler() : v === 'ders' ? vDers() : v === 'yol' ? vYol() : v === 'karisik' ? vKarisik() : v === 'ck' ? vCk() : v === 'oyun' ? (KATALOG ? vOyun() : vYukleniyor()) : v === 'hesap' ? vHesap() : v === 'gelisim' ? (PAKET ? vGelisim() : vGelisimBos()) : v === 'konu' ? (PAKET ? vKonu() : vYukleniyor()) : vBugun();
   showSync();
   mermaidCiz();
   figCiz();
   klmBagla();
   okiBagla();
+  if (KAMP) KAMP.sonra();
   const nav = document.getElementById('steps'), cur = nav && nav.querySelector('[aria-current="step"]');
   if (cur) nav.scrollLeft = Math.max(0, cur.offsetLeft - nav.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2);
   restoreFocus(key);
@@ -2003,7 +2012,7 @@ function vBugun() {
   const sin = bugunSinavlar()[0], sl = sin ? Math.ceil((sin.t - Date.now()) / DAY) : null;
   const alt = [n ? 'Yaklaşık ' + (Math.round(dk / 5) * 5 || 5) + ' dakika' : '', sin ? esc(sin.d.ad) + ' sınavına ' + (sl > 0 ? sl + ' gün' : 'bugün') : ''].filter(Boolean).join(' · ');
   const baslik = !n ? 'Bugün ne çalışmalısın?' : n <= 6 ? 'Bugün ' + SAYI_AD[n] + ' iş var.' : 'Bugün ' + n + ' iş var.';
-  const ust = `<header class="bg-hero">${tarih}<h1 class="title">${baslik}</h1>${alt ? `<p class="lead">${alt}</p>` : ''}${!sin && KATALOG ? '<p class="small muted">Ders sayfalarından sınav tarihlerini girersen bu ekran yaklaşan sınava göre öncelik verir.</p>' : ''}</header>`;
+  const ust = `<header class="bg-hero">${tarih}<h1 class="title">${baslik}</h1>${alt ? `<p class="lead">${alt}</p>` : ''}${!sin && KATALOG ? '<p class="small muted">Ders sayfalarından sınav tarihlerini girersen bu ekran yaklaşan sınava göre öncelik verir.</p>' : ''}</header>${KAMP ? KAMP.bugunKart() : ''}`;
   const sonra = `<section class="bg-sec" aria-label="Sonra"><h2 class="eyebrow">${hero ? 'Sonra' : 'Bugün'}</h2><ul class="bg-list bugun3">${rows.join('') || '<li><div class="bg-b"><span class="muted">Şimdilik başka iş yok.</span></div></li>'}</ul></section>`;
   if (!PAKET) return `<section class="col">
     ${ust}
@@ -3027,6 +3036,7 @@ async function route() {
   else if (h.startsWith('yol-')) { S.ui.view = 'yol'; S.ui.ders = h.slice(4); }
   else if (h.startsWith('ck-')) { S.ui.view = 'ck'; S.ui.ders = h.slice(3); if (KATALOG) ckAc(S.ui.ders); }
   else if (h.startsWith('oyun-')) { S.ui.view = 'oyun'; S.ui.ders = h.slice(5); oyAc(S.ui.ders); }
+  else if (KAMP && /^kamp(-|$)/.test(h)) { S.ui.view = 'kamp'; KAMP.yol(h.slice(5)); }
   else if (h.startsWith('karisik-')) { S.ui.view = 'karisik'; if (S.ui.ders !== h.slice(8) || KR.durum === 'bitti') KR.durum = null; S.ui.ders = h.slice(8); }
   else S.ui.view = ['bugun', 'dersler', 'gelisim', 'hesap'].includes(h) ? h : (h === 'yol' ? 'dersler' : 'bugun');
   if (S.ui.view !== 'gelisim') S.ui.demo = false;
@@ -3092,8 +3102,8 @@ function pwaInit() {
     PWA.auth.getRedirectResult().catch(e => { PWA.hata = authHata(e); renderSoon(); });
     PWA.auth.onAuthStateChanged(u => {
       PWA.user = u || null; PWA.durum = u ? 'girdi' : 'cikti';
-      if (u) { DBX.db = fsSarmal(fs); DBX.uid = u.uid; GS.bind('ratio-genel'); if (DOC_ID) TS.bind(DOC_ID); if (CK.ders) CKS.bind(ckDoc(CK.ders)); }
-      else { TS.stop(); GS.stop(); CKS.stop(); DBX.db = null; DBX.uid = null; TS.set('local'); GS.set('local'); CKS.set('local'); }
+      if (u) { DBX.db = fsSarmal(fs); DBX.uid = u.uid; GS.bind('ratio-genel'); if (DOC_ID) TS.bind(DOC_ID); if (CK.ders) CKS.bind(ckDoc(CK.ders)); if (KAMP) KAMP.bagla(); }
+      else { TS.stop(); GS.stop(); CKS.stop(); if (KAMP) KAMP.birak(); DBX.db = null; DBX.uid = null; TS.set('local'); GS.set('local'); CKS.set('local'); }
       renderSoon();
     });
   } catch (e) { PWA.durum = 'hata'; PWA.hata = 'Firebase başlatılamadı: ' + (e && e.message || e); showSync(); }
@@ -3153,6 +3163,7 @@ async function yedekYukle(file) {
   for (const [k, v] of Object.entries(j.data)) {
     if (!k.startsWith('ratio.')) continue;
     if (k === LS_GENEL) { GENEL = mergeGenel(GENEL, v); GENEL.t = Date.now(); lsSet(LS_GENEL, GENEL); GS.schedule(0); n++; continue; }
+    if (k === 'ratio.kamp.v1') { if (KAMP) { KAMP.ice(v); n++; } continue; }   // kendi biçimi: öğe başına en yeni kazanır
     if (/\.v1$/.test(k)) {
       const cur = k === LS_STATE ? S.st : sane(lsGet(k));
       const m = mergeState(cur, v);
@@ -3612,9 +3623,9 @@ function figCiz() {
   figYukle(key).then(() => { if (AKTIF === key) renderSoon(); });
 }
 /* Tam ekran büyütme: iki parmakla yakınlaştırma, çift dokunuş, +/− düğmeleri */
-function figZoom(id, from) {
-  const u = FIG.url[AKTIF] && FIG.url[AKTIF][id]; if (!u) return;
-  let cap = ''; PAKET.oku.forEach(s => s.blocks.forEach(b => { if (b.t === 'fig' && b.id === id) cap = b.cap || ''; }));
+function figZoom(id, from, paketKey, baslik) {   // paketKey/baslik: kamp başka konunun şemasını açar
+  const u = FIG.url[paketKey || AKTIF] && FIG.url[paketKey || AKTIF][id]; if (!u) return;
+  let cap = baslik || ''; if (!paketKey) PAKET.oku.forEach(s => s.blocks.forEach(b => { if (b.t === 'fig' && b.id === id) cap = b.cap || ''; }));
   const box = document.createElement('div');
   box.className = 'lb'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true'); box.setAttribute('aria-label', cap || 'Şema');
   box.innerHTML = `<div class="lb-bar"><span class="lb-cap">${esc(cap)}</span><button class="btn sm" data-lb="out" aria-label="Uzaklaştır">−</button><button class="btn sm" data-lb="in" aria-label="Yakınlaştır">+</button><button class="btn sm pri" data-lb="close">Kapat</button></div><div class="lb-sc"><img src="${u}" alt="${esc(cap || 'Şema')}" draggable="false"></div>`;
@@ -3960,6 +3971,7 @@ async function offTumu() {
     const ok = await (OFF.is[d.id] ? OFF.is[d.id].p : offDers(d.id, OFF.tum));
     if (!ok) OFF.tum.hata = true;
   }
+  if (KAMP && !(await KAMP.indir())) OFF.tum.hata = true;
   const h = OFF.tum.hata; OFF.tum = null;
   toast(h ? 'Bazı paketler indirilemedi. Bağlantın gelince tekrar dene.' : 'Bütün dersler çevrimdışı kullanıma hazır.');
   render();
@@ -4039,7 +4051,9 @@ const KLM = {
   renk: KLM_RENK[AYAR.klmRenk] ? AYAR.klmRenk : 'ink', fos: KLM_FOS[AYAR.klmFos] ? AYAR.klmFos : 'sari',
   kal: [0, 1, 2].includes(AYAR.klmKal) ? AYAR.klmKal : 1, kalFos: [0, 1, 2].includes(AYAR.klmKalFos) ? AYAR.klmKalFos : 1
 };
-const klmAnahtar = () => AKTIF ? AKTIF + '/bos' : null;
+/* Kalem kayıtlarının konusu: Kamp ekranındayken kampın durağı ("kamp-<ders>-<dN>"), yoksa etkin konu */
+const klmKonu = () => S.ui.view === 'kamp' && KAMP ? KAMP.konu() : AKTIF;
+const klmAnahtar = () => klmKonu() ? klmKonu() + '/bos' : null;
 /* Parmak çizer mi? Kullanıcı ayarı; yoksa kalem görülmediyse evet. */
 const klmParmak = () => typeof AYAR.klmParmak === 'boolean' ? AYAR.klmParmak : !AYAR.kalemVar;
 const kalemCiziyor = () => !!(KLM.ciz || KLM.pan || OKI.ciz || OKI.pan);
@@ -4713,7 +4727,7 @@ const OKI_TH = 1024;   // karo yüksekliği (CSS px)
 const OKI = { acik: false, bar: null, secs: [], undo: [], redo: [], kirli: new Set(), kayT: null, ciz: null, pan: null, ro: null, canli: null, raf: 0, rafC: 0, rafK: 0, duzT: 0, harf: new WeakMap(), mut: new WeakMap(), kat: new WeakMap(), ak: null, durum: '', ipucu: false,
   hizala: AYAR.okiHizala === true, kalemOturum: false, duzMs: 420,   // duzMs: düz çizgi tanıma bekleme süresi
   hamVar: typeof window !== 'undefined' && 'onpointerrawupdate' in window, olc: [], solT: 0 };
-const okiAnahtar = sec => AKTIF + '/oku/' + sec;
+const okiAnahtar = sec => klmKonu() + '/oku/' + sec;
 const okiSecId = art => art.id.slice(4);
 const okiSecler = () => [...document.querySelectorAll('#view article.sec[id^="sec-"]')];
 const okiHarfli = c => !!c && /[\p{L}\p{N}]/u.test(c);
@@ -5279,12 +5293,13 @@ function okiAc(on) {
 }
 /* render() sonrası: bölümleri bul, notları yükle, çiz. */
 function okiBagla() {
-  if (OKI.ak !== AKTIF) { if (OKI.kayT) okiKaydet(); OKI.ak = AKTIF; OKI.undo = []; OKI.redo = []; }
+  const konu = klmKonu();
+  if (OKI.ak !== konu) { if (OKI.kayT) okiKaydet(); OKI.ak = konu; OKI.undo = []; OKI.redo = []; }
   if (OKI.ciz) okiIptal();
   if (OKI.ro) OKI.ro.disconnect();
   OKI.secs = okiSecler();
   if (!OKI.secs.length) { if (OKI.acik || OKI.bar) okiAc(false); okiVurgula([]); return; }
-  const ak = AKTIF;
+  const ak = konu;
   Promise.all(OKI.secs.map(a => klmYukle(okiAnahtar(okiSecId(a))))).then(() => { if (OKI.ak === ak) okiPlanla(); });
   if (window.ResizeObserver) { if (!OKI.ro) OKI.ro = new ResizeObserver(okiPlanla); OKI.secs.forEach(a => OKI.ro.observe(a)); }
   okiAc(OKI.acik);
@@ -5748,6 +5763,11 @@ Object.assign(ACT, {
   'oy-sonraki': () => { oyBasla(OY.i + 1); render(); window.scrollTo({ top: 0 }); },
   'oy-liste': () => { OY.i = -1; render(); window.scrollTo({ top: 0 }); }
 });
+/* ================= 13e. VİZE KAMPI KÖPRÜSÜ (kamp.js, kamp.css) ================= */
+window.RATIO_KOPRU = { S, ACT, CHG, OKI, FIG, DBX, render, renderSoon, toast, esc, fmt, IC, aaBtn, lsGet, lsSet, syncer, stable, shuffle, mmss, fmtDate, loadJSON, isTyping,
+  figYukle, figZoom, okiAc, klmKaydet, offDosya, PKC, off: () => OFF.on };
+if (typeof window.RATIO_KAMP === 'function') { try { KAMP = window.RATIO_KAMP(window.RATIO_KOPRU); } catch (e) { KAMP = null; console.error('kamp', e); } }
+if (!KAMP) document.querySelectorAll('[data-tab="kamp"]').forEach(a => a.remove());
 /* ================= 14. BAŞLAT (bütün modüller yüklendikten sonra) ================= */
 window.addEventListener('hashchange', route);
 init().then(() => { initSync(); initAI(); });
