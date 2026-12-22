@@ -265,7 +265,48 @@
    "yokla": {
     "q": "Temerrüt yoksa gecikme tazminatı istenir mi?",
     "c": "İstenmez; yalnız ifa davası açılır."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Borçlunun ifa etmesi kuraldır, ifa edilmeme **patolojik durumdur**. Alacaklının başvurabileceği yollar üç gruptur: **ifa davası ve cebri icra**, **tazminat davası**, **sözleşmeden dönme**; doktrin **kaim değer** talebini de ekler."
+    },
+    {
+     "t": "p",
+     "x": "İfa mümkünken **ifa davası biricik yoldur**: tazminata doğrudan atlamak için imkânsızlık ya da 125 gibi özel dayanak gerekir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Edim",
+      "Cebri icra"
+     ],
+     "sat": [
+      [
+       "Para",
+       "İmkânsızlık olmaz; haciz, iflas ya da rehnin paraya çevrilmesi; ilâm şart değil (İİK 42)"
+      ],
+      [
+       "Verme",
+       "Malın alınıp teslimi"
+      ],
+      [
+       "Kişiye bağlı yapma",
+       "Zorla yaptırılamaz; İİK 30'da tazyik hapsi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Terditli dava** (mümkünse ifa, değilse tazminat) açılabilir. Borçlu tazminat davasına **ifayı arz ederek** karşı koyabilir. İfa davasının sınırı **dürüstlük kuralıdır**: sattığı demiri evinde kullanmış satıcıdan aşırı külfetle söküp vermesi istenemez."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b15",
+     "ad": "İfa davası ve cebri icra"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -353,7 +394,47 @@
    "yokla": {
     "q": "Olumsuz zararda hangi teklifi esas alırsın?",
     "c": "Güvenip reddettiğin, ispatladığın teklifi."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Şartları ezberlemek için **fiil, zarar, illiyet, kusur** sırasını kullan; ilk üçünü alacaklı, **kusursuzluğu borçlu** ispatlar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tazminat",
+      "Karşılaştırılan durum",
+      "Koruduğu"
+     ],
+     "sat": [
+      [
+       "Olumlu",
+       "İfa edilseydi malvarlığı",
+       "İfa çıkarı"
+      ],
+      [
+       "Olumsuz",
+       "Sözleşme hiç yapılmasaydı",
+       "Güven çıkarı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Seçim kuralı: sözleşme **geçersiz** ya da **dönülmüşse** olumsuz zarar (35, 47, culpa in contrahendo, 125/3); sözleşme **ayakta** ve ifa edilmemişse olumlu zarar. İkisi **birlikte istenemez**, çünkü biri sözleşmenin yapıldığını, diğeri yapılmadığını varsayar."
+    },
+    {
+     "t": "ornek",
+     "x": "100'e alınan mal için 110 teklifi reddedilmiş, mal sonradan 125'e alınmışsa: geçersizlikte 15, ifa edilmemede 25 istenir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b15",
+     "ad": "Tazminat şartları"
+    }
+   ]
   },
   {
    "id": "b3",
@@ -453,7 +534,31 @@
    "yokla": {
     "q": "Avukat, stajyerinin hafif kusuru için kayıt koydu. Geçerli mi?",
     "c": "Hayır; izinli uzmanlık, TBK 116/3."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Kusursuzluğun yolları: ayırt etme gücü yokluğu, borcun varlığını **mazur** biçimde bilmeme (iki unsur birlikte), beklenmedik hâl ya da mücbir sebep, gereken **bütün özeni** gösterme. Bilgisinin yetmediğini bile bile mesleki iş üstlenmek başlı başına **özensizliktir**."
+    },
+    {
+     "t": "p",
+     "x": "**Zaman** ölçütü önemlidir: sorumsuzluk anlaşması borca aykırılıktan **önce** yapılır. Sonradan yapılan **sulh ya da ibradır** ve kast dahil her kusuru kapsayabilir. Ağır kusurda sınırlayan ya da talep şartlarını ağırlaştıran kayıtlar da hükümsüzdür."
+    },
+    {
+     "t": "p",
+     "x": "İspat: yazarlara göre kayda dayanan **borçlu ağır kusurlu olmadığını** ispatlar; haksız fiil sorumluluğunu sınırlayan anlaşmada ise failin ağır kusurunu **mağdur** ispatlar. **Hizmet sözleşmesinde** her türlü borç için önceden sorumsuzluk kesin hükümsüzdür (115/2). Hem **uzmanlık** isteyen hem kanun ya da yetkili makam **izniyle** yürütülen işlerde (doktor, avukat, mimar) hafif kusur kaydı da geçmez (115/3); ressam ya da manav bu kapsamda değildir."
+    },
+    {
+     "t": "ornek",
+     "x": "\"Hiçbir kusurdan sorumlu değilim\" kaydı yalnız hafif kusur için geçerlidir; kasıtta borçlu yine öder."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b16",
+     "ad": "Kusur ve sorumsuzluk"
+    }
+   ]
   },
   {
    "id": "b4",
@@ -527,7 +632,51 @@
    "yokla": {
     "q": "116'da borçlu “ben kusursuzum” diyerek kurtulur mu?",
     "c": "Hayır; farazi kusura bakılır, özen kanıtı yok."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "TBK 116'da borçlu, yardımcının seçiminde, talimatında ve denetiminde özen gösterdiğini ileri sürerek **kurtulamaz**; tek savunma, işi **kendisi yapsaydı** da kusurlu sayılmayacağıdır. Borçlunun **onayı** zorunlu ve yeterlidir; emir altında olmak ya da sözleşme gerekmez."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "116",
+      "66"
+     ],
+     "sat": [
+      [
+       "İlişki",
+       "Borca aykırılık",
+       "Haksız fiil"
+      ],
+      [
+       "Kurtuluş kanıtı",
+       "Yok",
+       "Özen ispatıyla var"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**TBK 113/1** (masrafı borçluya ait olmak üzere başkasına yaptırma) tartışmalıdır: bir görüş **aynen ifa** hükmü sayar, yazarlar **tazminat** hükmü sayar, çünkü borçlu yalnız para öder."
+    },
+    {
+     "t": "p",
+     "x": "Sorumluluk ancak **ifa sırasında** doğar, **ifa vesilesiyle** işlenen fiil dışarıda kalır."
+    },
+    {
+     "t": "ornek",
+     "x": "Kargo firmasının kuryesi paketi düşürürse 116; teslimden sonra komşunun bisikletini çalarsa 116 işlemez."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b16",
+     "ad": "Yardımcı kişiler ve 113"
+    }
+   ]
   },
   {
    "id": "b5",
@@ -624,7 +773,52 @@
    "yokla": {
     "q": "İfasına hiç başlanmamış kirada fesih mi dönme mi?",
     "c": "Dönme; TBK 126 başlanmış ilişkiler içindir."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Borca aykırılık tazminatının zamanaşımında görüş ayrılığı vardır: yazarlar onu **yeni bir borç** sayar (146, aykırılıktan 10 yıl); bazı yazarlar asıl borcun **tahavvülü** kabul edip asıl borcun zamanaşımını uygular. Sözleşme ihlali alacaklı için haksız fiilden genelde **avantajlıdır**: kusur borçlunun ispatındadır (Linoleum olayı borca aykırılık sayılmıştır)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Dönme (Rücktritt)",
+      "Fesih (Kündigung)"
+     ],
+     "sat": [
+      [
+       "Etki",
+       "Geçmişe",
+       "İleriye"
+      ],
+      [
+       "İade",
+       "Verilenler geri istenir",
+       "Geri istenmez"
+      ],
+      [
+       "Tazminat",
+       "Olumsuz",
+       "Olumlu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Dönmede olumsuz tazminat da borca aykırılığın sonucudur, borçlu **kusursuzluğunu** ispatlayarak kurtulabilir."
+    },
+    {
+     "t": "ornek",
+     "x": "Mal hasarlı teslim edilmişse alıcı hem sözleşmeye hem haksız fiile dayanabilir; iki rejimi **karıştıramaz**."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b16",
+     "ad": "Zamanaşımı, yarışma, dönme"
+    }
+   ]
   },
   {
    "id": "b6",
@@ -698,7 +892,31 @@
    "yokla": {
     "q": "Usta işten önce “gelmiyorum” dedi. İki görüş?",
     "c": "Baskın: vade + temerrüt + 125. Yazarlar: imkânsızlık, hemen 112."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Beş hâli ayır: **imkânsızlık**, **temerrüt**, **kötü ifa**, **culpa in contrahendo**, **öncelenmiş aykırılık**. Kötü ifa temerrüt de imkânsızlık da olmayan aykırılıktır: ayıp, zapt, ayıplı edimin başka mala zarar vermesi (çürük merdiven), yan borç ihlali (kötü ambalaj)."
+    },
+    {
+     "t": "p",
+     "x": "İmkânsızlık türleri: **geçici** olan kural olarak yalnız gecikmedir; ifa zamanı önemliyse kesin imkânsızlık sayılır. **Kısmide** alacaklı kısmi ifayı kabule mecbur değildir; **sürekli edimde** ifa edilen kısım etkilenmez. **Ekonomik** imkânsızlık masrafın değere oranla mantığa aykırı olmasıdır (okyanustaki yüzük); yalnız borçlu için beklenemezlik ise emprevizyondur."
+    },
+    {
+     "t": "p",
+     "x": "Baskın görüş kusurlu imkânsızlıkta borcun **içeriğinin değiştiğini** söyler; teminatlar, zamanaşımı ve savunmalar sürer. Yazarlar borcun **sona erdiğini** söyler."
+    },
+    {
+     "t": "p",
+     "x": "**Öncelenmiş aykırılıkta** yazarlar yapma borcunda açık reddi imkânsızlık sayıp 112'yi hemen uygular; verme borcunda cebri icra mümkünse **vade beklenir**."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b17",
+     "ad": "İfa edilmeme hâlleri"
+    }
+   ]
   }
  ],
  "hap": [
