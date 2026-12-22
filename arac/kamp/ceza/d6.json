@@ -35,12 +35,12 @@
     },
     {
      "s": "Kast var mı (olası kast dahil)?",
-     "e": "TCK 83",
+     "e": "devam",
      "h": "Taksir: TCK 85"
     },
     {
      "s": "Ölüm gerçekleşti mi?",
-     "e": "Tamamlanmış suç",
+     "e": "TCK 83: tamamlanmış suç",
      "h": "83 + 35: teşebbüs"
     }
    ]
@@ -211,7 +211,7 @@
     },
     {
      "t": "p",
-     "x": "**Bağlı hareketli** suçlar ihmalle işlenemez: güvenlik görevlisi **garantör** olsa da hırsızlık ve yağmanın ihmali işlenişi kanunda **yoktur**; yalnız **278**'den sorumludur. Bu, **kanunilik sınırıdır**."
+     "x": "Görünüşte ihmal yalnız kanunun kabul ettiği suçlarda olur: öldürme (**83**), kasten yaralama (**88**), işkence (94/5). **Bağlı hareketli** suçlar ihmalle işlenemez: güvenlik görevlisi **garantör** olsa da hırsızlık ve yağmanın ihmali işlenişi kanunda **yoktur**; yalnız **278**'den sorumludur. Bu, **kanunilik sınırıdır**."
     }
    ],
    "kanun": [
@@ -219,6 +219,11 @@
      "m": "TCK 278",
      "b": "Suçu bildirmeme",
      "x": "Madde özü: işlenmekte olan suçu yetkili makamlara bildirmeyen herkes sorumludur; saf ihmali suçtur."
+    },
+    {
+     "m": "TCK 88",
+     "b": "Kasten yaralamanın ihmali davranışla işlenmesi",
+     "x": "Madde özü: garantör, yaralanmayı kasten önlemezse kasten yaralamadan sorumlu olur; 83'teki şartlar aranır, ceza üçte ikisine kadar indirilebilir."
     }
    ],
    "karistirma": [
@@ -330,6 +335,10 @@
       [
        "Müebbet yerine",
        "**15–20 yıl**"
+      ],
+      [
+       "Diğer hâllerde",
+       "**10–15 yıl**"
       ]
      ]
     },
@@ -351,7 +360,7 @@
     }
    ],
    "karistirma": [
-    "Ceza sayısı: sabah özetinde “20–30 yıl” yazar; okul ve çift sınıf hap kitapları 20–25 yıl der, doğrusu budur."
+    "Ek bilgi: sabah özetinde ağırlaştırılmış müebbet yerine “20–30 yıl” yazar. Yürürlükteki 83/3 metni ve hap kitapları 20–25 yıl der; bunu yaz."
    ],
    "kanca": "Eşdeğer – garantör – önler – yapabilir – ister.",
    "sinav": "“TCK 83'ün şartlarını yazınız.”",
@@ -442,7 +451,7 @@
       [
        "**98/1**",
        "Yardım etmedi, bildirmedi; ölüm yok",
-       "Temel suç"
+       "1 yıla kadar hapis veya adli para cezası"
       ],
       [
        "**98/2**",
@@ -725,7 +734,7 @@
    "kaynak": "Okul Pratiği 3 · Olay II, a (10.11.2026)",
    "b": "b2",
    "zor": 3,
-   "olay": "Otel yanarken otelci (O) müşterileri uyarmadan kaçar; itfaiye eri (İ) “yetişirim” diyerek telefonuna bakıp gecikir. Bir müşteri ölür.",
+   "olay": "Otel yanarken otelci (O) müşterileri uyarmadan kaçar; itfaiye eri (İ) yetişeceğine güvenir, telefonuna bakarken gecikir. Bir müşteri ölür.",
    "s": "İkisinin sorumluluğunu ayır.",
    "c": [
     {
@@ -750,7 +759,7 @@
    "kaynak": "Okul Pratiği 2 · Olay IV, 2 (03.11.2026)",
    "b": "b2",
    "zor": 2,
-   "olay": "Anne (A), bebeğini günlerce beslemez; ölümü göze almıştır. Bebek ölür.",
+   "olay": "Anne (A), bebeğini günlerce beslemez; ölmesini ister. Bebek ölür.",
    "s": "Hangi suç oluşur?",
    "c": [
     {
@@ -922,6 +931,7 @@
    "arka": [
     "Ağırlaştırılmış müebbet yerine 20–25 yıl.",
     "Müebbet yerine 15–20 yıl.",
+    "Diğer hâllerde 10–15 yıl.",
     "İndirim zorunlu değil."
    ],
    "hatirla": "20–25 / 15–20"
