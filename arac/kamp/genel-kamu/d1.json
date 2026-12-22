@@ -1,10 +1,10 @@
 {
  "id": "d1",
  "no": 1,
- "ad": "Site, yurttaş ve ilk sorular",
- "alt": "Dersin konusunu ve metodunu tanımlayıp Atina demokrasisini, Sofistleri ve Sokrates’i kavramlarıyla karşılaştırabileceksin.",
- "dk": 40,
- "agirlik": 2,
+ "ad": "Atina: yurttaş, Sofistler ve Sokrates",
+ "alt": "Atina’nın kurumlarını tek tek sayıp Yunan’da özgürlük, eşitlik ve hukuk anlayışını, Sofistlerle Sokrates’i karşılaştırarak yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
  "konular": [
   1,
   2,
@@ -66,34 +66,6 @@
    },
    {
     "id": "w2",
-    "t": "sec",
-    "s": "Yeni bir yasa sana toplantı hakkı tanıyor. Bu düzenleme başka ne yapmış olur?",
-    "o": [
-     "Hiçbir şey, yalnız tanır",
-     "Hakkı sınırsız kılar",
-     "Hakkı tanımlar ve sınırlar",
-     "Hakkı kaldırır"
-    ],
-    "a": 2,
-    "x": "Her düzenleme bir tanımlama ve sınırlama da getirir.",
-    "b": "b1"
-   },
-   {
-    "id": "w3",
-    "t": "sec",
-    "s": "350.000 kişilik Atina’da kaç kişi yurttaştı?",
-    "o": [
-     "40–45 bin",
-     "Yaklaşık 150 bin",
-     "Yaklaşık 250 bin",
-     "Herkes"
-    ],
-    "a": 0,
-    "x": "Bu yüzden doğrudan ama azınlık demokrasisidir.",
-    "b": "b3"
-   },
-   {
-    "id": "w4",
     "t": "esle",
     "s": "Atina’da kim ne durumda?",
     "c": [
@@ -115,10 +87,24 @@
      ]
     ],
     "x": "Kişi ancak yurttaş olunca değer kazanır.",
-    "b": "b2"
+    "b": "b3"
    },
    {
-    "id": "w5",
+    "id": "w3",
+    "t": "sec",
+    "s": "350.000 kişilik Atina’da kaç kişi yurttaştı?",
+    "o": [
+     "40–45 bin",
+     "Yaklaşık 150 bin",
+     "Yaklaşık 250 bin",
+     "Herkes"
+    ],
+    "a": 0,
+    "x": "Bu yüzden doğrudan ama azınlık demokrasisidir.",
+    "b": "b4"
+   },
+   {
+    "id": "w4",
     "t": "bosluk",
     "s": "Halk meclisinde herkesin eşit söz hakkına ____ denir.",
     "a": "isegoria",
@@ -128,20 +114,39 @@
      "asabiyet"
     ],
     "x": "Meclis Ecclesia’dır, agorada toplanır.",
-    "b": "b3"
+    "b": "b4"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "İyonyalı düşünürler ilk devlet kuramını yazmıştır.",
+    "d": false,
+    "x": "İlgi alanları doğadır; devlete akılcı düşünüşün yolunu açarlar.",
+    "b": "b2"
    },
    {
     "id": "w6",
-    "t": "fazla",
-    "s": "Hangisi ötekilerden farklı?",
-    "o": [
-     "Protagoras",
-     "Gorgias",
-     "Hippias",
-     "Ksenophon"
+    "t": "esle",
+    "s": "Atina’da kim ne yapar?",
+    "c": [
+     [
+      "Ekklesia",
+      "Karar verir"
+     ],
+     [
+      "Boule",
+      "Gündemi hazırlar"
+     ],
+     [
+      "Heliaia",
+      "Yargılar"
+     ],
+     [
+      "Magistralar",
+      "Yürütür"
+     ]
     ],
-    "a": 3,
-    "x": "İlk üçü Sofisttir. Ksenophon, Sokrates’i aktaranlardandır.",
+    "x": "Dördünün ortak yanı: yurttaş bizzat görev alır.",
     "b": "b4"
    },
    {
@@ -150,22 +155,10 @@
     "s": "“İnsan her şeyin ölçüsüdür” diyen biri, devletin Tanrı eseri olduğunu savunur.",
     "d": false,
     "x": "Protagoras’a göre kurumlar insan iradesinin ürünüdür.",
-    "b": "b4"
+    "b": "b6"
    },
    {
     "id": "w8",
-    "t": "sira",
-    "s": "Site’nin yönetim biçimlerini sırala",
-    "o": [
-     "Krallık",
-     "Aristokrasi",
-     "Demokrasi"
-    ],
-    "x": "Evreler her Site’de düzenli olmasa da genel sıra budur.",
-    "b": "b2"
-   },
-   {
-    "id": "w9",
     "t": "sec",
     "s": "“Adalet güçlünün çıkarıdır” sözü kime uyar?",
     "o": [
@@ -176,7 +169,21 @@
     ],
     "a": 1,
     "x": "İkinci grup devleti kuvvete dayandırır.",
-    "b": "b4"
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Protagoras",
+     "Gorgias",
+     "Hippias",
+     "Ksenophon"
+    ],
+    "a": 3,
+    "x": "İlk üçü Sofisttir. Ksenophon, Sokrates’i aktaranlardandır.",
+    "b": "b6"
    },
    {
     "id": "w10",
@@ -190,7 +197,7 @@
     ],
     "a": 3,
     "x": "Savunduğu şey budur: entelektüel elitizm.",
-    "b": "b5"
+    "b": "b7"
    }
   ]
  },
@@ -284,6 +291,93 @@
   },
   {
    "id": "b2",
+   "ad": "İlk düşünürler: İyonya ve Elea",
+   "k": [
+    3
+   ],
+   "et": "tamamlama",
+   "onem": 2,
+   "oz": "İlk düşünürler evreni mitosla değil akılla açıklar; bu dönüşüm düzenin, yasanın ve devletin de tartışılabilmesinin kapısını açar.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "_Genel bilgi (kitap notunda yok):_ bu bölüm çıkmış soru için eklendi; kitap özetin Sofistlerle başlıyor. Hocanın derste anlattığı farklıysa **onu** yaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Okul",
+      "Sorusu",
+      "Cevabı"
+     ],
+     "sat": [
+      [
+       "**İyonya** (Thales, Anaksimandros, Anaksimenes)",
+       "Her şeyin ana maddesi (**arkhe**) nedir?",
+       "**Doğa** kendi yasasıyla açıklanır: su, apeiron, hava"
+      ],
+      [
+       "**Herakleitos** (İyonyalı, Efes)",
+       "Değişimin düzeni nedir?",
+       "Her şey akar; değişimi **logos** yönetir"
+      ],
+      [
+       "**Elea** (Parmenides, Zenon)",
+       "Gerçekten var olan nedir?",
+       "**Varlık** birdir, değişmez; duyular yanıltır, **akıl** gösterir"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Doğadan devlete giden yol",
+     "adim": [
+      {
+       "b": "Mitos",
+       "x": "düzeni tanrılar kurar"
+      },
+      {
+       "b": "Logos",
+       "x": "düzeni akıl açıklar"
+      },
+      {
+       "b": "Doğa yasası",
+       "x": "evrende bir düzen vardır"
+      },
+      {
+       "b": "Yasa sorusu",
+       "x": "kent yasası doğadan mı, insandan mı?"
+      },
+      {
+       "b": "Devlet teorisi",
+       "x": "Sofistler, Sokrates, Platon"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İlgi alanı** insan ve devlet değil, **doğa ve varlıktır**.",
+      "**Siyasete üç sonuç:** iktidar tanrıyla değil **akılla** sorgulanabilir; evrendeki düzen **kentin düzenine** örnek olur; değişen–değişmez tartışması kalıcı adalet ölçüsü arayışını başlatır.",
+      "**İki miras:** değişmez varlık **Platon’un idealarına**, evrensel logos **Stoa’nın doğal yasasına** uzanır."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Elea’lı **Zenon** ile Stoa’nın kurucusu Finike asıllı **Zenon** ayrı kişilerdir.",
+    "İlk düşünürler devlet kuramı yazmaz; soru senden **olası sonuçları** ister."
+   ],
+   "kanca": "İyonya madde arar, Elea varlık arar.",
+   "sinav": "Sınavda böyle soruldu (2013): “İlgi alanı ve temel sorunsalı nedir? Devlet teorisi bakımından önemi nedir?”",
+   "yokla": {
+    "q": "Mitostan logosa geçiş devlet teorisi için neden önemli?",
+    "c": "Düzen akılla açıklanınca kentin düzeni ve yasası da akılla sorgulanabilir; Sofistler bu soruyu devlete taşır."
+   }
+  },
+  {
+   "id": "b3",
    "ad": "Polis: Site Devleti ve toplumu",
    "k": [
     2
@@ -349,6 +443,10 @@
     {
      "t": "p",
      "x": "**Herodot** (MÖ 5. yy), iktidarın kaç kişide olduğuna göre **monarşi, oligarşi, demokrasi** sınıflamasını ilk kez düzenli biçimde ele alır."
+    },
+    {
+     "t": "p",
+     "x": "**Site’nin kapsamı:** bir ya da birkaç şehir ile çevresindeki kırsal bölge. Yunan yarımadası, Batı Anadolu kıyıları, Ege adaları, Güney İtalya, Sicilya. “Politika” sözcüğü **Polis**’ten gelir."
     }
    ],
    "kanun": [],
@@ -364,39 +462,95 @@
    }
   },
   {
-   "id": "b3",
-   "ad": "Atina demokrasisi ve özgürlük",
+   "id": "b4",
+   "ad": "Atina demokrasisi: kurumlar tek tek",
    "k": [
     2
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Atina demokrasisi doğrudan ama azınlık demokrasisidir; katılım halk meclisi ve kura ile olur.",
+   "oz": "Yurttaş iktidara bizzat katılır: mecliste karar verir, konseyde hazırlar, mahkemede yargılar, kurayla görev alır.",
    "blocks": [
     {
      "t": "p",
-     "x": "Demokrasi, **demos** (halk) ve **kratos** (iktidar) sözcüklerinden gelir. İlk uygulama MÖ 5. yüzyıl Atina’sıdır."
+     "x": "Demokrasi: **demos** (halk) + **kratos** (iktidar). İlk uygulama MÖ 5. yüzyıl Atina’sı. Kitabın iki yolu: **Ecclesia** ile **kura ve sıra**. Boule, Heliaia, ücret ve ostrakismos satırları _genel bilgidir (kitap notunda yok)_."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kurum",
+      "Kim, nasıl",
+      "İşi"
+     ],
+     "sat": [
+      [
+       "**Ekklesia** (Ecclesia), halk meclisi",
+       "Bütün yurttaşlar; **agora**; çoğunluk; **isegoria** (eşit söz)",
+       "En üstün, sınırsız yetkili: yasa, savaş–barış, denetim"
+      ],
+      [
+       "**Boule**, 500’ler Konseyi (genel bilgi)",
+       "On kabileden 50’şer kişi, **kura**, bir yıl",
+       "Meclisin **gündemini** hazırlar, günlük işleri yürütür"
+      ],
+      [
+       "**Heliaia**, halk mahkemesi (genel bilgi)",
+       "**6.000** yurttaş, kura",
+       "Yargıçlık halkındır; memurları da yargılar"
+      ],
+      [
+       "**Magistralar**, memurlar",
+       "Kura ve sıra, kısa süre; komutanlar (**strategos**) seçimle",
+       "Yürütme; kitaba göre sivrilen memur başka yere atanır"
+      ],
+      [
+       "**Ücret** (misthos, genel bilgi)",
+       "Görev alana ödeme",
+       "Yoksul yurttaş da katılabilir"
+      ],
+      [
+       "**Ostrakismos** (genel bilgi)",
+       "Mecliste oylama",
+       "Tehlikeli görülen kişi **10 yıl** kentten uzaklaştırılır"
+      ]
+     ]
     },
     {
      "t": "sema",
      "tip": "agac",
-     "ad": "Doğrudan katılımın iki yolu",
-     "kok": "Yurttaşın katılımı",
+     "ad": "Yurttaş iktidara nereden girer?",
+     "kok": "Yurttaş",
      "dal": [
       {
-       "b": "Ecclesia",
-       "x": "agorada halk meclisi",
+       "b": "Karar",
+       "x": "Ekklesia",
        "alt": [
-        "Karar çoğunlukla",
-        "Isegoria: eşit söz hakkı"
+        "Çoğunluk",
+        "Isegoria"
        ]
       },
       {
-       "b": "Kura ve sıra",
-       "x": "memur seçimi",
+       "b": "Hazırlık",
+       "x": "Boule",
        "alt": [
-        "Hizipleşmeyi önler",
-        "Egemenlik devredilmez"
+        "500 kişi",
+        "Kura"
+       ]
+      },
+      {
+       "b": "Yargı",
+       "x": "Heliaia",
+       "alt": [
+        "6.000 kişi",
+        "Ücret"
+       ]
+      },
+      {
+       "b": "Yürütme",
+       "x": "Magistralar",
+       "alt": [
+        "Kura ve sıra",
+        "Strategos: seçim"
        ]
       }
      ]
@@ -404,27 +558,116 @@
     {
      "t": "ul",
      "items": [
-      "**350.000** nüfusta **40–45.000** yurttaş: **azınlık demokrasisi**.",
-      "Siyasal eşitliğin üç unsuru: yasanın eşit uygulanması, göreve katılma, yasa yapımına katılma.",
-      "Özgürlük önce **köle olmamaktır**; **Solon** işkenceyi yasaklar.",
-      "Siyasal özgürlük, **eşitlik içinde yasaya boyun eğmektir**: “yasayla özgürlük, ama yasaya bağlı kalmak”."
+      "**Kuranın anlamı:** makam herkese açıktır, **hizipleşme** önlenir, egemenliğin **devredilmezliği** görülür.",
+      "**Sınır:** **350.000** nüfusta **40–45.000** yurttaş; kadın, köle ve metek dışarıda: **azınlık demokrasisi**.",
+      "**Hukuka aykırılık iddiası:** yasa koyucu inceler, aykırı teklif geri çekilir; bu bir **uyarıdır**, anayasa üstünlüğü değildir. Kitaba göre aktif katılım tam sağlanamadı."
      ]
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Yunan Sitelerinde **halk egemenliğinden** söz edilemez; Atina’da eşitlik yoktur.",
-    "Anayasaya üstünlük tanınmaz; meclisi yalnız önceden çıkmış yasalar engeller."
+    "Yunan Sitelerinde **halk egemenliğinden** söz edilemez; Atina’da eşitlik yalnız yurttaşlar arasındadır.",
+    "Anayasaya üstünlük tanınmaz; meclisi yalnız **önceden çıkmış yasalar** engeller.",
+    "Ekklesia **bizzat** katılınan meclistir; temsil yoktur."
    ],
-   "kanca": "Meclis konuşur, kura dağıtır, yasa bağlar.",
-   "sinav": "“Atina demokrasisi halk egemenliğine ve eşitliğe dayanır. Tartışınız.”",
+   "kanca": "Meclis karar verir, konsey hazırlar, mahkeme yargılar, kura dağıtır.",
+   "sinav": "2 kez soruldu (2017, 2025). “Kurumların özelliklerini açıklayınız” denir: her kuruma ayrı satır aç.",
    "yokla": {
-    "q": "Kurayla memur seçmenin iki anlamı?",
-    "c": "Hizipleşmeyi önler; egemenliğin devredilmezliğini gösterir."
+    "q": "Yurttaşın iktidara katıldığı dört kurum?",
+    "c": "Ekklesia, Boule, Heliaia, kurayla gelinen magistralıklar."
    }
   },
   {
-   "id": "b4",
+   "id": "b5",
+   "ad": "Antik Yunan’da özgürlük, eşitlik, hukuk, iktidar",
+   "k": [
+    2
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yunan’da hak insanın değil yurttaşındır; özgürlük devlete karşı değil, devletin içinde yaşanır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kavram",
+      "Siyasi pratikte",
+      "Felsefede"
+     ],
+     "sat": [
+      [
+       "**Özgürlük**",
+       "Önce **köle olmamak**; sonra yasaya **eşitlik içinde boyun eğmek**. Solon işkenceyi yasaklar",
+       "Aristoteles: demokrasinin ilkesi. Kişi Site’den ayrı düşünülmez"
+      ],
+      [
+       "**Eşitlik**",
+       "Yurttaşlar arasında: yasa önünde, göreve katılmada, yasa yapımında",
+       "Platon eşitliğe inanmaz; Aristoteles “yeteneğe göre” ve “sayıca” diye ayırır; Stoa **bütün insanlara** yayar"
+      ],
+      [
+       "**Hukuk**",
+       "Yasaların üstünlüğü; yasayı yurttaşlar yapar",
+       "Polis’te doğal düzen; Sofistlerde **insan yapısı**; Platon’da filozofun aklı"
+      ],
+      [
+       "**İktidarın kaynağı**",
+       "Yurttaşlar topluluğu, kura ve meclis",
+       "Doğa (Aristoteles) · sözleşme ya da kuvvet (Sofistler) · ihtiyaç (Platon)"
+      ],
+      [
+       "**İnsan hakları**",
+       "Yok; **yurttaşın katılma hakkı** var",
+       "İlk evrensel tohum Stoa’da: bütün insanlar eşit"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Kimin özgürlüğü?",
+     "sol": "Antik yurttaş",
+     "sag": "Bugünkü insan",
+     "sat": [
+      [
+       "Kime ait",
+       "Yalnız yurttaşa",
+       "Her insana"
+      ],
+      [
+       "Devletle ilişki",
+       "Devletin içinde, katılarak",
+       "Devlete karşı da korunur"
+      ],
+      [
+       "Dayanak",
+       "Site’nin yasası",
+       "İnsan olmak"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Neden insan hakkı yok?** Site yurttaştan **önce** gelir; kişi ancak **yurttaş** olunca değer kazanır; köle ve metek dışarıdadır.",
+      "**Yine de miras büyük:** adalet, özgürlük, **anayasal yönetim**, yasaya saygı ilkelerinin temeli burada atılır (Sabine’in vurgusu da budur)."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Özgürlüğün iki yönü vardır: baskıdan uzak kalmak ve hukukun genel ilkelerine **itaat**. Yalnız “katılım” yazma.",
+    "Yasanın bağlaması kölelik değildir; özgürlüğün **sınırını yasa** çizer."
+   ],
+   "kanca": "Özgürlük = köle olmamak + katılmak + yasaya uymak.",
+   "sinav": "2 kez soruldu (2011, 2013): beş kavramı a’dan e’ye tek tek yaz, her birine gerekçe ekle.",
+   "yokla": {
+    "q": "Atina’da insan hakkı neden yoktur?",
+    "c": "Hak insana değil yurttaşa aittir; Site yurttaştan önce gelir; köle, metek ve kadın siyasal haktan yoksundur."
+   }
+  },
+  {
+   "id": "b6",
    "ad": "Sofistler: devlet insan eseridir",
    "k": [
     3
@@ -469,6 +712,14 @@
       "**Orta sınıfların** görüşünü taşır.",
       "Eşitler arası **sözleşme**, sonraki **toplum sözleşmesinin** habercisidir."
      ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Koşullar:** MÖ 5. yüzyıl ortası Atina demokrasisi; söz mecliste ve mahkemede güçtür _(genel bilgi)_. Sofist (**sophos**: bilge) para karşılığı ders verir; yöneltilen eleştiri budur (“bilgi arabulucusu”).",
+      "**Karakter:** insan **bencildir**, çıkarına bakar; bireyi yüceltir, **otoriteyi tartışmaya açar**; köleliği, demokrasiyi, kadının yerini sorgular.",
+      "_Hukuk Felsefesi notundan:_ yasa (**nomos**) uzlaşımdır, doğadan (**physis**) ayrılır. Adalet Thrasymakhos’ta güçlünün işine gelendir."
+     ]
     }
    ],
    "kanun": [],
@@ -476,14 +727,14 @@
     "İkinci grup da devleti insan yapısı sayar; ayrılık kaynağın **kuvvet** mi **sözleşme** mi olduğundadır."
    ],
    "kanca": "Birinci sözleşir, ikinci ezer.",
-   "sinav": "“Sofistlerin devletin kaynağına ilişkin iki görüşünü karşılaştırınız.”",
+   "sinav": "Sınavda böyle soruldu (2011): toplumsal koşullar → düşünüşün özellikleri → klasik düşünüş içindeki yeri → devlet tezleri.",
    "yokla": {
     "q": "Toplum sözleşmesinin en eski izi kimde?",
     "c": "Protagoras’ın temsil ettiği birinci grup Sofistlerde: eşitler arası sözleşme."
    }
   },
   {
-   "id": "b5",
+   "id": "b7",
    "ad": "Sokrates: bilgi, uzmanlık, yasa",
    "k": [
     3
@@ -528,6 +779,40 @@
        "Toplum çıkarı kişiden önce gelir"
       ]
      ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Protagoras",
+      "Sokrates ve sonrası"
+     ],
+     "sat": [
+      [
+       "**Bilgi**",
+       "Duyudan gelir, **göreli**",
+       "Akılla bulunur, **ortak gerçek** vardır"
+      ],
+      [
+       "**Ahlak**",
+       "Genel bir ahlak yok",
+       "Herkes için geçerli iyi; **erdem bilgidir**"
+      ],
+      [
+       "**Devlet**",
+       "İnsanların **sözleşmesi**",
+       "Toplum çıkarı önce gelir; Platon ve Aristoteles’te **doğal bütün**"
+      ],
+      [
+       "**Kim yönetir?**",
+       "Eşitler: **demokrasi**",
+       "**Bilenler**: uzmanlık"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Devletin kaynağı, üç cevap:** Polis anlayışında **doğa**, Sofistlerde **insan iradesi** (sözleşme ya da kuvvet), Platon’da **ihtiyaç ve işbirliği**."
     }
    ],
    "kanun": [],
@@ -535,7 +820,7 @@
     "Sokrates demokrasiye karşıdır ama aristokrasinin doğuştan üstünlüğünü de savunmaz; ölçüt **bilgidir**."
    ],
    "kanca": "Bil, öğret, uy.",
-   "sinav": "“Sokrates’in Sofistlere yakın ve karşıt yönlerini belirtiniz.”",
+   "sinav": "Sınavda böyle soruldu (2013): “Protagoras pasajını Sokrates’le başlayan karşı hareketin devlet anlayışıyla karşılaştırınız.”",
    "yokla": {
     "q": "Sokrates neden kaçmadı?",
     "c": "İyi yurttaş, yasalar adil olmasa da yasalara uyar."
@@ -545,6 +830,169 @@
  "hap": [
   {
    "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Vize 28.01.2025 · II. Öğretim Tek · Soru 1 · Vize 31.10.2017 · II. Öğretim · Soru 1 (2 kez soruldu)",
+   "b": "b4",
+   "baslik": "Atina’da iktidara katılma",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Atina Polisinde, demokrasi döneminde yurttaşlar hangi kurumlar vasıtasıyla siyasi iktidarın kullanılmasına katılır? Kurumların özelliklerini açıkla.",
+     "cevap": [
+      "**Giriş:** Atina demokrasisi **doğrudan** demokrasidir; yurttaş temsilci seçmez, iktidarı **bizzat** kullanır.",
+      "**Ekklesia (Ecclesia):** bütün yurttaşların **agorada** toplandığı halk meclisi. En üstün ve sınırsız yetkilidir; karar **çoğunlukla**, herkes eşit söz hakkıyla (**isegoria**).",
+      "**Boule** _(genel bilgi, kitap notunda yok)_: on kabileden kurayla 50’şer kişi, **500’ler Konseyi**; gündemi hazırlar, günlük işleri yürütür.",
+      "**Heliaia** _(genel bilgi)_: kurayla belirlenen **6.000** yurttaştan kurulan halk mahkemesi; yargı da halkın elindedir.",
+      "**Magistralar:** memurlar **kura ve sırayla** gelir. Kura makamı herkese açar, **hizipleşmeyi** önler, egemenliğin **devredilmezliğini** gösterir. Komutanlar (strategos) seçilir _(genel bilgi)_.",
+      "**Güvenceler** _(genel bilgi)_: **ücret** yoksulun katılmasını sağlar; **ostrakismos** tehlikeli görülen kişiyi 10 yıl uzaklaştırır.",
+      "**Bitiş:** 350.000 kişiden yalnız **40–45.000**’i yurttaştır; bu yüzden sistem doğrudan ama **azınlık demokrasisidir**."
+     ],
+     "dikkat": "Soru iki şey ister: kurumlar **ve özellikleri**. Her kuruma üye, yöntem, görev yaz."
+    }
+   ],
+   "akil": "Karar–hazırlık–yargı–yürütme."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Çift · Soru 1 · Vize 17.11.2011 · I. Öğretim Çift (2 kez soruldu)",
+   "b": "b5",
+   "baslik": "Beş kavram: özgürlükten insan haklarına",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Antik Yunan’da, siyasi pratikte ve felsefede a) özgürlük, b) eşitlik, c) hukuk, d) iktidarın ve devletin kaynağı, e) insan hakları nasıl algılanmıştır?",
+     "cevap": [
+      "**Giriş:** Yunan’da değer kişiye değil **yurttaşa** aittir; kavramların hepsi Site içinde anlam kazanır.",
+      "**a) Özgürlük:** önce **köle olmamak**; sonra siyasete katılmak ve yasaya **eşitlik içinde boyun eğmek**.",
+      "**b) Eşitlik:** yalnız yurttaşlar arasında; yasa önünde, göreve ve yasa yapımına katılmada. Köle, metek, kadın dışarıda.",
+      "**c) Hukuk:** **yasaların üstünlüğü** Site’yi baskıdan korur. Polis anlayışında doğal düzene, Sofistlerde **insan iradesine** dayanır.",
+      "**d) Kaynak:** pratikte yurttaşlar topluluğu; felsefede **doğa** (Aristoteles), **ihtiyaç** (Platon), **sözleşme ya da kuvvet** (Sofistler).",
+      "**e) İnsan hakları:** yoktur; **yurttaş hakkı** vardır. Evrensel eşitlik fikri ancak **Stoa** ile gelir.",
+      "**Bitiş:** özgürlük devlete karşı değil devletin içindedir; yine de anayasal yönetim ve yasaya saygının temeli burada atılır."
+     ],
+     "dikkat": "Harfleri kâğıda da koy; “gerekçeli” dediği için her harfe bir “çünkü” ekle."
+    }
+   ],
+   "akil": "Yurttaş varsa hak var."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Tek · Soru 1",
+   "b": "b2",
+   "baslik": "İyonya ve Elea",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İlk düşünürlerin (İyonya ve Elea okulları) ilgi alanı ve temel sorunsalı nedir? Çözümlemeleri siyaset felsefesinde hangi sonuçları doğurmuştur? Devlet teorisi bakımından önemi nedir?",
+     "cevap": [
+      "**Giriş** _(bütün cevap genel bilgi, kitap notunda yok)_: ilk düşünürler evreni **mitosla değil akılla** açıklar.",
+      "**İyonya:** Thales, Anaksimandros, Anaksimenes; soru **arkhe**, yani ana madde. Doğa kendi yasasıyla açıklanır. Herakleitos’ta değişimi **logos** yönetir.",
+      "**Elea:** Parmenides, Zenon; soru **varlık**. Gerçek olan bir ve değişmezdir; duyu yanıltır, akıl gösterir.",
+      "**Siyasi sonuçlar:** otorite akılla sorgulanır; evrendeki düzen kentin düzenine örnek olur; yasa **doğadan mı insandan mı** sorusu doğar.",
+      "**Devlet teorisi:** bu soruyu **Sofistler** devlete taşır; değişmez varlık **Platon’un idealarını**, logos **Stoa’nın doğal yasasını** hazırlar.",
+      "**Bitiş:** önemleri devlet kuramı yazmalarında değil, onu mümkün kılan **akılcı düşünüşü** başlatmalarındadır."
+     ],
+     "dikkat": "Üç alt soru var; üçüne de ayrı paragraf aç."
+    }
+   ],
+   "akil": "Mitos → logos → nomos."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Tek · Soru 2",
+   "b": "b7",
+   "baslik": "Protagoras’a karşı Sokrates",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Protagoras’ın “insan her şeyin ölçüsüdür” pasajını Sokrates’le başlayan karşı tepki hareketinin devlet anlayışı ile karşılaştır.",
+     "cevap": [
+      "**Giriş:** pasaj **göreliliği** savunur: bilgi duyudan gelir, genel ahlak yoktur. Sokrates tam bu noktaya karşı çıkar.",
+      "**Bilgi:** Protagoras’ta kişiye göre değişir ↔ Sokrates’te **akılla ortak gerçeğe** ulaşılır; **erdem bilgidir**.",
+      "**Devletin kaynağı:** Protagoras’ta eşitler arası **sözleşme**, insan eseri ↔ Sokrates’le başlayan çizgide **toplum çıkarı** önce gelir; Platon ve Aristoteles’te devlet doğal ihtiyaçtan doğar.",
+      "**Yönetim:** Protagoras’ta eşitlik ve **demokrasi** ↔ Sokrates’te **bilgeler yönetimi**; kura, dümenciyi kurayla seçmektir.",
+      "**Yasa:** Protagoras’ta sözleşmenin kuralı, değişebilir ↔ Sokrates’te adil olmasa da **uyulması gereken** bağ (MÖ 399).",
+      "**Bitiş:** ilk çizgi toplum sözleşmesine ve demokrasiye, ikinci çizgi **ideal devlet** arayışına açılır."
+     ],
+     "dikkat": "Ortak noktayı da yaz: ikisi de erdemin **öğretilebildiğini** kabul eder."
+    }
+   ],
+   "akil": "Göreli ↔ ortak gerçek."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Vize 17.11.2011 · I. Öğretim Tek · Soru 1",
+   "b": "b5",
+   "baslik": "Polis’te insan hakları var mı?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Sabine ve Dahl pasajlarını (çağdaş siyasi düşüncenin kökeni Şehir Devleti; özgür yetişkin erkeklerin yönetime doğrudan katılması) yorumlayarak “Antik Yunan Polis’inde insan hakları” sorunsalını tartış.",
+     "cevap": [
+      "**Giriş:** iki pasaj birlikte okunur: ilkelerin **kökeni** Polis’tir (Sabine), ama özne yalnız **özgür yetişkin erkektir** (Dahl).",
+      "**Lehte:** adalet, özgürlük, **anayasal yönetim**, yasaya saygı burada doğar; yurttaş yönetime **doğrudan** katılır.",
+      "**Aleyhte:** 350.000 kişiden 40–45.000’i yurttaştır; **köle** üretim aracıdır, **metek** yurttaş haklarından yoksundur, **kadının** siyasal hakkı yoktur.",
+      "**Asıl neden:** Site yurttaştan **önce** gelir; devlete karşı ileri sürülecek bir hak düşünülmez. Özgürlük **katılmaktır**.",
+      "**Kırılma:** evrensel insan fikri Site çökünce, **Stoa’nın Kosmopolis’iyle** gelir.",
+      "**Bitiş:** Polis’te **insan hakkı değil yurttaş hakkı** vardır; ama insan haklarının siyasal dili orada kurulmuştur."
+     ],
+     "dikkat": "Pasajları özetleme, tartış: bir lehte, bir aleyhte paragraf."
+    }
+   ],
+   "akil": "Yurttaş hakkı ≠ insan hakkı."
+  },
+  {
+   "id": "h6",
+   "tur": "cikmis",
+   "kaynak": "Vize 17.11.2011 · I. Öğretim Tek · Soru 2",
+   "b": "b6",
+   "baslik": "Sofistler: koşullar, karakter, tezler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Sofist akımı belirleyen koşulları göz önünde tutarak düşünüşün temel karakteristiklerini, klasik düşünüş içindeki yerini ve devlet teorisiyle ilgili temel tezlerini açıkla.",
+     "cevap": [
+      "**Giriş:** Sofizm MÖ 5. yüzyıl Atina’sında doğar; tek okul değil, düşünür gruplarıdır; Antik Çağ’ın **aydınlanmasıdır**.",
+      "**Koşullar:** demokrasi yurttaştan konuşmayı ve ikna etmeyi ister _(genel bilgi)_; **orta sınıflar** yükselir. Sofist para karşılığı ders verir.",
+      "**Karakter:** “**insan her şeyin ölçüsüdür**”; bireycilik, görelilik, otoritenin tartışılması. **Erdem eğitimle** kazanılır; doğuştan üstünlük yıkılır.",
+      "**Klasik düşünüş içindeki yer:** Polis’te toplum **doğaldır**, kurulmaz; Sofistlerde devlet **insan yapısıdır**. Sokrates ve Platon buna tepkidir.",
+      "**Tez 1 (Protagoras):** eşitler arası **sözleşme** → eşitlik ve demokrasi. **Tez 2:** **kuvvet** → güçlünün yasası, doğal kölelik.",
+      "**Bitiş:** ilk tez **toplum sözleşmesinin**, ikincisi gücün hukuku görüşünün habercisidir."
+     ],
+     "dikkat": "İki grubu tek görüş gibi yazma."
+    }
+   ],
+   "akil": "Koşul → karakter → yer → iki tez."
+  },
+  {
+   "id": "h7",
+   "tur": "cikmis",
+   "kaynak": "Final 08.01.2014 · Çift · Soru 1",
+   "b": "b7",
+   "baslik": "Devletin, toplumun, hukukun kaynağı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Antik Yunan döneminin genel düşünce yapısında devletin, toplumun ve hukukun kaynağı nedir?",
+     "cevap": [
+      "**Giriş:** egemen anlayışa göre kaynak **doğadır**; toplum kurulmaz, yalnız **düzenlenir**.",
+      "**Toplum:** insan tek başına yetmez; aile, köy ve Site doğal olarak gelişir (**Aristoteles**: siyasal hayvan). Platon **ihtiyaç ve işbirliğini** vurgular.",
+      "**Devlet:** Site doğal, **örgütlü** ve dinî bir bütündür; yurttaştan önce gelir.",
+      "**Hukuk:** adil düzen yalnız Polis’te sağlanır; yasayı yurttaşlar yapar, ama yasa **doğal düzene** uygun olmalıdır.",
+      "**Karşı ses:** **Sofistler** üçünü de insan iradesine bağlar (sözleşme ya da kuvvet); **Epiküros** devleti sözleşmenin ürünü sayar.",
+      "**Bitiş:** ana çizgi doğallıktır; sözleşmeci çizgi azınlıkta kalır ama modern çağa uzanır."
+     ],
+     "dikkat": "“Genel düşünce yapısı” dediği için önce doğal toplumu yaz, Sofistleri istisna olarak ekle."
+    }
+   ],
+   "akil": "Kural doğa, istisna sözleşme."
+  },
+  {
+   "id": "h8",
    "tur": "not",
    "kaynak": "Sınav özeti notu · Model cevaplı soru",
    "b": "b1",
@@ -566,7 +1014,7 @@
    "akil": "4 kavram → 2 ikilem → 2 kısım → 2 yüz."
   },
   {
-   "id": "h2",
+   "id": "h9",
    "tur": "not",
    "kaynak": "Sınav özeti notu · Kapsamlı not, Kendini sına 3",
    "b": "b1",
@@ -584,140 +1032,138 @@
     }
    ],
    "akil": "Belkemiği + bütün."
-  },
-  {
-   "id": "h3",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · Kendini sına 6 ve 9",
-   "b": "b1",
-   "baslik": "Yasayla düzenleme",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "“Yasal düzenleme yalnızca hakkı tanır, onu sınırlamaz.” Değerlendir.",
-     "cevap": [
-      "**Yanlış.** Her düzenleme bir **tanımlama ve sınırlama** da getirir.",
-      "Hakların yasayla düzenlenmesi yine de **hukuk devletinin temel ilkesidir**."
-     ],
-     "dikkat": "İki cümleyi birlikte yaz; biri eksik kalırsa cevap yarımdır."
-    }
-   ],
-   "akil": "Tanır, tanımlar, sınırlar."
-  },
-  {
-   "id": "h4",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · Kendini sına 1",
-   "b": "b2",
-   "baslik": "Site Devleti",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Polis’i tanımla; neden otoriter bir kimliğe bürünmediğini açıkla.",
-     "cevap": [
-      "**Tanım:** belirli toprakta kurulmuş **siyasal, sosyal, askerî, ekonomik** bütün; aynı zamanda **dinî** birim.",
-      "**Özellikler:** doğal toplum, örgütlü birlik, yasaların üstünlüğü, din birliği ve erdem, adil düzen.",
-      "**Neden baskıcı değil:** **yasaların üstünlüğü**. Kuralları yurttaşlar yapar; bağlılık hukuk düzeni içindedir."
-     ],
-     "dikkat": "Site’nin yurttaştan önce geldiğini de yaz."
-    }
-   ],
-   "akil": "Site önce, yasa üstte."
-  },
-  {
-   "id": "h5",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · Kendini sına 2; Genel tekrar 2",
-   "b": "b3",
-   "baslik": "Atina demokrasisi",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "“Atina demokrasisi halk egemenliğine ve eşitliğe dayanır.” Doğru mu?",
-     "cevap": [
-      "**Yanlış.** Yunan Sitelerinde **halk egemenliğinden** söz edilemez.",
-      "**Sayı:** 350.000 nüfusta **40–45.000** yurttaş; köle, metek ve kadın siyasal haktan yoksun.",
-      "**Nitelik:** katılım **doğrudandır** (Ecclesia, kura), ama **azınlık demokrasisidir**.",
-      "**Köken:** demos + kratos; ilk uygulama MÖ 5. yüzyıl Atina’sı."
-     ],
-     "dikkat": "Doğrudan ile eşit aynı şey değildir."
-    }
-   ],
-   "akil": "Doğrudan ama azınlık."
-  },
-  {
-   "id": "h6",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · Kendini sına 3",
-   "b": "b4",
-   "baslik": "Sofistlerin iki görüşü",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Sofistlerin devletin kaynağına ilişkin iki görüşünü karşılaştır.",
-     "cevap": [
-      "**Ortak:** devlet doğal değil, **insan yapısıdır**.",
-      "**Birinci grup (Protagoras):** eşitler arası **sözleşme**; sonuç eşitlik ve demokrasi.",
-      "**İkinci grup:** **kuvvet**; yasa güçlünün yasası, efendi–köle ayrımı doğal.",
-      "**Önem:** ilk görüş **toplum sözleşmesinin** habercisidir."
-     ],
-     "dikkat": "Polis anlayışındaki “doğal toplum”la farkı bir cümleyle belirt."
-    }
-   ],
-   "akil": "Sözleşme ↔ kuvvet."
-  },
-  {
-   "id": "h7",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · s. Sofistler ve Sokrates",
-   "b": "b5",
-   "baslik": "Sokrates’in yeri",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Sokrates’in yönetim ve yasa anlayışını, Sofistlerle ilişkisini belirterek açıkla.",
-     "cevap": [
-      "**Yönetim:** **bilgeler yönetimi**, entelektüel elitizm; kuraya karşı **dümenci** benzetmesi.",
-      "**Yasa:** yazılı ve yazısız; **yönetenler de uyar**. Yurttaş, adil olmasa da yasaya uyar (MÖ 399).",
-      "**Yakınlık:** erdem öğretilebilir, aristokrasinin tekelinde değildir.",
-      "**Karşıtlık:** toplum çıkarı önce gelir, akılla ortak gerçeğe ulaşılır, çoğunluk yönetimi reddedilir."
-     ],
-     "dikkat": "Yazılı eseri olmadığını, onu üç kişinin aktardığını ekle."
-    }
-   ],
-   "akil": "Bilen yönetsin, herkes uysun."
   }
  ],
  "dene": [
   {
    "id": "t1",
-   "kaynak": "Sınav özeti notu · Kendini sına 2",
-   "b": "b3",
+   "kaynak": "Vize 28.01.2025 · II. Öğretim Tek · Soru 1 · Vize 31.10.2017 · II. Öğretim · Soru 1 (2 kez soruldu)",
+   "b": "b4",
    "zor": 2,
    "olay": "",
-   "s": "Atina demokrasisinin niteliğini değerlendir.",
+   "s": "Atina’da yurttaşlar siyasi iktidara hangi kurumlarla katılır?",
    "c": [
     {
-     "x": "Katılım doğrudandır: yurttaş Ecclesia’da oy verir, kurayla göreve gelir. Ama 350.000 kişiden yalnız 40–45 bini yurttaştır. Kadın, köle ve metek siyasal haktan yoksundur; bu nedenle azınlık demokrasisidir.",
+     "x": "Yurttaş iktidarı bizzat kullanır. Ekklesia’da eşit söz hakkıyla çoğunluk kararı verir; Boule gündemi hazırlar, Heliaia yargılar. Memurlar kura ve sırayla gelir. Ama yurttaş 350.000 kişinin 40–45 binidir: azınlık demokrasisi.",
      "d": true,
-     "n": "Doğrudan niteliği ve dışlananları birlikte gösterir."
+     "n": "Dört kurumu, yöntemi ve sınırı birlikte yazar."
     },
     {
-     "x": "Katılım doğrudandır ve egemenlik [[bütün halkındır]]. Yurttaşlar Ecclesia’da oy verir, memurlar kurayla belirlenir. Kölelerin dışarıda kalması sistemin eşitlikçi niteliğini etkilemez; Atina tam bir halk egemenliği örneğidir.",
+     "x": "Yurttaş iktidarı [[seçtiği temsilciler]] eliyle kullanır. Bu temsilciler Ekklesia’da toplanıp yasa yapar; Boule onları denetler, Heliaia yargılar. Memurlar seçimle gelir. Yurttaş 350.000 kişinin 40–45 binidir: temsilî demokrasi.",
      "d": false,
-     "n": "Yunan Sitelerinde halk egemenliğinden söz edilemez."
+     "n": "Ekklesia yurttaşların bizzat katıldığı meclistir; temsil yoktur."
     },
     {
-     "x": "Atina’da yurttaşlar kararları [[seçtikleri temsilciler]] aracılığıyla alır. 350.000 kişiden 40–45 bini oy kullanır. Ecclesia bu temsilcilerin toplandığı meclistir; bu yüzden sistem temsilî bir azınlık demokrasisidir.",
+     "x": "Yurttaş iktidarı bizzat kullanır. Ekklesia’da çoğunluk kararı verir; ama [[Heliaia bu yasaları anayasaya aykırı bulup iptal eder]]. Memurlar kura ve sırayla gelir. Bu denetim Atina’yı anayasal bir demokrasi yapar.",
      "d": false,
-     "n": "Ecclesia yurttaşların bizzat katıldığı meclistir; temsil yoktur."
+     "n": "Anayasaya üstünlük tanınmaz; aykırılık iddiası yalnız uyarı işlevi görür."
     }
    ]
   },
   {
    "id": "t2",
-   "kaynak": "Sınav özeti notu · Kendini sına 3",
-   "b": "b4",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Çift · Soru 1 · Vize 17.11.2011 · I. Öğretim Çift (2 kez soruldu)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Antik Yunan’da özgürlük nasıl algılanır?",
+   "c": [
+    {
+     "x": "Özgürlük önce köle olmamaktır. Yurttaş için ayrıca siyasete katılmak ve eşitlik içinde yasaya boyun eğmektir. Sınırını yasa çizer; bu yüzden özgürlük devlete karşı değil, Site’nin içinde yaşanır.",
+     "d": true,
+     "n": "İki yönü ve Site bağını kurar."
+    },
+    {
+     "x": "Özgürlük, bireyin [[Site’ye karşı ileri sürdüğü dokunulmaz alandır]]. Yurttaş yasayı kendi vicdanına aykırı bulursa ona uymaz. Sınırını yasa değil kişi çizer; bu yüzden özgürlük devletin dışında yaşanır.",
+     "d": false,
+     "n": "Site yurttaştan önce gelir; özgürlüğün sınırını yasa çizer."
+    },
+    {
+     "x": "Özgürlük bütün insanların [[doğuştan sahip olduğu]] eşit bir haktır. Köle ile metek de bu haktan yararlanır, yalnız meclise giremez. Solon’un işkenceyi yasaklaması bütün insanları kapsayan bu anlayışın sonucudur.",
+     "d": false,
+     "n": "Hak yalnız yurttaşındır; kölenin hiçbir hakkı yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Tek · Soru 1",
+   "b": "b2",
+   "zor": 3,
+   "olay": "",
+   "s": "İyonya ve Elea okullarının devlet teorisi bakımından önemi nedir?",
+   "c": [
+    {
+     "x": "İyonya ana maddeyi, Elea değişmez varlığı arar; ikisi de evreni mitosla değil akılla açıklar. Böylece kentin düzeni de sorgulanabilir olur. Sofistler yasanın kaynağını tartışır, Platon değişmez ölçüyü arar.",
+     "d": true,
+     "n": "Doğa felsefesini siyasal sonuca bağlar."
+    },
+    {
+     "x": "İyonya ve Elea düşünürleri [[ilk devlet kuramlarını yazar]]. İyonya demokrasiyi, Elea monarşiyi savunur; ikisi de iktidarı tanrılara bağlar. Sofistler ve Platon bu iki hazır modeli yalnız geliştirir.",
+     "d": false,
+     "n": "İlgi alanları doğa ve varlıktır; önemleri akılcı düşünüşü başlatmalarıdır."
+    },
+    {
+     "x": "İyonya değişmez varlığı, Elea ana maddeyi arar. İkisi de [[bilginin duyudan geldiğini]] ve genel doğru bulunmadığını savunur. Böylece devlet insan sözleşmesi sayılır; Platon da bu göreliliği sürdürür.",
+     "d": false,
+     "n": "Okullar ters yazılmış; görelilik Protagoras’ındır, Platon ona karşıdır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Tek · Soru 2",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Protagoras ile Sokrates’in devlet anlayışını karşılaştır.",
+   "c": [
+    {
+     "x": "Protagoras’ta doğru kişiye göre değişir; devlet eşitlerin sözleşmesidir, sonuç demokrasidir. Sokrates ortak gerçeğe akılla ulaşılacağını söyler; toplum çıkarını öne alır, kurayı reddeder, yönetimi bilenlere verir.",
+     "d": true,
+     "n": "Bilgi anlayışından yönetim biçimine geçer."
+    },
+    {
+     "x": "Protagoras’ta doğru kişiye göre değişir; devlet eşitlerin sözleşmesidir. Sokrates de [[bu göreliliği kabul eder]], yalnız erdemin doğuştan geldiğini savunur. Bu nedenle yönetimi soylulara bırakır ve kurayı över.",
+     "d": false,
+     "n": "Sokrates göreliliği reddeder; erdem öğretilebilir, kuraya karşıdır."
+    },
+    {
+     "x": "Protagoras’ta doğru kişiye göre değişir; bu yüzden [[devlet kuvvetle kurulur]] ve yasa güçlünündür. Sokrates ise ortak gerçeği savunur; devleti eşitler arası sözleşmeye bağlar ve yönetimi çoğunluğa verir.",
+     "d": false,
+     "n": "Kuvvet görüşü ikinci gruba aittir; sözleşme ve demokrasi Protagoras’ındır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Vize 17.11.2011 · I. Öğretim Tek · Soru 1",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Antik Yunan Polis’inde insan haklarından söz edilebilir mi?",
+   "c": [
+    {
+     "x": "Hayır, yurttaş haklarından söz edilir. Özgürlük ve katılma yalnız özgür yetişkin erkek yurttaşındır; köle, metek ve kadın dışarıdadır. Site yurttaştan önce gelir. Yine de anayasal yönetim ilkeleri burada doğar.",
+     "d": true,
+     "n": "Yargı, gerekçe ve miras birlikte."
+    },
+    {
+     "x": "Evet. Katılım doğrudan olduğu için [[bütün insanlar eşit haklara sahiptir]]. Kölelik yalnız ekonomik bir ilişkidir, kişinin hukuki durumunu etkilemez. Dahl da Atina’yı bu yüzden evrensel hakların beşiği sayar.",
+     "d": false,
+     "n": "Pasaj yalnız özgür yetişkin erkeklerden söz eder; kölenin hakkı yoktur."
+    },
+    {
+     "x": "Hayır, çünkü Polis’te [[yasa düzeni yoktur]] ve yöneticinin sözü son sözdür. Yurttaş hiçbir karara katılamaz; Site bu nedenle baskıcı bir devlettir. Çağdaş düşünceye bıraktığı bir ilke de bulunmaz.",
+     "d": false,
+     "n": "Polis yasaların üstünlüğüne ve katılıma dayanır; mirası büyüktür."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Vize 17.11.2011 · I. Öğretim Tek · Soru 2",
+   "b": "b6",
    "zor": 2,
    "olay": "",
    "s": "Birinci grup Sofistlere göre devletin temeli nedir?",
@@ -740,9 +1186,9 @@
    ]
   },
   {
-   "id": "t3",
+   "id": "t7",
    "kaynak": "Sınav özeti notu · Sokrates",
-   "b": "b5",
+   "b": "b7",
    "zor": 2,
    "olay": "",
    "s": "Sokrates neden ölüm cezasına uydu? Bunun devlet kuramındaki anlamı nedir?",
@@ -765,77 +1211,27 @@
    ]
   },
   {
-   "id": "t4",
-   "kaynak": "Sınav özeti notu · Kendini sına 6 ve 9",
-   "b": "b1",
+   "id": "t8",
+   "kaynak": "Final 08.01.2014 · Çift · Soru 1",
+   "b": "b7",
    "zor": 1,
    "olay": "",
-   "s": "Hak ve özgürlüklerin yasayla düzenlenmesinin iki sonucu nedir?",
+   "s": "Yunan düşüncesinin genel çizgisinde devletin kaynağı nedir?",
    "c": [
     {
-     "x": "Yasayla düzenleme hukuk devletinin temel ilkesidir ve hakkı güvenceye alır. Ama her düzenleme bir tanımlama ve sınırlama da getirir. Bu yüzden iktidar ile hak birlikte incelenir.",
+     "x": "Kaynak doğadır. İnsan kendine yetmez; toplum kurulmaz, yalnız düzenlenir. Site bu gelişmenin doğal sonucudur ve yurttaştan önce gelir. Sofistler istisnadır: onlara göre devlet insan yapısıdır.",
      "d": true,
-     "n": "Güvence ve sınırlama yüzünü birlikte yazar."
+     "n": "Kuralı ve istisnayı ayırır."
     },
     {
-     "x": "Yasayla düzenleme hukuk devletinin temel ilkesidir. Yasa [[hakkı yalnız tanır, sınırlamaz]]. Sınırlama ancak Anayasa Mahkemesi kararıyla gelir; bu yüzden ders yalnız mahkeme kararlarını inceler.",
+     "x": "Kaynak [[insanların yaptığı sözleşmedir]]. İnsan doğada özgürdür; Site’yi haklarını korumak için kurar. Bu genel çizginin tek istisnası Sofistlerdir: onlara göre devlet doğanın kendiliğinden verdiği düzendir.",
      "d": false,
-     "n": "Her düzenleme sınırlama da getirir; ders teoriyi de inceler."
+     "n": "Genel çizgi doğallıktır; sözleşme Sofistlerin görüşüdür."
     },
     {
-     "x": "Yasayla düzenleme hakkı ortadan kaldırır; bu nedenle [[hukuk devletine aykırıdır]]. Haklar yalnız doğal hukukla korunur. Ders bu yüzden devleti ve kişiyi iki ayrı konu sayar.",
+     "x": "Kaynak [[tanrının koyduğu yazılı yasadır]]. Yurttaş yasayı değiştiremez, yalnız uygular. Site bu yüzden doğal değil ilahi bir kuruluştur. Sofistler de aynı görüştedir; yalnız yorum yetkisini kendilerinde görürler.",
      "d": false,
-     "n": "Düzenleme hukuk devletinin gereğidir; iki konu bir bütündür."
-    }
-   ]
-  },
-  {
-   "id": "t5",
-   "kaynak": "Sınav özeti notu · Kapsamlı not, Kendini sına 1",
-   "b": "b2",
-   "zor": 2,
-   "olay": "",
-   "s": "Polis neden baskıcı bir devlet sayılmaz?",
-   "c": [
-    {
-     "x": "Çünkü [[birey Site’den önce gelir]] ve ona karşı hak ileri sürebilir. Yasalar yalnız yurttaşın çıkarını korur. Site, yurttaşların isteğiyle kurulmuş gevşek bir ortaklıktır.",
-     "d": false,
-     "n": "Site yurttaştan önce gelir ve doğal, örgütlü bir bütündür."
-    },
-    {
-     "x": "Çünkü yasalar üstündür ve onları yurttaşlar yapar. Site yurttaştan önce gelir, ama bağlılık kişiye değil hukuk düzeninedir. Bu bağ Site’yi otoriterlikten korur.",
-     "d": true,
-     "n": "Gerekçe yasaların üstünlüğüdür."
-    },
-    {
-     "x": "Çünkü [[anayasa meclisin üstündedir]] ve bir mahkeme onu korur. Meclis anayasaya aykırı yasa çıkaramaz. Bu anayasal üstünlük, yurttaşı Site’nin baskısından güvenceye alır.",
-     "d": false,
-     "n": "Anayasaya üstünlük tanınmaz; meclisi yalnız önceden çıkmış yasalar engeller."
-    }
-   ]
-  },
-  {
-   "id": "t6",
-   "kaynak": "Sınav özeti notu · Sokrates",
-   "b": "b5",
-   "zor": 3,
-   "olay": "",
-   "s": "Sokrates ile Sofistlerin birleştiği ve ayrıldığı noktayı yaz.",
-   "c": [
-    {
-     "x": "Birleşirler: [[ikisi de demokrasiyi savunur]] ve memurların kurayla seçilmesini ister. Ayrılırlar: Sokrates erdemin doğuştan geldiğini, Sofistler ise eğitimle kazanıldığını söyler. Fark yalnız erdem konusundadır.",
-     "d": false,
-     "n": "Sokrates demokrasiye ve kuraya karşıdır; erdemi öğretilebilir sayar."
-    },
-    {
-     "x": "Birleşirler: gerçek kişiden kişiye değişir ve [[kişisel çıkar toplumdan önce gelir]]. Ayrılırlar: Sokrates eser bırakmıştır, Sofistler bırakmamıştır. Yönetim konusunda aralarında fark bulunmaz.",
-     "d": false,
-     "n": "Sokrates’te toplum çıkarı önce gelir, ortak gerçek vardır; eser bırakmamıştır."
-    },
-    {
-     "x": "Birleşirler: erdem öğretilebilir ve aristokrasinin tekelinde değildir. Ayrılırlar: Sokrates toplum çıkarını önce tutar, akılla ortak gerçeğe ulaşılacağını söyler ve kura ile çoğunluğu reddeder.",
-     "d": true,
-     "n": "Tek yakınlık ve asıl karşıtlıklar yerinde."
+     "n": "Site doğal bir bütündür; yasayı yurttaşlar yapar."
     }
    ]
   }
@@ -843,6 +1239,109 @@
  "kartlar": [
   {
    "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Vize 28.01.2025 · II. Öğretim Tek · Soru 1 · Vize 31.10.2017 · II. Öğretim · Soru 1 (2 kez soruldu)",
+   "b": "b4",
+   "on": "Atina’da yurttaş iktidara hangi kurumlarla katılır?",
+   "arka": [
+    "Ekklesia: karar, çoğunluk, isegoria.",
+    "Boule: 500 kişi, gündem. Heliaia: halk mahkemesi.",
+    "Magistralar: kura ve sıra.",
+    "Doğrudan ama azınlık demokrasisi (40–45.000 / 350.000)."
+   ],
+   "hatirla": "Karar–hazırlık–yargı–yürütme"
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Çift · Soru 1 · Vize 17.11.2011 · I. Öğretim Çift (2 kez soruldu)",
+   "b": "b5",
+   "on": "Antik Yunan’da özgürlük, eşitlik ve insan hakları?",
+   "arka": [
+    "Özgürlük: köle olmamak + katılmak + yasaya uymak.",
+    "Eşitlik: yalnız yurttaşlar arasında.",
+    "İnsan hakkı yok, yurttaş hakkı var; evrensellik Stoa ile."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Çift · Soru 1 · Vize 17.11.2011 · I. Öğretim Çift (2 kez soruldu)",
+   "b": "b5",
+   "on": "Antik Yunan’da hukukun ve iktidarın kaynağı?",
+   "arka": [
+    "Pratikte yasayı yurttaşlar yapar; yasalar üstündür.",
+    "Felsefede doğa, ihtiyaç ya da (Sofistlerde) sözleşme ve kuvvet."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Tek · Soru 1",
+   "b": "b2",
+   "on": "İyonya ve Elea neyi sorar, devlet teorisine katkısı ne?",
+   "arka": [
+    "İyonya: arkhe, ana madde. Elea: değişmez varlık.",
+    "Mitostan logosa geçiş: düzen akılla sorgulanır.",
+    "Sonuç: yasa doğadan mı, insandan mı?"
+   ],
+   "hatirla": "Genel bilgi"
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Vize 20.11.2013 · I. Öğretim Tek · Soru 2",
+   "b": "b7",
+   "on": "Protagoras ↔ Sokrates: bilgi, devlet, yönetim?",
+   "arka": [
+    "Göreli bilgi ↔ akılla ortak gerçek.",
+    "Sözleşme ↔ toplum çıkarı önce.",
+    "Demokrasi ↔ bilgeler yönetimi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "cikmis",
+   "kaynak": "Vize 17.11.2011 · I. Öğretim Tek · Soru 1",
+   "b": "b5",
+   "on": "Polis’te insan hakları var mı?",
+   "arka": [
+    "Hayır: insan hakkı değil yurttaş hakkı.",
+    "Köle, metek, kadın dışarıda; Site yurttaştan önce.",
+    "Ama anayasal yönetimin dili burada kurulur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Vize 17.11.2011 · I. Öğretim Tek · Soru 2",
+   "b": "b6",
+   "on": "Sofistlerin devlet teorisine ilişkin tezleri?",
+   "arka": [
+    "Devlet insan yapısıdır.",
+    "1. grup: eşitler arası sözleşme → demokrasi.",
+    "2. grup: kuvvet → güçlünün yasası."
+   ],
+   "hatirla": "Sözleşir / ezer"
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Final 08.01.2014 · Çift · Soru 1",
+   "b": "b7",
+   "on": "Yunan’da devletin, toplumun, hukukun kaynağı?",
+   "arka": [
+    "Genel çizgi: doğa; toplum kurulmaz, düzenlenir.",
+    "İstisna: Sofistler, insan iradesi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
    "tur": "not",
    "kaynak": "Sınav özeti notu · ezber",
    "b": "b1",
@@ -854,31 +1353,7 @@
    "hatirla": "4 + 2"
   },
   {
-   "id": "k2",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b1",
-   "on": "Metodun iki yüzü?",
-   "arka": [
-    "Teori: tarihsel gelişim.",
-    "Uygulama: AYM kararları."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k3",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b1",
-   "on": "İlhan Akın’ın iki konusu?",
-   "arka": [
-    "Devlet Doktrinleri.",
-    "Kişinin devlete karşı korunması."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k4",
+   "id": "k10",
    "tur": "not",
    "kaynak": "Sınav özeti notu · ezber",
    "b": "b1",
@@ -890,10 +1365,10 @@
    "hatirla": "Ödevleri unutma"
   },
   {
-   "id": "k5",
+   "id": "k11",
    "tur": "not",
    "kaynak": "Sınav özeti notu · ezber",
-   "b": "b2",
+   "b": "b3",
    "on": "Polis’in beş özelliği?",
    "arka": [
     "Doğal toplum, örgütlü birlik, yasaların üstünlüğü.",
@@ -902,22 +1377,10 @@
    "hatirla": "D-Ö-Y-D-A"
   },
   {
-   "id": "k6",
+   "id": "k12",
    "tur": "not",
    "kaynak": "Sınav özeti notu · ezber",
-   "b": "b2",
-   "on": "Metek kimdir?",
-   "arka": [
-    "Özgür yabancı; yurttaşlık hakkı yok.",
-    "Zanaat ve ticaretle uğraşır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k7",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b2",
+   "b": "b3",
    "on": "Herodot’un sınıflaması ve ölçütü?",
    "arka": [
     "Monarşi, oligarşi, demokrasi.",
@@ -926,22 +1389,10 @@
    "hatirla": "Buluş değil, düzen"
   },
   {
-   "id": "k8",
+   "id": "k13",
    "tur": "not",
    "kaynak": "Sınav özeti notu · ezber",
-   "b": "b3",
-   "on": "Atina’da katılımın iki yolu?",
-   "arka": [
-    "Ecclesia: agorada halk meclisi, çoğunluk, isegoria.",
-    "Kura ve sıra ile memur seçimi."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b3",
+   "b": "b4",
    "on": "Atina’da nüfus ve yurttaş sayısı?",
    "arka": [
     "350.000 nüfus, 40–45.000 yurttaş.",
@@ -950,46 +1401,10 @@
    "hatirla": ""
   },
   {
-   "id": "k10",
+   "id": "k14",
    "tur": "not",
    "kaynak": "Sınav özeti notu · ezber",
-   "b": "b3",
-   "on": "Yunan’da siyasal özgürlük nedir?",
-   "arka": [
-    "Yasaya eşitlik içinde boyun eğmek.",
-    "Önce de köle olmamak."
-   ],
-   "hatirla": "Yasayla özgürlük"
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b4",
-   "on": "Protagoras’ın sözü ve anlamı?",
-   "arka": [
-    "“İnsan her şeyin ölçüsüdür.”",
-    "Kurumlar insan eseridir."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b4",
-   "on": "Sofistlerin iki grubu?",
-   "arka": [
-    "1: eşitler arası sözleşme → demokrasi.",
-    "2: kuvvet → adalet güçlünün çıkarı."
-   ],
-   "hatirla": "Sözleşir / ezer"
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b5",
+   "b": "b7",
    "on": "Dümenci benzetmesi kimin, neye karşı?",
    "arka": [
     "Sokrates; kurayla memur seçimine karşı.",
@@ -998,26 +1413,14 @@
    "hatirla": ""
   },
   {
-   "id": "k14",
+   "id": "k15",
    "tur": "not",
    "kaynak": "Sınav özeti notu · ezber",
-   "b": "b5",
+   "b": "b7",
    "on": "Sokrates’te iki tür yasa?",
    "arka": [
     "Yazılı: yönetenlerin yasaları.",
     "Yazısız: genel ahlak kuralları. Yönetenler de uyar."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Sınav özeti notu · ezber",
-   "b": "b5",
-   "on": "Sokrates’i kimler aktarır?",
-   "arka": [
-    "Ksenophon, Platon, Aristoteles.",
-    "Kendisi eser bırakmadı (MÖ 469–399)."
    ],
    "hatirla": ""
   }
