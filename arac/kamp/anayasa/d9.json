@@ -1,0 +1,1390 @@
+{
+ "id": "d9",
+ "no": 9,
+ "ad": "Kanun, olağanüstü hal ve kararname",
+ "alt": "Bir kanun yapım öyküsündeki hataları sayıyla bulacak, bir CBK'yi beş soruda, bir OHAL kararnamesini konu–süre–yer testinde sınayabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  23,
+  24,
+  25
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "149 kabul, 142 ret: kanun geçti mi?",
+   "x": "Genel Kurulda oylama bitiyor. 149 kabul, 142 ret, 7 çekimser. Kabuller açıkça fazla; Başkan “hayırlı olsun” diyor, salon alkışlıyor. Ama arka sırada bir hukuk öğrencisi başını sallıyor: “Bu kanun kabul edilmedi.” Kabul oyu ret oyundan fazlayken bir kanun nasıl geçmemiş olur?",
+   "c": "Karar yeter sayısının bir alt sınırı var: üye tamsayısının 1/4'ünün bir fazlası, yani 151 (md. 96)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "CBK çıkarılabilir mi? (md. 104/17)",
+   "adim": [
+    {
+     "s": "Yürütme yetkisine ilişkin mi?",
+     "e": "devam",
+     "h": "Çıkmaz"
+    },
+    {
+     "s": "Temel haklar, kişi hakları ya da siyasi haklar mı?",
+     "e": "Yasak",
+     "h": "devam"
+    },
+    {
+     "s": "Münhasır kanun alanı mı?",
+     "e": "Yasak",
+     "h": "devam"
+    },
+    {
+     "s": "Kanunda açıkça düzenlenmiş mi?",
+     "e": "Yasak",
+     "h": "Çıkar; çatışırsa kanun uygulanır, sonra kanun gelirse CBK hükümsüz"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Kanun teklif etme yetkisi kimindir?",
+    "o": [
+     "Yalnız milletvekillerinin",
+     "CB ve bakanların",
+     "CB ve milletvekillerinin",
+     "Komisyon başkanlarının"
+    ],
+    "a": 0,
+    "x": "Md. 88/1. Tek istisna bütçedir: CB sunar.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "bosluk",
+    "s": "600 üyeli TBMM en az ____ üyeyle toplanır.",
+    "a": "200",
+    "o": [
+     "151",
+     "200",
+     "301"
+    ],
+    "x": "Üye tamsayısının 1/3'ü (md. 96).",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Sayıyı işiyle eşleştir",
+    "c": [
+     [
+      "200",
+      "Toplantı"
+     ],
+     [
+      "151",
+      "En az karar"
+     ],
+     [
+      "301",
+      "Aynen kabul"
+     ],
+     [
+      "15 gün",
+      "CB'nin yayım süresi"
+     ]
+    ],
+    "x": "Kapı 200, kilit 151, geri dönüş 301.",
+    "b": "b1"
+   },
+   {
+    "id": "w4",
+    "t": "sira",
+    "s": "Kanunun yolunu diz",
+    "o": [
+     "Milletvekili teklifi",
+     "Komisyon",
+     "Genel Kurulda kabul",
+     "CB: 15 gün içinde yayım ya da iade"
+    ],
+    "x": "Aynen kabul edilirse ikinci iade yoktur.",
+    "b": "b1"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "Meclisin her kararına karşı AYM'de iptal davası açılabilir.",
+    "d": false,
+    "x": "Kural: denetim dışı. İstisna: dokunulmazlığın kaldırılması, üyeliğin düşürülmesi ve içtüzük değişikliği niteliğindeki kararlar.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Olağanüstü hali kim ilan eder?",
+    "o": [
+     "Bakanlar Kurulu",
+     "Milli Güvenlik Kurulu",
+     "Cumhurbaşkanı",
+     "TBMM Başkanı"
+    ],
+    "a": 2,
+    "x": "2017'den beri CB; en çok 6 ay, aynı gün TBMM onayına.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "OHAL'de masumiyet karinesi askıya alınabilir.",
+    "d": false,
+    "x": "Çekirdek alandadır; savaşta bile dokunulamaz (md. 15).",
+    "b": "b4"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Olağan KHK",
+     "OHAL KHK",
+     "Olağan CBK",
+     "OHAL CBK"
+    ],
+    "a": 2,
+    "x": "Meclis onayına sunulmayan tek tür olağan CBK'dir.",
+    "b": "b8"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Olağan CBK ile kanun çatışırsa ne olur?",
+    "o": [
+     "Sonraki tarihli olan uygulanır",
+     "Kanun uygulanır",
+     "CBK uygulanır",
+     "AYM'ye gitmek zorunludur"
+    ],
+    "a": 1,
+    "x": "Md. 104/17. TBMM aynı konuda kanun çıkarırsa CBK hükümsüz kalır.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kanunun yolculuğu",
+   "k": [
+    23
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Teklif yalnız milletvekilinden gelir; 200 toplanır, en az 151 karar verir, CB 15 günde yayımlar ya da bir kez geri gönderir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Aşama",
+      "Kural (600 üye)"
+     ],
+     "sat": [
+      [
+       "Teklif",
+       "Yalnız **milletvekili** (md. 88/1); CB ve bakanların teklif yetkisi yok, istisna **bütçe**"
+      ],
+      [
+       "Toplantı",
+       "Üye tamsayısının **1/3'ü: 200** (md. 96)"
+      ],
+      [
+       "Karar",
+       "Katılanların **salt çoğunluğu**; ama en az **151** (1/4 + 1)"
+      ],
+      [
+       "CB",
+       "**15 gün** içinde yayım ya da gerekçeli iade; aynen kabulde (**301**) yayımlar"
+      ],
+      [
+       "AYM",
+       "Şekil ve esas (md. 148/1); şekilde yalnız **son oylamanın** çoğunluğu (md. 148/2)"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Öyküde hatayı ara",
+     "adim": [
+      {
+       "b": "Kim?",
+       "x": "Teklif eden vekil mi"
+      },
+      {
+       "b": "Kaç?",
+       "x": "200 ve 151 var mı"
+      },
+      {
+       "b": "Ne zaman?",
+       "x": "15 günü say"
+      },
+      {
+       "b": "Kaç kez?",
+       "x": "İade yalnız bir kez"
+      },
+      {
+       "b": "Kabul?",
+       "x": "Aynen kabulde 301"
+      }
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "290 üye katılır, 148 kabul çıkar. Katılanların yarısı aşılmıştır, ama 151 yoktur: kanun kabul edilmemiştir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 87",
+     "b": "TBMM'nin görevleri",
+     "x": "Kanun koyma, değiştirme ve kaldırma yetkisi TBMM'nindir."
+    },
+    {
+     "m": "AY 88",
+     "b": "Teklif",
+     "x": "Kanun teklif etmeye milletvekilleri yetkilidir."
+    },
+    {
+     "m": "AY 96",
+     "b": "Yeter sayılar",
+     "x": "Toplantı üye tamsayısının 1/3'ü; karar katılanların salt çoğunluğu, ama 1/4'ün bir fazlasından az olamaz."
+    },
+    {
+     "m": "AY 89",
+     "b": "Yayım ve iade",
+     "x": "CB 15 günde yayımlar ya da gerekçesiyle geri gönderir; aynen kabul edilen kanunu yayımlar."
+    }
+   ],
+   "karistirma": [
+    "151 (ilk kabul için alt sınır) ≠ 301 (geri gönderilen kanunun aynen kabulü)."
+   ],
+   "kanca": "1/3 kapıyı açar, 1/4 + 1 kilitler.",
+   "sinav": "Çıkmış (30 p.): öyküdeki hataları bul, yalnız doğrusunu yaz.",
+   "yokla": {
+    "q": "196 üyeyle toplanan Genel Kurul kanun görüşebilir mi?",
+    "c": "Hayır; en az 200 üye gerekir (md. 96)."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Münhasır kanun alanı ve mahfuz alan tartışması",
+   "k": [
+    23
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Anayasanın kanunla düzenlenmesini öngördüğü konuya kararname giremez; yürütmeye ayrılmış bir saklı alan ise tartışmalıdır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Temel hakların** sınırlanması",
+      "**Vergi** ve mali yükümlülükler (md. 73)",
+      "**Memurların** özlük hakları",
+      "**Bütçe**; antlaşmaların **uygun bulunması**",
+      "**Suç ve cezaların** kanuniliği"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bu alanda kanun **temel esasları** ve **çerçeveyi** çizmelidir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yürütmeye verilen yetki",
+      "Nitelik (Tanör–Yüzbaşıoğlu)"
+     ],
+     "sat": [
+      [
+       "**Md. 73/4**: alt–üst sınır içinde oran değiştirme",
+       "İşlevsel olarak **yürütme** işlemi"
+      ],
+      [
+       "**Md. 167/2**: dış ticarette ek mali yükümlülük",
+       "İşlevsel olarak **yasama** işlemi"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Yalnız CBK'ye ayrılmış alan var mı?",
+     "sol": "Var (Gözler)",
+     "sag": "Yok (çoğunluk, AYM satır arası)",
+     "sat": [
+      [
+       "Dayanak",
+       "Md. 104/9, 106/son, 108/son, 118/son",
+       "Yasamanın genelliği"
+      ],
+      [
+       "Sonuç",
+       "Kanun bu dört konuya giremez",
+       "Yasama bu alanlara da girebilir"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 73",
+     "b": "Vergi ödevi",
+     "x": "Vergi kanunla konur, değiştirilir, kaldırılır; oran ve istisnalarda kanunun alt–üst sınırları içinde CB'ye yetki verilebilir."
+    },
+    {
+     "m": "AY 167/2",
+     "b": "Dış ticaret",
+     "x": "Dış ticareti düzenlemek için ek mali yükümlülük koyma yetkisi kanunla CB'ye verilebilir."
+    }
+   ],
+   "karistirma": [
+    "Münhasır kanun alanı (CBK giremez) ≠ mahfuz CBK alanı (kanun giremez iddiası)."
+   ],
+   "kanca": "Hak, vergi, memur, bütçe, antlaşma, ceza.",
+   "sinav": "",
+   "yokla": {
+    "q": "“Münhasıran” sözcüğü aranır mı?",
+    "c": "Hayır; Anayasanın “kanunla” demesi yeter (AYM)."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Meclis kararları, içtüzük, “kanun hükmünde”",
+   "k": [
+    23
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Meclis kararları kural olarak denetim dışıdır; içtüzük md. 96 sayılarıyla değişir ve AYM denetimindedir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "İşlem",
+      "AYM denetimi"
+     ],
+     "sat": [
+      [
+       "Meclis kararı (kural)",
+       "**Yok**"
+      ],
+      [
+       "Dokunulmazlığın **kaldırılması**, üyeliğin **düşürülmesi**",
+       "**Var** (md. 85)"
+      ],
+      [
+       "İçtüzük değişikliği niteliğinde karar",
+       "Denetlendi: AYM **“metnin adıyla bağlı değildir”**"
+      ],
+      [
+       "**İçtüzük**",
+       "**Var** (md. 148)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İçtüzük**: nitelikli çoğunluk aranmaz (**md. 96**). Tanör: **“sessiz anayasa”**; Can: **maddi anayasa normu**, ama anayasa düzeyinde değil."
+    },
+    {
+     "t": "p",
+     "x": "**“Kanun hükmünde”** düzey değil, **güç ve etki** anlatır (OHAL CBK, md. 119). Kanun–CBK çatışmasında kanunun uygulanması Sezer'e göre üst–alt ilişkisi değil **“çatışma çözüm hattı”**dır. AYM, CBK'nin hiyerarşideki yerini belirlememiştir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "İçtüzüğe “anayasa düzeyinde” yazma; “maddi anayasa normu” içeriğinin önemini anlatır."
+   ],
+   "kanca": "Ada değil niteliğe bak.",
+   "sinav": "",
+   "yokla": {
+    "q": "Hangi meclis kararları AYM'ye gider?",
+    "c": "Dokunulmazlığın kaldırılması, üyeliğin düşürülmesi; içtüzük değişikliği niteliğindekiler de denetlendi."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "OHAL ilanı ve md. 15 çekirdek alanı",
+   "k": [
+    24
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "OHAL hukuki bir rejimdir: CB ilan eder, TBMM denetler, çekirdek haklara hiçbir hâlde dokunulmaz.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "OHAL'in saati (md. 119)",
+     "adim": [
+      {
+       "b": "CB ilan eder",
+       "x": "En çok 6 ay; yurdun tamamı ya da bir bölgesi"
+      },
+      {
+       "b": "Aynı gün",
+       "x": "Resmî Gazete ve TBMM onayı"
+      },
+      {
+       "b": "TBMM",
+       "x": "Kısaltır, uzatır, kaldırır"
+      },
+      {
+       "b": "Uzatma",
+       "x": "CB'nin talebiyle her defasında en çok 4 ay; savaşta sınır yok"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sebepler**: savaş ve seferberlik; ayaklanma, kalkışma; bölünmezliği ya da anayasal düzeni hedef alan **yaygın şiddet**; kamu düzeninin **ciddi bozulması**; **tabii afet**, **salgın**; ağır **ekonomik bunalım**."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Yaşama hakkı** (savaş hukukuna uygun ölümler hariç)",
+      "**Maddi ve manevi bütünlük**",
+      "Din, vicdan, düşünce **açıklamaya zorlanmama**",
+      "Suç ve cezaların **geriye yürümemesi**",
+      "**Masumiyet karinesi**"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ek sınırlar: **uluslararası yükümlülükler** ve **ölçülülük** (“durumun gerektirdiği ölçüde”). İlan siyasi **yerindelik** kararıdır; yargı değil TBMM denetler (AYM, _Aydın Yavuz_)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 119",
+     "b": "Olağanüstü hal",
+     "x": "CB, sayılan hâllerde en çok altı ay için ilan eder; karar aynı gün yayımlanır ve TBMM onayına sunulur."
+    },
+    {
+     "m": "AY 15",
+     "b": "Hakların durdurulması",
+     "x": "Savaş, seferberlik ve olağanüstü hâlde haklar gereken ölçüde durdurulabilir; çekirdek haklara dokunulamaz."
+    }
+   ],
+   "karistirma": [
+    "2017 öncesi: ilan CB başkanlığında toplanan Bakanlar Kurulundaydı; md. 120–122 ve sıkıyönetim kalktı."
+   ],
+   "kanca": "6 ilan, 4 uzat, 5 çekirdek.",
+   "sinav": "",
+   "yokla": {
+    "q": "Md. 15'in çekirdek alanını say.",
+    "c": "Yaşama hakkı, maddi–manevi bütünlük, inanç ve düşünceyi açıklamaya zorlanmama, geriye yürümezlik, masumiyet karinesi."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "2017 öncesi: olağan KHK ve OHAL KHK",
+   "k": [
+    24
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Olağan KHK yetki kanununa, OHAL KHK doğrudan Anayasaya dayanırdı; ikisi de 2017'de kalktı ama sınavda karşılaştırılıyor.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Olağan KHK (md. 91)",
+      "OHAL KHK (md. 121, 122)"
+     ],
+     "sat": [
+      [
+       "Yetki",
+       "Bakanlar Kurulu + **yetki kanunu** (amaç, kapsam, ilke, süre, birden fazla KHK)",
+       "**CB başkanlığında** BK; yetki kanunu **yok**"
+      ],
+      [
+       "Konu",
+       "Temel, kişi ve siyasi haklar **yasak**; sosyal haklar olabilir; bütçe ve antlaşma olmaz",
+       "OHAL'in **gerekli kıldığı** konular; haklar da (**md. 15**); yer ve süre sınırı"
+      ],
+      [
+       "Usul",
+       "Yayım günü TBMM'ye; sunulmazsa **kalkar**; öncelik ve ivedilik",
+       "Aynı gün TBMM'ye; **30 gün** (komisyonda 20)"
+      ],
+      [
+       "Denetim",
+       "AYM: **şekil ve esas**",
+       "Md. 148: dava **açılamaz**"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Hangi kararname türü?",
+     "adim": [
+      {
+       "s": "Yetki kanunu şart mı?",
+       "e": "Olağan KHK",
+       "h": "devam"
+      },
+      {
+       "s": "TBMM onayına sunuluyor mu?",
+       "e": "OHAL KHK ya da OHAL CBK",
+       "h": "Olağan CBK"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kalıp hep aynıdır: **yetki – konu – usul – denetim**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 91 (mülga)",
+     "b": "Olağan KHK",
+     "x": "TBMM, yetki kanunuyla Bakanlar Kuruluna KHK çıkarma yetkisi verebilirdi; 2017'de kaldırıldı."
+    }
+   ],
+   "karistirma": [
+    "Bugün KHK çıkarılamaz. Soru “2017 öncesini dikkate alınız” diyorsa bu tabloyu yaz."
+   ],
+   "kanca": "YKUD: Yetki, Konu, Usul, Denetim.",
+   "sinav": "04.01.2018: iki KHK türünü dört başlıkta karşılaştır (30 p.).",
+   "yokla": {
+    "q": "Olağan KHK yayım günü TBMM'ye sunulmazsa?",
+    "c": "O gün yürürlükten kalkardı."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "AYM'nin OHAL içtihadı: 1991'den 2016'ya",
+   "k": [
+    24
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "AYM önce “gerçekten OHAL kararnamesi mi?” diye bakardı; 2016'da bundan döndü ve denetimi reddetti.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki karar",
+     "sol": "1991 (E. 1990/25)",
+     "sag": "2016 (E. 2016/167)",
+     "sat": [
+      [
+       "Yaklaşım",
+       "Niteliği AYM belirler",
+       "Lafza bağlı kalır"
+      ],
+      [
+       "Test",
+       "Konu, süre, yer",
+       "Yok"
+      ],
+      [
+       "Sınırı aşan",
+       "Yetki kanunsuz KHK sayılır, iptal",
+       "İnceleme yok"
+      ],
+      [
+       "Sonuç",
+       "Denetim yapılır",
+       "Yetkisizlikten ret"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kanunlaşmış** OHAL KHK'si artık kanundur: **md. 13'e** göre denetlenir."
+    },
+    {
+     "t": "p",
+     "x": "**Eleştiri**: AYM “metnin **adıyla** bağlı değildir” derken OHAL kararnamesinde **ada** bakmıştır. OHAL'le ilgisiz kararnamelerin onaylanıp kanunlaşması **“olağanüstü hal yasa koyuculuğu”**dur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 148/1",
+     "b": "Dava yasağı",
+     "x": "Olağanüstü hâl ve savaşta çıkarılan CBK'lerin şekil ve esas bakımından aykırılığı iddiasıyla AYM'de dava açılamaz."
+    }
+   ],
+   "karistirma": [
+    "Dava yasağı kararnameyedir; onaylanıp kanun olunca iptal davası açılır."
+   ],
+   "kanca": "1991 içine bakar, 2016 adına bakar.",
+   "sinav": "Çıkmış (15 p.): iki AYM kararını denetim açısından karşılaştır.",
+   "yokla": {
+    "q": "1991 testinin üç ölçütü?",
+    "c": "Konu, süre ve yer bakımından OHAL sınırları içinde mi?"
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Olağan CBK: md. 104/17 testi",
+   "k": [
+    25
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "CB yürütme yetkisine ilişkin konularda, yetki kanunu ve Meclis onayı olmadan CBK çıkarır; beş kural bu yetkiyi kanunun altında tutar.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Yürütme yetkisine** ilişkin olmalı.",
+      "**Temel**, **kişi** ve **siyasi** haklar düzenlenemez.",
+      "**Münhasır** kanun alanına giremez.",
+      "Kanunda **açıkça düzenlenen** konuya giremez.",
+      "Çatışmada **kanun** uygulanır; aynı konuda kanun çıkarsa CBK **hükümsüz** kalır."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Anayasanın CBK'ye bıraktığı konu",
+      "Madde"
+     ],
+     "sat": [
+      [
+       "Üst kademe yöneticilerin atanma usulü",
+       "104/9"
+      ],
+      [
+       "Bakanlıkların kuruluşu",
+       "106/son"
+      ],
+      [
+       "Devlet Denetleme Kurulu",
+       "108/son"
+      ],
+      [
+       "MGK Genel Sekreterliği",
+       "118/son"
+      ],
+      [
+       "Kamu tüzel kişiliği (kanunla ya da CBK ile)",
+       "123"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Denetim**: AYM'de iptal ve itiraz yolu açıktır, **bireysel başvuru** yoktur. Öncülü **md. 107** kararnamesiydi: yalnız Genel Sekreterlik."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 104/17",
+     "b": "Olağan CBK",
+     "x": "Yürütme konularında çıkarılır; hak, münhasır kanun ve açık kanun yasakları vardır; çatışmada kanun uygulanır, sonraki kanun CBK'yi hükümsüz kılar."
+    }
+   ],
+   "karistirma": [
+    "Sosyal ve ekonomik haklar 104/17'nin yasak listesinde sayılmaz; yine de münhasır alan ve açık kanun engeline bakılır."
+   ],
+   "kanca": "Hak yok, münhasır yok, açık kanun yok; çatışırsa kanun, gelirse kanun.",
+   "sinav": "Çıkmış (25 p.): CBK ile kanun ilişkisini belirleyen hükümler.",
+   "yokla": {
+    "q": "CBK testinin sırası?",
+    "c": "Yürütme konusu mu, yasak hak mı, münhasır alan mı, açık kanun var mı; sonra çatışma."
+   }
+  },
+  {
+   "id": "b8",
+   "ad": "OHAL CBK, AYM'nin tespitleri, yönetmelik",
+   "k": [
+    25
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "OHAL CBK'si kanun hükmündedir ve Meclis onayına gider; olağan CBK ise ne kanun hükmündedir ne onaya sunulur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki CBK",
+     "sol": "Olağan (md. 104/17)",
+     "sag": "OHAL (md. 119)",
+     "sat": [
+      [
+       "Konu",
+       "Yürütme yetkisine ilişkin",
+       "OHAL'in gerekli kıldığı; konu, süre, yer"
+      ],
+      [
+       "Temel haklar",
+       "Yasak",
+       "104/17 yasağı yok; md. 15 sınırı"
+      ],
+      [
+       "Değeri",
+       "Anayasada açık değil; çatışmada kanun",
+       "Kanun hükmünde"
+      ],
+      [
+       "TBMM",
+       "Onaya sunulmaz",
+       "Aynı gün; 3 ayda karar yoksa kendiliğinden kalkar"
+      ],
+      [
+       "AYM",
+       "İptal ve itiraz",
+       "Dava açılamaz; kanunlaşınca açılır"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**AYM'nin tespitleri**: önce **konu**, sonra **içerik** denetimi · CBK **asli** yetkidir · “kanunla” denen her konu **münhasırdır** · orada kanunla bile CBK'ye yetki verilemez.",
+      "CBK ile **kanun değiştirilemez** · alanı açıkça düzenleyen **KHK** de engeldir · hakları sınırlayan hükümler iptal edildi."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Yönetmelik** (md. 124): CB, bakanlıklar, kamu tüzel kişileri; kanun ve CBK'nin **uygulanması** için, onlara aykırı olmadan; denetim **idari yargıda**. **Tüzük** kalktı (md. 115); eskiler Geçici md. 21 ile geçerli. **“Karar”** bireysel işlemlerin adıdır, anayasal dayanağı yoktur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 119",
+     "b": "OHAL CBK",
+     "x": "OHAL'in gerekli kıldığı konularda çıkarılır; kanun hükmündedir, aynı gün Meclise sunulur, üç ay içinde karara bağlanmazsa kalkar."
+    },
+    {
+     "m": "AY 124",
+     "b": "Yönetmelik",
+     "x": "CB, bakanlıklar ve kamu tüzel kişileri kanun ve CBK'lerin uygulanması için çıkarır."
+    }
+   ],
+   "karistirma": [
+    "3 ay (OHAL CBK, yaptırımlı) ≠ 30 gün (OHAL KHK, yaptırımsız)."
+   ],
+   "kanca": "Yetki kanunu yalnız KHK'de · onay CBK'de yok · dava OHAL'de yok.",
+   "sinav": "Çıkmış: KHK ile CBK'yi dört başlıkta karşılaştır.",
+   "yokla": {
+    "q": "TBMM OHAL CBK'sini üç ay görüşmezse?",
+    "c": "Kendiliğinden yürürlükten kalkar (savaş ve mücbir sebeple toplanamama hariç)."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Soru 2 (30 p.) · kanun yapım öyküsü",
+   "b": "b1",
+   "baslik": "Hatalı öykü: yalnız doğruyu yaz",
+   "olay": "CB 1 Haziran 2023'te bir tasarıyı TBMM'ye iletir. Genel Kurul 196 üyeyle müzakereye başlar. Son oylama: 149 kabul, 142 ret, 7 çekimser. CB kanunu 17 Haziran'da geri gönderir; aynen kabul edilince ikinci kez iade eder. Üçüncü büyük parti grubu 24 Temmuz'da şekil ve esastan “somut norm denetimine” gider; daha sonra bir zabıt kâtibinin iddiası üzerine mahkeme “soyut norm denetimi” yoluyla AYM'ye başvurur.",
+   "sorular": [
+    {
+     "s": "Kanun yapımındaki hatalar (1–5)?",
+     "kural": "Md. 88/1 teklif; md. 96 yeter sayılar; md. 89 yayım ve iade.",
+     "uygula": "CB teklif edemez, yalnız milletvekili eder. 196 değil en az 200 üye. 149 değil en az 151 kabul. Son gün 16 Haziran'dır, 17'si geçtir. Aynen kabul edilen kanun ikinci kez iade edilemez.",
+     "sonuc": "Beş hata: teklif, 200, 151, 15 gün, tek iade.",
+     "dikkat": "Her satırı “hatalı kelime → doğrusu → madde” diye yaz."
+    },
+    {
+     "s": "Norm denetimindeki hatalar (6–10)?",
+     "kural": "Md. 150/1 dava yetkisi; md. 148/2 şekil denetimi; md. 152/1 itiraz.",
+     "uygula": "Dava en çok üyeli iki grubundur. Parti grubu şekilden dava açamaz; şekil süresi 10 gündür. Grubun başvurusu soyut denetimdir. Kâtip taraf değildir; mahkeme re'sen ya da taraf iddiasıyla başvurur. Mahkemenin başvurusu somut denetimdir.",
+     "sonuc": "Beş hata daha: iki grup, şekil yasağı ve 10 gün, soyut, taraf, somut.",
+     "dikkat": "Bu bölüm ikinci dönem konusudur; vizede ilk beşi öncelikli."
+    }
+   ],
+   "akil": "200 – 151 – 15 – 1."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "04.01.2018 I. Öğretim · Soru 1 (20 p.)",
+   "b": "b8",
+   "baslik": "Olağan KHK ile CBK",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Yetki, konu, usul, denetim bakımından karşılaştır.",
+     "cevap": [
+      "Yetki: KHK Bakanlar Kurulunundur ve yetki kanunu ister; CBK CB'nindir, yetki kanunu istemez.",
+      "Konu: ikisinde de temel, kişi ve siyasi haklar yasak. KHK'de olumlu edim gerektiren sosyal haklar düzenlenebilirdi. CBK ayrıca münhasır alana ve açık kanun alanına giremez.",
+      "Usul: KHK yayım günü TBMM'ye sunulur, sunulmazsa kalkar; CBK onaya tabi değildir.",
+      "Denetim: ikisi de AYM'nin şekil ve esas denetimindedir."
+     ],
+     "dikkat": "Sorulduğu tarihte KHK yürürlükteydi, CBK henüz başlamamıştı; bugün yalnız CBK var."
+    }
+   ],
+   "akil": "Yetki kanunu var/yok, onay var/yok."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "04.01.2018 II. Öğretim · Soru 2 (30 p.)",
+   "b": "b5",
+   "baslik": "Olağan ve OHAL KHK (2017 öncesi)",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Yalnız 2017 öncesini dikkate alarak karşılaştır.",
+     "cevap": [
+      "Yetki: olağan → BK + yetki kanunu (md. 91). OHAL → CB başkanlığında BK, dayanak 121/3 ve 122/2.",
+      "Konu: olağan → hak yasağı, bütçe ve antlaşma yasağı. OHAL → gerekli kılınan konular; haklar da, md. 15 ve OHAL Kanunu çerçevesinde; sebep, yer ve süre sınırı.",
+      "Usul: olağan → yayım günü TBMM, öncelik ve ivedilik. OHAL → aynı gün TBMM; komisyon 20, Genel Kurul 30 gün.",
+      "Denetim: olağan → AYM şekil ve esas. OHAL → md. 148 yasağı; eski içtihat sınırı aşanı iptal etti, sonra yetkisizlikle reddetti."
+     ],
+     "dikkat": "Bugünkü karşılıkları: md. 104/17 ve 119."
+    }
+   ],
+   "akil": "YKUD kalıbı."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Final 2016 · Soru 3 + 2016-17 Büt. Yıllık · Soru 5 (20 p.)",
+   "b": "b6",
+   "baslik": "OHAL KHK: usul ve AYM denetimi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "OHAL KHK nasıl çıkarılır, AYM denetler mi?",
+     "cevap": [
+      "Önce OHAL ilan edilmiş olmalı; sebebe bağlı işlemdir. CB başkanlığında BK çıkarır, yetki kanunu gerekmez.",
+      "RG'de yayımlanır, aynı gün TBMM'ye sunulur; ret kanunuyla kalkar ya da kanunlaşır.",
+      "Konu: OHAL'in gerekli kıldığı konular; haklar da düzenlenebilir, md. 15 ve ölçülülük sınırdır.",
+      "Kural: şekil ve esastan dava açılamaz (md. 148). Eski içtihat konu, yer ve süre testini yapardı; 2016'da AYM yetkisizlikle reddetti."
+     ],
+     "dikkat": "2016 finalinin anahtarı eski içtihadı anlatır; sen dönüşü de yaz. Bugün OHAL'i CB ilan eder, kararname CBK'dir ve 3 aylık yaptırım vardır."
+    }
+   ],
+   "akil": "İlan → KHK → TBMM → test → ret."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Olay II · Soru 6 (15 p.)",
+   "b": "b6",
+   "baslik": "İki AYM kararını karşılaştır",
+   "olay": "AYM, E. 1990/25, K. 1991/1: “OHAL'in gerekli kıldığı konularda” çıkarılıp çıkarılmadığını belirlemek zorunludur. AYM, E. 2016/167, K. 2016/160: md. 148 karşısında esasa geçilerek denetim mümkün değildir.",
+   "sorular": [
+    {
+     "s": "Kararlar denetim açısından nasıl ayrılır?",
+     "kural": "Md. 148: olağanüstü dönem kararnamelerine karşı dava açılamaz.",
+     "uygula": "1991: yasak yalnız gerçek OHAL KHK'sini kapsar; AYM konu, yer ve süreye bakar, taşmayı olağan KHK usulüne tabi sayar. 2016: AYM niteliği kendisinin belirleyeceği içtihattan döner.",
+     "sonuc": "1991'de denetim yapılır, 2016'da istem yetkisizlikten reddedilir.",
+     "dikkat": "Bugün aynı yasak OHAL CBK'si için md. 148'de sürer."
+    }
+   ],
+   "akil": "Önce nitelik ↔ yalnız lafız."
+  },
+  {
+   "id": "h6",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Metin · Soru 2 (25 p.)",
+   "b": "b7",
+   "baslik": "Olağan dönem düzenleyici işlemler: önce ve sonra",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "2017 öncesi ve sonrasını ayrı ayrı değerlendir.",
+     "cevap": [
+      "Önce: BK'nin yetki kanununa dayanan KHK'si (md. 91); tek asli alan md. 107 (CB Genel Sekreterliği); Danıştay incelemeli tüzük; yönetmelik.",
+      "Sonra: md. 91 ve 107 kalktı; md. 104/17 ile CBK geldi. Yetki kanunu ve onay yok, AYM denetimi var. Tüzük kalktı; yönetmeliği CB, bakanlıklar ve kamu tüzel kişileri çıkarır.",
+      "Kanunla ilişki: onaylanan KHK kanun düzeyindeydi; CBK kanunu değiştiremez, çatışmada kanun uygulanır.",
+      "Tartışma: 104/9, 106, 108, 118 konularının özerk alan olup olmadığında uzlaşı yoktur."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "KHK + tüzük gitti, CBK geldi."
+  },
+  {
+   "id": "h7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Soru 3 (25 p.)",
+   "b": "b7",
+   "baslik": "CBK ile kanun ilişkisi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "CBK ile kanun arasındaki ilişkiyi belirleyen hükümler nelerdir?",
+     "cevap": [
+      "Konu: CBK yürütme yetkisine ilişkin olur; temel, kişi ve siyasi hakları düzenleyemez.",
+      "Münhasır kanun alanında ve kanunda açıkça düzenlenen konuda çıkarılamaz.",
+      "Farklı hüküm varsa kanun uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz kalır.",
+      "OHAL CBK'si 104/17'nin ikinci cümlesine bağlı değildir; kanun hükmündedir, aynı gün Meclise sunulur, üç ayda karara bağlanmazsa kalkar (md. 119)."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Üç yasak, iki üstünlük, bir istisna."
+  },
+  {
+   "id": "h8",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Konu 14",
+   "b": "b8",
+   "baslik": "Bölgesel OHAL ve taşan kararname",
+   "olay": "CB yalnız bir bölgede 6 aylık OHAL ilan eder. OHAL CBK ile (a) bölgede gözaltı süresini uzatır, (b) ülke genelinde ve süresiz olarak bir meslek kanununu değiştirir, (c) şüphelilerin dinî inançlarını açıklamaya zorlanmasına izin verir. TBMM üç ay görüşmez. Bir vekil ilana ve kararnameye karşı AYM'ye gitmek ister.",
+   "sorular": [
+    {
+     "s": "Hükümler sınırlar içinde mi?",
+     "kural": "Md. 119: OHAL'in gerekli kıldığı konu; konu, süre, yer. Md. 15: çekirdek alan.",
+     "uygula": "(a) bölgede, süreyle ve gerekçeye bağlıysa içindedir. (b) konu, süre ve yer sınırını aşar. (c) çekirdek alana girer.",
+     "sonuc": "(b) ve (c) Anayasaya aykırıdır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kararname hâlâ yürürlükte mi?",
+     "kural": "Üç ay içinde karara bağlanmayan OHAL CBK kendiliğinden kalkar (md. 119).",
+     "uygula": "TBMM üç ay gündeme almamıştır.",
+     "sonuc": "Yürürlükten kalkmıştır.",
+     "dikkat": "OHAL KHK döneminde bu yaptırım yoktu."
+    },
+    {
+     "s": "AYM'de dava açılır mı?",
+     "kural": "Md. 148: OHAL CBK'sine karşı dava yok. İlan yerindelik kararıdır, TBMM denetler.",
+     "uygula": "Kararname kanunlaşmamıştır.",
+     "sonuc": "İkisine de dava açılamaz; kanunlaşsaydı kanuna açılırdı.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Konu–süre–yer · çekirdek · 3 ay · 148."
+  },
+  {
+   "id": "h9",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Konu 13",
+   "b": "b7",
+   "baslik": "Merkez Bankası ve cetvel CBK'si",
+   "olay": "CBK, öğretim üyelerinin Merkez Bankası Meclisi üyesi olabileceğini düzenler; md. 130/9 bu konunun kanunla düzenlenmesini öngörür. Aynı CBK yeni bir kuruluşu 5018 sayılı Kanun'daki cetvele ekler. Altı ay sonra TBMM aynı konuyu kanunla düzenler.",
+   "sorular": [
+    {
+     "s": "Birinci hüküm geçerli mi?",
+     "kural": "Münhasır kanun alanında CBK çıkarılamaz; Anayasanın “kanunla” demesi yeter.",
+     "uygula": "Md. 130/9 “kanunla” demektedir; 62 sayılı CBK bu gerekçeyle iptal edildi.",
+     "sonuc": "Anayasaya aykırıdır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Cetvele ekleme?",
+     "kural": "CBK ile kanun değiştirilemez (AYM, E. 2018/155).",
+     "uygula": "Kanunun cetveline ekleme yapmak kanunu değiştirmektir.",
+     "sonuc": "Aykırıdır.",
+     "dikkat": ""
+    },
+    {
+     "s": "“Asli yetkidir, kanun gerekmez” savı ve sonraki kanun?",
+     "kural": "Aslilik özerklik değildir. TBMM aynı konuda kanun çıkarırsa CBK hükümsüz olur.",
+     "uygula": "AYM CBK'yi asli sayar ama her konu kanunla düzenlenebilir.",
+     "sonuc": "Sav tutmaz; kanunla birlikte CBK hükümsüz kalır.",
+     "dikkat": "Denetim: iptal ve itiraz; bireysel başvuru yok."
+    }
+   ],
+   "akil": "“Kanunla” = münhasır."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Çıkmış · Soru 2 (kanun yapım öyküsü)",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Genel Kurulda 298 üye oy kullanır: 149 kabul, 142 ret, 7 çekimser.",
+   "s": "Kanun kabul edilmiş midir?",
+   "c": [
+    {
+     "x": "Kabul edilmiştir. Toplantı yeter sayısı olan 200 aşılmıştır ve [[kabul oyları ret oylarından fazladır]]. Md. 96 karar için yalnız katılanlar arasında çoğunluk aradığından çekimserler hesaba katılmaz.",
+     "d": false,
+     "n": "Karar yeter sayısı ayrıca 151'in altına inemez."
+    },
+    {
+     "x": "Kabul edilmemiştir. Toplantı yeter sayısı olan 200 vardır, ama karar yeter sayısı üye tamsayısının dörtte birinin bir fazlasından, yani 151'den az olamaz (md. 96). 149 kabul oyu yetmez.",
+     "d": true,
+     "n": "İki yeter sayıyı ayırır, alt sınırı uygular."
+    },
+    {
+     "x": "Kabul edilmemiştir. Kanunların kabulü için [[üye tamsayısının salt çoğunluğu olan 301 oy gerekir]] (md. 96). 149 oy bu sayının çok altında kaldığından Başkanın kabul açıklaması sonuç doğurmaz.",
+     "d": false,
+     "n": "301, geri gönderilen kanunun aynen kabulünde aranır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Çıkmış · Soru 3",
+   "b": "b7",
+   "zor": 2,
+   "olay": "CB, yürütme teşkilatına ilişkin bir konuyu CBK ile düzenler. Bir yıl sonra TBMM aynı konuda kanun çıkarır.",
+   "s": "CBK'nin durumu nedir?",
+   "c": [
+    {
+     "x": "[[İki düzenleme birlikte yürürlükte kalır]]; aralarında farklılık varsa sonraki tarihli olan uygulanır. CBK asli bir yetkiye dayandığından ancak CB tarafından ya da AYM kararıyla kaldırılabilir (md. 104/17).",
+     "d": false,
+     "n": "Sonraki kanun CBK'yi hükümsüz kılar."
+    },
+    {
+     "x": "[[Kanun Anayasaya aykırı olur]]. Yürütme teşkilatı yalnız CBK'ye ayrılmış bir alandır ve AYM bu mahfuz alanı açıkça kabul etmiştir; TBMM ancak CB'nin izniyle bu konuda düzenleme yapabilir.",
+     "d": false,
+     "n": "Mahfuz alan yalnız bir görüştür; AYM ve çoğunluk yasamanın girebileceğini kabul eder."
+    },
+    {
+     "x": "CBK hükümsüz hâle gelir. Md. 104/17'ye göre TBMM aynı konuda kanun çıkarırsa kararname kalkar; farklı hüküm bulunan ara dönemde de kanun uygulanır. Yasamanın genelliği korunmuştur.",
+     "d": true,
+     "n": "İki üstünlük kuralını da yazar."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "04.01.2018 I. Öğretim · Soru 1",
+   "b": "b8",
+   "zor": 3,
+   "olay": "",
+   "s": "Olağan KHK ile olağan CBK arasındaki temel farklar nelerdir?",
+   "c": [
+    {
+     "x": "KHK yetki kanunu isterdi ve yayım günü TBMM'ye sunulurdu; CBK ikisini de istemez. İkisinde de temel, kişi ve siyasi haklar yasaktır; CBK ayrıca münhasır alana ve açık kanun alanına giremez.",
+     "d": true,
+     "n": "Yetki, usul ve konu farkını birlikte verir."
+    },
+    {
+     "x": "KHK yetki kanunu isterdi, CBK istemez. Buna karşılık [[ikisi de yayım günü TBMM onayına sunulur]] ve üç ay içinde karara bağlanmazsa kendiliğinden yürürlükten kalkar; konu yasakları bakımından fark yoktur.",
+     "d": false,
+     "n": "Olağan CBK onaya sunulmaz; üç ay kuralı OHAL CBK'sine aittir."
+    },
+    {
+     "x": "KHK yetki kanunu isterdi, CBK istemez. Asıl fark denetimdedir: [[KHK AYM'nin denetimine tabiyken CBK'ye karşı dava açılamaz]]; md. 148 bu yasağı bütün Cumhurbaşkanlığı kararnameleri için koymuştur.",
+     "d": false,
+     "n": "Yasak yalnız olağanüstü dönem CBK'leri içindir."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Çıkmış · Olay II · Soru 6",
+   "b": "b6",
+   "zor": 3,
+   "olay": "2017 öncesinde bir OHAL KHK'si, OHAL bölgesi dışında da uygulanacak hüküm içermektedir.",
+   "s": "1991 içtihadına göre AYM ne yapar?",
+   "c": [
+    {
+     "x": "İstemi reddeder. Md. 148 olağanüstü dönem kararnamelerine dava yasağı koymuştur; [[AYM kararnamenin adına bakar]] ve içeriğini incelemeden yetkisizlik kararı verir. Taşma ancak TBMM'ce giderilir.",
+     "d": false,
+     "n": "Bu 2016 içtihadıdır; 1991'de AYM niteliği kendisi belirler."
+    },
+    {
+     "x": "Denetler. Yer sınırını aşan hüküm gerçek bir OHAL KHK'si değildir; dava yasağından yararlanamaz. AYM onu yetki kanunu bulunmayan bir KHK sayar ve bu nedenle Anayasaya aykırı bulur.",
+     "d": true,
+     "n": "Testi ve iptal gerekçesini tam kurar."
+    },
+    {
+     "x": "Denetler. [[Bütün OHAL KHK'leri kanun gibi md. 13'e göre incelenir]]; AYM hükmün ölçülü olup olmadığına bakar. Yer sınırının aşılması ölçüsüzlüğün işareti sayıldığından iptal kararı verir.",
+     "d": false,
+     "n": "Md. 13 denetimi, kanunlaşmış OHAL KHK'si için söz konusudur."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Son tekrar olayı · Konu 14",
+   "b": "b4",
+   "zor": 2,
+   "olay": "OHAL sırasında çıkarılan bir CBK, şüphelilerin dinî inançlarını açıklamaya zorlanabileceğini öngörür.",
+   "s": "Bu hüküm Anayasaya uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. OHAL CBK'si [[104/17'deki hak yasağına bağlı olmadığından]] bütün temel hakları sınırlayabilir. Tek şart, tedbirin OHAL süresiyle sınırlı kalması ve TBMM onayına aynı gün sunulmasıdır.",
+     "d": false,
+     "n": "104/17 yasağı yok, ama md. 15 çekirdek alanı bağlar."
+    },
+    {
+     "x": "Uygun değildir. OHAL CBK'si [[temel haklara ilişkin hiçbir düzenleme yapamaz]] (md. 104/17). Bu nedenle inanç özgürlüğü kadar gözaltı süresine ilişkin hükümler de baştan geçersiz sayılmalıdır.",
+     "d": false,
+     "n": "OHAL CBK'si 104/17 yasağına tabi değildir; hüküm md. 15 yüzünden aykırıdır."
+    },
+    {
+     "x": "Uygun değildir. OHAL CBK'si 104/17'nin hak yasağına bağlı değildir, ama md. 15'in çekirdek alanıyla sınırlıdır. Kimse din, vicdan ve düşüncesini açıklamaya OHAL'de de zorlanamaz.",
+     "d": true,
+     "n": "Doğru sınırı (md. 15) bulur, yanlış sınıra dayanmaz."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Son tekrar olayı · Konu 13",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Anayasa bir konunun “kanunla” düzenleneceğini söylüyor, “münhasıran” demiyor. CB bu konuda CBK çıkarır.",
+   "s": "CBK geçerli midir?",
+   "c": [
+    {
+     "x": "Geçersizdir. AYM'ye göre münhasır kanun alanı için “münhasıran” sözcüğü aranmaz; Anayasanın “kanunla” demesi yeter. 62 sayılı CBK, md. 130/9 karşısında bu gerekçeyle iptal edilmiştir.",
+     "d": true,
+     "n": "AYM ölçütünü ve örnek kararı verir."
+    },
+    {
+     "x": "Geçerlidir. Md. 104/17 [[yalnız “münhasıran kanunla” denen konuları]] yasaklar. Anayasa bu sözcüğü kullanmadığına göre alan yürütmeye açıktır; TBMM sonradan kanun çıkarırsa CBK hükümsüz kalır.",
+     "d": false,
+     "n": "AYM sözcüğün geçmesini aramaz."
+    },
+    {
+     "x": "Geçersizdir. Ancak [[TBMM bir kanunla CB'ye yetki verseydi geçerli olurdu]]; çünkü münhasır kanun alanı yasamanın devredebileceği bir alandır ve eksiklik yetki kanunuyla giderilebilir.",
+     "d": false,
+     "n": "AYM: münhasır alanda kanunla bile CBK'ye yetki verilemez."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Notlar · Konu 14",
+   "b": "b4",
+   "zor": 1,
+   "olay": "",
+   "s": "Olağanüstü hal nasıl ilan edilir ve kim denetler?",
+   "c": [
+    {
+     "x": "[[CB başkanlığında toplanan Bakanlar Kurulu]] en çok altı ay için ilan eder. Karar aynı gün TBMM onayına sunulur; TBMM süreyi her defasında dört ay uzatabilir. İlanın denetimi de TBMM'dedir.",
+     "d": false,
+     "n": "2017 öncesi usul; bugün yalnız CB ilan eder."
+    },
+    {
+     "x": "Cumhurbaşkanı en çok altı ay için ilan eder. Karar aynı gün yayımlanır ve TBMM onayına sunulur; TBMM kısaltabilir, kaldırabilir, her defasında en çok dört ay uzatabilir. Yargı ilanı denetlemez.",
+     "d": true,
+     "n": "Yetkili, süre, onay ve denetimi eksiksiz verir."
+    },
+    {
+     "x": "Cumhurbaşkanı en çok altı ay için ilan eder. Karar aynı gün yayımlanır. [[İlana karşı AYM'de iptal davası açılabilir]]; TBMM ise yalnız bilgilendirilir ve süreyi en çok altı ay daha uzatabilir.",
+     "d": false,
+     "n": "İlan yerindelik kararıdır, TBMM onayına tabidir; uzatma dört aydır."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · S2 (30 p.)",
+   "b": "b1",
+   "on": "Kanun yapımında beş sayı/kural?",
+   "arka": [
+    "Teklif: yalnız milletvekili.",
+    "Toplantı 200, karar en az 151.",
+    "CB: 15 gün, tek iade.",
+    "Aynen kabul: 301."
+   ],
+   "hatirla": "200 – 151 – 15 – 1 – 301."
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · S2 (30 p.)",
+   "b": "b1",
+   "on": "149 kabul, 142 ret: kanun geçti mi?",
+   "arka": [
+    "Hayır.",
+    "En az 151 kabul gerekir (md. 96)."
+   ],
+   "hatirla": "1/4 + 1."
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · S3 (25 p.)",
+   "b": "b7",
+   "on": "Md. 104/17'nin beş kuralı?",
+   "arka": [
+    "Yürütme yetkisine ilişkin.",
+    "Temel, kişi, siyasi hak yok.",
+    "Münhasır alan yok.",
+    "Açık kanun yok.",
+    "Çatışmada kanun; sonraki kanun CBK'yi düşürür."
+   ],
+   "hatirla": "Üç yasak, iki üstünlük."
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "04.01.2018 I. Öğretim · S1",
+   "b": "b8",
+   "on": "Olağan KHK ile CBK'nin iki temel farkı?",
+   "arka": [
+    "Yetki kanunu: KHK'de var, CBK'de yok.",
+    "TBMM onayı: KHK'de var, CBK'de yok."
+   ],
+   "hatirla": "İkisi de AYM denetiminde."
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "04.01.2018 II. Öğretim · S2",
+   "b": "b5",
+   "on": "Olağan ve OHAL KHK: konu farkı?",
+   "arka": [
+    "Olağan: temel, kişi, siyasi haklar yasak.",
+    "OHAL: gerekli kılınan konular; haklar da, md. 15 sınırında."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "cikmis",
+   "kaynak": "04.01.2018 II. Öğretim · S2",
+   "b": "b5",
+   "on": "Yetki kanunu neleri gösterirdi?",
+   "arka": [
+    "Amaç, kapsam, ilkeler, süre.",
+    "Birden fazla KHK çıkarılıp çıkarılamayacağı."
+   ],
+   "hatirla": "Md. 91, mülga."
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Final 2016 · S3",
+   "b": "b6",
+   "on": "OHAL KHK'sini AYM denetler miydi?",
+   "arka": [
+    "Kural: hayır (md. 148).",
+    "1991: konu–süre–yer testi.",
+    "2016: yetkisizlikten ret."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Olay II · S6",
+   "b": "b6",
+   "on": "1991 ile 2016 kararının farkı?",
+   "arka": [
+    "1991: niteliği AYM belirler.",
+    "2016: lafza bağlı, esasa girmez."
+   ],
+   "hatirla": "İçine bakar / adına bakar."
+  },
+  {
+   "id": "k9",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Metin · S2",
+   "b": "b7",
+   "on": "2017'de hangi düzenleyici işlemler kalktı?",
+   "arka": [
+    "Olağan KHK (91), OHAL KHK, md. 107 kararnamesi, tüzük (115)."
+   ],
+   "hatirla": "Gelen: CBK ve OHAL CBK."
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 13",
+   "b": "b2",
+   "on": "Münhasır kanun alanından beş örnek?",
+   "arka": [
+    "Hakların sınırlanması.",
+    "Vergi.",
+    "Memur özlük hakları.",
+    "Bütçe ve antlaşma.",
+    "Suç ve ceza."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 13",
+   "b": "b2",
+   "on": "Mahfuz CBK alanı var mı?",
+   "arka": [
+    "Gözler: var; 104/9, 106/son, 108/son, 118/son.",
+    "Çoğunluk ve AYM'nin satır arası: yasama girebilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 13",
+   "b": "b3",
+   "on": "İçtüzük nasıl değişir, niteliği ne?",
+   "arka": [
+    "Md. 96 genel sayılarıyla; AYM denetler.",
+    "Tanör: sessiz anayasa. Can: maddi anayasa normu."
+   ],
+   "hatirla": "Anayasa düzeyinde değil."
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 14",
+   "b": "b4",
+   "on": "OHAL'in üç süresi?",
+   "arka": [
+    "İlan en çok 6 ay.",
+    "Uzatma her defasında en çok 4 ay.",
+    "OHAL CBK: 3 ayda karar."
+   ],
+   "hatirla": "6 – 4 – 3."
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 14",
+   "b": "b4",
+   "on": "Md. 15 çekirdek alanı?",
+   "arka": [
+    "Yaşama hakkı.",
+    "Maddi–manevi bütünlük.",
+    "İnancı açıklamaya zorlanmama.",
+    "Geriye yürümezlik.",
+    "Masumiyet karinesi."
+   ],
+   "hatirla": "Beş dokunulmaz."
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Konu 14",
+   "b": "b8",
+   "on": "OHAL CBK'sine karşı AYM'de dava?",
+   "arka": [
+    "Açılamaz (md. 148).",
+    "Onaylanıp kanunlaşınca kanuna karşı açılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Konu 13",
+   "b": "b7",
+   "on": "“Kanunla” sözü CBK için ne demek?",
+   "arka": [
+    "Münhasır alan: CBK yasak.",
+    "62 sayılı CBK bu yüzden iptal edildi (md. 130/9)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 14",
+   "b": "b8",
+   "on": "Yönetmeliği kim çıkarır, kim denetler?",
+   "arka": [
+    "CB, bakanlıklar, kamu tüzel kişileri (md. 124).",
+    "İdari yargı."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
