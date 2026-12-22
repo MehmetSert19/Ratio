@@ -236,7 +236,60 @@
    "yokla": {
     "q": "İşçi lehine kanundan ayrılan kayıt geçerli mi?",
     "c": "Evet; nisbi emredici hüküm yalnız aleyhe değişikliği yasaklar."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Ehliyet** ile **içerik** ayrı denetlenir. Ayırt etme gücü **nisbîdir**: kişi bir işlem için yetersiz, başka bir işlem için yeterli olabilir (TMK 13)."
+    },
+    {
+     "t": "p",
+     "x": "İçerik denetiminin ölçüleri:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçü",
+      "Nasıl belirlenir"
+     ],
+     "sat": [
+      [
+       "Emredici hüküm",
+       "Kanunda açıkça ya da hükmün **amacından** (kamu düzeni, ahlak, kişilik, zayıfı koruma)"
+      ],
+      [
+       "Kamu düzeni",
+       "Somut hüküm olmasa da uygulanır; içeriği zamanla değişir"
+      ],
+      [
+       "Ahlak",
+       "**Topluma mal olmuş** ahlak; çağdışı gelenek dikkate alınmaz"
+      ],
+      [
+       "Kişilik hakkı",
+       "Taahhüdün niteliği, süresi, yükün aşırılığı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kamu düzeni tartışmalıdır: **Hatemi**, kanuna aykırı olmayan bir şeyin kamu düzenine aykırı sayılamayacağını savunur; yazarlar bu yaklaşıma karşı çıkar. **Kanuna karşı hile** de emredici hükme aykırılıkla aynı yaptırıma bağlıdır."
+    },
+    {
+     "t": "p",
+     "x": "Yalnız kamu kurumlarının ya da özel nitelikli kişilerin yapabileceği işlemlerde diğerleri yazarlara göre **ehliyetsiz** sayılmalıdır (mevzuat dışı elektrik üretimi batıldır)."
+    },
+    {
+     "t": "ornek",
+     "x": "Ortaklık sözleşmesinin konusu (ev kiralamak) hukuka uygun olsa da amacı randevu evi işletmekse sözleşme hükümsüzdür."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b4",
+     "ad": "Ehliyet ve içerik"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -285,7 +338,53 @@
    "yokla": {
     "q": "Tablo satıştan sonra yanarsa TBK 27 uygulanır mı?",
     "c": "Hayır; sonraki imkânsızlıktır, TBK 112 ya da 136."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İmkânsızlık iki eksende sorulur: **ne zaman** (kuruluşta mı, sonra mı) ve **kim için** (herkes mi, yalnız borçlu mu). Yalnız **başlangıçtaki objektif** imkânsızlık geçerliliği etkiler."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Örnek",
+      "Tür",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Sözleşmeden önce yanmış tablo",
+       "Fiilî, objektif",
+       "Kesin hükümsüz"
+      ],
+      [
+       "İmarın izin vermediği parsel, kamu malı satımı",
+       "Hukuki, objektif",
+       "Kesin hükümsüz"
+      ],
+      [
+       "Başkasının malını satmak",
+       "Sübjektif",
+       "Geçerli, tazminat"
+      ],
+      [
+       "Sözleşmeden sonra yanan tablo",
+       "Sonraki",
+       "Geçerli, ifa engeli"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İhracat yasağının** hukuki imkânsızlık mı, emredici hükme aykırılık mı olduğu tartışmalıdır. **Aşırı ifa güçlüğü** yazarlara göre imkânsızlık değildir; dürüstlük ya da yanılma hükümleriyle çözülür. Bilerek susan taraf tazminat öder ama sözleşme **yine hükümsüz** kalır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b4",
+     "ad": "İmkânsızlık"
+    }
+   ]
   },
   {
    "id": "b3",
@@ -382,7 +481,44 @@
    "yokla": {
     "q": "Satıştan sonra “aslında bağış olsun” demek muvazaa mı?",
     "c": "Hayır; satış geçerli kalır, şekilsiz anlaşma onu bağışa çeviremez."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Muvazaada taraflar **dışa karşı** istemedikleri bir görünüm yaratır ve bunda **anlaşır**. Tek tarafın gizli niyeti (zihni kayıt) muvazaa değildir."
+    },
+    {
+     "t": "p",
+     "x": "Çözüm sırası:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Görünüşteki işlem **hükümsüzdür** (TBK 19).",
+      "Gizli işlem var mı? Varsa **kendi geçerlilik şartlarını** taşıyor mu?",
+      "Şart resmi şekilse ve gizlenen bağış taşınmazaysa, o da **şekilsizlikten** düşer.",
+      "Korunan üçüncü kişi var mı?"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**TBK 19/2** bir istisnadır: **yazılı borç ikrarına** güvenerek alacağı kazanan iyiniyetli üçüncü kişiye muvazaa ileri sürülemez; iradi yazılı şekil de yeter."
+    },
+    {
+     "t": "p",
+     "x": "Niteliği bakımından yazarlar **butlan** der, yokluk görüşüne katılmaz. Kısmi muvazaada da aynı şekil sorunu doğar; şekilsizlik iddiası **hakkın kötüye kullanılması** olursa dinlenmez."
+    },
+    {
+     "t": "ornek",
+     "x": "A, alacaklılarından kaçmak için arabasını kardeşine \"satmış\" gösterir: görünüşteki satış hükümsüzdür, gizli bir sözleşme de yoktur (basit muvazaa)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b5",
+     "ad": "Muvazaa"
+    }
+   ]
   },
   {
    "id": "b4",
@@ -452,7 +588,31 @@
    "yokla": {
     "q": "Kötüniyetli üçüncü kişi inanılandan taşınmazı kazanır mı?",
     "c": "Kazanır; gerçek malikten almıştır."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İnançlı işlemde iki hukuki ilişki bir aradadır: gerçek bir **devir** ve devralanın **inanç taahhüdü** (amaca göre kullanma ya da iade). Devir istendiği için muvazaa yoktur."
+    },
+    {
+     "t": "p",
+     "x": "Taşınmazda ayrım önemlidir: inanç anlaşması resmi şekle tabidir. Anlaşma resmi senette **gizlenip** satış gösterilirse **nisbî muvazaa** doğar: inanç anlaşması şekilsizlikten, devir muvazaadan geçersiz olur. Buna karşılık Yargıtay'ın 1947 İBK'sı inanç sözleşmesini **şekle bağlı olmadan geçerli** sayar ve yazılı delille ispat ettirir; sınavda iki yaklaşımı ayrı ayrı söyle."
+    },
+    {
+     "t": "p",
+     "x": "İnanılan malı üçüncü kişiye devrederse inananın başvurusu kural olarak **inanılana** karşıdır (iade ya da tazminat), çünkü sözleşme nisbîdir."
+    },
+    {
+     "t": "ornek",
+     "x": "Borcuna güvence olsun diye evini alacaklıya tapuda devreden borçlu, borcu ödeyince yazılı delille geri devri ister."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b5",
+     "ad": "İnançlı işlem"
+    }
+   ]
   },
   {
    "id": "b5",
@@ -520,7 +680,47 @@
    "yokla": {
     "q": "Zayıf duruma kendi kusuruyla düşen TBK 28'e dayanabilir mi?",
     "c": "Evet; kusuru ve öneriyi kimin yaptığı önemsizdir."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Zayıflık üç ayrı hâldir: **zor durum** (ekonomik ya da psikolojik çaresizlik), **düşüncesizlik** (hafiflik) ve **deneyimsizlik** (özel bilgi eksikliği). Aldatma kastı aranmaz; karşı tarafın durumu **bilerek** sömürmesi yeter."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Seçenek",
+      "Ne olur",
+      "Ne zaman seçilir"
+     ],
+     "sat": [
+      [
+       "İptal",
+       "Bağlı olunmaz, edim geri istenir",
+       "Sözleşme artık istenmiyorsa"
+      ],
+      [
+       "Oransızlığın giderilmesi",
+       "Sözleşme sürer, fark düzeltilir",
+       "Mal ya da para hâlâ gerekiyorsa"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sürelerin başlangıcı zayıflığın türüne bağlıdır: düşüncesizlik ve deneyimsizlikte **öğrenmeden**, zor durumda **durumun kalkmasından** 1 yıl; her hâlde kuruluştan 5 yıl. Bunlar **hak düşürücüdür**: geçince ne geçerliliğe ne edim miktarına dokunulabilir. Eski BK'da süre kuruluştan 1 yıldı."
+    },
+    {
+     "t": "ornek",
+     "x": "Ameliyat parası bulmak zorunda kalan kişi, değerinin çok altında sattığı arabasında bedelin yükseltilmesini isteyebilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b5",
+     "ad": "Aşırı yararlanma"
+    }
+   ]
   },
   {
    "id": "b6",
@@ -591,7 +791,52 @@
    "yokla": {
     "q": "Yazılı sözleşmede kimin imzası şart?",
     "c": "Borç altına girenlerin."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Şekil kanunda **açıkça** öngörülmelidir; örf-âdet ya da hâkim boşluk doldurarak şekil şartı getiremez. Şekil kuralları bütün irade beyanlarına **kıyasen** uygulanır. Kanuni şekil kaldırılamaz ama **ağırlaştırılabilir** (kefaleti resmi şekle bağlamak)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Şekil",
+      "Uyulmazsa"
+     ],
+     "sat": [
+      [
+       "Geçerlilik şekli (karine)",
+       "Sözleşme hükümsüz"
+      ],
+      [
+       "İspat şekli (kanun açıkça söylerse)",
+       "Sözleşme geçerli, yalnız ispat güçleşir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Şekil kapsamı tartışmalıdır: çoğunluk yaklaşımı **objektif ve sübjektif bütün esaslı noktalar** (taşınmazda gerçek bedel dahil) der; karşı görüş yalnız objektif noktaları arar."
+    },
+    {
+     "t": "p",
+     "x": "Noterde yalnız **imza onayı** resmi şekli sağlamaz; kaset ya da film gibi yollar da yazılı şeklin yerine geçmez."
+    },
+    {
+     "t": "p",
+     "x": "**Açığa imzada** doldurulan metin iradeye uygun sayılır; aykırılığı **imzayı atan ispat eder**. **Görme engelli** isterse imzada şahit bulunur."
+    },
+    {
+     "t": "ornek",
+     "x": "Taşınmazı gerçekte 5 milyona satıp senette 2 milyon gösteren tarafların anlaşması bedel bakımından şekle uymaz."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b6",
+     "ad": "Kanuni şekil"
+    }
+   ]
   },
   {
    "id": "b7",
@@ -662,7 +907,48 @@
    "yokla": {
     "q": "Noterde yazılı yapılan traktör kirası adi yazılı değiştirilebilir mi?",
     "c": "Evet; şekil iradidir, TBK 13 uygulanmaz."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Hakkın kötüye kullanılmasında ölçüt, şekil hükmünden **amacı dışında** yararlanmaktır. Sonuçta sözleşme **geçerliymiş gibi** hüküm doğurur ve hâkim bunu **re'sen** inceler. Örnek olgular: borçları bilerek ve serbestçe ifa ettikten sonra şekli ileri sürmek; şekil eksikliğine **kasten sebep olan** tarafın dayanması. İki tarafın da yalnız **ihmali** varsa kötüye kullanma yoktur."
+    },
+    {
+     "t": "p",
+     "x": "Etkinin kapsamında görüş ayrılığı vardır: İsviçre Federal Mahkemesinin eski içtihadı yalnız **olumsuz etki** (şekle dayanamama) tanır; yazarlar ve 1988 İBK **olumlu etki** kabul eder, yani hâkim ifaya ya da tescile karar verebilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Değişiklik",
+      "Şekil"
+     ],
+     "sat": [
+      [
+       "Kanuni şekle tabi esaslı hüküm",
+       "Aynı şekil (TBK 13)"
+      ],
+      [
+       "Çelişmeyen yan hüküm (vade, ifa yeri)",
+       "Serbest"
+      ],
+      [
+       "Borcu kaldırma (ibra, 132)",
+       "Serbest"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Bedeli ödeyip yıllarca evde oturan alıcıya karşı, değer artınca adi yazılı satışın geçersizliğini ileri süren satıcı dinlenmeyebilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b6",
+     "ad": "Şekle aykırılık"
+    }
+   ]
   },
   {
    "id": "b8",
@@ -743,7 +1029,43 @@
    "yokla": {
     "q": "Kapsama girmeyen koşulda TBK 25'e geçer misin?",
     "c": "Hayır; zaten yazılmamış sayılmıştır."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "GİK olmak **tek başına** geçersizlik değildir; denetim sırayla yapılır:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Yürürlük denetimi (21):** bilgi verildi mi, kabul edildi mi, hüküm işin niteliğine yabancı mı?",
+      "**Yorum (23):** açık olmayan hüküm düzenleyen aleyhine.",
+      "**İçerik denetimi (25):** dürüstlüğe aykırı biçimde aleyhe mi?"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Menfaate aykırılık** \"hüküm olmasaydı yedek hukuk daha elverişli olurdu\" diye ölçülür. İçerik denetiminde bu **tek başına yetmez**: karşılıklı dengesiz fesih hakkı ile ağır tazminat geçersizdir, yalnız süre farkı geçerli olabilir. Ahlaka ya da kişilik hakkına aykırılıkta TBK 27 uygulanır."
+    },
+    {
+     "t": "p",
+     "x": "Yazılmamışlığın niteliğini yazarlar **yokluk** sayar. 1.7.2012 öncesi sözleşmelerde yazarlara göre yazılmamış sayılma uygulanmaz, **içerik denetimi ve yorum** uygulanır."
+    },
+    {
+     "t": "p",
+     "x": "**TKHK 5** tüketiciyi daha geniş korur: müzakere edilmeden konan dengesiz şart **kesin hükümsüzdür**; standart sözleşmede müzakere edilmediği **karinedir**, aksini satıcı ispatlar."
+    },
+    {
+     "t": "ornek",
+     "x": "Kredi sözleşmesindeki \"banka faizi tek başına artırabilir\" kaydı yazılmamış sayılır (TBK 24); ayrıca imzalanmış olması da kurtarmaz."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b6",
+     "ad": "Genel işlem koşulları"
+    }
+   ]
   }
  ],
  "hap": [
