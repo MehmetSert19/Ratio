@@ -1,0 +1,1193 @@
+{
+ "id": "d2",
+ "no": 2,
+ "ad": "Esas hatlar ve içsular",
+ "alt": "Bir haritaya bakıp hangi esas hattın çizilebileceğini ve içeride kalan suyun rejimini maddesiyle yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  5,
+  6,
+  7
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Cetveli kim, nereye koyuyor?",
+   "x": "Komşun bahçe duvarını iki metre öne alıyor. Artık onun bahçesi senin her gün geçtiğin patikayı da kapsıyor. Devletler de denizde aynı şeyi yapar: adaların uçlarına bir çizgi çeker, arkasında kalan su “iç” olur. Peki eskiden oradan geçen gemi artık geçemez mi?",
+   "c": "Geçer: düz esas hatla yeni içsuya dönüşen yerde zararsız geçiş hakkı sürer (m.8/2)."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Çizgi neye göre çizilir?",
+   "kok": "Esas hat",
+   "dal": [
+    {
+     "b": "Normal",
+     "x": "kural",
+     "alt": [
+      "En düşük cezir hattı (m.5)"
+     ]
+    },
+    {
+     "b": "Düz",
+     "x": "istisna",
+     "alt": [
+      "Girintili kıyı ya da ada dizisi (m.7)",
+      "Gerisi içsu"
+     ]
+    },
+    {
+     "b": "Takımada",
+     "x": "yalnız takımada devleti",
+     "alt": [
+      "Tamamı ada (m.46–47)",
+      "Gerisi takımada suyu"
+     ]
+    },
+    {
+     "b": "Körfez hattı",
+     "x": "en çok 24 mil",
+     "alt": [
+      "Yarım daire testi (m.10)"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Karasuları nereden itibaren ölçülmeye başlanır?",
+    "o": [
+     "Limandan",
+     "Esas hattan",
+     "Açık denizden",
+     "En yakın adadan"
+    ],
+    "a": 1,
+    "x": "Esas hattın kara tarafı içsu, deniz tarafı karasuyudur.",
+    "b": "b2"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Düzgün bir kıyıda esas hat, denizin en çok çekildiği andaki kıyı çizgisidir.",
+    "d": true,
+    "x": "Normal esas hat en düşük cezir (alçalma) hattıdır.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "sira",
+    "s": "Kıyıdan açığa doğru diz",
+    "o": [
+     "İçsular",
+     "Karasuları (12 mil)",
+     "Bitişik bölge (24 mil)",
+     "MEB (200 mil)"
+    ],
+    "x": "Açıldıkça kıyı devletinin yetkisi azalır, öteki devletlerin serbestliği artar.",
+    "b": "b1"
+   },
+   {
+    "id": "w4",
+    "t": "sec",
+    "s": "Norveç’in girintili, adalı kıyısında çizdiği düz hatlar 1951’de UAD’ye geldi. Divan ne dedi?",
+    "o": [
+     "Hukuka aykırı buldu",
+     "Hukuka uygun buldu",
+     "Yetkisizlik verdi",
+     "İngiltere’nin iznini aradı"
+    ],
+    "a": 1,
+    "x": "Bu yöntem 1958’de m.4’e, 1982’de m.7’ye yazıldı.",
+    "b": "b2"
+   },
+   {
+    "id": "w5",
+    "t": "fazla",
+    "s": "Hangisi takımada devleti olamaz?",
+    "o": [
+     "Yalnız adalardan oluşan devlet",
+     "İki takımadadan oluşan devlet",
+     "Anakarası ve adaları olan devlet",
+     "Bir takımadadan oluşan devlet"
+    ],
+    "a": 2,
+    "x": "Takımada devleti tamamen adalardan oluşmalıdır (m.46/a).",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Bir körfezin ağzı en çok ____ mil ise tamamı içsu sayılabilir.",
+    "a": "24",
+    "o": [
+     "12",
+     "24",
+     "200"
+    ],
+    "x": "24 sayısı 12 milin iki katıdır; yarım daire testi de ayrıca aranır.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "esle",
+    "s": "Kim, neyin örneği?",
+    "c": [
+     [
+      "Sirte",
+      "İtiraz edilen tarihi körfez iddiası"
+     ],
+     [
+      "Fonseca",
+      "Birden çok devletin körfezi"
+     ],
+     [
+      "Azak",
+      "İç deniz"
+     ],
+     [
+      "Hazar",
+      "Kapalı deniz"
+     ]
+    ],
+    "x": "Dört ad, dört ayrı kural.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "dy",
+    "s": "Yabancı yük gemisi, içsulardan izin almadan zararsız geçiş yapabilir.",
+    "d": false,
+    "x": "İçsularda zararsız geçiş yoktur; giriş izne bağlıdır. Tek istisna, düz esas hatla içsuya dönüşen eski karasularıdır.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Nükleer enerjili yabancı savaş gemisi Türk içsularına gelecek. Kaç gün önce izin istemeli?",
+    "o": [
+     "8",
+     "15",
+     "30",
+     "90"
+    ],
+    "a": 2,
+    "x": "1983 Yönetmeliği: savaş gemisi en az 15, nükleer gemi 30 gün önce.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Önce alanı bul: deniz alanları cetveli",
+   "k": [
+    5
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kıyı devletinin yetkisi deniz alanına göre değişir; bu yüzden her olayda ilk iş geminin yerini bulmaktır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "ad": "Esas hattan kaç mil?",
+     "sat": [
+      {
+       "b": "Karasuları",
+       "n": 12,
+       "x": "12 mil"
+      },
+      {
+       "b": "Bitişik bölge",
+       "n": 24,
+       "x": "24 mil"
+      },
+      {
+       "b": "MEB",
+       "n": 200,
+       "x": "200 mil"
+      },
+      {
+       "b": "Kıta sahanlığı (en çok)",
+       "n": 350,
+       "x": "350 mil"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Alan",
+      "Kıyı devletinin yetkisi",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "**İçsular**",
+       "Tam egemenlik; kural olarak zararsız geçiş yok",
+       "m.2, 8, 11"
+      ],
+      [
+       "**Karasuları**",
+       "Egemenlik; zararsız geçişle sınırlı",
+       "m.2, 3, 17–32"
+      ],
+      [
+       "**Bitişik bölge**",
+       "Yalnız gümrük, maliye, göç, sağlık denetimi",
+       "m.33"
+      ],
+      [
+       "**Kıta sahanlığı**",
+       "Deniz yatağı kaynaklarında egemen haklar; **ilan gerekmez**",
+       "m.76, 77"
+      ],
+      [
+       "**MEB**",
+       "Su tabakası dâhil kaynaklarda egemen haklar; **ilan gerekir**",
+       "m.55–57, 73"
+      ],
+      [
+       "**Açık deniz**",
+       "Yetki **bayrak devletinde**",
+       "m.86, 87, 92"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Her soruda dört adım",
+     "adim": [
+      {
+       "b": "Alan",
+       "x": "Gemi hangi deniz alanında? Mili ve ilanı kontrol et"
+      },
+      {
+       "b": "Gemi türü",
+       "x": "Ticaret, savaş, balıkçı?"
+      },
+      {
+       "b": "Yetki",
+       "x": "Kıyı devletinin burada bu konuda yetkisi var mı?"
+      },
+      {
+       "b": "Önlem",
+       "x": "Kullanılan önlem ölçülü mü?"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Olaydaki “MEB ilan etmemiştir” cümlesi boşuna yazılmaz: su tabakasını açık denize çevirir.",
+    "Bütün miller esas hattan ölçülür; karasularının bittiği yerden değil."
+   ],
+   "kanca": "12 · 24 · 200 · 350.",
+   "sinav": "Olay sorusu: “Gemiye müdahale hukuka uygun mudur?”",
+   "yokla": {
+    "q": "Bir deniz olayında dört adım?",
+    "c": "Alan, geminin türü, yetki, önlemin ölçülülüğü."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Esas hatlar: normal ve düz",
+   "k": [
+    5
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Normal esas hat en düşük cezir hattıdır; düz esas hat ancak girintili-çıkıntılı kıyıda ya da kıyı önünde ada dizisi varsa çizilir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki esas hat",
+     "sol": "Normal",
+     "sag": "Düz",
+     "sat": [
+      [
+       "Dayanak",
+       "1958 m.3; BMDHS m.5",
+       "1958 m.4; BMDHS m.7"
+      ],
+      [
+       "Çizgi",
+       "En düşük cezir hattı",
+       "Çıkıntılı noktaları birleştiren düz çizgiler"
+      ],
+      [
+       "Ne zaman",
+       "Kural; düzgün kıyı",
+       "Girintili kıyı, yakın ada dizisi, değişken kıyı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Coğrafi şart seçimliktir: **derin girintili çıkıntılı kıyı** ya da kıyının hemen yakınında **ada dizisi**. Biri yeter (m.7/1)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Kıyının **genel yönünden belirgin sapma** olmamalı; içerideki sular karaya yeterince bağlı olmalı (m.7/3).",
+      "Yalnız cezirde görünen kayalık uç nokta olamaz; üstünde sürekli su üstünde kalan **fener** gibi tesis varsa ya da hat genel uluslararası kabul görmüşse olur (m.7/4).",
+      "Uzun kullanımla kanıtlanmış **ekonomik çıkarlar** dikkate alınabilir; ama yalnız hattı çizen devletinkiler (m.7/5).",
+      "Başka devletin karasuları açık denizden ya da MEB’den **kesilmemeli** (m.7/6).",
+      "Hat **haritayla duyurulmalı** (m.16)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kaynağı UAD **İngiltere–Norveç Balıkçılık** davasıdır (**1951**). Divan yöntemi istisna sayar ve şartları dar yorumlar (Katar–Bahreyn, 2001). 2022 Nikaragua–Kolombiya kararında Nikaragua’nın hatlarını aykırı buldu."
+    },
+    {
+     "t": "p",
+     "x": "Düz çizgi çizilen öbür yerler: körfez ağzı, liman tesisleri, mercan resifleri (m.6), **nehir ağzı** (1958 m.13; BMDHS m.9: iki yakanın en düşük cezir noktaları arası), takımadalar."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.5",
+     "b": "Normal esas hat",
+     "x": "Kural olarak esas hat, kıyıdaki en düşük cezir hattıdır."
+    },
+    {
+     "m": "BMDHS m.7",
+     "b": "Düz esas hat",
+     "x": "Derin girintili kıyıda ya da kıyıya yakın ada dizisinde uygun noktalar düz çizgiyle birleştirilebilir; genel yönden sapmamak, karaya bağlılık ve başkasını açık denizden kesmemek şarttır."
+    }
+   ],
+   "karistirma": [
+    "Düz esas hat ≠ takımada hattı. İlkini coğrafi şartı taşıyan her kıyı devleti çizer.",
+    "Esas hat tek taraflı işlemdir: komşunun rızası gerekmez, ama geçerliliği uluslararası hukuka bağlıdır."
+   ],
+   "kanca": "Girinti ya da ada → yön → bağ → harita.",
+   "sinav": "“A’nın düz esas hat çizmesi hukuka uygun mudur?” (Okul Pratiği 1 · Soru 1)",
+   "yokla": {
+    "q": "Düz esas hat için iki seçenekli coğrafi şart?",
+    "c": "Derin girintili çıkıntılı kıyı ya da kıyının hemen yakınında ada dizisi; biri yeter."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Takımada devleti ve takımada suları",
+   "k": [
+    5
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Takımada esas hattını yalnız tamamı adalardan oluşan devlet çizebilir; içerideki sular içsu değil takımada suyudur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Hangi hat?",
+     "sol": "Düz esas hat (m.7)",
+     "sag": "Takımada hattı (m.46–47)",
+     "sat": [
+      [
+       "Kim?",
+       "Coğrafi şartı taşıyan her kıyı devleti",
+       "Yalnız takımada devleti"
+      ],
+      [
+       "Coğrafi şart",
+       "Girintili kıyı ya da ada dizisi",
+       "Adalar, sular ve doğal unsurlar tek bütün"
+      ],
+      [
+       "Sayı",
+       "Yok",
+       "Su/kara 1:1–9:1; hat en çok 100 mil (%3’ü 125)"
+      ],
+      [
+       "İçerideki su",
+       "İçsu",
+       "Takımada suyu (m.49)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Takımada devleti**, tamamı bir ya da daha çok takımadadan oluşan devlettir (**m.46/a**). **Anakarası** olan devlet, adaları ne kadar büyük olursa olsun takımada devleti değildir."
+    },
+    {
+     "t": "p",
+     "x": "m.47’nin öbür şartları: ana adalar hattın içinde kalmalı, hat takımadanın genel biçiminden sapmamalı, başka devletin karasularını kesmemeli, haritayla duyurulmalı."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Geçiş",
+      "Nerede",
+      "Askıya alma"
+     ],
+     "sat": [
+      [
+       "**Zararsız geçiş** (m.52)",
+       "Takımada sularının her yeri; denizaltı su üstünde (m.20)",
+       "Güvenlik için geçici, ayrımsız, ilanla: **mümkün** (m.52/2)"
+      ],
+      [
+       "**Takımada yolundan geçiş** (m.53)",
+       "Belirlenen yollar; yoksa olağan güzergâhlar (m.53/12). Eksenden en çok **25 mil** sapma",
+       "**Mümkün değil** (m.54 → m.44)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Takımada yolundan geçiş uçaklara da açıktır; denizaltı olağan biçimde geçer (m.53/3). C’nin m.50’ye göre ayırdığı içsularda bu haklar yoktur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.46–47",
+     "b": "Takımada devleti ve hattı",
+     "x": "Yalnız tamamı takımadalardan oluşan devlet, en dış adaları birleştiren hat çizebilir; oran ve uzunluk sınırlarına uyar."
+    },
+    {
+     "m": "BMDHS m.49, 52, 53",
+     "b": "Takımada suları",
+     "x": "Sular takımada devletinin egemenliğindedir; bütün gemiler zararsız geçiş ve takımada yolundan geçiş hakkını kullanır."
+    }
+   ],
+   "karistirma": [
+    "Anakarası olan devlet adasının çevresinde normal, şartı varsa düz hat çizer; takımada hattı çizemez.",
+    "m.51/1’deki geleneksel balıkçılık koruması yalnız takımada suları içindir."
+   ],
+   "kanca": "Tamamı ada mı? Değilse hat yok.",
+   "sinav": "“A takımada hattı çizebilir mi, C’nin farkı nedir?” (Okul Pratiği 1 · Soru 2)",
+   "yokla": {
+    "q": "Takımada sularında hangi iki geçiş hakkı var?",
+    "c": "Zararsız geçiş (m.52) ve takımada deniz yollarından geçiş (m.53)."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Körfez: yarım daire ve 24 mil",
+   "k": [
+    6
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Tek devlete ait bir girinti, yarım daire testini geçer ve ağzı 24 mili aşmazsa hukuken körfezdir ve içsudur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Bu girinti içsu mu?",
+     "adim": [
+      {
+       "s": "Kıyılarının tamamı tek devlete mi ait?",
+       "e": "devam",
+       "h": "Ancak anlaşmayla içsu olur (Fonseca, 1916)"
+      },
+      {
+       "s": "Tarihi körfez mi (uzun egemenlik + kabul)?",
+       "e": "İçsu; ağız genişliği önemsiz",
+       "h": "devam"
+      },
+      {
+       "s": "Alanı, çapı ağız çizgisi olan yarım daireye eşit ya da büyük mü?",
+       "e": "devam",
+       "h": "Körfez değil; normal rejim"
+      },
+      {
+       "s": "Ağız en çok 24 mil mi?",
+       "e": "Tamamı içsu",
+       "h": "İçeride 24 millik hat; onun gerisi içsu"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Dayanak: 1958 **m.7**; BMDHS **m.10**.",
+      "Ağız 24 milden genişse **24 millik düz hat** körfezin içinde, **en geniş alanı** kapatacak yerden çekilir.",
+      "Tarihçe: 1930’da 10 mil önerildi; ILC 25, sonra 15 dedi; **1958’de 24** kabul edildi."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Tarihi körfez**: uzun ve **kesintisiz egemenlik** + öbür devletlerin **kabulü** (itiraz etmemesi). Kavram Kuzey Atlantik Balıkçılık (**1910**) kararında geçer. Libya **1986**’da yaklaşık 200 mil ağızlı **Sirte**’yi içsu ilan etti; ABD itiraz etti."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.10",
+     "b": "Körfezler",
+     "x": "Girinti, çapı ağız çizgisi olan yarım daireden küçük olmamalı; ağız 24 mili aşarsa içeride 24 millik hat çizilir. Kural kıyısı tek devlete ait körfezler içindir."
+    }
+   ],
+   "karistirma": [
+    "24 mil burada körfez ağzıdır; bitişik bölgenin 24 miliyle karıştırma.",
+    "Tarihi körfezde yalnız ilan yetmez, başkalarının kabulü şarttır."
+   ],
+   "kanca": "Tek devlet, yarım daire, 24.",
+   "sinav": "“Bir girintinin körfez sayılmasının şartlarını ve tarihi körfezi açıklayınız.”",
+   "yokla": {
+    "q": "Ağız 30 milse ne yapılır?",
+    "c": "Körfezin içinde en geniş suyu kapatan 24 millik hat çizilir; gerisi içsudur."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Liman, kapalı deniz, iç deniz ve Marmara",
+   "k": [
+    6
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "İçsular limanları, nehir ağızlarını ve tek devletle çevrili denizleri de kapsar; Kuran’a göre Marmara Türk iç denizidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Alan",
+      "Kural"
+     ],
+     "sat": [
+      [
+       "**Liman**",
+       "En dıştaki **sürekli liman tesisi** kıyıdan sayılır (m.11). Açık deniz tesisi ve yapay ada sayılmaz; **demir yerleri karasuyudur**"
+      ],
+      [
+       "**Kapalı deniz**",
+       "Tek devletle çevriliyse onun ülkesi; birden çok devletse rejim **anlaşmayla** (Hazar: Rusya–İran)"
+      ],
+      [
+       "**İç deniz**",
+       "Açık denize, genişliği karasularının **iki katını aşmayan** boğazla bağlı deniz (Azak). Karadeniz **1774** Küçük Kaynarca’ya kadar Osmanlı iç deniziydi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Marmara neden iç deniz?** Tümüyle Türk ülkesiyle çevrilidir. Osmanlı’dan beri Türk mevzuatı uygulanır. **Kabotaj** Kanunu’na tabidir. İtiraz eden yoktur. Montrö yalnız **geçişi** sınırlar."
+    },
+    {
+     "t": "p",
+     "x": "Karşı görüş: bazı yabancı yazarlar geçiş serbestliğine bakıp Marmara’yı açık deniz sayar. Yazar reddeder: geçiş serbestliği bir denizi açık deniz yapmaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.11",
+     "b": "Limanlar",
+     "x": "Liman sisteminin parçası olan en dıştaki sürekli tesisler kıyının parçası sayılır; açık deniz tesisleri ve yapay adalar sayılmaz."
+    }
+   ],
+   "karistirma": [
+    "Marmara’nın iç deniz olması geçişi kaldırmaz: Montrö Çanakkale, Marmara ve İstanbul’u tek bütün sayar ve geçişi güvenceye alır."
+   ],
+   "kanca": "Çevrili, kabotajlı, itirazsız.",
+   "sinav": "“Marmara Denizi’nin hukuki statüsünü tartışınız.”",
+   "yokla": {
+    "q": "Limanın demir yeri içsu mudur?",
+    "c": "Hayır, karasuyudur."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "İçsuların rejimi",
+   "k": [
+    7
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kıyı devleti içsularında kara ülkesindeki gibi tam egemendir; zararsız geçiş yoktur ve limana giriş izne bağlıdır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İçsu mu, karasuyu mu?",
+     "sol": "İçsular",
+     "sag": "Karasuları",
+     "sat": [
+      [
+       "Egemenlik",
+       "Tam",
+       "Zararsız geçişle sınırlı"
+      ],
+      [
+       "Yabancı gemi",
+       "İzinle girer",
+       "Zararsız geçer"
+      ],
+      [
+       "Savaş gemisi",
+       "Bağışık; yalnız terk istenir",
+       "Bağışık; yalnız terk istenir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Tek istisna:** düz esas hat, önceden içsu sayılmayan bir alanı içsuya kattıysa orada **zararsız geçiş sürer** (1958 m.5/2; BMDHS **m.8/2**). Geçilir ama **avlanılmaz**: balıkçılık geçişi zararlı yapar (m.19/2-i)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**1923** Cenevre Deniz Limanları Sözleşmesi: ticarete açık limanlarda **eşit muamele**.",
+      "Devlet **askeri** limanlarını sürekli kapatabilir.",
+      "Öbür limanları **salgın** ya da **kamu güvenliği** nedeniyle geçici kapatabilir."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.8",
+     "b": "İçsular",
+     "x": "Esas hattın kara tarafındaki sular içsudur. Düz esas hat yeni içsu yarattıysa o alanda zararsız geçiş hakkı korunur."
+    }
+   ],
+   "karistirma": [
+    "İçsuda zararsız geçiş yok; m.8/2 tek istisna.",
+    "Savaş gemisi içsuda da bağışıktır: el konulamaz."
+   ],
+   "kanca": "İçsu: izin. Karasuyu: geçiş.",
+   "sinav": "“İçsularda zararsız geçiş var mıdır?”",
+   "yokla": {
+    "q": "m.8/2 ne der?",
+    "c": "Düz esas hatla yeni içsuya dönüşen alanda zararsız geçiş hakkı sürer."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Türk içsuları ve mevzuat",
+   "k": [
+    5,
+    7
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Türkiye’de esas hatları Cumhurbaşkanı belirler; yabancı savaş gemisi içsulara diplomatik yoldan önceden izinle gelir.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**2674 s. Karasuları Kanunu**: esas hatlar **m.3** (Cumhurbaşkanı belirler), içsular **m.4**, haritalar **m.5**. Genel resmî harita yayımlanmamıştır."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Yabancı savaş gemisi Türk içsuyuna gelirken (1983 Yönetmeliği)",
+     "adim": [
+      {
+       "b": "İzin",
+       "x": "Diplomatik yoldan: en az 15 gün, nükleer gemi 30 gün önce"
+      },
+      {
+       "b": "Kurala uymazsa",
+       "x": "Terk istenir"
+      },
+      {
+       "b": "Zarar verirse",
+       "x": "Zararı Türk mahkemesi belirler"
+      },
+      {
+       "b": "Tazmin",
+       "x": "Diplomatik yoldan istenir"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**270 s.** Denizde Zapt ve Müsadere Kanunu (1940).",
+      "**618 s.** Limanlar Kanunu ve liman tüzükleri."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "2674 s. K. m.3–5",
+     "b": "Esas hat, içsu, harita",
+     "x": "Esas hatları Cumhurbaşkanı belirler; hattın gerisi içsudur; hatların haritada gösterilmesi öngörülür."
+    }
+   ],
+   "karistirma": [
+    "15 ve 30 gün içsulara giriş içindir; karasularından geçiş için 1983 Yönetmeliği’nde hüküm yoktur."
+   ],
+   "kanca": "15 normal, 30 nükleer.",
+   "sinav": "“Yabancı savaş gemisi Türk limanına nasıl gelir?”",
+   "yokla": {
+    "q": "Savaş gemisinin verdiği zararı kim belirler, nasıl istenir?",
+    "c": "Türk mahkemesi belirler; tazmin diplomatik yoldan istenir."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b2",
+   "baslik": "Kuzey kıyısındaki düz esas hatlar",
+   "olay": "A’nın kuzey kıyısı derin girintili ve çıkıntılıdır; hemen önünde yüzlerce küçük ada ve kayalık uzanır. A, en dıştaki adaların uçlarını birleştiren düz esas hatlar çizmiş ve haritalarla duyurmuştur. B, balıkçılarının eskiden beri avlandığı alanların hattın içinde kaldığını söyleyip protesto etmiştir. İki devlet de BMDHS’ye taraftır.",
+   "sorular": [
+    {
+     "s": "A’nın düz esas hat çizmesi hukuka uygun mudur?",
+     "kural": "m.7/1: derin girintili kıyı ya da kıyıya yakın ada dizisi. Ayrıca genel yönden sapmama ve karaya bağlılık (7/3), kayalıkta tesis (7/4), komşuyu kesmeme (7/6), harita (m.16).",
+     "uygula": "İki coğrafi şart da var. Hatlar duyurulmuş. Öbür sınırların aşıldığına dair bilgi yok. UAD 1951 benzer kıyıda yöntemi uygun buldu.",
+     "sonuc": "Hatlar kural olarak hukuka uygundur.",
+     "dikkat": "m.7/4 ve 7/6’yı da an; A ile B komşudur."
+    },
+    {
+     "s": "B’nin protestosu hatları geçersiz kılar mı?",
+     "kural": "Esas hat tek taraflı işlemdir, rıza gerekmez. m.7/5 yalnız çizen devletin ekonomik çıkarını dikkate alır. Komşunun geleneksel balıkçılığını koruyan m.51/1 yalnız takımada suları içindir.",
+     "uygula": "B’nin gerekçesi yalnız balıkçılıktır; A’nın kuzeyi takımada suyu değildir. İçsuda balıkçılık A’nın egemenliğindedir.",
+     "sonuc": "Kılmaz. B balıkçıları orada ancak A’nın izniyle avlanabilir.",
+     "dikkat": "Karşı görüş: 2016 Güney Çin Denizi kararı karasularında geleneksel balıkçılığı korudu; ispat gerekir ve hattın geçerliliğini etkilemez."
+    },
+    {
+     "s": "Hatların içinde kalan suların durumu nedir?",
+     "kural": "Esas hattın kara tarafı içsudur (m.8/1). Düz hat yeni içsu yarattıysa zararsız geçiş sürer (m.8/2).",
+     "uygula": "B gemileri yeni içsuya dönüşen kesimden geçebilir; avlanamaz, çünkü balıkçılık geçişi zararlı kılar (m.19/2-i).",
+     "sonuc": "Sular içsudur; yeni içsuya dönüşen kesimde zararsız geçiş korunur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Şart var → hat geçerli; protesto balıkla hattı bozmaz; içerisi içsu + m.8/2."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "baslik": "Güneydeki adalar ve C’nin takımada suları",
+   "olay": "A, anakarasının güneyindeki üç büyük adası çevresinde takımada esas hatları çizeceğini açıklar. C ise tamamen binlerce adadan oluşan bir devlettir; en dış adalarını birleştiren takımada hatlarını çizmiştir. Üç devlet de BMDHS’ye taraftır.",
+   "sorular": [
+    {
+     "s": "A takımada esas hattı çizebilir mi?",
+     "kural": "Yalnız takımada devleti çizer (m.47/1); tamamı takımadalardan oluşan devlettir (m.46/a).",
+     "uygula": "A’nın anakarası vardır; adaların büyüklüğü önemsizdir. Her ada çevresinde normal hat (m.5, 121/2), şartı varsa düz hat (m.7) çizebilir.",
+     "sonuc": "Çizemez.",
+     "dikkat": "m.7’yi kullanarak dolaylı yoldan takımada hattı da kuramaz."
+    },
+    {
+     "s": "C’nin durumu farklı mıdır?",
+     "kural": "m.46/a + m.47: ana adalar içeride, su/kara 1:1–9:1, hat kural olarak en çok 100 mil, genel biçime uygunluk, başkasının karasularını kesmeme, harita.",
+     "uygula": "C tamamen adalardan oluşur; şartlara aykırılık bilgisi yoktur.",
+     "sonuc": "C çizebilir; hattın içi takımada suyudur (m.49).",
+     "dikkat": ""
+    },
+    {
+     "s": "A’nın ticaret ve savaş gemileri C’nin sularından nasıl geçer?",
+     "kural": "Zararsız geçiş (m.52) her yerde; takımada yolundan geçiş (m.53) belirli yollarda. Maddeler “bütün gemiler” der.",
+     "uygula": "Zararsız geçişte denizaltı su üstünde gider; C geçici askıya alabilir (m.52/2). Yoldan geçiş engellenemez, askıya alınamaz (m.54 → 44). Eksenden en çok 25 mil sapılır.",
+     "sonuc": "Ticaret ve savaş gemileri iki hakkı da kullanır; m.50’deki içsularda haklar yoktur.",
+     "dikkat": "Savaş gemisi için izin tartışmasını an: baskın görüş izin aramaz; uymayan gemiden terk istenir (m.30)."
+    }
+   ],
+   "akil": "Anakara varsa takımada yok; C’de iki geçiş: 52 askıya alınır, 53 alınmaz."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b4",
+   "baslik": "30 mil ağızlı körfez",
+   "olay": "Kıyılarının tamamı (K) devletine ait bir körfezin ağız genişliği 30 mildir. Girinti yarım daire testini geçmektedir.",
+   "sorular": [
+    {
+     "s": "İç sınır nasıl çizilir?",
+     "kural": "Ağız 24 mili aşarsa körfezin içinde en çok suyu kapatan 24 millik düz hat çizilir (1958 m.7; BMDHS m.10).",
+     "uygula": "30 > 24 olduğundan ağız kapatılamaz; hat içeride çekilir.",
+     "sonuc": "24 millik hattın gerisi içsudur; karasuları bu hattan ölçülür.",
+     "dikkat": "Tarihi körfez olsaydı ağız genişliği önemsizdi."
+    },
+    {
+     "s": "Kıyıdaşlar birden fazla olsaydı?",
+     "kural": "m.10 yalnız tek devletin körfezi içindir.",
+     "uygula": "Çok devletli körfezde genel düzenleme yoktur.",
+     "sonuc": "Sular ancak anlaşmayla içsu olur (Fonseca, 1916).",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Tek devlet → 24; çok devlet → anlaşma."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b4",
+   "baslik": "Tarihi körfez",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Körfezin şartlarını ve tarihi körfezi açıkla.",
+     "cevap": [
+      "Yarım daire testi: girinti, çapı ağız olan yarım daireye eşit ya da ondan büyük.",
+      "Ağız en çok 24 mil; genişse içeride 24 millik hat.",
+      "Kural, kıyısı tek devlete ait körfezler içindir.",
+      "Tarihi körfez: uzun ve kesintisiz egemenlik + öbür devletlerin kabulü.",
+      "Örnek: Libya’nın Sirte ilanı (1986) ABD itirazıyla karşılaştı."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "İlan yetmez, kabul gerekir."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b5",
+   "baslik": "Marmara Denizi’nin statüsü",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Marmara’nın hukuki statüsünü tartış.",
+     "cevap": [
+      "İç deniz: açık denize, karasularının iki katını aşmayan boğazla bağlı deniz.",
+      "Bir görüş: ticaret gemilerine açık olduğundan açık deniz gibidir.",
+      "Kuran: Türk ülkesiyle çevrili, Osmanlı’dan beri Türk mevzuatı, Kabotaj Kanunu, itirazsızlık → Türk iç denizi.",
+      "Montrö yalnız geçişi sınırlar; statüyü değiştirmez."
+     ],
+     "dikkat": "Sonuna ekle: iç deniz olması geçişi de kaldırmaz."
+    }
+   ],
+   "akil": "Geçiş serbestliği ≠ açık deniz."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b2",
+   "zor": 2,
+   "olay": "A’nın kıyısı derin girintilidir ve önünde yüzlerce ada vardır. A, en dıştaki adaları düz esas hatla birleştirip haritayla duyurur. B, kendi balıkçılarının eskiden beri avlandığı alanların içeride kaldığını söyleyip protesto eder.",
+   "s": "B’nin protestosu hatları geçersiz kılar mı?",
+   "c": [
+    {
+     "x": "Kılmaz. Esas hat çizmek tek taraflı bir işlemdir ve [[uluslararası hukukun denetimine tabi değildir]]. A egemenliğine dayanarak hattı dilediği gibi belirler; B’nin itiraz etme hakkı yoktur ve protestosu sonuç doğurmaz.",
+     "d": false,
+     "n": "Rıza gerekmez ama işlemin geçerliliği uluslararası hukuka bağlıdır; B protesto edebilir."
+    },
+    {
+     "x": "Kılmaz. Coğrafi şart vardır (m.7/1) ve B’nin rızası gerekmez. Komşunun balıkçılık alışkanlığı m.7’de engel sayılmaz; m.7/5 yalnız çizen devletin çıkarını gözetir. m.51/1 ise takımada sularına özgüdür.",
+     "d": true,
+     "n": "Hattın dayanağını ve B’nin gerekçesinin neden yetmediğini maddeyle gösterir."
+    },
+    {
+     "x": "Kılar. A düz esas hat çizebilir, ancak [[m.51/1 gereği komşunun geleneksel balıkçılık alanlarını içeride bırakamaz]]. B balıkçıları eskiden beri orada avlandığından hattın bu kesimi B’ye karşı geçersizdir.",
+     "d": false,
+     "n": "m.51/1 yalnız takımada suları içindir; hattın geçerliliğini etkilemez."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Aynı düz esas hatlar, önceden karasuyu olan bazı alanları da içeride bırakmıştır.",
+   "s": "İçeride kalan suların hukuki durumu nedir?",
+   "c": [
+    {
+     "x": "İçsudur (m.8/1); A tam egemendir. [[Bu nedenle içeride yabancı gemilerin hiçbir geçiş hakkı kalmaz]]. B gemileri önceden karasuyu olan kesimlerden de ancak A’nın izniyle geçebilir; izinsiz geçiş hukuka aykırıdır.",
+     "d": false,
+     "n": "Yeni içsuya dönüşen kesimde zararsız geçiş sürer (m.8/2)."
+    },
+    {
+     "x": "İçsudur (m.8/1); A tam egemendir. Ancak düz hat yeni içsu yarattığından o kesimde yabancı gemilerin zararsız geçişi sürer (m.8/2). B gemileri geçebilir ama avlanamaz; balıkçılık geçişi zararlı kılar (m.19/2-i).",
+     "d": true,
+     "n": "Kuralı, istisnasını ve istisnanın sınırını yazar."
+    },
+    {
+     "x": "[[Takımada suyudur (m.49)]], çünkü hat adaların uçlarını birleştirmektedir. A burada egemendir; yabancı gemiler hem zararsız geçiş hem takımada yolundan geçiş hakkını kullanır ve B balıkçıları da avlanmayı sürdürebilir.",
+     "d": false,
+     "n": "A takımada devleti değildir; düz esas hattın gerisi içsudur."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "zor": 2,
+   "olay": "A’nın anakarası ve güneyinde üç büyük adası vardır. A bu adaların en dış noktalarını birleştiren takımada esas hattı çizmek ister.",
+   "s": "Çizebilir mi?",
+   "c": [
+    {
+     "x": "Çizemez. Takımada hattını yalnız tamamı takımadalardan oluşan devlet çizer (m.46/a, 47). A’nın anakarası vardır. Adaların her biri için normal hat, şartı varsa düz esas hat kullanabilir; dolaylı yoldan takımada hattı kuramaz.",
+     "d": true,
+     "n": "Tanımı uygular ve A’nın neyi yapabileceğini de söyler."
+    },
+    {
+     "x": "Çizebilir. Adalar büyüktür ve [[coğrafi, ekonomik ve siyasi bir bütün oluşturmaları yeterlidir]]. Su/kara oranı 9:1’i, hat uzunluğu 100 mili aşmadıkça A’nın ayrıca anakarasının bulunması m.47’nin uygulanmasını engellemez.",
+     "d": false,
+     "n": "Önce devletin tamamının adalardan oluşması gerekir."
+    },
+    {
+     "x": "Çizemez. [[Takımada hattı için en az on ada gerekir]]; A’nın ise yalnız üç adası vardır. Ada sayısı yeterli olsaydı anakarasına rağmen takımada devleti sayılır ve m.47’deki oranlara uyarak hattı çizebilirdi.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: engel ada sayısı değil anakaradır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "zor": 3,
+   "olay": "C takımada devletidir. A bayraklı bir savaş gemisi C’nin takımada sularından geçmek ister. C, güvenlik gerekçesiyle bütün geçişleri askıya almıştır.",
+   "s": "C’nin kararı hukuka uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. Takımada suları C’nin egemenliğindedir. [[m.52/2 hem zararsız geçişin hem takımada yolundan geçişin geçici askıya alınmasına izin verir]]. Karar ilan edilmiş ve ayrım yapılmamışsa savaş gemisi beklemek zorundadır.",
+     "d": false,
+     "n": "m.52/2 yalnız zararsız geçiş içindir."
+    },
+    {
+     "x": "Kısmen uygundur. C, zararsız geçişi belirli alanlarda geçici, ayrımsız ve ilanla askıya alabilir (m.52/2). Takımada deniz yollarından geçişi ise engelleyemez ve askıya alamaz (m.54’ün yollamasıyla m.44).",
+     "d": true,
+     "n": "İki rejimi askıya alma ölçütüyle ayırır."
+    },
+    {
+     "x": "Aykırıdır. [[Takımada sularında hiçbir geçiş askıya alınamaz]]; m.44 bütün takımada suları için geçerlidir. A’nın savaş gemisi yol ayrımı yapmadan her kesimden ve her zaman durdurulmaksızın geçebilir.",
+     "d": false,
+     "n": "m.44 yalnız takımada yolundan geçişe uygulanır; zararsız geçiş askıya alınabilir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Körfezler",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Kıyısı tek devlete ait, yarım daire testini geçen bir körfezin ağzı 30 mildir. Tarihi körfez değildir.",
+   "s": "İçsu sınırını çiz.",
+   "c": [
+    {
+     "x": "Ağız 24 mili aştığından [[girinti körfez sayılmaz ve hiçbir kesimi içsu olamaz]]. Kıyı boyunca en düşük cezir hattı izlenir; karasuları buradan ölçülür ve girintinin ortası açık denize kadar serbest kalır.",
+     "d": false,
+     "n": "Ağız genişse içeride 24 millik hat çizilir."
+    },
+    {
+     "x": "Ağız 24 mili aştığından körfezin içinde, en geniş suyu kapatacak yerden 24 millik düz hat çizilir (m.10). Bu hattın gerisi içsudur; karasuları da bu hattan ölçülür.",
+     "d": true,
+     "n": "m.10’un “ağız genişse” kuralını uygular."
+    },
+    {
+     "x": "Kıyı tek devlete ait olduğundan [[30 millik ağız doğrudan düz esas hatla kapatılır]]. Yarım daire testi geçildiği için ağız genişliği önem taşımaz; hattın gerisindeki bütün sular içsu sayılır.",
+     "d": false,
+     "n": "Ağız genişliği yalnız tarihi körfezde önemsizdir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Marmara",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Marmara açık deniz midir?",
+   "c": [
+    {
+     "x": "Evet. Montrö bütün devletlerin gemilerine geçiş serbestliği tanır. [[Yabancı gemilerin serbestçe geçtiği bir deniz iç deniz olamaz]]; bu yüzden Marmara uluslararası su yolu ve açık denizdir.",
+     "d": false,
+     "n": "Geçiş serbestliği denizin statüsünü değiştirmez."
+    },
+    {
+     "x": "Hayır, Türk iç denizidir. Türk ülkesiyle çevrilidir, Türk mevzuatına ve Kabotaj Kanunu’na tabidir, itiraz eden yoktur. Montrö yalnız geçişi sınırlar; geçiş serbestliği sürer.",
+     "d": true,
+     "n": "Gerekçeleri sayar ve Montrö’nün etkisini doğru yere koyar."
+    },
+    {
+     "x": "Hayır, Türk iç denizidir. [[Bu nedenle Türkiye yabancı gemilerin geçişini dilediği an yasaklayabilir]]. İçsularda zararsız geçiş olmadığından Boğazlardan geçen gemiler Marmara’da izin almak zorundadır.",
+     "d": false,
+     "n": "Montrö Boğazlar’ı tek bütün sayar ve geçişi güvenceye alır."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b2",
+   "on": "A’nın girintili ve adalı kıyısında düz esas hat hukuka uygun mu?",
+   "arka": [
+    "Kural olarak uygun: m.7/1’in coğrafi şartı var, biri yeterdi.",
+    "UAD 1951 İngiltere–Norveç aynı yöntemi uygun buldu.",
+    "Genel yönden sapma, komşuyu kesme, harita şartlarını da kontrol et."
+   ],
+   "hatirla": "Girinti ya da ada."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b2",
+   "on": "Komşunun “balıkçılarım hep orada avlanırdı” protestosu hattı bozar mı?",
+   "arka": [
+    "Bozmaz; rıza gerekmez.",
+    "m.7/5 yalnız çizen devletin çıkarını gözetir; m.51/1 yalnız takımada suları için.",
+    "2016 Güney Çin Denizi kararı yalnız avlanma iddiasına yarar; ispat ister."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b6",
+   "on": "Düz esas hattın içinde kalan su hangi rejimde?",
+   "arka": [
+    "İçsu (m.8/1).",
+    "Yeni içsuya dönüşen yerde zararsız geçiş sürer (m.8/2).",
+    "Geçilir, avlanılmaz (m.19/2-i)."
+   ],
+   "hatirla": "m.8/2 = kazanılmış geçiş."
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "on": "Anakarası ve üç büyük adası olan devlet takımada hattı çizebilir mi?",
+   "arka": [
+    "Hayır; takımada devleti değildir (m.46/a).",
+    "Her ada için normal hat, şartı varsa düz hat çizebilir."
+   ],
+   "hatirla": "Tamamı ada olacak."
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "on": "Takımada hattının sayısal sınırları (m.47)?",
+   "arka": [
+    "Su/kara oranı 1:1 ile 9:1 arası.",
+    "Hat en çok 100 mil; hatların %3’ü 125 mile kadar."
+   ],
+   "hatirla": "1–9, 100, 3–125."
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "on": "A’nın savaş gemisi C’nin takımada sularından nasıl geçer?",
+   "arka": [
+    "Zararsız geçişle (m.52); geçici askıya alınabilir.",
+    "Takımada deniz yolundan (m.53); askıya alınamaz (m.54 → 44).",
+    "Baskın görüşe göre izin gerekmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Sınav ipucu",
+   "b": "b1",
+   "on": "Deniz olayında dört adım?",
+   "arka": [
+    "Hangi alan? Mil ve ilan.",
+    "Hangi gemi?",
+    "O konuda yetki var mı?",
+    "Önlem ölçülü mü?"
+   ],
+   "hatirla": "Yer – gemi – yetki – ölçü."
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Ders notu · Esas hatlar",
+   "b": "b2",
+   "on": "Normal esas hat nedir?",
+   "arka": [
+    "Kıyı boyunca en düşük cezir hattı.",
+    "1958 m.3; BMDHS m.5."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu · Körfezler",
+   "b": "b4",
+   "on": "Hukuken körfezin iki ölçütü?",
+   "arka": [
+    "Yarım daire testi.",
+    "Ağız en çok 24 mil (genişse içeride 24 millik hat).",
+    "1958 m.7; BMDHS m.10."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu · Körfezler",
+   "b": "b4",
+   "on": "Tarihi körfezin iki şartı?",
+   "arka": [
+    "Uzun ve kesintisiz egemenlik.",
+    "Öbür devletlerin kabulü.",
+    "Sirte (1986): ABD itiraz etti."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu · Körfezler",
+   "b": "b4",
+   "on": "Birden çok devletin kıyısı olan körfez?",
+   "arka": [
+    "Sular ancak anlaşmayla içsu olur.",
+    "Fonseca Körfezi, Orta Amerika Adalet Divanı, 1916."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · İç denizler",
+   "b": "b5",
+   "on": "Marmara’nın Türk iç denizi sayılmasının gerekçeleri?",
+   "arka": [
+    "Tümüyle Türk ülkesiyle çevrili.",
+    "Osmanlı’dan beri Türk mevzuatı; Kabotaj Kanunu.",
+    "İtiraz yok; Montrö yalnız geçişi sınırlar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Türk içsuları",
+   "b": "b7",
+   "on": "Yabancı savaş gemisi Türk içsularına kaç gün önce izinle gelir?",
+   "arka": [
+    "En az 15 gün; nükleer gemi 30 gün.",
+    "Diplomatik yoldan (1983 Yönetmeliği)."
+   ],
+   "hatirla": "15 / 30."
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · İçsuların rejimi",
+   "b": "b6",
+   "on": "Limanlar kapatılabilir mi?",
+   "arka": [
+    "Askeri limanlar sürekli.",
+    "Öbürleri salgın ya da kamu güvenliği nedeniyle geçici.",
+    "1923 Cenevre: ticarete açık limanda eşit muamele."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
