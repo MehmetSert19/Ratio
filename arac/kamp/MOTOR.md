@@ -34,3 +34,14 @@ Geliştirme için `arac/kamp/ornek/` altında 1 durak + genel yaz (Medeni'den, h
 - `arac/kamp/test.js` (Playwright): 390, 360 ve iPad 820×1180 + 1180×820; her ekran; ısınmanın bütün türlerini çöz; perde; madde çipi; dene; kart; yenileyince kalıcılık; koyu tema; yatay taşma yok; OKI ile bir çizgi. Ekran görüntülerine BAK ve düzelt.
 - `node arac/smoke.js 390` ve `360` hata yok; `node arac/oyun_test.js` ve `node arac/kalem2_test.js` hâlâ geçiyor.
 - Yayın/commit yok (yalnız `arac/kamp` altındaki kendi dosyalarını ara ara commit edebilirsin, push yok). 10 satırlık özet.
+
+## Çalışma turları (22 Ara 2026; hepsi var olan veriden üretilir, içerik dosyası istemez)
+- `#kamp-<ders>-anlat` kapat–anlat: 6 bölüm; sıra vadesi gelen → zayıf → uzun süredir bakılmayan; bitmiş durak varsa yalnız onlardan. Liste `kavramlar(b)`: `blocks`taki **kalın** kavramlardan en çok 8'i, cümlesiyle. %60 ve üstü “tamam”.
+- `#kamp-<ders>-madde` madde ve sayı: `maddeler(d)` = tekrar `kanun` maddeleri + `sabah.sayilar`; `maddeSoru` 4 şıkkı aynı kanundan kurar. Numarası metninde geçen, 3 çeldiricisi olmayan öğe atlanır; 6 öğe yoksa düğme görünmez.
+- `#kamp-<ders>-prova` karışık prova (10/20/40 dk): `provaSec` zayıf bölüme ağırlık verir; `dene` + `test` + ısınmanın `sec` soruları. Test denemesiyle aynı ekran (`testKur`, `vTest`, `testGonder`).
+- Ders ekranı: “Çalışma turları” satırı ve `zayiflar(d)` ile “En zayıf 3 bölüm” (en az 3 kayıt; hepsi doğruysa listeye girmez).
+- Kayıt: `<ders>/<dN>/<bN>~a` {d,p,g,i,v,y} · `<ders>/madde/m.<madde>` ve `s.<özet>` {d,y,s} · `<ders>/prova/~` {p}; provadaki sorular kendi anahtarına yazılır. `~a` vadeleri kart destesine karışmaz.
+- `s.<özet>` sayının ve açıklamasının metninden çıkar: metin değişirse eski kayıt sahipsiz kalır ve defterde gösterilmez.
+- Yarım kalan anlat/madde turu `ratio.kamp.ui`da (`ot`) durur, aynı gün yenileyince sürer; prova da `ui`da.
+- Plan: programdaki `t` ve `s` bloklarında kalan süreye kapat–anlat (10 dk) ve prova (20 dk) eklenir; dört ve daha çok bloklu günde blok başına bir tane.
+- Test: `test.js` içindeki `araclar()` (390 ve 820) ve `--gercek` gezisi bu yolları çözer.

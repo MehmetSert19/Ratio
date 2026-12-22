@@ -129,8 +129,35 @@ async function tur(b, url, w, h, tema) {
   /* test */
   await git('#kamp-medeni-test'); await tik('[data-act="km-s-basla"]'); await tik('.km-sec[data-v="1"]'); await foto('test'); await pri(); await tik('.km-sec[data-v="0"]'); await pri(); await tik('[data-act="km-s-onay"]'); await foto('test-onay'); await tik('[data-act="km-s-gonder"]'); await foto('test-sonuc', true);
   ok((await kay('medeni/test/s1')).p === 33, et + ' test puanı'); await tik('.km-ylist button'); await foto('test-cozum', true); await tik('[data-act="km-bolum"]'); await pg.waitForTimeout(600); ok(await pg.locator('#sec-b2').count() === 1, et + ' testten bölüme dönüş');
+  if (w === 390 || w === 820) await araclar(pg, { git, foto, tik, pri, kay, et });
   await git('#dersler'); ok(await pg.locator('.km').count() === 0, et + ' kamptan çıkış');
   await ctx.close();
+}
+/* çalışma araçları: zayıf bölümler, kapat–anlat, madde ve sayı, karışık prova */
+async function araclar(pg, { git, foto, tik, pri, kay, et }) {
+  const yenile = async () => { await pg.reload(); await pg.waitForTimeout(1300); };
+  await git('#kamp-medeni'); await foto('ders-tur', true); ok(await pg.locator('.km-turlar a').count() === 4, et + ' çalışma turları'); const zy = await pg.locator('.km-zyf li').count(); ok(zy >= 1 && zy <= 3, et + ' zayıf bölüm sayısı ' + zy);
+  await git('#kamp-maliye'); ok(await pg.locator('.km-zyf').count() === 0, et + ' kayıtsız derste zayıf kutusu');
+  /* kapat–anlat: ilk bölüm hiç (tekrar bak), ikincisi tam (tamam) */
+  await git('#kamp-medeni-anlat'); await tik('[data-act="km-a-sure"]'); ok(await pg.locator('.km-anl [data-sure]').count() === 1, et + ' anlat sayacı'); await foto('anlat'); await pri();
+  ok(await pg.locator('.km-anl .km-olcut button').count() >= 3, et + ' anlat listesi'); const k1 = await pg.locator('.km-anl .km-olcut button').first().getAttribute('data-k'); await tik('.km-anl .km-olcut button'); await foto('anlat-liste', true);
+  await tik('.km-anl .km-olcut button'); await pri(); const r1 = await kay(k1); ok(r1.y === 1 && r1.p === 0 && r1.v > Date.now() - 1e3, et + ' anlat kaydı ' + JSON.stringify(r1)); await foto('anlat-sonuc', true); await pri();
+  await yenile(); ok(/^2\//.test(await pg.locator('.km-ilr').textContent()), et + ' anlat turu yenileyince sürmedi'); await pri();
+  const n = await pg.locator('.km-anl .km-olcut button').count(), k2 = await pg.locator('.km-anl .km-olcut button').first().getAttribute('data-k'); for (let i = 0; i < n; i++) await pg.locator('.km-anl .km-olcut button').nth(i).click(); await pri(); ok((await kay(k2)).p === 100 && !(await kay(k2)).y, et + ' anlat tamam');
+  await git('#kamp-medeni-defter'); await foto('defter2', true); ok(await pg.locator(`.km-ylist [data-k="${k1}"]`).count() === 1, et + ' anlat defterde yok');
+  await git('#kamp-medeni-d1'); await tik('[data-act="km-adim"][data-i="1"]'); await tik('#sec-b2 [data-act="km-anlat-tek"]'); await pg.waitForTimeout(400); ok(await pg.locator('.km-tur .km-anl').count() === 1, et + ' bölümden kapat–anlat'); await pri(); await pri(); await pri(); await pg.waitForTimeout(500); ok(await pg.locator('#sec-b2').count() === 1, et + ' bölüme dönüş');
+  /* madde ve sayı: birincisi yanlış, gerisi doğru; sonraki turda yanlış önce gelir */
+  await git('#kamp-medeni-madde'); await foto('madde-tur'); let i = 0, ky = '';
+  const N = +(await pg.locator('.km-ilr .tnum').textContent()).split('/')[1]; ok(N >= 6 && N <= 10, et + ' madde turu ' + N);
+  while (await pg.locator('.km-secler').count() && i < 12) { ok(await pg.locator('.km-sec').count() === 4, et + ' madde şık sayısı'); if (!i) ky = await pg.locator('.km-sec').first().getAttribute('data-k'); await tik(`.km-sec[data-v="${i ? 0 : 1}"]`); if (i < 2) await foto('madde-cvp' + i); await pri(); i++; }
+  ok(i === N && (await pg.locator('.km-buyuk').textContent()) === `${N - 1}/${N}`, et + ' madde sonucu'); await foto('madde-son'); ok((await kay(ky)).y === 1, et + ' madde defteri');
+  await tik('[data-act="km-tur-yeni"]'); ok(await pg.locator('.km-sec').first().getAttribute('data-k') === ky, et + ' yanlış madde önce gelmedi');
+  /* prova: üç soru işaretle, yenile, gönder */
+  await git('#kamp-medeni-prova'); await foto('prova-bas'); await tik('[data-act="km-p-basla"][data-v="10"]'); await foto('prova', true); const S3 = await pg.locator('.km-nokta button').count(); ok(S3 === 7, et + ' prova soru sayısı ' + S3);
+  for (let j = 0; j < 3; j++) { await tik('.km-sec'); ok(await pg.locator('.km-sec.d,.km-sec.y,.km-hata,.km-kn').count() === 0 && !/\[\[/.test(await pg.locator('.km-test').textContent()), et + ' provada erken açıklama'); await pri(); }
+  await yenile(); ok(await pg.locator('.km-nokta .dolu').count() === 3 && await pg.locator('.km-sure').count() === 1, et + ' prova yenileyince kayboldu');
+  await tik('[data-act="km-s-onay"]'); await tik('[data-act="km-s-gonder"]'); await foto('prova-sonuc', true); ok((await kay('medeni/prova/~')).p >= 0 && await pg.locator('.km-dok li').count() >= 2, et + ' prova sonucu');
+  await yenile(); ok(await pg.locator('.km-dok').count() === 1, et + ' prova sonucu yenileyince kayboldu'); await tik('[data-act="km-s-git"][data-i="0"]'); await foto('prova-cozum', true); await tik('[data-act="km-bolum"]'); await pg.waitForTimeout(600); ok(await pg.locator('.km-b').count() > 0, et + ' provadan bölüme dönüş');
 }
 /* hesaplar: birleştirme, sınava göre aralık, sınav öncesi plan */
 async function hesap(b, url) {
@@ -187,7 +214,10 @@ async function gercek(b, url, w) {
   {
     await pg.setViewportSize({ width: w, height: 800 });
     for (const [d, ds] of L.filter(x => !SEC.length || SEC.includes(x[0]))) {
-      for (const a of ['', '-sabah', '-yazili', '-test', '-kartlar']) { await pg.evaluate(x => { location.hash = x; }, `#kamp-${d}${a}`); await pg.waitForTimeout(200); await denet(pg, `${w} ${d}${a}`); say++; }
+      for (const a of ['', '-sabah', '-yazili', '-test', '-kartlar', '-anlat', '-madde', '-prova']) { await pg.evaluate(x => { location.hash = x; }, `#kamp-${d}${a}`); await pg.waitForTimeout(200); await denet(pg, `${w} ${d}${a}`); say++;
+        if (a === '-anlat') { await pg.locator('.km-bar .btn.pri').click(); await denet(pg, `${w} ${d} anlat listesi`); ok(await pg.locator('.km-anl .km-olcut button').count() >= 3, `${w} ${d} anlat kavramı az`); }
+        if (a === '-prova') { await pg.locator('[data-v="20"]').click(); const n = await pg.locator('.km-nokta button').count(); ok(n === 13, `${w} ${d} prova ${n} soru`); for (let i = 0; i < n; i++) { if (i) await pg.locator('.km-bar [data-act="km-s-git"].pri').click(); await denet(pg, `${w} ${d} prova ${i + 1}`); } await pg.locator('[data-act="km-s-onay"]').click(); await pg.locator('[data-act="km-s-gonder"]').click(); await denet(pg, `${w} ${d} prova sonucu`); }
+        if (/anlat|madde|prova/.test(a)) await pg.screenshot({ path: path.join(OUT, `kamp-g-${w}-${d}${a}.png`), fullPage: true }); }
       for (const [dk, n] of ds) {
         for (let a = 0; a < 5; a++) for (let i = 0; i < (a === 0 ? n[0] + 2 : a === 2 ? n[2] : a === 3 ? n[3] : 1); i++) {
           await pg.evaluate(([k, a, i]) => { const u = window.RATIO_KAMP_T.U(), P = window.RATIO_KAMP_T.P; const o = P[k.split('/')[0]].duraklar.find(z => z.id === k.split('/')[1]), c = {}; o.hap.forEach(h => { c[h.id] = { n: 9, v: 1, ok: 1 }; }); o.dene.forEach(t => { c[t.id] = { c: 0, v: 1, ok: 0 }; }); u.d[k] = { a, wi: i, hi: i, di: i, c, r: 'x', t: Date.now() }; location.hash = '#kamp'; setTimeout(() => { location.hash = '#kamp-' + k.replace('/', '-'); }, 15); }, [d + '/' + dk, a, i]);
