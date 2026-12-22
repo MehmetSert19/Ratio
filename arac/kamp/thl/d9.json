@@ -1,0 +1,1133 @@
+{
+ "id": "d9",
+ "no": 9,
+ "ad": "Haddler, katl türleri ve tazir",
+ "alt": "Beş haddin unsur ve cezasını, beş katl türünün ceza ve miras sonucunu, tazirin üç şeklini olayda uygulayacaksın.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  32,
+  33,
+  34
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Uyurken öldürmek",
+   "x": "Kervansarayda iki yolcudan biri yüksek sedirde, öteki yerde yatıyor. Üstteki uykusunda döner ve alttakinin üzerine düşer; alttaki ölür. Üstelik düşen kişi, ölenin mirasçısıdır. Hiçbir şey bilmeden öldüren bu adam ceza öder mi, miras alır mı?",
+   "c": "Diyet ve kefaret gerekir, mirastan da mahrum kalır: buna hata mecrasında cari katl denir ve doğrudan katl sayılır."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Hangi suç, hangi grup?",
+   "kok": "Suçlar",
+   "dal": [
+    {
+     "b": "Hadd",
+     "x": "cezası nassla sabit",
+     "alt": [
+      "Zina, kazf, şarap",
+      "Sirkat, kat-ı tarik"
+     ]
+    },
+    {
+     "b": "Devlet aleyhine",
+     "x": "ayaklanma ve dinden çıkma",
+     "alt": [
+      "Buğy",
+      "İrtidat"
+     ]
+    },
+    {
+     "b": "Cinayet",
+     "x": "kul hakkı",
+     "alt": [
+      "Katl: 5 tür",
+      "Müessir fiil"
+     ]
+    },
+    {
+     "b": "Tazir",
+     "x": "hükümdara ait",
+     "alt": [
+      "3 şekil"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Zina haddi için kaç şahit gerekir?",
+    "o": [
+     "1",
+     "2",
+     "4",
+     "8"
+    ],
+    "a": 2,
+    "x": "Dört erkek, hür, adil, Müslüman şahit; ya da dört defa ikrar.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "bosluk",
+    "s": "Zina iftirasını ispatlayamayana ____ sopa vurulur.",
+    "a": "80",
+    "o": [
+     "40",
+     "80",
+     "100"
+    ],
+    "x": "Buna kazf denir ve şikâyete bağlıdır.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "sec",
+    "s": "Masada unutulan yüzüğü herkesin önünde almak sirkat (hırsızlık haddi) midir?",
+    "o": [
+     "Evet, mal değerlidir",
+     "Hayır, gizlilik yok",
+     "Evet, sahibi başkası",
+     "Hayır, yüzük yiyecek gibidir"
+    ],
+    "a": 1,
+    "x": "Sirkat gizlice almaktır.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Annesinin parasını gizlice alan kişiye sirkat cezası uygulanır.",
+    "d": false,
+    "x": "Anne-baba, vakıf ve devlet malı ile yiyecekte sirkat oluşmaz.",
+    "b": "b2"
+   },
+   {
+    "id": "w5",
+    "t": "esle",
+    "s": "Yol kesicinin fiilini cezasıyla eşleştir",
+    "c": [
+     [
+      "Yalnız mal aldı",
+      "Bir el ve bir ayak"
+     ],
+     [
+      "Yalnız öldürdü",
+      "Öldürülür"
+     ],
+     [
+      "Aldı ve öldürdü",
+      "Asılarak idam"
+     ],
+     [
+      "Yalnız yaraladı",
+      "Kısas"
+     ]
+    ],
+    "x": "Hiçbir şey yapmadan yakalanan dövülür.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "sira",
+    "s": "Katl türlerini ağırdan hafife diz",
+    "o": [
+     "Taammüden",
+     "Şıbh-i amd",
+     "Hataen",
+     "Hata mecrasında cari",
+     "Tesebbüben"
+    ],
+    "x": "Kancası: AŞHMS.",
+    "b": "b5"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisinde katil mirastan mahrum kalmaz?",
+    "o": [
+     "Taammüden",
+     "Hataen",
+     "Tesebbüben",
+     "Şıbh-i amd"
+    ],
+    "a": 2,
+    "x": "İlk dört tür doğrudan katldir; tesebbüben katlde mahrumiyet yok.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "dy",
+    "s": "İrtidat eden kişiye önce nasihat edilir.",
+    "d": true,
+    "x": "Tövbe ederse affolunur.",
+    "b": "b4"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Rüşvet nassta günah sayılmış, ama cezası gösterilmemiş. Hangi gruba girer?",
+    "o": [
+     "Hadd",
+     "Cinayet",
+     "Tazir",
+     "Kefaret"
+    ],
+    "a": 2,
+    "x": "Tazirin birinci şekli: nassta günah, cezası yok.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Zina, kazf ve şarap",
+   "k": [
+    32
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Bu üç haddde ispat ve ceza bellidir; yalnız kazf şikâyete bağlıdır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Suç",
+      "Unsur / ispat",
+      "Ceza"
+     ],
+     "sat": [
+      [
+       "**Zina**",
+       "**4 erkek**, hür, adil, Müslüman şahit, **ayrı ayrı**; ya da **4 defa ikrar**",
+       "**Muhsana** (evliye) **recim** (taşlanarak ölüm); bekâra celde"
+      ],
+      [
+       "**Kazf** (zina iftirası)",
+       "Beyan ispatlanamazsa; **şikâyete bağlı**",
+       "**80 sopa**; şahitliği kabul edilmez"
+      ],
+      [
+       "**Şarap içme**",
+       "Şarabın **bir damlası**; diğer içkilerin **sarhoş edeni**",
+       "**Celde** (dayak)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Haddler **cemiyet aleyhine** suçlardır; umumiyetle **re'sen** takip edilir. İstisna: **kazf ve hırsızlık** şikâyete bağlıdır. Gayri tabii münasebet hadd değil **tazir**dir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kapsamlı notta",
+      "Mezhep farkı"
+     ],
+     "sat": [
+      [
+       "Bekârın zinası",
+       "**100 sopa**; bir yıl sürgün Ebu Hanife'ye göre tazir, diğerlerine göre hadde dahil"
+      ],
+      [
+       "Şarabın cezası",
+       "Ebu Hanife ve Malik **80**, Şafii **40** sopa"
+      ],
+      [
+       "Diğer içkiler",
+       "Ebu Hanife: sarhoş edecek kadarı; Malik, Şafii, Ahmed: azı da çoğu da"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Vize notu şarabın sopa sayısını yazmaz; 80 / 40 kapsamlı nottan gelir. Kazfın 80 sopasıyla karıştırma."
+   ],
+   "kanca": "Zina 4, kazf 80.",
+   "sinav": "“Haddleri unsur ve cezalarıyla yazınız.”",
+   "yokla": {
+    "q": "Zina hangi iki yolla ispatlanır?",
+    "c": "Dört erkek, hür, adil, Müslüman şahit ya da dört defa ikrar."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Sirkat: her alma hırsızlık değildir",
+   "k": [
+    32
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Sirkat, başkasının malını mülk edinmek maksadıyla gizlice almaktır; cezası elin bilekten kesilmesidir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Sirkat haddi var mı?",
+     "adim": [
+      {
+       "s": "Mal vakıf, anne-baba, devlet malı ya da yiyecek mi?",
+       "e": "Sirkat değil",
+       "h": "devam"
+      },
+      {
+       "s": "Mülk edinmek maksadı var mı?",
+       "e": "devam",
+       "h": "Sirkat değil"
+      },
+      {
+       "s": "Gizlice mi alındı?",
+       "e": "devam",
+       "h": "Sirkat değil"
+      },
+      {
+       "s": "Şikâyet var mı?",
+       "e": "devam",
+       "h": "Takip edilmez"
+      },
+      {
+       "s": "Mal, el kesilmeden teslim edildi mi?",
+       "e": "Cezadan kurtulabilir",
+       "h": "El bilekten kesilir"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Unsurlar: **başkasının malı**, **mülk edinme maksadı**, **gizlilik**.",
+      "**Şikâyete** bağlıdır. Ceza: **el bilekten** kesilir; kesilmeden önce **mal teslim** edilirse kurtulabilir.",
+      "Sirkat sayılmayanlar: **vakıf**, **anne-baba**, **devlet** malı; **yiyecek**; masada **unutulan mücevher**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kapsamlı notun eki: malın değeri **nisaba** (en az değer) ulaşmalı, mal koruma altında (_hırz_) olmalıdır. Nisap Hanefilere göre **10 dirhem**, Maliki, Şafii ve Hanbelilere göre **3 dirhem** gümüştür. Kesilen, sağ eldir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Hadd unsuru eksikse fail cezasız kalmaz: normal cezanın altında tazir verilebilir."
+   ],
+   "kanca": "Başkasının, benim olsun, gizlice.",
+   "sinav": "Olay: gece girilen ev, geri verilen yüzük; hadd uygulanır mı?",
+   "yokla": {
+    "q": "Sirkatin üç unsuru?",
+    "c": "Başkasının malı, mülk edinme maksadı, gizlice alma."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Kat-ı tarik: yol kesmenin altı hali",
+   "k": [
+    32
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ceza, yol kesicinin ne yaptığına göre altı basamakta değişir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ne yaptı?",
+      "Ceza"
+     ],
+     "sat": [
+      [
+       "Mal almadan, öldürmeden yakalandı",
+       "**Dövülür**"
+      ],
+      [
+       "Sirkat miktarı mal aldı (yaralamış olsa bile)",
+       "**Bir el ve bir ayak** kesilir"
+      ],
+      [
+       "Mal almadı, öldürdü",
+       "**Öldürülür**"
+      ],
+      [
+       "**Hem aldı hem öldürdü**",
+       "**Asılarak idam**"
+      ],
+      [
+       "Yalnız yaraladı",
+       "**Kısas**"
+      ],
+      [
+       "**Yakalanmadan teslim** oldu",
+       "**Kısas veya diyet**; mal tazmin edilir"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Yol kesiciye hangi ceza?",
+     "adim": [
+      {
+       "s": "Yakalanmadan teslim mi oldu?",
+       "e": "Kısas veya diyet + tazmin",
+       "h": "devam"
+      },
+      {
+       "s": "Hem öldürdü hem mal mı aldı?",
+       "e": "Asılarak idam",
+       "h": "devam"
+      },
+      {
+       "s": "Yalnız öldürdü mü?",
+       "e": "Öldürülür",
+       "h": "devam"
+      },
+      {
+       "s": "Mal aldı mı?",
+       "e": "Bir el ve bir ayak",
+       "h": "devam"
+      },
+      {
+       "s": "Yaraladı mı?",
+       "e": "Kısas",
+       "h": "Dövülür"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Prensiplerde “asarak idam olmaz” yazar, burada “asılarak idam”. İkisi de notta böyledir.",
+    "Kapsamlı notta (Hanefi, Şafii, Hanbeli sırası) yalnız yolu kesip korku salanın cezası sürgündür; mal alanın sağ eli ve sol ayağı çaprazlama kesilir."
+   ],
+   "kanca": "Döv, kes, öldür, as; yaraya kısas, teslime diyet.",
+   "sinav": "Olay: yol kesici mal almış ve yolcuyu öldürmüş; ceza?",
+   "yokla": {
+    "q": "Yalnız öldüren ile hem alıp hem öldürenin farkı?",
+    "c": "İlki öldürülür, ikincisi asılarak idam edilir."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Devlet aleyhine suçlar: buğy ve irtidat",
+   "k": [
+    33
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Baği hükümete ayaklanan, mürted dinden çıkandır; ikisine de önce söz söylenir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Buğy",
+      "İrtidat (ridde)"
+     ],
+     "sat": [
+      [
+       "Fiil",
+       "Hükümete **kendince haklı sebeple** ayaklanmak",
+       "**Dinden çıkmak**, dine hakaret"
+      ],
+      [
+       "Fail",
+       "**Baği**",
+       "**Mürted**"
+      ],
+      [
+       "İlk adım",
+       "İtaate davet, sebeplerin ıslahı",
+       "**Alimlerin nasihati**, şüphenin giderilmesi"
+      ],
+      [
+       "Sonuç",
+       "Olmazsa harp; esir ve ganimet yok",
+       "**Tövbe** ederse affolunur; etmezse erkek **öldürülür**, kadın tövbe edene dek **hapsolunur**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bunlar notun aktardığı **klasik** hükümlerdir. Kapsamlı nota göre kadın–erkek ayrımı **Hanefilere** aittir; diğer mezhepler ayırmaz."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Baği mi, yol kesici mi?",
+     "sol": "Baği",
+     "sag": "Yol kesici",
+     "sat": [
+      [
+       "Maksat",
+       "Haklı gördüğü sebep",
+       "Mal almak, cana kastetmek"
+      ],
+      [
+       "Ön davet",
+       "Var",
+       "Notta yazılı değil"
+      ],
+      [
+       "Esir / ganimet",
+       "Yok",
+       "Yok"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Bağinin ayırt edici yanı maksadıdır: kendince haklı bir sebebe dayanır."
+   ],
+   "kanca": "Baği hükümete, mürted dine karşı.",
+   "sinav": "“Devlet aleyhine suçları açıklayınız.”",
+   "yokla": {
+    "q": "Mürted tövbe etmezse?",
+    "c": "Notta: erkek öldürülür, kadın tövbe edene kadar hapsolunur."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Katl türleri ve müessir fiil",
+   "k": [
+    33
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Beş katl türünde kast azaldıkça ceza hafifler; ilk dördü mirastan mahrum eder.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Katl",
+      "Tanım",
+      "Ceza",
+      "Miras"
+     ],
+     "sat": [
+      [
+       "**Taammüden** (amd)",
+       "Bilerek, isteyerek",
+       "**Kısas**; yakınlar kan parasına razıysa kurtulur",
+       "Mahrum"
+      ],
+      [
+       "**Şıbh-i amd**",
+       "**Döverek**; amaç öldürmek değil",
+       "**Ağır diyet ve kefaret**; **tekerrürde** öldürülür",
+       "Mahrum"
+      ],
+      [
+       "**Hataen**",
+       "Katilin ya da merminin yanılması",
+       "**Diyet veya kefaret**",
+       "Mahrum"
+      ],
+      [
+       "**Hata mecrasında cari**",
+       "Yüksekten üstüne düşmek; uyuyanın yuvarlanması",
+       "**Diyet ve kefaret**",
+       "Mahrum"
+      ],
+      [
+       "**Tesebbüben**",
+       "**Başka niyetli** işin ölüme sebep olması",
+       "**Diyet**",
+       "**Mahrum değil**"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Hangi katl?",
+     "adim": [
+      {
+       "s": "Öldürmeyi bilerek mi istedi?",
+       "e": "Taammüden: kısas",
+       "h": "devam"
+      },
+      {
+       "s": "Bilerek dövdü ama ölümü istemedi mi?",
+       "e": "Şıbh-i amd: ağır diyet, kefaret",
+       "h": "devam"
+      },
+      {
+       "s": "Kendisi ya da mermisi mi yanıldı?",
+       "e": "Hataen: diyet veya kefaret",
+       "h": "devam"
+      },
+      {
+       "s": "İradesi dışında bedeniyle mi öldürdü?",
+       "e": "Hata mecrası: diyet ve kefaret",
+       "h": "Tesebbüben: diyet"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Müessir fiil** (cerh, yaralama): taammüdende **kısas**, hatada **diyet**. Karşılığı yapılabilen her cerhe kısas lazım gelir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Vize notunda hataen katl: diyet **veya** kefaret; hata mecrası: diyet **ve** kefaret. Kapsamlı not hataen katlde de diyet + kefaret yazar. Sınavda vize notunun bağlacını kullan.",
+    "Mahrumiyet hem mirası hem vasiyeti kapsar."
+   ],
+   "kanca": "AŞHMS: Amd, Şıbh, Hata, Mecra, Sebep.",
+   "sinav": "Olay: ölüm + faille ölen akraba; “ceza ve miras durumu?”",
+   "yokla": {
+    "q": "Hangi katl türünde katil mirasçı kalabilir?",
+    "c": "Tesebbüben katl; doğrudan katl değildir."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Tazir: hükümdarın alanı",
+   "k": [
+    34
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Tazir tamamen hükümdara aittir; üç şekilde görülür, takdir geniştir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Şekil",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Nassta **günah, cezası yok**",
+       "Kalpazanlık, rüşvet, karaborsa, hür insanı köle diye satmak, sövmek, iddet (kadının evlilik bitince beklediği süre) bitmeden evlenmek, karşı cins kılığı, sihir, içki satmak"
+      ],
+      [
+       "**Yeni suç ve ceza ihdası**",
+       "Zamanın icabı ve **umumun menfaati**"
+      ],
+      [
+       "**Unsuru eksik** hadd ve cinayet",
+       "Cezasız kalmasın diye **normal cezanın altında**"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Hadd mi, tazir mi?",
+     "sol": "Hadd",
+     "sag": "Tazir",
+     "sat": [
+      [
+       "Takdir",
+       "Yok",
+       "Geniş"
+      ],
+      [
+       "Şüphe",
+       "Düşürür",
+       "Rol oynamaz"
+      ],
+      [
+       "Delil",
+       "Erkek şahit şart",
+       "Her türlü delil ve şahit"
+      ],
+      [
+       "Eşitlik",
+       "Herkese aynı ceza",
+       "Aynı suça farklı ceza olabilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hükümetler bu fiiller için **kanunname** getirmiştir. **Zamanaşımı** olabilir. Örfi hukukla bağ burada kurulur: tazir, padişahın kanunname çıkardığı alanlardandır."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Hadd ispatlanamadı diye fail serbest kalmaz; tazir ihtimalini mutlaka yaz."
+   ],
+   "kanca": "Günah var ceza yok – yeni suç – eksik unsur.",
+   "sinav": "“Tazir nedir, hangi hallerde uygulanır?”",
+   "yokla": {
+    "q": "Tazirin üç şekli?",
+    "c": "Nassta günah olup cezası olmayanlar; yeni suç ihdası; unsuru eksik hadd ve cinayet."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "not",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b2",
+   "baslik": "Gece alınan yüzük",
+   "olay": "Kerem gece gizlice komşusunun evine girer, masadaki yüzüğü kendisinin olsun diye alır. Ev sahibi şikâyet eder. Kerem, ceza infaz edilmeden yüzüğü geri verir.",
+   "sorular": [
+    {
+     "s": "Fiil sirkat midir?",
+     "kural": "Sirkat: başkasının malını mülk edinmek maksadıyla gizlice almak; şikâyete bağlıdır.",
+     "uygula": "Mal başkasınındır, maksat ve gizlilik vardır, şikâyet yapılmıştır.",
+     "sonuc": "Sirkattir.",
+     "dikkat": ""
+    },
+    {
+     "s": "El kesme uygulanır mı?",
+     "kural": "Kesilmeden önce mal teslim edilirse kurtulabilir.",
+     "uygula": "Yüzük infazdan önce teslim edilmiştir.",
+     "sonuc": "El kesmeden kurtulabilir; cezasız kalmasın diye tazir verilebilir.",
+     "dikkat": "Yüzüğü herkesin önünde alsaydı gizlilik olmaz, sirkat oluşmazdı."
+    }
+   ],
+   "akil": "Gizli mi, teslim etti mi?"
+  },
+  {
+   "id": "h2",
+   "tur": "not",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b5",
+   "baslik": "Amcasını döven yeğen",
+   "olay": "Yusuf, amcasını korkutmak için döver; öldürmek istemez. Amcası bu dayak yüzünden ölür. Yusuf amcasının tek mirasçısıdır.",
+   "sorular": [
+    {
+     "s": "Hangi katl türüdür, cezası nedir?",
+     "kural": "Öldürme amacı olmadan döverek ölüme yol açmak şıbh-i amddır; ceza ağır diyet ve kefarettir.",
+     "uygula": "Yusuf dövmek istemiş, ölümü istememiştir.",
+     "sonuc": "Şıbh-i amd; ağır diyet ve kefaret. Tekerrür ederse öldürülür.",
+     "dikkat": ""
+    },
+    {
+     "s": "Mirasçı olabilir mi?",
+     "kural": "İlk dört katl türü doğrudan katldir; katil miras ve vasiyetten mahrum kalır.",
+     "uygula": "Şıbh-i amd bunlardandır.",
+     "sonuc": "Olamaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Dövdü, istemedi: şıbh; miras yok."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b3",
+   "baslik": "Kervan yolunda",
+   "olay": "Üç kişi ayrı ayrı yol keser ve yakalanır. Birincisi yolcunun malını almıştır. İkincisi mal almadan bir yolcuyu öldürmüştür. Üçüncüsü hem almış hem öldürmüştür.",
+   "sorular": [
+    {
+     "s": "Her birinin cezası nedir?",
+     "kural": "Sirkat miktarı mal alana bir el ve bir ayak; yalnız öldürene ölüm; ikisini yapana asılarak idam.",
+     "uygula": "Her fiil ayrı basamaktadır.",
+     "sonuc": "Birincinin bir eli ve bir ayağı kesilir, ikinci öldürülür, üçüncü asılarak idam edilir.",
+     "dikkat": "Yakalanmadan teslim olsalardı kısas veya diyet ve malın tazmini söz konusu olurdu."
+    }
+   ],
+   "akil": "Al: kes. Öldür: öldür. İkisi: as."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b5",
+   "baslik": "Kuyu ve miras",
+   "olay": "Hasan bahçesini sulamak için yol kenarına kuyu kazar. Mirasçısı olduğu dayısı gece kuyuya düşüp ölür. Hasan'ın ölüme yönelik hiçbir niyeti yoktur.",
+   "sorular": [
+    {
+     "s": "Katl türü ve ceza?",
+     "kural": "Başka niyetle yapılan işin ölüme sebep olması tesebbüben katldir; ceza diyettir.",
+     "uygula": "Kuyu sulama için kazılmıştır.",
+     "sonuc": "Tesebbüben katl; diyet.",
+     "dikkat": ""
+    },
+    {
+     "s": "Hasan dayısına mirasçı olur mu?",
+     "kural": "Mirastan mahrumiyet yalnız ilk dört katlde vardır.",
+     "uygula": "Tesebbüben doğrudan katl değildir.",
+     "sonuc": "Mahrum kalmaz.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Sebep oldu, doğrudan öldürmedi: miras durur."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Tazir: hükümdarın alanı",
+   "b": "b6",
+   "baslik": "Tazir",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Taziri tanımla, üç şeklini ve haddden farklarını yaz.",
+     "cevap": [
+      "Tanım: hadd ve cinayet dışında kalan, düzenlenmesi hükümdara, cezası hâkimin takdirine bırakılan suçlar.",
+      "Şekiller: nassta günah olup cezası olmayan; yeni ihdas edilen; unsuru eksik hadd ve cinayet.",
+      "Farklar: takdir geniş, şüphe rol oynamaz, her delil geçerli, çocuğa verilebilir, aynı suça farklı ceza olabilir.",
+      "Zamanaşımı olabilir."
+     ],
+     "dikkat": "Örfi hukuk bağını kur: kanunnameler."
+    }
+   ],
+   "akil": "3 şekil, geniş takdir."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · Zina, kazf ve şarap",
+   "b": "b1",
+   "baslik": "Haddler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Haddleri unsur ve cezalarıyla yaz.",
+     "cevap": [
+      "Zina: 4 erkek şahit ya da 4 ikrar; muhsana recim, bekâra celde.",
+      "Kazf: ispatlanamayan zina iftirası; 80 sopa; şikâyete bağlı.",
+      "Şarap: bir damlası bile; celde.",
+      "Sirkat: mülk edinme maksadıyla gizlice alma; el bilekten; şikâyete bağlı.",
+      "Kat-ı tarik: altı hal, altı ceza."
+     ],
+     "dikkat": "Re'sen takip kuralını ve iki istisnayı (kazf, sirkat) ekle."
+    }
+   ],
+   "akil": "ZŞİHY"
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Uyuyan bir yolcu yüksek bir yerden yuvarlanıp altında yatan kardeşinin üzerine düşer; kardeşi ölür. Düşen kişi, ölenin mirasçısıdır.",
+   "s": "Ceza ve miras durumu nedir?",
+   "c": [
+    {
+     "x": "Bu, hata mecrasında cari katldir. Ceza diyet ve kefarettir. Tür doğrudan katl sayıldığı için düşen kişi, kastı olmasa da miras ve vasiyetten mahrum kalır.",
+     "d": true,
+     "n": "Türü, iki cezayı ve miras sonucunu tam yazar."
+    },
+    {
+     "x": "Bu, tesebbüben katldir; ölüm başka bir işin sonucudur. Ceza yalnız diyettir ve [[fail mirastan mahrum kalmaz]]. Uyuyan kişinin kefaret borcu da bulunmaz.",
+     "d": false,
+     "n": "Bedeniyle doğrudan öldürmüştür: hata mecrasında cari katl; mirastan mahrumdur."
+    },
+    {
+     "x": "Uyuyan kişinin kusuru yoktur, bu yüzden [[hiçbir yaptırım uygulanmaz]]. Diyet ve kefaret ancak kasten öldürmede gerekir. Düşen kişi kardeşinin mirasını da tam olarak alır.",
+     "d": false,
+     "n": "Notta diyet, kefaret ve mirastan mahrumiyet yazılıdır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Bir misafir, ev sahibinin masada unuttuğu altın bileziği, odadaki herkesin gözü önünde alıp cebine koyar.",
+   "s": "Sirkat haddi uygulanır mı?",
+   "c": [
+    {
+     "x": "Uygulanır. Mal başkasınındır ve değerlidir; [[gizlilik yalnız cezayı ağırlaştırır]]. Failin eli bilekten kesilir. Takip re'sen yapılır, ev sahibinin şikâyeti aranmaz.",
+     "d": false,
+     "n": "Gizlilik suçun unsurudur; sirkat şikâyete de bağlıdır."
+    },
+    {
+     "x": "Uygulanmaz. Sirkat, malın mülk edinmek maksadıyla gizlice alınmasıdır. Burada gizlilik yoktur. Hadd unsuru eksik olduğundan fail cezasız kalmasın diye tazir verilebilir.",
+     "d": true,
+     "n": "Eksik unsuru ve tazir ihtimalini yazar."
+    },
+    {
+     "x": "Uygulanmaz. Çünkü [[misafir, ev halkından sayılır]] ve ev halkının malı vakıf malı hükmündedir. Fail bu yüzden ne hadd ne de tazir cezası alır; bileziği de geri vermek zorunda değildir.",
+     "d": false,
+     "n": "Notta böyle bir istisna yoktur; eksik olan gizliliktir, tazir verilebilir."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Yol kesen bir kişi kervandan mal alır ve bir yolcuyu yaralar; kimseyi öldürmez. Sonra yakalanır.",
+   "s": "Hangi ceza verilir?",
+   "c": [
+    {
+     "x": "[[Asılarak idam]] edilir. Hem mal almış hem cana zarar vermiştir. Yolcunun ölmemesi yalnız diyet miktarını etkiler; yol kesmede yaralama ile öldürme aynı basamakta sayılır.",
+     "d": false,
+     "n": "Asılarak idam mal alıp öldürene verilir."
+    },
+    {
+     "x": "Yalnız [[kısas]] uygulanır. Yol kesmede yaralama varsa malın alınması önemini kaybeder. Aldığı malı tazmin ettikten sonra kendisine başka bir ceza verilmez.",
+     "d": false,
+     "n": "Kısas yalnız yaralayan içindir; mal alınmışsa el ve ayak kesilir."
+    },
+    {
+     "x": "Bir eli ve bir ayağı kesilir. Sirkat miktarı mal alan yol kesiciye, ayrıca yaralamış olsa bile bu ceza verilir. Öldürme olsaydı ceza asılarak idam olurdu.",
+     "d": true,
+     "n": "Notun “yaralamış olsa bile” ayrıntısını uygular."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Üç erkek ve bir kadın, bir kişinin zina ettiğine şahitlik eder. Sanık ikrar etmez.",
+   "s": "Zina haddi uygulanır mı?",
+   "c": [
+    {
+     "x": "Uygulanmaz. Zina haddi için dört erkek, hür, adil ve Müslüman şahit ya da dört defa ikrar gerekir. Burada erkek şahit üçtür, ikrar da yoktur.",
+     "d": true,
+     "n": "İki ispat yolunu da sınar."
+    },
+    {
+     "x": "Uygulanır. [[Dört şahit sayısı tamamlanmıştır]]; şahitlerin cinsiyeti yalnız kısas davalarında önem taşır. Şahitlerin birlikte ya da ayrı ayrı dinlenmesi de sonucu değiştirmez.",
+     "d": false,
+     "n": "Dört erkek şahit gerekir ve ayrı ayrı dinlenirler."
+    },
+    {
+     "x": "Uygulanmaz. Çünkü zina [[şikâyete bağlı bir suçtur]] ve olayda eşin şikâyeti yoktur. Şikâyet olsaydı iki şahit ispat için yeterli olur, sanığa seksen sopa vurulurdu.",
+     "d": false,
+     "n": "Zina re'sen takip edilir; 80 sopa kazfın cezasıdır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir hükümdar, nassta geçmeyen bir fiili umumun menfaati için kanunnameyle suç sayar ve ceza koyar.",
+   "s": "Bu mümkün müdür?",
+   "c": [
+    {
+     "x": "Mümkün değildir. Suçlar [[yalnız nassta sayılanlardan]] ibarettir. Hükümdar sadece hadd cezalarını kanunnameye geçirebilir; yeni bir suç koyması şer'i hukuku değiştirmek anlamına gelir.",
+     "d": false,
+     "n": "Tazirde yeni suç ihdas edilebilir."
+    },
+    {
+     "x": "Mümkündür. Tazir hükümdara aittir ve ikinci şekli yeni suç ve ceza ihdasıdır. Zamanın icabı ve umumun menfaati bunu haklı kılar; kural şer'i hukuka aykırı olamaz.",
+     "d": true,
+     "n": "Doğru kurumu, şekli ve sınırı yazar."
+    },
+    {
+     "x": "Mümkündür. Hükümdar bu yolla [[yeni bir hadd suçu]] koymuş olur. Bu yüzden ceza sabitleşir; kadı takdir kullanamaz ve suç ancak dört erkek şahitle ispat edilebilir.",
+     "d": false,
+     "n": "Hadd nassla konur; hükümdarın koyduğu tazirdir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Katl türleri ve müessir fiil",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Taammüden katl ile şıbh-i amd arasındaki fark nedir?",
+   "c": [
+    {
+     "x": "Fark yalnız [[miras bakımındandır]]. İkisinde de öldürme kastı vardır ve ceza kısastır. Şıbh-i amdda fail miras hakkını korur, taammüden katlde ise yalnız vasiyetten mahrum kalır.",
+     "d": false,
+     "n": "Şıbh-i amdda öldürme amacı yoktur; ikisinde de miras gider."
+    },
+    {
+     "x": "Taammüden katl [[merminin yanılması]], şıbh-i amd ise uyuyanın yuvarlanmasıdır. İlkinde diyet, ikincisinde kefaret gerekir. Hiçbirinde kısas yoktur, çünkü öldürme kastı bulunmaz.",
+     "d": false,
+     "n": "Bunlar hataen ve hata mecrasındaki katldir."
+    },
+    {
+     "x": "Taammüden katlde fail öldürmeyi bilerek ister; ceza kısastır. Şıbh-i amdda döver ama ölümü istemez; ceza ağır diyet ve kefarettir. İkisinde de mirastan mahrum kalır.",
+     "d": true,
+     "n": "Kast, ceza ve ortak miras sonucu."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "not",
+   "kaynak": "Ders notu · Zina, kazf ve şarap",
+   "b": "b1",
+   "on": "Zinanın ispatı?",
+   "arka": [
+    "4 erkek, hür, adil, Müslüman şahit; ayrı ayrı.",
+    "Ya da 4 defa ikrar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "not",
+   "kaynak": "Ders notu · Zina, kazf ve şarap",
+   "b": "b1",
+   "on": "Kazf?",
+   "arka": [
+    "Zina iftirası; ispatlanamazsa 80 sopa.",
+    "Şikâyete bağlı; şahitliği kabul edilmez."
+   ],
+   "hatirla": "80"
+  },
+  {
+   "id": "k3",
+   "tur": "not",
+   "kaynak": "Ders notu · Zina, kazf ve şarap",
+   "b": "b1",
+   "on": "Şikâyete bağlı iki hadd?",
+   "arka": [
+    "Kazf ve sirkat.",
+    "Ötekiler re'sen."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "not",
+   "kaynak": "Ders notu · Sirkat: her alma hırsızlık değildir",
+   "b": "b2",
+   "on": "Sirkat tanımı ve cezası?",
+   "arka": [
+    "Başkasının malını mülk edinmek maksadıyla gizlice almak.",
+    "El bilekten; kesilmeden teslimle kurtulabilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Ders notu · Sirkat: her alma hırsızlık değildir",
+   "b": "b2",
+   "on": "Sirkat sayılmayanlar?",
+   "arka": [
+    "Vakıf, anne-baba, devlet malı; yiyecek; açıkta unutulan mücevher."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · Sirkat: her alma hırsızlık değildir",
+   "b": "b2",
+   "on": "Hırsızlıkta nisap (kapsamlı not)?",
+   "arka": [
+    "Hanefi: 10 dirhem gümüş.",
+    "Maliki, Şafii, Hanbeli: 3 dirhem."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu · Kat-ı tarik: yol kesmenin altı hali",
+   "b": "b3",
+   "on": "Yol kesici hem aldı hem öldürdü?",
+   "arka": [
+    "Asılarak idam.",
+    "Yalnız aldı: bir el, bir ayak. Yalnız öldürdü: öldürülür."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Ders notu · Kat-ı tarik: yol kesmenin altı hali",
+   "b": "b3",
+   "on": "Yol kesici yakalanmadan teslim oldu?",
+   "arka": [
+    "Kısas veya diyet.",
+    "Mal tazmin edilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu · Devlet aleyhine suçlar: buğy ve irtidat",
+   "b": "b4",
+   "on": "Baği ve mürted?",
+   "arka": [
+    "Baği: hükümete kendince haklı sebeple ayaklanan.",
+    "Mürted: dinden çıkan."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu · Katl türleri ve müessir fiil",
+   "b": "b5",
+   "on": "5 katl türü?",
+   "arka": [
+    "Taammüden, şıbh-i amd, hataen, hata mecrasında cari, tesebbüben."
+   ],
+   "hatirla": "AŞHMS"
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu · Katl türleri ve müessir fiil",
+   "b": "b5",
+   "on": "Hangi katlde miras kaybedilmez?",
+   "arka": [
+    "Yalnız tesebbüben."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · Katl türleri ve müessir fiil",
+   "b": "b5",
+   "on": "Şıbh-i amd: ceza?",
+   "arka": [
+    "Ağır diyet ve kefaret.",
+    "Tekerrürde öldürülür."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Katl türleri ve müessir fiil",
+   "b": "b5",
+   "on": "Müessir fiilde ceza?",
+   "arka": [
+    "Taammüden: kısas.",
+    "Hata: diyet."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · Tazir: hükümdarın alanı",
+   "b": "b6",
+   "on": "Tazirin 3 şekli?",
+   "arka": [
+    "Nassta günah, cezası yok.",
+    "Yeni suç ihdası.",
+    "Unsuru eksik hadd ve cinayet."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · Tazir: hükümdarın alanı",
+   "b": "b6",
+   "on": "Hadd – tazir delil ve şüphe?",
+   "arka": [
+    "Hadd: erkek şahit, şüphe düşürür.",
+    "Tazir: her delil, şüphe rol oynamaz."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
