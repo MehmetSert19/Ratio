@@ -6,7 +6,7 @@ import json, sys, os, re, glob, collections
 KOK = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 BURA = os.path.join(KOK, 'arac', 'kamp')
 SINAV = [('medeni', '2027-01-04T09:00', 38), ('maliye', '2027-01-04T13:00', 14), ('borclar', '2027-01-05T11:00', 36), ('umumi', '2027-01-06T18:30', 22),
-         ('idare', '2027-01-08T09:00', 18), ('roma', '2027-01-08T15:00', 21), ('ceza', '2027-01-11T17:00', 23), ('genel-kamu', '2027-01-12T17:00', 23),
+         ('idare', '2027-01-08T09:00', 18), ('roma', '2027-01-08T15:00', 21), ('ceza', '2027-01-11T17:00', 23), ('genel-kamu', '2027-01-12T17:00', 13),
          ('anayasa', '2027-01-13T13:00', 25), ('deniz', '2027-01-13T15:00', 17), ('hukuk-felsefesi', '2027-01-15T09:00', 27), ('thl', '2027-01-15T15:00', 34)]
 AD = {'medeni': 'Medeni Hukuk', 'maliye': 'Maliye', 'borclar': 'Borçlar Hukuku Genel Hükümler', 'umumi': 'Devletler Umumi Hukuku', 'idare': 'İdare Hukuku', 'roma': 'Roma Hukuku',
       'ceza': 'Ceza Hukuku Genel Hükümler', 'genel-kamu': 'Genel Kamu Hukuku', 'anayasa': 'Anayasa Hukuku', 'deniz': 'Deniz Hukuku', 'hukuk-felsefesi': 'Hukuk Felsefesi ve Sosyolojisi', 'thl': 'Türk Hukuk Tarihi'}
@@ -208,7 +208,6 @@ if __name__ == '__main__':
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
                 P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar']])
-            if k == 'thl': e['not'] = 'TEK 15:00 · ÇİFT 17:00'
             dizin['dersler'].append(e)
         pr = os.path.join(BURA, 'program.json')
         if os.path.exists(pr): dizin['program'] = json.load(open(pr, encoding='utf-8'))['gunler']   # gün → [ders, dk, tür]
