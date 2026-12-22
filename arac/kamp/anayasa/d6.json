@@ -1,0 +1,1364 @@
+{
+ "id": "d6",
+ "no": 6,
+ "ad": "Yürütme ve meclis hükümeti",
+ "alt": "Bir anayasanın hükümet sistemini maddelerinden okuyup meclis hükümeti, karma ya da parlamenter olduğunu gerekçesiyle yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  17,
+  18
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Patronu olmayan hükümet",
+   "x": "Bir apartman düşün. Yönetici yok; bütün kararı kat malikleri toplantısı alıyor. Toplantı kapıcıyı, boyacıyı, muhasebeciyi tek tek seçiyor, ne yapacağını söylüyor, beğenmezse o akşam değiştiriyor. Hiçbiri “toplantıyı dağıtıyorum” diyemiyor. 1921'de Ankara devleti böyle yönetti. Peki bu bir hükümet mi, yoksa meclisin kendisi mi?",
+   "c": "Meclis hükümeti: yetkinin sahibi meclistir, vekiller onun talimatla çalışan uzvudur; fesih ve ayrı devlet başkanı yoktur."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Metinden hükümet sistemini bul",
+   "adim": [
+    {
+     "s": "Yasama ve yürütme mecliste mi toplanmış?",
+     "e": "devam",
+     "h": "Erkler ayrılığı: parlamenter ya da başkanlık"
+    },
+    {
+     "s": "Vekilleri meclis tek tek mi seçiyor, talimat veriyor mu?",
+     "e": "devam",
+     "h": "Karma sisteme bak (1924)"
+    },
+    {
+     "s": "Yürütmenin feshi ya da ayrı devlet başkanı var mı?",
+     "e": "Karma sistem",
+     "h": "Saf meclis hükümeti (1921)"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Yürütme yalnızca kanunları uygulamaktır.",
+    "d": false,
+    "x": "Dört işlevi var: kanunların uygulanması, güvenlik, düzenleme, genel siyasetin tespiti.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "İki başlı (düalist) yürütme hangi sistemde bulunur?",
+    "o": [
+     "Yalnız başkanlıkta",
+     "Bütün parlamenter sistemlerde",
+     "Yalnız meclis hükümetinde",
+     "Hiçbirinde"
+    ],
+    "a": 1,
+    "x": "Devlet başkanı + hükümet. Tek başlı yürütme ise başkanlığa özgüdür.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Anayasayı yürütmesiyle eşleştir",
+    "c": [
+     [
+      "1876",
+      "Padişahın kendisi"
+     ],
+     [
+      "1909",
+      "Sorumlu sadrazam ve karşı imza"
+     ],
+     [
+      "1921",
+      "Meclisin vekilleri"
+     ],
+     [
+      "1961",
+      "Yürütme bir “görev”"
+     ]
+    ],
+    "x": "Çizgi: padişah → sorumlu kabine → meclis → parlamenter yürütme.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "bosluk",
+    "s": "1909'da padişahın mutlak vetosu ____ vetoya dönüştü.",
+    "a": "geciktirici",
+    "o": [
+     "geciktirici",
+     "kısmi",
+     "bütçe"
+    ],
+    "x": "Meclis 2/3 ile yeniden kabul ederse padişah onaylamak zorundadır.",
+    "b": "b2"
+   },
+   {
+    "id": "w5",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Fransız Konvansiyonu",
+     "1921 TEK",
+     "1850 Prusya",
+     "İsviçre"
+    ],
+    "a": 2,
+    "x": "Prusya monark eksenli, ötekiler meclis eksenli birlik örneğidir.",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "dy",
+    "s": "Meclis hükümetinde bakanlar kurulu meclisi feshedebilir.",
+    "d": false,
+    "x": "Hükümetin meclise karşı hiçbir silahı yoktur; fesih yokluğu ayırt edici göstergedir.",
+    "b": "b6"
+   },
+   {
+    "id": "w7",
+    "t": "sec",
+    "s": "1921'de vekilleri kim seçiyordu?",
+    "o": [
+     "Padişah",
+     "Cumhurbaşkanı",
+     "Büyük Millet Meclisi, tek tek",
+     "Heyet Reisi, liste hâlinde"
+    ],
+    "a": 2,
+    "x": "Md. 8: meclis seçer, yön verir, gerektiğinde değiştirir.",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Hükümet sistemlerini kronolojik diz",
+    "o": [
+     "Parlamentolu ama parlamenter değil",
+     "Parlamenter monarşi",
+     "Meclis hükümeti",
+     "Karma sistem",
+     "Parlamenter rejim"
+    ],
+    "x": "1876 · 1909 · 1921 · 1924 · 1961.",
+    "b": "b7"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "1921 uygulamasında 104 kanunun 83'ü hükümet tasarısıydı. Bu neyi gösterir?",
+    "o": [
+     "Sistemin parlamentere kaydığını",
+     "Meclisin feshedildiğini",
+     "Başkanlığa geçildiğini"
+    ],
+    "a": 0,
+    "x": "Metin saf meclis hükümeti, uygulama ise parlamentere yaklaşır.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Yürütme nedir, neden güçlendi?",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Yürütme, yasama ve yargılama olmayan bütün siyasal ve idari işlevlerdir; hükümet politikayı belirler, idare uygular.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ayrım",
+      "Ne yapar?"
+     ],
+     "sat": [
+      [
+       "**Siyasal yürütme** (hükümet)",
+       "Politikayı belirler"
+      ],
+      [
+       "**Teknik yürütme** (idare)",
+       "Uygular"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Dört işlev**: kanunların uygulanması · iç ve dış **güvenlik** · **düzenleme** · **genel siyasetin** tespiti. Kanuna bağlıdır: _intra legem_ ve _secundum legem_."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Yürütme neden güçlendi?",
+     "adim": [
+      {
+       "b": "Neden",
+       "x": "Sosyal devlet, ekonomiye müdahale, iktidarın kişiselleşmesi"
+      },
+      {
+       "b": "Araç",
+       "x": "Kanunların çoğu hükümet kaynaklı"
+      },
+      {
+       "b": "Sonuç",
+       "x": "KHK ve özerk düzenleme (Fransa md. 37)"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Monist** yürütme: tek patron; yalnız **başkanlığa** özgü.",
+      "**Düalist** yürütme: devlet başkanı + hükümet; bütün **parlamenter** sistemlerde."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "“Düalist yürütme” (iki baş) ≠ “düalist parlamenter sistem” (aktif devlet başkanlı tür)."
+   ],
+   "kanca": "Uygula, koru, düzenle, yön ver.",
+   "sinav": "",
+   "yokla": {
+    "q": "Yürütmenin dört işlevi?",
+    "c": "Kanunların uygulanması, iç ve dış güvenlik, düzenleme, genel siyasetin tespiti."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "1876'dan 1961'e yürütme",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Çizgi: padişahın kendisi, sorumlu kabine, meclisin uzvu, CB ve İcra Vekilleri, sonunda parlamenter yürütme.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Dönem",
+      "Yürütme"
+     ],
+     "sat": [
+      [
+       "1876",
+       "Padişah yürütmenin **“ta kendisi”**, “mukaddes ve gayri mesul” (md. 5), yemin yok; Vükelâ **padişaha** sorumlu; muvakkat kanun (md. 36), örfî idare (md. 113)"
+      ],
+      [
+       "1909",
+       "Sadrazam vekilleri seçer; **Mebusan'a** müşterek ve münferit sorumluluk (md. 30); **karşı imza**; anayasaya yemin; fesih zorlaştı"
+      ],
+      [
+       "1921",
+       "Yürütme BMM'de; vekiller **tek tek** seçilir"
+      ],
+      [
+       "1924",
+       "Yürütme BMM'nin, ama **CB ve İcra Vekilleri** eliyle (md. 7); CB üyeler arasından 4 yıl, sorumsuz; güvenoyu; fesih ve veto yok"
+      ],
+      [
+       "1961",
+       "Yasama **“yetki”**, yürütme **“görev”**; CB **7 yıl**, üst üste seçilemez, karşı imza (md. 98); “üç başlı” yürütme (askerî bürokrasi)"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Veto çizgisi",
+     "nokta": [
+      {
+       "z": "1876",
+       "b": "Mutlak",
+       "x": "Padişah istemezse kanun yok"
+      },
+      {
+       "z": "1909",
+       "b": "Geciktirici",
+       "x": "2/3 ile aşılır"
+      },
+      {
+       "z": "1924",
+       "b": "Geri gönderme",
+       "x": "Adi çoğunluk yeter"
+      },
+      {
+       "z": "2017",
+       "b": "Geri gönderme",
+       "x": "301 ile aynen kabul"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "1876 KE 5",
+     "b": "Padişahın sorumsuzluğu",
+     "x": "Padişah kutsal ve sorumsuzdur; yaptığından kimseye hesap vermez."
+    },
+    {
+     "m": "1909 KE 30",
+     "b": "Vekillerin sorumluluğu",
+     "x": "Vekiller genel politikadan birlikte, kendi dairelerinden tek başına Mebusan'a karşı sorumludur; padişah onayı sadrazam ve ilgili nazırın imzasıyla birlikte aranır."
+    },
+    {
+     "m": "1924 TEK 7",
+     "b": "Yürütme yetkisi",
+     "x": "Meclis yürütmeyi seçtiği CB ve onun atadığı Bakanlar Kurulu eliyle kullanır; hükümeti her vakit denetler ve düşürür."
+    }
+   ],
+   "karistirma": [
+    "1909'da padişahın yetkileri kâğıtta azalmadı; değişen, onları kimin fiilen kullandığıdır: sorumsuz padişah, sorumlu sadrazam ve bakanın imzasıyla.",
+    "1924'te “veto yok” sözü, geri gönderme yetkisinin gerçek bir engel olmamasını anlatır: meclis adi çoğunlukla aşar."
+   ],
+   "kanca": "Ta kendisi → imzacı → meclis → CB eliyle → görev.",
+   "sinav": "Çıkmış: 1909 değişikliklerini yasama ve yürütme diye ayırıp yaz.",
+   "yokla": {
+    "q": "1909'da yürütmede en önemli iki yenilik?",
+    "c": "Hükümetin Mebusan'a sorumluluğu ve karşı imza (md. 30)."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "1961'de tek imza ve bugünkü teşkilat",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "1961'de CB devletin başı olarak tek imzayla, yürütmenin başı olarak karşı imzayla işlem yapabilirdi; bugün yürütme tek kişide toplanır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "1961'de CB'nin iki şapkası (AYM)",
+     "sol": "Yürütmenin başı",
+     "sag": "Devletin başı",
+     "sat": [
+      [
+       "İmza",
+       "Karşı imza",
+       "Tek imza"
+      ],
+      [
+       "Sorumluluk",
+       "Başbakan ve bakan",
+       "Yok; tarafsız kimlik"
+      ],
+      [
+       "Örnek",
+       "Bakanlar Kurulu işlemleri",
+       "Kanunu geri gönderme"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**1961 md. 108**: fesih yok, **seçimlerin yenilenmesi** var. Şart: hükümet **18 ay** içinde **iki kez** güvensizlikle düşmüş, **üçüncü** güvensizlik söz konusu. Hiç işletilemedi."
+    },
+    {
+     "t": "p",
+     "x": "**Bugün** (1 s. CBK): **9 politika kurulu**, **8** doğrudan bağlı kuruluş, **4 ofis**, bakanlıklar. Bakanlar yalnız **CB'ye** sorumludur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 8",
+     "b": "Yürütme yetkisi ve görevi",
+     "x": "Yürütme yetkisi ve görevi Anayasaya ve kanunlara uygun olarak Cumhurbaşkanı tarafından kullanılır (2017)."
+    },
+    {
+     "m": "AY 104",
+     "b": "Cumhurbaşkanı",
+     "x": "Devletin başıdır; yürütme yetkisi ona aittir."
+    }
+   ],
+   "karistirma": [
+    "1961 kuralı bugün geçerli değil: 2017 sonrası Bakanlar Kurulu ve karşı imza yoktur."
+   ],
+   "kanca": "Baş devlet: tek imza · baş yürütme: çift imza.",
+   "sinav": "",
+   "yokla": {
+    "q": "Fesih ile seçimlerin yenilenmesi farkı?",
+    "c": "Fesihte üyelik derhal biter; yenilemede eski meclis yenisi gelene kadar görevdedir."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Erkler birliği: iki eksen",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Erkler birliği hükümdarda ya da mecliste gerçekleşir; birincisinin riski keyfîlik, ikincisininki meclis tahakkümüdür.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Birlik nerede?",
+     "sol": "Monark eksenli",
+     "sag": "Meclis eksenli",
+     "sat": [
+      [
+       "Yetkiler",
+       "Hükümdarda",
+       "Seçilmiş mecliste"
+      ],
+      [
+       "Örnek",
+       "1814 Fransa, 1850 Prusya; 1876 buna yatkın",
+       "Konvansiyon 1792–95, 1921 TEK, İsviçre"
+      ],
+      [
+       "Risk",
+       "Mutlakiyet, keyfîlik",
+       "Meclis tahakkümü, istikrarsızlık"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Birlik **hukuken** kurulmasa da **fiilen** doğabilir: anayasa erkleri ayırır, ama **tek parti** ya da lider hepsini elinde toplar."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "“Diktatörlük” görünümleri: **Roma** diktatörlüğü, **Jakoben** demokratik diktatörlük, **çoğunluğun** ve partinin diktatörlüğü, **hiper-başkanlık**.",
+      "**OHAL** hukuksuzluk değil, **hukuki** bir rejimdir."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Yatay ayrılık hükümet sistemini, dikey paylaşım devlet biçimini belirler."
+   ],
+   "kanca": "Taçta, kürsüde ya da partide.",
+   "sinav": "Okul pratiği: “Erkler birliği hangi biçimlerde ortaya çıkabilir?”",
+   "yokla": {
+    "q": "Erkler birliğinin üç biçimi?",
+    "c": "Yasamada (meclis hükümeti), yürütmede ya da tek kişide (mutlak monarşi, diktatörlük), fiilen (tek parti, lider)."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Bir monarşi meşruti mi? Tanör'ün 5 sorusu",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Beş soru birlikte sorulur: 1876 “parlamentolu ama parlamenter değil”, 1909 gerçek meşruti monarşidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "1876",
+      "1909"
+     ],
+     "sat": [
+      [
+       "**Egemenlik** paylaşılıyor mu?",
+       "Zayıf",
+       "Evet"
+      ],
+      [
+       "Bakanlar **meclise** mi sorumlu?",
+       "Hayır, padişaha",
+       "Evet, md. 30"
+      ],
+      [
+       "**Veto** mutlak mı?",
+       "Mutlak",
+       "Geciktirici, 2/3"
+      ],
+      [
+       "**Fesih ve tatil** sınırlı mı?",
+       "Hayır, kolay",
+       "Evet, çok zor"
+      ],
+      [
+       "Hükümdar anayasaya **yemin** ediyor mu?",
+       "Hayır",
+       "Evet"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İkinci sorunun ilkesi: **“Sorumlu olmayana yetki verilmez.”**"
+    },
+    {
+     "t": "ornek",
+     "x": "Padişah 14 Şubat 1878'de meclisi tatil etti ve kimse engelleyemedi: dördüncü sorunun 1876'daki cevabı budur."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Parlamento bulunması yetmez; parlamenter rejim hükümetin meclise sorumluluğunu ister."
+   ],
+   "kanca": "Egemenlik, sorumluluk, veto, fesih, yemin.",
+   "sinav": "",
+   "yokla": {
+    "q": "1876 neden “parlamentolu ama parlamenter değil”?",
+    "c": "Meclis var, ama hükümet padişaha sorumlu; veto mutlak, fesih kolay."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Meclis hükümetinin beş göstergesi",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yasama ve yürütme mecliste toplanır, yürütme meclisin uzvudur, fesih ve gerçek bir devlet başkanı yoktur; saf örnek 1921'dir.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Kuvvetler birliği**: yasama ve yürütme mecliste (1921'de uygulamada yargı da: **İstiklâl Mahkemeleri**).",
+      "**Yürütme meclisin uzvu**: meclis vekilleri tek tek seçer, yön verir, azleder.",
+      "**Devlet başkanlığı** yok ya da dekoratif.",
+      "**Fesih ve tatil yok**; kolektif sorumluluk yok.",
+      "**Süreklilik**: meclis hep toplanık (“müstemirren müçtemi”)."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Yetki kimin, işi kim yapıyor?",
+     "adim": [
+      {
+       "b": "Meclis",
+       "x": "Yetkinin sahibi"
+      },
+      {
+       "b": "Talimat",
+       "x": "Yön verir (md. 8 “veche”)"
+      },
+      {
+       "b": "Vekil",
+       "x": "Meclis adına uygular"
+      },
+      {
+       "b": "Azil",
+       "x": "Meclis her an değiştirir"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bu bir yetki devri değil, **hiyerarşik bağımlılığa** dayanan teknik **işbölümüdür**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "1921 TEK 2",
+     "b": "Kuvvetler birliği",
+     "x": "Yasama ve yürütme, milletin tek temsilcisi olan BMM'de belirir ve toplanır."
+    },
+    {
+     "m": "1921 TEK 8",
+     "b": "Vekiller",
+     "x": "Meclis, daireleri kanununa göre seçtiği vekiller vasıtasıyla yönetir; onlara yön verir, gerekirse değiştirir."
+    },
+    {
+     "m": "1921 TEK 9",
+     "b": "Meclis Reisi",
+     "x": "Genel kurulca bir seçim dönemi için seçilir; Meclis adına imza atar, Vekiller Heyetinin de doğal başkanıdır."
+    }
+   ],
+   "karistirma": [
+    "Vekillerin sorumluluğu bireyseldir; hükümetin topluca düşmesi meclis hükümetine yabancıdır."
+   ],
+   "kanca": "Birlik, uzuv, başsız, fesihsiz, sürekli.",
+   "sinav": "Çıkmış (25 p.): “Meclis hükümeti rejimini temel özellikleriyle açıklayınız.”",
+   "yokla": {
+    "q": "Beş göstergeyi say.",
+    "c": "Kuvvetler birliği, meclisin uzvu yürütme, devlet başkanı yok, fesih ve tatil yok, süreklilik."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "1921 uygulaması, 1924 karma, 1961 parlamenter",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "1921 metinde meclis hükümeti, uygulamada parlamentere kayar; 1924 birlik içinde görevler ayrılığı, 1961 tam parlamenterdir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "1921'de kayış",
+      "Kanıt"
+     ],
+     "sat": [
+      [
+       "Sorumluluk",
+       "Bireysel ve ortak sorumluluk, **gensoru**, güven oylaması uygulandı"
+      ],
+      [
+       "Yasama inisiyatifi",
+       "**104** kanunun **83'ü** hükümet tasarısı (Özbudun)"
+      ],
+      [
+       "Fiilî devlet başkanı",
+       "Meclis Reisi Mustafa Kemal; **47 s. Kanun**: vekiller Reisin adayları arasından"
+      ],
+      [
+       "Sonuç (Tanör)",
+       "Adı konmamış devlet başkanı + adı konmamış başvekil: **iki başlı** yapı"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "1924'ün iki yüzü",
+     "sol": "Meclis hükümetine benzer",
+     "sag": "Parlamentere benzer",
+     "sat": [
+      [
+       "Yetki",
+       "Yasama ve yürütme mecliste (md. 5)",
+       "CB ve Bakanlar Kurulu eliyle (md. 7)"
+      ],
+      [
+       "Sorumluluk",
+       "Meclis her vakit düşürür",
+       "Güvenoyu, ortak sorumluluk (md. 44, 46)"
+      ],
+      [
+       "Fesih",
+       "Yok (md. 25)",
+       "—"
+      ],
+      [
+       "Yargı",
+       "—",
+       "Bağımsız mahkemeler (md. 8)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "1921'de birlik yalnız **yataydır**; dikeyde güçlü **yerinden yönetim** vardır (Can: en özgün ve demokratik unsur)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "1924 TEK 46",
+     "b": "Bakanların sorumluluğu",
+     "x": "Genel politikadan birlikte, kendi işlerinden tek başına sorumludurlar."
+    },
+    {
+     "m": "1924 TEK 25",
+     "b": "Seçimin yenilenmesi",
+     "x": "Dönem bitmeden seçimi yalnız Meclis, üye tam sayısının salt çoğunluğuyla yeniler."
+    }
+   ],
+   "karistirma": [
+    "Uygulama parlamentere kaysa da fesih yoksa hukuken parlamenter rejim yoktur."
+   ],
+   "kanca": "1921 birlik · 1924 birlik içinde görev ayrılığı · 1961 ayrılık.",
+   "sinav": "Çıkmış: 1921, 1924 ve 1961'i karşılaştır.",
+   "yokla": {
+    "q": "1924 neden “karma”?",
+    "c": "Yetki mecliste toplanır ve fesih yok; ama CB, güvenoyu, karşı imza ve ortak sorumluluk var."
+   }
+  },
+  {
+   "id": "b8",
+   "ad": "İsviçre ve “meclise bağımlılık güvence midir?”",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İsviçre yumuşamış meclis hükümetidir; meclise bağımlılık meşruluk kazandırır ama iktidarı sınırlamaya yetmez.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İsviçre",
+     "sol": "Meclis hükümetine uyar",
+     "sag": "Ayrılır",
+     "sat": [
+      [
+       "Üstünlük / özerklik",
+       "Federal Meclis en yüksek güç (md. 148/1)",
+       "Dört yıllık sabit süre (md. 175/3)"
+      ],
+      [
+       "Seçim / azil",
+       "Konseyi Meclis seçer (md. 175/2)",
+       "Talimat ve siyasal azil yok"
+      ],
+      [
+       "Baş / karar",
+       "Ayrı devlet başkanı yok (md. 176)",
+       "Kolej ilkesi (md. 177)"
+      ],
+      [
+       "Fesih",
+       "Yok",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Cevap"
+     ],
+     "sat": [
+      [
+       "Demokratik mi?",
+       "Evet: seçilmiş meclis yürütmeyi seçer, yönetir, değiştirir: **dolaylı meşruluk**, sürekli **hesap verme**"
+      ],
+      [
+       "İktidarı sınırlar mı?",
+       "Hayır, mecliste **yoğunlaştırır**; denetim siyasaldır ve aynı **çoğunluk** yapar"
+      ],
+      [
+       "Haklar için ne gerekir?",
+       "**Bağımsız yargı**, **anayasa yargısı**, iki meclis, federalizm"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Demokrasi ≠ sınırlı iktidar: biri “kim yönetir”, öteki “ne kadar” sorusudur."
+   ],
+   "kanca": "Demokratik olarak üstün, anayasal olarak yetersiz.",
+   "sinav": "Okul pratiği Soru 5: meşruluk, güvence, karşılaştırma sırasıyla yaz.",
+   "yokla": {
+    "q": "İsviçre'yi saf meclis hükümetinden ayıran üç nokta?",
+    "c": "Dört yıllık sabit süre, talimat ve siyasal azil yokluğu, kolej ilkesi."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay I (04.12.2026)",
+   "b": "b4",
+   "baslik": "Erkler ayrılığı ve erkler birliği",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Erkler ayrılığını açıkla. Siyasal rejimler ve devlet biçimleriyle ilişkisi nedir?",
+     "cevap": [
+      "Yasama, yürütme ve yargının ayrı ve bağımsız organlara verilerek iktidarın sınırlanmasıdır (Locke, Montesquieu).",
+      "Siyasal rejimler bu ölçüte göre ayrılır: birlik (meclis hükümeti ya da otokrasi), sert ayrılık (başkanlık), yumuşak ayrılık (parlamenter).",
+      "Devlet biçimi ayrı bir ölçüttür: iktidarın dikey paylaşımı. Federalizm sınırlamayı dikey düzlemde tamamlar."
+     ],
+     "dikkat": ""
+    },
+    {
+     "s": "Erkler birliği hangi biçimlerde ortaya çıkar?",
+     "cevap": [
+      "Yasamada: meclis hükümeti (“demokratik” birlik).",
+      "Yürütmede ya da tek kişide: mutlak monarşi, diktatörlük (“otokratik” birlik).",
+      "Fiilen: anayasa erkleri ayırsa bile tek parti ya da lider eliyle."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Yatay ayrılık ≠ dikey paylaşım."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay II (04.12.2026)",
+   "b": "b6",
+   "baslik": "A ülkesi: rejimi bul",
+   "olay": "Yasama ve yürütme tek mecliste toplanmış. Meclis her görev alanı için kendi üyelerinden ayrı ayrı vekil seçiyor, talimat veriyor, gerekirse değiştiriyor. Vekiller heyet hâlinde toplanıp içlerinden başkan seçiyor; Meclis başkanı heyetin doğal başkanı. Ayrı devlet başkanı yok.",
+   "sorular": [
+    {
+     "s": "Rejim nedir?",
+     "kural": "Meclis hükümeti: erkler mecliste, yürütme meclisin uzvu, fesih ve ayrı devlet başkanı yok.",
+     "uygula": "Meclis kendi içinden tek tek seçiyor, talimat veriyor, her an değiştiriyor. Fesih yok, devlet başkanlığı makamı yok. 1921 TEK md. 2, 8, 9 ile örtüşür.",
+     "sonuc": "Tipik bir meclis hükümetidir.",
+     "dikkat": ""
+    },
+    {
+     "s": "İşi vekillerin yapması erkler birliğiyle bağdaşır mı?",
+     "kural": "Yetkinin sahibi ile kullanan ayrılabilir (md. 8 “vasıtasıyla”).",
+     "uygula": "Sahip Meclistir; vekiller onun adına ve talimatıyla çalışır. Yetki devri ya da erkler ayrılığı yoktur.",
+     "sonuc": "Bağdaşır: hiyerarşik bağımlılığa dayanan teknik işbölümüdür.",
+     "dikkat": ""
+    },
+    {
+     "s": "Vekillerin ayrı ayrı seçilmesinin sonuçları?",
+     "kural": "Tek tek seçimde sorumluluk bireyseldir.",
+     "uygula": "Heyet homojen olmaz, lideri zayıftır. Sorumluluk meclise karşı her an işler; topluca düşme yoktur.",
+     "sonuc": "Meclis denetimi güçlenir, yürütmenin istikrarı ve uyumu zayıflar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Sahip meclis · araç vekil · sorumluluk bireysel."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay III (04.12.2026)",
+   "b": "b8",
+   "baslik": "1921, 1924 ve İsviçre'yi ölçütlerle oku",
+   "olay": "1921 TEK md. 1–3, 8, 9; 1924 TEK md. 4–8, 46; İsviçre Federal Anayasası md. 148, 175–177 veriliyor.",
+   "sorular": [
+    {
+     "s": "1921 meclis hükümetine uyuyor mu?",
+     "kural": "Ölçütler: birlik, meclisin seçmesi, talimat, azil, fesih ve ayrı baş yokluğu.",
+     "uygula": "Md. 2–3 erkleri mecliste toplar; md. 8 seçim, yön verme ve değiştirmeyi düzenler; md. 9 Meclis Reisini heyetin doğal başkanı yapar.",
+     "sonuc": "Bütün ölçütler karşılanır: saf meclis hükümeti.",
+     "dikkat": ""
+    },
+    {
+     "s": "1924?",
+     "kural": "Meclis üstünlüğü + parlamenter kurumlar.",
+     "uygula": "Örtüşme: md. 4–6 ve 7/2; fesih yok (md. 25). Ayrılma: iki başlı yürütme ve bakanları CB'nin ataması (7/1), talimat yerine denetim, ortak sorumluluk (46), bağımsız yargı (8).",
+     "sonuc": "Karma sistem.",
+     "dikkat": ""
+    },
+    {
+     "s": "İsviçre?",
+     "kural": "Meclis üstünlüğü, meclisçe seçim, fesih yokluğu aranır.",
+     "uygula": "Uyar: md. 148/1, 175/2, 176, fesih yok. Ayrılır: dört yıllık sabit süre (175/3), talimat ve siyasal azil yok, kolej ilkesi (177).",
+     "sonuc": "Yumuşamış meclis hükümeti ya da kolej hükümeti.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Saf · karma · yumuşamış."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay IV (04.12.2026)",
+   "b": "b8",
+   "baslik": "Meclise bağımlılık yeterli güvence mi?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Bağımlılığı demokratik açıdan gerekçelendir; iktidarı sınırlama ve haklar bakımından yeter mi? Yürütmede birleşen rejimlerle karşılaştır.",
+     "cevap": [
+      "Meşruluk güçlüdür: egemenlik milletindir, onu seçilmiş meclis temsil eder (1921 md. 1, 1924 md. 4). Seçim, talimat ve azil sürekli hesap verebilirlik sağlar.",
+      "Güvence yetersizdir: bağımlılık iktidarı sınırlamaz, mecliste yoğunlaştırır. Denetimi aynı çoğunluk yapar; çoğunluk tiranlığı ve fiilî kişiselleşme riski vardır.",
+      "Dış güvenceler gerekir: bağımsız yargı, anayasa yargısı, iki meclis, federalizm.",
+      "Yürütmede birleşen rejimlere göre meşruluk, açıklık ve hesap verebilirlikte üstündür; ama ikisi de erkler birliğidir, sınırlama farkı derecededir."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Demokratik olarak üstün, anayasal olarak yetersiz."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "05.06.2017 II. Öğretim · Soru 4 (20 p.)",
+   "b": "b2",
+   "baslik": "1909 değişiklikleri",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "1909'da yasama ve yürütmede ne değişti, rejim açısından anlamı ne?",
+     "cevap": [
+      "Yasama: mebusun teklif için padişahtan izin alması ve teklifin önce Şûrâ-yı Devlette görüşülmesi kalktı; mutlak veto güçleştirici vetoya döndü (2/3); Mebusan başkanını kendi seçer.",
+      "Yürütme: padişah yetkilerini sadrazam ve ilgili vekilin karşı imzasıyla kullanır; fesih sınırlandı.",
+      "Heyet-i Vükelâ: sadrazamı padişah atar, vekilleri sadrazam seçer; hükümet Meclise sorumludur, güvensizlikle düşer.",
+      "Sonuç: iki kanatlı yürütme + güven + fesih kurulur; 1909'dan sonra parlamenter rejimden söz edilir."
+     ],
+     "dikkat": "“Yasama” ve “yürütme” başlıklarını ayrı aç; puan bu ayrımdadır."
+    }
+   ],
+   "akil": "İzin gitti, imza geldi."
+  },
+  {
+   "id": "h6",
+   "tur": "cikmis",
+   "kaynak": "2016-17 Büt. · Soru 1 (25 p.)",
+   "b": "b6",
+   "baslik": "Meclis hükümeti rejimi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Temel özellikleriyle açıkla.",
+     "cevap": [
+      "Parlamentonun üstünlüğünden doğan, yasama ve yürütmenin yasamada toplandığı erkler birliği sistemidir.",
+      "Meclis kanunu yapar ve kendisi uygular; sayı fazla olduğu için içinden bir kurul seçer. Kurulun bağımsız kişiliği yoktur.",
+      "Bakanları meclis seçer, yönlendirir, görevden alır; kurulun meclise karşı fesih gibi bir yetkisi yoktur.",
+      "Genellikle kriz dönemlerinde tercih edilir. Örnek: İsviçre; Türkiye'de 1921."
+     ],
+     "dikkat": "Tanör'ün beş göstergesini iskelet yap."
+    }
+   ],
+   "akil": "Yapan da uygulayan da meclis."
+  },
+  {
+   "id": "h7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Metin · Soru 2 (25 p.) + Metin · Soru 1 (20 p.)",
+   "b": "b7",
+   "baslik": "1921, 1924, 1961 hükümet biçimleri",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Üç anayasanın siyasal rejimini karşılaştır.",
+     "cevap": [
+      "1921: erkler birliği; bakanlar meclisten tek tek seçilir, her an değişir, ortak sorumluluk ve devlet başkanı yok. Meclis hükümeti; uygulamada sapma var.",
+      "1924: karma. Meclis yönü: egemenliği meclis kullanır, hükümeti her an düşürür, fesih yok. Parlamenter yön: CB var, Başbakanı CB atar, güvenoyu, bireysel ve ortak sorumluluk.",
+      "1961: tam parlamenter. Yumuşak ayrılık; CB + Bakanlar Kurulu; CB sorumsuz ve karşı imzalı; hükümet güvene dayanır; yürütme seçimleri yenileyebilir."
+     ],
+     "dikkat": "Sınırlı süre varsa 1924'ü iki sütun yaz: en çok puan oradadır."
+    }
+   ],
+   "akil": "Meclis – karma – parlamenter."
+  },
+  {
+   "id": "h8",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Konu 10",
+   "b": "b7",
+   "baslik": "“1921 aslında parlamenter rejimdir”",
+   "olay": "1921 TEK'e göre yasama ve yürütme BMM'dedir, vekilleri Meclis tek tek seçer. Uygulamada gensoru ve güven oylaması yapılır, 104 kanunun 83'ü hükümet tasarısıdır, Meclis Reisi heyet kararlarını onaylar. Bir öğrenci “bu parlamenter rejimdir” der.",
+   "sorular": [
+    {
+     "s": "Öğrenci haklı mı?",
+     "kural": "Meclis hükümeti: birlik, uzuv yürütme, fesih ve devlet başkanı yokluğu, süreklilik. Parlamenter rejim düşürme–fesih dengesi ister.",
+     "uygula": "Metin (md. 2, 8, 9) saf meclis hükümetidir. Uygulama parlamentere kayar; yürütme iki başlı hâle gelir. Ama fesih yoktur ve vekilleri Meclis seçer.",
+     "sonuc": "Kısmen haklı: uygulama kaymıştır, anayasal sistem meclis hükümetidir. Geçiş 1923–1924'te başlar.",
+     "dikkat": "Tanör: olağanüstü koşulların ürünü bir “ara rejim”."
+    }
+   ],
+   "akil": "Fesih yoksa parlamenter rejim yok."
+  },
+  {
+   "id": "h9",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Konu 9",
+   "b": "b3",
+   "baslik": "1961'de tek imza ve “fesih” isteği",
+   "olay": "1961 döneminde CB bir kanunu başbakanın imzası olmadan geri gönderir. Muhalefet “bütün kararlar karşı imzalı olmalı” der. Aynı dönemde bir yılda iki kez güvensizlikle düşen hükümetin başbakanı Millet Meclisinin feshini ister.",
+   "sorular": [
+    {
+     "s": "Tek imzalı geri gönderme geçerli mi?",
+     "kural": "Md. 98: CB sorumsuzdur, kararları karşı imzalıdır. AYM: devletin başı sıfatıyla bazı yetkiler tek imzayla kullanılır.",
+     "uygula": "Geri gönderme uygulamada tek imzayla yapılmıştır.",
+     "sonuc": "AYM ayrımıyla savunulabilir; muhalefetin itirazı lafza dayanır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Fesih isteği karşılanır mı?",
+     "kural": "1961'de fesih yok; md. 108 yenileme için 18 ayda iki düşüş ve üçüncü güvensizliği arar.",
+     "uygula": "İki düşüş var, üçüncü güvensizlik yok.",
+     "sonuc": "Karşılanamaz; yenilemenin şartı da oluşmamıştır.",
+     "dikkat": "Bugün (2017 sonrası) CB seçimleri şartsız yenileyebilir: md. 116."
+    }
+   ],
+   "akil": "18 ay · iki düşüş · üçüncüsü."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği VI · Olay II (04.12.2026)",
+   "b": "b6",
+   "zor": 2,
+   "olay": "A ülkesinde meclis, kendi üyelerinden her görev alanı için ayrı ayrı vekil seçiyor, talimat veriyor, dilediğinde değiştiriyor. Ayrı devlet başkanı ve fesih yok.",
+   "s": "Rejim nedir?",
+   "c": [
+    {
+     "x": "Meclis hükümetidir. Yasama ve yürütme mecliste toplanır; vekilleri meclis tek tek seçer, yönlendirir ve değiştirir. Fesih ile ayrı devlet başkanının bulunmaması nitelendirmeyi tamamlar (1921 TEK md. 2, 8, 9).",
+     "d": true,
+     "n": "Her ölçütü olaydaki bir veriye bağlar."
+    },
+    {
+     "x": "Parlamenter rejimdir. Hükümet meclisin içinden çıkar ve ona sorumludur; [[meclisin vekilleri değiştirebilmesi güvensizlik oyunun kendisidir]]. Fesih yetkisinin yokluğu yalnızca bir rasyonelleştirme aracıdır.",
+     "d": false,
+     "n": "Talimat ve tek tek azil güvenoyu değildir; fesihsiz ve başsız yapı parlamenter olamaz."
+    },
+    {
+     "x": "Karma sistemdir. Yetki mecliste toplandığı hâlde işleri vekiller yürütür; [[yetkinin böyle devredilmesi erkler ayrılığı doğurur]]. Bu nedenle yapı 1924 Anayasası'nın benimsediği modelle örtüşür.",
+     "d": false,
+     "n": "Devir yok, işbölümü var; 1924'te ayrı bir CB ve ortak sorumluluk bulunur."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği VI · Olay III (04.12.2026)",
+   "b": "b7",
+   "zor": 3,
+   "olay": "",
+   "s": "1924 Anayasası neden saf meclis hükümeti sayılmaz?",
+   "c": [
+    {
+     "x": "Çünkü [[1924 yürütmeye seçimleri yenileme yetkisi tanımıştır]]. Md. 25 bu kararı Cumhurbaşkanına bıraktığından düşürme ile fesih arasında denge kurulur ve sistem parlamenter rejime dönüşür.",
+     "d": false,
+     "n": "Md. 25 yetkiyi yalnız Meclise verir; fesih yokluğu meclis hükümeti yönüdür."
+    },
+    {
+     "x": "Çünkü md. 7/1 yürütmeyi Cumhurbaşkanı ve onun atadığı Bakanlar Kurulu eliyle kullandırır. Md. 46 ortak sorumluluğu, md. 8 bağımsız yargıyı getirir. Meclis üstünlüğü sürdüğünden sistem karmadır.",
+     "d": true,
+     "n": "Ayrılma maddelerini sayar, üstünlüğü de unutmaz."
+    },
+    {
+     "x": "Çünkü [[md. 5 yasama ile yürütmeyi ayrı organlara vermiştir]]. Meclis yalnız kanun yapar, yürütmeyi denetleyemez; hükümet Cumhurbaşkanına sorumludur. Bu yüzden sistem sert erkler ayrılığına dayanır.",
+     "d": false,
+     "n": "Md. 5 iki yetkiyi de Mecliste toplar; Meclis hükümeti her vakit düşürebilir."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği VI · Olay III (04.12.2026)",
+   "b": "b8",
+   "zor": 3,
+   "olay": "",
+   "s": "İsviçre'nin hükümet sistemi nasıl nitelendirilir?",
+   "c": [
+    {
+     "x": "Saf meclis hükümetidir. Federal Meclis en yüksek gücü kullanır ve Konsey üyelerini seçer; [[üyeleri dilediği an talimatla yönlendirip görevden alabilir]]. Ayrı devlet başkanı ve fesih de yoktur.",
+     "d": false,
+     "n": "Süre dört yıl sabittir; hiyerarşik talimat ve siyasal azil yoktur."
+    },
+    {
+     "x": "Başkanlık rejimidir. [[Konfederasyon Başkanı yürütmeyi tek başına kullanır]] ve meclise sorumlu değildir. Konsey üyelerinin dört yıl görevde kalması sert erkler ayrılığının göstergesidir; fesih de bulunmaz.",
+     "d": false,
+     "n": "Başkan bir yıllık eşitler arası başkandır; kararlar kurul hâlinde alınır."
+    },
+    {
+     "x": "Yumuşamış meclis hükümeti ya da kolej hükümetidir. Konseyi meclis seçer, fesih ve ayrı devlet başkanı yoktur. Dört yıllık sabit süre, siyasal azlin bulunmaması ve kolej ilkesi ise özerklik verir.",
+     "d": true,
+     "n": "Hem uyan hem ayrılan yönleri maddeyle ayırır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği VI · Olay IV (04.12.2026)",
+   "b": "b8",
+   "zor": 3,
+   "olay": "",
+   "s": "Yürütmenin meclise bağımlılığı temel haklar için yeterli güvence midir?",
+   "c": [
+    {
+     "x": "Yeterlidir. Meclisi millet seçtiğinden [[çoğunluğun iradesi hakları kendiliğinden korur]]; yürütme her an değiştirilebildiği için keyfî işlem yapamaz ve ayrıca yargısal bir denetime gerek kalmaz.",
+     "d": false,
+     "n": "Çoğunluk da hak ihlal eder; bağımsız yargı ve anayasa yargısı gerekir."
+    },
+    {
+     "x": "Yeterli değildir. Bağımlılık yürütmeye meşruluk kazandırır, ama iktidarı mecliste yoğunlaştırır; denetimi aynı çoğunluk yapar. Bağımsız yargı ve anayasa yargısı gibi dış güvenceler gerekir.",
+     "d": true,
+     "n": "Meşruluk ile sınırlamayı ayırır."
+    },
+    {
+     "x": "Yeterli değildir. [[Meclise bağımlı yürütmenin demokratik meşruluğu yoktur]]; bu bakımdan erklerin yürütmede birleştiği rejimlerden geridir. Haklar ancak güçlü bir devlet başkanıyla korunabilir.",
+     "d": false,
+     "n": "Sonuç doğru görünür, gerekçe yanlış: dolaylı demokratik meşruluğu vardır ve bu yönüyle üstündür."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "05.06.2017 II. Öğretim · Soru 4",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "1909 değişikliklerinin siyasal rejim açısından anlamı nedir?",
+   "c": [
+    {
+     "x": "Rejim parlamenter monarşiye yaklaşmıştır. Hükümet padişaha değil Mebusan'a sorumlu olmuş, padişahın işlemlerine karşı imza gelmiş, mutlak veto 2/3 ile aşılabilen vetoya dönüşmüş, fesih sınırlanmıştır.",
+     "d": true,
+     "n": "Üç halkayı (güven, karşı imza, fesih) sayıp sonucu yazar."
+    },
+    {
+     "x": "Rejim meclis hükümetine dönüşmüştür. [[Vekilleri artık Mebusan tek tek seçer]] ve değiştirir; padişahın feshi tümüyle kaldırılmış, veto yetkisi sona ermiş ve yürütme bütünüyle meclisin uzvu hâline gelmiştir.",
+     "d": false,
+     "n": "Vekilleri sadrazam seçer; fesih ve veto kalkmadı, sınırlandı."
+    },
+    {
+     "x": "Rejim meşruti monarşi olarak kalmıştır. [[Vükelâ yine yalnız padişaha karşı sorumludur]]; değişiklik padişahın yetkilerini azaltmış, fakat hükümet ile meclis arasında hiçbir güven ilişkisi kurmamıştır.",
+     "d": false,
+     "n": "Md. 30 bireysel ve ortak sorumluluğu Mebusan'a karşı kurar."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Son tekrar olayı · Konu 9",
+   "b": "b3",
+   "zor": 3,
+   "olay": "1961 döneminde bir yılda iki kez güvensizlik oyuyla düşen hükümetin başbakanı, Millet Meclisinin feshini ister.",
+   "s": "İstek karşılanabilir mi?",
+   "c": [
+    {
+     "x": "Karşılanabilir. Md. 108'e göre [[18 ay içinde iki güvensizlik oyu yeterlidir]]; Cumhurbaşkanı meclis başkanlarına danışarak seçimlerin yenilenmesine karar verir ve üyelerin görevi hemen sona erer.",
+     "d": false,
+     "n": "Üçüncü güvensizlik de aranır; ayrıca yenilemede üyelik hemen bitmez."
+    },
+    {
+     "x": "Karşılanamaz. 1961'de fesih yoktur, yalnız seçimlerin yenilenmesi vardır. Md. 108 bunun için 18 ayda iki düşüşten sonra üçüncü güvensizliği arar; olayda bu üçüncü adım gerçekleşmemiştir.",
+     "d": true,
+     "n": "Kurumu ayırır ve eksik şartı gösterir."
+    },
+    {
+     "x": "Karşılanamaz. 1961 Anayasası [[seçimleri yenileme yetkisini yalnız Millet Meclisine vermiştir]]; hükümet kaç kez düşerse düşsün Cumhurbaşkanının ve Başbakanın bu konuda herhangi bir yetkisi doğmaz.",
+     "d": false,
+     "n": "Bu 1924 md. 25'in çözümüdür; 1961 md. 108 yürütmeye şartlı yetki tanır."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Son tekrar olayı · Konu 10",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "1921–1923 dönemi hukuken parlamenter rejim sayılabilir mi?",
+   "c": [
+    {
+     "x": "Sayılabilir. Gensoru ve güven oylaması uygulanmış, kanunların çoğu hükümetten gelmiştir. [[Bir rejimi anayasa metni değil yalnız uygulama belirler]]; metnin meclis hükümeti kurması önemsizdir.",
+     "d": false,
+     "n": "Uygulama kayışı gösterir; ama fesih yok ve vekilleri Meclis seçer."
+    },
+    {
+     "x": "Sayılamaz. [[Uygulamada da gensoru ve güven oylaması hiç görülmemiştir]]; hükümet tasarı sunmamış, Meclis Reisi yürütmede rol almamıştır. Metin ile uygulama tam örtüşen saf bir meclis hükümetidir.",
+     "d": false,
+     "n": "104 kanunun 83'ü hükümet tasarısıdır; kayış açıktır."
+    },
+    {
+     "x": "Sayılamaz. Gensoru, güven oylaması ve hükümet tasarıları parlamentere kayışı gösterir. Ama vekilleri Meclis seçer ve fesih yoktur; düşürme–fesih dengesi kurulmadığından sistem meclis hükümetidir.",
+     "d": true,
+     "n": "Kayışı kabul eder, ayırıcı ölçütü (fesih) koyar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay I",
+   "b": "b4",
+   "on": "Erkler birliği hangi üç biçimde ortaya çıkar?",
+   "arka": [
+    "Yasamada: meclis hükümeti.",
+    "Yürütmede ya da tek kişide: mutlak monarşi, diktatörlük.",
+    "Fiilen: tek parti ya da lider."
+   ],
+   "hatirla": "Kürsü, taç, parti."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay I",
+   "b": "b4",
+   "on": "Yatay ve dikey ayrılık neyi belirler?",
+   "arka": [
+    "Yatay: siyasal rejimi.",
+    "Dikey: devlet biçimini (üniter, federal)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay II",
+   "b": "b6",
+   "on": "Meclis hükümetinde işi vekiller yapıyorsa erkler ayrılığı mı var?",
+   "arka": [
+    "Hayır; yetkinin sahibi meclistir.",
+    "Vekil talimatla çalışan araçtır: teknik işbölümü."
+   ],
+   "hatirla": "“Vasıtasıyla”."
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay II",
+   "b": "b6",
+   "on": "Vekillerin tek tek seçilmesinin üç sonucu?",
+   "arka": [
+    "Heyet homojen değil, lideri zayıf.",
+    "Sorumluluk bireysel ve kesintisiz; topluca düşme yok.",
+    "Denetim güçlü, istikrar zayıf."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay III",
+   "b": "b7",
+   "on": "1924 meclis hükümetinden hangi maddelerle ayrılır?",
+   "arka": [
+    "7/1: iki başlı yürütme, bakanları CB atar.",
+    "46: ortak sorumluluk.",
+    "8: bağımsız yargı."
+   ],
+   "hatirla": "Karma sistem."
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay III",
+   "b": "b8",
+   "on": "İsviçre neden “yumuşamış” meclis hükümeti?",
+   "arka": [
+    "Dört yıl sabit süre.",
+    "Talimat ve siyasal azil yok.",
+    "Kolej ilkesi: karar kurul hâlinde."
+   ],
+   "hatirla": "175/3, 177."
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği VI · Olay IV",
+   "b": "b8",
+   "on": "Meclise bağımlılık: meşruluk mu, güvence mi?",
+   "arka": [
+    "Meşruluk: güçlü.",
+    "Güvence: yetersiz; denetimi aynı çoğunluk yapar.",
+    "Gereken: bağımsız yargı, anayasa yargısı."
+   ],
+   "hatirla": "Demokratik üstün, anayasal yetersiz."
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "2016-17 Büt. · S1",
+   "b": "b6",
+   "on": "Meclis hükümetinin beş göstergesi?",
+   "arka": [
+    "Kuvvetler birliği.",
+    "Yürütme meclisin uzvu.",
+    "Devlet başkanı yok ya da dekoratif.",
+    "Fesih, tatil ve ortak sorumluluk yok.",
+    "Süreklilik."
+   ],
+   "hatirla": "Birlik, uzuv, başsız, fesihsiz, sürekli."
+  },
+  {
+   "id": "k9",
+   "tur": "cikmis",
+   "kaynak": "05.06.2017 II. Öğretim · S4",
+   "b": "b2",
+   "on": "1909'da yasamada ne değişti?",
+   "arka": [
+    "Teklif için padişah izni kalktı.",
+    "Şûrâ-yı Devlet ön görüşmesi kalktı.",
+    "Mutlak veto → 2/3 ile aşılan veto."
+   ],
+   "hatirla": "İzin, Şûrâ, veto."
+  },
+  {
+   "id": "k10",
+   "tur": "cikmis",
+   "kaynak": "05.06.2017 II. Öğretim · S4",
+   "b": "b2",
+   "on": "1909'da yürütmede ne değişti?",
+   "arka": [
+    "Hükümet Mebusan'a sorumlu.",
+    "Karşı imza geldi (md. 30).",
+    "Fesih sınırlandı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış · Metin · S2",
+   "b": "b7",
+   "on": "1921 / 1924 / 1961 rejimleri?",
+   "arka": [
+    "1921: meclis hükümeti.",
+    "1924: karma.",
+    "1961: parlamenter."
+   ],
+   "hatirla": "M – K – P."
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 10",
+   "b": "b5",
+   "on": "Tanör'ün beş sorusu?",
+   "arka": [
+    "Egemenlik paylaşılıyor mu?",
+    "Bakanlar meclise mi sorumlu?",
+    "Veto mutlak mı?",
+    "Fesih ve tatil sınırlı mı?",
+    "Hükümdar yemin ediyor mu?"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 9",
+   "b": "b2",
+   "on": "Vetonun dört durağı?",
+   "arka": [
+    "1876 mutlak.",
+    "1909 geciktirici (2/3).",
+    "1924 geri gönderme (adi çoğunluk).",
+    "2017 geri gönderme (301)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 9",
+   "b": "b1",
+   "on": "Monist ve düalist yürütme?",
+   "arka": [
+    "Monist: tek baş; yalnız başkanlık.",
+    "Düalist: devlet başkanı + hükümet; parlamenter."
+   ],
+   "hatirla": "“Düalist parlamenter sistem” başka şey."
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Konu 9",
+   "b": "b3",
+   "on": "1961'de tek imza ne zaman mümkün?",
+   "arka": [
+    "Devletin başı sıfatıyla kullanılan yetkilerde (AYM).",
+    "Yürütmenin başı olarak: karşı imza şart."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Notlar · Konu 10",
+   "b": "b7",
+   "on": "1921'de parlamentere kayışın iki kanıtı?",
+   "arka": [
+    "Gensoru ve güven oylaması uygulandı.",
+    "104 kanunun 83'ü hükümet tasarısı."
+   ],
+   "hatirla": "Ama fesih yok."
+  }
+ ]
+}
