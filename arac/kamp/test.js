@@ -5,7 +5,7 @@
 const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const ROOT = path.join(__dirname, '..', '..'), OUT = path.join(ROOT, 'arac', 'cikti'); fs.mkdirSync(OUT, { recursive: true });
-const GERCEK = process.argv.includes('--gercek');
+const GERCEK = process.argv.includes('--gercek'), SEC = process.argv.slice(2).filter(x => !x.startsWith('--'));   // --gercek deniz roma: yalnız bu dersler
 const MIME = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css', '.woff2': 'font/woff2', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 const oku = f => JSON.parse(fs.readFileSync(path.join(__dirname, 'ornek', f), 'utf8'));
 const G = oku('genel.json'), D1 = oku('d1.json');
@@ -181,12 +181,12 @@ async function eslik(b, url) {
   await pg.evaluate(() => navigator.serviceWorker.ready); await pg.waitForTimeout(2500); await pg.reload(); await pg.waitForTimeout(1200);
   await ctx.setOffline(true); srvKapali = true; await pg.goto(url + '#kamp-maliye-d1'); await pg.reload(); await pg.waitForTimeout(1800); ok(await pg.locator('.km-kanca').count() === 1, 'çevrimdışı durak açılmadı'); srvKapali = false; await ctx.close();
 }
-async function gercek(b, url) {
+async function gercek(b, url, w) {
   const { ctx, pg } = await sayfa(b, 390, 800); await pg.goto(url + '#kamp'); await pg.waitForTimeout(1200);
   const L = await pg.evaluate(() => window.RATIO_KAMP_T.D().dersler.filter(e => e.hazir).map(e => [e.id, e.duraklar.map(d => [d.id, d.n])])); let say = 0;
-  for (const w of [360, 820]) {
+  {
     await pg.setViewportSize({ width: w, height: 800 });
-    for (const [d, ds] of L) {
+    for (const [d, ds] of L.filter(x => !SEC.length || SEC.includes(x[0]))) {
       for (const a of ['', '-sabah', '-yazili', '-test', '-kartlar']) { await pg.evaluate(x => { location.hash = x; }, `#kamp-${d}${a}`); await pg.waitForTimeout(200); await denet(pg, `${w} ${d}${a}`); say++; }
       for (const [dk, n] of ds) {
         for (let a = 0; a < 5; a++) for (let i = 0; i < (a === 0 ? n[0] + 2 : a === 2 ? n[2] : a === 3 ? n[3] : 1); i++) {
@@ -197,12 +197,12 @@ async function gercek(b, url) {
       }
     }
   }
-  console.log('gerçek: ' + L.map(x => x[0]).join(', ') + ` · ${say} ekran`); await ctx.close();
+  console.log(w + ' gerçek: ' + (SEC.length ? SEC : L.map(x => x[0])).join(', ') + ` · ${say} ekran`); await ctx.close();
 }
 srv.listen(0, async () => {
   const url = 'http://127.0.0.1:' + srv.address().port + '/', b = await chromium.launch();
   const dene = async (ad, f) => { try { await f(); } catch (e) { err.push(ad + ' durdu: ' + String(e.message).split('\n').slice(0, 4).join(' ')); } };
-  if (GERCEK) await dene('gerçek', () => gercek(b, url));
+  if (GERCEK) await Promise.all([360, 820].map(w => dene('gerçek ' + w, () => gercek(b, url, w))));
   else { await Promise.all([[390, 844], [360, 740], [820, 1180], [1180, 820], [390, 844, 'koyu']].map(([w, h, t]) => dene(w + (t || ''), () => tur(b, url, w, h, t)))); await dene('hesap', () => hesap(b, url)); await dene('eşlik', () => eslik(b, url)); }
   await b.close(); srv.close();
   console.log(gecen + ' denetim geçti' + (err.length ? ', ' + err.length + ' HATA:\n' + err.join('\n') : ', hata yok')); process.exit(err.length ? 1 : 0);

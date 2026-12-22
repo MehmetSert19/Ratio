@@ -431,22 +431,30 @@ function aIsinma(e, p, o, k, u) {
     b: '<button class="btn" data-act="km-w-bastan">Yeniden</button><button class="btn pri" data-act="km-adim" data-i="1">Hızlı tekrara geç</button>' };
 }
 const kelime = o => JSON.stringify(o).split(/\s+/).length;
+/* bölümün altındaki açılır ayrıntı: ayrıntılı notlardan gelenler ve asıl notun bağlantısı */
+function ayrintiV(b) {
+  const A = arr(b.ayrinti), N = arr(b.notlar); if (!A.length && !N.length) return '';
+  const bag = N.length ? `<p class="km-anot"><span class="km-et">Ayrıntılı notun</span>${N.map(x => `<a href="#konu-${esc(x.p)}"><span>${mt(x.ad)}</span></a>`).join('')}</p>` : '';
+  if (!A.length) return bag;
+  return `<details class="km-ay"${U.ay ? ' open' : ''}><summary>${ik('liste')}<span><b>Ayrıntı</b><small>${Math.max(1, Math.round(kelime(A) / 150))} dk, notunun geri kalanı</small></span>${ik('asagi')}</summary><div class="km-ayi">${A.map((x, i) => blok(x, 'a' + i)).join('')}${bag}</div></details>`;
+}
 function aTekrar(e, p, o, k, u) {
   const onm = !!u.on, L = o.tekrar.filter(b => !onm || b.onem === 3), kac = id => o.isinma.sorular.some(q => q.b === id && (R.o[k + '/' + q.id] || {}).d === 0);
   const dk = Math.max(2, Math.round(L.reduce((s, b) => s + kelime([b.oz, b.blocks, b.kanun, b.karistirma]), 0) / 150));
   const nav = L.map(b => `<button data-act="jump" data-sec="${esc(b.id)}" data-nav="${esc(b.id)}"><span class="tnum">${o.tekrar.indexOf(b) + 1}</span><span>${mt(b.ad)}</span>${kac(b.id) ? '<i class="km-nk" title="Isınmada kaçırdın"></i>' : ''}</button>`).join('');
   const bol = b => {
     const key = k + '/' + b.id;
-    return `<article class="sec km-b" id="sec-${esc(b.id)}"><header><p class="km-bu"><span class="km-sn">${o.tekrar.indexOf(b) + 1}</span>${agirlik(b.onem)}${b.onem === 3 ? '<span>Sınavda en olası</span>' : ''}${kac(b.id) ? '<span class="pill warn">Isınmada kaçırdın</span>' : ''}</p><h2>${mt(b.ad)}</h2>${b.et === 'tamamlama' ? '<p class="km-tam">Notunda yok, genel bilgi</p>' : ''}</header>
+    return `<article class="sec km-b" id="sec-${esc(b.id)}"><header><p class="km-bu"><span class="km-sn">${o.tekrar.indexOf(b) + 1}</span>${agirlik(b.onem)}${b.onem === 3 ? '<span>Öncelikli</span>' : ''}${kac(b.id) ? '<span class="pill warn">Isınmada kaçırdın</span>' : ''}</p><h2>${mt(b.ad)}</h2>${b.et === 'tamamlama' ? '<p class="km-tam">Notunda yok, genel bilgi</p>' : ''}</header>
       <p class="km-oz" data-bi="oz">${mt(b.oz)}</p><div class="sec-body">${b.blocks.map(blok).join('')}
       ${arr(b.kanun).length ? `<div class="km-kanun" data-bi="kn"><span class="km-et">Kanun</span><div class="km-mc">${b.kanun.map((m, i) => `<button data-act="km-madde" aria-expanded="false" data-i="${i}">${esc(m.m)}</button>`).join('')}</div>${b.kanun.map(m => `<div class="km-mx" hidden><b>${esc(m.m)} · ${mt(m.b)}</b><p>${mt(m.x)}</p></div>`).join('')}</div>` : ''}
       ${arr(b.karistirma).length ? `<div class="km-kr1" data-bi="kr"><span class="km-et">Karıştırma</span>${b.karistirma.length > 1 ? `<ul>${b.karistirma.map(x => `<li>${mt(x)}</li>`).join('')}</ul>` : `<p>${mt(b.karistirma[0])}</p>`}</div>` : ''}
       ${b.kanca ? `<div class="km-ka1" data-bi="ka"><span class="km-et">Kanca</span><p>${mt(b.kanca)}</p></div>` : ''}
       ${b.sinav ? `<div class="km-si1" data-bi="si"><span class="km-et">Sınavda böyle sorulabilir</span><p>${mt(b.sinav)}</p></div>` : ''}
-      ${yoklaV(key, b, durum(key))}</div></article>`;
+      ${yoklaV(key, b, durum(key))}
+      ${ayrintiV(b)}</div></article>`;
   };
   return { g: `<div class="km-tk"><aside class="km-bl"><div>${nav}</div></aside><div class="km-tm">
-      <div class="km-arac"><button class="btn sm" data-act="km-perde" aria-pressed="${!!U.perde}">${ik('perde')}Perde</button>${sesVar ? `<button class="btn sm" data-act="km-dinle" aria-pressed="false">${ik('ses')}Dinle</button>` : ''}<button class="btn sm" data-act="km-onemli" aria-pressed="${onm}">${agirlik(3)}Önemliler</button><button class="btn sm quiet km-pa" data-act="km-perde-ac"${U.perde ? '' : ' hidden'}>Hepsini aç</button><span class="muted small tnum">${dk} dk okuma</span></div>
+      <div class="km-arac"><button class="btn sm" data-act="km-perde" aria-pressed="${!!U.perde}">${ik('perde')}Perde</button>${sesVar ? `<button class="btn sm" data-act="km-dinle" aria-pressed="false">${ik('ses')}Dinle</button>` : ''}<button class="btn sm" data-act="km-onemli" aria-pressed="${onm}">${agirlik(3)}Önemliler</button>${L.some(b => arr(b.ayrinti).length) ? `<button class="btn sm" data-act="km-ayr" aria-pressed="${!!U.ay}">${ik('liste')}Ayrıntılar</button>` : ''}<button class="btn sm quiet km-pa" data-act="km-perde-ac"${U.perde ? '' : ' hidden'}>Hepsini aç</button><span class="muted small tnum">${dk} dk okuma</span></div>
       <details class="km-lt"><summary>${ik('liste')}Bölümler (${L.length})${ik('asagi')}</summary>${nav}</details>
       <div class="km-metin" data-perde="${U.perde ? 1 : 0}">${o.isinma.kanca.c && !onm ? `<div class="km-cvp"><span class="km-et">Merak sorusunun cevabı</span><p>${mt(o.isinma.kanca.c)}</p></div>` : ''}${L.map(bol).join('') || '<p class="muted">Bu durakta üç noktalı bölüm yok.</p>'}</div></div></div>`,
     b: `<button class="btn pri" data-act="km-adim-bitir" data-n="2">Okudum, haplara geç</button>`, bs: 'gec' };
@@ -586,10 +594,12 @@ const okun = s => plain(s).replace(/\bT?MK\b/g, 'Medeni Kanun').replace(/\bT?BK\
 const semaMetin = m => [m.ad].concat(m.tip === 'kars' ? m.sat.map(r => `${r[0]}: ${m.sol}, ${r[1]}; ${m.sag}, ${r[2]}`) : m.tip === 'karar' ? m.adim.map(a => `${a.s} Evetse: ${a.e}. Hayırsa: ${a.h}`) : m.tip === 'agac' ? m.dal.map(d => [d.b, d.x].concat(arr(d.alt)).filter(Boolean).join(', ')) : arr(m.adim || m.nokta || m.kol || m.sat).map(a => [a.z, a.b, a.x].filter(Boolean).join(', ')));
 function bolumMetin(b) {
   const L = [b.ad, b.oz];
-  b.blocks.forEach(x => { if (x.t === 'p' || x.t === 'ornek') L.push(x.x); else if (x.items) L.push(...x.items); else if (x.t === 'tablo') x.sat.forEach(r => L.push(r.map((c, i) => i ? x.bas[i] + ': ' + c : c).join(', '))); else if (x.t === 'sema') L.push(...semaMetin(x)); });
+  const bl = X => X.forEach(x => { if (x.t === 'p' || x.t === 'ornek') L.push(x.x); else if (x.items) L.push(...x.items); else if (x.t === 'tablo') x.sat.forEach(r => L.push(r.map((c, i) => i ? x.bas[i] + ': ' + c : c).join(', '))); else if (x.t === 'sema') L.push(...semaMetin(x)); });
+  bl(b.blocks);
   arr(b.kanun).forEach(m => L.push(m.m + ', ' + m.b + '. ' + m.x));
   if (arr(b.karistirma).length) L.push('Karıştırma.', ...b.karistirma);
   if (b.kanca) L.push('Kanca: ' + b.kanca); if (b.sinav) L.push('Sınavda böyle sorulabilir: ' + b.sinav);
+  if (U.ay && arr(b.ayrinti).length) { L.push('Ayrıntı.'); bl(b.ayrinti); }
   return L;
 }
 /* uzun metin tarayıcıda kesilir: cümle cümle, en çok ~200 harf */
@@ -641,6 +651,7 @@ function bolumeGit(k) {
 function yerinde(key) { const el = document.querySelector(`.km-metin [data-oge="${key}"]`), B = bul(key); if (el && B) { el.innerHTML = yoklaIc(key, B.x, durum(key)); return true; } return false; }
 Object.assign(ACT, {
   'km-yeniden': () => { dHata = false; for (const k in pHata) delete pHata[k]; render(); },
+  'km-ayr': el => { U.ay = U.ay ? 0 : 1; uiYaz(); el.setAttribute('aria-pressed', !!U.ay); document.querySelectorAll('.km-ay').forEach(d => { d.open = !!U.ay; }); },
   'km-oto': () => { U.oto = U.oto ? 0 : 1; uiYaz(); render(); },
   'km-vade': () => turBasla('Vadesi gelen kartlar', '#kamp', vadeliler().slice(0, 40)),
   'km-bes': () => besTur(),

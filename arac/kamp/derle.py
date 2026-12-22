@@ -51,7 +51,7 @@ def sema(d, y, m):
     else: d.hata(y, f'bilinmeyen şema tipi {t}')
 
 def durak(d, o, konular, sayac):
-    y0 = o.get('id', '?'); d.dolu(y0, o, 'id', 'no', 'ad', 'alt', 'dk', 'agirlik', 'konular', 'isinma', 'tekrar', 'hap', 'dene', 'kartlar'); d.metin(y0, o)
+    y0 = o.get('id', '?'); d.dolu(y0, o, 'id', 'no', 'ad', 'alt', 'dk', 'agirlik', *([] if o.get('sira') else ['konular']), 'isinma', 'tekrar', 'hap', 'dene', 'kartlar'); d.metin(y0, o)
     ids = set()
     def kim(y, i):
         if not i or i in ids: d.hata(y, f'id tekrar/eksik: {i}')
@@ -106,6 +106,18 @@ def durak(d, o, konular, sayac):
                 nfig += 1; F = figler(x.get('p', ''))
                 if not F or x.get('id') not in F: d.hata(yy, f"fig yok: {x.get('p')}/{x.get('id')}")
             else: d.hata(yy, f'bilinmeyen blok {t}')
+        for i, x in enumerate(b.get('ayrinti') or []):   # isteğe bağlı: açılır ayrıntı
+            t = x.get('t'); yy = f'{y}.ayrinti[{i}]'
+            if t in ('p', 'ornek'): d.dolu(yy, x, 'x')
+            elif t in ('ul', 'ol'): d.dolu(yy, x, 'items')
+            elif t == 'tablo':
+                n = len(x.get('bas') or [])
+                if not 2 <= n <= 4 or any(len(r) != n for r in x.get('sat') or [[]]): d.hata(yy, 'tablo sütun sayısı')
+            elif t == 'sema': sema(d, yy, x)
+            else: d.hata(yy, f'ayrıntıda olmayan blok {t}')
+        for x in b.get('notlar') or []:   # ayrıntılı notun bağlantısı
+            d.dolu(y + '.notlar', x, 'p', 'ad')
+            if not os.path.exists(os.path.join(KOK, 'paket', f"{x.get('p')}.json")): d.hata(y, f"notlar: paket yok {x.get('p')}")
         if kal < 3: d.uyari(y, f'yalnız {kal} kalın kavram (perde için 5–14)')
     for k in o.get('konular') or []:
         if not kap[k]: d.hata(y0, f'konu {k} hiçbir tekrar bölümünde yok')
@@ -156,6 +168,7 @@ def ders(d, yaz, kesin):
         gf = os.path.join(kls, 'genel.json'); yarim = not kesin and not os.path.exists(gf)
         G = {} if yarim else json.load(open(gf, encoding='utf-8'))
         DR = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(kls, 'd*.json')), key=lambda f: int(re.findall(r'd(\d+)', os.path.basename(f))[0]))]
+        DR.sort(key=lambda o: o.get('sira') or int(str(o.get('id', 'd0'))[1:]))   # sira: sonradan araya giren durak (ör. 5.1); id değişmez
     except Exception as e: d.hata('dosya', str(e)); print(f'{d.ders}: DOSYA HATASI {e}'); return None
     if yarim: d.uyari('genel', 'genel.json henüz yok (yarım ders, yalnız duraklar denetlendi)')
     if not yarim: d.dolu('genel', G, 'ders', 'ad', 'kisa', 'strateji', 'sabah', 'deneme'); d.metin('genel', G)

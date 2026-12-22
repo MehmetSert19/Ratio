@@ -64,6 +64,7 @@ Tekrar bölümü:
   "kanun":[{"m":"TMK 1","b":"Hukukun uygulanması","x":"Maddenin özü: şartları ve sonucu, 1–3 cümle"}],   // ilgili her madde; [] olabilir
   "karistirma":["…"], "kanca":"ezber dizisi ya da \"\"", "sinav":"Sınavda böyle sorulabilir: … ya da \"\"",
   "yokla":{"q":"Kitaba bakmadan: …?","c":"kısa cevap"} }
+İsteğe bağlı iki alan (22 Ara, kullanıcı "bazı yerler eksik" dedi): `"ayrinti":[ <blocks; fig hariç> ]` bölümün altında kapalı duran "Ayrıntı" kutusu: ayrıntılı nottan (paket/<ders>-<konu>.json) gelip hızlı tekrarda yer almayan tanım, istisna, tartışma, örnek, tarih ve kararlar. `"notlar":[{"p":"umumi-m21","ad":"Grotius öncesi"}]` asıl ayrıntılı konuya bağlantı (paket adı `<ders>-<konu>`). Hızlı tekrar kısa kalır, eksik kalan ayrıntıya gider. Ölçü: `python3 arac/kamp/kapsama.py <ders> [konu]`.
 blocks türleri: {"t":"p","x":""} · {"t":"ul"|"ol","items":[""]} · {"t":"tablo","bas":["",""],"sat":[["",""]]} (2–4 sütun, hücre kısa) · {"t":"sema", …şema} · {"t":"fig","p":"borclar-b5","id":"bs043","cap":""} (var olan vektör şema; durak başına en çok 2) · {"t":"ornek","x":"mini örnek"}
 Metin biçimi: **kalın** = perdede gizlenecek anahtar kavram (bölüm başına 5–14 tane; sınavda puan getiren kelimeler, süreler, sayılar), _italik_ = Latince/eser adı. HTML yok.
 
@@ -93,3 +94,6 @@ Kimlikler: derste tekil olması için motor `<ders>/<durak>/<id>` kullanır; yay
 ## Motor (kamp.js + kamp.css, ayrı dosyalar; index.html'e küçük bağlantılar)
 Yol: `#kamp` (ana), `#kamp-<ders>` (ders), `#kamp-<ders>-<dN>` (durak; adım belleği), `#kamp-<ders>-sabah`, `#kamp-<ders>-yazili`. Üst/alt menüye yeni sekme "Kamp"; Bugün sayfasına geri sayımlı kart.
 Ayrıntı ve arayüz ilkeleri: MOTOR.md.
+
+## Sonradan araya giren durak (22 Ara 2026)
+Bir derse sonradan durak eklenirse id sona eklenir (d10, d11…), yeri `"sira"` ile verilir (ör. d5'ten sonra: `"sira":5.1`), ekrandaki numara `"no":"5b"` olur. `sira` varsa `konular` boş olabilir (kapsam sayımına girmez). Eski id'ler ve `no`'lar değişmez.
