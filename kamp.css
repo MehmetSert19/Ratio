@@ -109,6 +109,10 @@ body.km-ses-acik:not(.oki-acik) .oki-bar{display:none}
 .km-turlar nav{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));border:1px solid var(--rule);border-radius:var(--r-m);background:var(--sheet)}
 .km-turlar a{display:flex;flex-direction:column;align-items:center;gap:5px;min-height:84px;padding:12px 6px 10px;text-align:center;text-decoration:none;line-height:1.25}
 .km-turlar a+a{border-left:1px solid var(--rule-2)}
+.km-turlar .gen{grid-column:1/-1;flex-direction:row;justify-content:flex-start;gap:12px;min-height:60px;padding:10px 16px;text-align:left;border-bottom:1px solid var(--rule)}
+.km-turlar .gen b{font-size:16.5px}
+.km-turlar .gen span{margin-left:auto}
+.km-turlar .gen+a{border-left:0}
 .km-turlar .ic{color:var(--accent)}
 .km-turlar b{font-size:14.5px;font-weight:600}
 .km-turlar span{font-size:13px;color:var(--ink-2)}
@@ -492,6 +496,21 @@ body.km-ses-acik:not(.oki-acik) .oki-bar{display:none}
 .km-ornekc{border:1px solid var(--rule);border-radius:var(--r-m);background:var(--sheet);padding:14px 16px}
 .km-ornekc p{font-family:var(--f-display);font-size:calc(17px*var(--ok));line-height:calc(1.6*var(--olh))}
 .km-ornekc p+p{margin-top:9px}
+.km-ornekc h3{font-size:16.5px;margin:16px 0 4px}
+.km-ornekc .km-et+h3{margin-top:8px}
+/* klasik soru bankası */
+.km-klb{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 20px}
+.km-klp{padding:0 16px 16px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.km-klp h3{font-size:16.5px}
+.km-klp ol,.km-isk ol{padding-left:22px;margin-top:6px;line-height:1.55}
+.km-isk{margin-top:16px;padding:14px 0 0;border-top:1px solid var(--rule);line-height:1.5}
+.km-isk .btn{margin-top:10px}
+.km-klasik .km-ah{margin-top:30px}
+.km-klasik .lead+p{margin-top:8px}
+.km-klasik .km-ylist b,.km-klk .km-ylist b{font-weight:500}
+.km-klk{margin-top:28px;text-align:left}
+.km-klk h2{font-size:18px;margin-bottom:2px}
+.km-klk .km-ylist{margin-top:10px}
 .km-olcut button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:12px;align-items:center;width:100%;min-height:52px;padding:9px 0;border-top:1px solid var(--rule);line-height:1.45}
 .km-kutu{width:26px;height:26px;border-radius:7px;border:2px solid var(--line);display:grid;place-items:center;color:transparent;background:var(--sheet)}
 .km-kutu .ic{width:18px;height:18px;stroke-width:2.8}

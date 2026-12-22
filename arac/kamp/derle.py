@@ -180,6 +180,17 @@ def ders(d, yaz, kesin):
         for s in x.get('sorular') or []:
             d.dolu('deneme', s, 's', 'puan', 'cevap', 'olcut', 'kaynak')
             if sum(c.get('p', 0) for c in s.get('olcut') or []) != s.get('puan'): d.hata('deneme ' + str(x.get('id')), 'ölçüt puanları soru puanına eşit değil')
+    gor = set(); klp = {x.get('id') for x in G.get('kaliplar') or []}
+    for q in G.get('klasik') or []:                       # klasik soru bankası: her soru 20 puan, dört beş başlık
+        y = f"klasik {q.get('id')}"; d.dolu(y, q, 'id', 'dk', 'k', 's', 'cevap', 'olcut', 'kaynak')
+        if q.get('id') in gor or not re.fullmatch(r'\w+', str(q.get('id'))): d.hata(y, 'id tekrar ya da geçersiz')
+        gor.add(q.get('id'))
+        if q.get('k') not in klp: d.hata(y, 'kalıp yok')
+        if sum(c.get('p', 0) for c in q.get('olcut') or []) != 20: d.hata(y, 'ölçüt toplamı 20 değil')
+        n = sum(len((c.get('b', '') + ' ' + c.get('x', '')).split()) for c in q.get('cevap') or [])
+        if not 110 <= n <= 230: d.uyari(y, f'cevap {n} kelime (110–230)')
+        dd, _, bb = (q.get('dk') or '').partition('/')
+        if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {q.get('dk')}")
     for x in G.get('test') or []:
         d.dolu('test', x, 'id', 'ad', 'sure', 'sorular'); gor = set()
         for q in x.get('sorular') or []:
@@ -203,7 +214,7 @@ def ders(d, yaz, kesin):
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
     if yarim: return dz
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), 'duraklar': DR}
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return dz
@@ -220,7 +231,7 @@ if __name__ == '__main__':
             e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
-                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar']])
+                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar']])
             dizin['dersler'].append(e)
         pr = os.path.join(BURA, 'program.json')
         if os.path.exists(pr): dizin['program'] = json.load(open(pr, encoding='utf-8'))['gunler']   # gün → [ders, dk, tür]
