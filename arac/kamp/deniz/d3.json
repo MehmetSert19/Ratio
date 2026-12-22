@@ -1,0 +1,991 @@
+{
+ "id": "d3",
+ "no": 3,
+ "ad": "Limandaki gemi: suç, haciz, sığınma",
+ "alt": "Limandaki bir gemi olayında kimin yargılayacağını, geminin haczedilip haczedilemeyeceğini ve sığınan tekneye ceza verilip verilemeyeceğini çözebileceksin.",
+ "dk": 40,
+ "agirlik": 3,
+ "konular": [
+  8,
+  9
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "“Bu benim gemim, giremezsiniz!”",
+   "x": "Limanda bağlı yabancı bir gemide bıçaklı kavga çıkıyor. Kaptan merdivenin başında polisi durduruyor: “Burası bizim toprağımız.” Filmlerde bu cümle hep işe yarar. Hukukta da yarar mı?",
+   "c": "Yaramaz: liman içsudur, kıyı devletinin yetkisi tamdır; ağır suç da geminin iç meselesi değildir."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "İçsudaki gemi: üç soru",
+   "adim": [
+    {
+     "s": "Sorun bir suç mu?",
+     "e": "Kıyı devleti yetkili; iç düzende kalan hafif olaya nezaketen karışmaz",
+     "h": "devam"
+    },
+    {
+     "s": "Sorun bir alacak mı?",
+     "e": "Deniz alacağıysa ve gemi limana uğradıysa ihtiyati haciz",
+     "h": "devam"
+    },
+    {
+     "s": "Gemi tehlikeden mi sığındı?",
+     "e": "Giriş yüzünden ceza yok",
+     "h": "İzinsiz giriş yaptırıma tabi"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Yabancı bir ticaret gemisi limana bağlı. Gemideki bir suç için kıyı devletinin yetkisi nasıldır?",
+    "o": [
+     "Hiç yoktur",
+     "Kural olarak tamdır",
+     "Yalnız uyuşturucuda vardır",
+     "Kaptan izin verirse vardır"
+    ],
+    "a": 1,
+    "x": "Liman içsudur; ceza yetkisi ilke olarak mutlaktır.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Kıyı devletinin gemi içi küçük olaylara karışmaması uluslararası bir yükümlülüktür.",
+    "d": false,
+    "x": "Bu bir nezaket tercihidir; devlet isterse yetkisini kullanır.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Dava neyi söyledi?",
+    "c": [
+     [
+      "Wildenhus (1887)",
+      "Ağır suç kıyının huzurunu bozar"
+     ],
+     [
+      "Anderson (1869)",
+      "Gemi yüzen adadır"
+     ],
+     [
+      "Rebecca / Hoff (1929)",
+      "Zorunlu girişe yaptırım yok"
+     ]
+    ],
+    "x": "Üç dava bu durağın iskeletidir.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "sec",
+    "s": "Fırtınada batmak üzere olan yabancı tekne, izinsiz bir koya sığındı. Ceza verilebilir mi?",
+    "o": [
+     "Evet, izin şarttır",
+     "Evet, ama yarısı",
+     "Hayır, giriş zorunludur",
+     "Yalnız gümrük cezası verilir"
+    ],
+    "a": 2,
+    "x": "Örf ve adet hukuku tehlikedeki gemiye sığınma imkânı tanır.",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Gemi alacaklısı, gemi hakkında yalnız ihtiyati ____ isteyebilir.",
+    "a": "haciz",
+    "o": [
+     "haciz",
+     "tedbir",
+     "tahliye"
+    ],
+    "x": "TTK m.1353: deniz alacağı için ihtiyati tedbir yoktur.",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "fazla",
+    "s": "Hangisi gemi haczinde TTK’nın aradığı şeylerden değildir?",
+    "o": [
+     "Deniz alacağı",
+     "Teminat",
+     "Bayrak devletinin izni",
+     "Yetkili mahkeme"
+    ],
+    "a": 2,
+    "x": "Bayrak devletinden izin gerekmez; alacağın m.1352’de sayılmış olması gerekir.",
+    "b": "b5"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Boğazlardan hiç durmadan geçen yabancı gemi, Türkiye’de ihtiyaten haczedilebilir.",
+    "d": false,
+    "x": "TTK’da uğraksız geçen gemi için yetkili yer yoktur; sonuç Montrö ile de uyumludur.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Gemi haczinin yolunu sırala",
+    "o": [
+     "Deniz alacağı doğar",
+     "Mahkeme karar verir",
+     "Karar 3 iş günü içinde infaz edilir",
+     "Gemi seferden men edilir"
+    ],
+    "x": "Değer depo edilirse teminat geminin yerine geçer ve haciz kalkar.",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Gemiye sığınan köle kendiliğinden özgür olur.",
+    "d": true,
+    "x": "BMDHS m.99. Ticaret gemisinde siyasi sığınma ise yoktur.",
+    "b": "b4"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Limandaki gemide ceza yetkisi",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Liman içsudur; kıyı devletinin ceza yetkisi ilke olarak mutlaktır, ama geminin iç düzeninde kalan olaylara karışmayabilir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Liman içsu olduğundan **m.27 uygulanmaz**; o madde karasularından **geçen** gemi içindir. Gemi geçişte değildir ve yabancı ticaret gemisinin **bağışıklığı yoktur**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Karışmama için bakılanlar",
+      "Bozulursa"
+     ],
+     "sat": [
+      [
+       "**Liman huzuru** / kamu düzeni bozulmamış",
+       "Kıyı devleti karışır"
+      ],
+      [
+       "Kıyı devletinin **vatandaşı** ilgili değil",
+       "Kıyı devleti karışır"
+      ],
+      [
+       "**Kaptan ya da konsolos** yardım istememiş",
+       "Kıyı devleti karışır"
+      ],
+      [
+       "Suç hafif, disiplin düzeyinde",
+       "**Ağır suçta** kıyı devleti yetkili (Kuran)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Karışmamak bir yükümlülük değil, **nezaket** gereği tercihtir; bir **örf ve adet kuralı da değildir**. Bayrak devletinin yetkisi de vardır: iki yetki **yan yana** bulunur, biri ötekini kaldırmaz."
+    },
+    {
+     "t": "p",
+     "x": "Kuran’a göre kasten öldürme, **ağır yaralama** ve gasp kamu düzenini ciddi etkiler. **Gemi sanık olamaz**, yalnız kişiler yargılanır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.2, 8, 11",
+     "b": "Limanda egemenlik",
+     "x": "Liman esas hattın gerisindedir; kıyı devleti orada kara ülkesindeki gibi egemendir."
+    }
+   ],
+   "karistirma": [
+    "Liman ≠ karasuları: m.27’nin dört istisnası limanda aranmaz.",
+    "“B de yetkili” demek “A yetkisiz” demek değildir."
+   ],
+   "kanca": "Liman = kara gibi.",
+   "sinav": "“Kaptan ‘iç mesele’ diyor; A’nın yetkisi var mı?” (Okul Pratiği 1 · Soru 3)",
+   "yokla": {
+    "q": "Kıyı devleti hangi hâllerde nezaketen karışmaz?",
+    "c": "Huzur bozulmamış, suç hafif, vatandaşı ilgili değil ve kaptan ya da konsolos yardım istememişse."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Görüşler ve davalar",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Anglo-Amerikan görüş kıyı devletinin mutlak yetkisinden, Fransız görüşü gemi içi suçun bayrak devletine bırakılmasından yola çıkar.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki görüş",
+     "sol": "Anglo-Amerikan",
+     "sag": "Fransız (1806 Sally ve Newton)",
+     "sat": [
+      [
+       "Kural",
+       "Kıyı devleti mutlak yetkili",
+       "Kıyıyı etkilemeyen gemi içi suç bayrak devletinin"
+      ],
+      [
+       "Karışmama",
+       "Nezaket",
+       "İlke"
+      ],
+      [
+       "Kıyı etkilenirse",
+       "Yetkisini kullanır",
+       "Kıyı devleti yetkili"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki dava",
+     "sol": "R. v. Anderson (İngiltere, 1869)",
+     "sag": "Wildenhus (ABD Yüksek Mahkemesi, 1887)",
+     "sat": [
+      [
+       "Yetki",
+       "Bayrak devleti öne çıkar",
+       "Kıyı devleti"
+      ],
+      [
+       "Gerekçe",
+       "Gemi “yüzen ada”",
+       "Ağır suç kıyının huzurunu bozar"
+      ],
+      [
+       "Suç",
+       "Öldürme",
+       "Limanda öldürme"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Wildenhus**: Belçika gemisinde bir Belçikalı tayfa başka bir Belçikalıyı **bıçakla öldürdü**. Olay güverte altında geçti ve liman sakindi. Mahkeme yine de **yerel mahkemeyi** yetkili saydı: ağır suç **kamu huzurunu** ilgilendirir."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Türkiye**: içsularda yetki **tam**. Feragat yalnız **ikili anlaşmalarla**: içsular için **6**, karasuları için **16** devletle."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Anderson bile kıyının huzuru bozulduğunda kıyı devletinin karışabileceğini kabul eder.",
+    "Wildenhus limanla ilgilidir; karasularından geçişte doğrudan kullanma."
+   ],
+   "kanca": "Anderson ada, Wildenhus huzur.",
+   "sinav": "“Anderson ile Wildenhus’u karşılaştırınız.”",
+   "yokla": {
+    "q": "Wildenhus’ta liman sakinken neden kıyı devleti yetkili sayıldı?",
+    "c": "Ağır suç başlı başına kamu huzurunu ilgilendirdiği için."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Tehlike hâlinde sığınma",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Batma tehlikesindeki gemi örf ve adet hukukuna göre kıyıya sığınabilir; bu zorunlu giriş yüzünden ona giriş, gümrük ve ceza yaptırımı uygulanmaz.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Koya giren tekneye ceza verilir mi?",
+     "adim": [
+      {
+       "s": "Koy ya da liman içsu mu?",
+       "e": "devam",
+       "h": "Karasularındaki geçiş kuralına bak"
+      },
+      {
+       "s": "Giriş gerçek bir tehlikeden mi doğdu?",
+       "e": "devam",
+       "h": "İzin gerekir; ceza verilebilir"
+      },
+      {
+       "s": "Yaptırım sırf bu girişe mi bağlı?",
+       "e": "Ceza verilemez (Rebecca / Hoff)",
+       "h": "Kaçak mal, kirletme gibi ayrı suçlara ceza verilebilir"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Rebecca / Hoff** (ABD–Meksika Genel Talepler Komisyonu, **1929**): kötü hava yüzünden Meksika limanına sığınan ABD gemisine kaçakçılık suçlamasıyla gümrük yaptırımı uygulanması aykırı bulundu."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tehlike **gerçek** olmalı; kıyı devleti bunu denetler, tekneye çıkıp inceleyebilir.",
+      "Tekne yalnız **gerekli süre** kalır, fırtına dinince ayrılır.",
+      "**Kaçak mal** indirmek, kirletmek ya da başka suç muafiyet dışıdır.",
+      "Kıyı devleti verdiği hizmetin (çekme gibi) **ücretini** isteyebilir."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.18/2",
+     "b": "Destekleyici dayanak",
+     "x": "Karasularında durma ve demirleme yasağı mücbir sebep ve tehlike hâlinde kalkar. İçsular için yazılmamıştır; asıl dayanak örf ve adettir."
+    }
+   ],
+   "karistirma": [
+    "m.18/2 karasuları içindir. İçsuda önce örf ve adeti yaz, m.18/2’yi destek olarak ekle."
+   ],
+   "kanca": "Gerçek, gerekli, girişle sınırlı.",
+   "sinav": "“Koya sığınan tekneye verilen para cezası uygun mudur?” (Okul Pratiği 1 · Soru 5)",
+   "yokla": {
+    "q": "Zorunlu girişte asıl hukuki dayanak nedir?",
+    "c": "Örf ve adet hukuku; BMDHS m.18/2 yalnız destekler."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Gemiye sığınan kişiler",
+   "k": [
+    9
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Ticaret gemisi siyasi sığınak değildir; savaş gemisine sığınana ise kıyı devleti el koyamaz.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim, nereye?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Siyasi suçlu → **ticaret gemisi**",
+       "**Siyasi sığınma yok**"
+      ],
+      [
+       "Siyasi suçlu → **savaş gemisi**",
+       "Kıyı devleti el koyamaz; **diplomatik yoldan** ister"
+      ],
+      [
+       "**Köle** → gemi",
+       "Kendiliğinden **özgür** olur (BMDHS **m.99**)"
+      ],
+      [
+       "**Kaçan mürettebat**",
+       "**İade yükümlülüğü yoktur**"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Limandaki yabancı savaş gemisine giren siyasi suçluyu polis gemiye çıkıp alamaz; devlet onu diplomatik yoldan ister."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.99",
+     "b": "Köle ticareti",
+     "x": "Hangi bayrağı taşırsa taşısın bir gemiye sığınan köle kendiliğinden özgür olur."
+    }
+   ],
+   "karistirma": [
+    "Tehlikedeki geminin sığınması ile kişinin gemiye sığınması ayrı konulardır."
+   ],
+   "kanca": "Tüccar vermez, savaşçı korur, köle özgür.",
+   "sinav": "“Savaş gemisine sığınan siyasi suçlu alınabilir mi?”",
+   "yokla": {
+    "q": "Kaçan mürettebat iade edilmek zorunda mı?",
+    "c": "Hayır, iade yükümlülüğü yoktur."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Gemilerin ihtiyati haczi",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yabancı ticaret gemisi içsularda hukuk yargısına tabidir; gemiye ancak kanunun saydığı deniz alacakları için ihtiyati haciz konur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kaynak: TTK hükümleri **1999 Cenevre** Gemilerin İhtiyati Haczi Sözleşmesi’nden esinlenir. Türkiye bu sözleşmeye **2017**’de katıldı; 1952 Brüksel’e taraf değildir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "TTK",
+      "Kural"
+     ],
+     "sat": [
+      [
+       "**m.1350**",
+       "Geminin **bulunduğu yer** hukuku"
+      ],
+      [
+       "**m.1352**",
+       "Yalnız sayılan **deniz alacakları** (sınırlı sayım); gemi alacakları (m.1320) alt kümesidir"
+      ],
+      [
+       "**m.1353**",
+       "Yalnız ihtiyati haciz, **tedbir yok**; rehinli alacakta da olur; İİK m.257’nin öbür şartları aranmaz"
+      ],
+      [
+       "**m.1354–1355**",
+       "Türk gemisi: bağlama limanı, sicil yeri, malikin ya da kiracının yerleşim yeri. Yabancı gemi: **uğradığı yer**"
+      ],
+      [
+       "**m.1363**",
+       "Teminat **10.000 ÖÇH**; gemi adamları muaf"
+      ],
+      [
+       "**m.1364–1366**",
+       "**3 iş günü** içinde infaz; gemi seferden men edilir"
+      ],
+      [
+       "**m.1370–1371**",
+       "Değer depo edilirse teminat geminin yerine geçer; haciz kalkar"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Bu gemi haczedilebilir mi?",
+     "adim": [
+      {
+       "s": "Alacak m.1352’deki deniz alacağı mı?",
+       "e": "devam",
+       "h": "Haciz yok"
+      },
+      {
+       "s": "Yabancı gemi bir Türk limanına uğradı mı?",
+       "e": "Uğradığı yer mahkemesi yetkili",
+       "h": "Uğraksız geçiş: yetkili yer yok, haciz yok"
+      },
+      {
+       "s": "Teminat yatırıldı mı ya da alacaklı gemi adamı mı?",
+       "e": "Haciz; 3 iş günü içinde infaz",
+       "h": "Teminat gerekir (10.000 ÖÇH)"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TTK m.1352–1353",
+     "b": "Deniz alacağı ve haciz",
+     "x": "Gemi yalnız kanunda sayılan deniz alacakları için ve yalnız ihtiyati hacizle alıkonur; ihtiyati tedbir istenemez."
+    },
+    {
+     "m": "TTK m.1355",
+     "b": "Yabancı gemide yetki",
+     "x": "Yabancı bayraklı gemide yetkili mahkeme geminin uğradığı yer mahkemesidir."
+    }
+   ],
+   "karistirma": [
+    "Eski TTK m.892’deki “yola hazır gemi haczedilemez” kuralı yalnız Türk sicilindeki gemiler içindi; yeni TTK almadı.",
+    "Gemi alacağı (m.1320) her zaman deniz alacağıdır; tersi doğru değildir."
+   ],
+   "kanca": "1352 alacak, 1355 yer, 1363 teminat, 1364 süre.",
+   "sinav": "“Yabancı geminin ihtiyati haczinin şartlarını ve Boğazlardan geçen gemiyi açıklayınız.”",
+   "yokla": {
+    "q": "Uğraksız geçen gemi neden haczedilemez?",
+    "c": "TTK’da yetkili yer yoktur; sonuç Montrö m.2–3’teki geçiş serbestliğiyle de uyumludur."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Gemi içi hukuk uyuşmazlıkları",
+   "k": [
+    8
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Geminin iç düzenine ilişkin hukuk işlerinde bayrak devleti hukuku esastır; ama başvuru gelirse mahkeme bakmak zorundadır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Mürettebat arası** ve iç düzene ilişkin işler: **bayrak devleti** hukuku esastır.",
+      "Taraflardan biri başvurursa mahkeme bakar: **hakkın inkârı yasağı**.",
+      "**Kaptan–yolcu** uyuşmazlığı: **kanunlar ihtilafı** kuralları."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Yabancı gemide iki tayfa ücret yüzünden anlaşamıyor. Kimse başvurmazsa kıyı devleti karışmaz. Biri dava açarsa mahkeme dosyayı geri çeviremez."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Hukuk yetkisi ile ceza yetkisini ayır: haciz alacak için, tutuklama suç içindir."
+   ],
+   "kanca": "İç iş bayrağın, başvuru mahkemenin.",
+   "sinav": "“İçsularda hukuk yargısı nasıl kullanılır?”",
+   "yokla": {
+    "q": "Mahkeme tayfalar arası davaya bakmayı reddedebilir mi?",
+    "c": "Hayır; hakkın inkârı yasaktır."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 3",
+   "b": "b1",
+   "baslik": "Limandaki “Deniz Yıldızı”",
+   "olay": "B bayraklı “Deniz Yıldızı” adlı ticaret gemisi A’nın limanında yük boşaltırken iki B vatandaşı tayfa kavga eder; biri bıçakla ağır yaralanır. Bağırışlar limandan duyulur, olay yerel basına yansır. A polisi gemiye çıkmak ister. Kaptan “Bu geminin kendi iç meselesidir, olaya B hukuku uygulanır” diyerek polisi almaz.",
+   "sorular": [
+    {
+     "s": "A’nın yargı yetkisi var mıdır?",
+     "kural": "Liman içsudur (m.8, 11); egemenlik kara ülkesindeki gibidir (m.2). Geçiş olmadığından m.27 uygulanmaz. Kıyı devleti yalnız nezaketen, iç düzende kalan olaya karışmaz.",
+     "uygula": "Bağırışlar limandan duyuldu, basına yansıdı: huzur bozuldu. Ağır yaralama hafif suç değildir. Vatandaş ilgili değil, kaptan yardım istemedi; ama ilk iki şart çöktü. Wildenhus: ağır suç kamu huzurunu ilgilendirir.",
+     "sonuc": "A’nın yargı yetkisi vardır.",
+     "dikkat": "m.27’yi uygulama; gemi limandadır."
+    },
+    {
+     "s": "Kaptanın itirazını değerlendir.",
+     "kural": "Bayrak devletinin yetkisi kıyı devletininkini kaldırmaz; iki yetki yan yana bulunur.",
+     "uygula": "Gemi B bayraklı, tayfalar B vatandaşı: B de yetkilidir, ama tek yetkili değildir. Anderson (1869) “yüzen ada” görüşü itiraza yakındır; o bile huzur bozulunca kıyı devletine izin verir.",
+     "sonuc": "İtiraz yerinde değildir; polis kaptanın izni olmadan gemiye çıkıp soruşturma yapabilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Liman = içsu; huzur bozuldu + ağır suç → A."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 5",
+   "b": "b3",
+   "baslik": "Fırtınada koya sığınan yük teknesi",
+   "olay": "Şiddetli fırtınada B’ye ait küçük bir yük teknesi batma tehlikesiyle karşılaşır ve A’dan izin almadan A’nın kıyısındaki bir koya sığınır. Fırtına dindikten sonra A sahil güvenliği, izinsiz giriş yaptığı ve gümrük beyanında bulunmadığı gerekçesiyle tekneye para cezası verir.",
+   "sorular": [
+    {
+     "s": "Para cezası hukuka uygun mudur?",
+     "kural": "İçsuya giriş izne bağlıdır. İstisna: batma tehlikesindeki gemi örf ve adete göre sığınabilir; sırf bu girişten doğan yaptırımlardan muaftır (Rebecca / Hoff, 1929). m.18/2 destekler.",
+     "uygula": "Giriş iradi değildir: batan tekneden önce izin beklenemez. Tekne ticaret için gelmedi; yük indirdiğine dair bilgi yok, beyan yükümü bu girişe bağlanamaz.",
+     "sonuc": "Ceza her iki gerekçeyle de hukuka aykırıdır.",
+     "dikkat": "Muafiyetin sınırını ekle: gerçek tehlike, gerekli süre, başka suç yok; hizmet ücreti istenebilir."
+    }
+   ],
+   "akil": "Zorunlu giriş → izin yok, beyan yok, ceza yok."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b5",
+   "baslik": "Yabancı geminin ihtiyati haczi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Yabancı bayraklı geminin ihtiyati haciz şartlarını ve Boğazlardan geçen geminin durumunu açıkla.",
+     "cevap": [
+      "m.1352’de sayılan deniz alacağı olmalı; yalnız ihtiyati haciz, tedbir yok (m.1353).",
+      "Yetki: geminin uğradığı yer mahkemesi (m.1355).",
+      "Teminat 10.000 ÖÇH; gemi adamı muaf (m.1363). İnfaz 3 iş günü (m.1364).",
+      "Boğazlardan uğraksız geçen gemi için yetkili yer yoktur; haczedilemez. Montrö m.2–3 ile uyumludur."
+     ],
+     "dikkat": "Eski TTK m.892 kuralının alınmadığını belirt."
+    }
+   ],
+   "akil": "Alacak, yer, teminat, süre."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b2",
+   "baslik": "İçsularda ceza yetkisi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İçsulardaki yabancı ticaret gemisinde işlenen suçlarda kıyı devletinin yetkisini değerlendir.",
+     "cevap": [
+      "Kural: yetki mutlaktır; deniz hukuku sınırlama getirmez.",
+      "Uygulama: düzen bozulmamış, vatandaş ilgisiz ve yardım istenmemişse karışmayabilir; bu örf-adet kuralı değildir.",
+      "Görüşler: Anglo-Amerikan – Fransız; Anderson (1869) – Wildenhus (1887).",
+      "Kuran: ağır suçta kıyı devleti yetkili.",
+      "Türkiye: tam yetki; feragat ikili anlaşmalarla (içsuda 6 devlet)."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Mutlak yetki + nezaket."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · İçsular",
+   "b": "b4",
+   "baslik": "Sığınma çeşitleri",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Gemilere sığınma hâllerini açıkla.",
+     "cevap": [
+      "Ticaret gemisinde siyasi sığınma yoktur.",
+      "Savaş gemisine sığınan siyasi suçluya kıyı devleti el koyamaz; diplomatik yoldan ister.",
+      "Gemiye sığınan köle kendiliğinden özgürdür (m.99).",
+      "Kaçan mürettebatı iade yükümlülüğü yoktur."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Dört kişi, dört sonuç."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Soru 3",
+   "b": "b1",
+   "zor": 2,
+   "olay": "B bayraklı ticaret gemisi A’nın limanındadır. İki B vatandaşı tayfadan biri ötekini bıçakla ağır yaralar; bağırışlar limandan duyulur, olay basına yansır. Kaptan “iç mesele” diyerek polisi gemiye almaz.",
+   "s": "A’nın yargı yetkisi var mıdır?",
+   "c": [
+    {
+     "x": "Vardır. Olay A’nın karasularında geçmiştir ve [[m.27/1’in barış ve düzen istisnası gerçekleşmiştir]]. Bağırışların duyulması ve basına yansıması bunu gösterir. A bu istisnaya dayanarak gemiye çıkabilir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: liman içsudur, m.27 uygulanmaz."
+    },
+    {
+     "x": "Vardır. Liman A’nın içsuyudur ve yetkisi tamdır; m.27 uygulanmaz. Ağır yaralama iç mesele sayılamaz, liman huzuru da bozulmuştur (Wildenhus). B’nin yetkisi A’nınkini kaldırmaz; polis izinsiz çıkabilir.",
+     "d": true,
+     "n": "Alanı doğru koyar, huzur ölçütünü ve yarışan yetkiyi yazar."
+    },
+    {
+     "x": "Yoktur. Gemi, fail ve mağdur B’ye bağlıdır. [[Kıyı devletinin vatandaşı ilgili değilse yetki yalnız bayrak devletinindir]]. A polisi ancak kaptanın ya da B konsolosunun isteği üzerine gemiye çıkıp soruşturma yapabilir.",
+     "d": false,
+     "n": "Vatandaşlık tek başına belirlemez; huzur bozulmuş ve suç ağırdır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Soru 5",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Batma tehlikesindeki B teknesi izinsiz A’nın koyuna sığınır. Fırtına dinince A, izinsiz giriş ve gümrük beyanı eksikliği nedeniyle para cezası verir.",
+   "s": "Ceza hukuka uygun mudur?",
+   "c": [
+    {
+     "x": "Aykırıdır. Koy içsu olsa da batma tehlikesindeki gemi örf ve adete göre sığınabilir. Giriş iradi olmadığından izinsiz giriş ve beyan cezası verilemez (Rebecca / Hoff, 1929). m.18/2 bunu destekler.",
+     "d": true,
+     "n": "Asıl dayanağı örf-adette bulur ve iki gerekçeyi de çürütür."
+    },
+    {
+     "x": "Kısmen uygundur. Zorunluluk izinsiz girişi hukuka uygun kılar. Ancak [[gümrük beyanı ayrı bir yükümlülüktür ve tehlike hâlinde de aranır]]. Bu nedenle ceza yalnız beyan gerekçesi bakımından geçerlidir.",
+     "d": false,
+     "n": "Tekne ticaret için gelmedi; beyan yükümü zorunlu girişe bağlanamaz."
+    },
+    {
+     "x": "Aykırıdır. [[Yabancı gemilerin koylarda zararsız geçiş hakkı vardır]] ve tekne bu hakkı kullanmıştır. Fırtına olmasaydı da giriş için izin gerekmezdi; bu yüzden iki ceza gerekçesi de dayanaksız kalır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: içsuda zararsız geçiş yoktur; muafiyet tehlikeden doğar."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Soru 5",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Aynı tekne, fırtına sürerken koyda gizlice kaçak sigara indirmiş olsaydı?",
+   "s": "A yaptırım uygulayabilir miydi?",
+   "c": [
+    {
+     "x": "Uygulayamazdı. [[Zorunlu giriş, tekneyi kıyıda kaldığı sürece yerel hukukun tamamından muaf tutar]]. Rebecca / Hoff kararı kaçakçılık suçlamasını da reddetmiştir. A yalnız teknenin ayrılmasını isteyebilirdi.",
+     "d": false,
+     "n": "Muafiyet sırf zorunlu girişten doğan yaptırımlarla sınırlıdır."
+    },
+    {
+     "x": "Uygulayabilirdi. Muafiyet yalnız zorunlu girişten doğan yaptırımları kapsar. Kaçak mal indirmek ayrı bir fiildir ve muafiyet dışında kalır. İzinsiz giriş için ise yine ceza verilemezdi.",
+     "d": true,
+     "n": "Muafiyetin sınırını gösterir, giriş cezasını ayrı tutar."
+    },
+    {
+     "x": "Uygulayabilirdi. Kaçakçılık [[girişi baştan itibaren hukuka aykırı hâle getirir]]. Bu nedenle hem kaçakçılık hem izinsiz giriş ve beyan eksikliği için ayrı ayrı ceza verilebilir; fırtına artık dikkate alınmaz.",
+     "d": false,
+     "n": "Gerçek tehlike varsa giriş yine korunur; yalnız kaçakçılık cezalandırılır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · İhtiyati haciz",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Yabancı bayraklı gemi, hiçbir Türk limanına uğramadan Boğazlardan geçmektedir. Bir Türk şirketinin bu gemiden m.1352 kapsamında deniz alacağı vardır.",
+   "s": "Gemi ihtiyaten haczedilebilir mi?",
+   "c": [
+    {
+     "x": "Haczedilebilir. Alacak m.1352’de sayılan deniz alacağıdır ve [[Türk karasularından geçmek yetki için yeterlidir]]. Alacaklı 10.000 ÖÇH teminat yatırırsa İstanbul mahkemesi karar verir; karar 3 iş günü içinde infaz edilir.",
+     "d": false,
+     "n": "Yabancı gemide yetki uğranan yer mahkemesinindir; uğraksız geçişte yetkili yer yoktur."
+    },
+    {
+     "x": "Haczedilemez. Yabancı gemide yetkili mahkeme uğradığı yerdedir (m.1355). Uğraksız geçen gemi için yetkili yer yoktur. Bu sonuç Montrö m.2–3’teki geçiş serbestliğiyle de uyumludur.",
+     "d": true,
+     "n": "Yetki kuralını ve Montrö bağını birlikte yazar."
+    },
+    {
+     "x": "Haczedilemez, çünkü [[yabancı gemiler Türk hukukunda hiçbir durumda haczedilemez]]. Yargı yetkisi bayrak devletine aittir. Alacaklı ancak geminin bağlama limanındaki yabancı mahkemede ihtiyati tedbir isteyebilir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: yabancı gemi, uğradığı yerde haczedilebilir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · İhtiyati haciz",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Bir gemi adamı, ödenmeyen ücreti için Mersin’e uğrayan yabancı gemi hakkında ihtiyati tedbir ister; teminat yatırmaz.",
+   "s": "Talebi değerlendir.",
+   "c": [
+    {
+     "x": "Talep kabul edilir. Ücret deniz alacağıdır ve [[deniz alacakları için ihtiyati tedbir ile ihtiyati haciz arasında seçim yapılabilir]]. Gemi adamı teminattan da muaftır; gemi bu tedbirle seferden men edilir.",
+     "d": false,
+     "n": "m.1353: yalnız ihtiyati haciz istenebilir."
+    },
+    {
+     "x": "Tedbir istenemez; deniz alacağı için tek yol ihtiyati hacizdir (m.1353). Gemi adamı haciz isteseydi teminattan muaf olurdu (m.1363). Yetkili yer geminin uğradığı Mersin’dir (m.1355).",
+     "d": true,
+     "n": "Yanlış yolu düzeltir, muafiyeti ve yetkiyi doğru yazar."
+    },
+    {
+     "x": "Tedbir istenemez; haciz istenmelidir. Ancak gemi adamı da [[10.000 ÖÇH teminatı yatırmadan haciz kararı alamaz]]. Teminat muafiyeti yalnız kamu alacakları için tanındığından talep iki yönden eksiktir.",
+     "d": false,
+     "n": "Gemi adamları teminattan muaftır (m.1363)."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Görüşler ve davalar",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Anderson ile Wildenhus kararlarını karşılaştır.",
+   "c": [
+    {
+     "x": "Anderson (1869) gemiyi “yüzen ada” gibi görüp bayrak devletinin yetkisini öne çıkarır. Wildenhus (1887) limandaki öldürmenin kıyının huzurunu bozduğunu söyler ve kıyı devletini yetkili sayar.",
+     "d": true,
+     "n": "Yıl, benzetme ve huzur ölçütünü doğru eşler."
+    },
+    {
+     "x": "Anderson (1869) [[kıyı devletinin mutlak yetkisini]], Wildenhus (1887) ise geminin “yüzen ada” olduğunu savunur. Bu nedenle bugün limandaki ağır suçlarda bayrak devleti yetkili kabul edilir.",
+     "d": false,
+     "n": "İki dava yer değiştirmiş: “yüzen ada” Anderson’dur."
+    },
+    {
+     "x": "İki karar da kıyı devletini yetkili sayar. [[Wildenhus yalnız olay limandan duyulduğu için]] bu sonuca varmıştır; güverte altında kalan sessiz bir öldürme olsaydı bayrak devleti yetkili olurdu.",
+     "d": false,
+     "n": "Wildenhus’ta liman sakindi; ağır suç başlı başına yeterli görüldü. Anderson ise bayrak devletini öne çıkarır."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 3",
+   "b": "b1",
+   "on": "Limandaki yabancı gemide ağır yaralama: kıyı devleti yetkili mi?",
+   "arka": [
+    "Evet; liman içsudur, yetki tamdır.",
+    "Huzur bozuldu ve suç ağır: iç mesele değil (Wildenhus).",
+    "Bayrak devletinin yetkisi bunu kaldırmaz."
+   ],
+   "hatirla": "Liman = kara gibi."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 3",
+   "b": "b1",
+   "on": "Limandaki olayda neden m.27 uygulanmaz?",
+   "arka": [
+    "m.27 karasularından geçen gemi içindir.",
+    "Liman içsudur; gemi geçiş hâlinde değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 3",
+   "b": "b1",
+   "on": "Kıyı devletinin nezaketen karışmamasının dört göstergesi?",
+   "arka": [
+    "Liman huzuru bozulmamış.",
+    "Suç hafif.",
+    "Kıyı devleti vatandaşı ilgisiz.",
+    "Kaptan ya da konsolos yardım istememiş."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 5",
+   "b": "b3",
+   "on": "Fırtınada izinsiz koya sığınan tekneye ceza verilir mi?",
+   "arka": [
+    "Verilmez; giriş zorunludur.",
+    "Dayanak örf ve adet; Rebecca / Hoff (1929).",
+    "m.18/2 yalnız destekler."
+   ],
+   "hatirla": "Batan izin istemez."
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 5",
+   "b": "b3",
+   "on": "Zorunlu sığınma muafiyetinin sınırları?",
+   "arka": [
+    "Tehlike gerçek olmalı; kıyı devleti denetler.",
+    "Yalnız gerekli süre kalınır.",
+    "Kaçak mal, kirletme, başka suç kapsam dışı.",
+    "Hizmet ücreti istenebilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · Davalar",
+   "b": "b2",
+   "on": "Wildenhus (1887) ne dedi?",
+   "arka": [
+    "ABD Yüksek Mahkemesi: limandaki öldürme kıyının huzurunu bozar.",
+    "Kıyı devleti yetkili; olay güverte altında olsa da."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu · Davalar",
+   "b": "b2",
+   "on": "R. v. Anderson (1869) ne dedi?",
+   "arka": [
+    "Gemi “yüzen ada” gibidir.",
+    "Bayrak devletinin yetkisi öldürmede bile öne çıkar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Ders notu · Ceza yetkisi",
+   "b": "b2",
+   "on": "Türkiye içsulardaki ceza yetkisinden nasıl feragat eder?",
+   "arka": [
+    "Yalnız ikili anlaşmayla.",
+    "İçsular için 6, karasuları için 16 devletle."
+   ],
+   "hatirla": "6 – 16."
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu · İhtiyati haciz",
+   "b": "b5",
+   "on": "Gemi hangi alacak için haczedilir?",
+   "arka": [
+    "Yalnız TTK m.1352’de sayılan deniz alacakları.",
+    "Gemi alacakları (m.1320) bunun alt kümesi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu · İhtiyati haciz",
+   "b": "b5",
+   "on": "Gemi haczinde teminat ve infaz süresi?",
+   "arka": [
+    "10.000 ÖÇH; gemi adamları muaf (m.1363).",
+    "3 iş günü içinde infaz (m.1364)."
+   ],
+   "hatirla": "10.000 – 3."
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu · İhtiyati haciz",
+   "b": "b5",
+   "on": "Boğazlardan uğraksız geçen yabancı gemi haczedilir mi?",
+   "arka": [
+    "Hayır; TTK’da yetkili yer yok.",
+    "Montrö m.2–3 ile de uyumlu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · İhtiyati haciz",
+   "b": "b5",
+   "on": "Gemi haczini kaldırmanın yolu?",
+   "arka": [
+    "Değer depo edilir; teminat geminin yerine geçer (m.1370–1371)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Hukuki yetki",
+   "b": "b6",
+   "on": "Tayfalar arası hukuk davasına mahkeme bakar mı?",
+   "arka": [
+    "İç düzende bayrak devleti hukuku esastır.",
+    "Ama biri başvurursa mahkeme bakmak zorundadır: hakkın inkârı yasağı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · Sığınma",
+   "b": "b4",
+   "on": "Savaş gemisine sığınan siyasi suçlu ile gemiye sığınan köle?",
+   "arka": [
+    "Siyasi suçlu: el konulamaz, diplomatik yoldan istenir.",
+    "Köle: kendiliğinden özgür (m.99)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
