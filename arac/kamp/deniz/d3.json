@@ -136,10 +136,10 @@
     "o": [
      "Deniz alacağı doğar",
      "Mahkeme karar verir",
-     "Karar 3 iş günü içinde infaz edilir",
+     "Alacaklı 3 iş günü içinde infazı ister",
      "Gemi seferden men edilir"
     ],
-    "x": "Değer depo edilirse teminat geminin yerine geçer ve haciz kalkar.",
+    "x": "Alacaklı infazı süresinde istemezse karar kendiliğinden kalkar (m.1364).",
     "b": "b5"
    },
    {
@@ -463,11 +463,15 @@
       ],
       [
        "**m.1364–1366**",
-       "**3 iş günü** içinde infaz; gemi seferden men edilir"
+       "Alacaklı infazı **3 iş günü** içinde ister, yoksa karar kendiliğinden kalkar; gemi seferden men edilir"
       ],
       [
-       "**m.1370–1371**",
-       "Değer depo edilirse teminat geminin yerine geçer; haciz kalkar"
+       "**m.1370**",
+       "Geminin **değeri** depo edilir: gemi serbest kalır, teminat geminin yerine geçer; **haciz sürer**"
+      ],
+      [
+       "**m.1371**",
+       "**Alacağın tamamı** için teminat gösterilir: **haciz kalkar**, sicil kaydı silinir"
       ]
      ]
     },
@@ -488,7 +492,7 @@
       },
       {
        "s": "Teminat yatırıldı mı ya da alacaklı gemi adamı mı?",
-       "e": "Haciz; 3 iş günü içinde infaz",
+       "e": "Haciz; infaz 3 iş günü içinde istenir",
        "h": "Teminat gerekir (10.000 ÖÇH)"
       }
      ]
@@ -609,7 +613,7 @@
      "cevap": [
       "m.1352’de sayılan deniz alacağı olmalı; yalnız ihtiyati haciz, tedbir yok (m.1353).",
       "Yetki: geminin uğradığı yer mahkemesi (m.1355).",
-      "Teminat 10.000 ÖÇH; gemi adamı muaf (m.1363). İnfaz 3 iş günü (m.1364).",
+      "Teminat 10.000 ÖÇH; gemi adamı muaf (m.1363). İnfaz 3 iş günü içinde istenir, yoksa karar kalkar (m.1364).",
       "Boğazlardan uğraksız geçen gemi için yetkili yer yoktur; haczedilemez. Montrö m.2–3 ile uyumludur."
      ],
      "dikkat": "Eski TTK m.892 kuralının alınmadığını belirt."
@@ -714,24 +718,24 @@
   },
   {
    "id": "t3",
-   "kaynak": "Okul Pratiği 1 · Soru 5",
+   "kaynak": "Kurgu olay · Okul Pratiği 1 · Soru 5’ten türetildi",
    "b": "b3",
    "zor": 3,
-   "olay": "Aynı tekne, fırtına sürerken koyda gizlice kaçak sigara indirmiş olsaydı?",
-   "s": "A yaptırım uygulayabilir miydi?",
+   "olay": "Batma tehlikesindeki B teknesi izinsiz A’nın koyuna sığınır. Fırtına sürerken koyda gizlice kaçak sigara indirir.",
+   "s": "A yaptırım uygulayabilir mi?",
    "c": [
     {
-     "x": "Uygulayamazdı. [[Zorunlu giriş, tekneyi kıyıda kaldığı sürece yerel hukukun tamamından muaf tutar]]. Rebecca / Hoff kararı kaçakçılık suçlamasını da reddetmiştir. A yalnız teknenin ayrılmasını isteyebilirdi.",
+     "x": "Uygulayamaz. [[Zorunlu giriş, tekneyi kıyıda kaldığı sürece yerel hukukun tamamından muaf tutar]]. Rebecca / Hoff kararı kaçakçılık suçlamasını da reddetmiştir. A yalnız teknenin ayrılmasını isteyebilir.",
      "d": false,
      "n": "Muafiyet sırf zorunlu girişten doğan yaptırımlarla sınırlıdır."
     },
     {
-     "x": "Uygulayabilirdi. Muafiyet yalnız zorunlu girişten doğan yaptırımları kapsar. Kaçak mal indirmek ayrı bir fiildir ve muafiyet dışında kalır. İzinsiz giriş için ise yine ceza verilemezdi.",
+     "x": "Uygulayabilir. Muafiyet yalnız zorunlu girişten doğan yaptırımları kapsar. Kaçak mal indirmek ayrı bir fiildir ve muafiyet dışında kalır. İzinsiz giriş için ise yine ceza verilemez.",
      "d": true,
      "n": "Muafiyetin sınırını gösterir, giriş cezasını ayrı tutar."
     },
     {
-     "x": "Uygulayabilirdi. Kaçakçılık [[girişi baştan itibaren hukuka aykırı hâle getirir]]. Bu nedenle hem kaçakçılık hem izinsiz giriş ve beyan eksikliği için ayrı ayrı ceza verilebilir; fırtına artık dikkate alınmaz.",
+     "x": "Uygulayabilir. Kaçakçılık [[girişi baştan itibaren hukuka aykırı hâle getirir]]. Bu nedenle hem kaçakçılık hem izinsiz giriş ve beyan eksikliği için ayrı ayrı ceza verilebilir; fırtına artık dikkate alınmaz.",
      "d": false,
      "n": "Gerçek tehlike varsa giriş yine korunur; yalnız kaçakçılık cezalandırılır."
     }
@@ -739,14 +743,14 @@
   },
   {
    "id": "t4",
-   "kaynak": "Ders notu · İhtiyati haciz",
+   "kaynak": "Ders notu · İhtiyati haciz (olay nottan kuruldu)",
    "b": "b5",
    "zor": 2,
    "olay": "Yabancı bayraklı gemi, hiçbir Türk limanına uğramadan Boğazlardan geçmektedir. Bir Türk şirketinin bu gemiden m.1352 kapsamında deniz alacağı vardır.",
    "s": "Gemi ihtiyaten haczedilebilir mi?",
    "c": [
     {
-     "x": "Haczedilebilir. Alacak m.1352’de sayılan deniz alacağıdır ve [[Türk karasularından geçmek yetki için yeterlidir]]. Alacaklı 10.000 ÖÇH teminat yatırırsa İstanbul mahkemesi karar verir; karar 3 iş günü içinde infaz edilir.",
+     "x": "Haczedilebilir. Alacak m.1352’de sayılan deniz alacağıdır ve [[Türk karasularından geçmek yetki için yeterlidir]]. Alacaklı 10.000 ÖÇH teminat yatırırsa İstanbul mahkemesi karar verir; infaz 3 iş günü içinde istenir.",
      "d": false,
      "n": "Yabancı gemide yetki uğranan yer mahkemesinindir; uğraksız geçişte yetkili yer yoktur."
     },
@@ -764,7 +768,7 @@
   },
   {
    "id": "t5",
-   "kaynak": "Ders notu · İhtiyati haciz",
+   "kaynak": "Ders notu · İhtiyati haciz (olay nottan kuruldu)",
    "b": "b5",
    "zor": 2,
    "olay": "Bir gemi adamı, ödenmeyen ücreti için Mersin’e uğrayan yabancı gemi hakkında ihtiyati tedbir ister; teminat yatırmaz.",
@@ -936,7 +940,7 @@
    "on": "Gemi haczinde teminat ve infaz süresi?",
    "arka": [
     "10.000 ÖÇH; gemi adamları muaf (m.1363).",
-    "3 iş günü içinde infaz (m.1364)."
+    "İnfaz 3 iş günü içinde istenir; yoksa karar kendiliğinden kalkar (m.1364)."
    ],
    "hatirla": "10.000 – 3."
   },
@@ -957,9 +961,10 @@
    "tur": "not",
    "kaynak": "Ders notu · İhtiyati haciz",
    "b": "b5",
-   "on": "Gemi haczini kaldırmanın yolu?",
+   "on": "Haczedilen gemi teminatla nasıl kurtarılır?",
    "arka": [
-    "Değer depo edilir; teminat geminin yerine geçer (m.1370–1371)."
+    "m.1370: geminin değeri depo edilir; gemi serbest kalır, haciz teminat üzerinde sürer.",
+    "m.1371: alacağın tamamı için teminat gösterilir; haciz kalkar."
    ],
    "hatirla": ""
   },
