@@ -202,7 +202,7 @@ async function eslik(b, url) {
     const snap = () => cb && cb({ exists: !!belge, data: () => belge, metadata: { fromCache: false } });
     X.db = { collection: p => ({ doc: id => { ad = p + '/' + id; return { set: async v => { belge = v; snap(); }, onSnapshot: n => { cb = n; setTimeout(snap, 10); return () => {}; } }; } }) }; X.uid = 'u'; window.__k.bagla(); await bek(1800);
     const o = JSON.parse(belge.j), y = T.R().o, s = { ad, uzak: o['medeni/d1/w1'].d === 0 && o['medeni/d1/w2'].d === 0, yerel: y['medeni/d1/w1'].d === 0 && y['medeni/d1/w2'].y === 1 };
-    window.__k.birak(); window.__k.ice({ v: 1, o: { 'medeni/d1/w3': { t: 7, d: 1 } } }); s.ice = T.R().o['medeni/d1/w3'].d === 1 && T.R().o['medeni/d1/w1'].d === 0; s.indir = await window.__k.indir(); return s;
+    window.__k.birak(); window.__k.ice({ v: 1, o: { 'medeni/d1/w3': { t: 7, d: 1 } } }); s.ice = T.R().o['medeni/d1/w3'].d === 1 && T.R().o['medeni/d1/w1'].d === 0; const f = await window.__k.sekiller(); s.indir = Array.isArray(f) && f.every(x => /\.fig\.json$/.test(x)); return s;
   });
   ok(r.ad.endsWith('/ratio-kamp') && r.uzak && r.yerel && r.ice && r.indir, 'eşlik/yedek/indir ' + JSON.stringify(r));
   await pg.evaluate(() => navigator.serviceWorker.ready); await pg.waitForTimeout(2500); await pg.reload(); await pg.waitForTimeout(1200);
