@@ -236,14 +236,64 @@
     }
    ],
    "karistirma": [
-    "Seçimlik borçta birden çok edim **borcun konusudur**. _Facultas alternativa_'da tek asıl edim vardır; borçlu yerine başkasını verebilir."
+    "Seçimlik borçta birden çok edim **borcun konusudur**. _Facultas alternativa_'da tek asıl edim vardır; borçlu yerine başkasını verebilir.",
+    "Para borcu tür borcunun özel bir türü (ya da üçüncü bir tip) sayılır; her hâlde imkânsızlığa tabi değildir."
    ],
    "kanca": "Parça ölür, tür ölmez, stok biterse ölür.",
    "sinav": "“Tür borcu ile misli eşya aynı şey midir? Tür borcu imkânsızlaşır mı?”",
    "yokla": {
     "q": "Badanacı halıyı kirletti. Hangi davayı açarsın?",
     "c": "İfa davası olmaz; koruma yükümü ihlali için TBK 112'den tazminat isterim."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Borcun **konusu** borçlunun yapmakla yükümlü olduğu davranıştır (**dare, facere, non facere**). Olumsuz edim ikiye ayrılır: **kaçınma** (rekabet etmeme) ve **katlanma** (geçişe engel olmama). İkisi bir arada bulunabilir: kiralayan hem teslim eder hem kullanıma katlanır. Olumlu edim bedenî-fikrî güçle yapılıyorsa **şahsi borç**, malvarlığıyla yapılıyorsa **maddi borçtur**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kavram",
+      "Ne demek",
+      "Ayırıcı nokta"
+     ],
+     "sat": [
+      [
+       "Seçimlik borç",
+       "Konuda birden çok edim, ifada biri",
+       "Edimlerin eşdeğer olması gerekmez"
+      ],
+      [
+       "Facultas alternativa",
+       "Tek asıl edim, yerine başkası konabilir",
+       "Edimi değiştirme yetkisidir"
+      ],
+      [
+       "Misli eşya",
+       "Sayılır, tartılır, ölçülür",
+       "Tür borcuyla eş anlamlı değildir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Borçlar farklı anlarda doğabilir: aylık kira her ay, koşullu borç koşul gerçekleşince, **iade borcu** ise sözleşme sona erince doğar (TBK 334, 372). **Yan borç** tartışmasında **özen borcu** klasik öğretide yan borç, yeni teoride **genel koruma yükümlülüğü** sayılır."
+    },
+    {
+     "t": "ornek",
+     "x": "Depodaki 10 ton buğdaydan 2 ton satıldıysa sınırlı tür borcu vardır; deponun tamamı yanarsa imkânsızlık olur."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b1",
+     "ad": "Temel kavramlar"
+    },
+    {
+     "p": "borclar-b2",
+     "ad": "Sözleşmeler: genel bakış"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -359,7 +409,60 @@
    "yokla": {
     "q": "Kumar borcuyla zamanaşımlı borcun hâkim bakımından farkı ne?",
     "c": "Kumar borcunu hâkim re'sen gözetir; zamanaşımını borçlu ileri sürmelidir."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Alacak hakkı **nisbîdir**: talep kural olarak alacaklınındır (istisna: üçüncü kişi yararına sözleşme)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Üçüncü kişi ifayı engellese de kural olarak sorumlu olmaz: çifte satışta ilk alıcı ikinci alıcıdan teslim ya da tazminat isteyemez. İstisna: ikinci alıcı **sırf zarar vermek için** davranmışsa **TBK 49/2** (kasten ahlaka aykırı zarar) uygulanır.",
+      "Borçlu, ifa etmemekten zarar gören üçüncü kişiye kural olarak sorumlu değildir; davranışı aynı zamanda **haksız fiil** ise TBK 49 ile sorumlu olur (kanuni istisna: TBK 417/3).",
+      "**Tapuya şerh** hakkın niteliğini değiştirmez, **etki alanını genişletir**; yalnız kanunda öngörülen haklar şerh edilir (iştira, şuf'a, vefa, satış vaadi, kira: TBK 312)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Eksik borçta** ifa bir borcun ifasıdır, bağışlama sayılmaz. Ama üç türün sonuçları ayrıdır:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "İkrar, teminat",
+      "Özellik"
+     ],
+     "sat": [
+      [
+       "Dar anlamda tabii borç (kumar, evlenme tellallığı)",
+       "İkrar, kefalet, rehin geçersiz",
+       "Hâkim re'sen dikkate alır"
+      ],
+      [
+       "Ahlaki görev",
+       "İfa taahhüdü geçerli, yazılı şekil gerekmez",
+       "İfa geri alınamaz (78/2)"
+      ],
+      [
+       "Zamanaşımına uğramış borç",
+       "Yeni senet ve teminat geçerli",
+       "Def'i; feragat (160)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Millî piyango, spor toto gibi özel kanunla düzenlenenler eksik borç **değildir**. Hukuka ya da ahlaka aykırı amaçla verilen geri istenemez (81); hâkim bunun **Devlete mal edilmesine** karar verebilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b1",
+     "ad": "Borç ilişkisinin nitelikleri"
+    }
+   ]
   },
   {
    "id": "b3",
@@ -432,7 +535,56 @@
    "yokla": {
     "q": "Kefalet neden “tek taraflı” ama yine sözleşmedir?",
     "c": "İki iradeyle kurulur; borç yalnız kefildedir."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Eski \"iki taraf\" yerine TBK 1'in \"**taraflar**\" demesi, ortaklık ve miras taksimi gibi amacın aynı olduğu **çok taraflı** sözleşmeleri de kapsar; genel kurallar kıyasen uygulanır."
+    },
+    {
+     "t": "p",
+     "x": "\"Tek tarafa borç yükleyen\" sözleşme yine iki iradeyle kurulur; \"tek\" olan yalnız borç yüklenen taraftır. **Tek taraflı hukuki işlem** ise tek beyandır (ödül sözü, vasiyet)."
+    },
+    {
+     "t": "p",
+     "x": "Kanunda düzenlenen sözleşmelerde yedek kurallar **naturalia negotii**, tarafların koyduğu özel kayıtlar **accidentalia negotii** adını alır. **Temlik borcu** doğuran sözleşme (satım, trampa) yalnız devretme borcu yaratır; ayrıca **tasarruf işlemi** gerekir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İsimsiz tür",
+      "Yapı",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Bileşik (mürekkep)",
+       "Bağımsız sözleşmeler niteliğini koruyarak bağlanır",
+       "Birahane kirası + bira alımı"
+      ],
+      [
+       "Karma (muhtelit)",
+       "Kanuni tiplerin unsurları yeni biçimde birleşir",
+       "Arsa payı karşılığı inşaat"
+      ],
+      [
+       "Sui generis",
+       "Hiçbir kanuni unsur yok",
+       "Sulh"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Aynî sözleşme** bir aynî hakkı doğurur ya da nakleder; ifası söz konusu olmaz. Teslimle birlikte borç doğuran **contractus realis** (rıza + teslim) ile karıştırılmamalıdır. **Ani ifalı** sözleşmede asli edim bir anda biter (satım), **sürekli** sözleşmede en az bir asli borç devamlı ya da dönemlidir (kira)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b2",
+     "ad": "Sözleşme türleri"
+    }
+   ]
   },
   {
    "id": "b4",
@@ -522,7 +674,46 @@
    "yokla": {
     "q": "Kiralık ilanı fiyat içerdiği hâlde neden davettir?",
     "c": "Kiracının kişiliği önemlidir ve tek daire vardır; bağlanma niyeti anlaşılmaz."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Ayırım **güven teorisiyle yorum**la yapılır: karşı taraf beyanı dürüstlükle nasıl anlamalıydı? Kitapçıya \"Şu kitap var mı?\" demek öneri değildir."
+    },
+    {
+     "t": "p",
+     "x": "TBK 8/2 **çürütülebilir bir karine** kurar: fiyatlı sergilenen malda öneri olmadığını **iddia eden ispatlar**. Eski BK'da aynı durum davet sayılıyordu. Karine şu hâllerde işlemez:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Malın yalnız **resmi ya da modeli** fiyatla sergilenmişse.",
+      "Sözleşme **şekle bağlıysa** (penceredeki ev fiyatı)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "TKHK 6 ise fiyatsız sergilemede bile **sözleşme yapma zorunluluğu** doğurur. İlan ve internet sitesinde satıcının onayı ya da **para tahsili** kabuldür; **indirilecek dijital programda** ise TBK 8/2 kıyasen uygulanır ve sergileme öneri sayılır."
+    },
+    {
+     "t": "p",
+     "x": "TBK 7'de yazarlar **eleştiriyor**: kural 8/2 ile tutarsız ve alıcı aleyhinedir; \"sözleşme ancak açık kabulle kurulur\" denmeliydi."
+    },
+    {
+     "t": "p",
+     "x": "Arttırmada \"**mutlaka ihale edilecek**\" denmişse arttırmaya çıkarma **öneri**, en yüksek pey **kabul** olur. Arttırma, kişiliğin önemli olduğu sözleşmelere (vekâlet) uygun değildir."
+    },
+    {
+     "t": "ornek",
+     "x": "Mağaza vitrinindeki 500 TL etiketli ceket için \"satmıyorum\" diyen satıcı, etiketin öneri olmadığını kendisi ispatlamalıdır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b3",
+     "ad": "Öneri ve kabul"
+    }
+   ]
   },
   {
    "id": "b5",
@@ -589,7 +780,55 @@
    "yokla": {
     "q": "Geri alma yazısı öneriden sonra ulaştı ama önce okundu. Sonuç?",
     "c": "Öneri yapılmamış sayılır; önce öğrenilmesi yeter."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Süre nasıl verildiğine göre başlangıç değişir: \"**On gün bağlıyım**\" denirse süre **gönderimden**, \"**on gün içinde cevap verin**\" denirse önerinin **ulaşmasından** başlar. Süre uzatılabilir, kısaltılamaz."
+    },
+    {
+     "t": "p",
+     "x": "**Temsilci** ile yapılan öneri hazır kişiye, **haberci** ile yapılan hazır olmayana yapılmış sayılır. Telefon ve chat hazırlar arası; e-posta, telgraf, faks hazır olmayanlar arasıdır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kayıt",
+      "Kabulle kurulur mu?",
+      "Dönülebilir mi?"
+     ],
+     "sat": [
+      [
+       "\"Bağlı olmamak kaydıyla\" (8/1)",
+       "Hayır (öneriye davet)",
+       "Evet"
+      ],
+      [
+       "\"Kabul ulaşıncaya kadar dönme hakkım saklı\"",
+       "Evet",
+       "Evet, kabul ulaşana dek"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Geri alma **tek taraflı ve şekilsizdir**. Öneri karşı tarafa bir **yenilik doğuran hak** verir: kabul edip etmemek muhatabın elindedir, öneren sözünden dönemez."
+    },
+    {
+     "t": "p",
+     "x": "Geç gönderim bildirilmediğinde culpa in contrahendo ancak dürüstlük kuralı bildirimi gerektiriyorsa doğar. Süreli öneride 5/3'ün kıyasen uygulanmasını savunan görüşü yazarlar **açık hükümle bağdaşmaz** bulur."
+    },
+    {
+     "t": "ornek",
+     "x": "Satıcı pazartesi mektupla öneri yollar, salı telgrafla geri alır ve telgraf mektuptan önce ulaşır: öneri yapılmamış sayılır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b3",
+     "ad": "Bağlayıcılık ve süreler"
+    }
+   ]
   },
   {
    "id": "b6",
@@ -697,7 +936,63 @@
    "yokla": {
     "q": "Kabul 13.10'da yollandı, 16.10'da ulaştı, 19.10'da okundu. Kurulma ve hüküm?",
     "c": "Kurulma 16.10, hüküm 13.10."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Susma** kuralı sıkıdır: \"reddetmezseniz kabul sayılır\" kaydı sonucu değiştirmez. İki istisnayı **aksi ispat** bakımından ayır:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hüküm",
+      "Koşul",
+      "Aksi ispat"
+     ],
+     "sat": [
+      [
+       "TBK 503",
+       "Resmî sıfat, meslek ya da duyuru; hemen red yok",
+       "Edilemez (varsayım)"
+      ],
+      [
+       "TBK 6",
+       "Açık kabul beklenmiyor (bağışlama teklifi); uygun sürede red yok",
+       "Edilebilir; yanılmaya dayanılabilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kabulün şekli de sorundur: sözleşme şekle bağlı, kabul şekilsizse sözleşme **kurulur ama geçersizdir**. Şekli **öneren** şart koşmuşsa şekilsiz kabul **yokluk** doğurur."
+    },
+    {
+     "t": "p",
+     "x": "Üçüncü kişinin \"kabul ediyorum\" demesi yalnız bir **öneridir**; yazılıp **gönderilmeyen** mektup kabul değildir."
+    },
+    {
+     "t": "p",
+     "x": "Uygunluk denetiminin sırası:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Önce tarafların **gerçek ortak anlayışı** aranır (TBK 19).",
+      "Yoksa **güven teorisi**: ortada bir beyan var mı, karşı taraf onu dürüstlükle nasıl anlamalıydı?",
+      "Kastetmediği anlamla bağlanan taraf **yanılmayla iptal** edebilir (yanlış muhataba giden mektup)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Taraflar anlaştıklarını sanıp beyanları örtüşmüyorsa **gizli uyuşmazlık** vardır, sözleşme kurulmaz."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b3",
+     "ad": "Kabul, susma, uygunluk"
+    }
+   ]
   },
   {
    "id": "b7",
@@ -742,7 +1037,60 @@
    "yokla": {
     "q": "Sözleşme hiç kurulmadan culpa in contrahendo olur mu?",
     "c": "Olur; dayanak TMK 2'den doğan görüşme yükümlülükleridir."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Teyit mektubu önceden **kurulmuş** bir sözleşmeyi doğrular. Sözlü, telefonla ya da telgrafla kurulan sözleşmeden **farklı hükümler** içerip 8 gün itirazsız kalırsa sözleşmeyi **değiştirici etki** gösterir (TTK 21). Faksla teyitte yazarlar, öneriyi muhatabın, kabulü önerenin teyit ettiğini ve sözleşmenin **kabulün teyidiyle** kurulduğunu kabul eder."
+    },
+    {
+     "t": "p",
+     "x": "Görüşmeye başlamak bile dürüstlük kuralından **aydınlatma, doğru bilgi ve özen** yükümleri doğurur. İhlalde sözleşmenin kurulup kurulmadığı ayrımı önemlidir:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "Araç"
+     ],
+     "sat": [
+      [
+       "Sözleşme aldatma ile kurulmuş",
+       "İptal (TBK 36)"
+      ],
+      [
+       "Sözleşme kurulmamış",
+       "Culpa in contrahendo tazminatı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kanun veya sözleşmeyle **kabul borcu** varsa kabulden kaçınana karşı tazminat istenir; **aynen ifa** kararı da düşünülebilir. Yazarlar \"sözleşme kurulmuş gibi\" çözümü reddeder, çünkü **yokluk** bu yolla düzelmez."
+    },
+    {
+     "t": "ornek",
+     "x": "Bir tacir, telefonda anlaşılan 30 gün vade yerine teyit mektubuna \"peşin\" yazar; karşı tacir 8 gün susarsa mektup sözleşmeye uygun sayılır."
+    },
+    {
+     "t": "p",
+     "x": "Değiştirici etkinin sınırları:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Arada hiç görüşme yapılmamış kişiye gönderilen mektup bu sonucu doğurmaz.",
+      "Gönderen, mektubun anlaşılandan farklı olduğunu **biliyor ya da bilmesi gerekiyorsa** da doğurmaz.",
+      "Süreyi teyit arzusu olmadan kaçırdığını ispat eden taraf **yanılma** hükümlerine dayanabilir; yanılma kendi kusurundan doğmuşsa sonucuna katlanır (TBK 35)."
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b3",
+     "ad": "Teyit mektubu ve görüşme"
+    }
+   ]
   }
  ],
  "hap": [
