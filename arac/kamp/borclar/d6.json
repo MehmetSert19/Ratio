@@ -244,7 +244,56 @@
    "yokla": {
     "q": "Üçüncü kişi ödedi. Kendiliğinden alacaklının yerine geçer mi?",
     "c": "Yalnız kanundaki hâllerde (TBK 127, 168, 596)."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İfa, **borçlanılan edimin yerine getirilmesidir**; \"ödeme\" para borcunun ifasıdır. İfa **dar anlamda borca** ilişkindir, \"sözleşmenin ifası\" yerine \"sözleşmeden doğan borcun ifası\" demek daha doğrudur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Halefiyet",
+      "Alacağın devri"
+     ],
+     "sat": [
+      [
+       "Kaynak",
+       "Kanun",
+       "Sözleşme"
+      ],
+      [
+       "Alacaklının rızası",
+       "Gerekmez",
+       "Anlaşma gerekir"
+      ],
+      [
+       "Bağlı haklar",
+       "Rehin, kefalet, öncelik geçer",
+       "Ayrıca kendi kurallarıyla"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Halefiyette borç sona ermez: alacak ödeyen üçüncü kişiye **kanun gereği** geçer. 127'nin iki hâli: başkasının borcu için verilen rehni kurtaran **ayni hak sahibi**, ya da borçlunun alacaklıya **ifadan önce** halefiyeti bildirmesi. Halefiyet yoksa ödeyen kişi iç ilişkiye, **vekâletsiz iş görmeye** ya da sebepsiz zenginleşmeye dayanır."
+    },
+    {
+     "t": "p",
+     "x": "**Tahsile yetkili** temsilciye yapılan ifa geçerlidir; borçlu yine de alacaklıya ödeyebilir."
+    },
+    {
+     "t": "ornek",
+     "x": "Arkadaşının kredi borcu için evine ipotek koyduran kişi borcu öderse rehni kurtaran malik olarak alacağa halef olur."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b10",
+     "ad": "Borçların ifası"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -316,7 +365,31 @@
    "yokla": {
     "q": "Malı 100.000'lik borca “sat, alacağını al” diye verdin, 80.000 etti. Sonuç?",
     "c": "20.000 borcun kalır: ifaya yönelik eda."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Alacaklı, **daha değerli** bile olsa başka bir şeyi almaya; borçlu da borçlandığından başkasını (daha az değerli bile olsa) vermeye **zorlanamaz**."
+    },
+    {
+     "t": "p",
+     "x": "Başka edimle kapatma iki ayrı kurumdur: **ifa yerini tutan edada** borç derhal söner; **ifaya yönelik edada** (zahlungshalber) alacaklı verileni paraya çevirir, borç elde edilen tutar oranında söner. Şüphede sonuç borcun türüne göre değişir."
+    },
+    {
+     "t": "p",
+     "x": "Kısmi ifada önemli ayrım: **aynı borcun taksitleri** ile **ayrı borçlar** (aylık kira, ardışık teslimli satış). Taksitte alacaklı kısmi ödemeyi reddedebilir; ayrı borçlarda yapılan ödeme kısmi ifa sayılmaz, borçlu dilediğini öder. Kısmi ödemeyi kabul eden alacaklı bakiye için **çekince** koymayı ihmal etmemelidir."
+    },
+    {
+     "t": "ornek",
+     "x": "1.000 TL'lik tek borç için 700 TL teklif edilirse alacaklı reddedebilir; aylık kiradan yalnız mart ayı ödenirse bu ayrı bir borcun tam ifasıdır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b11",
+     "ad": "İfanın konusu"
+    }
+   ]
   },
   {
    "id": "b3",
@@ -388,7 +461,52 @@
    "yokla": {
     "q": "“At vereceğim, istersem inek verebilirim” sözünde at ölürse?",
     "c": "Facultas alternativa: tek asıl edim attır, borç sona erer."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Seçim hakkı **aksi anlaşılmadıkça borçludadır**; hakkın kimde olduğu imkânsızlıkta sonucu değiştirir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İmkânsızlık",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Kimse sorumlu değil",
+       "Kalan edim borcun konusu"
+      ],
+      [
+       "Borçlu sorumlu, seçim alacaklıda",
+       "Alacaklı kalan edimi ya da imkânsız edimin tazminatını seçebilir"
+      ],
+      [
+       "Seçim yapıldıktan sonra",
+       "Seçilen edim imkânsızlaşırsa borç söner"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Alacaklı **sorumlu olmayan** taraftaysa imkânsız edimi de seçebilir. Aynı borç **tür borcu** ise seçim borçlunun orta nitelikten aşağı olmayan malı belirlemesidir; **geriye etkili değildir**."
+    },
+    {
+     "t": "p",
+     "x": "Bölünemeyen borçta birden çok borçlu **tamamından** sorumludur; ödeyen diğerlerine payı oranında rücu eder ve halef olur."
+    },
+    {
+     "t": "ornek",
+     "x": "\"Tabloyu ya da heykeli teslim ederim\" denip tablo kazayla yanarsa borç heykel üzerinde devam eder."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b11",
+     "ad": "Tür ve seçimlik borç"
+    }
+   ]
   },
   {
    "id": "b4",
@@ -506,7 +624,55 @@
    "yokla": {
     "q": "Muaccel olmayan, biri rehinli iki borçtan beyansız ödeme hangisine sayılır?",
     "c": "Teminatsız olana (TBK 102)."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Faiz, alacaklının **paradan yoksun kaldığı sürenin** karşılığıdır; yazarlara göre borçlunun parayı **kullanmış olması şart değildir**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yabancı para borcu",
+      "Seçim",
+      "Kur"
+     ],
+     "sat": [
+      [
+       "Vadede",
+       "Borçlu",
+       "Ödeme günü"
+      ],
+      [
+       "Gecikmede",
+       "Alacaklı",
+       "Vade ya da fiili ödeme günü"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Temerrüt ve sözleşme faizinde döviz için oran yoksa devlet bankalarının o parayla **bir yıl vadeli mevduata** uyguladığı **en yüksek** oran esas alınır (3095 sayılı K. 4/a)."
+    },
+    {
+     "t": "p",
+     "x": "**Efektif** yabancı para borcu Türk parasıyla tek taraflı takas edilemez; kayıt yoksa öğreti kabul eder, yazarlara göre yalnız **yabancı para borçlusu** yapabilir."
+    },
+    {
+     "t": "p",
+     "x": "Mahsup ile **takas** karıştırılmaz: mahsup tek bir borç ilişkisinde **hesaplama**, takas iki karşılıklı alacağın sona ermesidir."
+    },
+    {
+     "t": "ornek",
+     "x": "Vadede 1.000 dolar borcu olan, o günün kuruyla TL ödeyebilir; gecikirse seçim alacaklıya geçer."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b11",
+     "ad": "Para ve faiz"
+    }
+   ]
   },
   {
    "id": "b5",
@@ -619,7 +785,52 @@
    "yokla": {
     "q": "Eser bedeli ne zaman muaccel olur?",
     "c": "Aksine anlaşma yoksa teslim anında (TBK 479/1)."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Borç doğunca kural olarak muacceldir; dürüstlük kuralıyla borçluya **makul süre** tanınır (terzi, müteahhit). Muaccel olmadığını **kim ispatlar** tartışmalıdır: yazarlar **borçlu**, karşı görüş alacaklı der. Vadeli borç **doğmuştur ama muaccel değildir**. Serozan, tereddütte borçlu lehine olduğu için vade değil **koşul** kabul edilmesi gerektiğini savunur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Borç",
+      "Teslim yeri",
+      "Yol riski"
+     ],
+     "sat": [
+      [
+       "Aranılacak (Holschuld)",
+       "Borçlunun yerleşim yeri, alacaklı alır",
+       "—"
+      ],
+      [
+       "Götürülecek (Bringschuld)",
+       "Alacaklının yerleşim yeri",
+       "Borçluda"
+      ],
+      [
+       "Gönderilecek (Schickschuld)",
+       "Borçlu gönderir",
+       "Yol hasarı alacaklıda"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Para borcu **götürülecek** borçtur. **Makbuz karinesi:** ana paranın tamamı için makbuz verildiyse faizler de alınmış sayılır (104/2)."
+    },
+    {
+     "t": "ornek",
+     "x": "\"Çocuğum doğunca öderim\" kuşkulu olaya bağlı olduğu için vade değil koşuldur."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b12",
+     "ad": "Zaman, yer, ispat"
+    }
+   ]
   },
   {
    "id": "b6",
@@ -702,7 +913,52 @@
    "yokla": {
     "q": "Önce teslim edecek satıcı, alıcı batarsa 97'ye mi 98'e mi dayanır?",
     "c": "98'e; önce ifa yükümlüsüdür."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Def'inin iki işlevi vardır: gereksiz ifayı önlemek ve karşı tarafın aczine karşı **güvence**. Davacı, def'inin koşullarının bulunmadığını ispatlayamazsa dava **şimdilik kaydıyla** reddedilir; def'i **geciktiricidir**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "97",
+      "98"
+     ],
+     "sat": [
+      [
+       "Kim dayanır?",
+       "Önce ifa yükümlüsü olmayan",
+       "Önce ifa yükümlüsü"
+      ],
+      [
+       "Sebep",
+       "Karşı taraf ifa etmedi",
+       "Kuruluştan sonra karşı taraf ifa güçsüzlüğüne düştü"
+      ],
+      [
+       "İmkân",
+       "İfadan kaçınma",
+       "Teminata kadar kaçınma, süre sonunda dönme"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**98** için güçsüzlüğün sözleşmenin **kurulmasından sonra** doğmuş olması gerekir. **Dönemsel edimde** ücreti ödenmeyen işçi çalışmaktan kaçınabilir; bu **toplu grev** biçimini alamaz."
+    },
+    {
+     "t": "ornek",
+     "x": "Satıcı vadeli sattığı malı teslimden önce alıcının iflas ettiğini öğrenirse teslimden kaçınıp teminat isteyebilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b13",
+     "ad": "Ödemezlik def'i"
+    }
+   ]
   },
   {
    "id": "b7",
@@ -786,7 +1042,44 @@
    "yokla": {
     "q": "Sütü hâkim izni almadan satan borçlu kurtulur mu?",
     "c": "Hayır; izin şarttır."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Üç durumu ayır: **alacaklı temerrüdü** (106–110), **ifanın arz edilememesi** (111) ve kanunda düzenlenmeyen **alacaklı yüzünden imkânsızlık**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kaçınma türü",
+      "Farkı"
+     ],
+     "sat": [
+      [
+       "Kabulden kaçınma",
+       "İfa fiilen arz edilmiş ve reddedilmiş"
+      ],
+      [
+       "Hazırlık fiillerinden kaçınma",
+       "Borçlu arz edecek hâle bile gelememiş (alıcı seçmez, adres bildirmez)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Belli tarih varsa günün geçmesi, yoksa davetten sonraki **uygun süre** temerrüdü doğurur. Borç yalnız belli zamanda ifa edilebiliyorsa ve o kaçmışsa temerrüt değil **imkânsızlık** vardır. Müteselsil borçlulardan birine karşı temerrüt **hepsine** karşıdır."
+    },
+    {
+     "t": "p",
+     "x": "Tevdiye elverişsiz (patlayıcı, yırtıcı hayvan), bozulacak ya da masraflı şeylerde **ihtar ve hâkim izniyle satış** yapılır, bedel tevdi edilir. Borçlunun temerrüdünü sona erdiren alacaklı temerrüdü değil, borçlunun uygun **ifa arzıdır**."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b14",
+     "ad": "Alacaklı temerrüdü"
+    }
+   ]
   }
  ],
  "hap": [
