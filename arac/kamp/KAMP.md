@@ -10,7 +10,7 @@ medeni 2027-01-04T09:00 · maliye 2027-01-04T13:00 · borclar 2027-01-05T11:00 �
 ceza 2027-01-11T17:00 · genel-kamu 2027-01-12T17:00 · anayasa 2027-01-13T13:00 · deniz 2027-01-13T15:00 · hukuk-felsefesi 2027-01-15T09:00 · thl 2027-01-15T15:00 (TEK 15:00 / ÇİFT 17:00)
 
 ## Kaynaklar (yerel, depoya KONMAZ): /home/claude/kaynak/*.txt (pdftotext -layout) ve *.pdf
-- MALİYE istisnası: tek kaynak ve kapsam `vize-maliye.pdf` (kullanıcının gönderdiği vize notu).
+- MALİYE istisnası: kaynaklar kullanıcının iki vize notu (not-maliye.txt = Not 1, konu 1–14; not-maliye-2.txt = Not 2 "Maliye Teorisi", konu 15–26) ve gerçek sınav (cikmis-maliye.txt, 20 test; cevaplar işaretli ve denetlendi).
 - `sabah-<ders>`: Sınav Sabahı Özeti = VİZE KAPSAMININ TANIMI. Numaralı bütün konular kampta yer almalı.
 - `tekrar-*`: son tekrar dosyaları (mantık anlatımı, şema, soru-cevap). `hap-*`: olay başına KURAL–UYGULA–SONUÇ hap kitapları. `okul-*`: okulda yapılan pratikler (sınava en yakın kaynak → ÖNCELİK).
 - `/home/claude/ratio/paket/<ders>-<konu>.json`: `cikmis[]` (tur: cikmis/pratik/haftalik…; bazılarında `ckart` hap cevabı), `oku`, `kartlar`, şemalar (`paket/*.fig.json`, id'ler).
