@@ -1,0 +1,1069 @@
+{
+ "id": "d6",
+ "no": 6,
+ "ad": "Padişah, divan ve taşra",
+ "alt": "Tahtın kime geçeceğini, padişahın hangi mesuliyetinin kime ait olduğunu ve merkez ile taşradaki her görevlinin işini yazacaksın.",
+ "dk": 45,
+ "agirlik": 3,
+ "konular": [
+  21,
+  22,
+  23
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Mührü geri istemek",
+   "x": "Bir sabah saraydan bir görevli sadrazamın konağına gelir ve tek bir şey ister: cebindeki küçük mührü. Ne ferman okunur ne gerekçe söylenir. Sadrazam o anda ne olduğunu anlar. Ne olmuştur?",
+   "c": "Azledilmiştir: veziriazam mührün verilmesiyle tayin olur, geri istenmesiyle azledilir."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Osmanlı'da yönetim",
+   "kok": "Padişah",
+   "dal": [
+    {
+     "b": "Merkez",
+     "x": "divan ve yüksek memurlar",
+     "alt": [
+      "Veziriazam",
+      "Kazasker, defterdar",
+      "Nişancı, şeyhülislam"
+     ]
+    },
+    {
+     "b": "Ordu",
+     "x": "üç kısım",
+     "alt": [
+      "Kapıkulu",
+      "Donanma",
+      "Eyalet askeri"
+     ]
+    },
+    {
+     "b": "Taşra",
+     "x": "üç basamak",
+     "alt": [
+      "Eyalet",
+      "Sancak",
+      "Kaza"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Şehzadelerin hepsi tahtta eşit hak sahibiyse ortaya ne çıkar?",
+    "o": [
+     "Ekberiyet",
+     "Taht kavgası",
+     "Karşı imza",
+     "Kul sistemi"
+    ],
+    "a": 1,
+    "x": "Fatih'in kardeş katli yasası bu kavgayı önlemek içindi.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "bosluk",
+    "s": "Tahta hanedanın yaşça en büyük, aklı başında üyesinin geçmesine ____ denir.",
+    "a": "ekberiyet",
+    "o": [
+     "ekberiyet",
+     "evladiyet",
+     "istihlaf"
+    ],
+    "x": "Bu usul devletin sonuna kadar sürdü.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "dy",
+    "s": "Padişah saltanatı sürer ama hükümet etmez.",
+    "d": true,
+    "x": "Hükümet edenler onun tayin ettiği vekillerdir.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "sec",
+    "s": "Sadrazamın imzaladığı karardan siyasi olarak kim sorumludur?",
+    "o": [
+     "Padişah",
+     "Sadrazam",
+     "Şeyhülislam",
+     "Kimse"
+    ],
+    "a": 1,
+    "x": "Karşı imza: siyasi mesuliyet imza sahibinindir.",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "dy",
+    "s": "Padişahtan alacağı olan kişi hiçbir yere başvuramaz.",
+    "d": false,
+    "x": "Divan-ı Hümayun'a ya da doğrudan padişaha başvurur: hukuki mesuliyet.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "esle",
+    "s": "Memuru işiyle eşleştir",
+    "c": [
+     [
+      "Kazasker",
+      "Kadı tayini, temyiz"
+     ],
+     [
+      "Defterdar",
+      "Bütçe"
+     ],
+     [
+      "Nişancı",
+      "Tuğra ve tapu"
+     ],
+     [
+      "Şeyhülislam",
+      "Fetva, danışma"
+     ]
+    ],
+    "x": "Şeyhülislam Ebussuud'dan sonra tayin yetkisi de kazandı.",
+    "b": "b5"
+   },
+   {
+    "id": "w7",
+    "t": "sira",
+    "s": "Mülki taksimatı büyükten küçüğe diz",
+    "o": [
+     "Eyalet",
+     "Sancak",
+     "Kaza"
+    ],
+    "x": "Beylerbeyi, sancakbeyi, kadı.",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi divanla ilgili bir terim değildir?",
+    "o": [
+     "Ruzname",
+     "Ayak divanı",
+     "Arza çıkmak",
+     "Dirlik"
+    ],
+    "a": 3,
+    "x": "Dirlik, toprağın vergi gelirinin maaş karşılığı verilmesidir.",
+    "b": "b4"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Bir bölgeye 10 dükkân yetiyorsa 11. dükkân ne olur?",
+    "o": [
+     "Vergisi iki katına çıkar",
+     "Açılmaz",
+     "Kadı izniyle açılır",
+     "Loncaya devredilir"
+    ],
+    "a": 1,
+    "x": "Esnaf düzeni ekonomik dengeyi korur.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Taht kime geçer?",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hak Osmanoğulları'nın erkek üyelerinindir; usul kardeş katli, evladiyet ve ekberiyet çizgisinde değişti.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Osmanoğulları **kut almış** hanedandır. Unvanlar: hakan, sultan, kayzer. Notta “veraset usulü yok” denir; kastedilen **sabit bir usulün** olmamasıdır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Usul",
+      "Öz"
+     ],
+     "sat": [
+      [
+       "**Kardeş katli**",
+       "Şehzadeler eşit hak sahibi olduğundan taht kavgası çıkar. **Fatih**'in yasası: tahta çıkan, **umumun menfaati** için kardeşlerini öldürebilir. Amaç birlik"
+      ],
+      [
+       "**Evladiyet**",
+       "**Liyakat** bozulmasın diye veliaht yok; layık olan geçer, **büyük oğul şart değil**"
+      ],
+      [
+       "**Ekberiyet**",
+       "**Yaşça en büyük**, aklı başında üye; kardeş ya da amca olabilir. Devletin **sonuna kadar** sürdü"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Tahtın ve halifeliğin çizgisi",
+     "nokta": [
+      {
+       "z": "Fatih",
+       "b": "Kardeş katli yasası",
+       "x": "Birlik için"
+      },
+      {
+       "z": "1617",
+       "b": "Ekberiyetin ilk uygulaması",
+       "x": "I. Mustafa"
+      },
+      {
+       "z": "1774",
+       "b": "Küçük Kaynarca",
+       "x": "Halifelik resmileşir"
+      },
+      {
+       "z": "1876",
+       "b": "Kanun-i Esasi m. 3",
+       "x": "Ekberiyet kanunlaşır"
+      },
+      {
+       "z": "3 Mart 1924",
+       "b": "Halifelik kaldırılır",
+       "x": "TAMAMLAMA"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Halifelik: notta **15. asırdan** itibaren padişah halifedir, **Küçük Kaynarca** ile resmileşir. Notun yorumu: Ankara ile İngiltere'nin ortak çıkarıyla kaldırıldı."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Kanun-i Esasi m. 3",
+     "b": "Ekberiyet",
+     "x": "Osmanlı saltanatının hanedanın en büyük üyesine geçmesini (ekberiyet) anayasa kuralı yapar."
+    }
+   ],
+   "karistirma": [
+    "TAMAMLAMA: yaygın kabulde halifelik Yavuz'un Mısır seferiyle (1517) Osmanlı'ya geçmiş sayılır. Vize notu “15. asırdan itibaren” der; sınavda notun ifadesini yaz."
+   ],
+   "kanca": "Katl, evlat, ekber.",
+   "sinav": "“Osmanlı'da veraset usullerini açıklayınız.”",
+   "yokla": {
+    "q": "Ekberiyet ile evladiyetin farkı?",
+    "c": "Evladiyette layık olan oğul geçer; ekberiyette hanedanın en yaşlı, aklı başında üyesi (kardeş, amca olabilir)."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Padişahın üç fonksiyonu",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yasama, icra ve kaza padişahta toplanır; ama her birinin bir sınırı ve bir vekili vardır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Fonksiyon",
+      "Nasıl kullanılır?"
+     ],
+     "sat": [
+      [
+       "**Yasama** (teşri)",
+       "**Mutlak kanun koyucu** Allah ve Peygamber. Padişahın **3 yolu**: şer'i hükmü **kanunlaştırma**, içtihatlardan **maslahatla tercih**, **boşlukta** hüküm"
+      ],
+      [
+       "**İcra**",
+       "Başında **sadrazam** olan vekillerle. Memura talimat vermez, beğenmediğini **azleder**"
+      ],
+      [
+       "**Kaza** (yargı)",
+       "İcranın **şubesi**. Kadılar padişahın vekili, **merkezden** tayin; kimse karışamaz"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Saltanat ile hükümet",
+     "adim": [
+      {
+       "b": "Padişah",
+       "x": "bütün yetki uhdesinde"
+      },
+      {
+       "b": "Vekil tayini",
+       "x": "sadrazam, kadı, memur"
+      },
+      {
+       "b": "Vekil karar verir",
+       "x": "padişah tasvip eder"
+      },
+      {
+       "b": "Beğenmezse",
+       "x": "azleder"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Padişahın geliri ile **devlet hazinesi ayrıdır**.",
+      "**Şer'i hukuka ve maslahata** riayetle mükelleftir.",
+      "Memurlar istisnasız **vekilidir**; aykırılık yapanı siyaseten azleder."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Bu üç yol, halifenin mahdut teşri yetkisiyle aynı yapıdadır."
+   ],
+   "kanca": "Saltanatı sürer, hükümet etmez.",
+   "sinav": "“Padişahın fonksiyonlarını ve sınırlarını yazınız.”",
+   "yokla": {
+    "q": "Padişahın yasamadaki üç yolu?",
+    "c": "Şer'i hükmü kanunlaştırma, içtihatlardan maslahatla tercih, boşlukta hüküm."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Padişahın dört mesuliyeti",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Dini, cezai, hukuki, siyasi: her birinin muhatabı farklıdır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Mesuliyet",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Dini**",
+       "**Allah'a** karşı; hesabı ahirette"
+      ],
+      [
+       "**Cezai**",
+       "**Hadd** gibi suçta ceza verilmez: cezayı veren odur, **kendine ceza veremez**"
+      ],
+      [
+       "**Hukuki**",
+       "Alacaklı **Divan-ı Hümayun**'a ya da padişaha başvurur"
+      ],
+      [
+       "**Siyasi**",
+       "**Karşı imza**: siyasi mesuliyet imza sahibi **vekile** ait"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Padişah sorumlu mu?",
+     "adim": [
+      {
+       "s": "Bir alacak mı isteniyor?",
+       "e": "Hukuki: Divan'a ya da padişaha başvur",
+       "h": "devam"
+      },
+      {
+       "s": "Hadd gibi bir suç mu?",
+       "e": "Ceza verilmez; uhrevi hesap sürer",
+       "h": "devam"
+      },
+      {
+       "s": "Hükümet kararı mı?",
+       "e": "Karşı imza: sorumlu vekildir",
+       "h": "Dini mesuliyet: Allah'a karşı"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Notta hiçbir makamın padişahı **tahttan indiremeyeceği** ve padişahın **vatana hıyanetin** faili olamayacağı yazar: vatan mülkü, tebaa ailesi gibi görülür."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Cezai muafiyet hadd suçları içindir. Hükümdar cinayet (adam öldürme) suçundan cezalandırılır; 8. durakta göreceksin."
+   ],
+   "kanca": "DCHS: Din Cezayı Hukuka Siyasetle bağlar.",
+   "sinav": "“Padişahın mesuliyetini türlerine göre açıklayınız.”",
+   "yokla": {
+    "q": "Karşı imza ne işe yarar?",
+    "c": "Kararın siyasi mesuliyetini imzayı atan vekile yükler."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Divan-ı Hümayun",
+   "k": [
+    22
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hem danışma meclisi hem en yüksek mahkemedir; son söz hükümdarın, ilk söz divanındır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Padişah ve veziriazam** başkanlığında toplanır. Siyasi, idari, mali, askeri, adli her mesele görüşülür: harp ve sulh, elçi teatisi (karşılıklı gönderme), vergi, kanun, memur tayini. Kararlar padişahın **tasdikiyle** icra edilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Terim",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "**Ruzname**",
+       "Görüşülen işlerin kayıt defteri"
+      ],
+      [
+       "**Arza çıkmak**",
+       "Padişahın huzuruna çıkmak: önce **yeniçeri ağası**, sonra **kazaskerler**"
+      ],
+      [
+       "**Ayak divanı**",
+       "**Acil** konuda toplanan divan"
+      ],
+      [
+       "**Divan kalemleri**",
+       "Bürokrat yetiştirir; başı **reisülküttap**, sonra hariciye nazırı"
+      ],
+      [
+       "**İkindi divanı**",
+       "**Sadrazam konağında**; önem kazanınca divan **ulufe** (maaş) dağıtımı ve elçi kabulüne kaldı"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Divan karar organı gibi çalışsa da kararı padişah tasdik eder."
+   ],
+   "kanca": "Son söz hükümdarın, ilk söz divanın.",
+   "sinav": "“Divan-ı Hümayun'un görev ve işleyişini anlatınız.”",
+   "yokla": {
+    "q": "Divan zamanla neden zayıfladı?",
+    "c": "İşler sadrazam konağındaki ikindi divanına kaydı."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Merkezin yüksek memurları",
+   "k": [
+    22
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Veziriazam mührü taşıyan ikinci adamdır; her büyük memurun kendi alanı vardır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Veziriazam** (sadrazam): **mühürle** tayin, mührün geri istenmesiyle azil. Parada **defterdara danışmak** zorunda. Konağı **Bab-ı Âli**.",
+      "**Kul sistemi**: devlet ricalinin köle, sonra **devşirme** (Balkan halklarından alınıp yetiştirilen çocuk) aslından yetişmesi. Fatih'te devşirme olmayan sadrazam yok. Gayrimüslim önemli vazifeye gelmez."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Memur",
+      "Görev"
+     ],
+     "sat": [
+      [
+       "**Kubbealtı vezirleri**",
+       "Potansiyel veziriazam; savaşa katılır, sayısı değişir"
+      ],
+      [
+       "**Kazasker**",
+       "Kadı ve müderris tayini; kadı kararına **temyiz**; Rumeli ve Anadolu; devlet adamlarının miras taksimi"
+      ],
+      [
+       "**Defterdar**",
+       "Maliye; **bütçe**; padişaha bile borç ödetir; vergi mahkemesi"
+      ],
+      [
+       "**Nişancı**",
+       "**Tapu** kayıtları, kanunname, **tuğra**"
+      ],
+      [
+       "**Şeyhülislam**",
+       "Önce yalnız **istişare**; **Ebussuud**'dan sonra yüksek kadı ve müderris tayini, icra yetkisi"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kanunnameyi nişancı hazırlar, şeyhülislam uygunluğunu kabul eder; tayini önce kazasker yapar."
+   ],
+   "kanca": "Kazasker yargı, defterdar para, nişancı tuğra, şeyhülislam fetva.",
+   "sinav": "“Kazasker ile şeyhülislamın görevlerini karşılaştırınız.”",
+   "yokla": {
+    "q": "Ebussuud'dan sonra ne değişti?",
+    "c": "Yüksek kadı ve müderris tayini kazaskerden şeyhülislama geçti; şeyhülislam icra yetkisi kazandı."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Bürokrasi, ordu, taşra",
+   "k": [
+    23
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Bürokrasi liyakate dayanır; ordu üç kısım, taşra üç basamaktır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Aristokrasi yoktur**; bürokrat halktan gelir, **liyakat** ve fırsat eşitliği esastır. Memurların çoğu medreseden çıkar. Terimler: **kalem** büro, **katip** memur, **hace** kalem amiri, **halife (kalfa)** muavin, **çırak** 8-10 yaşında istidatlı genç."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ordu",
+      "Özellik"
+     ],
+     "sat": [
+      [
+       "**Kapıkulu**",
+       "Padişahın hassa ordusu; devşirme; öne çıkan **Enderun**'a"
+      ],
+      [
+       "**Donanma**",
+       "Başında kaptan-ı derya"
+      ],
+      [
+       "**Eyalet askeri**",
+       "**Dirlik**: toprağın vergi geliri maaş karşılığı"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Taşra görevlileri",
+     "sol": "Basamak",
+     "sag": "Başındaki",
+     "sat": [
+      [
+       "En üst",
+       "Eyalet",
+       "Beylerbeyi"
+      ],
+      [
+       "Orta",
+       "Sancak",
+       "Sancakbeyi"
+      ],
+      [
+       "Alt",
+       "Kaza",
+       "Kadı: mülki amir"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Eyaletin geliri **önce kendine** harcanır; merkeziyetçilik her dönem sıkı değildir.",
+      "**Ayanlık**: halkın seçtiği ileri gelenler. **İhtisap** (belediye): kadı şehrinin belediye başkanıdır.",
+      "Esnaf: **lonca**, ahilik. Bölgeye 10 dükkân yetiyorsa 11. açılmaz.",
+      "**Memalik-i mahruse** (korunmuş memleketler): imparatorluğun çok parçalılığı. **İmtiyazlı eyalet** vergi ya da vergi ve asker verir; Eflak-Boğdan dışındakiler sıradan eyalete döndü."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Bürokrasideki “halife” (kalfa) kalem amirinin yardımcısıdır; devlet reisi olan halifeyle ilgisi yoktur."
+   ],
+   "kanca": "Eyalet – sancak – kaza.",
+   "sinav": "“Osmanlı taşra idaresini anlatınız.”",
+   "yokla": {
+    "q": "Kadının üç şapkası?",
+    "c": "Hâkim, kazanın mülki amiri, şehrin belediye başkanı."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "not",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b3",
+   "baslik": "Sadrazamın imzası, padişahın borcu",
+   "olay": "Sadrazam, büyük zarara yol açan bir kararı imzalar. Bir grup bu yüzden padişahın siyasi sorumluluğunu ister. Aynı günlerde bir tüccar, padişaha sattığı malların bedelini alamadığını söyler.",
+   "sorular": [
+    {
+     "s": "Padişah siyasi olarak sorumlu mudur?",
+     "kural": "Kararlarda vekilin imzası bulunur (karşı imza); siyasi mesuliyet imza sahibinindir.",
+     "uygula": "Kararı sadrazam imzalamıştır.",
+     "sonuc": "Sorumlu sadrazamdır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Tüccar ne yapar?",
+     "kural": "Padişahtan alacağı olan Divan-ı Hümayun'a ya da padişaha başvurur.",
+     "uygula": "Talep bir alacaktır: hukuki mesuliyet.",
+     "sonuc": "Divan'a ya da doğrudan padişaha başvurur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Karar → vekil; alacak → Divan."
+  },
+  {
+   "id": "h2",
+   "tur": "not",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b1",
+   "baslik": "Amca mı, oğul mu?",
+   "olay": "Bir padişah ölür. Geride on yaşında bir oğlu ve kırk yaşında, aklı başında bir kardeşi kalır. O tarihte ekberiyet usulü uygulanmaktadır.",
+   "sorular": [
+    {
+     "s": "Tahta kim geçer?",
+     "kural": "Ekberiyette hanedanın yaşça en büyük, aklı başında üyesi geçer; babadan oğula geçme zorunluluğu yoktur.",
+     "uygula": "Kardeş daha büyüktür ve aklı başındadır.",
+     "sonuc": "Kardeş geçer.",
+     "dikkat": "Evladiyet olsaydı büyük oğul şartı aranmaz, layık olan oğul geçerdi."
+    }
+   ],
+   "akil": "Ekber = en büyük."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Padişahın üç fonksiyonu",
+   "b": "b2",
+   "baslik": "Fonksiyonlar",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Padişahın yasama, icra ve kaza fonksiyonlarını anlat.",
+     "cevap": [
+      "Yasama: mutlak kanun koyucu Allah ve Peygamber; padişah kanunlaştırır, maslahatla tercih eder, boşlukta hüküm koyar.",
+      "İcra: sadrazam ve vekillerle; talimat vermez, azleder.",
+      "Kaza: icranın şubesi; kadılar vekilidir, merkezden tayin edilir, kimse müdahale edemez.",
+      "Sınır: şer'i hukuk ve maslahat; hazine ayrı."
+     ],
+     "dikkat": "“Saltanatı sürer, hükümet etmez” cümlesini yaz."
+    }
+   ],
+   "akil": "3 fonksiyon, 3 yol."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Padişahın dört mesuliyeti",
+   "b": "b3",
+   "baslik": "Mesuliyet",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Padişahın mesuliyet türlerini yaz.",
+     "cevap": [
+      "Dini: Allah'a karşı, ahirette.",
+      "Cezai: hadd suçunda ceza verilmez; kendine ceza veremez.",
+      "Hukuki: alacaklı Divan'a ya da padişaha başvurur.",
+      "Siyasi: karşı imza; sorumlu imza sahibi vekildir."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "DCHS"
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Divan-ı Hümayun",
+   "b": "b4",
+   "baslik": "Divan-ı Hümayun",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Divanın niteliğini, konularını ve terimlerini yaz.",
+     "cevap": [
+      "Hem danışma meclisi hem en yüksek mahkeme; başında padişah ve veziriazam.",
+      "Konular: siyasi, idari, mali, askeri, adli; harp-sulh, elçi, vergi, kanun, tayin.",
+      "Kararlar padişahın tasdikiyle icra edilir.",
+      "Terimler: ruzname, arza çıkmak, ayak divanı, divan kalemleri, ikindi divanı."
+     ],
+     "dikkat": "İkindi divanının önem kazanmasıyla zayıfladığını ekle."
+    }
+   ],
+   "akil": "İlk söz divanın."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · Merkezin yüksek memurları",
+   "b": "b5",
+   "baslik": "Yüksek memurlar",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Merkezdeki yüksek memurları görevleriyle yaz.",
+     "cevap": [
+      "Veziriazam: mührü taşıyan ikinci adam; Bab-ı Âli.",
+      "Kubbealtı vezirleri: potansiyel veziriazam.",
+      "Kazasker: kadı-müderris tayini, temyiz.",
+      "Defterdar: bütçe. Nişancı: tapu, kanunname, tuğra.",
+      "Şeyhülislam: önce istişare, Ebussuud'dan sonra tayin ve icra yetkisi."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Mühür, kılıç, yargı, para, tuğra, fetva."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Sadrazamın imzaladığı bir karar devleti zarara uğratır. Muhalifler padişahın siyasi olarak hesap vermesini ister.",
+   "s": "Bu istek yerinde midir?",
+   "c": [
+    {
+     "x": "Yerinde değildir. Hükümet kararlarında vekilin imzası bulunur; buna karşı imza denir. Siyasi mesuliyet imza sahibine aittir. Bu kararın hesabını padişah değil sadrazam verir.",
+     "d": true,
+     "n": "Kurumun adını, sonucunu ve sorumluyu yazar."
+    },
+    {
+     "x": "Yerindedir. Padişah bütün fonksiyonları uhdesinde topladığından [[her karardan siyasi olarak bizzat sorumludur]]. Sadrazam yalnız vekildir; imzası kararın padişah adına ilan edildiğini gösterir.",
+     "d": false,
+     "n": "Karşı imza mesuliyeti vekile yükler."
+    },
+    {
+     "x": "Yerinde değildir. Çünkü padişahın [[hiçbir türden mesuliyeti yoktur]]. Alacaklılar bile ona başvuramaz; dini bakımdan da hesap vermez. Bu yüzden karardan sadrazam da sorumlu tutulamaz.",
+     "d": false,
+     "n": "Dini ve hukuki mesuliyet vardır; siyasi mesuliyet de vekile aittir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · Taht kime geçer?",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Evladiyet ile ekberiyeti ayırınız.",
+   "c": [
+    {
+     "x": "Evladiyette tahta [[mutlaka büyük oğul]] geçer ve erken yaşta veliaht ilan edilir. Ekberiyette ise şehzadelerden en layık olanı seçilir; bu usul yalnız ilk devirde kullanılmıştır.",
+     "d": false,
+     "n": "Evladiyette büyük oğul şart değil, veliaht da yok; liyakat ona aittir."
+    },
+    {
+     "x": "Evladiyette layık olan oğul geçer; büyük oğul şart değildir. Ekberiyette ise hanedanın yaşça en büyük, aklı başında üyesi geçer. Bu kişi kardeş ya da amca da olabilir; usul sona kadar sürmüştür.",
+     "d": true,
+     "n": "Ölçütleri (liyakat – yaş) doğru ayırır."
+    },
+    {
+     "x": "Evladiyette [[kardeşlerin öldürülmesi]] kuraldır ve bunu Fatih kanunlaştırmıştır. Ekberiyette ise bütün şehzadeler tahta birlikte sahip olur ve ülkeyi aralarında eyaletlere bölerler.",
+     "d": false,
+     "n": "Bu, kardeş katli yasasıdır; ekberiyet de ortak hükümdarlık değildir."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Kanuni devrinden sonra bir şehrin yüksek kadılığı boşalır. Tayini kimin yapacağı tartışılır.",
+   "s": "Notlara göre tayinde kim görev alır?",
+   "c": [
+    {
+     "x": "Kazasker görev alır. Şeyhülislam [[her dönemde yalnız istişare makamı]] olarak kalmış, hiçbir zaman tayin yetkisi kazanmamıştır. Ebussuud Efendi de bu yüzden yalnız fetvalarıyla tanınmıştır.",
+     "d": false,
+     "n": "Ebussuud'dan sonra yüksek kadılık tayini şeyhülislama geçmiştir."
+    },
+    {
+     "x": "Nişancı görev alır. [[Kadıların tayin defteri ve temyiz işleri]] ona aittir; tapu kayıtları ile tuğra ise defterdarın görevidir. Şeyhülislam yalnız tayinin şeriata uygunluğunu bildirir.",
+     "d": false,
+     "n": "Temyiz kazaskerin; tapu ve tuğra nişancının işidir."
+    },
+    {
+     "x": "Şeyhülislam görev alır. Bu makam önce yalnız istişare makamıydı ve tayini kazasker yapardı. Ebussuud Efendi'den sonra yüksek kadı ve müderris tayini ona geçti; icra yetkisi de kazandı.",
+     "d": true,
+     "n": "Değişimi öncesi ve sonrasıyla anlatır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Padişahın üç fonksiyonu",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Padişahın yasama yetkisi nasıldır?",
+   "c": [
+    {
+     "x": "Yetkisi sınırlıdır. Mutlak kanun koyucu Allah ve Peygamberdir. Padişah şer'i hükmü kanunlaştırabilir, içtihatlardan birini maslahatla tercih edebilir ve boşlukta hüküm koyabilir.",
+     "d": true,
+     "n": "Üç yolu ve üst sınırı yazar."
+    },
+    {
+     "x": "Sınırsızdır. [[Mutlak kanun koyucu padişahtır]]; kanunnameler şer'i hukukun yerine geçer. Yalnız çok önemli konularda divanın olumlu görüşünü alması ve kanunu sicile kaydettirmesi gerekir.",
+     "d": false,
+     "n": "Mutlak kanun koyucu Allah ve Peygamberdir; şer'i hüküm değiştirilemez."
+    },
+    {
+     "x": "Yetkisi sınırlıdır. Çünkü yasama [[icranın bir şubesidir]] ve kadılara aittir. Padişah kanun çıkarmaz; yalnız kadıların sicile yazdığı hükümlere tuğra çekerek yürürlük kazandırır.",
+     "d": false,
+     "n": "İcranın şubesi olan kazadır; padişahın yasamada üç yolu vardır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Divan-ı Hümayun",
+   "b": "b4",
+   "zor": 1,
+   "olay": "",
+   "s": "Divan-ı Hümayun'un niteliği nedir?",
+   "c": [
+    {
+     "x": "Yalnız [[mahkemedir]]. Siyasi ve mali işler ruznameye yazılmaz, doğrudan ikindi divanında görüşülür. Verdiği kararlar kesindir; padişahın tasdikine sunulmadan icra edilir.",
+     "d": false,
+     "n": "Danışma meclisi yönü de vardır; kararı padişah tasdik eder."
+    },
+    {
+     "x": "Padişah ve veziriazamın başkanlığında toplanan bir meclistir. Hem danışma meclisi hem en yüksek mahkemedir. Her türlü mesele görüşülür; kararlar padişahın tasdikiyle icra edilir.",
+     "d": true,
+     "n": "İki niteliği ve tasdik şartını verir."
+    },
+    {
+     "x": "Sadrazamın konağında toplanan [[bir yürütme kuruludur]]. Üyelerini halk ayanlar aracılığıyla seçer. Son sözü divan, ilk sözü hükümdar söyler; padişah kararları geri çeviremez.",
+     "d": false,
+     "n": "Konaktaki ikindi divanıdır; ilk söz divanın, son söz hükümdarındır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Bürokrasi, ordu, taşra",
+   "b": "b6",
+   "zor": 1,
+   "olay": "",
+   "s": "Osmanlı'da kadının taşradaki yeri nedir?",
+   "c": [
+    {
+     "x": "Kadı [[sancağın başıdır]] ve beylerbeyine bağlı olarak askere kumanda eder. Belediye işlerini ayanlar yürütür. Davalara ise yalnız divandan gelen kazaskerler bakar.",
+     "d": false,
+     "n": "Sancağın başı sancakbeyidir; kadı kazanın amiri ve hâkimdir."
+    },
+    {
+     "x": "Kadı yalnız davalara bakar. [[Mülki idareye karışması yasaktır]]; kazayı subaşı, şehri lonca başkanı yönetir. Tayini de merkezden değil, o yerin ileri gelenlerince yapılır.",
+     "d": false,
+     "n": "Kadı mülki amir ve belediye başkanıdır; merkezden tayin edilir."
+    },
+    {
+     "x": "Kadı davalara bakar, kazanın mülki amiridir ve şehrinin belediye başkanıdır. Merkezden tayin edilir, padişahın vekili sıfatıyla hüküm verir ve kararına kimse müdahale edemez.",
+     "d": true,
+     "n": "Üç görevi ve tayin biçimini toplar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "not",
+   "kaynak": "Ders notu · Taht kime geçer?",
+   "b": "b1",
+   "on": "Üç veraset usulü?",
+   "arka": [
+    "Kardeş katli (Fatih), evladiyet, ekberiyet."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "not",
+   "kaynak": "Ders notu · Taht kime geçer?",
+   "b": "b1",
+   "on": "Osmanlı halifeliği notta nasıl geçer?",
+   "arka": [
+    "15. asırdan itibaren.",
+    "Küçük Kaynarca ile resmileşir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "not",
+   "kaynak": "Ders notu · Taht kime geçer?",
+   "b": "b1",
+   "on": "Ekberiyetin ilk uygulaması ve kanunlaşması?",
+   "arka": [
+    "1617, I. Mustafa.",
+    "1876 Kanun-i Esasi m. 3."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "not",
+   "kaynak": "Ders notu · Padişahın üç fonksiyonu",
+   "b": "b2",
+   "on": "Padişahın yasamadaki 3 yolu?",
+   "arka": [
+    "Kanunlaştırma.",
+    "Maslahatla tercih.",
+    "Boşlukta hüküm."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Ders notu · Padişahın üç fonksiyonu",
+   "b": "b2",
+   "on": "Kaza kimin elinde?",
+   "arka": [
+    "Kadılar: padişahın vekili, merkezden tayin.",
+    "İcranın şubesi sayılır; kimse müdahale edemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · Padişahın dört mesuliyeti",
+   "b": "b3",
+   "on": "4 mesuliyet?",
+   "arka": [
+    "Dini, cezai, hukuki, siyasi."
+   ],
+   "hatirla": "DCHS"
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu · Padişahın dört mesuliyeti",
+   "b": "b3",
+   "on": "Karşı imza?",
+   "arka": [
+    "Kararı vekil imzalar; siyasi mesuliyet onundur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Ders notu · Divan-ı Hümayun",
+   "b": "b4",
+   "on": "Divanın iki niteliği?",
+   "arka": [
+    "Danışma meclisi.",
+    "En yüksek mahkeme."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu · Divan-ı Hümayun",
+   "b": "b4",
+   "on": "Ruzname, ayak divanı, ikindi divanı?",
+   "arka": [
+    "Ruzname: kayıt defteri.",
+    "Ayak divanı: acil konu.",
+    "İkindi divanı: sadrazam konağında."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu · Merkezin yüksek memurları",
+   "b": "b5",
+   "on": "Sadrazam nasıl azledilir?",
+   "arka": [
+    "Mühür geri istenir.",
+    "Tayin de mührün verilmesiyle olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu · Merkezin yüksek memurları",
+   "b": "b5",
+   "on": "Kazaskerin görevleri?",
+   "arka": [
+    "Kadı ve müderris tayini.",
+    "Kadı kararlarına temyiz.",
+    "Devlet adamlarının miras taksimi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · Merkezin yüksek memurları",
+   "b": "b5",
+   "on": "Nişancının görevleri?",
+   "arka": [
+    "Tapu kayıtları, kanunname hazırlama, tuğra."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Bürokrasi, ordu, taşra",
+   "b": "b6",
+   "on": "Kalem, katip, hace, halife, çırak?",
+   "arka": [
+    "Büro, memur, kalem amiri, muavin (kalfa), 8-10 yaşında genç."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · Bürokrasi, ordu, taşra",
+   "b": "b6",
+   "on": "Ordunun üç kısmı?",
+   "arka": [
+    "Kapıkulu, donanma, eyalet askerleri (dirlik)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · Bürokrasi, ordu, taşra",
+   "b": "b6",
+   "on": "Eyalet, sancak, kaza kimde?",
+   "arka": [
+    "Beylerbeyi, sancakbeyi, kadı."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
