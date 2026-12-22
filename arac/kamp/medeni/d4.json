@@ -1,140 +1,1611 @@
-{"id":"d4","no":4,"ad":"Hukuki işlem, hükümsüzlük ve ispat","alt":"Sakat bir işlemin yaptırımını, kimin hangi sürede ileri süreceğini ve neyi kimin ispat edeceğini söyleyebileceksin.","dk":50,"agirlik":3,"konular":[15,16,17,21,22],
-"isinma":{
- "kanca":{"b":"Selam verdin, oy vermiş oldun","x":"Dernek genel kurulundasın. Başkan “Kabul edenler?” diye soruyor. Tam o anda kapıdan giren arkadaşını görüp el sallıyorsun. Tutanağa bir kabul oyu daha yazılıyor. “Ben oy vermedim, selam verdim!” diyorsun. Oyun geçerli mi?","c":"Geçerli sayılır: beyan arzun yoktur ama güven ilkesi gereği davranışın beyan gibi sonuç doğurur (factum concludens)."},
- "resim":{"tip":"karar","ad":"Sakat işlemin yaptırımını bulma","adim":[{"s":"Kurucu unsur var mı?","e":"devam","h":"Yokluk"},{"s":"Ehliyet, şekil, konu tamam mı?","e":"devam","h":"Kesin hükümsüzlük"},{"s":"İrade sağlıklı mı (hata, hile, ikrah yok mu)?","e":"devam","h":"İptal edilebilir: 1 yıl"},{"s":"Karşılıklı edimler arasında gabin var mı?","e":"Zarar gören bozar ya da uyarlama ister","h":"devam"},{"s":"Onay ya da izin bekleniyor mu?","e":"Noksan (askıda)","h":"İşlem geçerli"}]},
- "sorular":[
-  {"id":"w1","t":"dy","s":"Susmak kural olarak kabul anlamına gelir.","d":false,"x":"Susma kural olarak beyan değildir; ancak kanun ona sonuç bağlarsa beyan sayılır.","b":"b1"},
-  {"id":"w2","t":"sec","s":"B'ye yazdığın satış teklifini yanlışlıkla C'ye yolladın, C “kabul” dedi. Ne olur?","o":["Sözleşme kurulmaz","Kurulur, ancak hata ile iptal edebilirsin","Kurulur, hiçbir şey yapamazsın","B kabul ederse kurulur"],"a":1,"x":"Güven teorisi: C'nin dürüstçe anladığı anlam esas alınır; sen TBK 30 vd. ile iptal edersin.","b":"b1"},
-  {"id":"w3","t":"esle","s":"Eksikliği yaptırımıyla eşleştir","c":[["Evlendirme memuru yok","Yokluk"],["Ayırt etme gücü yok","Kesin hükümsüzlük"],["Ölümle tehdit edildi","İptal edilebilirlik"],["Velinin onayı bekleniyor","Noksanlık"]],"x":"Kurulmadıysa yok, geçersizse bâtıl, sakatsa iptal, onay bekliyorsa noksan.","b":"b3"},
-  {"id":"w4","t":"fazla","s":"Hangisi ötekilerden farklı?","o":["Mülkiyetin devri","Alacağın temliki","Satım sözleşmesi","Feragat"],"a":2,"x":"Satım borçlandırıcı işlemdir; ötekiler mevcut bir hakkı doğrudan etkileyen tasarruf işlemleridir.","b":"b2"},
-  {"id":"w5","t":"sec","s":"Alacak zamanaşımına uğramış, dosyadan belli. Davalı bunu söylemiyor. Hâkim ne yapar?","o":["Davayı reddeder","Zamanaşımını dikkate alamaz","Davalıya hatırlatır","Alacağı yarıya indirir"],"a":1,"x":"Zamanaşımı bir defidir; davalı ileri sürmedikçe hâkim gözetemez (TBK 161).","b":"b6"},
-  {"id":"w6","t":"bosluk","s":"Aksi ispat edilemeyen kabule ____ denir.","a":"faraziye","o":["faraziye","fiili karine","itiraz"],"x":"Karinenin aksi ispat edilebilir, faraziyenin edilemez.","b":"b7"},
-  {"id":"w7","t":"dy","s":"“Aldım ama bana bağışlamıştı” diyen, parayı aldığını kabul ettiği için bağışı kendisi ispat eder.","d":false,"x":"Vasıflı ikrardır, inkâr sayılır; ödüncü davacı ispat eder.","b":"b6"},
-  {"id":"w8","t":"sec","s":"Dağ otelinin müşterisi ödemeden kaçıyor. İşletmeci hangisini yapamaz?","o":["Odanın anahtarını alıkoymak","Bavulunu zorla almak","Arabasının lâstiğini kesmek","Hiçbirini yapamaz"],"a":2,"x":"Kuvvet amaca elverişli ve gerekli olmalı; lâstik kesmek bu sınırı aşar.","b":"b7"},
-  {"id":"w9","t":"sira","s":"Bir hakkın devlet eliyle korunma yolunu diz","o":["Talep","Dava","İlâm","Cebri icra"],"x":"Önce istersin, vermezse dava açarsın, ilâm alırsın, ilâmı icra ettirirsin.","b":"b6"}
- ]},
-"tekrar":[
- {"id":"b1","ad":"Olay, fiil, işlem ve irade beyanı","k":[15],"et":"not","onem":2,"oz":"Hukuki işlem, kişinin bir hukuki sonuca yönelik irade beyanıdır: işlemde sonucu irade doğurur, hukuki fiilde ise sonucu kanun bağlar.",
-  "blocks":[
-   {"t":"tablo","bas":["Kavram","Anlamı"],"sat":[["**Hukuki olay**","Hukukun sonuç bağladığı her olay (doğum, ölüm)"],["**Hukuki fiil**","İnsan iradesine dayanan davranış; sonucu **kanun** bağlar"],["**Hukuki işlem**","Sonuç **istendiği için** doğar; temeli irade beyanı"]]},
-   {"t":"p","x":"İrade beyanının üç unsuru: **fiil iradesi** (davranışı bilerek yapma), **açıklama iradesi** (iradeyi dışa vurma), **işlem iradesi** (belli sonucu isteme)."},
-   {"t":"p","x":"**Güven teorisi**: beyan iradeye uymazsa karşı tarafın **dürüstçe anlayabileceği** anlam esas alınır; beyan sahibi ancak **hata** ile iptal eder (TBK 30 vd.)."},
-   {"t":"p","x":"**Susma** kural olarak beyan değildir; kanun bağlarsa sayılır. Karinede aksi ispat edilir (kira süresi bitince oturmaya devam, TBK 327/II), faraziyede edilemez."},
-   {"t":"p","x":"**Örtülü beyan**: davranış açıklama iradesiyle yapılır. **Factum concludens**: beyan arzusu yoktur ama güven ilkesi gereği beyan gibi sonuç doğurur."}],
-  "kanun":[{"m":"TBK 30 vd.","b":"Yanılma","x":"Esaslı yanılan taraf sözleşmeyle bağlı değildir; bunu süresinde bildirmelidir."},{"m":"TBK 327/II","b":"Kira süresinin geçmesi","x":"Belirli süreli kira açık anlaşma olmadan sürerse belirsiz süreliye dönüşür; aksi ispat edilebilir."}],
-  "karistirma":["İmam nikâhı hukuki işlem olarak evlenme değildir: evlendirme memuru önünde beyan, yani kurucu unsur yoktur."],"kanca":"Fiil · Açıklama · İşlem iradesi.","sinav":"Kart sorusu: “Oylamada selam için el kaldıran üye oy vermiş sayılır mı?”",
-  "yokla":{"q":"Örtülü beyan ile factum concludens arasındaki fark?","c":"Örtülü beyanda açıklama iradesi vardır; factum concludens'te beyan arzusu yoktur, sonucu güven ilkesi bağlar."}},
- {"id":"b2","ad":"İşlem türleri: borçlandırıcı ve tasarruf","k":[15],"et":"not","onem":2,"oz":"Borçlandırıcı işlem yeni borç doğurur; tasarruf işlemi mevcut bir hakkı devreder, sınırlar, değiştirir ya da sona erdirir.",
-  "blocks":[
-   {"t":"ul","items":["**Tek taraflı** · **iki taraflı** (sözleşme) · **çok taraflı** (karar).","Yöneltilmesi gereken (iptal, fesih) · **gerekmeyen** (vasiyetname).","Kişiliği ilgilendiren (evlenme, tanıma) · malvarlığını ilgilendiren."]},
-   {"t":"sema","tip":"kars","ad":"Borçlandırıcı ve tasarruf işlemi","sol":"Borçlandırıcı","sag":"Tasarruf","sat":[["Etkisi","Malvarlığının pasifini çoğaltır","Mevcut hakkı doğrudan etkiler"],["Örnek","Satım, bağışlama vaadi","Mülkiyetin devri, alacağın temliki, feragat"],["Aranan","Ehliyet","Ehliyet + tasarruf yetkisi"],["Aynı mal iki kez","İki satım da geçerli","Mülkiyet yalnız devralana geçer"]]},
-   {"t":"p","x":"**İllilik**: taşınmaz mülkiyetinin devri illidir (**TMK 1024**): borçlandırıcı işlem geçersizse tasarruf da geçersizdir. Alacağın temliki yazarlara göre **soyuttur**; taşınırda tartışmalıdır."}],
-  "kanun":[{"m":"TMK 1024/II","b":"Yolsuz tescil","x":"Bağlayıcı olmayan bir işleme dayanan veya hukuki sebepten yoksun tescil yolsuzdur."}],
-  "karistirma":["Alacaklar arasında zaman önceliği yoktur: ilk satın alan değil, teslimi ya da tescili alan malik olur."],"kanca":"Borçlandırıcı söz verir, tasarruf verir.","sinav":"Pratik kitabı: “İşlemleri malvarlığına etkileri bakımından nitelendiriniz.”",
-  "yokla":{"q":"Taşınmaz satışı geçersizse tescille mülkiyet geçer mi?","c":"Hayır; devir illidir, tescil yolsuz olur (TMK 1024/II)."}},
- {"id":"b3","ad":"Üç kademe: kurucu unsur, geçerlilik, tamamlayıcı","k":[16],"et":"not","onem":3,"oz":"Hukuki işlem üç kademeden geçer: kurucu unsur, geçerlilik şartı ve tamamlayıcı unsur; hangisi eksikse yaptırım ona göre belirlenir.",
-  "blocks":[
-   {"t":"tablo","bas":["Kademe","Örnek","Eksikse"],"sat":[["**Kurucu unsur**","Beyanlar; evlendirme memuru önünde beyan","**Yokluk**"],["**Geçerlilik şartı**","Ehliyet (TMK 15), şekil (TBK 12), konu (TBK 27); sağlıklı irade","**Kesin hükümsüzlük**; irade sakatlığında iptal"],["**Tamamlayıcı unsur**","Yasal temsilci onayı, eşin rızası","**Noksanlık** (askıda)"]]},
-   {"t":"tablo","bas":["Şekil türü","Örnek","Eksikse"],"sat":[["**Kurucu**","Evlenme beyanı","Yokluk"],["**Geçerlilik**","TBK 12","Kesin hükümsüzlük"],["**İspat**","HMK 200","İşlem geçerli, ispat güçleşir"]]},
-   {"t":"p","x":"İrade sakatlıkları: **hata, hile (aldatma), ikrah (korkutma)**. Karşılıklı sözleşmede ayrıca gabin bulunmamalıdır."},
-   {"t":"p","x":"**Şart** gerçekleşmesi belirsiz olay, **vade** kesin gelecek zamandır. Evlenme, tapuya tescil talebi ve kural olarak yenilik doğuran işlemler şarta bağlanamaz."},
-   {"t":"p","x":"**Muvazaa**: hâkim görüş ve uygulamada görünüşteki işlem kesin hükümsüzdür. Yazarlar karşı: işlem iradesi olmadığından yokluk olmalıdır."}],
-  "kanun":[{"m":"TBK 12","b":"Şekil","x":"Kanunda öngörülen şekil kural olarak geçerlilik şeklidir; uyulmadan kurulan sözleşme hüküm doğurmaz."},{"m":"TBK 27","b":"Konu","x":"Emredici hükümlere, ahlâka, kamu düzenine, kişilik haklarına aykırı ya da konusu imkânsız sözleşme kesin hükümsüzdür."},{"m":"TMK 194/I ve TBK 584","b":"Eşin rızası","x":"Aile konutu işleminde rıza sonradan da verilebilir; kefalette yazılı rıza önceden ya da en geç kurulurken gerekir."}],
-  "karistirma":["Aile konutu işlemi rıza gelene kadar noksandır, onayla geçerli olur. Kefalette sonradan onay olmaz.","Ayırt etme gücü olmayanın işlemi onayla düzelmez; sınırlı ehliyetsizin izinsiz işlemi onayla baştan geçerli olur."],"kanca":"Kurulmadıysa yok, geçersizse bâtıl, sakatsa iptal, onay bekliyorsa noksan.","sinav":"Doğru–yanlış: “Ayırt etme gücü olmayanın işlemi temsilcinin onayıyla geçerli olur.” Yanlış.",
-  "yokla":{"q":"İspat şekline uyulmazsa işlem geçersiz mi?","c":"Hayır, geçerlidir; yalnız ispatı güçleşir (HMK 200)."}},
- {"id":"b4","ad":"Hükümsüzlük türleri ve tahvil","k":[17],"et":"not","onem":3,"oz":"Kesin hükümsüz işlem baştan ve herkes için sonuçsuzdur; iptal edilebilir işlemde karar korunan tarafa bırakılır; hükümsüz işlem bazen başka bir geçerli işleme çevrilerek kurtarılır.",
-  "blocks":[
-   {"t":"tablo","bas":["Tür","Kim, nasıl?","Örnek"],"sat":[["**Yokluk / kesin hükümsüzlük**","Herkes, her zaman; hâkim **re'sen**; onayla düzelmez","Ehliyetsizin işlemi; şekle, ahlâka aykırılık"],["**Düzelebilir** hükümsüzlük","Yanılan, aldatılan ya da korkutulan taraf; öğrenme ya da korkunun kalkmasından **1 yıl** (TBK 39)","Hata, hile, ikrah"],["**Bozulabilir** geçerlilik","Zarar gören bozar ya da **oransızlığın giderilmesini** ister (TBK 28)","Gabin"]]},
-   {"t":"p","x":"Korkutma (manevi baskı) iptal edilebilirlik doğurur. Silah zoruyla **fiili kuvvet** altında verilen beyan ise beyan bile sayılmaz: **yokluk**."},
-   {"t":"p","x":"**Tahvil**: geçersiz işlem, şartlarını taşıdığı ve tarafların farazi iradesine uyan başka bir geçerli işlem olarak ayakta tutulur. Yorumda **gerçek irade**, tahvilde **varsayılı irade** aranır."}],
-  "kanun":[{"m":"TBK 39","b":"İrade sakatlığında süre","x":"Taraf, yanılma ya da aldatmayı öğrenmesinden veya korkunun kalkmasından bir yıl içinde bağlı olmadığını bildirmezse sözleşmeyi onamış sayılır."},{"m":"TBK 28","b":"Aşırı yararlanma (gabin)","x":"Zor durumu, düşüncesizliği ya da deneyimsizliği sömürülen taraf sözleşmeden döner ya da oransızlığın giderilmesini ister."},{"m":"Noterlik K. 60","b":"Satış vaadi","x":"Noter taşınmaz satış vaadi düzenleyebilir; notundaki tahvil örneğinin dayanağıdır."}],
-  "karistirma":["Butlanda TMK 2 istisnaen işlemi ayakta tutabilir; yoklukta asla.","1 yıllık süre işlemin yapıldığı günden değil, öğrenme ya da korkunun kalkmasından işler."],"kanca":"Yok, bâtıl, iptal, noksan.","sinav":"Mini olay: “Ölümle tehdit edilerek evini satan A ne yapmalıdır?”",
-  "yokla":{"q":"Tahvilin sorduğu soru nedir?","c":"Taraflar hükümsüzlüğü bilselerdi şu geçerli işlemi yapmak isterler miydi?"}},
- {"id":"b5","ad":"Hakkın kazanılması ve süreler","k":[17],"et":"not","onem":2,"oz":"Hak aslen, devren ya da tesisen kazanılır; hak düşürücü süre hakkı bitirir, zamanaşımı ise yalnız dava edilemez kılar.",
-  "blocks":[
-   {"t":"tablo","bas":["Yol","Anlamı","Örnek"],"sat":[["**Aslen**","Başkasının hakkına dayanmadan","Balıkçının tuttuğu balık; işleme"],["**Devren**","Önceki sahipten; **cüz'i** ya da **külli**","Satış (cüz'i), miras (külli)"],["**Tesisen**","Var olan haktan yeni hak kurma","Mülkiyetten geçit irtifakı, intifa"]]},
-   {"t":"sema","tip":"kars","ad":"Hak düşürücü süre ve zamanaşımı","sol":"Hak düşürücü süre","sag":"Zamanaşımı","sat":[["Hâkim","Re'sen gözetir","Re'sen gözetmez (TBK 161)"],["Durma ve kesilme","Durmaz, kesilmez","Durur, kesilir (TBK 153–154)"],["Sonuç","Hakkı sona erdirir","Dava edilemez kılar (defi)"]]},
-   {"t":"p","x":"Mirasta **külli halefiyet** vardır: malvarlığı ölümle bir bütün olarak geçer; tescil, teslim ya da temlik **gerekmez**."}],
-  "kanun":[{"m":"TBK 161","b":"Zamanaşımının ileri sürülmesi","x":"Zamanaşımı ileri sürülmedikçe hâkim onu kendiliğinden göz önüne alamaz."},{"m":"TMK 599/I","b":"Mirasın kazanılması","x":"Mirasçılar mirası ölümle bir bütün olarak, kanun gereği kazanır."}],
-  "karistirma":["Zamanaşımına uğrayan alacak yok olmaz; borçlu defi olarak ileri sürerse dava reddedilir."],"kanca":"Tut (aslen), al (devren), kur (tesisen).","sinav":"Pratik kitabı: “(D) intifa hakkını nasıl kazanmıştır?”",
-  "yokla":{"q":"Mirasçı taşınmazı ne zaman kazanır: tescille mi, ölümle mi?","c":"Ölümle; tescil gerekmez."}},
- {"id":"b6","ad":"Dava türleri, itiraz, defi ve ispat yükü","k":[21],"et":"not","onem":3,"oz":"Davalı ya hakkın hiç doğmadığını ya da sona erdiğini (itiraz) ya da hak ayaktayken ifadan kaçınma yetkisini (defi) ileri sürer.",
-  "blocks":[
-   {"t":"tablo","bas":["Dava","Sonuç"],"sat":[["**Eda**","Mahkûmiyet; icra edilir"],["**Tespit** (HMK 106)","Hukuki yarar gerekir; icra edilmez, kesin delil olur; eda davası açılabiliyorsa kural olarak açılamaz"],["**Yenilik doğuran**","Kesinleşmeyle durum kendiliğinden değişir: butlan (TMK 145), boşanma (TMK 161)"]]},
-   {"t":"tablo","bas":["","İtiraz","Defi"],"sat":[["Konusu","Hak doğmadı ya da sona erdi","Hak ayakta, **ifadan kaçınma** yetkisi"],["Örnek","Şekle aykırılık, ödeme, kötüniyet","**Zamanaşımı**"],["Hâkim","**Re'sen** gözetir","İleri sürülmedikçe gözetemez"]]},
-   {"t":"p","x":"**TMK 6**: hakkı **doğuran** olguyu davacı; doğumu **engelleyen** ya da hakkı **sona erdiren** olguyu davalı ispat eder. Kanun hükmü ispat edilmez."},
-   {"t":"p","x":"**Vasıflı ikrar** (“aldım ama bağışladı”) inkârdır: ödüncü **davacı** ispat eder. **Bileşik ikrar** (“aldım ama iade ettim”) itirazdır: iadeyi **davalı** ispat eder."}],
-  "kanun":[{"m":"TMK 6","b":"İspat yükü","x":"Kanunda aksine hüküm yoksa taraflar, haklarını dayandırdıkları olguları ispatla yükümlüdür."},{"m":"TMK 7","b":"Resmî belgelerle ispat","x":"Resmî sicil ve senetler belgeledikleri olguların doğruluğuna kanıttır; aksinin ispatı kural olarak şekle bağlı değildir."}],
-  "karistirma":["Ödeme itirazdır, zamanaşımı defidir.","Vasıflı ikrarda ispat davacıda, bileşik ikrarda davalıdadır."],"kanca":"“Bağıştı” → davacı ispatlar. “Ödedim” → davalı ispatlar.","sinav":"Çıkmış testte ispat kuralları tek soruda birlikte soruldu: genel kural, iyiniyet, resmî sicil, karineler.",
-  "yokla":{"q":"Nüfus kaydının yanlış olduğunu ileri süren nasıl ispat eder?","c":"Kural olarak her türlü kanıtla; aksinin ispatı şekle bağlı değildir (TMK 7)."}},
- {"id":"b7","ad":"Faraziye, karine ve kendi gücüyle koruma","k":[22],"et":"not","onem":3,"oz":"Faraziyenin aksi ispat edilemez, karinenin edilebilir; kendi gücüyle koruma yalnız haklı savunma, zorunluluk ve kuvvet kullanma hâllerinde hukuka uygundur.",
-  "blocks":[
-   {"t":"tablo","bas":["","Kaynağı","Aksi ispat"],"sat":[["**Kanuni faraziye**","Kanun; ör. 1 yılda bildirmeyen onamış sayılır (TBK 39)","**Edilemez**"],["**Kanuni karine**","Kanun; ör. babalık karinesi (TMK 285)","Edilebilir"],["**Fiili karine**","Hâkimin hayat tecrübesi","Edilebilir"]]},
-   {"t":"p","x":"Test dilinde: aksi ispat edilebilen karineye **adi karine**, edilemeyene **kesin karine** denir. **Ölüm karinesi ve birlikte ölüm karinesi adi karinedir**."},
-   {"t":"tablo","bas":["","Haklı savunma","Zorunluluk (ıztırar)"],"sat":[["Zarar kime?","**Saldırgana**","Tehlikeyi yaratmamış **üçüncü kişinin malına**"],["Tazminat","**Yok** (TBK 64/I)","Hâkim **hakkaniyete** göre belirler (64/II)"]]},
-   {"t":"p","x":"Kendi hakkı için **kuvvet kullanma** (TBK 64/III), dört şart:"},
-   {"t":"ol","items":["Yalnız **kendi hakkı** için.","Resmî makam zamanında müdahale edemiyor.","Kullanılmazsa hak imkânsızlaşacak ya da ciddi zorlaşacak.","Kuvvet elverişli ve başka çare yok."]}],
-  "kanun":[{"m":"TBK 64","b":"Hukuka uygunluk hâlleri","x":"Haklı savunmada saldırgana verilen zarar tazmin edilmez; zorunlulukta hâkim hakkaniyete göre karar verir; hakkını kendi gücüyle koruyan, şartlar varsa sorumlu olmaz."}],
-  "karistirma":["Haklı savunma ve ıztırar başkası için de yapılabilir; kuvvet kullanma yalnız kendi hakkı için.","“Kesin karinenin aksini iddia eden ispatlar” yanlıştır: aksi zaten ispat edilemez."],"kanca":"Savunma: saldırgana, bedava. Iztırar: masuma, hakkaniyetle.","sinav":"Çıkmış testte yanlış şık: “Kesin karinede ispat yükü aksini iddia edendedir.”",
-  "yokla":{"q":"Köpekten kaçarken komşunun camını kırıp içeri giren kişi tazminat öder mi?","c":"Zorunluluk hâlidir; hâkim hakkaniyete göre belirler (TBK 64/II)."}}
-],
-"hap":[
- {"id":"h1","tur":"cikmis","kaynak":"Çıkmış vize (test) S9","b":"b7","baslik":"İspat kuralları ve karineler","olay":"","sorular":[{"s":"Genel ispat kuralı nedir? Kesin karine ile adi karinenin farkı nedir; ölüm karinesi hangisidir?","cevap":["Kanunda aksi yoksa herkes, hakkını dayandırdığı olguyu ispatlar (TMK 6).","Adi karinenin aksi ispat edilebilir; ispat yükü aksini iddia edendedir.","Kesin karinenin (faraziyenin) aksi ispat edilemez.","Ölüm karinesi ve birlikte ölüm karinesi adi karinedir.","Resmî sicil ve senetler, aksi ispatlanana kadar doğru sayılır (TMK 7)."],"dikkat":"Testin yanlış şıkkı, kesin karinede de aksinin ispatlanabileceğini varsayıyordu."}],"akil":"Kesin: tartışma kapandı. Adi: aksini getir."},
- {"id":"h2","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 8","b":"b4","baslik":"Tehdit e-postası ve silah zoru","olay":"(D), arazisini satmayan (A)'ya e-posta atar: üç gün içinde satmazsan felaketler olacak, aileni göremeyeceksin. (A) ertesi gün satar, (D) adına tescil edilir. (D), (B)'nin Devrek bastonunu da silah zoruyla, fiili kuvvetle sattırır.","sorular":[
-  {"s":"(D) araziye malik olur mu?","kural":"Korkutmayla sakat işlem, korkunun etkisi kalktıktan itibaren 1 yıl içinde iptal edilebilir (TBK 39). Taşınmaz devri sebebe bağlıdır (TMK 1024/II).","uygula":"Hem satış hem tescil talebi korkuyla yapılmıştır. İptal beyanı geçmişe etkilidir.","sonuc":"İptal edilirse tescil yolsuzlaşır, (D) malik olamaz ve sicil düzeltilir (TMK 1025). Süre geçer ya da feragat edilirse (D) malik olur.","dikkat":"Süre korkutma anından değil, korkunun kalkmasından işler."},
-  {"s":"Baston satışı hüküm ifade eder mi?","kural":"Fiili kuvvet altında verilen beyan irade beyanı sayılmaz; kurucu unsur eksiktir.","uygula":"(B) beyanda bulunmuş görünse de bu davranış onun iradesi değildir.","sonuc":"Sözleşme kurulmamıştır (yokluk); iptal beyanı gerekmez, herkes her zaman ileri sürer.","dikkat":"Korkutma: iptal. Fiili kuvvet: yokluk."}],"akil":"Korku iptal ettirir, kuvvet yok sayar."},
- {"id":"h3","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 9","b":"b4","baslik":"Noterde yapılan taşınmaz satışı","olay":"(A), taşınmazını noterde düzenlenen satış sözleşmesiyle (B)'ye satar. Tapuda sözleşmenin hükümsüz olduğunu öğrenir, yenisini yapamadan ölür. Tek mirasçısı eşi (D), sözleşmeyle bağlı olmadığını söyler.","sorular":[{"s":"İşlem ayakta tutulup (D) bağlanabilir mi?","kural":"Taşınmaz satışı resmî şekle tâbidir; aykırılık kesin hükümsüzlüktür (TMK 706/I, TBK 237/I). Noter satış vaadi düzenleyebilir; hükümsüz işlem yorumla ya da tahville kurtarılabilir.","uygula":"Satış vaadinin geçerlilik şartları vardır. Taraflar hükümsüzlüğü bilselerdi vaadi isterlerdi denebiliyorsa çevrilir.","sonuc":"Yorum ya da tahvil mümkünse (D), mirasçı olarak satış vaadiyle bağlıdır.","dikkat":"Kaynak 2019 baskısıdır. Noterlerin taşınmaz satışı yetkisi sonradan değişti; bu örneği hocanın güncel anlatımıyla karşılaştır."}],"akil":"Kalıp soru: bilselerdi vaadi isterler miydi?"},
- {"id":"h4","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 7, S1–S2","b":"b2","baslik":"Aynı mal üç kişiye satıldı","olay":"(A) aynı taşınırı sırayla (B), (C) ve (D)'ye satar ve (D)'ye teslim eder. Koleksiyonundaki saat, halı, gramofon ile 3.000 TL alacağını da tek işlemle (E)'ye devretmek ister.","sorular":[
-  {"s":"Malik kimdir?","kural":"Satış borçlandırıcı, teslim tasarruf işlemidir. Taşınır mülkiyeti zilyetliğin devriyle geçer (TMK 763/I). Alacaklar arasında zaman önceliği yoktur.","uygula":"Üç satış da geçerlidir; yalnız (D)'ye teslim yapılmıştır.","sonuc":"(D) maliktir; (A), (B) ve (C)'ye karşı borca aykırılıktan sorumludur.","dikkat":""},
-  {"s":"Koleksiyon ve alacak tek işlemle devredilir mi?","kural":"Her hak için ayrı tasarruf işlemi gerekir.","uygula":"Her eşya bağımsızdır; alacak da ayrı bir haktır.","sonuc":"Hayır: her taşınır için teslim, alacak için temlik gerekir.","dikkat":""}],"akil":"İlk alan değil, teslim alan kazanır."},
- {"id":"h5","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 10","b":"b5","baslik":"Bilezik: dört kazanma biçimi","olay":"Usta (A), (B)'nin bıraktığı altını kendisinin sanıp işler ve değerli bir bilezik yapar (TMK 775'in şartları gerçekleşmiştir). Bileziği (C)'ye satıp teslim eder. (C) bilezikte (D) Derneği lehine intifa kurar. (A) ölür; iki taşınmazı ve bir alacağı kalır.","sorular":[{"s":"(A), (C), (D) ve mirasçılar haklarını nasıl kazanmıştır?","cevap":["(A): aslen; işleme yoluyla, kanun gereği (TMK 775).","(C): devren, cüz'i halef; satış ve teslimle (TMK 763/I).","(D): tesisen; mülkiyetten yeni bir hak kurulmuştur.","Mirasçılar: külli halefiyetle; ölüm anında, tescil ve temlik gerekmeden (TMK 599/I)."],"dikkat":"Tesisen kazanımda mülkiyet (C)'de kalır, yalnız daralır."}],"akil":"Aslen kanun, devren işlem, tesisen yeni hak, külli ölüm."},
- {"id":"h6","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 9","b":"b7","baslik":"Dağ oteli","olay":"Dağ otelinin müşterisi hesabı ödemeden ayrılmak ister. Resmî makamların zamanında gelmesi mümkün değildir.","sorular":[{"s":"İşletmeci ne yapabilir?","kural":"Kendi hakkı için kuvvet kullanma: makam yetişemiyor, hak tehlikede, kuvvet elverişli ve başka çare yok (TBK 64/III).","uygula":"Anahtarı alıkoymak ve bavulu almak alacağı korumaya elverişlidir. Lâstikleri kesmek gerekli ölçüyü aşar.","sonuc":"Anahtarı alıkoyabilir, bavulu zorla alabilir; lâstikleri kesemez. Şartlar içinde kalırsa tazminat ödemez.","dikkat":"Bu yetki yalnız kendi hakkı içindir."}],"akil":"Bavul evet, lâstik hayır."},
- {"id":"h7","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 1","b":"b1","baslik":"Yanlış adrese giden teklif","olay":"A, B'ye yazdığı teklif mektubunu yanlışlıkla C'ye gönderir. C teklifi kabul eder.","sorular":[{"s":"Sözleşme kurulur mu?","kural":"Güven teorisi: beyan, muhatabın dürüstçe anlayabileceği anlama göre değerlendirilir.","uygula":"C mektubu kendisine yapılmış bir teklif olarak anlamakta haklıdır.","sonuc":"Sözleşme kurulur; A yalnız hata sebebiyle iptal edebilir (TBK 30 vd.).","dikkat":""}],"akil":"Önce kurulur, sonra iptal edilir."}
-],
-"dene":[
- {"id":"t1","kaynak":"Çıkmış vize (test) S9","b":"b7","zor":2,"olay":"","s":"Kesin karine ile adi karine arasındaki fark nedir? Ölüm karinesi hangisidir?","c":[
-  {"x":"Adi karinenin aksi ispat edilebilir, kesin karinenin aksi ispat edilemez. Ölüm karinesi ve birlikte ölüm karinesi adi karinedir; kişinin sağ olduğu ya da ölüm sırası her türlü kanıtla gösterilebilir.","d":true,"n":"Ayrımın ölçütü ve iki örneğin doğru yeri."},
-  {"x":"Kesin karinede ispat yükü [[karinenin aksini iddia edenin üzerindedir]], adi karinede ise karineye dayananın üzerindedir. Ölüm karinesi, ceset bulunmasa da kişi ölmüş sayıldığından kesin karinedir.","d":false,"n":"Kesin karinenin aksi hiç ispat edilemez; yük aksini iddia edende olan adi karinedir."},
-  {"x":"Adi karinenin aksi ispat edilebilir, kesin karinenin aksi edilemez. [[Ölüm karinesi kesin karinedir]], çünkü ölüme kesin gözle bakılan hâllerde uygulanır; birlikte ölüm karinesi ise adi karinedir.","d":false,"n":"Tanım doğru, sınıflandırma yanlış: ölüm karinesinin de aksi ispat edilebilir."}]},
- {"id":"t2","kaynak":"Giriş son tekrar · Karışık test 18","b":"b4","zor":2,"olay":"A, 1 Mart'ta ölümle tehdit edilerek evini B'ye satar. Tehdit 1 Eylül'de sona erer. A ertesi yıl 1 Haziran'da sözleşmeyle bağlı olmadığını bildirir.","s":"A'nın bildirimi süresinde mi?","c":[
-  {"x":"Süresinde değildir. İkrahta 1 yıllık süre [[sözleşmenin yapıldığı 1 Mart'tan işler]] ve ertesi yıl 1 Mart'ta dolar. A bu tarihten sonra bildirimde bulunduğundan sözleşmeyi onamış sayılır (TBK 39).","d":false,"n":"Süre işlem tarihinden değil, korkunun etkisinin kalktığı günden işler."},
-  {"x":"Süresindedir. İkrahta 1 yıllık süre korkunun kalktığı 1 Eylül'den işler (TBK 39). A dokuz ay sonra bildirimde bulunmuştur; sözleşme baştan hükümsüz olur ve sicil düzeltilir.","d":true,"n":"Sürenin başlangıcı doğru, hesap doğru, sonuç yazılmış."},
-  {"x":"Süre aranmaz. Ölüm tehdidi altındaki satış [[kesin hükümsüzdür]]; herkes her zaman ileri sürebilir, hâkim de kendiliğinden dikkate alır. A'nın bildirimde bulunması zaten gerekli değildi.","d":false,"n":"Korkutma iptal edilebilirlik doğurur; yokluk ancak fiili kuvvette olur."}]},
- {"id":"t3","kaynak":"Giriş son tekrar · Karışık test 7","b":"b6","zor":1,"olay":"Alacak davasında zamanaşımının dolduğu dosyadan açıkça anlaşılıyor. Davalı cevabında borcun bulunmadığını söylüyor ama zamanaşımından söz etmiyor.","s":"Hâkim ne yapar?","c":[
-  {"x":"Zamanaşımını dikkate alıp davayı reddeder. Sürenin dolmasıyla alacak sona erdiğinden bu bir [[itirazdır]]; dosyadan anlaşıldığında hâkim kendiliğinden gözetmek zorundadır.","d":false,"n":"Zamanaşımı alacağı sona erdirmez; itiraz değil defidir."},
-  {"x":"Zamanaşımını ancak davalıya hatırlattıktan sonra dikkate alır. [[Hâkim defileri taraflara bildirmekle yükümlüdür]]; davalı yine susarsa dava esastan karara bağlanır.","d":false,"n":"Notta böyle bir hatırlatma ödevi yoktur; defiyi ileri sürmek davalının işidir."},
-  {"x":"Zamanaşımını dikkate alamaz. Zamanaşımı bir defidir; alacak ayaktadır, davalı ileri sürmedikçe hâkim gözetemez (TBK 161). Uyuşmazlık esastan incelenir.","d":true,"n":"Defi niteliği, madde ve sonuç."}]},
- {"id":"t4","kaynak":"Giriş son tekrar · Kısım III soruları","b":"b6","zor":3,"olay":"A, B'ye 50.000 TL ödünç verdiğini ileri sürüp iadesini ister. B: “Parayı aldım ama ödünç değildi, bana bağışladı.”","s":"Neyi kim ispat eder?","c":[
-  {"x":"B parayı aldığını kabul ettiği için [[bağışlamayı ispatla yükümlüdür]]. İspatlayamazsa ikrarıyla bağlı kalır ve parayı iade eder; A'nın ayrıca bir şey ispat etmesi gerekmez (TMK 6).","d":false,"n":"Vasıflı ikrar inkârdır; hakkı doğuran ödünç ilişkisini davacı ispatlar."},
-  {"x":"B'nin savunması vasıflı ikrardır ve inkâr sayılır. Hakkı doğuran olgu ödünç sözleşmesidir; bunu davacı A ispat eder (TMK 6). “Aldım ama iade ettim” deseydi iadeyi B ispat ederdi.","d":true,"n":"Vasıflı ikrarı adlandırır, bileşik ikrarla farkını kurar."},
-  {"x":"B'nin savunması [[bileşik ikrardır ve itiraz niteliğindedir]]. Hakkı sona erdiren olguyu davalı ispat edeceğinden bağışlamayı B ispatlar; A yalnız paranın verildiğini göstermekle yetinir (TMK 6).","d":false,"n":"Bileşik ikrar “aldım ama iade ettim” biçimindedir; “bağıştı” demek vasıflı ikrardır."}]},
- {"id":"t5","kaynak":"Pratik Hap Kitabı · Olay 9","b":"b4","zor":3,"olay":"Şekle aykırı olduğu için hükümsüz olan bir taşınmaz satışı, satış vaadinin bütün şartlarını taşımaktadır.","s":"İşlem kurtarılabilir mi?","c":[
-  {"x":"Kurtarılabilir. Taraflar hükümsüzlüğü bilselerdi satış vaadini isterlerdi denebiliyorsa işlem vaade çevrilir (tahvil). Gerçek irade açıkça yalnız satışa yönelmişse çevrilemez, işlem hükümsüz kalır.","d":true,"n":"Varsayılı irade ölçütü ve sınırı birlikte verilmiş."},
-  {"x":"Kurtarılabilir. [[Tarafların sonradan onay vermesiyle]] şekle aykırı satış baştan itibaren geçerli olur; vaadin şartlarının da bulunması onayın geçerliliğini güçlendirir ve alıcı tescil isteyebilir.","d":false,"n":"Kesin hükümsüzlük onayla düzelmez; çare tahvildir."},
-  {"x":"Kurtarılamaz. Kesin hükümsüz işlem baştan itibaren sonuç doğurmaz ve [[başka bir işlem olarak da ayakta tutulamaz]]; tarafların tek yolu usulüne uygun yeni bir sözleşme yapmaktır.","d":false,"n":"Tahvil tam da bunun için vardır: şartlarını taşıdığı geçerli işlem olarak ayakta tutulur."}]},
- {"id":"t6","kaynak":"Giriş son tekrar · Kısım III, kart 3","b":"b3","zor":2,"olay":"Evli A, eşinin rızası olmadan (i) aile konutunu satar, (ii) arkadaşına kefil olur. Eşi bir ay sonra ikisine de yazılı onay verir.","s":"İşlemler geçerli olur mu?","c":[
-  {"x":"İkisi de geçerli olur. [[Eşin rızası tamamlayıcı unsurdur ve sonradan da verilebilir]]; onay geçmişe etkili olduğundan satış da kefalet de yapıldıkları andan itibaren sonuç doğurur.","d":false,"n":"Kefalette rıza önceden ya da en geç kurulurken gerekir; sonradan onay olmaz (TBK 584)."},
-  {"x":"İkisi de geçersizdir. [[Eşin rızası önceden alınmadıkça işlem kesin hükümsüz olur]]; kesin hükümsüzlük ise sonradan verilen onayla giderilemez. A işlemleri yeniden yapmalıdır.","d":false,"n":"Aile konutu işlemi kesin hükümsüz değil noksandır; onayla geçerli olur (TMK 194/I)."},
-  {"x":"Aile konutunun satışı onaya kadar noksandı, onayla geçerli oldu (TMK 194/I). Kefalette yazılı rıza en geç kurulurken gerekir (TBK 584); sonradan onay onu kurtarmaz.","d":true,"n":"İki rejimi ayırır ve maddelerini yazar."}]},
- {"id":"t7","kaynak":"Pratik Hap Kitabı · Olay 7, S1","b":"b2","zor":2,"olay":"A aynı bisikleti pazartesi B'ye, salı C'ye satar; çarşamba C'ye teslim eder. B “Ben önce aldım” diyor.","s":"Bisikletin maliki kim?","c":[
-  {"x":"B maliktir. İlk satış geçerli olduğundan mülkiyet sözleşmeyle B'ye geçmiştir; [[ikinci satış, A artık malik olmadığı için kesin hükümsüzdür]]. B bisikleti C'den geri isteyebilir.","d":false,"n":"Satış yalnız borç doğurur; taşınır mülkiyeti teslimle geçer."},
-  {"x":"C maliktir. Satış borçlandırıcı işlemdir; mülkiyet zilyetliğin devriyle geçer (TMK 763/I). Alacaklarda zaman önceliği yoktur; B, borca aykırılıktan A'dan tazminat isteyebilir.","d":true,"n":"Borçlandırıcı–tasarruf ayrımı ve B'nin elindeki imkân."},
-  {"x":"C maliktir. Ancak bunun sebebi teslim değil, [[C'nin iyiniyetli olmasıdır]]: malik olmayan A'dan kazandığı için TMK 988 ile korunur. Kötüniyetli olsaydı mülkiyet B'de kalırdı.","d":false,"n":"A teslime kadar hâlâ maliktir; C malikten kazanır, iyiniyete gerek yoktur."}]}
-],
-"kartlar":[
- {"id":"k1","tur":"cikmis","kaynak":"Çıkmış vize (test) S9","b":"b7","on":"Kesin karinede ispat yükü kimdedir?","arka":["Soru yanlış kurulmuş: kesin karinenin aksi ispat edilemez.","Adi karinede yük, aksini iddia edendedir."],"hatirla":""},
- {"id":"k2","tur":"cikmis","kaynak":"Çıkmış vize (test) S9","b":"b7","on":"Ölüm karinesi ve birlikte ölüm karinesi kesin mi, adi mi?","arka":["İkisi de adi karinedir.","Aksi her türlü kanıtla ispatlanabilir."],"hatirla":""},
- {"id":"k3","tur":"cikmis","kaynak":"Çıkmış vize (test) S9","b":"b6","on":"Resmî sicil ve senetlerin ispat gücü nedir?","arka":["Aksi ispatlanana kadar doğru sayılır (TMK 7).","Aksinin ispatı kural olarak şekle bağlı değildir."],"hatirla":""},
- {"id":"k4","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 8","b":"b4","on":"Korkutma ile fiili kuvvet arasındaki yaptırım farkı?","arka":["Korkutma: iptal edilebilir; korku kalkınca 1 yıl (TBK 39).","Fiili kuvvet: beyan yok, işlem yok (yokluk)."],"hatirla":"Korku iptal, kuvvet yok."},
- {"id":"k5","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 9","b":"b4","on":"Yorum ile tahvil farkı?","arka":["Yorum: gerçek irade.","Tahvil: varsayılı irade (“bilselerdi bunu isterler miydi?”).","Gerçek irade açıksa ikisi de kapalı."],"hatirla":""},
- {"id":"k6","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 7","b":"b2","on":"Aynı taşınır üç kişiye satıldı, üçüncüye teslim edildi. Malik kim?","arka":["Teslim alan üçüncü kişi (TMK 763/I).","Ötekiler borca aykırılıktan tazminat ister."],"hatirla":"Önce alan değil, teslim alan."},
- {"id":"k7","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 10","b":"b5","on":"İntifa kurulan kişi hakkını nasıl kazanır?","arka":["Tesisen: mülkiyetten yeni hak kurulur.","Mülkiyet malikte kalır, daralır."],"hatirla":""},
- {"id":"k8","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 10","b":"b5","on":"Mirasçılar taşınmazı ve alacağı ne zaman kazanır?","arka":["Ölüm anında, bir bütün olarak (külli halefiyet).","Tescil, teslim, temlik gerekmez (TMK 599/I)."],"hatirla":""},
- {"id":"k9","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 11","b":"b1","on":"Factum concludens nedir? Örnek ver.","arka":["Beyan arzusu yok, ama güven ilkesi gereği beyan gibi sonuç doğuran davranış.","Oylamada selam için el kaldıran üye."],"hatirla":""},
- {"id":"k10","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 1","b":"b1","on":"Teklif yanlışlıkla C'ye gitti, C kabul etti. Sonuç?","arka":["Sözleşme kurulur (güven teorisi).","A ancak hata ile iptal eder (TBK 30 vd.)."],"hatirla":""},
- {"id":"k11","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 10","b":"b6","on":"Tespit hükmü icra edilir mi?","arka":["Hayır; ileride kesin delil olur.","Eda davası açılabiliyorsa kural olarak tespit davası açılamaz."],"hatirla":""},
- {"id":"k12","tur":"not","kaynak":"Giriş son tekrar · Karışık test 16","b":"b7","on":"Haklı savunma ile ıztırarda tazminat farkı?","arka":["Haklı savunma: tazminat yok (TBK 64/I).","Iztırar: hâkim hakkaniyete göre belirler (64/II)."],"hatirla":""},
- {"id":"k13","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 9","b":"b7","on":"Ödemeden giden otel müşterisine karşı işletmeci ne yapabilir?","arka":["Anahtarı alıkoyar, bavulu zorla alır (TBK 64/III).","Lâstik kesemez."],"hatirla":""},
- {"id":"k14","tur":"not","kaynak":"Giriş son tekrar · Karışık test 15","b":"b1","on":"Kira süresi bitti, kiracı oturmaya devam ediyor. Sonuç?","arka":["Kira belirsiz süreliye dönüşür (TBK 327/II).","İrade karinesidir; kiracı ör. ağır hastalığını ispatlayıp çürütebilir."],"hatirla":""},
- {"id":"k15","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 3","b":"b3","on":"Eşin rızası: aile konutu ile kefalet farkı?","arka":["Aile konutu: noksan, sonradan onayla geçerli (TMK 194/I).","Kefalet: sonradan onay yok (TBK 584)."],"hatirla":""}
-]}
+{
+ "id": "d4",
+ "no": 4,
+ "ad": "Hukuki işlem, hükümsüzlük ve ispat",
+ "alt": "Sakat bir işlemin yaptırımını, kimin hangi sürede ileri süreceğini ve neyi kimin ispat edeceğini söyleyebileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  15,
+  16,
+  17,
+  21,
+  22
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Selam verdin, oy vermiş oldun",
+   "x": "Dernek genel kurulundasın. Başkan “Kabul edenler?” diye soruyor. Tam o anda kapıdan giren arkadaşını görüp el sallıyorsun. Tutanağa bir kabul oyu daha yazılıyor. “Ben oy vermedim, selam verdim!” diyorsun. Oyun geçerli mi?",
+   "c": "Geçerli sayılır: beyan arzun yoktur ama güven ilkesi gereği davranışın beyan gibi sonuç doğurur (factum concludens)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Sakat işlemin yaptırımını bulma",
+   "adim": [
+    {
+     "s": "Kurucu unsur var mı?",
+     "e": "devam",
+     "h": "Yokluk"
+    },
+    {
+     "s": "Ehliyet, şekil, konu tamam mı?",
+     "e": "devam",
+     "h": "Kesin hükümsüzlük"
+    },
+    {
+     "s": "İrade sağlıklı mı (hata, hile, ikrah yok mu)?",
+     "e": "devam",
+     "h": "İptal edilebilir: 1 yıl"
+    },
+    {
+     "s": "Karşılıklı edimler arasında gabin var mı?",
+     "e": "Zarar gören bozar ya da uyarlama ister",
+     "h": "devam"
+    },
+    {
+     "s": "Onay ya da izin bekleniyor mu?",
+     "e": "Noksan (askıda)",
+     "h": "İşlem geçerli"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Susmak kural olarak kabul anlamına gelir.",
+    "d": false,
+    "x": "Susma kural olarak beyan değildir; ancak kanun ona sonuç bağlarsa beyan sayılır.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "B'ye yazdığın satış teklifini yanlışlıkla C'ye yolladın, C “kabul” dedi. Ne olur?",
+    "o": [
+     "Sözleşme kurulmaz",
+     "Kurulur, ancak hata ile iptal edebilirsin",
+     "Kurulur, hiçbir şey yapamazsın",
+     "B kabul ederse kurulur"
+    ],
+    "a": 1,
+    "x": "Güven teorisi: C'nin dürüstçe anladığı anlam esas alınır; sen TBK 30 vd. ile iptal edersin.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Eksikliği yaptırımıyla eşleştir",
+    "c": [
+     [
+      "Evlendirme memuru yok",
+      "Yokluk"
+     ],
+     [
+      "Ayırt etme gücü yok",
+      "Kesin hükümsüzlük"
+     ],
+     [
+      "Ölümle tehdit edildi",
+      "İptal edilebilirlik"
+     ],
+     [
+      "Velinin onayı bekleniyor",
+      "Noksanlık"
+     ]
+    ],
+    "x": "Kurulmadıysa yok, geçersizse bâtıl, sakatsa iptal, onay bekliyorsa noksan.",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Mülkiyetin devri",
+     "Alacağın temliki",
+     "Satım sözleşmesi",
+     "Feragat"
+    ],
+    "a": 2,
+    "x": "Satım borçlandırıcı işlemdir; ötekiler mevcut bir hakkı doğrudan etkileyen tasarruf işlemleridir.",
+    "b": "b2"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Alacak zamanaşımına uğramış, dosyadan belli. Davalı bunu söylemiyor. Hâkim ne yapar?",
+    "o": [
+     "Davayı reddeder",
+     "Zamanaşımını dikkate alamaz",
+     "Davalıya hatırlatır",
+     "Alacağı yarıya indirir"
+    ],
+    "a": 1,
+    "x": "Zamanaşımı bir defidir; davalı ileri sürmedikçe hâkim gözetemez (TBK 161).",
+    "b": "b6"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Aksi ispat edilemeyen kabule ____ denir.",
+    "a": "faraziye",
+    "o": [
+     "faraziye",
+     "fiili karine",
+     "itiraz"
+    ],
+    "x": "Karinenin aksi ispat edilebilir, faraziyenin edilemez.",
+    "b": "b7"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "“Aldım ama bana bağışlamıştı” diyen, parayı aldığını kabul ettiği için bağışı kendisi ispat eder.",
+    "d": false,
+    "x": "Vasıflı ikrardır, inkâr sayılır; ödüncü davacı ispat eder.",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "sec",
+    "s": "Dağ otelinin müşterisi ödemeden kaçıyor. İşletmeci hangisini yapamaz?",
+    "o": [
+     "Odanın anahtarını alıkoymak",
+     "Bavulunu zorla almak",
+     "Arabasının lâstiğini kesmek",
+     "Hiçbirini yapamaz"
+    ],
+    "a": 2,
+    "x": "Kuvvet amaca elverişli ve gerekli olmalı; lâstik kesmek bu sınırı aşar.",
+    "b": "b7"
+   },
+   {
+    "id": "w9",
+    "t": "sira",
+    "s": "Bir hakkın devlet eliyle korunma yolunu diz",
+    "o": [
+     "Talep",
+     "Dava",
+     "İlâm",
+     "Cebri icra"
+    ],
+    "x": "Önce istersin, vermezse dava açarsın, ilâm alırsın, ilâmı icra ettirirsin.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Olay, fiil, işlem ve irade beyanı",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Hukuki işlem, kişinin bir hukuki sonuca yönelik irade beyanıdır: işlemde sonucu irade doğurur, hukuki fiilde ise sonucu kanun bağlar.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kavram",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "**Hukuki olay**",
+       "Hukukun sonuç bağladığı her olay (doğum, ölüm)"
+      ],
+      [
+       "**Hukuki fiil**",
+       "İnsan iradesine dayanan davranış; sonucu **kanun** bağlar"
+      ],
+      [
+       "**Hukuki işlem**",
+       "Sonuç **istendiği için** doğar; temeli irade beyanı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İrade beyanının üç unsuru: **fiil iradesi** (davranışı bilerek yapma), **açıklama iradesi** (iradeyi dışa vurma), **işlem iradesi** (belli sonucu isteme)."
+    },
+    {
+     "t": "p",
+     "x": "**Güven teorisi**: beyan iradeye uymazsa karşı tarafın **dürüstçe anlayabileceği** anlam esas alınır; beyan sahibi ancak **hata** ile iptal eder (TBK 30 vd.)."
+    },
+    {
+     "t": "p",
+     "x": "**Susma** kural olarak beyan değildir; kanun bağlarsa sayılır. Karinede aksi ispat edilir (kira süresi bitince oturmaya devam, TBK 327/II), faraziyede edilemez."
+    },
+    {
+     "t": "p",
+     "x": "**Örtülü beyan**: davranış açıklama iradesiyle yapılır. **Factum concludens**: beyan arzusu yoktur ama güven ilkesi gereği beyan gibi sonuç doğurur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 30 vd.",
+     "b": "Yanılma",
+     "x": "Esaslı yanılan taraf sözleşmeyle bağlı değildir; bunu süresinde bildirmelidir."
+    },
+    {
+     "m": "TBK 327/II",
+     "b": "Kira süresinin geçmesi",
+     "x": "Belirli süreli kira açık anlaşma olmadan sürerse belirsiz süreliye dönüşür; aksi ispat edilebilir."
+    }
+   ],
+   "karistirma": [
+    "İmam nikâhı hukuki işlem olarak evlenme değildir: evlendirme memuru önünde beyan, yani kurucu unsur yoktur."
+   ],
+   "kanca": "Fiil · Açıklama · İşlem iradesi.",
+   "sinav": "Kart sorusu: “Oylamada selam için el kaldıran üye oy vermiş sayılır mı?”",
+   "yokla": {
+    "q": "Örtülü beyan ile factum concludens arasındaki fark?",
+    "c": "Örtülü beyanda açıklama iradesi vardır; factum concludens'te beyan arzusu yoktur, sonucu güven ilkesi bağlar."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Sıralama daralarak gider: her **hukuki fiil** bir hukuki olaydır, her **hukuki işlem** de bir fiildir; ters yönde doğru değildir. Ayırt eden ölçü **sonucun neden doğduğudur**: işlemde kişi sonucu istediği için, fiilde kanun öyle bağladığı için."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olayda ne var?",
+      "Nitelendirme"
+     ],
+     "sat": [
+      [
+       "Doğum, ölüm",
+       "Hukuki olay"
+      ],
+      [
+       "Yerleşme niyetiyle bir yerde oturma, haksız fiil",
+       "Hukuki fiil"
+      ],
+      [
+       "Vasiyet, fesih bildirimi, satım",
+       "Hukuki işlem"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İrade beyanı anlaşılamıyorsa önce tarafların **gerçek iradesi** aranır; bulunamazsa karşı tarafın **dürüstlük kuralına göre** ne anlayabileceğine bakılır. Sözleşme yorumunda TBK 19 ortak iradeyi öne koyar, ilk başvurulacak veri de **kullanılan deyimlerdir**."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Fiil iradesi** yoksa (refleks, fizikî zorla imza) beyan yoktur",
+      "**İşlem iradesi** eksik ya da sakatsa iptal veya muvazaa tartışılır"
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Açık artırmada tanıdığına el sallayan kişide davranışı yapma isteği vardır ama pey sürme isteği yoktur; karşı tarafın dürüstçe ne anladığı sorusu burada devreye girer."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g2",
+     "ad": "Hukuki işlemler"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "İşlem türleri: borçlandırıcı ve tasarruf",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Borçlandırıcı işlem yeni borç doğurur; tasarruf işlemi mevcut bir hakkı devreder, sınırlar, değiştirir ya da sona erdirir.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Tek taraflı** · **iki taraflı** (sözleşme) · **çok taraflı** (karar).",
+      "Yöneltilmesi gereken (iptal, fesih) · **gerekmeyen** (vasiyetname).",
+      "Kişiliği ilgilendiren (evlenme, tanıma) · malvarlığını ilgilendiren."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Borçlandırıcı ve tasarruf işlemi",
+     "sol": "Borçlandırıcı",
+     "sag": "Tasarruf",
+     "sat": [
+      [
+       "Etkisi",
+       "Malvarlığının pasifini çoğaltır",
+       "Mevcut hakkı doğrudan etkiler"
+      ],
+      [
+       "Örnek",
+       "Satım, bağışlama vaadi",
+       "Mülkiyetin devri, alacağın temliki, feragat"
+      ],
+      [
+       "Aranan",
+       "Ehliyet",
+       "Ehliyet + tasarruf yetkisi"
+      ],
+      [
+       "Aynı mal iki kez",
+       "İki satım da geçerli",
+       "Mülkiyet yalnız devralana geçer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İllilik**: taşınmaz mülkiyetinin devri illidir (**TMK 1024**): borçlandırıcı işlem geçersizse tasarruf da geçersizdir. Alacağın temliki yazarlara göre **soyuttur**; taşınırda tartışmalıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 1024/II",
+     "b": "Yolsuz tescil",
+     "x": "Bağlayıcı olmayan bir işleme dayanan veya hukuki sebepten yoksun tescil yolsuzdur."
+    }
+   ],
+   "karistirma": [
+    "Alacaklar arasında zaman önceliği yoktur: ilk satın alan değil, teslimi ya da tescili alan malik olur."
+   ],
+   "kanca": "Borçlandırıcı söz verir, tasarruf verir.",
+   "sinav": "Pratik kitabı: “İşlemleri malvarlığına etkileri bakımından nitelendiriniz.”",
+   "yokla": {
+    "q": "Taşınmaz satışı geçersizse tescille mülkiyet geçer mi?",
+    "c": "Hayır; devir illidir, tescil yolsuz olur (TMK 1024/II)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Ayrımın mantığı: **borçlandırıcı işlem** yalnız bir **söz** yaratır, **tasarruf işlemi** hakkın kendisine dokunur. Bu yüzden borçlandırmak için mal sahibi olmak gerekmez, devretmek için **tasarruf yetkisi** gerekir."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Satım sözleşmesi: satıcı **teslim** ve **mülkiyeti geçirme** borcu altına girer",
+      "Taşınırda **teslim**, taşınmazda **tescil** mülkiyeti geçirir"
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Malın sahibi olmayan satarsa",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Satım sözleşmesi",
+       "**Geçerli**, ifa edemezse tazminat"
+      ],
+      [
+       "Mülkiyetin devri",
+       "Geçmez; alıcıyı ancak **iyiniyet kuralları** koruyabilir (TMK 988)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İllilik**, tasarrufun kaderini sebebine bağlar. Taşınmazda satış sözleşmesi geçersizse tescil **yolsuz** olur; soyut bir işlemde ise tasarruf ayakta kalır, ödeyen verdiğini ancak **sebepsiz zenginleşmeden** isteyebilir."
+    },
+    {
+     "t": "ornek",
+     "x": "A aynı saati önce B'ye, sonra C'ye satıp C'ye teslim eder: iki sözleşme de geçerlidir, malik C olur, B yalnız A'dan tazminat ister."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g2",
+     "ad": "Hukuki işlemler"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Üç kademe: kurucu unsur, geçerlilik, tamamlayıcı",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hukuki işlem üç kademeden geçer: kurucu unsur, geçerlilik şartı ve tamamlayıcı unsur; hangisi eksikse yaptırım ona göre belirlenir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kademe",
+      "Örnek",
+      "Eksikse"
+     ],
+     "sat": [
+      [
+       "**Kurucu unsur**",
+       "Beyanlar; evlendirme memuru önünde beyan",
+       "**Yokluk**"
+      ],
+      [
+       "**Geçerlilik şartı**",
+       "Ehliyet (TMK 15), şekil (TBK 12), konu (TBK 27); sağlıklı irade",
+       "**Kesin hükümsüzlük**; irade sakatlığında iptal"
+      ],
+      [
+       "**Tamamlayıcı unsur**",
+       "Yasal temsilci onayı, eşin rızası",
+       "**Noksanlık** (askıda)"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Şekil türü",
+      "Örnek",
+      "Eksikse"
+     ],
+     "sat": [
+      [
+       "**Kurucu**",
+       "Evlenme beyanı",
+       "Yokluk"
+      ],
+      [
+       "**Geçerlilik**",
+       "TBK 12",
+       "Kesin hükümsüzlük"
+      ],
+      [
+       "**İspat**",
+       "HMK 200",
+       "İşlem geçerli, ispat güçleşir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İrade sakatlıkları: **hata, hile (aldatma), ikrah (korkutma)**. Karşılıklı sözleşmede ayrıca gabin bulunmamalıdır."
+    },
+    {
+     "t": "p",
+     "x": "**Şart** gerçekleşmesi belirsiz olay, **vade** kesin gelecek zamandır. Evlenme, tapuya tescil talebi ve kural olarak yenilik doğuran işlemler şarta bağlanamaz."
+    },
+    {
+     "t": "p",
+     "x": "**Muvazaa**: hâkim görüş ve uygulamada görünüşteki işlem kesin hükümsüzdür. Yazarlar karşı: işlem iradesi olmadığından yokluk olmalıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 12",
+     "b": "Şekil",
+     "x": "Kanunda öngörülen şekil kural olarak geçerlilik şeklidir; uyulmadan kurulan sözleşme hüküm doğurmaz."
+    },
+    {
+     "m": "TBK 27",
+     "b": "Konu",
+     "x": "Emredici hükümlere, ahlâka, kamu düzenine, kişilik haklarına aykırı ya da konusu imkânsız sözleşme kesin hükümsüzdür."
+    },
+    {
+     "m": "TMK 194/I ve TBK 584",
+     "b": "Eşin rızası",
+     "x": "Aile konutu işleminde rıza sonradan da verilebilir; kefalette yazılı rıza önceden ya da en geç kurulurken gerekir."
+    }
+   ],
+   "karistirma": [
+    "Aile konutu işlemi rıza gelene kadar noksandır, onayla geçerli olur. Kefalette sonradan onay olmaz.",
+    "Ayırt etme gücü olmayanın işlemi onayla düzelmez; sınırlı ehliyetsizin izinsiz işlemi onayla baştan geçerli olur."
+   ],
+   "kanca": "Kurulmadıysa yok, geçersizse bâtıl, sakatsa iptal, onay bekliyorsa noksan.",
+   "sinav": "Doğru–yanlış: “Ayırt etme gücü olmayanın işlemi temsilcinin onayıyla geçerli olur.” Yanlış.",
+   "yokla": {
+    "q": "İspat şekline uyulmazsa işlem geçersiz mi?",
+    "c": "Hayır, geçerlidir; yalnız ispatı güçleşir (HMK 200)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Üç kademeyi sırayla sor: işlem **var mı**, varsa **geçerli mi**, geçerliyse **sonuç doğurması için** başka bir şey bekliyor mu? Her kademenin eksikliği farklı yaptırım doğurur: **yokluk**, **kesin hükümsüzlük** (ya da iptal), **askı**."
+    },
+    {
+     "t": "p",
+     "x": "**Taşınmaz satışı** yalnız **tapu memuru** önünde resmî şekilde yapılır (TMK 706/I, TBK 237/I, Tapu K. 26). **Noter** satış vaadi düzenleyebilir, ama satışın kendisini düzenleyemez."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Satış",
+      "Satış vaadi"
+     ],
+     "sat": [
+      [
+       "Makam",
+       "Tapu",
+       "Noter de olabilir"
+      ],
+      [
+       "Sonuç",
+       "Tescille mülkiyet geçer",
+       "Satışı yapma **borcu** doğar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Geçerlilik şekli** ile **ispat şeklini** ayır: ilkine uyulmazsa işlem hükümsüzdür; ikincisine uyulmazsa işlem geçerlidir, yalnız **ispatı zorlaşır**."
+    },
+    {
+     "t": "p",
+     "x": "**Muvazaada** taraflar birlikte, üçüncü kişilere karşı gerçek iradelerine uymayan bir görünüş yaratır. Görünüşteki işlem hükümsüzdür; arkasındaki **gizli işlem** kendi şartlarını (özellikle şekil) taşıyorsa geçerli olabilir."
+    },
+    {
+     "t": "ornek",
+     "x": "Evini gerçekte bağışlayan ama tapuda satış gösteren kişide satış muvazaalıdır; gizli bağışlama resmî şekil bakımından ayrıca incelenir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g2",
+     "ad": "Hukuki işlemler"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Hükümsüzlük türleri ve tahvil",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kesin hükümsüz işlem baştan ve herkes için sonuçsuzdur; iptal edilebilir işlemde karar korunan tarafa bırakılır; hükümsüz işlem bazen başka bir geçerli işleme çevrilerek kurtarılır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Kim, nasıl?",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Yokluk / kesin hükümsüzlük**",
+       "Herkes, her zaman; hâkim **re'sen**; onayla düzelmez",
+       "Ehliyetsizin işlemi; şekle, ahlâka aykırılık"
+      ],
+      [
+       "**Düzelebilir** hükümsüzlük",
+       "Yanılan, aldatılan ya da korkutulan taraf; öğrenme ya da korkunun kalkmasından **1 yıl** (TBK 39)",
+       "Hata, hile, ikrah"
+      ],
+      [
+       "**Bozulabilir** geçerlilik",
+       "Zarar gören bozar ya da **oransızlığın giderilmesini** ister (TBK 28)",
+       "Gabin"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Korkutma (manevi baskı) iptal edilebilirlik doğurur. Silah zoruyla **fiili kuvvet** altında verilen beyan ise beyan bile sayılmaz: **yokluk**."
+    },
+    {
+     "t": "p",
+     "x": "**Tahvil**: geçersiz işlem, şartlarını taşıdığı ve tarafların farazi iradesine uyan başka bir geçerli işlem olarak ayakta tutulur. Yorumda **gerçek irade**, tahvilde **varsayılı irade** aranır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 39",
+     "b": "İrade sakatlığında süre",
+     "x": "Taraf, yanılma ya da aldatmayı öğrenmesinden veya korkunun kalkmasından bir yıl içinde bağlı olmadığını bildirmezse sözleşmeyi onamış sayılır."
+    },
+    {
+     "m": "TBK 28",
+     "b": "Aşırı yararlanma (gabin)",
+     "x": "Zor durumu, düşüncesizliği ya da deneyimsizliği sömürülen taraf sözleşmeden döner ya da oransızlığın giderilmesini ister."
+    },
+    {
+     "m": "Noterlik K. 60",
+     "b": "Satış vaadi",
+     "x": "Noter taşınmaz satış vaadi düzenleyebilir; notundaki tahvil örneğinin dayanağıdır."
+    }
+   ],
+   "karistirma": [
+    "Butlanda TMK 2 istisnaen işlemi ayakta tutabilir; yoklukta asla.",
+    "1 yıllık süre işlemin yapıldığı günden değil, öğrenme ya da korkunun kalkmasından işler."
+   ],
+   "kanca": "Yok, bâtıl, iptal, noksan.",
+   "sinav": "Mini olay: “Ölümle tehdit edilerek evini satan A ne yapmalıdır?”",
+   "yokla": {
+    "q": "Tahvilin sorduğu soru nedir?",
+    "c": "Taraflar hükümsüzlüğü bilselerdi şu geçerli işlemi yapmak isterler miydi?"
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Yaptırımın ağırlığı **korunan menfaate** göre değişir: kamu düzeni çiğnendiyse hükümsüzlüğü **herkes** ileri sürer; yalnız bir tarafın iradesi ya da menfaati zedelendiyse **seçim o tarafa** bırakılır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hâl",
+      "Yaptırım sebebi"
+     ],
+     "sat": [
+      [
+       "Kurucu unsur yok",
+       "Yokluk"
+      ],
+      [
+       "Geçerlilik şartı eksik (imkânsız konu, şekil)",
+       "Kesin hükümsüzlük"
+      ],
+      [
+       "Yanılma, aldatma, korkutma",
+       "İptal edilebilirlik"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "İfa edilmiş kesin hükümsüz sözleşmede verilen, **borç olmayan şeyin ifası** kurallarına göre geri istenir",
+      "Karşı tarafın **iyiniyeti** kesin hükümsüzlüğü gidermez"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Manevi ikrah**, korku yaratarak istenen işlemi yaptırmaktır; kişi yine **kendisi karar verir**, bu yüzden işlem yok sayılmaz, iptal edilebilir."
+    },
+    {
+     "t": "p",
+     "x": "**Tahvil** iradeyi ve işlemi ayakta tutma düşüncesine dayanır. Sırayı karıştırma: gerçek irade anlaşılabiliyorsa **yorum** yapılır; tahvil ancak hükümsüz işlemin yerine, taraflar bilseydi isteyecekleri (**varsayılı irade**) benzer sonuçlu geçerli işlem konduğunda gündeme gelir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g2",
+     "ad": "Hukuki işlemler"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Hakkın kazanılması ve süreler",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Hak aslen, devren ya da tesisen kazanılır; hak düşürücü süre hakkı bitirir, zamanaşımı ise yalnız dava edilemez kılar.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Yol",
+      "Anlamı",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Aslen**",
+       "Başkasının hakkına dayanmadan",
+       "Balıkçının tuttuğu balık; işleme"
+      ],
+      [
+       "**Devren**",
+       "Önceki sahipten; **cüz'i** ya da **külli**",
+       "Satış (cüz'i), miras (külli)"
+      ],
+      [
+       "**Tesisen**",
+       "Var olan haktan yeni hak kurma",
+       "Mülkiyetten geçit irtifakı, intifa"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Hak düşürücü süre ve zamanaşımı",
+     "sol": "Hak düşürücü süre",
+     "sag": "Zamanaşımı",
+     "sat": [
+      [
+       "Hâkim",
+       "Re'sen gözetir",
+       "Re'sen gözetmez (TBK 161)"
+      ],
+      [
+       "Durma ve kesilme",
+       "Durmaz, kesilmez",
+       "Durur, kesilir (TBK 153–154)"
+      ],
+      [
+       "Sonuç",
+       "Hakkı sona erdirir",
+       "Dava edilemez kılar (defi)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Mirasta **külli halefiyet** vardır: malvarlığı ölümle bir bütün olarak geçer; tescil, teslim ya da temlik **gerekmez**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 161",
+     "b": "Zamanaşımının ileri sürülmesi",
+     "x": "Zamanaşımı ileri sürülmedikçe hâkim onu kendiliğinden göz önüne alamaz."
+    },
+    {
+     "m": "TMK 599/I",
+     "b": "Mirasın kazanılması",
+     "x": "Mirasçılar mirası ölümle bir bütün olarak, kanun gereği kazanır."
+    }
+   ],
+   "karistirma": [
+    "Zamanaşımına uğrayan alacak yok olmaz; borçlu defi olarak ileri sürerse dava reddedilir."
+   ],
+   "kanca": "Tut (aslen), al (devren), kur (tesisen).",
+   "sinav": "Pratik kitabı: “(D) intifa hakkını nasıl kazanmıştır?”",
+   "yokla": {
+    "q": "Mirasçı taşınmazı ne zaman kazanır: tescille mi, ölümle mi?",
+    "c": "Ölümle; tescil gerekmez."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Aslen** kazanmada hak sahibine önceki bir hak sahibinden geçmez; bu yüzden önceki hakkın kusurları taşınmaz. **Devren** kazanmada ise kimse sahip olduğundan **fazlasını devredemez**; bunun istisnası iyiniyetin korunduğu hâllerdir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Devren kazanma",
+      "Geçen",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Cüz'i** halefiyet",
+       "Tek tek haklar, her biri kendi usulüyle",
+       "Satışta teslim, tescil"
+      ],
+      [
+       "**Külli** halefiyet",
+       "Malvarlığı bir bütün olarak",
+       "Miras"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Hak düşürücü süre** hakkın kendisini bitirdiği için borçlu susa da hâkim bakar. **Zamanaşımında** borç durur, yalnız dava edilemez hâle gelir; süresi dolan borcu ödeyen **geri isteyemez**."
+    },
+    {
+     "t": "ornek",
+     "x": "Babası ölen kızın taşınmaza malik olması için tescil gerekmez; mülkiyet ölümle geçer, tescil yalnız bunu **açıklar**."
+    },
+    {
+     "t": "ornek",
+     "x": "Zamanaşımına uğramış borç davasında borçlu defide bulunmazsa hâkim kendiliğinden reddedemez."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g2",
+     "ad": "Hukuki işlemler"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Dava türleri, itiraz, defi ve ispat yükü",
+   "k": [
+    21
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Davalı ya hakkın hiç doğmadığını ya da sona erdiğini (itiraz) ya da hak ayaktayken ifadan kaçınma yetkisini (defi) ileri sürer.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Dava",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Eda**",
+       "Mahkûmiyet; icra edilir"
+      ],
+      [
+       "**Tespit** (HMK 106)",
+       "Hukuki yarar gerekir; icra edilmez, kesin delil olur; eda davası açılabiliyorsa kural olarak açılamaz"
+      ],
+      [
+       "**Yenilik doğuran**",
+       "Kesinleşmeyle durum kendiliğinden değişir: butlan (TMK 145), boşanma (TMK 161)"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "İtiraz",
+      "Defi"
+     ],
+     "sat": [
+      [
+       "Konusu",
+       "Hak doğmadı ya da sona erdi",
+       "Hak ayakta, **ifadan kaçınma** yetkisi"
+      ],
+      [
+       "Örnek",
+       "Şekle aykırılık, ödeme, kötüniyet",
+       "**Zamanaşımı**"
+      ],
+      [
+       "Hâkim",
+       "**Re'sen** gözetir",
+       "İleri sürülmedikçe gözetemez"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**TMK 6**: hakkı **doğuran** olguyu davacı; doğumu **engelleyen** ya da hakkı **sona erdiren** olguyu davalı ispat eder. Kanun hükmü ispat edilmez."
+    },
+    {
+     "t": "p",
+     "x": "**Vasıflı ikrar** (“aldım ama bağışladı”) inkârdır: ödüncü **davacı** ispat eder. **Bileşik ikrar** (“aldım ama iade ettim”) itirazdır: iadeyi **davalı** ispat eder."
+    },
+    {
+     "t": "p",
+     "x": "Kötüniyet iddiası defi değil itirazdır: her zaman ileri sürülebilir, hâkim re'sen gözetir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 6",
+     "b": "İspat yükü",
+     "x": "Kanunda aksine hüküm yoksa taraflar, haklarını dayandırdıkları olguları ispatla yükümlüdür."
+    },
+    {
+     "m": "TMK 7",
+     "b": "Resmî belgelerle ispat",
+     "x": "Resmî sicil ve senetler belgeledikleri olguların doğruluğuna kanıttır; aksinin ispatı kural olarak şekle bağlı değildir."
+    }
+   ],
+   "karistirma": [
+    "Ödeme itirazdır, zamanaşımı defidir.",
+    "Vasıflı ikrarda ispat davacıda, bileşik ikrarda davalıdadır."
+   ],
+   "kanca": "“Bağıştı” → davacı ispatlar. “Ödedim” → davalı ispatlar.",
+   "sinav": "Çıkmış testte ispat kuralları tek soruda birlikte soruldu: genel kural, iyiniyet, resmî sicil, karineler.",
+   "yokla": {
+    "q": "Nüfus kaydının yanlış olduğunu ileri süren nasıl ispat eder?",
+    "c": "Kural olarak her türlü kanıtla; aksinin ispatı şekle bağlı değildir (TMK 7)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Dava türünü **istenen sonuç** belirler: birinden bir şey yapmasını istiyorsan **eda**, yalnız bir ilişkinin var ya da yok olduğunu söyletmek istiyorsan **tespit**, hukuki durumu **kararla değiştirmek** istiyorsan **yenilik doğuran** dava."
+    },
+    {
+     "t": "p",
+     "x": "İtiraz ile defi ayrımı olayda **hâkimin ne yapacağını** belirler: dosyadaki itiraz olgusunu kendisi görür; defiyi borçlu **söylemeden** göremez."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Davalının savunması",
+      "Nitelik",
+      "İspat eden"
+     ],
+     "sat": [
+      [
+       "“Hiç almadım”",
+       "İnkâr",
+       "Davacı"
+      ],
+      [
+       "“Aldım ama geri verdim”",
+       "İtiraz (bileşik ikrar)",
+       "Davalı"
+      ],
+      [
+       "“Aldım ama hediyeydi”",
+       "İnkâr (vasıflı ikrar)",
+       "Davacı (ödünç olduğunu)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İspat yükü** olguyu iddia ederek ondan hak çıkaran taraftadır (TMK 6). Hâkim kanunu kendiliğinden uygular, bu yüzden **hukuk kuralı** ispat edilmez."
+    },
+    {
+     "t": "p",
+     "x": "**Kötüniyet** iddiası defi değil **itirazdır**: her aşamada ileri sürülebilir ve hâkim **re'sen** dikkate alır."
+    },
+    {
+     "t": "ornek",
+     "x": "Satıcı parayı ister, alıcı “ödedim” derse itiraz; “zamanaşımı doldu” derse defi ileri sürmüş olur."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g2",
+     "ad": "Hukuki işlemler"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Faraziye, karine ve kendi gücüyle koruma",
+   "k": [
+    22
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Faraziyenin aksi ispat edilemez, karinenin edilebilir; kendi gücüyle koruma yalnız haklı savunma, zorunluluk ve kuvvet kullanma hâllerinde hukuka uygundur.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Kaynağı",
+      "Aksi ispat"
+     ],
+     "sat": [
+      [
+       "**Kanuni faraziye**",
+       "Kanun; ör. 1 yılda bildirmeyen onamış sayılır (TBK 39)",
+       "**Edilemez**"
+      ],
+      [
+       "**Kanuni karine**",
+       "Kanun; ör. babalık karinesi (TMK 285)",
+       "Edilebilir"
+      ],
+      [
+       "**Fiili karine**",
+       "Hâkimin hayat tecrübesi",
+       "Edilebilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Test dilinde: aksi ispat edilebilen karineye **adi karine**, edilemeyene **kesin karine** denir. **Ölüm karinesi ve birlikte ölüm karinesi adi karinedir**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Haklı savunma",
+      "Zorunluluk (ıztırar)"
+     ],
+     "sat": [
+      [
+       "Zarar kime?",
+       "**Saldırgana**",
+       "Tehlikeyi yaratmamış **üçüncü kişinin malına**"
+      ],
+      [
+       "Tazminat",
+       "**Yok** (TBK 64/I)",
+       "Hâkim **hakkaniyete** göre belirler (64/II)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kendi hakkı için **kuvvet kullanma** (TBK 64/III), dört şart:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Yalnız **kendi hakkı** için.",
+      "Resmî makam zamanında müdahale edemiyor.",
+      "Kullanılmazsa hak imkânsızlaşacak ya da ciddi zorlaşacak.",
+      "Kuvvet elverişli ve başka çare yok."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 64",
+     "b": "Hukuka uygunluk hâlleri",
+     "x": "Haklı savunmada saldırgana verilen zarar tazmin edilmez; zorunlulukta hâkim hakkaniyete göre karar verir; hakkını kendi gücüyle koruyan, şartlar varsa sorumlu olmaz."
+    }
+   ],
+   "karistirma": [
+    "Haklı savunma ve ıztırar başkası için de yapılabilir; kuvvet kullanma yalnız kendi hakkı için.",
+    "“Kesin karinenin aksini iddia eden ispatlar” yanlıştır: aksi zaten ispat edilemez."
+   ],
+   "kanca": "Savunma: saldırgana, bedava. Iztırar: masuma, hakkaniyetle.",
+   "sinav": "Çıkmış testte yanlış şık: “Kesin karinede ispat yükü aksini iddia edendedir.”",
+   "yokla": {
+    "q": "Köpekten kaçarken komşunun camını kırıp içeri giren kişi tazminat öder mi?",
+    "c": "Zorunluluk hâlidir; hâkim hakkaniyete göre belirler (TBK 64/II)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Faraziye ve karine ikisi de bilinen bir olgudan sonuç çıkarır; fark **çürütülüp çürütülemeyeceğidir**. **Karine** ispat yükünü yer değiştirir: karineden yararlanan yalnız **temel olguyu** ispat eder, karşı taraf aksini göstermek zorunda kalır."
+    },
+    {
+     "t": "ornek",
+     "x": "Evlilik içinde doğumu ispat eden, babalığı ayrıca ispat etmez (TMK 285); koca aksini ispat etmelidir."
+    },
+    {
+     "t": "p",
+     "x": "Kendi gücüyle koruma **istisnadır**, çünkü kural hakkı **mahkeme** eliyle aramaktır. Üç yolu karıştırma:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hâl",
+      "Tehlikenin kaynağı",
+      "Korunan"
+     ],
+     "sat": [
+      [
+       "**Haklı savunma**",
+       "Hukuka aykırı **saldırı**",
+       "Kendisi ya da başkası"
+      ],
+      [
+       "**Zorunluluk**",
+       "Saldırı şart değil, **açık tehlike**",
+       "Kendisi ya da başkası"
+      ],
+      [
+       "**Kendi hakkını koruma**",
+       "Hakkın **kaybolma** tehlikesi",
+       "Yalnız **kendi hakkı**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Savunmada ölçü **aşılırsa** hukuka uygunluk kalkar",
+      "Kuvvet kullanmada kamu makamına **zamanında** ulaşılabiliyorsa yetki yoktur"
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Yangını söndürmek için komşunun kapısını kıran kişi zorunluluk hâlindedir; hâkim verilen zarar için hakkaniyete göre tazminat belirler."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g2",
+     "ad": "Hukuki işlemler"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S9",
+   "b": "b7",
+   "baslik": "İspat kuralları ve karineler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Genel ispat kuralı nedir? Kesin karine ile adi karinenin farkı nedir; ölüm karinesi hangisidir?",
+     "cevap": [
+      "Kanunda aksi yoksa herkes, hakkını dayandırdığı olguyu ispatlar (TMK 6).",
+      "Adi karinenin aksi ispat edilebilir; ispat yükü aksini iddia edendedir.",
+      "Kesin karinenin (faraziyenin) aksi ispat edilemez.",
+      "Ölüm karinesi ve birlikte ölüm karinesi adi karinedir.",
+      "Resmî sicil ve senetler, aksi ispatlanana kadar doğru sayılır (TMK 7)."
+     ],
+     "dikkat": "Testin yanlış şıkkı, kesin karinede de aksinin ispatlanabileceğini varsayıyordu."
+    }
+   ],
+   "akil": "Kesin: tartışma kapandı. Adi: aksini getir."
+  },
+  {
+   "id": "h2",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 8",
+   "b": "b4",
+   "baslik": "Tehdit e-postası ve silah zoru",
+   "olay": "(D), arazisini satmayan (A)'ya e-posta atar: üç gün içinde satmazsan felaketler olacak, aileni göremeyeceksin. (A) ertesi gün satar, (D) adına tescil edilir. (D), (B)'nin Devrek bastonunu da silah zoruyla, fiili kuvvetle sattırır.",
+   "sorular": [
+    {
+     "s": "(D) araziye malik olur mu?",
+     "kural": "Korkutmayla sakat işlem, korkunun etkisi kalktıktan itibaren 1 yıl içinde iptal edilebilir (TBK 39). Taşınmaz devri sebebe bağlıdır (TMK 1024/II).",
+     "uygula": "Hem satış hem tescil talebi korkuyla yapılmıştır. İptal beyanı geçmişe etkilidir.",
+     "sonuc": "İptal edilirse tescil yolsuzlaşır, (D) malik olamaz ve sicil düzeltilir (TMK 1025). Süre geçer ya da feragat edilirse (D) malik olur.",
+     "dikkat": "Süre korkutma anından değil, korkunun kalkmasından işler."
+    },
+    {
+     "s": "Baston satışı hüküm ifade eder mi?",
+     "kural": "Fiili kuvvet altında verilen beyan irade beyanı sayılmaz; kurucu unsur eksiktir.",
+     "uygula": "(B) beyanda bulunmuş görünse de bu davranış onun iradesi değildir.",
+     "sonuc": "Sözleşme kurulmamıştır (yokluk); iptal beyanı gerekmez, herkes her zaman ileri sürer.",
+     "dikkat": "Korkutma: iptal. Fiili kuvvet: yokluk."
+    }
+   ],
+   "akil": "Korku iptal ettirir, kuvvet yok sayar."
+  },
+  {
+   "id": "h3",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 9",
+   "b": "b4",
+   "baslik": "Noterde yapılan taşınmaz satışı",
+   "olay": "(A), taşınmazını noterde düzenlenen satış sözleşmesiyle (B)'ye satar. Tapuda sözleşmenin hükümsüz olduğunu öğrenir, yenisini yapamadan ölür. Tek mirasçısı eşi (D), sözleşmeyle bağlı olmadığını söyler.",
+   "sorular": [
+    {
+     "s": "İşlem ayakta tutulup (D) bağlanabilir mi?",
+     "kural": "Taşınmaz satışı resmî şekle tâbidir; aykırılık kesin hükümsüzlüktür (TMK 706/I, TBK 237/I). Noter satış vaadi düzenleyebilir; hükümsüz işlem yorumla ya da tahville kurtarılabilir.",
+     "uygula": "Satış vaadinin geçerlilik şartları vardır. Taraflar hükümsüzlüğü bilselerdi vaadi isterlerdi denebiliyorsa çevrilir.",
+     "sonuc": "Yorum ya da tahvil mümkünse (D), mirasçı olarak satış vaadiyle bağlıdır.",
+     "dikkat": "Kaynak 2019 baskısıdır. Noterlerin taşınmaz satışı yetkisi sonradan değişti; bu örneği hocanın güncel anlatımıyla karşılaştır."
+    }
+   ],
+   "akil": "Kalıp soru: bilselerdi vaadi isterler miydi?"
+  },
+  {
+   "id": "h4",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 7, S1–S2",
+   "b": "b2",
+   "baslik": "Aynı mal üç kişiye satıldı",
+   "olay": "(A) aynı taşınırı sırayla (B), (C) ve (D)'ye satar ve (D)'ye teslim eder. Koleksiyonundaki saat, halı, gramofon ile 3.000 TL alacağını da tek işlemle (E)'ye devretmek ister.",
+   "sorular": [
+    {
+     "s": "Malik kimdir?",
+     "kural": "Satış borçlandırıcı, teslim tasarruf işlemidir. Taşınır mülkiyeti zilyetliğin devriyle geçer (TMK 763/I). Alacaklar arasında zaman önceliği yoktur.",
+     "uygula": "Üç satış da geçerlidir; yalnız (D)'ye teslim yapılmıştır.",
+     "sonuc": "(D) maliktir; (A), (B) ve (C)'ye karşı borca aykırılıktan sorumludur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Koleksiyon ve alacak tek işlemle devredilir mi?",
+     "kural": "Her hak için ayrı tasarruf işlemi gerekir.",
+     "uygula": "Her eşya bağımsızdır; alacak da ayrı bir haktır.",
+     "sonuc": "Hayır: her taşınır için teslim, alacak için temlik gerekir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İlk alan değil, teslim alan kazanır."
+  },
+  {
+   "id": "h5",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 10",
+   "b": "b5",
+   "baslik": "Bilezik: dört kazanma biçimi",
+   "olay": "Usta (A), (B)'nin bıraktığı altını kendisinin sanıp işler ve değerli bir bilezik yapar (TMK 775'in şartları gerçekleşmiştir). Bileziği (C)'ye satıp teslim eder. (C) bilezikte (D) Derneği lehine intifa kurar. (A) ölür; iki taşınmazı ve bir alacağı kalır.",
+   "sorular": [
+    {
+     "s": "(A), (C), (D) ve mirasçılar haklarını nasıl kazanmıştır?",
+     "cevap": [
+      "(A): aslen; işleme yoluyla, kanun gereği (TMK 775).",
+      "(C): devren, cüz'i halef; satış ve teslimle (TMK 763/I).",
+      "(D): tesisen; mülkiyetten yeni bir hak kurulmuştur.",
+      "Mirasçılar: külli halefiyetle; ölüm anında, tescil ve temlik gerekmeden (TMK 599/I)."
+     ],
+     "dikkat": "Tesisen kazanımda mülkiyet (C)'de kalır, yalnız daralır."
+    }
+   ],
+   "akil": "Aslen kanun, devren işlem, tesisen yeni hak, külli ölüm."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 9",
+   "b": "b7",
+   "baslik": "Dağ oteli",
+   "olay": "Dağ otelinin müşterisi hesabı ödemeden ayrılmak ister. Resmî makamların zamanında gelmesi mümkün değildir.",
+   "sorular": [
+    {
+     "s": "İşletmeci ne yapabilir?",
+     "kural": "Kendi hakkı için kuvvet kullanma: makam yetişemiyor, hak tehlikede, kuvvet elverişli ve başka çare yok (TBK 64/III).",
+     "uygula": "Anahtarı alıkoymak ve bavulu almak alacağı korumaya elverişlidir. Lâstikleri kesmek gerekli ölçüyü aşar.",
+     "sonuc": "Anahtarı alıkoyabilir, bavulu zorla alabilir; lâstikleri kesemez. Şartlar içinde kalırsa tazminat ödemez.",
+     "dikkat": "Bu yetki yalnız kendi hakkı içindir."
+    }
+   ],
+   "akil": "Bavul evet, lâstik hayır."
+  },
+  {
+   "id": "h7",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 1",
+   "b": "b1",
+   "baslik": "Yanlış adrese giden teklif",
+   "olay": "A, B'ye yazdığı teklif mektubunu yanlışlıkla C'ye gönderir. C teklifi kabul eder.",
+   "sorular": [
+    {
+     "s": "Sözleşme kurulur mu?",
+     "kural": "Güven teorisi: beyan, muhatabın dürüstçe anlayabileceği anlama göre değerlendirilir.",
+     "uygula": "C mektubu kendisine yapılmış bir teklif olarak anlamakta haklıdır.",
+     "sonuc": "Sözleşme kurulur; A yalnız hata sebebiyle iptal edebilir (TBK 30 vd.).",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Önce kurulur, sonra iptal edilir."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Çıkmış vize (test) S9",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Kesin karine ile adi karine arasındaki fark nedir? Ölüm karinesi hangisidir?",
+   "c": [
+    {
+     "x": "Adi karinenin aksi ispat edilebilir, kesin karinenin aksi ispat edilemez. Ölüm karinesi ve birlikte ölüm karinesi adi karinedir; kişinin sağ olduğu ya da ölüm sırası her türlü kanıtla gösterilebilir.",
+     "d": true,
+     "n": "Ayrımın ölçütü ve iki örneğin doğru yeri."
+    },
+    {
+     "x": "Kesin karinede ispat yükü [[karinenin aksini iddia edenin üzerindedir]], adi karinede ise karineye dayananın üzerindedir. Ölüm karinesi, ceset bulunmasa da kişi ölmüş sayıldığından kesin karinedir.",
+     "d": false,
+     "n": "Kesin karinenin aksi hiç ispat edilemez; yük aksini iddia edende olan adi karinedir."
+    },
+    {
+     "x": "Adi karinenin aksi ispat edilebilir, kesin karinenin aksi edilemez. [[Ölüm karinesi kesin karinedir]], çünkü ölüme kesin gözle bakılan hâllerde uygulanır; birlikte ölüm karinesi ise adi karinedir.",
+     "d": false,
+     "n": "Tanım doğru, sınıflandırma yanlış: ölüm karinesinin de aksi ispat edilebilir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Giriş son tekrar · Karışık test 18",
+   "b": "b4",
+   "zor": 2,
+   "olay": "A, 1 Mart'ta ölümle tehdit edilerek evini B'ye satar. Tehdit 1 Eylül'de sona erer. A ertesi yıl 1 Haziran'da sözleşmeyle bağlı olmadığını bildirir.",
+   "s": "A'nın bildirimi süresinde mi?",
+   "c": [
+    {
+     "x": "Süresinde değildir. İkrahta 1 yıllık süre [[sözleşmenin yapıldığı 1 Mart'tan işler]] ve ertesi yıl 1 Mart'ta dolar. A bu tarihten sonra bildirimde bulunduğundan sözleşmeyi onamış sayılır (TBK 39).",
+     "d": false,
+     "n": "Süre işlem tarihinden değil, korkunun etkisinin kalktığı günden işler."
+    },
+    {
+     "x": "Süresindedir. İkrahta 1 yıllık süre korkunun kalktığı 1 Eylül'den işler (TBK 39). A dokuz ay sonra bildirimde bulunmuştur; sözleşme baştan hükümsüz olur ve sicil düzeltilir.",
+     "d": true,
+     "n": "Sürenin başlangıcı doğru, hesap doğru, sonuç yazılmış."
+    },
+    {
+     "x": "Süre aranmaz. Ölüm tehdidi altındaki satış [[kesin hükümsüzdür]]; herkes her zaman ileri sürebilir, hâkim de kendiliğinden dikkate alır. A'nın bildirimde bulunması zaten gerekli değildi.",
+     "d": false,
+     "n": "Korkutma iptal edilebilirlik doğurur; yokluk ancak fiili kuvvette olur."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Giriş son tekrar · Karışık test 7",
+   "b": "b6",
+   "zor": 1,
+   "olay": "Alacak davasında zamanaşımının dolduğu dosyadan açıkça anlaşılıyor. Davalı cevabında borcun bulunmadığını söylüyor ama zamanaşımından söz etmiyor.",
+   "s": "Hâkim ne yapar?",
+   "c": [
+    {
+     "x": "Zamanaşımını dikkate alıp davayı reddeder. Sürenin dolmasıyla alacak sona erdiğinden bu bir [[itirazdır]]; dosyadan anlaşıldığında hâkim kendiliğinden gözetmek zorundadır.",
+     "d": false,
+     "n": "Zamanaşımı alacağı sona erdirmez; itiraz değil defidir."
+    },
+    {
+     "x": "Zamanaşımını ancak davalıya hatırlattıktan sonra dikkate alır. [[Hâkim defileri taraflara bildirmekle yükümlüdür]]; davalı yine susarsa dava esastan karara bağlanır.",
+     "d": false,
+     "n": "Notta böyle bir hatırlatma ödevi yoktur; defiyi ileri sürmek davalının işidir."
+    },
+    {
+     "x": "Zamanaşımını dikkate alamaz. Zamanaşımı bir defidir; alacak ayaktadır, davalı ileri sürmedikçe hâkim gözetemez (TBK 161). Uyuşmazlık esastan incelenir.",
+     "d": true,
+     "n": "Defi niteliği, madde ve sonuç."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Giriş son tekrar · Kısım III soruları",
+   "b": "b6",
+   "zor": 3,
+   "olay": "A, B'ye 50.000 TL ödünç verdiğini ileri sürüp iadesini ister. B: “Parayı aldım ama ödünç değildi, bana bağışladı.”",
+   "s": "Neyi kim ispat eder?",
+   "c": [
+    {
+     "x": "B parayı aldığını kabul ettiği için [[bağışlamayı ispatla yükümlüdür]]. İspatlayamazsa ikrarıyla bağlı kalır ve parayı iade eder; A'nın ayrıca bir şey ispat etmesi gerekmez (TMK 6).",
+     "d": false,
+     "n": "Vasıflı ikrar inkârdır; hakkı doğuran ödünç ilişkisini davacı ispatlar."
+    },
+    {
+     "x": "B'nin savunması vasıflı ikrardır ve inkâr sayılır. Hakkı doğuran olgu ödünç sözleşmesidir; bunu davacı A ispat eder (TMK 6). “Aldım ama iade ettim” deseydi iadeyi B ispat ederdi.",
+     "d": true,
+     "n": "Vasıflı ikrarı adlandırır, bileşik ikrarla farkını kurar."
+    },
+    {
+     "x": "B'nin savunması [[bileşik ikrardır ve itiraz niteliğindedir]]. Hakkı sona erdiren olguyu davalı ispat edeceğinden bağışlamayı B ispatlar; A yalnız paranın verildiğini göstermekle yetinir (TMK 6).",
+     "d": false,
+     "n": "Bileşik ikrar “aldım ama iade ettim” biçimindedir; “bağıştı” demek vasıflı ikrardır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Pratik Hap Kitabı · Olay 9",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Şekle aykırı olduğu için hükümsüz olan bir taşınmaz satışı, satış vaadinin bütün şartlarını taşımaktadır.",
+   "s": "İşlem kurtarılabilir mi?",
+   "c": [
+    {
+     "x": "Kurtarılabilir. Taraflar hükümsüzlüğü bilselerdi satış vaadini isterlerdi denebiliyorsa işlem vaade çevrilir (tahvil). Gerçek irade açıkça yalnız satışa yönelmişse çevrilemez, işlem hükümsüz kalır.",
+     "d": true,
+     "n": "Varsayılı irade ölçütü ve sınırı birlikte verilmiş."
+    },
+    {
+     "x": "Kurtarılabilir. [[Tarafların sonradan onay vermesiyle]] şekle aykırı satış baştan itibaren geçerli olur; vaadin şartlarının da bulunması onayın geçerliliğini güçlendirir ve alıcı tescil isteyebilir.",
+     "d": false,
+     "n": "Kesin hükümsüzlük onayla düzelmez; çare tahvildir."
+    },
+    {
+     "x": "Kurtarılamaz. Kesin hükümsüz işlem baştan itibaren sonuç doğurmaz ve [[başka bir işlem olarak da ayakta tutulamaz]]; tarafların tek yolu usulüne uygun yeni bir sözleşme yapmaktır.",
+     "d": false,
+     "n": "Tahvil tam da bunun için vardır: şartlarını taşıdığı geçerli işlem olarak ayakta tutulur."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 3",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Evli A, eşinin rızası olmadan (i) aile konutunu satar, (ii) arkadaşına kefil olur. Eşi bir ay sonra ikisine de yazılı onay verir.",
+   "s": "İşlemler geçerli olur mu?",
+   "c": [
+    {
+     "x": "İkisi de geçerli olur. [[Eşin rızası tamamlayıcı unsurdur ve sonradan da verilebilir]]; onay geçmişe etkili olduğundan satış da kefalet de yapıldıkları andan itibaren sonuç doğurur.",
+     "d": false,
+     "n": "Kefalette rıza önceden ya da en geç kurulurken gerekir; sonradan onay olmaz (TBK 584)."
+    },
+    {
+     "x": "İkisi de geçersizdir. [[Eşin rızası önceden alınmadıkça işlem kesin hükümsüz olur]]; kesin hükümsüzlük ise sonradan verilen onayla giderilemez. A işlemleri yeniden yapmalıdır.",
+     "d": false,
+     "n": "Aile konutu işlemi kesin hükümsüz değil noksandır; onayla geçerli olur (TMK 194/I)."
+    },
+    {
+     "x": "Aile konutunun satışı onaya kadar noksandı, onayla geçerli oldu (TMK 194/I). Kefalette yazılı rıza en geç kurulurken gerekir (TBK 584); sonradan onay onu kurtarmaz.",
+     "d": true,
+     "n": "İki rejimi ayırır ve maddelerini yazar."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Pratik Hap Kitabı · Olay 7, S1",
+   "b": "b2",
+   "zor": 2,
+   "olay": "A aynı bisikleti pazartesi B'ye, salı C'ye satar; çarşamba C'ye teslim eder. B “Ben önce aldım” diyor.",
+   "s": "Bisikletin maliki kim?",
+   "c": [
+    {
+     "x": "B maliktir. İlk satış geçerli olduğundan mülkiyet sözleşmeyle B'ye geçmiştir; [[ikinci satış, A artık malik olmadığı için kesin hükümsüzdür]]. B bisikleti C'den geri isteyebilir.",
+     "d": false,
+     "n": "Satış yalnız borç doğurur; taşınır mülkiyeti teslimle geçer."
+    },
+    {
+     "x": "C maliktir. Satış borçlandırıcı işlemdir; mülkiyet zilyetliğin devriyle geçer (TMK 763/I). Alacaklarda zaman önceliği yoktur; B, borca aykırılıktan A'dan tazminat isteyebilir.",
+     "d": true,
+     "n": "Borçlandırıcı–tasarruf ayrımı ve B'nin elindeki imkân."
+    },
+    {
+     "x": "C maliktir. Ancak bunun sebebi teslim değil, [[C'nin iyiniyetli olmasıdır]]: malik olmayan A'dan kazandığı için TMK 988 ile korunur. Kötüniyetli olsaydı mülkiyet B'de kalırdı.",
+     "d": false,
+     "n": "A teslime kadar hâlâ maliktir; C malikten kazanır, iyiniyete gerek yoktur."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S9",
+   "b": "b7",
+   "on": "Kesin karinede ispat yükü kimdedir?",
+   "arka": [
+    "Soru yanlış kurulmuş: kesin karinenin aksi ispat edilemez.",
+    "Adi karinede yük, aksini iddia edendedir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S9",
+   "b": "b7",
+   "on": "Ölüm karinesi ve birlikte ölüm karinesi kesin mi, adi mi?",
+   "arka": [
+    "İkisi de adi karinedir.",
+    "Aksi her türlü kanıtla ispatlanabilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S9",
+   "b": "b6",
+   "on": "Resmî sicil ve senetlerin ispat gücü nedir?",
+   "arka": [
+    "Aksi ispatlanana kadar doğru sayılır (TMK 7).",
+    "Aksinin ispatı kural olarak şekle bağlı değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 8",
+   "b": "b4",
+   "on": "Korkutma ile fiili kuvvet arasındaki yaptırım farkı?",
+   "arka": [
+    "Korkutma: iptal edilebilir; korku kalkınca 1 yıl (TBK 39).",
+    "Fiili kuvvet: beyan yok, işlem yok (yokluk)."
+   ],
+   "hatirla": "Korku iptal, kuvvet yok."
+  },
+  {
+   "id": "k5",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 9",
+   "b": "b4",
+   "on": "Yorum ile tahvil farkı?",
+   "arka": [
+    "Yorum: gerçek irade.",
+    "Tahvil: varsayılı irade (“bilselerdi bunu isterler miydi?”).",
+    "Gerçek irade açıksa ikisi de kapalı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 7",
+   "b": "b2",
+   "on": "Aynı taşınır üç kişiye satıldı, üçüncüye teslim edildi. Malik kim?",
+   "arka": [
+    "Teslim alan üçüncü kişi (TMK 763/I).",
+    "Ötekiler borca aykırılıktan tazminat ister."
+   ],
+   "hatirla": "Önce alan değil, teslim alan."
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 10",
+   "b": "b5",
+   "on": "İntifa kurulan kişi hakkını nasıl kazanır?",
+   "arka": [
+    "Tesisen: mülkiyetten yeni hak kurulur.",
+    "Mülkiyet malikte kalır, daralır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 10",
+   "b": "b5",
+   "on": "Mirasçılar taşınmazı ve alacağı ne zaman kazanır?",
+   "arka": [
+    "Ölüm anında, bir bütün olarak (külli halefiyet).",
+    "Tescil, teslim, temlik gerekmez (TMK 599/I)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 11",
+   "b": "b1",
+   "on": "Factum concludens nedir? Örnek ver.",
+   "arka": [
+    "Beyan arzusu yok, ama güven ilkesi gereği beyan gibi sonuç doğuran davranış.",
+    "Oylamada selam için el kaldıran üye."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 1",
+   "b": "b1",
+   "on": "Teklif yanlışlıkla C'ye gitti, C kabul etti. Sonuç?",
+   "arka": [
+    "Sözleşme kurulur (güven teorisi).",
+    "A ancak hata ile iptal eder (TBK 30 vd.)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 10",
+   "b": "b6",
+   "on": "Tespit hükmü icra edilir mi?",
+   "arka": [
+    "Hayır; ileride kesin delil olur.",
+    "Eda davası açılabiliyorsa kural olarak tespit davası açılamaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Karışık test 16",
+   "b": "b7",
+   "on": "Haklı savunma ile ıztırarda tazminat farkı?",
+   "arka": [
+    "Haklı savunma: tazminat yok (TBK 64/I).",
+    "Iztırar: hâkim hakkaniyete göre belirler (64/II)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 9",
+   "b": "b7",
+   "on": "Ödemeden giden otel müşterisine karşı işletmeci ne yapabilir?",
+   "arka": [
+    "Anahtarı alıkoyar, bavulu zorla alır (TBK 64/III).",
+    "Lâstik kesemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Karışık test 15",
+   "b": "b1",
+   "on": "Kira süresi bitti, kiracı oturmaya devam ediyor. Sonuç?",
+   "arka": [
+    "Kira belirsiz süreliye dönüşür (TBK 327/II).",
+    "İrade karinesidir; kiracı ör. ağır hastalığını ispatlayıp çürütebilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 3",
+   "b": "b3",
+   "on": "Eşin rızası: aile konutu ile kefalet farkı?",
+   "arka": [
+    "Aile konutu: noksan, sonradan onayla geçerli (TMK 194/I).",
+    "Kefalet: sonradan onay yok (TBK 584)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
