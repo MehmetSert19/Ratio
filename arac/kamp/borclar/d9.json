@@ -196,7 +196,47 @@
    "yokla": {
     "q": "Anapara ödendi, faiz hiç konuşulmadı. Faiz istenir mi?",
     "c": "Saklı tutulmadıysa ve durumdan anlaşılmıyorsa hayır."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Sona erme kurumlarını iki düzeyde düşün: **borç** (tek edim bağı) ve **borç ilişkisi** (sözleşmenin tümü). Kira bedeli ödenince borç biter, ilişki sürer; sözleşme bitse de **işlemiş kira borcu** devam eder."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Düzey",
+      "Sonlandıran",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Borç",
+       "İbra, yenileme, birleşme, imkânsızlık, takas",
+       "Ödenmiş ay kirası"
+      ],
+      [
+       "İlişki",
+       "İkale (şekilsiz), ölüm ve iflas (bazı ilişkiler), süre ya da bozucu koşul, sona erdirme hakkı, 138",
+       "Fesih edilen abonelik"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Zamanaşımı** hakkı bitirmez; süreye bağlı bazı haklar ise gerçekten sona erer (hak düşürücü süre). Bu ayrım hâkimin re'sen bakıp bakmayacağını da belirler."
+    },
+    {
+     "t": "ornek",
+     "x": "Kredi ödenince ona bağlı kefalet de biter; ayrıca bir ibra gerekmez."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b20",
+     "ad": "Sona erme"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -302,7 +342,35 @@
    "yokla": {
     "q": "Zamanaşımlı borç yenilenirse eski def'i ileri sürülür mü?",
     "c": "Hayır; def'iler düşer, yeni borç 10 yıla tabidir."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Makbuz kılığında ibra** olabilir: tahsilat yapılmadan verilen makbuz muvazaalıysa ibra olarak geçerli sayılabilir. İbra niyeti ve güven teorisi varsa \"ibraname\" de ibradır. **Pactum de non petendo** yalnız isteme yasağı yükler; hâkim re'sen gözetmez."
+    },
+    {
+     "t": "p",
+     "x": "Yenilemenin dört şartından biri eksikse **eski borç sürer**: yeni borç imkânsız, ahlaka aykırı, şekle aykırı ya da iptal edilmişse eski borç sona ermez. **Açık yenileme kastı** ispatlanmazsa borç değişmiş hâliyle devam eder."
+    },
+    {
+     "t": "p",
+     "x": "**Cari hesapta** hesabın kesilip bakiyenin karşı tarafça **kabulü** yenilemedir; ticarete ilişkin özel teamüller saklıdır."
+    },
+    {
+     "t": "p",
+     "x": "**Birleşme** yalnız malvarlığı birleşince gerçekleşir: ayrı malvarlıklarında (başka mirasçılar varken) **elbirliği terekesi** doğar; mal ortaklığında birleşme olur."
+    },
+    {
+     "t": "ornek",
+     "x": "Borçlu, alacaklısının tek mirasçısı olursa iki sıfat birleşir ve borç sona erer."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b20",
+     "ad": "İbra, yenileme, birleşme"
+    }
+   ]
   },
   {
    "id": "b3",
@@ -351,7 +419,52 @@
    "yokla": {
     "q": "Kusursuz imkânsızlıkta bile borçlunun ödeyeceği zarar nedir?",
     "c": "Geç bildirimden doğan ek zarar (136/3)."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İlk ayrım kusurdur: **sorumlu olunan** imkânsızlık 112, **sorumlu olunmayan** 136. Sorumlu tutulamayacağını borçlu ispatlar; kuruluştaki objektif imkânsızlık ise 27'ye girer."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ne kaybolur?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Borç",
+       "Sona erer"
+      ],
+      [
+       "Karşı edim",
+       "İstenemez; alınan sebepsiz zenginleşmeye göre iade"
+      ],
+      [
+       "Kaim değer",
+       "Alacaklı isteyebilir, kendi edimini ifa ederek"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kaim değer (surrogat)**: sigorta bedeli, kamulaştırma bedeli, üçüncü kişiden alınan tazminat."
+    },
+    {
+     "t": "p",
+     "x": "Temerrütteki borçlu bu kurtuluştan ancak kusursuzluğunu gösterirse yararlanabilir; yoksa beklenmedik hâlden de sorumludur."
+    },
+    {
+     "t": "ornek",
+     "x": "Sigortalı tablo satıcının kusuru olmadan yanarsa alıcı bedeli ödemez; dilerse sigorta bedelini isteyip kendi edimini ifa eder."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b20",
+     "ad": "İmkânsızlık"
+    }
+   ]
   },
   {
    "id": "b4",
@@ -434,7 +547,52 @@
    "yokla": {
     "q": "Hâkim, istenmeyen uyarlamaya karar verebilir mi?",
     "c": "Hayır; talebi aşamaz, dönme davasını reddeder."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Kurum **pacta sunt servanda** ile **clausula rebus sic stantibus** (koşullar değişirse uyarlama) arasındaki dengedir. İmkânsızlıkta edim yapılamaz; burada yapılabilir ama istemek **dürüstlüğe aykırıdır**."
+    },
+    {
+     "t": "p",
+     "x": "Ekonomik mahv aranmaz: maliyet beş katına çıkmışsa **zengin borçlu** da uyarlama isteyebilir. Güçlük sözleşme kurulurken varsa uyarlama değil **yanılma** konuşulur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yol",
+      "Ne zaman?"
+     ],
+     "sat": [
+      [
+       "Uyarlama",
+       "Önce; yeterliyse tek çözüm"
+      ],
+      [
+       "Dönme",
+       "Uyarlama güçlüğü gideremezse"
+      ],
+      [
+       "Fesih",
+       "Sürekli sözleşmede dönmenin yerine"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Götürü bedelli eserde **TBK 480/2** özel hüküm olarak önce uygulanır. 138 **yabancı para** borçlarında da uygulanır."
+    },
+    {
+     "t": "ornek",
+     "x": "Uyarlamayı bedel artırımıyla isteyen borçlunun karşı tarafı ödeme gücünden yoksunsa uyarlama çözüm olmaz; dönme gündeme gelir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b20",
+     "ad": "Aşırı ifa güçlüğü"
+    }
+   ]
   },
   {
    "id": "b5",
@@ -511,7 +669,44 @@
    "yokla": {
     "q": "Kefil, asıl borçlunun alacağıyla takas eder mi?",
     "c": "Edemez; yalnız ifadan kaçınabilir (140)."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Takasın iki işlevi vardır: **gereksiz ifayı** önler ve karşı tarafın **acze düşmesine** karşı güvence sağlar. Sözleşmeyle yapılan takasta (cari hesap) karşılıklılık, muacceliyet ve türdeşlik aranmayabilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kavram",
+      "Ne yapar"
+     ],
+     "sat": [
+      [
+       "Mahsup",
+       "Tek ilişki içinde hesaplama"
+      ],
+      [
+       "Takas",
+       "İki karşılıklı alacağı sona erdirir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Efektif yabancı para** borcu TL ile tek taraflı takas edilemez; kayıt yoksa öğreti takasa izin verir, yazarlar yalnız **yabancı para borçlusuna** tanır. **İflasta** takas kolaylaşır ama iflastan sonra edinilen alacakla yapılamaz (İİK 200); borçlunun **aczi bilinerek** edinilmişse takasa itiraz edilebilir (İİK 201). Takas beyanı ayrıca borç tamamen bitmiyorsa zamanaşımını kesen bir **ikrar** sayılır."
+    },
+    {
+     "t": "ornek",
+     "x": "1 Şubat'ta iki alacak takasa elverişli olup beyan 10 Temmuz'da yapılırsa borçlar 1 Şubat'ta sona ermiş sayılır; aradaki faiz işlemez."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b21",
+     "ad": "Takas"
+    }
+   ]
   },
   {
    "id": "b6",
@@ -599,7 +794,48 @@
    "yokla": {
     "q": "Zamanaşımlı borcunu bilmeden ödeyen geri alır mı?",
     "c": "Hayır (TBK 78/2); borç vardı."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Süre ayrımında önce **özel hüküm** ara (72, 82, 478), sonra 147'deki beş yılı, en son 146'daki on yılı uygula. Alacaklının **bilgisi aranmaz**; bilgiye bağlı kısa süreler haksız fiil (72) ve sebepsiz zenginleşmeye (82) özgüdür."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Güvence",
+      "Zamanaşımı"
+     ],
+     "sat": [
+      [
+       "Taşınmaz rehni (TMK 864)",
+       "İşlemez"
+      ],
+      [
+       "Taşınır rehni",
+       "İşler; rehin yine paraya çevrilebilir (159)"
+      ],
+      [
+       "Aciz vesikası",
+       "20 yıl; borçlunun ölümünde mirasçılara 1 yıl (İİK 143/6)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sözleşmeyle süre değiştirmede yeni **durdurma ya da kesme sebebi** eklemek hükümsüzdür. Def'i ileri sürmek meşru haktır; alacaklıyı **oyalayarak** süre geçirten ya da karşılıklı iadede kendi zamanaşımına sığınan borçlunun def'ini yazarlar **dikkate almaz**, diğer görüş tazminat verir."
+    },
+    {
+     "t": "ornek",
+     "x": "2019'da muaccel olan bir kira alacağı beş yıl sonra def'ile karşılaşabilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b22",
+     "ad": "Zamanaşımı"
+    }
+   ]
   },
   {
    "id": "b7",
@@ -674,7 +910,44 @@
    "yokla": {
     "q": "Kefil borcu ikrar etti. Asıl borçlunun süresi kesilir mi?",
     "c": "Kesilmez (TBK 155)."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Olayda her olguyu sınıflandır: süreyi **durduran** mı, **kesen** mi, **hiç etkilemeyen** mi? Yalnız **görüşmeye oturmak** ikrar sayılmaz. Kısmi ifa, faiz ödeme, rehin, kefil gösterme, mehil talebi ve takas beyanı borçlunun **ikrarıdır**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dava türü",
+      "Kesme kapsamı"
+     ],
+     "sat": [
+      [
+       "Kısmi dava",
+       "Yalnız dava edilen kısım"
+      ],
+      [
+       "Belirsiz alacak davası (HMK 107)",
+       "Alacağın tümü"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sonradan davadan vazgeçmek kesilmeyi **kaldırmaz**. Yargılama ve takipte her işlem ve hâkim kararı süreyi **yeniden keser**. Durma sebebi muacceliyette zaten varsa süre **hiç başlamaz** (153)."
+    },
+    {
+     "t": "ornek",
+     "x": "Borçlu 4. yılda taksit öderse beş yıllık süre ödeme tarihinden yeniden başlar; kefile de geçer."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-b22",
+     "ad": "Durma ve kesilme"
+    }
+   ]
   }
  ],
  "hap": [
