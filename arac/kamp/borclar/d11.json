@@ -1,0 +1,1822 @@
+{
+ "id": "d11",
+ "no": "5c",
+ "sira": 5.2,
+ "ad": "Kusursuz sorumluluk, çok sorumlu ve rücu",
+ "alt": "Olaydaki her kişiye doğru kusursuz sorumluluk maddesini bulacak, kurtulup kurtulamayacağını ve ödeyenin kime döneceğini yazacaksın.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [],
+ "isinma": {
+  "kanca": {
+   "b": "Sattığın binanın yangını",
+   "x": "Boş duran binanın atık su borusunu “sonra bakarım” diyerek temizletmiyorsun. Sağanakta boru taşıyor, su elektriğe akıyor, yangın komşunun iş yerini yakıyor. Üç hafta sonra binayı satıyorsun. Dava gelince “artık malik değilim, üstelik kusurum da yok” diyorsun. Kurtulur musun?",
+   "c": "Hayır: yapı malikinde kusur aranmaz, özen kanıtı yoktur ve sorumlu, zarar anındaki maliktir (TBK 69)."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Kusur aranmayan sorumluluk",
+   "kok": "Neden sen ödüyorsun?",
+   "dal": [
+    {
+     "b": "Özen",
+     "x": "Kurtuluş kanıtı var",
+     "alt": [
+      "66 çalıştıran",
+      "67 hayvan"
+     ]
+    },
+    {
+     "b": "Yararlanma",
+     "x": "Kurtuluş kanıtı yok",
+     "alt": [
+      "69 yapı maliki"
+     ]
+    },
+    {
+     "b": "Tehlike",
+     "x": "Yalnız illiyet kesilirse",
+     "alt": [
+      "71 işletme",
+      "KTK 85 işleten"
+     ]
+    },
+    {
+     "b": "Hakkaniyet",
+     "x": "Hâkim takdir eder",
+     "alt": [
+      "65 ayırt etme gücü yok"
+     ]
+    },
+    {
+     "b": "Fedakârlık",
+     "x": "Hukuka uygun fiil",
+     "alt": [
+      "64/2 zorunluluk hâli"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Usta, ehliyeti olmayan birini iş makinesine oturtur; makine park hâlindeki arabaya çarpar. Araba sahibi kimden ister?",
+    "o": [
+     "Yalnız operatörden",
+     "Yalnız ustadan",
+     "İkisinden de",
+     "Duvarın sahibinden"
+    ],
+    "a": 2,
+    "x": "Operatör 49, usta 66; müteselsil (61).",
+    "b": "b2"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Binasına çok iyi baktığını ispatlayan malik, düşen kiremitten sorumlu olmaz.",
+    "d": false,
+    "x": "69'da özen kanıtı yoktur; bozukluk ya da eksiklik yoksa zaten şart eksiktir.",
+    "b": "b4"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Sorumluyu esasla eşleştir",
+    "c": [
+     [
+      "Adam çalıştıran",
+      "Özen"
+     ],
+     [
+      "Yapı maliki",
+      "En üst yararlanma"
+     ],
+     [
+      "Tehlikeli işletme",
+      "Tehlike"
+     ],
+     [
+      "Akıl hastası",
+      "Hakkaniyet"
+     ]
+    ],
+    "x": "Esas, kurtuluş kanıtının olup olmadığını söyler.",
+    "b": "b1"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Yayayı uyarmak için korna çaldın, at ürküp vitrini kırdı. At sahibi ödediğini senden geri alır.",
+    "d": false,
+    "x": "Rücu için davranışın hayvanı ürkütmeye yönelik olması gerekir.",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Binanın yangını Ekim'de komşuyu yaktı, bina Kasım'da satıldı, dava Ocak'ta açıldı. Kim sorumlu?",
+    "o": [
+     "Eski malik",
+     "Yeni malik",
+     "İkisi yarı yarıya",
+     "Kiracı"
+    ],
+    "a": 0,
+    "x": "Zarar anındaki malik sorumludur.",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Araçtaki direksiyon arızası kazaya yol açtıysa işleten sorumluluktan ____.",
+    "a": "kurtulamaz",
+    "o": [
+     "kurtulamaz",
+     "kurtulur",
+     "yarı yarıya kurtulur"
+    ],
+    "x": "KTK 86'nın ilk aşaması bozukluğun kazayı etkilememesidir.",
+    "b": "b6"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisinde özen kanıtı kurtarır?",
+    "o": [
+     "Yapı maliki",
+     "Tehlikeli işletme",
+     "Hayvan bulunduran",
+     "Motorlu araç işleteni"
+    ],
+    "a": 2,
+    "x": "Hayvan bulunduran özenini ispatlarsa kurtulur (67/2); ötekilerde özen yetmez.",
+    "b": "b1"
+   },
+   {
+    "id": "w8",
+    "t": "dy",
+    "s": "10.000 TL'den eşit sorumlu iki kişiden birini ibra edersen öbüründen yine 10.000 TL istersin.",
+    "d": false,
+    "x": "İbra, iç pay kadar ötekini de kurtarır: 5.000 TL kalır (166/3).",
+    "b": "b7"
+   },
+   {
+    "id": "w9",
+    "t": "sira",
+    "s": "Çok sorumlulu olayda çözüm sırasını diz",
+    "o": [
+     "Sorumluları ve sebeplerini say",
+     "Dış ilişki: herkes tamamından (61)",
+     "Kesilme ve ibra",
+     "İç ilişki: paylaştır (62)",
+     "Rücu süresi (73)"
+    ],
+    "x": "Önce mağdur, sonra sorumlular arası.",
+    "b": "b8"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kusursuz sorumluluğun haritası ve hakkaniyet (65)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kusursuz sorumlulukta kusur aranmaz ama zarar, illiyet ve kanundaki olgu aranır; her hâlde dört soru sorulur: sorumlu kim, mağdur neyi ispatlar, kurtuluş var mı, rücu kime?",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Esas",
+      "Hüküm",
+      "Kurtuluş kanıtı"
+     ],
+     "sat": [
+      [
+       "**Hakkaniyet**",
+       "65",
+       "Hâkimin takdiri"
+      ],
+      [
+       "**Özen**",
+       "66, 67; ev başkanı TMK 369",
+       "**Var**"
+      ],
+      [
+       "**En üst yararlanma**",
+       "69; taşınmaz maliki TMK 730",
+       "**Yok**"
+      ],
+      [
+       "**Tehlike**",
+       "71, KTK 85",
+       "**Yok**; ancak illiyet kesilirse"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Şartları mağdur, kurtuluşu davalı** ispatlar. Kurtuluş kanıtı olmayan hâllerde de mücbir sebep, mağdurun ya da üçüncü kişinin **ağır kusuru** illiyeti **kestiği ölçüde** kurtarır."
+    },
+    {
+     "t": "p",
+     "x": "**TBK 65**: **ayırt etme gücü olmayan** kural olarak sorumsuzdur; **hakkaniyet** gerektiriyorsa hâkim zararı **tamamen ya da kısmen** ödetir. Klasik örnek: bakıcısını yaralayan **zengin akıl hastası**."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Aynı görünen iki madde",
+     "sol": "TBK 59",
+     "sag": "TBK 65",
+     "sat": [
+      [
+       "Durum",
+       "Geçici kayıp (alkol, uyuşturucu)",
+       "Ayırt etme gücü yok"
+      ],
+      [
+       "Esas",
+       "Kayıpta kusur karinesi",
+       "Hakkaniyet, kusursuz"
+      ],
+      [
+       "Miktar",
+       "Zararın tamamı",
+       "Tam ya da kısmi"
+      ],
+      [
+       "Kurtuluş",
+       "Kayıpta kusursuzluğu ispat",
+       "Hakkaniyet gerektirmiyorsa sorumluluk yok"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 65",
+     "b": "Hakkaniyet sorumluluğu",
+     "x": "Hakkaniyet gerektiriyorsa hâkim, ayırt etme gücü olmayanın verdiği zararın tamamen veya kısmen giderilmesine karar verir."
+    }
+   ],
+   "karistirma": [
+    "59'dan kurtulan, hakkaniyet gerektiriyorsa **65'e göre** yine sorumlu olabilir.",
+    "66, 67, 69 ve 71'de ayırt etme gücü **önemsizdir**; 59 ve 65 orada uygulanmaz."
+   ],
+   "kanca": "Kim, ispat, kurtul, rücu.",
+   "sinav": "Ders notu sorusu: “65'e göre sorumluluğun ölçüsü nedir?”",
+   "yokla": {
+    "q": "Yapı maliki de adam çalıştıran da kusursuz sorumlu. Aralarındaki fark ne?",
+    "c": "Adam çalıştıran özenini ispatlayıp kurtulabilir (66/2); yapı maliki kurtulamaz (69)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Olağan sebep sorumluluğu** (65, 66, 67, 69) ile **ağırlaştırılmış sebep sorumluluğu**, yani tehlike (71, KTK) ayrılır. TBK 71 tehlikeyi ilk kez **genel hükümle** düzenlemiştir. Pratik kitabı 69'u da kurtuluş kanıtı olmadığı için **ağırlaştırılmış özen** sorumluluğu diye adlandırır."
+    },
+    {
+     "t": "p",
+     "x": "Hâkim boşluk bularak yeni kusursuz **haksız fiil** sorumluluğu yaratamaz; bu ancak kanunla olur (yazarlar). Hukuka **uygun** fiilden sorumlulukta ise boşluk doldurulabilir. Zorunluluk hâli (64/2) bu gruptadır: esası **fedakârlığın denkleştirilmesidir**, haksız fiil değildir."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Kusursuz sorumluda bulunan **eklenen kusur** üç şey yapar: kurtuluşu engeller, indirimi önleyebilir, rücuda payını artırır.",
+      "65'te yazarlar **hukuka aykırılık** da arar: kendisini öldürmek isteyene karşı savunan akıl hastası sorumlu değildir. Ayırt etme gücü olsaydı da kusurlu sayılmayacak kişi (kalp krizi geçirip çekici düşüren) yine sorumlu olmaz.",
+      "Hâkim mali durum yanında **başka bir sorumlunun** bulunup bulunmadığına da bakar.",
+      "Ayırt etme gücü olmayan **mağdurun** davranışı, 65 kıyasen uygulanarak indirim sağlayabilir.",
+      "Üzüntü ve panik ayırt etme gücünü kaldırmaz; kişi 49'a göre sorumludur."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Zarar kalemleri, manevi tazminat ve zamanaşımı (72) kusursuz sorumlulukta da uygulanır. 65 borca aykırılıkta da kıyasen işler (114/2)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k43",
+     "ad": "Kusursuz sorumluluk: genel bakış, m. 65"
+    },
+    {
+     "p": "borclar-k41",
+     "ad": "Sorumluluk esasları"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Adam çalıştıran (66)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Bağımlı çalışanın, verilen işi yaparken hukuka aykırı fiille verdiği zararı çalıştıran kusuru aranmadan öder; kurtulmak için özeni ya da özensizliğin zarara yol açmadığını ispatlamalıdır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Mağdur ispatlar**: zarar, çalışanın hukuka aykırı fiili, illiyet, **bağımlılık** ve **işlevsel bağ**. Çalışanın **kusuru aranmaz**. Sözleşme şart değildir; **fiilî** hizmet ilişkisi yeter."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İşlevsel bağ var",
+      "Yok"
+     ],
+     "sat": [
+      [
+       "Çatıdan kiremit düşürmek",
+       "Ziyarete gelen **hasmıyla** kavga"
+      ],
+      [
+       "Talimatı yanlış anlamak, işgüzarlık",
+       "Komşudan meyve çalmak"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Kurtuluş kapıları",
+     "adim": [
+      {
+       "b": "Özen (66/2)",
+       "x": "Seçme + talimat + gözetim ve denetim, birlikte"
+      },
+      {
+       "b": "İşletme düzeni (66/3)",
+       "x": "İşletmede ayrıca: düzen zararı önlemeye elverişli"
+      },
+      {
+       "b": "Bağ yok",
+       "x": "Özen gösterilseydi de zarar doğacaktı"
+      }
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "(B), iş makinesi ehliyeti **olmayan** (C)'yi yıkıma sokar. Seçimde özen yoktur; talimat ve denetim özeni ispatlansa da (B) kurtulamaz."
+    },
+    {
+     "t": "p",
+     "x": "**Süre**: 2 yıl, mağdurun **çalıştırma ilişkisini ve çalıştıranı** öğrenmesiyle başlar. Çalışanın suçuna ait **ceza zamanaşımı** çalıştırana uygulanmaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Zarar (taşıma şirketinin şoförü)",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "Yolda çarpılan otomobil",
+       "Yalnız **66**"
+      ],
+      [
+       "Taşınan eşyanın hasarı",
+       "**66 ile 116 yarışır**"
+      ],
+      [
+       "Eşyanın geç teslimi",
+       "Yalnız **116**"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 66/1–2",
+     "b": "Sorumluluk ve özen",
+     "x": "Çalışanın verilen işin yapılması sırasında verdiği zararı giderir. Seçme, talimat, gözetim ve denetimde özeni ispatlarsa sorumlu olmaz."
+    },
+    {
+     "m": "TBK 66/3–4",
+     "b": "İşletme düzeni ve rücu",
+     "x": "İşletmede, çalışma düzeninin elverişliliğini ispatlamadıkça sorumludur. Çalışana ancak onun bizzat sorumlu olduğu ölçüde rücu eder."
+    },
+    {
+     "m": "TBK 116",
+     "b": "İfa yardımcısı",
+     "x": "Borçlu, borcun ifasını bıraktığı yardımcının işi yürütürken karşı tarafa verdiği zarardan sorumludur."
+    }
+   ],
+   "karistirma": [
+    "**66/3** yalnız **işletmede** aranır; tek başına çalışan duvar ustasında aranmaz.",
+    "**Eser** sözleşmesiyle iş gören bağımsızdır: iş sahibi 66'ya göre sorumlu olmaz."
+   ],
+   "kanca": "Ehliyetsizi seçen, talimatla kurtulamaz.",
+   "sinav": "Pratik kitabı: “(B)'nin savunmaları isabetli midir? Değilse nasıl savunma yapmalıydı?”",
+   "yokla": {
+    "q": "İşveren çalışanı iyi seçti ve talimat verdi ama denetlemedi. Kurtulur mu?",
+    "c": "Hayır; üç özen birlikte ispatlanır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Çalıştıran aslında **kendi özensizliğinden** sorumludur; çalışanın fiili sorumluluğu harekete geçirir. 1957 İBK'sı 66'yı tehlike sorumluluğu saymıştı; yazarlar **olağan sebep** sorumluluğu der."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Çalışan sayılır: babasının yanında çalışan oğul, **sözleşmesi geçersiz** işçi, ayırt etme gücü olmayan çalışan. Sayılmaz: vekil, ortak, yüklenici, tüzel kişinin **organı**.",
+      "**İşçi kiralamada** emir yetkisini tek başına kullanan sorumludur. Onayla çalıştırılan alt çalışanda iki çalıştıran müteselsildir.",
+      "**Memurun** görevde verdiği zarar kamu hukukuna tabidir. KTK 85 uygulanırken 66 uygulanmaz.",
+      "İş yüküne göre **az eleman** çalıştırmak 66/3'ü çiğner. Hiçbir çalışanın fiili yoksa (işletme duvarının çökmesi) 66 değil 69 düşünülür."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Kendisine küfredenin üstüne el arabasını süren işçide zarar çalışanın fiilindendir; ama çalıştıranın özensizliğiyle bağ **yoktur**. Bunu çalıştıran ispatlar."
+    },
+    {
+     "t": "p",
+     "x": "**Rücu**: karar yetmez, **fiilî ödeme** gerekir. Rücu 49'a dayanıyorsa çalıştıran kusuru ispatlar; iş sözleşmesine (112) dayanıyorsa işçi **kusursuzluğunu** ispatlar. Yanlış talimat ya da bozuk araç veren çalıştıranın payı artar. Süre 73: tam ödemeden 2 ve 10 yıl."
+    },
+    {
+     "t": "p",
+     "x": "116'da borçlu, “**kendim ifa etseydim** de aynı zarar doğardı ve sorumlu olmazdım” diyebilmelidir; yardımcı **tüzel kişi** de olabilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k43",
+     "ad": "Adam çalıştıran (m. 66)"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Hayvan bulunduran (67–68)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Hayvanın bakım ve yönetimini sürekli ya da geçici üstlenen, yani ona fiilen egemen olan kişi, gerekli özeni ispatlamadıkça hayvanın verdiği zararı öder.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Bulunduran** = **fiilî egemenlik** kuran: malik, kiracı, veteriner, nakliyeci, hatta **hırsız**. Malik hayvanı başkasının egemenliğine bıraktıysa 67'ye göre sorumlu değildir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "67 uygulanır",
+      "67 uygulanmaz"
+     ],
+     "sat": [
+      [
+       "Hayvanın **kendiliğinden**, içgüdüsel hareketi",
+       "Hayvan **araç** olarak kullanılır: 49, kast"
+      ],
+      [
+       "Havlamadan korkup kaçarken düşmek",
+       "Koku, gürültü, hastalık bulaşması"
+      ],
+      [
+       "Korna sesinden ürkmek",
+       "Hayvanın devrilmesi, zeminin göçmesi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kurtuluş**: objektif **özeni** ispat ya da özen gösterilseydi de zararın doğacağını ispat. Örnek: telle çevrili alana telleri **keserek** giren ısırılırsa sahip kurtulur."
+    },
+    {
+     "t": "p",
+     "x": "**Rücu (67/3)**: hayvanı **ürküten** kişiye ya da ürküten hayvanın bulunduranına. Davranış hayvanı ürkütmeye **yönelik** olmalı; yayayı uyarmak için korna çalana rücu edilmez."
+    },
+    {
+     "t": "p",
+     "x": "**TBK 68**: hayvan taşınmaza zarar verirse **zilyet** (kiracı da) onu yakalayıp zarar giderilinceye dek **alıkoyabilir**; şartlar haklı gösteriyorsa etkisiz hâle getirir. Sahibine **derhâl** haber vermelidir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 67",
+     "b": "Hayvan bulunduran",
+     "x": "Bakım ve yönetimi sürekli veya geçici üstlenen zararı giderir; özeni ispatlarsa sorumlu olmaz. Ürküten kişiye ya da ürküten hayvanı bulundurana rücu saklıdır."
+    },
+    {
+     "m": "TBK 68",
+     "b": "Alıkoyma",
+     "x": "Taşınmazın zilyedi hayvanı yakalayıp zarar giderilinceye kadar alıkoyabilir, gerekirse etkisiz hâle getirir; sahibine derhâl bilgi verir."
+    }
+   ],
+   "karistirma": [
+    "Köpeği **gezdiren hizmetçi** bulundurandır (67); onu çalıştıran malik **66**'dan sorumludur. Yalnız yem veren seyis bulunduran değildir.",
+    "Alıkoyma rehin değildir: **sattırma yetkisi** vermez."
+   ],
+   "kanca": "İp kimin elindeyse 67 onun.",
+   "sinav": "Okul pratiği: “(E), (K)'yı korkutmak için (F)'nin üzerine göndermiş olsaydı?”",
+   "yokla": {
+    "q": "Hayvanı satan ama henüz teslim etmeyen satıcı sorumlu mu?",
+    "c": "Evet; fiilî egemenlik hâlâ ondadır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Esas **egemenliktir**; tehlike değildir. Her hayvan tehlikeli olmaz ve özen kanıtı her zaman mümkündür. Hayvanları Koruma Kanunu yazara göre 67'yi değiştirmez."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Kapsama girer: evcil hayvan, tutulmuş yabani hayvan, arı, deney faresi. Girmez: yabandaki av hayvanı, evdeki fare.",
+      "**Kaçan** ya da **terk edilen** hayvanda gerekli önlem alınmadıysa sorumluluk sürer.",
+      "Birlikte zilyetler **müteselsilen** sorumludur. Bulunduranın özensizliğinden zarar gören **malik** de 67'ye dayanabilir; hayvanın kendi zararı ise hükmün koruma amacı dışındadır.",
+      "Çoban konusunda aksi yönde Yargıtay kararı vardır; yazar çobanı bulunduran sayar."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ürkme sebebi",
+      "Bağ karinesi çürür mü?"
+     ],
+     "sat": [
+      [
+       "Ani ve şiddetli **patlama**",
+       "Çürüyebilir"
+      ],
+      [
+       "Bastığı yerin **çökmesi**",
+       "Çürüyebilir"
+      ],
+      [
+       "**Korna**",
+       "Hayır; önlem alınabilirdi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Köpeği **saldırgana karşı** yöneltmek haklı savunmadır. Ekin yiyen tavukları **zehirli buğdayla** öldürmek ölçüsüzdür; 68 bunu korumaz. Hayvanı tahrik etmek bulunduranın **eklenen kusurudur**. Zamanaşımı bulunduranın öğrenilmesiyle başlar."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k43",
+     "ad": "Hayvan bulunduran (m. 67–68)"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Yapı maliki (69–70)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yapım bozukluğu ya da bakım eksikliğinden doğan zararı, zarar anındaki malik özen kanıtı getiremeden öder; intifa ve oturma hakkı sahibi yalnız bakım eksikliğinden malikle müteselsil sorumludur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Mağdur ispatlar**: zarar, **bozukluk ya da eksiklik**, uygun illiyet, davalının malik olması. Olağan akış bozukluğu gösteriyorsa (kiremit, cam düşmesi) hâkim bunu kabul eder; aksini malik ispatlar."
+    },
+    {
+     "t": "p",
+     "x": "**Kurtuluş kanıtı yok.** Malik yalnız bozukluğun bulunmadığını ya da illiyetin **kurulmadığını / kesildiğini** gösterir (mücbir sebep, ağır kusur). **Ek kusuru** varsa kesen sebeplere de dayanamaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim?",
+      "Yapım bozukluğu",
+      "Bakım eksikliği"
+     ],
+     "sat": [
+      [
+       "**Malik** (zarar anındaki)",
+       "Evet",
+       "Evet"
+      ],
+      [
+       "**İntifa / oturma** hakkı sahibi",
+       "Hayır",
+       "Evet, **müteselsil** (69/2)"
+      ],
+      [
+       "**Üst hakkı** sahibi",
+       "Evet, arazi maliki yerine",
+       "Evet"
+      ],
+      [
+       "**Kiracı**",
+       "Hayır",
+       "69'dan hayır; malik ona rücu eder"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Boş binadaki yangın: kim malik, süre doldu mu?",
+     "nokta": [
+      {
+       "z": "25.10.2015",
+       "b": "Yangın",
+       "x": "(A) malik: sorumlu o"
+      },
+      {
+       "z": "16.11.2015",
+       "b": "Satış ve tescil",
+       "x": "(C) malik oldu; bu yangından sorumlu değil"
+      },
+      {
+       "z": "18.01.2016",
+       "b": "Dava",
+       "x": "2 ve 10 yıl içinde"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**TBK 70**: zarar **doğmadan**, tehlikeyle karşılaşan herkes önlem isteyebilir; tehlikenin bozukluktan doğması **gerekmez** (toprak kayması)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 69",
+     "b": "Yapı maliki",
+     "x": "Yapımdaki bozukluk ve bakımdaki eksiklikten doğan zararı malik giderir; intifa ve oturma hakkı sahipleri bakım eksikliğinden malikle müteselsil sorumludur; sorumlulara rücu saklıdır."
+    },
+    {
+     "m": "TBK 70",
+     "b": "Tehlikeyi önleme",
+     "x": "Başkasının yapısından zarar görme tehlikesiyle karşılaşan, gerekli önlemlerin alınmasını hak sahiplerinden ister."
+    }
+   ],
+   "karistirma": [
+    "Yeni malik, bozukluk **eski malik zamanında** doğmuş olsa da kendi döneminde **gerçekleşen** zarardan sorumludur; önceki zarardan sorumlu değildir.",
+    "69 tazminattır, zarar ister; 70 **önlemdir**, zarar beklemez."
+   ],
+   "kanca": "Yangın anında tapu kimdeyse fatura ona.",
+   "sinav": "Pratik kitabı: “(A), (D) lehine intifa hakkı kurmuş olsaydı (D) sorumlu tutulabilir miydi?”",
+   "yokla": {
+    "q": "Kiracı bakımı üstlenmişti, kiremit yayaya düştü. Yaya kime gider?",
+    "c": "Malike (69); malik kiracıya rücu eder."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Esas **malik olmak**, en üst düzeyde yararlanmaktır. Oftinger ve Eren özen yükümüne, von Tuhr tehlikeye dayandırır; yazar ikisini de kabul etmez. Tehlike yalnız bir eksikliğin **bozukluk** sayılıp sayılmayacağını gösterir: oteldeki **işaretlenmemiş basamak**."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Yapı**: bina, köprü, direk, iskele, asansör, tesisat, dikilmiş ağaç. **Değil**: otomobil gibi taşınırlar, kaya, **tamamlanmamış** inşaat (bu dönemde 66 düşünülür).",
+      "Ölçü yapının **amacına** göredir: iş hanının merdiveni evinkinden özenli olmalıdır. Örf ve âdete uymak savunma değildir.",
+      "Çatıdaki karı temizlememek, fırtınada yerinden oynayan kiremidi bırakmak **bakım eksikliğidir**. Camı dışarıdan atılan taş kırdıysa bağ yoktur.",
+      "Olağanüstü deprem ve beklenmeyen kasırga mücbir sebeptir; dağlık yerde şiddetli fırtına değildir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Paylı** malikler: bakım eksikliğinde Yargıtay **müteselsil** sorumluluk der. **Elbirliğinde** müteselsil. Kamu malında zarar **idare hukukuna** tabidir (İBK 1959); idarenin özel mülkünde 69 uygulanır."
+    },
+    {
+     "t": "p",
+     "x": "**Yarışma**: kiracıya karşı 69 ile kira hükümleri, işçiye karşı 69 ile 417. **Rücu**: ayıplı yapan yüklenici, ayıplı satan eski malik, bakımı üstlenen kiracı. 69/3 yeni bir rücu hakkı yaratmaz, var olanı saklı tutar. Mülkiyetin **taşkın kullanımından** komşuya verilen zararda TMK 730 düşünülür."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k43",
+     "ad": "Yapı maliki (m. 69–70)"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Tehlike (71), çevre ve içtihatla kabul edilenler",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Önemli ölçüde tehlike arz eden işletmenin faaliyetinden doğan zarardan işletme sahibi ile işleten müteselsil sorumludur; özen kanıtı yoktur, ancak illiyetin kesilmesi kurtarır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**İşletme** gerekir; tek bir tehlikeli eşya yetmez. **Önemli tehlike** ölçüsü: **uzman bir kişinin tüm özeni** gösterilse bile **sık ya da ağır** zarar doğurmaya elverişlilik. Benzer işletme için kanunda özel tehlike sorumluluğu varsa bu da tehlikeli sayılır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Hüküm"
+     ],
+     "sat": [
+      [
+       "Dolum tesisinin **deposunda** tüp patlar",
+       "**71**"
+      ],
+      [
+       "Evde ya da lokantada tüp patlar",
+       "**Üretici** sorumluluğu"
+      ],
+      [
+       "Mobilyacı atölyesinde patlayıcı bulundurur",
+       "71 değil; çoğu kez **kusur** (49)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İzinli** faaliyette de zarar görenler zararın **uygun bir bedelle denkleştirilmesini** ister (71/4). Mevzuata aykırı faaliyette bu fıkra kullanılmaz."
+    },
+    {
+     "t": "p",
+     "x": "**Çevre K. 28**: kirleten **kusursuz** sorumludur; süre öğrenmeden **5 yıl**. Bu özel hüküm 71'den önce gelir (71/3)."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İçtihatla kabul edilen iki hâl",
+     "sol": "İş kazasında işveren",
+     "sag": "Ruhsatlı inşaatın komşuya zararı",
+     "sat": [
+      [
+       "Fiil",
+       "Haksız fiil / sözleşmeye aykırılık",
+       "Hukuka uygun"
+      ],
+      [
+       "Esas",
+       "Yargıtay 1987: tehlike; yazar: sözleşmeye aykırılık",
+       "Fedakârlığın denkleştirilmesi"
+      ],
+      [
+       "Zamanaşımı",
+       "Yazara göre 10 yıl (146)",
+       "72"
+      ],
+      [
+       "Sınır",
+       "İşletmeye özgü tehlike; %100 kusurlu üçüncü kişi bağı keser",
+       "Kaçınılmaz taşkınlık + hakkaniyet"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 71/1–2",
+     "b": "Tehlike sorumluluğu",
+     "x": "Önemli ölçüde tehlike arz eden işletmenin faaliyetinden doğan zarardan sahip ve varsa işleten müteselsil sorumludur. Uzman özenine rağmen sık ya da ağır zarar doğurmaya elverişli işletme böyle sayılır."
+    },
+    {
+     "m": "TBK 71/3–4",
+     "b": "Özel hüküm ve denkleştirme",
+     "x": "Özel sorumluluk hükümleri saklıdır. İzinli faaliyette de zararın uygun bedelle denkleştirilmesi istenebilir."
+    }
+   ],
+   "karistirma": [
+    "71/4'teki **denkleştirme** fedakârlığın karşılığıdır; zarar hesabındaki denkleştirme **yararların düşülmesidir**.",
+    "71 **işletme** ister; tehlikeli **hobi** ya da tek eşya yetmez."
+   ],
+   "kanca": "Uzman bile önleyemiyorsa 71.",
+   "sinav": "",
+   "yokla": {
+    "q": "Vinç kullanan inşaat şirketi 71'e göre sorumlu mu?",
+    "c": "Tartışmalı; okul çözümü 66'yı esas alır, 71'i tartışmalı ek dayanak sayar."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Esnaf ve **kamu** işletmeleri de kapsamdadır; doktor muayenehanesi değildir. Hizmet ya da vekâletle çalışan **yönetici** sorumlu olmaz; kiracı ve yönetim sözleşmesiyle işleten “işleten”dir.",
+      "71/4'ün iki yorumu vardır: hukuka uygunluk sebebi sayanlar **daha az** ödeme, yalnız indirim sebebi sayan Ulusan **daha çok** ödeme sonucuna varır.",
+      "**Maden** işletmesi, Petrol Kanunu'na benzerlikle tehlikeli sayılır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Çevre**: hukuka aykırılık kirletmenin kendisidir; **rıza** hukuka uygunluk sebebi değildir. Yönetmelik standartlarına uyulmuşsa kirletme yoktur. Yazara göre 72'deki **10 yıllık** üst süre burada da geçerlidir; sürekli kirletmede süre fiil bitmeden işlemez. Özel kişi ve KİT için adliye, kamu hizmeti için idare mahkemesi görevlidir."
+    },
+    {
+     "t": "p",
+     "x": "**İş kazası çizgisi**: önce haksız fiil, sonra sözleşme, **1987** Genel Kurulu tehlike dedi, **2010 ve 2013** kararları kusursuz işvereni sorumlu tutmadı. Yazar kusursuz sorumluluğun kanuna dayanması gerektiğini söyler: işveren **417 ve 112**'ye göre sorumludur, kusursuzluğunu o ispatlar, yardımcıları için 116 uygulanır. Dava, sigortanın **karşılamadığı** zarar içindir. SGK'nın işverene rücuu için kast ya da mevzuata aykırılık gerekir."
+    },
+    {
+     "t": "p",
+     "x": "**Ürün**: kaynakta 4703 s. K. üreticiyi zarar gören **herkese** karşı kusursuz, dağıtıcıyı kural olarak **kusurlu** sorumlu tutar. Tüketici Kanunu yalnız tüketim sözleşmesinin tarafını korur. **Hava aracı** işleteni de kusursuz sorumludur. **Biyogüvenlik K. 14**'te süreler öğrenmeden 2, olaydan **20 yıldır**."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k43",
+     "ad": "Tehlike, Çevre K., içtihat"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Motorlu araç işleteni (KTK 85–111)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Karayolunda motorlu aracın işletilmesi ölüm, yaralanma ya da mal zararı doğurursa işleten kusursuz sorumludur; kurtuluş için iki aşamanın ikisini de ispatlamalıdır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Durak 5'te işleten, hatır taşıması ve sigorta vardı (d5). Burada **kapsam**, **kurtuluş** ve **özel sorumlular** var."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Trafik kazası sırası",
+     "adim": [
+      {
+       "s": "Karayolu, motorlu araç, işletilme hâli var mı?",
+       "e": "devam",
+       "h": "Genel hükümler: 49, 66"
+      },
+      {
+       "s": "Zarar KTK içinde mi?",
+       "e": "devam",
+       "h": "Hatır yolcusu, taşınan eşya, manevi zarar: genel hükümler"
+      },
+      {
+       "s": "İşleten ve sürücü kusursuz, araçta kazayı etkileyen bozukluk yok mu?",
+       "e": "devam",
+       "h": "Kurtulamaz"
+      },
+      {
+       "s": "Mücbir sebep ya da mağdurun / üçüncü kişinin ağır kusuru var mı?",
+       "e": "Kurtulur (86/1)",
+       "h": "İşleten sorumlu"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Kurtarır mı?"
+     ],
+     "sat": [
+      [
+       "**Direksiyon arızası**, lastik patlaması",
+       "**Hayır**: araçtaki bozukluk"
+      ],
+      [
+       "Kar, sis, sürücünün bayılması",
+       "**Hayır**: mücbir sebep değil"
+      ],
+      [
+       "Deprem, köprünün yıkılması",
+       "Evet, öteki şartlarla"
+      ],
+      [
+       "Yayanın kendini aracın önüne atması",
+       "Evet, öteki şartlarla"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İşleten (KTK 3)**: araç sahibi; **mülkiyeti saklı** satışta alıcı; **uzun süreli** kiracı, ödünç ve rehin alan. Teşebbüsün unvanı ya da biletiyle işletiliyorsa **teşebbüs sahibi** de müteselsil sorumludur."
+    },
+    {
+     "t": "p",
+     "x": "**Yerine geçenler**: tamirci ve galerici (104): işleten **sorumlu olmaz**. **Hırsız** (107): işleten de sorumlu kalır, çalınmada kusursuzluğunu ispatlarsa kurtulur."
+    },
+    {
+     "t": "p",
+     "x": "**İki araç** (89): **bedensel** zararda kusur oranı; **mal** zararında, isteyen işleten karşı tarafın **kusurunu** ya da araç bozukluğunu ispatlar."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "KTK 85",
+     "b": "İşletenin sorumluluğu",
+     "x": "Aracın işletilmesi ölüm, yaralanma ya da şeye zarar doğurursa işleten ve bağlı teşebbüs sahibi müteselsil sorumludur; sürücü ve yardımcının kusurundan kendi kusuru gibi sorumludur."
+    },
+    {
+     "m": "KTK 86",
+     "b": "Kurtuluş",
+     "x": "Kusursuzluk ve bozukluğun kazayı etkilemediği ispatlanır, sonra mücbir sebep ya da ağır kusur gösterilir. Kurtulamayan işleten, zarar görenin kusuruyla indirim alabilir."
+    },
+    {
+     "m": "KTK 109, 111",
+     "b": "Süre ve anlaşma",
+     "x": "2 / 10 yıl, suçta uzun ceza süresi. Sorumluluğu kaldıran anlaşma geçersiz; açıkça yetersiz uzlaşma 2 yıl içinde iptal edilebilir."
+    }
+   ],
+   "karistirma": [
+    "66'da **özen** ispatı kurtarır; KTK'da işletenin özeni **tek başına** kurtarmaz.",
+    "Ödünç alan **oğul bir günlüğüne** aldıysa kaynak çözümlerinde işleten yine araç sahibidir."
+   ],
+   "kanca": "Önce temiz ol, sonra dış sebep göster.",
+   "sinav": "Pratik kitabı: “(B) sorumluluktan kurtulabilir mi?”",
+   "yokla": {
+    "q": "Fren arızası olan araca bir yaya kendini attı. İşleten kurtulur mu?",
+    "c": "Bozukluk kazayı etkilediyse hayır; yayanın kusuru yalnız indirim sağlar."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**İşletilme**: hâkim çizgi (yazar da) **motorun** aracı hareket ettirmesini arar; trafiğe çıkarma görüşünde duran araç da işletilir. Trafik gereği kısa duran araç işletilmededir; **park etmiş** araç ve freni boşalıp kayan araç değildir. İşletilmeyen araçta mağdur, işletenin ya da yardımcılarının **kusurunu** ya da araç **bozukluğunu** ispatlar."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Karayolu** geniştir: otopark, garaj, terminal, akaryakıt istasyonu, araba vapuru. **Motorlu bisiklet** kapsam dışıdır (103).",
+      "Yardımcının işletene **bağımlı** olması gerekmez; “gel gel” yapan da yardımcıdır, **hamal** değildir.",
+      "**Hatır taşıması**: yakıta küçük katkı durumu değiştirmez. Taşıma **taşıyanın çıkarınaysa** (işçisini işe götüren işveren) 85 uygulanır. Kaynakta hatır yolcusuna 49 uygulanır, 51 ile indirilir.",
+      "Tamirci için **hâkimiyetin** geçmiş olması gerekir. Rızayla alıp rızaya aykırı kullanan hırsız sayılmaz.",
+      "**Yarış** düzenleyicisi işleten gibi sorumludur (105). Kamu araçlarında da 85 uygulanır; dava adliyededir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sigorta**: birden çok mağdur varsa limit **oranlı** bölünür: zararlar 5, 20, 25 ve limit 10 ise 1, 4, 5. Kazadan sonra **yardım edenin** zararından işleten hâkimin takdirine göre sorumludur; bu, sigorta kapsamında değildir. Kaza ile şerh arasında kötü niyetle yapılan araç devri hükümsüzdür (85/2)."
+    },
+    {
+     "t": "p",
+     "x": "Üçüncü kişiye karşı birden çok işleten **88** uyarınca müteselsildir; iç ilişkide ölçü kusur oranıdır. **Kesilme** sigortacıya da etkilidir. Yetkili mahkeme arasında **kaza yeri** ve sigortacının merkezi vardır (110)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k43",
+     "ad": "KTK: işletenin sorumluluğu"
+    },
+    {
+     "p": "borclar-k45",
+     "ad": "Karşılıklı sorumluluk"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Sebeplerin yarışması (60) ve teselsül (61)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Bir kişide birden çok sebep varsa hâkim en iyi giderimi sağlayanı uygular (60); aynı zarardan birden çok kişi sorumluysa mağdur tamamını her birinden isteyebilir (61).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**60**: hâkim, zarar gören **aksini istemedikçe** ve **kanunda aksi** yazmadıkça en elverişli sebebi seçer. Seçilen sebep **bütün hükümleriyle** uygulanır; iki rejimden parça alınmaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yan yana gelen",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Sözleşme + haksız fiil (116 + 66; kira + 69)",
+       "**Yarışır**"
+      ],
+      [
+       "Kusur + kusursuz hâl (sarhoş işleten)",
+       "Yalnız **kusursuz**; kusur **eklenen kusur** olur"
+      ],
+      [
+       "KTK 85 + TBK 66",
+       "Yalnız **KTK** (özel hüküm)"
+      ],
+      [
+       "69 + 66 (çürük çerçevede cam silen)",
+       "Yarışır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**61**: **birlikte** sebep olma ya da **çeşitli sebeplerle** aynı zarardan sorumluluk. “Tam” ve “eksik” teselsül ayrımı sonuç bakımından **kalktı**."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Mağdur **tamamını** dilediğinden ister; hafif kusurlu ya da gözcü de tamamından sorumludur.",
+      "Birinin ödemesi ötekileri o ölçüde kurtarır (166/1).",
+      "**İbra**, ibra edilenin **iç payı** kadar herkesi kurtarır (166/3).",
+      "Birine karşı **kesilen zamanaşımı** herkese karşı kesilir (155/1)."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Zarar 10.000 TL, (B1) ve (B2) eşit sorumlu. (A), (B1)'i ibra ederse (B2)'den yalnız **5.000 TL** ister."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 60",
+     "b": "Sebeplerin yarışması",
+     "x": "Birden çok sebebe dayanabilen sorumlulukta hâkim, zarar gören aksini istemedikçe ve kanunda aksi öngörülmedikçe en iyi giderim sağlayan sebebe göre karar verir."
+    },
+    {
+     "m": "TBK 61",
+     "b": "Dış ilişki",
+     "x": "Birlikte zarara sebep olanlar ya da aynı zarardan çeşitli sebeplerle sorumlu olanlar hakkında müteselsil sorumluluk uygulanır."
+    },
+    {
+     "m": "TBK 155/1, 166",
+     "b": "Ortak etkiler",
+     "x": "Birine karşı kesilme herkese etkilidir. İfa oranında, ibrada iç pay oranında ötekiler de kurtulur."
+    }
+   ],
+   "karistirma": [
+    "“Tamamından sorumlu” demek “indirim yok” demek değildir: tazminat **51–52**'ye göre belirlenir.",
+    "**60** bir kişi – çok sebep; **61** çok kişi – bir zarar."
+   ],
+   "kanca": "60 seç, 61 hepsi, 62 paylaş.",
+   "sinav": "Son tekrar olayı: “(A) kimden ne isteyebilir? Kesilme ve ibranın etkisi nedir?”",
+   "yokla": {
+    "q": "Hırsızlardan birinin bıraktığı sigara yangın çıkardı. Gözcü yangından sorumlu mu?",
+    "c": "Hayır; birlikte hareket iradesinin dışındadır, illiyet yoktur."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Yarışma sorusunda sözleşmenin önceliğini (von Tuhr) ve haksız fiilin üstünlüğünü (Jäggi) savunanlar da vardır; hâkim görüş **yarışmadır**. Aynı zarar **iki kez** tazmin edilmez."
+    },
+    {
+     "t": "p",
+     "x": "**Davacı esası belirlemişse** yazara göre bu “aksini isteme”dir: hâkim şartları gerçekleşen o esası bırakamaz. Yalnız dayanılan esasın şartları yok, ötekinin varsa diğerine göre karar verebilir. Dilekçede “iade ve/veya tazminat” yazıyorsa daha elverişli olanı seçer."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Birlikte sebebiyet** ortak kusur ister ama kast istemez; tedbirsiz davranışa isteyerek katılmak yeter.",
+      "Birbirinden **habersiz** iki bisikletli, bidon ile kibrit, birleşen zehirli sular: ortak kusur yoktur; yazara göre 61 **kıyasen** uygulanır.",
+      "Zararı **sonradan artıran**, yalnız kendi fiilinden sonraki kısımdan sorumludur. Öncekiler, uygun bağ sürüyorsa artan kısımdan da sorumludur.",
+      "Birine karşı verilen karar ötekiler için **kesin hüküm** değildir. Çalınanı saklayan **yataklık** eden de uygun illiyet varsa sorumludur."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kişisel def'iler** tartışmalıdır: yazara göre bir sorumlu, kendi hafif kusurunu mağdura karşı ileri süremez; Eren ve Tekinay ileri sürülebilir der. Zincirleme trafik çarpışmalarında her kaza **ayrı** değerlendirilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k45",
+     "ad": "Birden çok sebep, birden çok sorumlu"
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "ad": "Rücu (62, 73) ve karşılıklı sorumluluk",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Payından fazlasını ödeyen sorumlu ötekilere payları oranında döner ve zarar görenin haklarına halef olur; oranı hâkim kusura ve tehlikeye göre belirler.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Ödeyen nasıl geri alır?",
+     "adim": [
+      {
+       "b": "Öder",
+       "x": "Mağdura payından fazlasını"
+      },
+      {
+       "b": "Bildirir",
+       "x": "Kendisinden istenince öteki sorumlulara haber verir (73/2)"
+      },
+      {
+       "b": "Oran",
+       "x": "Kusurun ağırlığı, tehlikenin yoğunluğu (62/1)"
+      },
+      {
+       "b": "Döner",
+       "x": "Her birine payı kadar; rücuda teselsül yok"
+      },
+      {
+       "b": "Süre",
+       "x": "Tam ödeme + öğrenmeden 2, tam ödemeden 10 yıl"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Rücu kuralı",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "Çalışana: **bizzat sorumlu olduğu ölçüde**",
+       "66/4"
+      ],
+      [
+       "Hayvanı ürkütene",
+       "67/3"
+      ],
+      [
+       "Yükleniciye, eski malike, bakımı üstlenen kiracıya",
+       "69/3"
+      ],
+      [
+       "Ötekiler: **hâkimin takdiri**",
+       "62"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hâkim bir sorumluyu iç ilişkide **tamamen kurtaramaz** (yazar). Kusurlu fail, kusursuz yapı malikinden daha çok yüklenir."
+    },
+    {
+     "t": "p",
+     "x": "**Karşılıklı sorumluluk**: iki taraf **aynı olguda** hem sorumlu hem mağdurdur (iki aracın çarpışması). Alacaklar **takas** edilir; hâkim bunu **kendiliğinden** yapmaz, karşı dava ya da takas def'i gerekir."
+    },
+    {
+     "t": "ornek",
+     "x": "İki işleten de kusursuz yaralanır: kural olarak herkes kendi zararına katlanır; tehlikesi yüksek aracın işleteni sorumlu tutulabilir (KTK 89/1)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 62",
+     "b": "İç ilişki ve halefiyet",
+     "x": "Paylaştırmada bütün koşullar, özellikle kusurun ağırlığı ve tehlikenin yoğunluğu gözetilir. Fazlasını ödeyen rücu eder ve zarar görenin haklarına halef olur."
+    },
+    {
+     "m": "TBK 73",
+     "b": "Rücuda zamanaşımı",
+     "x": "Tazminatın tamamının ödendiği ve sorumlunun öğrenildiği tarihten iki, tam ödemeden on yıl. Ödeme istenen kişi bunu birlikte sorumlulara bildirmezse süre, bildirimin yapılabileceği tarihte başlar."
+    },
+    {
+     "m": "TBK 167",
+     "b": "Pay",
+     "x": "Borçlu, ötekilerin her birine ancak payı oranında rücu eder."
+    }
+   ],
+   "karistirma": [
+    "Dış ilişkide **teselsül var**, iç ilişkide **yok**: herkese payı kadar dönülür.",
+    "(A) bıçaklar, (B) evden silah alıp gelir: karşılıklı sorumluluk değil, **iki ayrı** haksız fiildir."
+   ],
+   "kanca": "Dışarıda hepsi, içeride payı.",
+   "sinav": "Okul pratiği: “(A), ödediği tazminat için (C)'ye rücu edebilir mi?”",
+   "yokla": {
+    "q": "Taksitle ödenen tazminatta rücu süresi ne zaman başlar?",
+    "c": "Tamamı ödenince (73); kısmi ödeme süreyi başlatmaz."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Eski BK'da rücuda **sıra** vardı: önce haksız fiil, sonra sözleşme, en son kusursuz sorumlu. TBK 62 sırayı kaldırıp **hâkimin takdirini** getirdi. Eski yasada rücu süresi de yazılı değildi."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Rücu edilen, mağdura ödeyeceğinden **fazlasını** ödemez; başka bir rücu sebebi (iş sözleşmesi) varsa bu sınır aşılabilir.",
+      "Rücu hakkı ile **halefiyetle** geçen alacak yarışır; biri karşılanınca öteki söner.",
+      "Sorumlular birlikte dava edilmiş ya da dava onlara ihbar edilmişse rücu **aynı kararda** çözülebilir.",
+      "Çalıştıran 66'dan ödeyip hafif kusurlu işçiye dönerken yanlış talimat verdiyse işçi **indirim** ister."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Çarpışan",
+      "Sorumluluk"
+     ],
+     "sat": [
+      [
+       "İki bisikletli",
+       "Her biri 49; kendi zararında kusuru **birlikte kusur**"
+      ],
+      [
+       "Bisiklet + otomobil",
+       "Bisikletli **49**, işleten **KTK 85**"
+      ],
+      [
+       "At + otomobil",
+       "Her biri kendi kusursuz esasıyla; tehlike derecesi etkili"
+      ],
+      [
+       "Otomobil + otomobil",
+       "KTK 89: bedensel zararda kusur, malda kusur ya da bozukluk"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yalnız yardımcısı ya da işçisi zarara katkıda bulunan mağdurun tazminatı da indirilebilir (66, 116 kıyasen). Kusursuz sorumlular arasında hâkim hakkaniyetle böler; **eklenen kusuru** olan daha çok öder."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k45",
+     "ad": "Rücu ve karşılıklı sorumluluk"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 13",
+   "b": "b2",
+   "baslik": "Ehliyetsiz operatör",
+   "olay": "(A), duvar ustası (B) ile bahçe duvarının yıkılıp yapılması için anlaşır. (B), maliyeti düşürmek için iş makinesi ehliyeti olmayan (C)'yi yıkıma sokar; (C) emir ve talimatı (B)'den alır. 29.04.2014'te (C) hatalı manevrayla (D)'nin park hâlindeki otomobiline çarpar. (D), (B)–(C) ilişkisini yaklaşık altı ay sonra öğrenir ve 02.05.2016'da (B)'ye dava açar. (B) sorumlu olmadığını ve zamanaşımını ileri sürer.",
+   "sorular": [
+    {
+     "s": "(D)'nin zararından kim, neden sorumlu?",
+     "kural": "Fail 49/1; adam çalıştıran 66/1: bağımlılık ve işlevsel bağ; teselsül 61.",
+     "uygula": "(C) hatalı manevrayla mala zarar verdi; işi (B)'nin emri altında yapıyordu.",
+     "sonuc": "(C) 49'a, (B) 66'ya göre müteselsilen sorumludur.",
+     "dikkat": ""
+    },
+    {
+     "s": "(B)'nin savunmaları isabetli mi?",
+     "kural": "66/2 özen kanıtı; 72/1: öğrenmeden 2, fiilden 10 yıl.",
+     "uygula": "Ehliyetsiz kişiyi seçmek özensizliktir. 2 yıl, (B)'nin çalıştıran olduğunun öğrenildiği Ekim 2014 dolayında başlar; dava Mayıs 2016'dadır.",
+     "sonuc": "İkisi de isabetsizdir. (B) ancak özen gösterseydi de zararın doğacağını ispatlayarak kurtulabilir.",
+     "dikkat": "Olaydan 2 yıl 3 gün geçmiş olması tuzaktır. Ortada işletme olmadığından 66/3 uygulanmaz."
+    },
+    {
+     "s": "(C) duvarın sağlam bölümünü de yıkarsa (A) kime başvurur?",
+     "kural": "İfa yardımcısı 116/1; 66 ile yarışma.",
+     "uygula": "(A) ile (B) arasında sözleşme vardır; (C) yardımcıdır.",
+     "sonuc": "(C) 49; (B) 116 ya da 66. (A) dilediği sebebe dayanır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Ehliyetsizi seçen kurtulamaz; süre öğrenmeyle başlar."
+  },
+  {
+   "id": "h2",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 14",
+   "b": "b4",
+   "baslik": "Bakımsız boş bina",
+   "olay": "(A)'nın beş katlı binası boştur. (A) çatı ve cam gibi acil işleri yapar, atık su borusu temizliğini erteler. 25.10.2015'te tıkalı boru sağanakta taşar, su elektrik tesisatına akar; yangın (B)'nin iş yerine sıçrar. (A), 16.11.2015'te binayı (C)'ye satar ve tescil yapılır. (B), 18.01.2016'da (A)'ya dava açar; (A) davanın (C)'ye açılması gerektiğini söyler.",
+   "sorular": [
+    {
+     "s": "(B) kime başvurur?",
+     "kural": "69/1: bakım eksikliği + uygun illiyet; sorumlu, zarar anındaki malik.",
+     "uygula": "Boru temizlenmediği için taştı ve yangını doğurdu. O gün malik (A) idi.",
+     "sonuc": "(A)'ya. (C) bu zarardan sorumlu değildir; süre de dolmamıştır.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) nasıl savunabilir, başarılı olur mu?",
+     "kural": "Kurtuluş kanıtı yok; yalnız eksikliğin yokluğu ya da illiyetin kesilmesi.",
+     "uygula": "Eksiklik ve bağ sabittir. (A) temizliği bile bile ertelemiştir: ek kusuru vardır.",
+     "sonuc": "Başarılı olamaz. Mücbir sebep olsaydı bile ek kusuru buna dayanmasını engellerdi.",
+     "dikkat": "Ek kusur sorumluluğu kusur sorumluluğuna çevirmez."
+    },
+    {
+     "s": "Binada (D)'nin intifa hakkı olsaydı?",
+     "kural": "69/2: bakım eksikliğinden malikle müteselsil.",
+     "uygula": "Zarar bakım eksikliğindendir.",
+     "sonuc": "(D), (A) ile birlikte müteselsilen sorumlu olurdu.",
+     "dikkat": "Yapım bozukluğu olsaydı (D) sorumlu olmazdı."
+    }
+   ],
+   "akil": "O gün tapu kimdeyse o öder; intifacı yalnız bakımdan."
+  },
+  {
+   "id": "h3",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 15",
+   "b": "b6",
+   "baslik": "Direksiyon kilitlendi",
+   "olay": "(A), babası (B)'nin otomobilini gezi için ödünç alır. Hidrolik direksiyon arızalanır, araç direğe vurup (C)'nin park hâlindeki aracına çarpar.",
+   "sorular": [
+    {
+     "s": "(B), (C)'nin araç zararından sorumlu mu?",
+     "kural": "KTK 85/1; işleten araç sahibidir (KTK 3); 61.",
+     "uygula": "Aracın sahibi (B)'dir, araç işletilirken bir şey zarara uğramıştır.",
+     "sonuc": "Sorumludur; sürücü (A) ile müteselsil. (C) birine ya da ikisine birden başvurur.",
+     "dikkat": "Araç bir teşebbüse bağlı değildir."
+    },
+    {
+     "s": "(B) kurtulabilir mi?",
+     "kural": "KTK 86: önce kusursuzluk ve bozukluğun kazayı etkilememesi, sonra mücbir sebep ya da ağır kusur.",
+     "uygula": "Kazayı direksiyon arızası doğurdu; ilk aşama geçilemez.",
+     "sonuc": "Kurtulamaz. (C)'nin kusuru olmadığından indirim de yapılmaz.",
+     "dikkat": "Özen ya da kusursuzluk tek başına kurtarmaz."
+    }
+   ],
+   "akil": "Araç bozuksa ilk kapıda kalırsın."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay II (09.12.2026)",
+   "b": "b8",
+   "baslik": "Köpek, kırık basamak, çok sorumlu",
+   "olay": "(E)'nin bağlamadığı köpeği (K), kiracı (F)'ye koşar. (F) kaçarken apartman merdiveninin kırık basamağına basıp düşer ve yaralanır (okul pratiğinin üçüncü sorusundaki varsayım).",
+   "sorular": [
+    {
+     "s": "(F) zararının tamamını kimden isteyebilir?",
+     "kural": "67; 69 (bakım eksikliği); kira sözleşmesi; 61.",
+     "uygula": "Kaçış olağan akışa uygundur, illiyet kesilmez. Kırık basamak bakım eksikliğidir.",
+     "sonuc": "(E), kat malikleri ve sözleşmeye göre kiraya veren müteselsil sorumludur; (F) tamamını dilediğinden ister.",
+     "dikkat": ""
+    },
+    {
+     "s": "Tamamını ödeyen kat maliki (E)'ye dönebilir mi?",
+     "kural": "62: kusurun ağırlığı ve tehlikenin yoğunluğu; rücuda teselsül yok; 73.",
+     "uygula": "(E) köpeği bağlamamış, malikler basamağı onartmamıştır.",
+     "sonuc": "Döner, ama (E)'nin payı kadar; oranı hâkim belirler. Süre tam ödemeden 2 / 10 yıl.",
+     "dikkat": "İkinci soru, okul olayına uygulanmış not kuralıdır."
+    }
+   ],
+   "akil": "Dışarıda tamamı, içeride payı."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Taşıma şirketi",
+   "b": "b7",
+   "baslik": "Kamyonetteki eşya, yoldaki otomobil",
+   "olay": "(B) şirketi, (A)'nın eşyasını kamyonetle taşır. Şoför (K), park hâlindeki (A)'nın otomobiline çarpar. Eşya zarar görür, otomobil hasarlanır, eşya geç ulaşır.",
+   "sorular": [
+    {
+     "s": "(A) hangi zarar için hangi hükme dayanır?",
+     "kural": "Her kalem ayrı nitelendirilir: 66, 116, 60.",
+     "uygula": "Otomobil sözleşmenin konusu değildir; taşınan eşya hem sözleşme hem mülkiyet konusudur; gecikmede genel davranış kuralı ihlali yoktur.",
+     "sonuc": "Otomobil: 66. Eşya hasarı: 66 ile 116 yarışır. Gecikme: yalnız 116.",
+     "dikkat": "KTK 85 şartları da varsa otomobil için özel hüküm olarak o uygulanır."
+    },
+    {
+     "s": "Yarışmada hangisi elverişli?",
+     "kural": "66: özen kanıtı var, 2 / 10 yıl. 116: özen kanıtı yok, 10 yıl.",
+     "uygula": "(B) şoförünü iyi seçip denetlediğini ispatlayabilir.",
+     "sonuc": "Eşya için 116 daha elverişlidir; hâkim 60'a göre en iyi giderimi sağlayanı seçer.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Otomobil 66, eşya ikisi, gecikme 116."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · At arabası ve kamyon",
+   "b": "b7",
+   "baslik": "Kiralık at arabası",
+   "olay": "(B), (A)'dan kiraladığı at arabasını sürücü (S)'ye verir. (S), kurallara uymayan (C)'nin kamyonuyla çarpışır, araba zarar görür. (A), zamanaşımını yalnız (B)'ye karşı keser, sonra (S)'yi ibra eder.",
+   "sorular": [
+    {
+     "s": "(A) kimden, neye dayanarak ister?",
+     "kural": "61: aynı zarardan çeşitli sebeplerle sorumluluk.",
+     "uygula": "(B) kira sözleşmesi (316, 116), (S) haksız fiil (49), (C) işleten (KTK 85).",
+     "sonuc": "Tamamını her birinden isteyebilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kesilme ve ibra kimi etkiler?",
+     "kural": "155/1 ve 166/3.",
+     "uygula": "Farklı sebeplerle sorumluluk da müteselsildir.",
+     "sonuc": "Kesilme üçüne de etkilidir. İbra, (S)'nin iç payı kadar (B) ve (C)'yi de kurtarır.",
+     "dikkat": "Eski BK'da farklı sebepte kesilme ötekine etki etmezdi."
+    },
+    {
+     "s": "Ödeyen (B) kime döner?",
+     "kural": "62 ve 73.",
+     "uygula": "Oranı hâkim kusura ve tehlikeye göre belirler.",
+     "sonuc": "Payı aşan kısım için ötekilere payları oranında; halef de olur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Say, topla, kes, böl, dön."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Pratik kitabı · Olay 13 · Soru 2",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(B)'nin çalışanı 29.04.2014'te (D)'nin aracına çarpar. (D), (B)'nin adam çalıştıran olduğunu altı ay sonra öğrenir ve 02.05.2016'da dava açar.",
+   "s": "(B)'ye karşı istem zamanaşımına uğradı mı?",
+   "c": [
+    {
+     "x": "Uğramıştır. [[İki yıllık süre haksız fiilin işlendiği günde başlar]] ve 29.04.2016'da dolmuştur; dava üç gün geç açıldığından (B)'nin def'i kabul edilir.",
+     "d": false,
+     "n": "2 yıl fiilden değil, zararın ve yükümlünün öğrenilmesinden başlar."
+    },
+    {
+     "x": "Uğramamıştır, çünkü [[çalışanın fiili suç oluşturuyorsa uzun ceza zamanaşımı (B)'ye karşı da uygulanır]]; 72/1'in son cümlesi bütün sorumlulara etkilidir.",
+     "d": false,
+     "n": "Ceza zamanaşımı yalnız suçu işleyene uygulanır, çalıştırana uygulanmaz."
+    },
+    {
+     "x": "Uğramamıştır. İki yıl, zararla birlikte (B)'nin adam çalıştıran olduğu öğrenilince başlar; bu, Ekim 2014 dolayıdır. On yıl da dolmamıştır (72/1).",
+     "d": true,
+     "n": "Sürenin yükümlüyü öğrenmeyle başladığını tarihle gösterir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Pratik kitabı · Olay 13 · Soru 2",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Duvar ustası (B), makine ehliyeti olmayan (C)'ye ayrıntılı talimat verir ve başında durur. (C) yine de üçüncü kişiye zarar verir.",
+   "s": "(B) özen kanıtıyla kurtulur mu?",
+   "c": [
+    {
+     "x": "Kurtulamaz. Özen; seçme, talimat, gözetim ve denetimin hepsinde gösterilmelidir. Ehliyetsizi seçen (B), talimatla bu eksiği kapatamaz (66/2).",
+     "d": true,
+     "n": "Üç özenin birlikte arandığını uygular."
+    },
+    {
+     "x": "Kurtulur. [[Talimat vermiş ve işi başında denetlemiş olması zararı önlemek için gereken özeni gösterir]]; (C)'nin manevra hatası artık yalnız onun kusurudur.",
+     "d": false,
+     "n": "Seçmede özen yoksa öteki özenler kurtarmaz."
+    },
+    {
+     "x": "Kurtulamaz, çünkü [[(B) çalışma düzeninin elverişli olduğunu da ispatlamalıdır (66/3)]]; tek başına çalışan bir usta için de bu kanıt ayrıca aranır.",
+     "d": false,
+     "n": "66/3 işletmeler içindir; asıl sebep seçimdeki özensizliktir."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Pratik kitabı · Olay 14 · Soru 1",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Bakım eksikliğinden çıkan yangın komşu (B)'nin iş yerini yakar. Bir ay sonra bina (C)'ye satılır; (B) iki ay sonra dava açar.",
+   "s": "Dava kime açılmalı?",
+   "c": [
+    {
+     "x": "(C)'ye. [[Yapı malikinin sorumluluğu mülkiyete bağlı olduğundan binayla birlikte yeni malike geçer]]; (A) tescille birlikte malik sıfatını yitirmiştir.",
+     "d": false,
+     "n": "Sorumluluk binayla geçmez; zarar anındaki malik sorumludur."
+    },
+    {
+     "x": "(A)'ya. 69'a göre sorumlu, zararın doğduğu andaki maliktir. Eksiklik onun döneminde yangına yol açmıştır; sonraki satış sorumluluğunu ortadan kaldırmaz.",
+     "d": true,
+     "n": "Sorumluyu zarar anına göre belirler."
+    },
+    {
+     "x": "(A) ile (C)'ye birlikte. [[Eski ve yeni malik, bakım eksikliğinden 69/2'ye göre müteselsilen sorumludur]]; (B) zararının tamamını dilediğinden isteyebilir.",
+     "d": false,
+     "n": "69/2 intifa ve oturma hakkı sahipleri içindir, sonraki malik için değil."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Pratik kitabı · Olay 15 · Soru 2",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bakımı düzenli yapılan araçta seyir hâlindeyken direksiyon kilitlenir ve park hâlindeki araca çarpılır.",
+   "s": "İşleten kurtulabilir mi?",
+   "c": [
+    {
+     "x": "Kurtulur. [[Bakımı düzenli yaptırdığını ispatlayan işleten gerekli özeni göstermiştir]]; beklenmeyen arıza onun kusuru sayılmaz ve sorumluluk doğmaz.",
+     "d": false,
+     "n": "Tehlike sorumluluğunda özen ispatı kurtarmaz."
+    },
+    {
+     "x": "Kurtulur. [[Ani direksiyon arızası mücbir sebeptir ve illiyet bağını keser]]; KTK 86 uyarınca işleten ile sürücünün sorumluluğu birlikte sona erer.",
+     "d": false,
+     "n": "Araçtaki bozukluk mücbir sebep değildir, tersine kurtuluşu engeller."
+    },
+    {
+     "x": "Kurtulamaz. KTK 86 önce bozukluğun kazayı etkilemediğinin ispatını ister. Kaza arızadan doğduğundan ikinci aşamaya hiç geçilmez.",
+     "d": true,
+     "n": "İki aşamayı sırayla uygular."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Genel II notu · Kusursuz sorumluluk · TBK 71",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Bir lokantanın mutfağında tüp patlar, müşteri yaralanır. Aynı hafta tüp dolum tesisinin deposunda da patlama olur, komşular yaralanır.",
+   "s": "TBK 71 hangisinde uygulanır?",
+   "c": [
+    {
+     "x": "Yalnız dolum tesisinde. 71, niteliği gereği önemli tehlike taşıyan işletme arar. Lokantadaki tüp piyasaya çıkmış üründür; orada üretici sorumluluğu vardır.",
+     "d": true,
+     "n": "İşletmeye özgü tehlike ile ürün zararını ayırır."
+    },
+    {
+     "x": "İkisinde de. [[Tüp gaz başlı başına tehlikeli bir madde olduğundan onu bulunduran her işletme 71 kapsamındadır]]; lokanta sahibi de özen kanıtı getiremeden sorumlu olur.",
+     "d": false,
+     "n": "Tek bir tehlikeli eşya işletmeyi tehlikeli yapmaz."
+    },
+    {
+     "x": "Hiçbirinde. [[İzinle çalışan işletmelerin zararından 71'e göre sorumluluk doğmaz]]; ikisi de ruhsatlı olduğundan yaralananlar kusuru ispatlamak zorundadır (49).",
+     "d": false,
+     "n": "İzin sorumluluğu kaldırmaz; 71/4 bu durumda da denkleştirme tanır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Okul Pratiği 5 · Olay II (09.12.2026)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(H), işvereninin köpeğini her gün gezdirir. Gezinti sırasında tasmayı bırakır, köpek (F)'yi ısırır.",
+   "s": "Kim, hangi hükme göre sorumlu?",
+   "c": [
+    {
+     "x": "Yalnız köpeğin sahibi 67'ye göre sorumludur. [[Hayvan bulunduran, hayvanın malikidir]]; (H) yalnız emir altında çalışan bir yardımcı olduğundan zarardan sorumlu tutulmaz.",
+     "d": false,
+     "n": "Bulunduran mülkiyete göre değil fiilî egemenliğe göre belirlenir."
+    },
+    {
+     "x": "(H) 67'ye göre, onu çalıştıran sahip 66'ya göre sorumludur. Gezinti sırasında fiilî egemenlik (H)'dedir; ikisi (F)'ye karşı müteselsildir (61).",
+     "d": true,
+     "n": "Bulundurma ile çalıştırma ilişkisini ayırıp teselsülü kurar."
+    },
+    {
+     "x": "(H) 49'a, sahip 71'e göre sorumludur. [[Köpek tehlike arz ettiğinden sahibinin sorumluluğu tehlike esasına dayanır]] ve sahip özen kanıtı getiremez.",
+     "d": false,
+     "n": "67 özen sorumluluğudur; 71 işletmeler içindir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Genel II notu · Birden çok sorumlu · Nr. 857",
+   "b": "b7",
+   "zor": 2,
+   "olay": "(B1) ve (B2), (A)'nın 10.000 TL zararından eşit payla müteselsil sorumludur. (A), (B1)'i ibra eder.",
+   "s": "(A), (B2)'den ne kadar isteyebilir?",
+   "c": [
+    {
+     "x": "10.000 TL. [[İbra yalnız tarafları arasında hüküm doğurur]]; müteselsil sorumlu (B2) borcun tamamından sorumlu kalır ve sonra (B1)'e payı için rücu eder.",
+     "d": false,
+     "n": "166/3: ibra, iç pay oranında ötekini de kurtarır."
+    },
+    {
+     "x": "Hiçbir şey. [[Müteselsil borçlulardan birinin ibrası borcu bütün borçlular için sona erdirir]]; (A) alacağından tümüyle vazgeçmiş sayılır ve (B2) de kurtulur.",
+     "d": false,
+     "n": "İbra ötekini yalnız ibra edilenin payı kadar kurtarır."
+    },
+    {
+     "x": "5.000 TL. İbra, ibra edilen (B1)'in iç ilişkideki payı oranında (B2)'yi de borçtan kurtarır (166/3). Paylar eşit olduğundan geriye yarısı kalır.",
+     "d": true,
+     "n": "Kuralı ve hesabı birlikte yazar."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "kaynak": "Okul Pratiği 5 · Olay I (09.12.2026)",
+   "b": "b8",
+   "zor": 2,
+   "olay": "(A) A.Ş., vinç operatörü (C)'nin dikkatsizliği yüzünden (D)'ye tazminatın tamamını öder. (A), (C)'yi yeterince denetlememiştir.",
+   "s": "(A), (C)'ye ne ölçüde dönebilir?",
+   "c": [
+    {
+     "x": "Tamamı için döner. [[Zararı doğuran kusur (C)'ye ait olduğundan yük iç ilişkide bütünüyle ondadır]]; adam çalıştıran kusursuz sorumlu olduğu için pay üstlenmez.",
+     "d": false,
+     "n": "Rücu, çalışanın bizzat sorumlu olduğu ölçüyle sınırlıdır; çalıştıranın eklenen kusuru da gözetilir."
+    },
+    {
+     "x": "Kısmen döner: (C)'nin bizzat sorumlu olduğu ölçüde (66/4). Hâkim kusurun ağırlığına ve denetim eksiğine bakar. Süre tam ödemeden 2, her hâlde 10 yıldır (73).",
+     "d": true,
+     "n": "Ölçüyü, hâkimin takdirini ve süreyi yazar."
+    },
+    {
+     "x": "Dönemez. [[66 adam çalıştırana işletme riskini yüklediğinden ödenen tazminat işçiden istenemez]]; (C) yalnız (D)'ye karşı doğrudan sorumludur.",
+     "d": false,
+     "n": "66/4 rücu hakkını açıkça tanır, yalnız sınırlar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 13",
+   "b": "b2",
+   "on": "66'da mağdur hangi iki bağı ispatlar?",
+   "arka": [
+    "**Bağımlılık**: emir ve talimat altında",
+    "**İşlevsel bağ**: zarar iş görülürken"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 13",
+   "b": "b2",
+   "on": "Ehliyetsiz operatöre iyi talimat veren usta kurtulur mu?",
+   "arka": [
+    "**Hayır**: seçmede özen yok",
+    "Tek yol: özenle de zararın doğacağını ispat"
+   ],
+   "hatirla": "Ehliyetsizi seçen kurtulamaz."
+  },
+  {
+   "id": "k3",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 13",
+   "b": "b2",
+   "on": "Çalıştırana karşı 2 yıl ne zaman başlar?",
+   "arka": [
+    "Zararı **ve** onun **çalıştıran** olduğunu öğrenince",
+    "Ceza zamanaşımı ona uygulanmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 13",
+   "b": "b7",
+   "on": "Yıkım işçisi iş sahibinin sağlam duvarını da yıktı. Usta hangi sebeplerle sorumlu?",
+   "arka": [
+    "**116 ve 66 yarışır**; iş sahibi seçer",
+    "İşçi: 49"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 14",
+   "b": "b4",
+   "on": "Yangından sonra satılan binada kim sorumlu?",
+   "arka": [
+    "**Zarar anındaki** malik"
+   ],
+   "hatirla": "Yangın anında tapu kimdeyse."
+  },
+  {
+   "id": "k6",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 14",
+   "b": "b4",
+   "on": "Malik “bakıma özen gösterdim” diyerek kurtulur mu?",
+   "arka": [
+    "**Hayır**: 69'da kurtuluş kanıtı yok",
+    "Eksikliğin yokluğu ya da illiyetin kesilmesi; ek kusur bunu da kapatır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 14",
+   "b": "b4",
+   "on": "İntifa hakkı sahibi neden sorumlu?",
+   "arka": [
+    "Yalnız **bakım eksikliği**, malikle müteselsil (69/2)",
+    "Yapım bozukluğunda sorumlu değil"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 15",
+   "b": "b6",
+   "on": "İşletenin kurtuluşunda iki aşama?",
+   "arka": [
+    "1: kusur yok + **bozukluk** kazayı etkilemedi",
+    "2: mücbir sebep ya da **ağır kusur**"
+   ],
+   "hatirla": "Önce temiz ol, sonra dış sebep göster."
+  },
+  {
+   "id": "k9",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 15",
+   "b": "b6",
+   "on": "Ödünç verilen araçla kaza: sürücü ve sahip?",
+   "arka": [
+    "Sürücü **49**, sahip **KTK 85**",
+    "Müteselsil (61)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay II (09.12.2026)",
+   "b": "b8",
+   "on": "Köpekten kaçıp kırık basamakta düşen, tamamını kimden ister?",
+   "arka": [
+    "Köpek sahibi (67), kat malikleri (69), kiraya veren: **her birinden**",
+    "İçeride hâkim böler (62)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay I (09.12.2026)",
+   "b": "b8",
+   "on": "İşveren işçiye ne ölçüde rücu eder?",
+   "arka": [
+    "**Bizzat sorumlu olduğu ölçüde** (66/4)",
+    "Kısmi olabilir; 73: 2 / 10 yıl"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · Taşıma şirketi",
+   "b": "b7",
+   "on": "Taşınan eşya hasarı, çarpılan otomobil, gecikme: dayanaklar?",
+   "arka": [
+    "Eşya: **66 + 116**",
+    "Otomobil: **66**",
+    "Gecikme: **116**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · At arabası ve kamyon",
+   "b": "b7",
+   "on": "Zamanaşımı bir sorumluya karşı kesildi. Ötekiler?",
+   "arka": [
+    "**Hepsine** karşı kesilir (155/1)",
+    "Sebepler farklı olsa da"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Genel II notu · Kusursuz sorumluluk",
+   "b": "b1",
+   "on": "59 ile 65'in farkı?",
+   "arka": [
+    "59: **geçici** kayıp, kusur karinesi, tam",
+    "65: ayırt etme gücü yok, **hakkaniyet**, tam ya da kısmi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Genel II notu · Kusursuz sorumluluk",
+   "b": "b3",
+   "on": "Telleri keserek giren hırsızı köpek ısırdı. Sahip?",
+   "arka": [
+    "Özenini ispatlayıp **kurtulur** (67/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Genel II notu · Kusursuz sorumluluk",
+   "b": "b5",
+   "on": "71'de “önemli tehlike” ölçüsü?",
+   "arka": [
+    "**Uzman özenine** rağmen **sık ya da ağır** zarar doğurmaya elverişlilik",
+    "İşletme şart"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Genel II notu · Kusursuz sorumluluk",
+   "b": "b4",
+   "on": "69 ile 70 farkı?",
+   "arka": [
+    "69: zarar doğdu, **bozukluk** şart, tazminat",
+    "70: zarar tehlikesi, bozukluk şart değil, **önlem**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "tur": "not",
+   "kaynak": "Genel II notu · Birden çok sorumlu",
+   "b": "b7",
+   "on": "60'ın iki istisnası?",
+   "arka": [
+    "Zarar gören **aksini ister**",
+    "**Kanunda aksi** öngörülür (KTK 85 varken 66 yok)"
+   ],
+   "hatirla": ""
+  }
+ ]
+}
