@@ -240,6 +240,10 @@
      "p": "idare-k1",
      "id": "ik011",
      "cap": "Merkezden yönetim teşkilatı"
+    },
+    {
+     "t": "p",
+     "x": "İki idare arasındaki ilişkiyi yazarken önce tüzel kişilik sayısına bak: tek tüzel kişi → hiyerarşi; ayrı tüzel kişiler → idari vesayet."
     }
    ],
    "kanun": [
@@ -250,14 +254,39 @@
     }
    ],
    "karistirma": [
-    "EPDK'yı merkeze koyup Bakanlıkla arasında hiyerarşi görmek tipik hatadır: ayrı tüzel kişidir, bağ vesayettir."
+    "EPDK'yı merkeze koyup Bakanlıkla arasında hiyerarşi görmek tipik hatadır: ayrı tüzel kişidir, bağ vesayettir.",
+    "Çıkmış vize 6: hiyerarşi aynı tüzel kişi içinde, idari vesayet ayrı tüzel kişiler arasında olur; EPDK'yı hiyerarşiyle merkeze yerleştirme."
    ],
    "kanca": "Merkez: hiyerarşi. Yerinden: vesayet.",
    "sinav": "Çıkmış vize 5: her idarenin yeri ayrı 5 puan. Valilik için yalnız “merkezden yönetim” yazan tam puan alamadı; “taşra teşkilatı” da yazılmalı.",
    "yokla": {
     "q": "EPDK teşkilatın neresindedir?",
     "c": "Bağımsız idari otorite; hizmet bakımından yerinden yönetim kuruluşu."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Bir kuruluşu yerine koymak için iki soru sor: **ayrı kamu tüzel kişiliği** var mı, merkezin **hiyerarşisi** içinde mi? Ayrı kişilik varsa yerinden yönetimdir ve merkezle ilişkisi **vesayet**tir."
+    },
+    {
+     "t": "p",
+     "x": "**EPDK** örneği: teknik uzmanlık isteyen alanda merkezden bağımsız çalışmak için kurulmuş **bağımsız idari otorite**dir (SPK, BDDK gibi); kendi tüzel kişiliği olduğu için **hizmet bakımından yerinden yönetim** kuruluşudur."
+    },
+    {
+     "t": "p",
+     "x": "Yerinden yönetimin tanımı: karar alma ve uygulama yetkisinin, merkez dışında **bağımsız tüzel kişiliği** olan idarelere verilmesi (**ademi merkeziyet**)."
+    },
+    {
+     "t": "p",
+     "x": "Ayrım kadro tartışmasına da uzanır: AYM, kadroların CBK ile ihdasını öngören 2 sayılı CBK m.5/1'e yönelik iptal talebini reddetmiş; kadroyu **teşkilatlanma** ile bağlantılı saymıştır (dört üye kanun aramıştır)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "idare-k1",
+     "ad": "Teşkilat"
+    }
+   ]
   },
   {
    "id": "b2",
@@ -323,7 +352,31 @@
    "yokla": {
     "q": "Kanunla yetki genişliğine sahip bölge valiliği kurulabilir mi?",
     "c": "Hayır; AY 126 yetki genişliğini yalnız iller için öngörür."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Yetki genişliği** (tevsii mezuniyet) merkezden yönetimin sakıncalarına çaredir: bir bölge veya hizmetin başındaki görevliye **merkez adına** karar alma ve uygulama yetkisi verilir. Yetki yer değiştirir ama **tüzel kişilik** değişmez."
+    },
+    {
+     "t": "p",
+     "x": "Bölge kuruluşları için yetki genişliği gerekçede yer almış, ancak m.126 metnine girmemiştir. 1961 AY m.115 \"**belli** kamu hizmetleri\" dediği için genel valilik mümkün değildi; 1982 metni genel ifade kullandığından, yetki genişliğine anayasal çözüm getirilirse **genel valilik** düşünülebilir."
+    },
+    {
+     "t": "p",
+     "x": "Devir ile karıştırmamak için Cumhurbaşkanlığı örneği: Cumhurbaşkanı yetkisinin bir kısmını sınırlarını **yazılı** belirterek astlarına devreder; yetki genişliğinde ise yetki doğrudan valiye tanınmıştır."
+    },
+    {
+     "t": "ornek",
+     "x": "Vali merkeze danışmadan bir karar alır: karar merkez adınadır, Devlet tüzel kişiliğine mal olur ve vali hiyerarşi altında kalır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "idare-k1",
+     "ad": "Teşkilat"
+    }
+   ]
   },
   {
    "id": "b3",
@@ -370,7 +423,35 @@
    "yokla": {
     "q": "Hizmet bakımından yerinden yönetimin bir sakıncası?",
     "c": "Ayrı usuller bütçe ve muhasebe birliğini bozar."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Tartışma sorusunda her yararın karşısına bir sakıncayı bağla; tek yön yazmak eksik kalır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Merkezden yönetim:** birlik ve eşit hizmet sağlar; ama uzaktan karar, **halka duyarsızlık** ve gecikme doğurur. İlacı **yetki genişliği**dir.",
+      "**Yer bakımından yerinden yönetim:** demokrasi ve katılım sağlar; aşırılaşırsa bölgesel eşitsizlik ve birlik sorunu doğar. İlacı **idari vesayet**tir.",
+      "**Hizmet bakımından yerinden yönetim:** uzmanlık ve hız sağlar, ayrı kişilik bağış çeker; ama **bütçe düzenini** bozar, israfa ve **reform güçlüğüne** yol açabilir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hizmetin nereye bırakılacağı **niteliğine** bağlıdır: **eğitim** gibi ülkede **eşit sunulması** gereken işlerde merkez; mahallî ve ortak ihtiyaçlarda yerel yönetim öne çıkar. **Birden fazla ili** ilgilendiren işler merkezce üstlenilebilir (1921 AY bu ölçütü kullanmıştır)."
+    },
+    {
+     "t": "ornek",
+     "x": "Kent içi temizlik yerelde, millî savunma merkezde kalır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "idare-k1",
+     "ad": "Teşkilat"
+    }
+   ]
   },
   {
    "id": "b4",
@@ -438,7 +519,31 @@
    "yokla": {
     "q": "Yardımcı kuruluşlar CB'nin hiyerarşisinde midir?",
     "c": "Hayır; tüzel kişiliksiz ama bağımsız organlardır."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Merkez teşkilatında **hiyerarşi** makamların aşağıdan yukarıya derece derece bağlanıp tepedeki yetkiliye tabi olmasıdır (**ast-üst ilişkisi**). 2017'den sonra tepe tektir."
+    },
+    {
+     "t": "p",
+     "x": "**Cumhurbaşkanlığı** teşkilatı: **Makam**, **İdari İşler Başkanlığı**, **Politika Kurulları**, **Bakanlıklar**, m.521 **kurul ve komisyonları** (Kültür Varlıklarını Koruma Yüksek Kurulu, Asgari Ücret Tespit Komisyonu gibi) ve **Ofisler**. **Ofisler tüzel kişidir**; politika kurulları ve yardımcı kuruluşlar değildir."
+    },
+    {
+     "t": "p",
+     "x": "Bakanlıklar artık Devlet tüzel kişiliğini temsil eden organ olarak görülmez; **Bakan (m.503)** bakanlığın **en üst amiri**dir ve bağlı, ilgili, ilişkili kuruluşları denetler. **Müsteşarlık** kaldırılmıştır; yazara göre **kurum hafızası** için liyakatle korunmalıydı. Bakanlık sayısı ders notunun ikincil kaynaklı güncellemesine göre 73 ve 85 sayılı CBK'larla **17**'ye çıkmıştır (teyit edin)."
+    },
+    {
+     "t": "p",
+     "x": "Teşkilatlanmada 2017 değişikliğiyle **TBMM büyük ölçüde devre dışı** kalmış, yetki Cumhurbaşkanına geçmiştir. Yazar **kararnamenin** hızlı ama hataya açık olduğunu, zorunlu olmadıkça kullanılmaması gerektiğini savunur."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "idare-k1",
+     "ad": "Teşkilat"
+    }
+   ]
   },
   {
    "id": "b5",
@@ -511,7 +616,31 @@
    "yokla": {
     "q": "360 hangi aşamanın sayısıdır?",
     "c": "Soruşturma açılması; üye tamsayısının beşte üçü, gizli oy."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Sorumluluk rejimi seçim usulüyle birlikte okunur. Seçimde ilk turda geçerli oyların **salt çoğunluğu** aranır; sağlanmazsa **ikinci pazar** ilk iki aday yarışır. Tek aday kalırsa oylama **referandum** biçiminde yapılır; salt çoğunluk çıkmazsa yalnız Cumhurbaşkanı seçimi yenilenir. Adaylık için (m.101) **40 yaş**, **yükseköğrenim** ve milletvekili seçilme yeterliği gerekir."
+    },
+    {
+     "t": "p",
+     "x": "Hakkında soruşturma açılan Cumhurbaşkanı **seçim kararı alamaz**."
+    },
+    {
+     "t": "p",
+     "x": "**Hukuki sorumluluk:** görevle ilgili işlemlere **iptal davası**, zararlara **tam yargı davası** açılır ve idare **rücu** edebilir. Görevle ilgisiz işlemlerde de m.10 eşitlik gereği hukuki sorumluluk vardır; kişiliği kutsal ve dokunulmaz sayılmamıştır."
+    },
+    {
+     "t": "p",
+     "x": "Tarihî arka plan: AYM 2007'de m.102'deki \"üye tamsayısının üçte iki çoğunluğu\"nu **toplantı yeter sayısı** sayarak ilk turu iptal etmiş (E.2007/45); ardından 5678 sayılı Kanunla halk seçimine geçilmiştir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "idare-k1",
+     "ad": "Teşkilat"
+    }
+   ]
   },
   {
    "id": "b6",
@@ -569,14 +698,43 @@
     }
    ],
    "karistirma": [
-    "Vali hem merkezin temsilcisi hem il özel idaresinin başıdır; iki sıfatı karıştırma."
+    "Vali hem merkezin temsilcisi hem il özel idaresinin başıdır; iki sıfatı karıştırma.",
+    "Çıkmış vize 5: valilik için yalnız \"merkezden yönetim\" yazan tam puan alamadı; \"taşra teşkilatı\" da yazılmalı."
    ],
    "kanca": "Coğrafya, ekonomi, hizmet.",
    "sinav": "Doğru–yanlış: “Bölge teşkilatının başındaki yönetici de yetki genişliğine sahiptir.” Yanlış.",
    "yokla": {
     "q": "İl kurulması neden CBK ile olmaz?",
     "c": "İl ve ilçe kurulması kanunla olur; KHK ile kurulması da AYM'ce Anayasaya aykırı bulunmuştur."
-   }
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Taşra, merkezin **mülki idare taksimatı** içindeki uzantısıdır; başındakiler **mülki amir**dir (vali, kaymakam). Ayrı tüzel kişilikleri yoktur; il özel idaresi ile karıştırma: aynı il hem merkezin taşra birimi hem de ayrı tüzel kişili bir mahallî idaredir."
+    },
+    {
+     "t": "p",
+     "x": "**Bucaklar**, 1 sayılı CBK m.509 saymadığı için **fiilen kaldırılmıştır**."
+    },
+    {
+     "t": "p",
+     "x": "Taşradaki her kuruluş aynı yere bağlanmaz: kimi **valiye**, kimi **kaymakama**, kimi **doğrudan merkeze** bağlıdır. Bölge kuruluşu birden çok ili kapsar ama **yetki genişliği** kullanmaz."
+    },
+    {
+     "t": "p",
+     "x": "Güncel AYM örneği: 2025'te kanunla kurulmuş Türkiye Adalet Akademisinin **kadrolarının CBK ile** belirlenmesi Anayasaya aykırı bulunmamıştır."
+    },
+    {
+     "t": "ornek",
+     "x": "Olayda \"Valilik karar aldı\" deniyorsa yalnız \"merkezden yönetim\" deme: **merkezden yönetimin taşra teşkilatı** de; karar Devlet tüzel kişiliğine aittir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "idare-k1",
+     "ad": "Teşkilat"
+    }
+   ]
   }
  ],
  "hap": [
