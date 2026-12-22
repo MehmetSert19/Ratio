@@ -1,0 +1,1277 @@
+{
+ "id": "d6",
+ "no": 6,
+ "ad": "Bitişik bölge, kıta sahanlığı, MEB",
+ "alt": "20 mil açıktaki bir teknenin ne yaptığına bakıp hangi rejimin uygulandığını ve müdahalenin uygun olup olmadığını söyleyebileceksin.",
+ "dk": 55,
+ "agirlik": 3,
+ "konular": [
+  15,
+  16,
+  17
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Sigara, midye, balık",
+   "x": "Aynı tekne, aynı nokta: kıyıdan 20 mil açık. Pazartesi kaçak sigara taşıyor, salı deniz tabanından midye topluyor, çarşamba ağla balık tutuyor. Sahil güvenlik üç gün de tekneyi durduruyor. Üçü de hukuka uygun mu?",
+   "c": "Hayır: MEB ilan edilmemişse sigara ve midyede durdurma uygun, balıkta aykırıdır."
+  },
+  "resim": {
+   "tip": "olcek",
+   "ad": "Dış sınırlar (esas hattan)",
+   "sat": [
+    {
+     "b": "Karasuları",
+     "n": 12,
+     "x": "12 mil"
+    },
+    {
+     "b": "Bitişik bölge",
+     "n": 24,
+     "x": "24 mil"
+    },
+    {
+     "b": "MEB",
+     "n": 200,
+     "x": "200 mil"
+    },
+    {
+     "b": "Kıta sahanlığı: en az",
+     "n": 200,
+     "x": "200 mil"
+    },
+    {
+     "b": "Kıta sahanlığı: en çok",
+     "n": 350,
+     "x": "350 mil"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Kaçak sigara yüklü tekne kıyıdan 20 mil açıkta, sana doğru geliyor. Hangi bölge işine yarar?",
+    "o": [
+     "Karasuları",
+     "Bitişik bölge",
+     "İçsular",
+     "Hiçbiri"
+    ],
+    "a": 1,
+    "x": "12–24 mil arası bitişik bölgede gümrük ve maliye denetimi yapılır (m.33).",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Bitişik bölgede kıyı devleti askeri güvenlik gerekçesiyle de denetim yapabilir.",
+    "d": false,
+    "x": "Yalnız dört konu: gümrük, maliye, göç, sağlık.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "bosluk",
+    "s": "Kıta sahanlığı hakkı ____ gerektirmez.",
+    "a": "ilan",
+    "o": [
+     "ilan",
+     "deniz yatağı",
+     "kıyı"
+    ],
+    "x": "Haklar baştan ve kendiliğinden vardır (ab initio, ipso facto).",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "fazla",
+    "s": "Hangisi kıta sahanlığının kaynağı değildir?",
+    "o": [
+     "Deniz yatağındaki petrol",
+     "Yatağa yapışık midye",
+     "Suda yüzen hamsi",
+     "Toprak altındaki maden"
+    ],
+    "a": 2,
+    "x": "Hamsi su tabakasındadır; onun hukuku MEB’dir.",
+    "b": "b7"
+   },
+   {
+    "id": "w5",
+    "t": "esle",
+    "s": "Alan ile kuralı",
+    "c": [
+     [
+      "Bitişik bölge",
+      "Dört konu"
+     ],
+     [
+      "Kıta sahanlığı",
+      "Yatak ve toprak altı"
+     ],
+     [
+      "MEB",
+      "Su tabakası da dâhil"
+     ],
+     [
+      "Açık deniz",
+      "Bayrak devleti"
+     ]
+    ],
+    "x": "Aynı noktada birkaçı üst üste gelebilir.",
+    "b": "b7"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "UAD 1969’da eşit uzaklık yöntemi için ne dedi?",
+    "o": [
+     "Her zaman zorunludur",
+     "Örf-adet kuralı değildir",
+     "Yasaktır",
+     "Yalnız adalarda geçerlidir"
+    ],
+    "a": 1,
+    "x": "Kuzey Denizi davaları: sınır anlaşmayla ve hakça ilkelerle çizilir.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Türkiye’nin bugün ilan edilmiş bir bitişik bölgesi vardır.",
+    "d": false,
+    "x": "2674 s. Kanun bitişik bölgeye yer vermez; bugün yoktur.",
+    "b": "b2"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Ege kıta sahanlığı davasını sırala",
+    "o": [
+     "Sismik I araştırması",
+     "Güvenlik Konseyi’nin 395 sayılı kararı",
+     "UAD’nin yetkisizlik kararı"
+    ],
+    "x": "İlk ikisi 1976, sonuncusu 1978.",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Türkiye hangi denizde 1986’da MEB ilan etti?",
+    "o": [
+     "Ege",
+     "Akdeniz",
+     "Karadeniz",
+     "Marmara"
+    ],
+    "a": 2,
+    "x": "Karadeniz’de; SSCB ile anlaşma yapıldı. Libya ile muhtıra 27 Kasım 2019 tarihlidir.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Bitişik bölge: dört konu, iki yetki",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Bitişik bölge, karasularına bitişik açık deniz alanıdır; kıyı devleti yalnız gümrük, maliye, göç ve sağlık konularında denetim yapar.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki yetki (m.33/1)",
+     "sol": "Önleme (a)",
+     "sag": "Cezalandırma (b)",
+     "sat": [
+      [
+       "Gemi",
+       "Kıyıya geliyor",
+       "Kıyıdan kaçıyor"
+      ],
+      [
+       "İhlal",
+       "Henüz işlenmedi",
+       "Ülkede, içsuda ya da karasularında işlendi"
+      ],
+      [
+       "Yapılabilen",
+       "Durdurma, arama, geri çevirme; baskın görüşe göre tutuklama yok",
+       "Yakalama ve ceza"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Bölge **kendiliğinden doğmaz**, **ilan** gerekir.",
+      "**Gerçek genişlik** = bitişik bölge − karasuları. 12 mil karasuyu ve 24 mil bitişik bölgede kalan **12 mildir**.",
+      "Mevzuatın yer bakımından uygulanma alanı **genişlemez**; ülkesel yetki **dışarı uzanır**."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Karasuları ile farkı",
+     "sol": "Karasuları",
+     "sag": "Bitişik bölge",
+     "sat": [
+      [
+       "Nitelik",
+       "Deniz ülkesinin parçası",
+       "Açık denizin parçası"
+      ],
+      [
+       "Yetki",
+       "Tam",
+       "Dört konuyla sınırlı"
+      ],
+      [
+       "Doğuş",
+       "Kendiliğinden",
+       "İlanla"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.33",
+     "b": "Bitişik bölge",
+     "x": "Kıyı devleti esas hattan en çok 24 mile kadar gümrük, maliye, göç ve sağlık kurallarının ülkesinde ya da karasularında ihlalini önler ve orada işlenmiş ihlali cezalandırır."
+    }
+   ],
+   "karistirma": [
+    "Güvenlik ve balıkçılık listede yoktur: 1958’de Polonya’nın güvenlik önerisi üçte iki çoğunluğu alamadı.",
+    "Karşı görüş: yaklaşan gemiye de yaptırım uygulanabilir; baskın görüş yalnız önleme der."
+   ],
+   "kanca": "GMGS: Gümrük, Maliye, Göç, Sağlık.",
+   "sinav": "“20 mildeki tekneyi durdurmak uygun mudur?” (Okul Pratiği 1 · Soru 7/a)",
+   "yokla": {
+    "q": "Kıyıya gelen kaçakçı neden baskın görüşe göre tutuklanamaz?",
+    "c": "İhlal henüz ülkede ya da karasularında işlenmemiştir; yetki önlemedir."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Bitişik bölge: 1958–1982, arkeolojik bölge, Türkiye",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Üst sınır 1958’de 12, 1982’de 24 mildir; Türkiye’nin bugün bitişik bölgesi yoktur.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "1958 (m.24)",
+      "1982 (m.33)"
+     ],
+     "sat": [
+      [
+       "Genişlik",
+       "Esas hattan **12 mil**",
+       "Esas hattan **24 mil**"
+      ],
+      [
+       "Konular",
+       "Aynı dört konu",
+       "Aynı dört konu"
+      ],
+      [
+       "Karşılıklı kıyı",
+       "Anlaşma yoksa **orta hat**",
+       "**Hüküm yok**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Tarihçe: İngiltere’nin **1736**’dan sonraki _Hovering Acts_ kanunları; ABD 1799 kanunu (12 mil); içki kaçakçılığına karşı _Liquor Treaties_.",
+      "12 mil karasuyu olan devlet 1958’e göre bitişik bölge **ilan edemezdi**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Arkeolojik bitişik bölge** (BMDHS **m.303/2**): bitişik bölgedeki deniz **dibinden** izinsiz arkeolojik ve tarihi nesne çıkarmak, ülkede ya da karasularında ihlal **sayılabilir**. Farkı: **deniz dibini** de ilgilendirir."
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Türkiye’de bitişik bölge",
+     "nokta": [
+      {
+       "z": "1926",
+       "b": "İlan",
+       "x": "4 millik gümrük bölgesi"
+      },
+      {
+       "z": "1949",
+       "b": "Kaldırıldı",
+       "x": "Gümrük Kanunu"
+      },
+      {
+       "z": "1964",
+       "b": "476 s. K.",
+       "x": "6–12 mil arası balıkçılık"
+      },
+      {
+       "z": "1982",
+       "b": "2674 s. K.",
+       "x": "Yer yok: bugün bitişik bölge yok"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.303/2",
+     "b": "Arkeolojik nesneler",
+     "x": "Bitişik bölge dibinden izinsiz çıkarma, kıyı devletinin ülkesinde ya da karasularında ihlal sayılabilir."
+    }
+   ],
+   "karistirma": [
+    "476’daki 6–12 mil balıkçılık içindi; m.33’ün dört konusundan biri değildir."
+   ],
+   "kanca": "58: 12, 82: 24, Türkiye: yok.",
+   "sinav": "“Türkiye’nin bugün bitişik bölgesi var mıdır?”",
+   "yokla": {
+    "q": "Arkeolojik bölge geleneksel bölgeden neyle ayrılır?",
+    "c": "Deniz dibini de ilgilendirir; nesnenin izinsiz çıkarılması ülkede ihlal sayılabilir."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Kıta sahanlığı: kavram ve dış sınır",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kıta sahanlığı kara ülkesinin deniz altındaki doğal uzantısıdır; haklar ilan gerekmeden baştan ve kendiliğinden vardır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "1958 Cenevre",
+      "1982 BMDHS m.76"
+     ],
+     "sat": [
+      [
+       "Dış sınır",
+       "**200 m derinlik** ya da **işletilebilirlik**",
+       "**Doğal uzantı**; en az **200 mil**"
+      ],
+      [
+       "Uzantı genişse",
+       "–",
+       "En çok **350 mil** ya da **2500 m** derinlik hattından **100 mil**"
+      ],
+      [
+       "Sınırlandırma",
+       "Anlaşma; yoksa ve özel durum yoksa eşit uzaklık (m.6)",
+       "Hakkaniyete uygun çözüm için anlaşma (**m.83**)"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Haklar **ab initio, ipso facto** vardır (m.77).",
+      "**Münhasırdır**: devlet işletmese bile kimse izinsiz işletemez (m.77/2).",
+      "**Yerleşik (sedanter) türler** kaynağa dâhildir: avlanabilir evrede yatakta hareketsiz duran **midye** (m.77/4)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Başlangıç: **Truman Bildirisi** (28 Eylül **1945**). Ardından birçok devlet benzer haklar ilan etti."
+    },
+    {
+     "t": "p",
+     "x": "Denetim: Sözleşme burada m.73 gibi açık bir madde içermez; yetki egemen hakların doğal sonucudur. **m.111/2** kesintisiz takibe izin verir. Önlem seyrüseferi haksız yere engellememelidir (m.78/2)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.76",
+     "b": "Kıta sahanlığının sınırı",
+     "x": "Sahanlık kara ülkesinin doğal uzantısıdır; dar uzantıda 200 mile, geniş uzantıda 350 mile ya da 2500 m derinlikten sonra 100 mile kadar gider."
+    },
+    {
+     "m": "BMDHS m.77",
+     "b": "Kıyı devletinin hakları",
+     "x": "Kaynakları araştırma ve işletmede münhasır egemen haklar; işgal ya da ilana bağlı değildir; yerleşik türler de dâhildir."
+    }
+   ],
+   "karistirma": [
+    "200 metre (1958, derinlik) ≠ 200 mil (1982, uzaklık).",
+    "Kıta sahanlığı üstündeki suyun statüsünü değiştirmez."
+   ],
+   "kanca": "200 m → 200 mil → 350 mil → 2500 m + 100.",
+   "sinav": "“1958 ve 1982’nin dış sınır ölçütlerini karşılaştırınız.”",
+   "yokla": {
+    "q": "Kıta sahanlığı için ilan gerekir mi?",
+    "c": "Hayır; haklar baştan ve kendiliğinden vardır."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Kıta sahanlığının sınırlandırılması",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Sınır anlaşmayla, hakça ilkelere göre ve bütün ilgili durumlar gözetilerek çizilir; eşit uzaklık örf-adet kuralı değildir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Kuzey Denizi** davaları (UAD, 20 Şubat **1969**; Almanya–Hollanda, Almanya–Danimarka): **eşit uzaklık** örf ve adet kuralı **değildir**. Sınır **anlaşmayla**, **hakça ilkelere** göre, bütün **ilgili durumlar** gözetilerek ve öbürünün **doğal uzantısına** girmeden çizilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Karar",
+      "Katkı"
+     ],
+     "sat": [
+      [
+       "**Manş** tahkimi (1977)",
+       "Anglo-Normand adaları **özel durum**; orta hat adaların üstünden atlar"
+      ],
+      [
+       "**Tunus–Libya** (1982)",
+       "Hakça ilkeler; Kerkennah adalarına **kısmi etki**"
+      ],
+      [
+       "**Maine Körfezi** (1984)",
+       "Tek taraflı sınırlandırma olmaz; hakça ölçüt"
+      ],
+      [
+       "**Libya–Malta** (1985)",
+       "Eşit uzaklık tek yöntem değil; **orantısızlıktan** kaçın"
+      ],
+      [
+       "**Romanya–Ukrayna** (2009)",
+       "**Üç aşama**: geçici orta hat, ilgili durumlar, orantılılık kontrolü"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki kavram",
+     "sol": "Hakça ilkeler",
+     "sag": "Ex aequo et bono",
+     "sat": [
+      [
+       "Nedir?",
+       "Hukukun parçası",
+       "Hukuk dışı hakkaniyet kararı"
+      ],
+      [
+       "Rıza",
+       "Özel rıza gerekmez",
+       "Tarafların rızası şart"
+      ],
+      [
+       "Dayanak",
+       "m.83; içtihat",
+       "UAD Statüsü m.38/2"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.83",
+     "b": "Sınırlandırma",
+     "x": "Karşılıklı ya da yan yana kıyılarda sınır, hakkaniyete uygun çözüm için uluslararası hukuka göre anlaşmayla belirlenir."
+    },
+    {
+     "m": "1958 KSS m.6",
+     "b": "Eşit uzaklık – özel durum",
+     "x": "Önce anlaşma; anlaşma ve özel durum yoksa eşit uzaklık. İstisnasıyla birlikte tek kuraldır."
+    }
+   ],
+   "karistirma": [
+    "1958 m.6’daki eşit uzaklık tek başına otomatik uygulanmaz; özel durumlar istisnasıyla birlikte okunur.",
+    "Hakça ilkeler ≠ ex aequo et bono."
+   ],
+   "kanca": "Anlaş, hakça böl, durumu gör.",
+   "sinav": "“Kıta sahanlığının sınırlandırılmasını UAD içtihadı ışığında açıklayınız.”",
+   "yokla": {
+    "q": "2009 kararındaki üç aşama?",
+    "c": "Geçici orta hat, ilgili durumlara göre düzeltme, orantılılık kontrolü."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Ege kıta sahanlığı uyuşmazlığı",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "UAD 1978’de yetkisizlik kararı verdi; Türkiye Ege’nin özel durum olduğunu ve sınırın hakkaniyete göre anlaşmayla çizileceğini savunur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Davanın yolu",
+     "nokta": [
+      {
+       "z": "1976",
+       "b": "Sismik I",
+       "x": "MTA gemisi araştırma yapar"
+      },
+      {
+       "z": "1976",
+       "b": "Yunanistan",
+       "x": "BM Güvenlik Konseyi’ne ve tek taraflı UAD’ye başvurur"
+      },
+      {
+       "z": "1976",
+       "b": "395 sayılı karar",
+       "x": "Haklara saygı ve doğrudan görüşme tavsiyesi"
+      },
+      {
+       "z": "1978",
+       "b": "UAD",
+       "x": "Yetkisiz: Yunanistan’ın 1928 Genel Senedi’ne çekincesi"
+      }
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Tezler",
+     "sol": "Yunanistan",
+     "sag": "Türkiye",
+     "sat": [
+      [
+       "Adalar",
+       "Ana kara gibi tam kıta sahanlığı",
+       "Tipik özel durum"
+      ],
+      [
+       "Yöntem",
+       "Eşit uzaklık; en doğudaki adalardan",
+       "Anlaşma, hakça ilkeler"
+      ],
+      [
+       "Dayanak",
+       "1958 m.1, 2, 6; ülkesel bütünlük",
+       "Yarı kapalı deniz; Anadolu’nun doğal uzantısı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yazar: Türkiye 1958’e taraf olmadığından **m.6** ona karşı ileri sürülemez. Hakça ilkeler tezi güçlüdür; **doğal uzantı** tezi 1985 Libya–Malta’dan sonra zayıflamıştır. 2009 kararı Yılan Adası’na 12 mil dışında alan tanımadığı için Türk tezini destekler."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "UAD esasa girmedi; Türkiye’yi haklı ya da haksız bulmadı.",
+    "Güvenlik Konseyi kararı tavsiyedir, sınır çizmez."
+   ],
+   "kanca": "Sismik 76, 395, yetkisiz 78.",
+   "sinav": "“Ege uyuşmazlığında UAD neden yetkisizlik kararı verdi?”",
+   "yokla": {
+    "q": "Yetkisizliğin gerekçesi?",
+    "c": "Yunanistan’ın 1928 Genel Senedi’ne koyduğu çekince."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Münhasır ekonomik bölge",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "MEB esas hattan 200 mile kadar uzanır; su tabakası, yatak ve toprak altındaki kaynaklarda egemen hak verir ve ilanla doğar.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim?",
+      "Neye sahip?"
+     ],
+     "sat": [
+      [
+       "**Kıyı devleti** (m.56): **egemen haklar**",
+       "Canlı ve cansız kaynakları araştırma, işletme, koruma, yönetme"
+      ],
+      [
+       "**Kıyı devleti**: **yetki**",
+       "**Yapay ada ve tesis**, **bilimsel araştırma**, **deniz çevresi**"
+      ],
+      [
+       "**Öbür devletler** (m.58)",
+       "**Seyrüsefer**, **uçuş**, denizaltı **kablo ve boru** döşeme"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "İlk kez **1982** BMDHS’de düzenlendi (m.55–75). Genişlik: **200 mil** (m.57).",
+      "**Kendiliğinden doğmaz**, ilan edilir.",
+      "Kıyı devleti gemiye çıkar, denetler, tutar (**m.73/1**).",
+      "Sınırlandırma: hakkaniyete uygun çözüm için **anlaşma** (**m.74**)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Türkiye:** **1986**’da **Karadeniz**’de MEB ilan etti (SSCB ile anlaşma). Doğu Akdeniz’de Libya ile **27 Kasım 2019** Mutabakat Muhtırası’nı imzaladı. MEB kavramı örf-adet hukukuna girdiğinden ilan için BMDHS’ye taraf olmak gerekmez."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.56",
+     "b": "Kıyı devletinin hakları",
+     "x": "Kaynaklar ve bölgenin ekonomik kullanımı üzerinde egemen haklar; yapay ada, bilimsel araştırma ve çevre konularında yetki."
+    },
+    {
+     "m": "BMDHS m.58",
+     "b": "Öbür devletlerin serbestlikleri",
+     "x": "Seyrüsefer, uçuş, kablo ve boru döşeme serbestlikleri sürer."
+    },
+    {
+     "m": "BMDHS m.74",
+     "b": "MEB’in sınırlandırılması",
+     "x": "Karşılıklı ya da yan yana kıyılarda hakkaniyete uygun çözüm için anlaşma yapılır."
+    }
+   ],
+   "karistirma": [
+    "Egemen haklar ≠ egemenlik: MEB ülkenin parçası değildir."
+   ],
+   "kanca": "Kaynak kıyının, yol herkesin.",
+   "sinav": "“Kıyı devletinin MEB’deki hak ve yetkilerini açıklayınız; bu haklar nasıl doğar?”",
+   "yokla": {
+    "q": "m.58 öbür devletlere hangi serbestlikleri bırakır?",
+    "c": "Seyrüsefer, uçuş, kablo ve boru hattı döşeme."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Aynı noktada üç rejim: ne yapıyor?",
+   "k": [
+    17,
+    16,
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kıyıdan 20 mil açıkta bitişik bölge, kıta sahanlığı ve açık deniz üst üste gelebilir; hangisinin uygulanacağını geminin ne yaptığı belirler.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "MEB ilan etmemiş devletin 20. milinde",
+     "adim": [
+      {
+       "s": "Gümrük, maliye, göç ya da sağlık konusu mu?",
+       "e": "Bitişik bölge: denetim uygun (m.33)",
+       "h": "devam"
+      },
+      {
+       "s": "Deniz yatağının kaynağı ya da yerleşik tür mü?",
+       "e": "Kıta sahanlığı: müdahale uygun (m.77)",
+       "h": "devam"
+      },
+      {
+       "s": "Su tabakasında balık mı?",
+       "e": "MEB yoksa açık deniz: müdahale aykırı (m.87, 92)",
+       "h": "m.110 istisnası (deniz haydutluğu gibi) var mı bak"
+      }
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "En çok karıştırılan ikili",
+     "sol": "Kıta sahanlığı",
+     "sag": "MEB",
+     "sat": [
+      [
+       "Alan",
+       "Yatak ve toprak altı",
+       "Su tabakası + yatak + toprak altı"
+      ],
+      [
+       "Doğuş",
+       "Kendiliğinden",
+       "İlanla"
+      ],
+      [
+       "Genişlik",
+       "200, en çok 350 mil",
+       "En çok 200 mil"
+      ],
+      [
+       "Temel",
+       "Doğal uzantı",
+       "Uzaklık"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**MEB ilan edilmiş olsaydı** balıkçılıkta cevap değişirdi: kıyı devleti denetler ve tutar (m.56/1-a, 73/1). Midyede değişmezdi: yerleşik türler MEB’de de **kıta sahanlığı** rejimindedir (**m.68**)."
+    },
+    {
+     "t": "p",
+     "x": "**Ada rejimi:** insan yaşamına ya da kendi ekonomik yaşamına elverişsiz **kayalıkların** MEB’i ve kıta sahanlığı olmaz (**m.121/3**)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.86–87, 92",
+     "b": "Açık deniz",
+     "x": "Ulusal alanların ötesinde seyrüsefer ve balıkçılık serbesttir; gemi yalnız bayrak devletinin yetkisindedir."
+    },
+    {
+     "m": "BMDHS m.121/3",
+     "b": "Kayalıklar",
+     "x": "İnsan yaşamına ya da kendi ekonomik yaşamına elverişsiz kayalığın MEB’i ve kıta sahanlığı yoktur."
+    }
+   ],
+   "karistirma": [
+    "Midye yatakta, balık suda: ilki kıta sahanlığı, ikincisi MEB konusu."
+   ],
+   "kanca": "Sigara–midye–balık: uygun–uygun–aykırı.",
+   "sinav": "“Mavi Martı’nın durdurulmasını üç ihtimalde değerlendiriniz.” (Okul Pratiği 1 · Soru 7)",
+   "yokla": {
+    "q": "MEB ilanı hangi ihtimalde cevabı değiştirir?",
+    "c": "Yalnız balıkçılıkta; midyede sonuç aynıdır."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b7",
+   "baslik": "“Mavi Martı”: üç ihtimal",
+   "olay": "20 Mart’ta A sahil güvenliği, A kıyısından 20 mil açıkta seyreden C bayraklı “Mavi Martı” adlı tekneyi durdurup denetime alır. A’nın karasuları 12, bitişik bölgesi 24 mildir; A MEB ilan etmemiştir. Üç devlet de BMDHS’ye taraftır.",
+   "sorular": [
+    {
+     "s": "a) Tekne A’ya kaçak sigara sokmak üzere kıyıya ilerliyor.",
+     "kural": "m.33/1-a: bitişik bölgede gümrük ve maliye ihlalini önlemek için denetim.",
+     "uygula": "20 mil, 12 ile 24 arasındadır. Sigara kaçakçılığı gümrük ve maliye konusudur; tekne kıyıya gelmektedir.",
+     "sonuc": "Bitişik bölge rejimi: durdurma hukuka uygundur.",
+     "dikkat": "İhlal henüz işlenmedi: durdur, ara, geri çevir; baskın görüşe göre tutuklama ve ceza yok (m.33/1-b işlenmiş ihlal içindir)."
+    },
+    {
+     "s": "b) Tekne deniz tabanından midye topluyor.",
+     "kural": "m.77/4 yerleşik türleri kıta sahanlığı kaynağı sayar; hak münhasır (77/2) ve ilandan bağımsızdır (77/3).",
+     "uygula": "Midye yatakta hareketsizdir. MEB ilan edilmemesi önemsizdir. C teknesinin izni yoktur.",
+     "sonuc": "Kıta sahanlığı rejimi: durdurma hukuka uygundur.",
+     "dikkat": "m.73 gibi açık denetim maddesi yok; yetki egemen haktan doğar, m.111/2 destekler; seyrüsefer haksız engellenmez (78/2)."
+    },
+    {
+     "s": "c) Tekne bulunduğu yerde balık avlıyor.",
+     "kural": "Bitişik bölge balıkçılığı kapsamaz (m.33/1). Su tabakasında hak MEB’den doğar; ilan yoksa açık denizdir (m.86): balıkçılık serbest (87/1-e), yetki bayrak devletinde (92/1).",
+     "uygula": "Balık yerleşik tür değildir. A MEB ilan etmedi. m.110 istisnaları (deniz haydutluğu gibi) yoktur.",
+     "sonuc": "Açık deniz rejimi: durdurma hukuka aykırıdır.",
+     "dikkat": "MEB ilan edilseydi durdurma uygun olurdu (m.56/1-a, 73/1); (b)’de sonuç aynı kalırdı (m.68)."
+    }
+   ],
+   "akil": "Sigara 33 uygun · midye 77 uygun · balık 87 aykırı."
+  },
+  {
+   "id": "h2",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b1",
+   "baslik": "Bitişik bölge ve güvenlik",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Bitişik bölgede yetki konuları nelerdir; güvenlik neden yoktur?",
+     "cevap": [
+      "Dört konu: gümrük, maliye, göç, sağlık (1958 m.24; BMDHS m.33).",
+      "İki yetki: önleme ve cezalandırma.",
+      "1958’de Polonya’nın güvenlik önerisi üçte iki çoğunluğu alamadı.",
+      "Yazar: güvenliğin dışlanması doğru; kötüye kullanılır, geçişi zedeler."
+     ],
+     "dikkat": "Balıkçılık da listede yoktur."
+    }
+   ],
+   "akil": "Dört konu, güvenlik yok."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b4",
+   "baslik": "Kıta sahanlığının sınırlandırılması",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kıta sahanlığının sınırlandırılmasını UAD içtihadı ışığında açıkla.",
+     "cevap": [
+      "1958 m.6: anlaşma; yoksa ve özel durum yoksa eşit uzaklık.",
+      "BMDHS m.83: hakkaniyete uygun çözüm için anlaşma.",
+      "1969 Kuzey Denizi: eşit uzaklık örf-adet değildir; hakça ilkeler.",
+      "1984 Maine: tek taraflı sınır olmaz. 1985 Libya–Malta: orantısızlıktan kaçın. 2009: üç aşama.",
+      "Hakça ilkeler ex aequo et bono değildir."
+     ],
+     "dikkat": "Tarih yazarken 20 Şubat 1969’u ekle."
+    }
+   ],
+   "akil": "Eşit değil, hakça."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b5",
+   "baslik": "Ege kıta sahanlığı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Ege kıta sahanlığı uyuşmazlığını ve UAD’nin kararını açıkla.",
+     "cevap": [
+      "1976 Sismik I → Yunanistan Güvenlik Konseyi’ne ve tek taraflı UAD’ye gitti.",
+      "395 (1976): karşılıklı haklara saygı ve doğrudan görüşme tavsiyesi.",
+      "UAD 1978: yetkisiz; Yunanistan’ın 1928 Genel Senedi çekincesi.",
+      "Yunan tezi: adalara tam kıta sahanlığı, eşit uzaklık. Türk tezi: yarı kapalı deniz, özel durum, hakkaniyete göre anlaşma."
+     ],
+     "dikkat": "Divan esasa girmedi."
+    }
+   ],
+   "akil": "Esas yok, yetki yok."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b6",
+   "baslik": "MEB’de hak ve yetkiler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kıyı devletinin MEB’deki haklarını açıkla; bu haklar nasıl doğar?",
+     "cevap": [
+      "Egemen haklar: canlı ve cansız kaynaklar (m.56/1-a).",
+      "Yetki: yapay ada ve tesis, bilimsel araştırma, deniz çevresi (m.56/1-b).",
+      "Öbür devletler: seyir, uçuş, kablo ve boru (m.58).",
+      "Doğuş: ilanla. Kıta sahanlığı ise kendiliğinden.",
+      "Türkiye: 1986 Karadeniz; 27 Kasım 2019 Libya muhtırası."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "İlan et, kaynağı al, yolu açık bırak."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b2",
+   "baslik": "Türkiye’nin bitişik bölgesi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Türkiye’nin bugün bitişik bölgesi var mıdır?",
+     "cevap": [
+      "1926: 4 millik gümrük bitişik bölgesi.",
+      "1949 Gümrük Kanunu kaldırdı.",
+      "1964, 476 s. K.: 6–12 mil balıkçılık bölgesi; dört konudan farklı.",
+      "1982, 2674 s. K. bitişik bölgeye yer vermedi: bugün yok."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "26 – 49 – 64 – 82."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b1",
+   "zor": 2,
+   "olay": "A kıyısından 20 mil açıktaki C bayraklı tekne kaçak sigarayla kıyıya ilerliyor. A’nın karasuları 12, bitişik bölgesi 24 mildir; MEB ilan etmemiştir.",
+   "s": "A’nın tekneyi durdurması uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. Tekne A’nın [[karasularında olduğundan]] A tam egemenlik kullanır. Kaçakçılık geçişi zararlı kılar (m.19/2) ve A tekneyi durdurup mürettebatı tutuklayabilir; bitişik bölgeye bakmaya gerek yoktur.",
+     "d": false,
+     "n": "20 mil karasularının dışındadır; dayanak m.33’tür."
+    },
+    {
+     "x": "Uygundur. Tekne 24 millik bitişik bölgededir ve konu gümrük ve maliyedir. A ihlali önlemek için durdurup arayabilir (m.33/1-a). İhlal henüz işlenmediğinden baskın görüşe göre tutuklama ve ceza yoktur.",
+     "d": true,
+     "n": "Bölgeyi, konuyu ve önleme–ceza farkını yazar."
+    },
+    {
+     "x": "Aykırıdır. Bitişik bölge açık denizin parçasıdır ve [[orada yalnız işlenmiş ihlal cezalandırılabilir]]. Tekne henüz karasularına girmediğinden A onu ne durdurabilir ne arayabilir; beklemek zorundadır.",
+     "d": false,
+     "n": "m.33/1-a ihlali önlemek için denetim yetkisi verir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Aynı tekne, aynı yerde deniz tabanından midye topluyor. A MEB ilan etmemiştir.",
+   "s": "Durdurma uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. Midye yerleşik türdür ve kıta sahanlığının kaynağıdır (m.77/4). A’nın hakkı münhasırdır ve ilana bağlı değildir; MEB ilan edilmemesi sonucu değiştirmez. C’nin izni yoktur.",
+     "d": true,
+     "n": "Türü doğru sınıflar ve ilan tuzağını aşar."
+    },
+    {
+     "x": "Aykırıdır. Canlı kaynaklar üzerindeki hak [[yalnız MEB ilanıyla doğar]]. A MEB ilan etmediğinden su ve yatak açık deniz rejimindedir; C teknesi balıkçılık serbestliğinden yararlanarak midye toplayabilir.",
+     "d": false,
+     "n": "Yerleşik türlerde hak kıta sahanlığından gelir, ilan gerekmez."
+    },
+    {
+     "x": "Uygundur. Tekne 24 milin içindedir ve [[midye toplamak bitişik bölgedeki denetim konularına girer]]. A, m.33’e dayanarak canlı kaynaklarını koruyabilir; kıta sahanlığına başvurmasına gerek yoktur.",
+     "d": false,
+     "n": "Sonuç doğru, dayanak yanlış: m.33 balıkçılığı ve kaynakları kapsamaz."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Aynı tekne, aynı yerde ağla balık avlıyor. A MEB ilan etmemiştir.",
+   "s": "Durdurma uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. A’nın kıta sahanlığı 200 mile kadar uzanır ve [[bu alandaki bütün canlı kaynaklar A’ya aittir]]. Hak ilana bağlı olmadığından C teknesi izin almadan balık avlayamaz; A onu tutabilir.",
+     "d": false,
+     "n": "Balık yerleşik tür değildir; kıta sahanlığı su tabakasını kapsamaz."
+    },
+    {
+     "x": "Aykırıdır. Balık yerleşik tür değildir, bitişik bölge de balıkçılığı kapsamaz. MEB ilan edilmediğinden su tabakası açık denizdir; balıkçılık serbesttir (m.87) ve yetki bayrak devleti C’nindir (m.92).",
+     "d": true,
+     "n": "Üç rejimi sırayla eler."
+    },
+    {
+     "x": "Aykırıdır. [[Kıyı devleti hiçbir alanda yabancı balıkçı teknesini durduramaz]]; balıkçılık her yerde açık deniz serbestliğidir. A MEB ilan etmiş olsaydı da yalnız C’ye bildirimde bulunabilirdi.",
+     "d": false,
+     "n": "MEB ilan edilseydi m.56 ve 73 gereği denetleyip tutabilirdi."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Kuzey Denizi",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "UAD’nin 1969 Kuzey Denizi kararı sınırlandırma için ne söyler?",
+   "c": [
+    {
+     "x": "Eşit uzaklığın [[örf ve adet kuralı hâline geldiğini ve Almanya’yı bağladığını]] söyler. Bu nedenle anlaşma yoksa sınır orta hatla çizilir; kıyının biçimi ve öbür ilgili durumlar dikkate alınmaz.",
+     "d": false,
+     "n": "Divan tam tersini söyledi; bu Hollanda ve Danimarka’nın iddiasıydı."
+    },
+    {
+     "x": "Eşit uzaklığın örf ve adet kuralı olmadığını söyler. Sınır anlaşmayla, hakça ilkelere göre, bütün ilgili durumlar gözetilerek ve öbür devletin doğal uzantısına girmeden çizilir.",
+     "d": true,
+     "n": "Kararın iki yarısını da verir."
+    },
+    {
+     "x": "Eşit uzaklığın örf ve adet kuralı olmadığını söyler. Divan bu nedenle [[ex aequo et bono karar vererek sınırı kendisi çizmiştir]]; hakça ilkeler hukuk dışı bir hakkaniyet yetkisidir.",
+     "d": false,
+     "n": "Hakça ilkeler hukukun parçasıdır; ex aequo et bono için tarafların rızası gerekir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Ege",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "UAD 1978’de Ege kıta sahanlığı davasında ne karar verdi?",
+   "c": [
+    {
+     "x": "Davaya bakmaya yetkili olmadığına karar verdi. Gerekçe, Yunanistan’ın 1928 Genel Senedi’ne koyduğu çekincedir. Divan esasa girmedi; sınırın nasıl çizileceğini söylemedi.",
+     "d": true,
+     "n": "Gerekçeyi ve esasa girilmediğini yazar."
+    },
+    {
+     "x": "Yetkili olmadığına karar verdi. Gerekçe, [[Türkiye’nin 1958 Sözleşmesi’ne koyduğu çekincedir]]. Divan ayrıca adaların kıta sahanlığı bulunduğunu, ama sınırın anlaşmayla çizileceğini belirtti.",
+     "d": false,
+     "n": "Çekince Yunanistan’ındır; Türkiye 1958’e taraf değildir ve Divan esasa girmedi."
+    },
+    {
+     "x": "Davayı esastan inceledi ve [[Ege’nin özel durum oluşturduğuna hükmetti]]. Sınırın hakça ilkelere göre çizilmesini istedi; bu yüzden karar Türk tezinin kabulü sayılır.",
+     "d": false,
+     "n": "Karar yetkisizliktir; esas incelenmedi."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(K) devleti MEB ilan etmiştir. Yabancı bir şirket, kıyıdan 100 mil açıkta (K)’nın izni olmadan denizaltı kablosu döşemektedir; başka bir tekne ise ağla balık avlamaktadır.",
+   "s": "(K) hangisine müdahale edebilir?",
+   "c": [
+    {
+     "x": "İkisine de. [[MEB’de kıyı devleti egemenliğe sahiptir]] ve 200 mil içindeki her faaliyet onun iznine bağlıdır. Kablo döşemek de balıkçılık da ülkede işlenmiş ihlal gibi cezalandırılabilir.",
+     "d": false,
+     "n": "MEB’de egemenlik değil, kaynaklarda egemen haklar vardır; kablo serbesttir."
+    },
+    {
+     "x": "Balıkçıya. Canlı kaynaklar üzerinde egemen hakkı vardır; denetler ve tutar (m.56, 73). Kablo döşeme ise öbür devletlerin m.58’deki serbestliğidir; (K) bunu sırf MEB’e dayanarak yasaklayamaz.",
+     "d": true,
+     "n": "Kaynak ile serbestliği ayırır."
+    },
+    {
+     "x": "Kablo döşeyene. Deniz yatağı kıyı devletinindir; [[balıkçılık ise MEB’de öbür devletlere bırakılan serbestliktir]]. Bu nedenle balıkçı tekneye yalnız bayrak devleti müdahale edebilir.",
+     "d": false,
+     "n": "Tersine: balıkçılık kıyı devletinin, kablo öbür devletlerin."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Ders notu · Bitişik bölge",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Türkiye’nin bugün bitişik bölgesi var mıdır?",
+   "c": [
+    {
+     "x": "Vardır. [[476 s. Kanun’un 6–12 mil arasındaki bölgesi bugün de yürürlüktedir]] ve balıkçılık ile gümrük denetimini kapsar. 2674 s. Kanun yalnız karasularının genişliğini değiştirmiştir.",
+     "d": false,
+     "n": "2674, 476’nın yerini aldı ve bitişik bölgeye yer vermedi."
+    },
+    {
+     "x": "Yoktur. [[Türkiye bugüne kadar hiçbir zaman bitişik bölge ilan etmemiştir]], çünkü BMDHS’ye taraf değildir ve taraf olmayan devletler m.33’ten doğan yetkileri ilan edemez.",
+     "d": false,
+     "n": "1926’da 4 millik gümrük bölgesi ilan edilmişti; 1949’da kaldırıldı."
+    },
+    {
+     "x": "Yoktur. 1926’daki 4 millik gümrük bölgesi 1949’da kaldırıldı. 476 s. Kanun 6–12 mil arasını balıkçılık için düzenledi. 2674 s. Kanun (1982) bitişik bölgeye yer vermedi.",
+     "d": true,
+     "n": "Dört tarihi doğru sıraya koyar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b7",
+   "on": "MEB ilan etmemiş devletin 20. milinde: kaçak sigara, midye, balık?",
+   "arka": [
+    "Sigara: bitişik bölge (m.33), durdurma uygun.",
+    "Midye: kıta sahanlığı (m.77), uygun.",
+    "Balık: açık deniz (m.87, 92), aykırı."
+   ],
+   "hatirla": "Uygun – uygun – aykırı."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b1",
+   "on": "Bitişik bölgede kıyıya gelen kaçakçı tutuklanabilir mi?",
+   "arka": [
+    "Baskın görüşe göre hayır: durdur, ara, geri çevir (m.33/1-a).",
+    "Ceza, ülkede ya da karasularında işlenmiş ihlal içindir (m.33/1-b).",
+    "Karşı görüş yaptırımı kabul eder."
+   ],
+   "hatirla": "Gelen önlenir, kaçan cezalanır."
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b3",
+   "on": "Midye neden kıta sahanlığı kaynağıdır?",
+   "arka": [
+    "Avlanabilir evrede yatakta hareketsiz duran yerleşik türdür (m.77/4).",
+    "Hak münhasır ve ilandan bağımsız (m.77)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Soru 7",
+   "b": "b7",
+   "on": "A MEB ilan etmiş olsaydı midye ve balıkta cevap değişir miydi?",
+   "arka": [
+    "Balıkta değişirdi: m.56/1-a, 73/1 ile denetim ve tutma.",
+    "Midyede değişmezdi: m.68, kıta sahanlığı rejimi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Ders notu · Bitişik bölge",
+   "b": "b1",
+   "on": "Bitişik bölgenin dört konusu?",
+   "arka": [
+    "Gümrük, maliye, göç, sağlık.",
+    "Güvenlik ve balıkçılık yok."
+   ],
+   "hatirla": "GMGS."
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · Bitişik bölge",
+   "b": "b2",
+   "on": "Bitişik bölgenin 1958 ve 1982 genişliği?",
+   "arka": [
+    "1958 m.24: 12 mil.",
+    "BMDHS m.33: 24 mil.",
+    "İkisi de esas hattan."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu · Bitişik bölge",
+   "b": "b2",
+   "on": "Arkeolojik bitişik bölge (m.303/2)?",
+   "arka": [
+    "Bitişik bölge dibinden izinsiz tarihi nesne çıkarmak ülkede ihlal sayılabilir.",
+    "Geleneksel bölgeden farkı: deniz dibini de ilgilendirir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Ders notu · Kıta sahanlığı",
+   "b": "b3",
+   "on": "Kıta sahanlığının dış sınırı: 1958 ve 1982?",
+   "arka": [
+    "1958: 200 m derinlik ya da işletilebilirlik.",
+    "1982: en az 200 mil; en çok 350 mil ya da 2500 m hattından 100 mil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu · Kıta sahanlığı",
+   "b": "b3",
+   "on": "Truman Bildirisi?",
+   "arka": [
+    "28 Eylül 1945.",
+    "Kıta sahanlığı kavramını devletler uygulamasına soktu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınırlandırma",
+   "b": "b4",
+   "on": "Kuzey Denizi davaları (20 Şubat 1969) ne dedi?",
+   "arka": [
+    "Eşit uzaklık örf-adet kuralı değildir.",
+    "Anlaşma + hakça ilkeler + ilgili durumlar; doğal uzantıya tecavüz yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınırlandırma",
+   "b": "b4",
+   "on": "Hakça ilkeler ile ex aequo et bono farkı?",
+   "arka": [
+    "Hakça ilkeler hukukun parçası; özel rıza gerekmez.",
+    "Ex aequo et bono tarafların rızasına bağlı (UAD Statüsü m.38/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · Ege",
+   "b": "b5",
+   "on": "UAD 1978’de Ege davasında neden yetkisiz?",
+   "arka": [
+    "Yunanistan’ın 1928 Genel Senedi’ne çekincesi.",
+    "Esasa girilmedi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Ege",
+   "b": "b5",
+   "on": "Güvenlik Konseyi 395 (1976) ne tavsiye etti?",
+   "arka": [
+    "Karşılıklı haklara saygı.",
+    "Doğrudan görüşme."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "on": "MEB ile kıta sahanlığının iki temel farkı?",
+   "arka": [
+    "MEB ilan ister; kıta sahanlığı kendiliğinden vardır.",
+    "MEB su tabakasını da kapsar; kıta sahanlığı yalnız yatak ve toprak altı."
+   ],
+   "hatirla": "İlan ve su."
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "on": "Türkiye’nin MEB adımları?",
+   "arka": [
+    "1986: Karadeniz’de ilan (SSCB ile anlaşma).",
+    "27 Kasım 2019: Libya ile Mutabakat Muhtırası."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Ders notu · Ada rejimi",
+   "b": "b7",
+   "on": "Hangi kayalıkların MEB’i ve kıta sahanlığı yoktur?",
+   "arka": [
+    "İnsan yaşamına ya da kendi ekonomik yaşamına elverişsiz olanların (m.121/3)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
