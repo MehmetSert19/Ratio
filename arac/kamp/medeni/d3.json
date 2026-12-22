@@ -1,121 +1,1323 @@
-{"id":"d3","no":3,"ad":"Haklar: kime karşı, kime geçer, nasıl kullanılır?","alt":"Olaydaki her hakkı nitelendirip devredilip devredilmeyeceğini ve kime karşı ileri sürüleceğini maddesiyle yazabileceksin.","dk":45,"agirlik":2,"konular":[12,13,14],
-"isinma":{
- "kanca":{"b":"Evi aldın, içinden iki kişi çıktı","x":"Yeni evine giriyorsun. Alt kattaki teyze tapu kaydını gösteriyor: “Ölünceye kadar burada oturma hakkım var.” Üst kattaki genç kira sözleşmesini uzatıyor. İkisi de önceki malikle anlaşmış, sen hiçbirine söz vermedin. Hangisine katlanmak zorundasın?","c":"Teyzenin oturma hakkı ayni haktır, herkese karşı geçerlidir; gencin kira hakkı nisbidir, onu kanuni şartlarla çıkarabilirsin (TBK 351)."},
- "resim":{"tip":"agac","ad":"Hakkı nitelendirme ağacı","kok":"Hak","dal":[{"b":"Kime karşı?","x":"Mutlak: herkese · Nisbi: belirli kişiye","alt":["Ayni, kişilik, fikri haklar","Alacak"]},{"b":"Kime bağlı?","x":"Kişiye mi, taşınmaza mı?","alt":["İntifa, oturma: kişi","Geçit, üst: ikisi de olur"]},{"b":"Neye bağlı?","x":"Bağımsız · bağlı (fer'i)","alt":["Rehin, faiz alacakla geçer"]},{"b":"Ne yapar?","x":"Yenilik doğuran: kurar, değiştirir, bitirir"}]},
- "sorular":[
-  {"id":"w1","t":"dy","s":"Mutlak olan her hak ayni haktır.","d":false,"x":"Tersi doğru: her ayni hak mutlaktır. Kişilik hakkı mutlaktır ama ayni değildir.","b":"b3"},
-  {"id":"w2","t":"sec","s":"Kumarda kaybettiğin parayı kendi isteğinle ödedin. Sonra geri isteyebilir misin?","o":["Evet, kumar borcu geçersizdir","Evet, bir yıl içinde","Hayır, eksik borçtur","Yalnız dava açarsam"],"a":2,"x":"Eksik borç dava edilemez, ama rızaen ödenen geri istenemez (TBK 604).","b":"b1"},
-  {"id":"w3","t":"esle","s":"Hakkı türüyle eşleştir","c":[["Kira alacağı","Nisbi hak"],["Mülkiyet","Ayni hak"],["Şeref üzerindeki hak","Kişi varlığı hakkı"],["Vekili azil","Bozucu yenilik doğuran"]],"x":"Her hakka dört soru sor: kime karşı, para ile ölçülür mü, kime bağlı, ne yapar?","b":"b2"},
-  {"id":"w4","t":"fazla","s":"Hangisi ötekilerden farklı?","o":["Adi ortaklık","Miras ortaklığı","Avukatlık ortaklığı","Arkadaş grubu"],"a":2,"x":"Yalnız avukatlık ortaklığı tüzel kişidir; ötekiler hak sahibi olamaz.","b":"b1"},
-  {"id":"w5","t":"bosluk","s":"Yenilik doğuran hak zamanaşımına uğramaz, ama ____ süreye tâbi olabilir.","a":"hak düşürücü","o":["hak düşürücü","kazandırıcı","ilân"],"x":"Kullanılmazsa süre sonunda hakkın kendisi düşer.","b":"b5"},
-  {"id":"w6","t":"sec","s":"Tapuya şerh edilen alım hakkı ne olur?","o":["Ayni hak","Mutlak hak","Nisbi kalır, etkisi genişler","Hükümsüz"],"a":2,"x":"Şerh hakkın niteliğini değiştirmez; sonraki maliklere karşı da ileri sürülmesini sağlar.","b":"b3"},
-  {"id":"w7","t":"dy","s":"İntifa hakkı devredilemez, ama kural olarak kullanılması başkasına bırakılabilir.","d":true,"x":"TMK 806/I: aksi kararlaştırılmadıkça kullanım devredilebilir. Hak değil, kullanım devredilir.","b":"b4"},
-  {"id":"w8","t":"sec","s":"Banka ipotekli evin sahibine “satamazsın” diyebilir mi?","o":["Evet, ipotek satışı yasaklar","Hayır, ipotek malikin tasarrufunu engellemez","Yalnız borç ödenmediyse","Yalnız bankanın onayıyla"],"a":1,"x":"İpotek taşınmazı takip eder; devir güvenceyi etkilemez (TMK 888/I).","b":"b4"},
-  {"id":"w9","t":"sira","s":"Olaydaki bir hakkı nitelendirme sırasını diz","o":["Malvarlığı hakkı mı?","Ayni mi, alacak mı?","Mutlak mı, nisbi mi?","Bağımsız mı, bağlı mı?","Şerh var mı?"],"x":"Pratik kitabının “hakları nitelendiriniz” sorusundaki kalıp budur.","b":"b2"}
- ]},
-"tekrar":[
- {"id":"b1","ad":"Hak nedir, sahibi kimdir?","k":[12],"et":"not","onem":2,"oz":"Hak, hukuken korunan ve sahibine bu korumadan yararlanma yetkisi tanınan menfaattir; her hakkın bir sahibi vardır ve hak sahibi ancak bir kişidir.",
-  "blocks":[
-   {"t":"tablo","bas":["Görüş","Hak nedir?","Eleştiri"],"sat":[["**İrade** (Windscheid)","Bireye tanınan irade kudreti","Dış görünüşü anlatır, içeriği belirtmez"],["**Menfaat** (Jhering)","Hukuken korunan menfaat","Korunan her menfaatte yararlanma yetkisi yok"],["**Karma** (bugün çoğunluk)","Korunan menfaat + **yararlanma yetkisi**","—"]]},
-   {"t":"p","x":"“Hukuk” objektif düzeni, “hak” bu düzence korunan menfaati anlatır."},
-   {"t":"p","x":"**Eksik borç** da haktır: kumar ve bahis borcu dava ve icra yoluyla istenemez, ama **rızaen ifa edilen geri istenemez** (TBK 604)."},
-   {"t":"p","x":"Adi ortaklık ve miras ortaklığı **tüzel kişi değildir**; avukatlık ortaklığı tüzel kişidir. Tüzel kişilik ancak **kanunla** tanınır."}],
-  "kanun":[{"m":"TBK 604","b":"Kumar ve bahis","x":"Kumar ve bahisten doğan alacak için dava açılamaz ve takip yapılamaz; isteyerek ödenen geri alınamaz."}],
-  "karistirma":["Eksik borç “borç yok” demek değildir; hak vardır, zorla yerine getirtme yolu yoktur."],"kanca":"İrade + menfaat = karma.","sinav":"Mini olay: “B kumarda kaybettiğini kendi isteğiyle ödedi, geri istiyor.”",
-  "yokla":{"q":"Karma görüş menfaat görüşüne ne ekler?","c":"Korunan menfaatten yararlanma yetkisini."}},
- {"id":"b2","ad":"Hakların ayrımları","k":[12],"et":"not","onem":2,"oz":"Her hak beş açıdan nitelendirilir: para ile ölçülme, ileri sürülme çevresi, kullanma yetkisi, bağımsızlık ve etki.",
-  "blocks":[
-   {"t":"tablo","bas":["Ayrım","Türler"],"sat":[["Para ile ölçülebilirlik","**Malvarlığı** hakları · **kişi varlığı** hakları (ölçülemez, mutlak, devredilmez, mirasa geçmez)"],["İleri sürülme çevresi","**Mutlak**: herkese karşı (ayni, kişilik, fikri haklar) · **nisbi**: belirli kişiye (alacak)"],["Kullanma yetkisi","Şahsen kullanılması zorunlu (**kişiye sıkı bağlı**) · zorunlu olmayan"],["Bağımsızlık","Bağımsız · **bağlı (fer'i)**"],["Etkisi","**Yenilik doğuran**: kurucu, değiştirici, bozucu"]]},
-   {"t":"p","x":"Sınavda her hakkı ayrı paragrafta yaz: önce malvarlığı hakkı mı, sonra ayni mi alacak mı, mutlak mı nisbi mi, bağımsız mı bağlı mı. Şerh varsa ayrıca belirt."}],
-  "kanun":[],"karistirma":["Kişi varlığı hakları mutlaktır ama malvarlığı hakkı değildir."],"kanca":"Para · Çevre · Kullanma · Bağ · Etki.","sinav":"Pratik kitabı kalıbı: “Olaydaki ilişkilerden doğan hakları nitelendiriniz.”",
-  "yokla":{"q":"Kişi varlığı haklarının dört özelliği?","c":"Para ile ölçülemez, mutlaktır, devredilmez, mirasa geçmez."}},
- {"id":"b3","ad":"Alacak hakkı, ayni hak ve şerh","k":[13],"et":"not","onem":3,"oz":"Alacak hakkı belirli kişiden edim isteme yetkisidir (nisbi); ayni hak mal üzerinde doğrudan hâkimiyet sağlar ve herkese karşı ileri sürülür (mutlak).",
-  "blocks":[
-   {"t":"sema","tip":"kars","ad":"Alacak ve ayni hak","sol":"Alacak hakkı","sag":"Ayni hak","sat":[["Konusu","Edim: verme, yapma, yapmama","Mal üzerinde doğrudan hâkimiyet"],["Kime karşı","Yalnız borçluya (nisbi)","Herkese (mutlak)"],["Sayısı","Sözleşme serbestisi","Sınırlı sayı (numerus clausus)"],["Türleri","Sözleşme, haksız fiil, sebepsiz zenginleşme","Mülkiyet; irtifak, rehin, taşınmaz yükü"]]},
-   {"t":"p","x":"**Şerh**, nisbi hakkı **sonraki maliklere** ve şerhten sonra hak kazananlara karşı da ileri sürülebilir kılar. Ama onu ayni ya da mutlak hak **yapmaz**."},
-   {"t":"p","x":"Şerhin iki etkisi: önce **eşyaya bağlı borç** (her yeni malik devirle yükümlü, TMK 736/I); borç doğunca **munzam (ayni) etki** (şerhten sonra kurulan zararlı haklar kaldırılır, TMK 1009/II)."},
-   {"t":"p","x":"Alacak tek taraflı **feragatle** sona ermez. Vazgeçme beyanı bir **ibra icabıdır**; borçlu kabul edince ibra sözleşmesi kurulur. Feragat yalnız **ayni ve yenilik doğuran** haklarda olur."}],
-  "kanun":[{"m":"TMK 1009","b":"Kişisel hakların şerhi","x":"Şerh edilen alım, önalım, geri alım gibi haklar, sonradan o taşınmaz üzerinde hak kazananlara karşı da ileri sürülür."},{"m":"TMK 736/I","b":"Alım ve geri alım hakkı","x":"Şerh verilen hak, şerhte belirtilen sürede her malike karşı kullanılır."},{"m":"TBK 351","b":"Yeni malik ve kiracı","x":"Yeni malik kiracıyı ancak kanundaki şartlarla çıkarabilir."}],
-  "karistirma":["Oturma hakkı ayni haktır, yeni malik katlanır; kiracının hakkı nisbidir.","Her ayni hak mutlaktır, ama her mutlak hak ayni değildir."],"kanca":"Şerh: nitelik aynı, etki geniş.","sinav":"Kısa cevap: “Tapuya şerh verilen alım hakkı ayni hak hâline gelir mi?”",
-  "yokla":{"q":"“Alacağımdan vazgeçtim” demek borcu bitirir mi?","c":"Tek başına hayır; bu bir ibra icabıdır, borçlunun kabulü gerekir."}},
- {"id":"b4","ad":"Sınırlı ayni haklar: kime bağlı, devredilir mi?","k":[13],"et":"not","onem":3,"oz":"İrtifakta ilk soru: hak bir kişi lehine mi, bir taşınmaz lehine mi kuruldu? Devir ve mirasa geçme buna göre çözülür. (Kaynak: Okul Pratiği 1 konu kartı)",
-  "blocks":[
-   {"t":"tablo","bas":["Hak","Kimin lehine?","Devir ve miras"],"sat":[["**İntifa** (TMK 794)","Yalnız kişi","Hak devredilmez, ölümle biter; **kullanımı** devredilebilir (806/I)"],["**Oturma** (823)","Yalnız kişi","Kullanımı da devredilmez, kiraya verilemez"],["**Kaynak** (837)","Kişi ya da taşınmaz","Aksine anlaşma yoksa **devredilir**, mirasa geçer"],["**Diğer irtifak**, ör. geçit (838)","Kişi lehine kurulmuşsa","Aksi kararlaştırılmadıkça **devredilmez**, mirasa geçmez"],["**Taşınmaz lehine irtifak** (779)","Taşınmazın her maliki","Taşınmazla birlikte geçer"],["**Üst hakkı** (826)","Kişi ya da taşınmaz","Kural: devredilir, mirasa geçer; yapı haktan ayrılamaz"]]},
-   {"t":"sema","tip":"karar","ad":"Satılan taşınmazda geçit hakkı yeni malike geçer mi?","adim":[{"s":"Hak tapuda taşınmaz lehine mi tescilli?","e":"Yeni malik kullanır (TMK 779)","h":"devam"},{"s":"Kişi lehine; devredilebileceği kararlaştırılmış mı?","e":"Ayrıca devredilirse kullanır","h":"Geçmez, yeni malik kullanamaz (838/II)"}]},
-   {"t":"p","x":"**İpotek** alacağa bağlı bir **değer güvencesidir**. Malik taşınmazı satabilir; devir güvenceyi etkilemez (**888/I**). Borç ödenmezse alacaklı ancak **satış bedelinden** alacağını alır (873/I). Mülkiyetin alacaklıya geçeceği kaydı geçersizdir: **lex commissoria yasağı** (873/II)."}],
-  "kanun":[{"m":"TMK 806","b":"İntifanın kullanımının devri","x":"Aksine sözleşme yoksa ve hak şahsen kullanılmayı gerektirmiyorsa kullanım başkasına devredilebilir; malik haklarını doğrudan devralana karşı ileri sürebilir."},{"m":"TMK 837","b":"Kaynak hakkı","x":"Başkasının arazisindeki kaynaktan su alma yetkisi verir; aksi kararlaştırılmadıkça devredilir ve mirasçıya geçer."},{"m":"TMK 838","b":"Diğer irtifaklar","x":"Kişi lehine kurulan geçit gibi irtifaklar, aksi kararlaştırılmadıkça devredilemez ve mirasçıya geçmez."},{"m":"TMK 873","b":"İpotekte alacaklının hakkı","x":"Alacaklı taşınmazı paraya çevirtip bedelden alacağını alır; taşınmazın alacaklıya kalacağı şartı geçersizdir."},{"m":"TMK 888/I","b":"İpotekli taşınmazın devri","x":"Taşınmazın devri, aksi kararlaştırılmadıkça borcu ve güvenceyi etkilemez."}],
-  "karistirma":["İntifada kullanım devri var, oturmada yok.","Kaynak hakkında kural devredilebilirlik (837), diğer irtifaklarda kural devredilemezliktir (838)."],"kanca":"İntifa kullandırır, Oturma bırakmaz, Kaynak ve Üst yürür, Geçit kişide kalır.","sinav":"Okul pratiği: “Hakkı nitelendiriniz, devredilip devredilemeyeceğini açıklayınız.”",
-  "yokla":{"q":"Banka “borç ödenmezse ev benim olur” kaydı koydu. Sonuç?","c":"Geçersiz (TMK 873/II); yalnız paraya çevirtip satış bedelinden alır."}},
- {"id":"b5","ad":"Yenilik doğuran haklar","k":[14],"et":"not","onem":3,"oz":"Yenilik doğuran hak, sahibine tek taraflı irade beyanıyla bir hukuki ilişkiyi kurma, değiştirme ya da sona erdirme yetkisi verir.",
-  "blocks":[
-   {"t":"tablo","bas":["Tür","Örnek"],"sat":[["**Kurucu**","Alım (iştira), önalım (şufa), geri alım (vefa)"],["**Değiştirici**","Seçimlik borçta seçim (TBK 87)"],["**Bozucu**","Vekili azil (TBK 512), hizmet sözleşmesini haklı sebeple fesih (TBK 435), iptal hakkı"]]},
-   {"t":"ol","items":["**Şarta bağlanamaz**; karşı tarafın aleyhine olmayan şart istisnadır.","**Zamanaşımına uğramaz**; hak düşürücü süreye tâbi olabilir.","**Kullanılmakla sona erer**.","Kullanılınca **geri dönülemez**."]},
-   {"t":"p","x":"Neden bu kadar katı? Karşı taraf işleme katılmadan hukuki durumu değişir; şart ona bir de belirsizlik yükler."},
-   {"t":"p","x":"Bazıları ancak **dava yoluyla** kullanılır: kanuni önalım (TMK 732–734); sözleşmeden doğan önalımda da dava şarttır (TBK 242). Alım hakkı ise **beyanla** kullanılır."}],
-  "kanun":[{"m":"TMK 732–734","b":"Kanuni önalım","x":"Paylı mülkiyette pay üçüncü kişiye satılınca öteki paydaşlar önalım hakkını dava açarak kullanır."},{"m":"TBK 87","b":"Seçimlik borç","x":"Seçim hakkı tek taraflı beyanla kullanılır; borç seçilen edime dönüşür."}],
-  "karistirma":["Zamanaşımı ile hak düşürücü süreyi karıştırma: yenilik doğuran hak ilkine uğramaz, ikincisine tâbi olabilir."],"kanca":"Şartsız · zamanaşımsız · tek kullanımlık · dönüşsüz.","sinav":"Doğru–yanlış: “Yenilik doğuran haklar zamanaşımına uğrar.” Yanlış.",
-  "yokla":{"q":"Yenilik doğuran hak hangi istisnada şarta bağlanabilir?","c":"Şart karşı tarafın aleyhine değilse, onun için belirsizlik doğurmuyorsa."}},
- {"id":"b6","ad":"Şahsen kullanılan ve bağlı haklar","k":[14],"et":"not","onem":2,"oz":"Kişiye sıkı bağlı haklarda kullanma kararını hak sahibi verir; bağlı haklar ise asıl alacakla birlikte kendiliğinden geçer.",
-  "blocks":[
-   {"t":"p","x":"**Şahsen kullanılan** haklar: kişiliği koruyan davalar (TMK 24–26), **nişanlanma** (TMK 118), **boşanma** davası. Karardan sonra işlem için temsilci olabilir; **evlenme ve vasiyet** hariç."},
-   {"t":"p","x":"**Bağlı (fer'i)** haklar: **rehin**, **faiz**. Alacak devredilince **kendiliğinden** yeni alacaklıya geçer (TBK 189)."}],
-  "kanun":[{"m":"TBK 189","b":"Bağlı hakların geçişi","x":"Alacağın devriyle öncelik ve bağlı haklar da devralana geçer."}],
-  "karistirma":["Evlenme ve vasiyette temsil hiç olmaz; öteki kişiye sıkı bağlı haklarda karar verildikten sonra işlem için temsilci kullanılabilir."],"kanca":"Alacak gider, rehin ve faiz peşinden gider.","sinav":"",
-  "yokla":{"q":"Alacağını devrettin; ipoteği ayrıca devretmen gerekir mi?","c":"Hayır, bağlı hak olarak kendiliğinden geçer (TBK 189)."}}
-],
-"hap":[
- {"id":"h1","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 1 (04.11.2026)","b":"b4","baslik":"İntifa devredilebilir mi?","olay":"(A), taşınmazlarından biri üzerinde (B) lehine intifa hakkı kurmuştur. (B), hakkını (E)'ye devretmeyi düşünmektedir.","sorular":[{"s":"(B)'nin hakkını nitelendir; (E)'ye devredilebilir mi?","kural":"İntifa kişi lehine irtifaktır, hak sahibinin ölümüyle sona erer (TMK 794, 795/I, 797). Aksi kararlaştırılmadıkça yalnız kullanılması devredilebilir (TMK 806/I).","uygula":"Sözleşmede aksine hüküm yoktur. (E)'nin kullanımı (B)'nin hakkına bağlı kalır; (A) haklarını doğrudan (E)'ye karşı ileri sürebilir (806/II).","sonuc":"Hakkın kendisi devredilemez, kullanılması devredilebilir.","dikkat":"“Devredilemez” deyip bırakma; kullanım devrini mutlaka yaz."}],"akil":"Hak değil, kullanım devredilir."},
- {"id":"h2","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 2 (04.11.2026)","b":"b4","baslik":"Her ay su alma hakkı","olay":"(A), diğer taşınmazı üzerinde (D) lehine, her ay belirli miktarda su kullanma yetkisi veren bir aynî hak kurmuştur. (D) hakkı (F)'ye devreder. (A), hakkın niteliği gereği devredilemeyeceğini ileri sürer.","sorular":[{"s":"Hakkı nitelendir. (A) haklı mı?","kural":"Başkasının arazisindeki kaynaktan su alma yetkisi kaynak hakkıdır (TMK 837/I). Aksine anlaşma yoksa devredilir ve mirasçılara geçer (837/II).","uygula":"Devri yasaklayan bir anlaşmadan söz edilmemiştir.","sonuc":"(F)'ye devir geçerlidir; (A)'nın iddiası yerinde değildir.","dikkat":"Su bir kaynaktan alınmıyorsa hak TMK 838'deki diğer irtifak olur ve devredilemez."}],"akil":"837 devredilir, 838 devredilmez."},
- {"id":"h3","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 3 (04.11.2026)","b":"b4","baslik":"İpotek bankaya ne verir?","olay":"(L), (K) Bankasına olan kredi borcu için taşınmazında ipotek kurar. Banka, (L)'nin taşınmazı elden çıkarmasına engel olabileceğini ve borç ödenmezse mülkiyeti kazanacağını düşünür.","sorular":[
-  {"s":"Banka satışı engelleyebilir mi?","kural":"İpotek alacağa bağlı, taşınmazı takip eden değer güvencesidir; tasarruf yetkisi vermez. Devir güvenceyi etkilemez (TMK 888/I).","uygula":"(L) malik olarak kalır; satsa bile ipotek taşınmaz üzerinde sürer.","sonuc":"Hayır, (L) taşınmazı satabilir.","dikkat":""},
-  {"s":"Borç ödenmezse banka malik olur mu?","kural":"Alacaklı taşınmazı paraya çevirtip satış bedelinden alacağını alır (873/I). Mülkiyetin alacaklıya geçeceği kaydı geçersizdir (873/II).","uygula":"Bankanın beklentisi lex commissoria yasağına çarpar.","sonuc":"Hayır, banka mülkiyeti kazanamaz.","dikkat":"Yasağın adını yaz: lex commissoria."}],"akil":"İkisi de mümkün değil: sat, ama ipotek takip eder."},
- {"id":"h4","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 4 (04.11.2026)","b":"b4","baslik":"Geçit hakkı satılan taşınmazla geçer mi?","olay":"(P), Ayvalık'taki taşınmazından ana yola daha hızlı ulaşmak için komşusu (R) ile anlaşır; hak tapuda (P) lehine tescil edilir. Kısa süre sonra (P) taşınmazı (S)'ye satar ve taşınmaz (S) adına tescil edilir.","sorular":[{"s":"Hakkı nitelendir. (S) hakkı kullanabilir mi?","kural":"Kişi lehine geçit irtifakı aksi kararlaştırılmadıkça devredilemez (TMK 838). Taşınmaz lehine kurulsaydı taşınmazla birlikte geçerdi (TMK 779).","uygula":"Tescil (P)'nin taşınmazı lehine değil, (P) lehine yapılmıştır.","sonuc":"Hak (S)'ye geçmez; (S) kullanamaz. Taşınmaz lehine tescil edilseydi kullanırdı.","dikkat":"Tescilin kimin lehine yapıldığını olaydan alıntıla; iki olasılığı da yaz."}],"akil":"Kişi lehine kurulan kişide kalır."},
- {"id":"h5","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 1","b":"b4","baslik":"Oturma hakkı kiraya verilir mi?","olay":"(A), bir taşınmazında (C) lehine oturma hakkı, başka birinde (D)'nin taşınmazı lehine üst hakkı kurar. (C) kullanmadığı bölümleri kiraya vermeyi düşünür. (D) üst hakkına dayanarak yapı inşa eder.","sorular":[
-  {"s":"(C) kiraya verebilir mi?","kural":"Oturma hakkına intifa hükümleri uygulanır (TMK 823/III), ama niteliği gereği kullanımı da devredilemez.","uygula":"806/I'in kıyasen uygulanması akla gelir; oturma hakkı buna elverişli değildir.","sonuc":"(C) kiraya veremez.","dikkat":"En sık karıştırılan nokta: intifada kullanım devri var, oturmada yok."},
-  {"s":"(D) yapıyı üst hakkından ayrı devredebilir mi?","kural":"Üst hakkı yapının mülkiyetine sahip olma yetkisi verir (TMK 726/I, 826/I).","uygula":"Yapı mülkiyeti üst hakkının içeriğindedir; tek başına tasarrufa konu olamaz.","sonuc":"Devredilemez; ancak üst hakkıyla birlikte geçer.","dikkat":""}],"akil":"İntifa kullandırır, oturma bırakmaz, yapı üst hakkından ayrılmaz."},
- {"id":"h6","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 2","b":"b3","baslik":"Şerhli alım hakkı ve yeni malik","olay":"(A)'nın taşınmazında (B) lehine alım hakkı kurulup tapuya şerh edilir. Taşınmaz sonra (C)'ye satılır ve tescil edilir. (B) hakkını (C)'ye karşı kullanır; (C) “(A) döneminde tanınan hak beni bağlamaz” der.","sorular":[
-  {"s":"(C) haklı mı?","kural":"Alım hakkı kurucu yenilik doğuran, nisbi haktır. Şerhle eşyaya bağlı borç doğar; her malike karşı kullanılır (TMK 736/I).","uygula":"(C) şerhten sonra malik olmuştur; hak kullanılınca mülkiyeti (B)'ye devir borcu altına girer.","sonuc":"(C)'nin itirazı yersizdir; kaçınırsa (B) dava açar ve mülkiyeti kararla kazanır.","dikkat":"Şerhli hak ayni hak olmaz; yalnız etki alanı genişler."},
-  {"s":"Şerhten sonra (C) lehine intifa kurulsaydı (B) onu kaldırtabilir miydi?","kural":"Şerhin munzam (ayni) etkisi: şerhten sonra kurulan ve şerhli hak sahibine zarar veren haklar kaldırılır (TMK 1009/II).","uygula":"İntifa mülkiyeti yoğun biçimde sınırlar ve değerini düşürür.","sonuc":"Evet, (B) kaldırılmasını isteyebilir.","dikkat":""}],"akil":"Önce her malik borçlu, sonra sonraki hak silinir."},
- {"id":"h7","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 2, S3","b":"b5","baslik":"Şarta bağlı geri alım","olay":"(A) tarlasını oğlu (D)'ye satar ve kendi lehine geri alım hakkı kurar. Hakkını kullanır, ama sonucu (D)'nin tarlayı bir ay içinde temizlememesi şartına bağlar.","sorular":[{"s":"Geri alım hakkı şarta bağlı kullanılabilir mi?","kural":"Yenilik doğuran haklar kural olarak şarta bağlanamaz. Beyanla kullanılanlarda, muhatap için belirsizlik doğmuyorsa şart mümkündür.","uygula":"Şartın gerçekleşmesi tamamen (D)'nin iradesine bağlıdır; hukuki durumu belirsizleşmez.","sonuc":"Bu şarta bağlı kullanım mümkündür.","dikkat":"Dava yoluyla kullanılanlarda şart kesinlikle olmaz."}],"akil":"Yasağın amacı belirsizliği önlemek; belirsizlik yoksa yasak da yok."}
-],
-"dene":[
- {"id":"t1","kaynak":"Okul Pratiği 1 · Olay 1, Soru 1 (04.11.2026)","b":"b4","zor":2,"olay":"(A)'nın taşınmazında (B) lehine intifa hakkı vardır. Sözleşmede devre ilişkin hüküm yoktur. (B) hakkını (E)'ye devretmek istiyor.","s":"Bu mümkün mü?","c":[
-  {"x":"İntifa kişi lehine irtifaktır ve hak sahibinin ölümüyle biter; kendisi devredilemez. [[Kullanılmasının başkasına bırakılması da mümkün değildir]], çünkü hak (B)'nin kişiliğine ayrılmaz biçimde bağlıdır.","d":false,"n":"Kullanım, aksi kararlaştırılmadıkça devredilebilir (TMK 806/I); bu kural oturma hakkında yoktur."},
-  {"x":"İntifa kişi lehine irtifaktır (TMK 794); kendisi devredilemez. Aksine hüküm olmadığından kullanılması (E)'ye devredilebilir. (A), haklarını doğrudan (E)'ye karşı ileri sürer (TMK 806).","d":true,"n":"Hak ile kullanım ayrımı ve 806'nın iki fıkrası."},
-  {"x":"İntifa bir ayni haktır ve malvarlığı değeri taşır. [[Aksine anlaşma olmadığından (E)'ye devredilebilir]] ve (B) ölürse mirasçılarına geçer; (A) bu devre katlanmak zorundadır (TMK 837).","d":false,"n":"837 kaynak hakkına ilişkindir; intifanın kendisi devredilmez, mirasa geçmez."}]},
- {"id":"t2","kaynak":"Okul Pratiği 1 · Olay 1, Soru 3 (04.11.2026)","b":"b4","zor":2,"olay":"(L), (K) Bankasına borcu için evini ipotek etmiştir. Banka, borç ödenmezse evin kendisine geçeceğini söylüyor.","s":"Banka haklı mı?","c":[
-  {"x":"Haklı değildir. İpotek değer güvencesidir; borç ödenmezse banka taşınmazı paraya çevirtip bedelden alacağını alır (TMK 873/I). Mülkiyetin alacaklıya geçeceği kaydı geçersizdir (873/II).","d":true,"n":"Paraya çevirme + lex commissoria yasağı."},
-  {"x":"Haklıdır, yeter ki bu husus açıkça kararlaştırılmış olsun. [[Taraflar mülkiyetin bankaya geçeceğini sözleşmeye yazabilir]]; yazmamışlarsa banka yalnız satış bedelinden alacağını alabilir (TMK 873).","d":false,"n":"Böyle bir kayıt yazılsa da geçersizdir: lex commissoria yasağı (873/II)."},
-  {"x":"Haklı değildir. Ancak banka [[ipotek süresince (L)'nin evi satmasını engelleyebilir]]; borç ödenmezse de taşınmazı paraya çevirtip satış bedelinden alacağını tahsil eder (TMK 873/I).","d":false,"n":"İpotek malikin tasarruf yetkisini kaldırmaz; satış serbesttir (888/I)."}]},
- {"id":"t3","kaynak":"Okul Pratiği 1 · Olay 1, Soru 4 (04.11.2026)","b":"b4","zor":2,"olay":"(P) ile (R) anlaşır; (R)'nin taşınmazından geçme hakkı tapuda (P) lehine tescil edilir. (P) kendi taşınmazını (S)'ye satar.","s":"(S) geçit hakkını kullanabilir mi?","c":[
-  {"x":"Kullanabilir. Geçit hakkı taşınmazın yola ulaşması için kurulur. [[Bu nedenle kimin lehine tescil edilirse edilsin taşınmazla birlikte geçer]]; (S) tescille yeni hak sahibi olur (TMK 779).","d":false,"n":"Belirleyici olan amaç değil tescildir; hak (P) lehine tescil edilmiştir."},
-  {"x":"Kullanamaz. [[Geçit hakkı hiçbir hâlde taşınmaz lehine kurulamaz]]; daima belirli bir kişiye bağlıdır. (P) taşınmazı satınca hak sona erer ve (S) ancak (R) ile yeniden anlaşabilir.","d":false,"n":"Geçit hakkı taşınmaz lehine de kurulabilir (TMK 779); o zaman yeni malik kullanırdı."},
-  {"x":"Kullanamaz. Hak (P) lehine tescil edildiğinden kişi lehine geçit irtifakıdır; aksi kararlaştırılmadıkça devredilemez (TMK 838). (P)'nin taşınmazı lehine tescil edilseydi (S) kullanabilirdi (TMK 779).","d":true,"n":"Tescilin kimin lehine olduğuna bakar ve öbür olasılığı da yazar."}]},
- {"id":"t4","kaynak":"Okul Pratiği 1 · Olay 1, Soru 2 (04.11.2026)","b":"b4","zor":2,"olay":"(D)'nin, (A)'nın arazisindeki kaynaktan her ay su alma hakkı vardır. (D) bunu (F)'ye devreder; (A) hakkın devredilemeyeceğini söyler.","s":"(A) haklı mı?","c":[
-  {"x":"Haklı değildir. Hak kaynak hakkıdır (TMK 837). Aksine bir anlaşma bulunmadıkça devredilebilir ve mirasçılara geçer. Devri yasaklayan bir kayıt olmadığından (F)'ye devir geçerlidir.","d":true,"n":"Doğru nitelendirme ve 837/II'deki kural."},
-  {"x":"Haklıdır. Hak kişi lehine kurulmuş bir irtifaktır. [[Bu tür irtifaklar aksi kararlaştırılmadıkça devredilemez]] ve mirasçılara geçmez (TMK 838). Olayda devre izin veren bir anlaşma da yoktur.","d":false,"n":"838 diğer irtifaklar içindir; kaynaktan su alma hakkına özel kural 837 uygulanır."},
-  {"x":"Kısmen haklıdır. [[Hakkın kendisi devredilemez, ama kullanılması (F)'ye bırakılabilir]] (TMK 806). (F) suyu ancak (D)'nin hakkı sürdükçe alır; (D) ölünce kullanımı da kendiliğinden sona erer.","d":false,"n":"Bu rejim intifa hakkına özgüdür; kaynak hakkının kendisi devredilebilir."}]},
- {"id":"t5","kaynak":"Pratik Hap Kitabı · Olay 2","b":"b3","zor":2,"olay":"(B)'nin alım hakkı tapuya şerh edilmiştir. Taşınmazı sonradan (C) satın alır. (B) hakkını (C)'ye karşı kullanmak istiyor.","s":"Kullanabilir mi?","c":[
-  {"x":"Kullanabilir, çünkü [[şerh alım hakkını ayni hakka dönüştürmüştür]]. Ayni haklar mutlaktır ve herkese karşı ileri sürülür; (C) de taşınmazı bu ayni hakla yüklü olarak kazanmıştır (TMK 1009).","d":false,"n":"Sonuç doğru, gerekçe yanlış: şerh hakkın niteliğini değiştirmez."},
-  {"x":"Kullanabilir. Alım hakkı nisbi bir haktır; şerh onu ayni hak yapmaz ama sonraki maliklere karşı da ileri sürülür kılar (TMK 736/I). (C), hak kullanılınca devirle yükümlü olur.","d":true,"n":"Nitelik aynı kalır, etki genişler; (C) eşyaya bağlı borcun altına girer."},
-  {"x":"Kullanamaz. Alım hakkı nisbidir ve [[yalnız sözleşmeyi yapan (A)'ya karşı ileri sürülebilir]]. Şerh kaydı (C)'yi bilgilendirir ama borç altına sokmaz; (B) ancak (A)'dan tazminat isteyebilir.","d":false,"n":"Şerhin işlevi tam da bu nisbi hakkı yeni malike karşı ileri sürülür kılmaktır."}]},
- {"id":"t6","kaynak":"Giriş son tekrar · Kısım III, kart 12","b":"b3","zor":2,"olay":"Alacaklı A, borçlu B'ye mesaj atar: “Alacağımdan vazgeçtim.” B hiç cevap vermez.","s":"Borç sona erdi mi?","c":[
-  {"x":"Sona ermiştir. [[Alacaklı alacağından tek taraflı feragat edebilir]]; feragat ulaşması gereken bir beyandır ve B'ye ulaşmıştır. B'nin kabulü gerekmez, çünkü feragat yalnız onun yararınadır.","d":false,"n":"Tek taraflı feragat alacakta olmaz; yalnız ayni ve yenilik doğuran haklarda olur."},
-  {"x":"Sona ermemiştir. [[Alacak ancak ifa ile sona erer]]; vazgeçme beyanı alacaklıyı bağlamaz ve hukuken sonuç doğurmaz. A, fikrini değiştirip borcun tamamını her zaman isteyebilir.","d":false,"n":"Vazgeçme beyanı ibra icabıdır; borçlu kabul ederse ibra sözleşmesiyle borç biter."},
-  {"x":"Kural olarak hayır. Alacak tek taraflı feragatle bitmez; A'nın beyanı bir ibra icabıdır. Borç, B'nin kabulüyle kurulacak ibra sözleşmesiyle sona erer. B henüz kabul beyanında bulunmamıştır.","d":true,"n":"Feragat–ibra ayrımını ve kabul gereğini gösterir."}]}
-],
-"kartlar":[
- {"id":"k1","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 1 (04.11.2026)","b":"b4","on":"İntifa sahibi (B) hakkını (E)'ye devredebilir mi?","arka":["Hakkın kendisini hayır, kullanılmasını evet (TMK 806/I).","(A) haklarını doğrudan (E)'ye karşı ileri sürer (806/II)."],"hatirla":"Hak değil, kullanım."},
- {"id":"k2","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 2 (04.11.2026)","b":"b4","on":"Kaynaktan her ay su alma hakkı (F)'ye devredildi. Geçerli mi?","arka":["Geçerli: kaynak hakkı, aksine anlaşma yoksa devredilir (TMK 837/II).","Su kaynaktan değilse TMK 838: devredilemez."],"hatirla":"837 yürür, 838 durur."},
- {"id":"k3","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 3 (04.11.2026)","b":"b4","on":"İpotekli banka satışı engeller mi, borç ödenmezse malik olur mu?","arka":["İkisi de hayır.","Satış serbest, güvence sürer (888/I).","Paraya çevirtir (873/I); mülkiyet kaydı geçersiz (873/II)."],"hatirla":"Lex commissoria yasağı"},
- {"id":"k4","tur":"okul","kaynak":"Okul Pratiği 1 · Olay 1, Soru 4 (04.11.2026)","b":"b4","on":"Geçit hakkı (P) lehine tescilli; (P) taşınmazı (S)'ye sattı. (S) kullanır mı?","arka":["Kullanamaz: kişi lehine irtifak, devredilemez (TMK 838).","Taşınmaz lehine tescil edilseydi kullanırdı (TMK 779)."],"hatirla":"Tescil kimin lehine?"},
- {"id":"k5","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 1","b":"b4","on":"Oturma hakkı sahibi boş odaları kiraya verebilir mi?","arka":["Hayır; oturma hakkının kullanımı da devredilemez.","İntifada ise kullanım devredilebilir."],"hatirla":""},
- {"id":"k6","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 1","b":"b4","on":"Üst hakkına dayanan yapı tek başına devredilir mi?","arka":["Hayır; yapı mülkiyeti üst hakkının içeriğindedir.","Üst hakkının devriyle birlikte geçer."],"hatirla":""},
- {"id":"k7","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 2","b":"b3","on":"Şerhli alım hakkı yeni malike karşı kullanılır mı?","arka":["Evet, her malike karşı (TMK 736/I).","Hak nisbi kalır; şerh yalnız etkisini genişletir."],"hatirla":"Nitelik aynı, etki geniş."},
- {"id":"k8","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 2","b":"b3","on":"Şerhten sonra kurulan intifa, alım hakkını kullananı bağlar mı?","arka":["Hayır, kaldırılmasını isteyebilir (TMK 1009/II).","Şerhin munzam (ayni) etkisi."],"hatirla":""},
- {"id":"k9","tur":"kitap","kaynak":"Pratik Hap Kitabı · Olay 2, S3","b":"b5","on":"Geri alım hakkı şarta bağlanabilir mi?","arka":["Kural hayır.","Şart yalnız muhatabın iradesine bağlıysa ve belirsizlik doğurmuyorsa evet."],"hatirla":""},
- {"id":"k10","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 5","b":"b5","on":"Yenilik doğuran haklar neden şarta bağlanamaz?","arka":["Karşı taraf katılmadan hukuki durumu değişir.","Şart ona ayrıca belirsizlik yükler."],"hatirla":""},
- {"id":"k11","tur":"not","kaynak":"Giriş son tekrar · Kısım III, kart 12","b":"b3","on":"Alacaklı tek taraflı feragatle borcu bitirebilir mi?","arka":["Hayır; beyan ibra icabıdır, kabul gerekir.","Feragat yalnız ayni ve yenilik doğuran haklarda."],"hatirla":""},
- {"id":"k12","tur":"not","kaynak":"Giriş son tekrar · Karışık test 20","b":"b1","on":"Kumar borcunu kendi isteğiyle ödeyen geri isteyebilir mi?","arka":["Hayır (TBK 604).","Eksik borç: dava edilemez ama ödenen geri alınamaz."],"hatirla":""},
- {"id":"k13","tur":"not","kaynak":"Sınav sabahı özeti · Konu 13","b":"b3","on":"Yeni malik oturma hakkı sahibini mi, kiracıyı mı çıkarabilir?","arka":["Oturma hakkı ayni: çıkaramaz.","Kiracının hakkı nisbi: kanuni şartlarla çıkarabilir (TBK 351)."],"hatirla":""}
-]}
+{
+ "id": "d3",
+ "no": 3,
+ "ad": "Haklar: kime karşı, kime geçer, nasıl kullanılır?",
+ "alt": "Olaydaki her hakkı nitelendirip devredilip devredilmeyeceğini ve kime karşı ileri sürüleceğini maddesiyle yazabileceksin.",
+ "dk": 45,
+ "agirlik": 2,
+ "konular": [
+  12,
+  13,
+  14
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Evi aldın, içinden iki kişi çıktı",
+   "x": "Yeni evine giriyorsun. Alt kattaki teyze tapu kaydını gösteriyor: “Ölünceye kadar burada oturma hakkım var.” Üst kattaki genç kira sözleşmesini uzatıyor. İkisi de önceki malikle anlaşmış, sen hiçbirine söz vermedin. Hangisine katlanmak zorundasın?",
+   "c": "Teyzenin oturma hakkı ayni haktır, herkese karşı geçerlidir; gencin kira hakkı nisbidir, onu kanuni şartlarla çıkarabilirsin (TBK 351)."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Hakkı nitelendirme ağacı",
+   "kok": "Hak",
+   "dal": [
+    {
+     "b": "Kime karşı?",
+     "x": "Mutlak: herkese · Nisbi: belirli kişiye",
+     "alt": [
+      "Ayni, kişilik, fikri haklar",
+      "Alacak"
+     ]
+    },
+    {
+     "b": "Kime bağlı?",
+     "x": "Kişiye mi, taşınmaza mı?",
+     "alt": [
+      "İntifa, oturma: kişi",
+      "Geçit, üst: ikisi de olur"
+     ]
+    },
+    {
+     "b": "Neye bağlı?",
+     "x": "Bağımsız · bağlı (fer'i)",
+     "alt": [
+      "Rehin, faiz alacakla geçer"
+     ]
+    },
+    {
+     "b": "Ne yapar?",
+     "x": "Yenilik doğuran: kurar, değiştirir, bitirir"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Mutlak olan her hak ayni haktır.",
+    "d": false,
+    "x": "Tersi doğru: her ayni hak mutlaktır. Kişilik hakkı mutlaktır ama ayni değildir.",
+    "b": "b3"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Kumarda kaybettiğin parayı kendi isteğinle ödedin. Sonra geri isteyebilir misin?",
+    "o": [
+     "Evet, kumar borcu geçersizdir",
+     "Evet, bir yıl içinde",
+     "Hayır, eksik borçtur",
+     "Yalnız dava açarsam"
+    ],
+    "a": 2,
+    "x": "Eksik borç dava edilemez, ama rızaen ödenen geri istenemez (TBK 604).",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Hakkı türüyle eşleştir",
+    "c": [
+     [
+      "Kira alacağı",
+      "Nisbi hak"
+     ],
+     [
+      "Mülkiyet",
+      "Ayni hak"
+     ],
+     [
+      "Şeref üzerindeki hak",
+      "Kişi varlığı hakkı"
+     ],
+     [
+      "Vekili azil",
+      "Bozucu yenilik doğuran"
+     ]
+    ],
+    "x": "Her hakka dört soru sor: kime karşı, para ile ölçülür mü, kime bağlı, ne yapar?",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Adi ortaklık",
+     "Miras ortaklığı",
+     "Avukatlık ortaklığı",
+     "Arkadaş grubu"
+    ],
+    "a": 2,
+    "x": "Yalnız avukatlık ortaklığı tüzel kişidir; ötekiler hak sahibi olamaz.",
+    "b": "b1"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Yenilik doğuran hak zamanaşımına uğramaz, ama ____ süreye tâbi olabilir.",
+    "a": "hak düşürücü",
+    "o": [
+     "hak düşürücü",
+     "kazandırıcı",
+     "ilân"
+    ],
+    "x": "Kullanılmazsa süre sonunda hakkın kendisi düşer.",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "Tapuya şerh edilen alım hakkı ne olur?",
+    "o": [
+     "Ayni hak",
+     "Mutlak hak",
+     "Nisbi kalır, etkisi genişler",
+     "Hükümsüz"
+    ],
+    "a": 2,
+    "x": "Şerh hakkın niteliğini değiştirmez; sonraki maliklere karşı da ileri sürülmesini sağlar.",
+    "b": "b3"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "İntifa hakkı devredilemez, ama kural olarak kullanılması başkasına bırakılabilir.",
+    "d": true,
+    "x": "TMK 806/I: aksi kararlaştırılmadıkça kullanım devredilebilir. Hak değil, kullanım devredilir.",
+    "b": "b4"
+   },
+   {
+    "id": "w8",
+    "t": "sec",
+    "s": "Banka ipotekli evin sahibine “satamazsın” diyebilir mi?",
+    "o": [
+     "Evet, ipotek satışı yasaklar",
+     "Hayır, ipotek malikin tasarrufunu engellemez",
+     "Yalnız borç ödenmediyse",
+     "Yalnız bankanın onayıyla"
+    ],
+    "a": 1,
+    "x": "İpotek taşınmazı takip eder; devir güvenceyi etkilemez (TMK 888/I).",
+    "b": "b4"
+   },
+   {
+    "id": "w9",
+    "t": "sira",
+    "s": "Olaydaki bir hakkı nitelendirme sırasını diz",
+    "o": [
+     "Malvarlığı hakkı mı?",
+     "Ayni mi, alacak mı?",
+     "Mutlak mı, nisbi mi?",
+     "Bağımsız mı, bağlı mı?",
+     "Şerh var mı?"
+    ],
+    "x": "Pratik kitabının “hakları nitelendiriniz” sorusundaki kalıp budur.",
+    "b": "b2"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Hak nedir, sahibi kimdir?",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Hak, hukuken korunan ve sahibine bu korumadan yararlanma yetkisi tanınan menfaattir; her hakkın bir sahibi vardır ve hak sahibi ancak bir kişidir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Görüş",
+      "Hak nedir?",
+      "Eleştiri"
+     ],
+     "sat": [
+      [
+       "**İrade** (Windscheid)",
+       "Bireye tanınan irade kudreti",
+       "Dış görünüşü anlatır, içeriği belirtmez"
+      ],
+      [
+       "**Menfaat** (Jhering)",
+       "Hukuken korunan menfaat",
+       "Korunan her menfaatte yararlanma yetkisi yok"
+      ],
+      [
+       "**Karma** (bugün çoğunluk)",
+       "Korunan menfaat + **yararlanma yetkisi**",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "“Hukuk” objektif düzeni, “hak” bu düzence korunan menfaati anlatır."
+    },
+    {
+     "t": "p",
+     "x": "**Eksik borç** da haktır: kumar ve bahis borcu dava ve icra yoluyla istenemez, ama **rızaen ifa edilen geri istenemez** (TBK 604)."
+    },
+    {
+     "t": "p",
+     "x": "Adi ortaklık ve miras ortaklığı **tüzel kişi değildir**; avukatlık ortaklığı tüzel kişidir. Tüzel kişilik ancak **kanunla** tanınır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 604",
+     "b": "Kumar ve bahis",
+     "x": "Kumar ve bahisten doğan alacak için dava açılamaz ve takip yapılamaz; isteyerek ödenen geri alınamaz."
+    }
+   ],
+   "karistirma": [
+    "Eksik borç “borç yok” demek değildir; hak vardır, zorla yerine getirtme yolu yoktur."
+   ],
+   "kanca": "İrade + menfaat = karma.",
+   "sinav": "Mini olay: “B kumarda kaybettiğini kendi isteğiyle ödedi, geri istiyor.”",
+   "yokla": {
+    "q": "Karma görüş menfaat görüşüne ne ekler?",
+    "c": "Korunan menfaatten yararlanma yetkisini."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Hak tanımı tartışması tek soruya dayanır: hakkın özü **irade** mi, **menfaat** mi? Yalnız irade dersen ayırt etme gücü olmayanın hakkını açıklamak zorlaşır; yalnız menfaat dersen kişiye yetki vermeyen korumaları da hak saymak gerekir. **Karma görüş** ikisini birleştirir: korunan bir menfaat **ve** ondan yararlanma yetkisi."
+    },
+    {
+     "t": "p",
+     "x": "Kavramları sıraya koy: önce **kişi**, sonra ona bağlı **kişilik** gelir; ehliyet, ad, yerleşim yeri ve hısımlık bu iki kavramın üzerine kurulur. **Hakkın sahibi yalnız kişidir**: gerçek kişi ya da kanunun tanıdığı tüzel kişi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Topluluk",
+      "Tüzel kişi mi?",
+      "Hak sahibi kim?"
+     ],
+     "sat": [
+      [
+       "Dernek, vakıf, anonim şirket",
+       "Evet",
+       "Tüzel kişinin kendisi"
+      ],
+      [
+       "Adi ortaklık",
+       "Hayır",
+       "Ortaklar"
+      ],
+      [
+       "Miras ortaklığı",
+       "Hayır",
+       "Mirasçılar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Eksik borçta** alacaklının hakkı vardır ama **dava ve icra** gücü yoktur. Borçlu kendi isteğiyle öderse ortada borçsuz ödeme bulunmadığından verdiğini **geri alamaz**."
+    },
+    {
+     "t": "ornek",
+     "x": "A, kumar borcunu B'ye kendi isteğiyle öder, sonra pişman olur: geri isteyemez. Ödememiş olsaydı B onu dava edemezdi."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g1",
+     "ad": "Hak kavramı ve hakların sınıflandırılması"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Hakların ayrımları",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Her hak beş açıdan nitelendirilir: para ile ölçülme, ileri sürülme çevresi, kullanma yetkisi, bağımsızlık ve etki.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ayrım",
+      "Türler"
+     ],
+     "sat": [
+      [
+       "Para ile ölçülebilirlik",
+       "**Malvarlığı** hakları · **kişi varlığı** hakları (ölçülemez, mutlak, devredilmez, mirasa geçmez)"
+      ],
+      [
+       "İleri sürülme çevresi",
+       "**Mutlak**: herkese karşı (ayni, kişilik, fikri haklar) · **nisbi**: belirli kişiye (alacak)"
+      ],
+      [
+       "Kullanma yetkisi",
+       "Şahsen kullanılması zorunlu (**kişiye sıkı bağlı**) · zorunlu olmayan"
+      ],
+      [
+       "Bağımsızlık",
+       "Bağımsız · **bağlı (fer'i)**"
+      ],
+      [
+       "Etkisi",
+       "**Yenilik doğuran**: kurucu, değiştirici, bozucu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sınavda her hakkı ayrı paragrafta yaz: önce malvarlığı hakkı mı, sonra ayni mi alacak mı, mutlak mı nisbi mi, bağımsız mı bağlı mı. Şerh varsa ayrıca belirt."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kişi varlığı hakları mutlaktır ama malvarlığı hakkı değildir."
+   ],
+   "kanca": "Para · Çevre · Kullanma · Bağ · Etki.",
+   "sinav": "Pratik kitabı kalıbı: “Olaydaki ilişkilerden doğan hakları nitelendiriniz.”",
+   "yokla": {
+    "q": "Kişi varlığı haklarının dört özelliği?",
+    "c": "Para ile ölçülemez, mutlaktır, devredilmez, mirasa geçmez."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Aynı hak birkaç ayrıma **birlikte** girer; ayrımlar birbirinin rakibi değil, ayrı **ölçütlerdir**. Olayda “hakları nitelendiriniz” denince her hak için aynı sırayı izle."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Para ile ölçülüyor mu: **malvarlığı** / kişi varlığı",
+      "Konusu: eşya üzerinde hâkimiyet mi (**ayni**), edim mi (**alacak**)",
+      "Kime karşı: **mutlak** / nisbi",
+      "Kendi başına mı var: **bağımsız** / bağlı"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kişi varlığı hakkının** kendisi parayla ölçülmez, ama çiğnenmesi **malvarlığı zararı** doğurabilir: tedavi gideri, kazanç kaybı, ticari itibarın sarsılması. Bu, hakkın niteliğini değiştirmez."
+    },
+    {
+     "t": "p",
+     "x": "**Mutlak hak** yalnız ayni hak değildir; kişilik hakları ve fikrî haklar da herkese karşı ileri sürülür. Her **ayni hak mutlaktır**, ama her mutlak hak ayni değildir."
+    },
+    {
+     "t": "ornek",
+     "x": "A'nın B'den 1.000 liralık alacağı: malvarlığı, alacak, nisbi, bağımsız. Alacağı güvenceleyen rehin: malvarlığı, ayni, mutlak, **bağlı**."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g1",
+     "ad": "Hak kavramı ve hakların sınıflandırılması"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Alacak hakkı, ayni hak ve şerh",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Alacak hakkı belirli kişiden edim isteme yetkisidir (nisbi); ayni hak mal üzerinde doğrudan hâkimiyet sağlar ve herkese karşı ileri sürülür (mutlak).",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Alacak ve ayni hak",
+     "sol": "Alacak hakkı",
+     "sag": "Ayni hak",
+     "sat": [
+      [
+       "Konusu",
+       "Edim: verme, yapma, yapmama",
+       "Mal üzerinde doğrudan hâkimiyet"
+      ],
+      [
+       "Kime karşı",
+       "Yalnız borçluya (nisbi)",
+       "Herkese (mutlak)"
+      ],
+      [
+       "Sayısı",
+       "Sözleşme serbestisi",
+       "Sınırlı sayı (numerus clausus)"
+      ],
+      [
+       "Türleri",
+       "Sözleşme, haksız fiil, sebepsiz zenginleşme",
+       "Mülkiyet; irtifak, rehin, taşınmaz yükü"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Şerh**, nisbi hakkı **sonraki maliklere** ve şerhten sonra hak kazananlara karşı da ileri sürülebilir kılar. Ama onu ayni ya da mutlak hak **yapmaz**."
+    },
+    {
+     "t": "p",
+     "x": "Şerhin iki etkisi: önce **eşyaya bağlı borç** (her yeni malik devirle yükümlü, TMK 736/I); borç doğunca **munzam (ayni) etki** (şerhten sonra kurulan zararlı haklar kaldırılır, TMK 1009/II)."
+    },
+    {
+     "t": "p",
+     "x": "Alacak tek taraflı **feragatle** sona ermez. Vazgeçme beyanı bir **ibra icabıdır**; borçlu kabul edince ibra sözleşmesi kurulur. Feragat yalnız **ayni ve yenilik doğuran** haklarda olur."
+    },
+    {
+     "t": "p",
+     "x": "Ayni haklar kural olarak tapuya tescille doğar; tescil edilmedikçe varlık kazanamaz (TMK 1021, 1022)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 1009",
+     "b": "Kişisel hakların şerhi",
+     "x": "Şerh edilen alım, önalım, geri alım gibi haklar, sonradan o taşınmaz üzerinde hak kazananlara karşı da ileri sürülür."
+    },
+    {
+     "m": "TMK 736/I",
+     "b": "Alım ve geri alım hakkı",
+     "x": "Şerh verilen hak, şerhte belirtilen sürede her malike karşı kullanılır."
+    },
+    {
+     "m": "TBK 351",
+     "b": "Yeni malik ve kiracı",
+     "x": "Yeni malik kiracıyı ancak kanundaki şartlarla çıkarabilir."
+    }
+   ],
+   "karistirma": [
+    "Oturma hakkı ayni haktır, yeni malik katlanır; kiracının hakkı nisbidir.",
+    "Her ayni hak mutlaktır, ama her mutlak hak ayni değildir."
+   ],
+   "kanca": "Şerh: nitelik aynı, etki geniş.",
+   "sinav": "Kısa cevap: “Tapuya şerh verilen alım hakkı ayni hak hâline gelir mi?”",
+   "yokla": {
+    "q": "“Alacağımdan vazgeçtim” demek borcu bitirir mi?",
+    "c": "Tek başına hayır; bu bir ibra icabıdır, borçlunun kabulü gerekir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Ayrımın mantığı **doğrudan hâkimiyettir**: alacaklı istediğine ancak borçlunun davranışıyla ulaşır, malik eşyayı arada kimse olmadan kullanır. Mülkiyet üç yetki verir: **kullanma** (usus), **yararlanma** (fructus) ve **tasarruf, tüketme** (abusus). Sınırlı ayni haklar bu yetkilerin bir bölümünü başkasına verir; intifa varken çıplak malik olağan **kullanma** yetkisinden yoksun kalır."
+    },
+    {
+     "t": "p",
+     "x": "Ayni haklar kural olarak **tapuya tescille** doğar; sıra ve tarihlerini de tescile göre alır (TMK 1021, 1022). Tescil için geçerli bir **hukuki sebep** ve **tasarruf yetkisi** olan kişinin talebi gerekir."
+    },
+    {
+     "t": "p",
+     "x": "**Taşınmaz yükünde** iki unsur birleşir: **yapma veya verme** borcu ve bunun **taşınmazın değeriyle** güvence altına alınması (TMK 839/I). Borçlu, o anda **malik kimse odur**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Şerhten önce",
+      "Şerhten sonra"
+     ],
+     "sat": [
+      [
+       "Hakkın niteliği",
+       "Nisbi",
+       "**Yine nisbi**"
+      ],
+      [
+       "Yeni malike karşı",
+       "İleri sürülemez",
+       "İleri sürülür"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "A, B'ye önalım ya da alım hakkı tanıyıp tapuya şerh ettirir, sonra taşınmazı C'ye satar: B hakkını C'ye karşı da kullanabilir, ama elinde bir ayni hak yoktur."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g1",
+     "ad": "Hak kavramı ve hakların sınıflandırılması"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Sınırlı ayni haklar: kime bağlı, devredilir mi?",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İrtifakta ilk soru: hak bir kişi lehine mi, bir taşınmaz lehine mi kuruldu? Devir ve mirasa geçme buna göre çözülür. (Kaynak: Okul Pratiği 1 konu kartı)",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Hak",
+      "Kimin lehine?",
+      "Devir ve miras"
+     ],
+     "sat": [
+      [
+       "**İntifa** (TMK 794)",
+       "Yalnız kişi",
+       "Hak devredilmez, ölümle biter; **kullanımı** devredilebilir (806/I)"
+      ],
+      [
+       "**Oturma** (823)",
+       "Yalnız kişi",
+       "Kullanımı da devredilmez, kiraya verilemez"
+      ],
+      [
+       "**Kaynak** (837)",
+       "Kişi ya da taşınmaz",
+       "Aksine anlaşma yoksa **devredilir**, mirasa geçer"
+      ],
+      [
+       "**Diğer irtifak**, ör. geçit (838)",
+       "Kişi lehine kurulmuşsa",
+       "Aksi kararlaştırılmadıkça **devredilmez**, mirasa geçmez"
+      ],
+      [
+       "**Taşınmaz lehine irtifak** (779)",
+       "Taşınmazın her maliki",
+       "Taşınmazla birlikte geçer"
+      ],
+      [
+       "**Üst hakkı** (826)",
+       "Kişi ya da taşınmaz",
+       "Kural: devredilir, mirasa geçer; yapı haktan ayrılamaz"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Satılan taşınmazda geçit hakkı yeni malike geçer mi?",
+     "adim": [
+      {
+       "s": "Hak tapuda taşınmaz lehine mi tescilli?",
+       "e": "Yeni malik kullanır (TMK 779)",
+       "h": "devam"
+      },
+      {
+       "s": "Kişi lehine; devredilebileceği kararlaştırılmış mı?",
+       "e": "Ayrıca devredilirse kullanır",
+       "h": "Geçmez, yeni malik kullanamaz (838/II)"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İpotek** alacağa bağlı bir **değer güvencesidir**. Malik taşınmazı satabilir; devir güvenceyi etkilemez (**888/I**). Borç ödenmezse alacaklı ancak **satış bedelinden** alacağını alır (873/I). Mülkiyetin alacaklıya geçeceği kaydı geçersizdir: **lex commissoria yasağı** (873/II)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 806",
+     "b": "İntifanın kullanımının devri",
+     "x": "Aksine sözleşme yoksa ve hak şahsen kullanılmayı gerektirmiyorsa kullanım başkasına devredilebilir; malik haklarını doğrudan devralana karşı ileri sürebilir."
+    },
+    {
+     "m": "TMK 837",
+     "b": "Kaynak hakkı",
+     "x": "Başkasının arazisindeki kaynaktan su alma yetkisi verir; aksi kararlaştırılmadıkça devredilir ve mirasçıya geçer."
+    },
+    {
+     "m": "TMK 838",
+     "b": "Diğer irtifaklar",
+     "x": "Kişi lehine kurulan geçit gibi irtifaklar, aksi kararlaştırılmadıkça devredilemez ve mirasçıya geçmez."
+    },
+    {
+     "m": "TMK 873",
+     "b": "İpotekte alacaklının hakkı",
+     "x": "Alacaklı taşınmazı paraya çevirtip bedelden alacağını alır; taşınmazın alacaklıya kalacağı şartı geçersizdir."
+    },
+    {
+     "m": "TMK 888/I",
+     "b": "İpotekli taşınmazın devri",
+     "x": "Taşınmazın devri, aksi kararlaştırılmadıkça borcu ve güvenceyi etkilemez."
+    }
+   ],
+   "karistirma": [
+    "İntifada kullanım devri var, oturmada yok.",
+    "Kaynak hakkında kural devredilebilirlik (837), diğer irtifaklarda kural devredilemezliktir (838)."
+   ],
+   "kanca": "İntifa kullandırır, Oturma bırakmaz, Kaynak ve Üst yürür, Geçit kişide kalır.",
+   "sinav": "Okul pratiği: “Hakkı nitelendiriniz, devredilip devredilemeyeceğini açıklayınız.”",
+   "yokla": {
+    "q": "Banka “borç ödenmezse ev benim olur” kaydı koydu. Sonuç?",
+    "c": "Geçersiz (TMK 873/II); yalnız paraya çevirtip satış bedelinden alır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İrtifakta iki soruyu ayrı sor: hak **kimin için** kurulmuş (kişi mi, taşınmaz mı) ve **devredilebiliyor mu**? Kişiye bağlı olup **ne devredilen ne mirasa geçen** irtifaka **şahısla kaim irtifak** denir."
+    },
+    {
+     "t": "p",
+     "x": "**Oturma hakkı** (sükna) intifa koluna giren **kişisel** bir irtifaktır, ama ondan **daha dardır**: yalnız bir evde ya da bir bölümünde oturmayı sağlar."
+    },
+    {
+     "t": "p",
+     "x": "**Kaynak hakkı** su alma imkânı verir; kaynak ise arazinin **bütünleyici parçasıdır** ve arazisiz mülkiyeti kazanılamaz. **Bağımsız ve daimî** nitelikte kurulan hak tapu kütüğünde **ayrı sayfaya** yazılabilir."
+    },
+    {
+     "t": "p",
+     "x": "**Mecra irtifakı** elektrik, gaz, buhar, su gibi maddelerin arazinin altından ya da üstünden tesisatla aktarılmasını sağlar. **Üst hakkı** ise yapının mülkiyetinin, arazi malikinden ayrı olarak **yapı sahibine** ait olmasına imkân verir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Güvence",
+      "Ana hak"
+     ],
+     "sat": [
+      [
+       "İpotek",
+       "**Alacak**; ayni hak onu güvenceler"
+      ],
+      [
+       "Taşınmaz yükü",
+       "**Ayni hak**ın kendisi"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "A'nın arazisi lehine B'nin arazisinde geçit varsa, A araziyi sattığında geçit yeni malikle birlikte gider."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g1",
+     "ad": "Hak kavramı ve hakların sınıflandırılması"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Yenilik doğuran haklar",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yenilik doğuran hak, sahibine tek taraflı irade beyanıyla bir hukuki ilişkiyi kurma, değiştirme ya da sona erdirme yetkisi verir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Kurucu**",
+       "Alım (iştira), önalım (şufa), geri alım (vefa)"
+      ],
+      [
+       "**Değiştirici**",
+       "Seçimlik borçta seçim (TBK 87)"
+      ],
+      [
+       "**Bozucu**",
+       "Vekili azil (TBK 512), hizmet sözleşmesini haklı sebeple fesih (TBK 435), iptal hakkı"
+      ]
+     ]
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Şarta bağlanamaz**; karşı tarafın aleyhine olmayan şart istisnadır.",
+      "**Zamanaşımına uğramaz**; hak düşürücü süreye tâbi olabilir.",
+      "**Kullanılmakla sona erer**.",
+      "Kullanılınca **geri dönülemez**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Neden bu kadar katı? Karşı taraf işleme katılmadan hukuki durumu değişir; şart ona bir de belirsizlik yükler."
+    },
+    {
+     "t": "p",
+     "x": "Bazıları ancak **dava yoluyla** kullanılır: kanuni önalım (TMK 732–734); sözleşmeden doğan önalımda da dava şarttır (TBK 242). Alım hakkı ise **beyanla** kullanılır."
+    },
+    {
+     "t": "p",
+     "x": "Sözleşmeden doğan önalım hakkı da yalnız dava yoluyla kullanılır (TBK 242); alım hakkı ise beyanla."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 732–734",
+     "b": "Kanuni önalım",
+     "x": "Paylı mülkiyette pay üçüncü kişiye satılınca öteki paydaşlar önalım hakkını dava açarak kullanır."
+    },
+    {
+     "m": "TBK 87",
+     "b": "Seçimlik borç",
+     "x": "Seçim hakkı tek taraflı beyanla kullanılır; borç seçilen edime dönüşür."
+    }
+   ],
+   "karistirma": [
+    "Zamanaşımı ile hak düşürücü süreyi karıştırma: yenilik doğuran hak ilkine uğramaz, ikincisine tâbi olabilir."
+   ],
+   "kanca": "Şartsız · zamanaşımsız · tek kullanımlık · dönüşsüz.",
+   "sinav": "Doğru–yanlış: “Yenilik doğuran haklar zamanaşımına uğrar.” Yanlış.",
+   "yokla": {
+    "q": "Yenilik doğuran hak hangi istisnada şarta bağlanabilir?",
+    "c": "Şart karşı tarafın aleyhine değilse, onun için belirsizlik doğurmuyorsa."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Yenilik doğuran hakkı kullanan kişi **tek taraflı** beyanla karşı tarafın hukuk alanını değiştirir. Beyan yeterliyse mektup, telgraf ya da **ihtarla** kullanılabilir (geri alım hakkı gibi); kanun dava istiyorsa hak ancak **mahkemede** sonuç doğurur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kullanma yolu",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Tek taraflı beyan",
+       "Alım, geri alım, fesih, azil, seçim"
+      ],
+      [
+       "Dava zorunlu",
+       "**Önalım** (kanuni ve sözleşmesel), **boşanma**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Zamanaşımı ile **hak düşürücü süreyi** karıştırma: zamanaşımı alacağa işler ve borçlunun ileri sürmesi gerekir; yenilik doğuran hak ise süresinde kullanılmazsa **kendiliğinden düşer** ve hâkim bunu **re'sen** gözetir."
+    },
+    {
+     "t": "p",
+     "x": "**Şart yasağının** sınırı muhatabın **belirsizliğe** düşmemesidir. Gerçekleşmesi karşı tarafın iradesine bağlı bir şart belirsizlik yaratmıyorsa kabul edilebilir."
+    },
+    {
+     "t": "ornek",
+     "x": "“Kirayı şu tarihe kadar ödemezsen sözleşmeyi feshediyorum” beyanında sonuç muhatabın davranışına bağlıdır; bu yüzden onu belirsizliğe sokmaz."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g1",
+     "ad": "Hak kavramı ve hakların sınıflandırılması"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Şahsen kullanılan ve bağlı haklar",
+   "k": [
+    14
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kişiye sıkı bağlı haklarda kullanma kararını hak sahibi verir; bağlı haklar ise asıl alacakla birlikte kendiliğinden geçer.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Şahsen kullanılan** haklar: kişiliği koruyan davalar (TMK 24–26), **nişanlanma** (TMK 118), **boşanma** davası. Karardan sonra işlem için temsilci olabilir; **evlenme ve vasiyet** hariç."
+    },
+    {
+     "t": "p",
+     "x": "**Bağlı (fer'i)** haklar: **rehin**, **faiz**. Alacak devredilince **kendiliğinden** yeni alacaklıya geçer (TBK 189)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 189",
+     "b": "Bağlı hakların geçişi",
+     "x": "Alacağın devriyle öncelik ve bağlı haklar da devralana geçer."
+    }
+   ],
+   "karistirma": [
+    "Evlenme ve vasiyette temsil hiç olmaz; öteki kişiye sıkı bağlı haklarda karar verildikten sonra işlem için temsilci kullanılabilir."
+   ],
+   "kanca": "Alacak gider, rehin ve faiz peşinden gider.",
+   "sinav": "",
+   "yokla": {
+    "q": "Alacağını devrettin; ipoteği ayrıca devretmen gerekir mi?",
+    "c": "Hayır, bağlı hak olarak kendiliğinden geçer (TBK 189)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Kişiye sıkı sıkıya bağlı** haklar beş özellikle tanınır: **devredilemez**, **mirasla geçmez**, kişiliği yakından ilgilendirir, kendi başına para değeri taşımaz ve kural olarak **yasal temsilciyle kullanılamaz**."
+    },
+    {
+     "t": "p",
+     "x": "İki ayrı soru vardır. Birincisi ayırt etme gücü olan **küçük ya da kısıtlı**: bu hakları **tek başına** kullanır. İkincisi **temsilci** (vekil): dava açma kararını kişi kendisi verdikten sonra işlemleri temsilci yürütebilir; **evlenme** ve **vasiyet** gibi işlemlerde bu da olmaz."
+    },
+    {
+     "t": "p",
+     "x": "**Bağlı hak** asıl hakkın kaderini izler: alacak devredilince **rehin ve faiz** de geçer, alacak sona erince güvence de sona erer. Bağlı haklarda hak sahibi yine bir **kişidir**; bağlılık yalnız o kişinin **nasıl belirlendiğini** gösterir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Bağlı hak",
+      "Kişiye sıkı bağlı hak"
+     ],
+     "sat": [
+      [
+       "Neye bağlı",
+       "Başka bir **hakka**",
+       "**Kişiliğe**"
+      ],
+      [
+       "Devri",
+       "Asıl hakla birlikte geçer",
+       "Devredilemez"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Kişiliği saldırıya uğrayan 16 yaşındaki çocuk, ayırt etme gücü varsa, velisinin izni olmadan koruma davası açabilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-g1",
+     "ad": "Hak kavramı ve hakların sınıflandırılması"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 1 (04.11.2026)",
+   "b": "b4",
+   "baslik": "İntifa devredilebilir mi?",
+   "olay": "(A), taşınmazlarından biri üzerinde (B) lehine intifa hakkı kurmuştur. (B), hakkını (E)'ye devretmeyi düşünmektedir.",
+   "sorular": [
+    {
+     "s": "(B)'nin hakkını nitelendir; (E)'ye devredilebilir mi?",
+     "kural": "İntifa kişi lehine irtifaktır, hak sahibinin ölümüyle sona erer (TMK 794, 795/I, 797). Aksi kararlaştırılmadıkça yalnız kullanılması devredilebilir (TMK 806/I).",
+     "uygula": "Sözleşmede aksine hüküm yoktur. (E)'nin kullanımı (B)'nin hakkına bağlı kalır; (A) haklarını doğrudan (E)'ye karşı ileri sürebilir (806/II).",
+     "sonuc": "Hakkın kendisi devredilemez, kullanılması devredilebilir.",
+     "dikkat": "“Devredilemez” deyip bırakma; kullanım devrini mutlaka yaz."
+    }
+   ],
+   "akil": "Hak değil, kullanım devredilir."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 2 (04.11.2026)",
+   "b": "b4",
+   "baslik": "Her ay su alma hakkı",
+   "olay": "(A), diğer taşınmazı üzerinde (D) lehine, her ay belirli miktarda su kullanma yetkisi veren bir aynî hak kurmuştur. (D) hakkı (F)'ye devreder. (A), hakkın niteliği gereği devredilemeyeceğini ileri sürer.",
+   "sorular": [
+    {
+     "s": "Hakkı nitelendir. (A) haklı mı?",
+     "kural": "Başkasının arazisindeki kaynaktan su alma yetkisi kaynak hakkıdır (TMK 837/I). Aksine anlaşma yoksa devredilir ve mirasçılara geçer (837/II).",
+     "uygula": "Devri yasaklayan bir anlaşmadan söz edilmemiştir.",
+     "sonuc": "(F)'ye devir geçerlidir; (A)'nın iddiası yerinde değildir.",
+     "dikkat": "Su bir kaynaktan alınmıyorsa hak TMK 838'deki diğer irtifak olur ve devredilemez."
+    }
+   ],
+   "akil": "837 devredilir, 838 devredilmez."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 3 (04.11.2026)",
+   "b": "b4",
+   "baslik": "İpotek bankaya ne verir?",
+   "olay": "(L), (K) Bankasına olan kredi borcu için taşınmazında ipotek kurar. Banka, (L)'nin taşınmazı elden çıkarmasına engel olabileceğini ve borç ödenmezse mülkiyeti kazanacağını düşünür.",
+   "sorular": [
+    {
+     "s": "Banka satışı engelleyebilir mi?",
+     "kural": "İpotek alacağa bağlı, taşınmazı takip eden değer güvencesidir; tasarruf yetkisi vermez. Devir güvenceyi etkilemez (TMK 888/I).",
+     "uygula": "(L) malik olarak kalır; satsa bile ipotek taşınmaz üzerinde sürer.",
+     "sonuc": "Hayır, (L) taşınmazı satabilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Borç ödenmezse banka malik olur mu?",
+     "kural": "Alacaklı taşınmazı paraya çevirtip satış bedelinden alacağını alır (873/I). Mülkiyetin alacaklıya geçeceği kaydı geçersizdir (873/II).",
+     "uygula": "Bankanın beklentisi lex commissoria yasağına çarpar.",
+     "sonuc": "Hayır, banka mülkiyeti kazanamaz.",
+     "dikkat": "Yasağın adını yaz: lex commissoria."
+    }
+   ],
+   "akil": "İkisi de mümkün değil: sat, ama ipotek takip eder."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 4 (04.11.2026)",
+   "b": "b4",
+   "baslik": "Geçit hakkı satılan taşınmazla geçer mi?",
+   "olay": "(P), Ayvalık'taki taşınmazından ana yola daha hızlı ulaşmak için komşusu (R) ile anlaşır; hak tapuda (P) lehine tescil edilir. Kısa süre sonra (P) taşınmazı (S)'ye satar ve taşınmaz (S) adına tescil edilir.",
+   "sorular": [
+    {
+     "s": "Hakkı nitelendir. (S) hakkı kullanabilir mi?",
+     "kural": "Kişi lehine geçit irtifakı aksi kararlaştırılmadıkça devredilemez (TMK 838). Taşınmaz lehine kurulsaydı taşınmazla birlikte geçerdi (TMK 779).",
+     "uygula": "Tescil (P)'nin taşınmazı lehine değil, (P) lehine yapılmıştır.",
+     "sonuc": "Hak (S)'ye geçmez; (S) kullanamaz. Taşınmaz lehine tescil edilseydi kullanırdı.",
+     "dikkat": "Tescilin kimin lehine yapıldığını olaydan alıntıla; iki olasılığı da yaz."
+    }
+   ],
+   "akil": "Kişi lehine kurulan kişide kalır."
+  },
+  {
+   "id": "h5",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 1",
+   "b": "b4",
+   "baslik": "Oturma hakkı kiraya verilir mi?",
+   "olay": "(A), bir taşınmazında (C) lehine oturma hakkı, başka birinde (D)'nin taşınmazı lehine üst hakkı kurar. (C) kullanmadığı bölümleri kiraya vermeyi düşünür. (D) üst hakkına dayanarak yapı inşa eder.",
+   "sorular": [
+    {
+     "s": "(C) kiraya verebilir mi?",
+     "kural": "Oturma hakkına intifa hükümleri uygulanır (TMK 823/III), ama niteliği gereği kullanımı da devredilemez.",
+     "uygula": "806/I'in kıyasen uygulanması akla gelir; oturma hakkı buna elverişli değildir.",
+     "sonuc": "(C) kiraya veremez.",
+     "dikkat": "En sık karıştırılan nokta: intifada kullanım devri var, oturmada yok."
+    },
+    {
+     "s": "(D) yapıyı üst hakkından ayrı devredebilir mi?",
+     "kural": "Üst hakkı yapının mülkiyetine sahip olma yetkisi verir (TMK 726/I, 826/I).",
+     "uygula": "Yapı mülkiyeti üst hakkının içeriğindedir; tek başına tasarrufa konu olamaz.",
+     "sonuc": "Devredilemez; ancak üst hakkıyla birlikte geçer.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İntifa kullandırır, oturma bırakmaz, yapı üst hakkından ayrılmaz."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 2",
+   "b": "b3",
+   "baslik": "Şerhli alım hakkı ve yeni malik",
+   "olay": "(A)'nın taşınmazında (B) lehine alım hakkı kurulup tapuya şerh edilir. Taşınmaz sonra (C)'ye satılır ve tescil edilir. (B) hakkını (C)'ye karşı kullanır; (C) “(A) döneminde tanınan hak beni bağlamaz” der.",
+   "sorular": [
+    {
+     "s": "(C) haklı mı?",
+     "kural": "Alım hakkı kurucu yenilik doğuran, nisbi haktır. Şerhle eşyaya bağlı borç doğar; her malike karşı kullanılır (TMK 736/I).",
+     "uygula": "(C) şerhten sonra malik olmuştur; hak kullanılınca mülkiyeti (B)'ye devir borcu altına girer.",
+     "sonuc": "(C)'nin itirazı yersizdir; kaçınırsa (B) dava açar ve mülkiyeti kararla kazanır.",
+     "dikkat": "Şerhli hak ayni hak olmaz; yalnız etki alanı genişler."
+    },
+    {
+     "s": "Şerhten sonra (C) lehine intifa kurulsaydı (B) onu kaldırtabilir miydi?",
+     "kural": "Şerhin munzam (ayni) etkisi: şerhten sonra kurulan ve şerhli hak sahibine zarar veren haklar kaldırılır (TMK 1009/II).",
+     "uygula": "İntifa mülkiyeti yoğun biçimde sınırlar ve değerini düşürür.",
+     "sonuc": "Evet, (B) kaldırılmasını isteyebilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Önce her malik borçlu, sonra sonraki hak silinir."
+  },
+  {
+   "id": "h7",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 2, S3",
+   "b": "b5",
+   "baslik": "Şarta bağlı geri alım",
+   "olay": "(A) tarlasını oğlu (D)'ye satar ve kendi lehine geri alım hakkı kurar. Hakkını kullanır, ama sonucu (D)'nin tarlayı bir ay içinde temizlememesi şartına bağlar.",
+   "sorular": [
+    {
+     "s": "Geri alım hakkı şarta bağlı kullanılabilir mi?",
+     "kural": "Yenilik doğuran haklar kural olarak şarta bağlanamaz. Beyanla kullanılanlarda, muhatap için belirsizlik doğmuyorsa şart mümkündür.",
+     "uygula": "Şartın gerçekleşmesi tamamen (D)'nin iradesine bağlıdır; hukuki durumu belirsizleşmez.",
+     "sonuc": "Bu şarta bağlı kullanım mümkündür.",
+     "dikkat": "Dava yoluyla kullanılanlarda şart kesinlikle olmaz."
+    }
+   ],
+   "akil": "Yasağın amacı belirsizliği önlemek; belirsizlik yoksa yasak da yok."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 1 (04.11.2026)",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(A)'nın taşınmazında (B) lehine intifa hakkı vardır. Sözleşmede devre ilişkin hüküm yoktur. (B) hakkını (E)'ye devretmek istiyor.",
+   "s": "Bu mümkün mü?",
+   "c": [
+    {
+     "x": "İntifa kişi lehine irtifaktır ve hak sahibinin ölümüyle biter; kendisi devredilemez. [[Kullanılmasının başkasına bırakılması da mümkün değildir]], çünkü hak (B)'nin kişiliğine ayrılmaz biçimde bağlıdır.",
+     "d": false,
+     "n": "Kullanım, aksi kararlaştırılmadıkça devredilebilir (TMK 806/I); bu kural oturma hakkında yoktur."
+    },
+    {
+     "x": "İntifa kişi lehine irtifaktır (TMK 794); kendisi devredilemez. Aksine hüküm olmadığından kullanılması (E)'ye devredilebilir. (A), haklarını doğrudan (E)'ye karşı ileri sürer (TMK 806).",
+     "d": true,
+     "n": "Hak ile kullanım ayrımı ve 806'nın iki fıkrası."
+    },
+    {
+     "x": "İntifa bir ayni haktır ve malvarlığı değeri taşır. [[Aksine anlaşma olmadığından (E)'ye devredilebilir]] ve (B) ölürse mirasçılarına geçer; (A) bu devre katlanmak zorundadır (TMK 837).",
+     "d": false,
+     "n": "837 kaynak hakkına ilişkindir; intifanın kendisi devredilmez, mirasa geçmez."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 3 (04.11.2026)",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(L), (K) Bankasına borcu için evini ipotek etmiştir. Banka, borç ödenmezse evin kendisine geçeceğini söylüyor.",
+   "s": "Banka haklı mı?",
+   "c": [
+    {
+     "x": "Haklı değildir. İpotek değer güvencesidir; borç ödenmezse banka taşınmazı paraya çevirtip bedelden alacağını alır (TMK 873/I). Mülkiyetin alacaklıya geçeceği kaydı geçersizdir (873/II).",
+     "d": true,
+     "n": "Paraya çevirme + lex commissoria yasağı."
+    },
+    {
+     "x": "Haklıdır, yeter ki bu husus açıkça kararlaştırılmış olsun. [[Taraflar mülkiyetin bankaya geçeceğini sözleşmeye yazabilir]]; yazmamışlarsa banka yalnız satış bedelinden alacağını alabilir (TMK 873).",
+     "d": false,
+     "n": "Böyle bir kayıt yazılsa da geçersizdir: lex commissoria yasağı (873/II)."
+    },
+    {
+     "x": "Haklı değildir. Ancak banka [[ipotek süresince (L)'nin evi satmasını engelleyebilir]]; borç ödenmezse de taşınmazı paraya çevirtip satış bedelinden alacağını tahsil eder (TMK 873/I).",
+     "d": false,
+     "n": "İpotek malikin tasarruf yetkisini kaldırmaz; satış serbesttir (888/I)."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 4 (04.11.2026)",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(P) ile (R) anlaşır; (R)'nin taşınmazından geçme hakkı tapuda (P) lehine tescil edilir. (P) kendi taşınmazını (S)'ye satar.",
+   "s": "(S) geçit hakkını kullanabilir mi?",
+   "c": [
+    {
+     "x": "Kullanabilir. Geçit hakkı taşınmazın yola ulaşması için kurulur. [[Bu nedenle kimin lehine tescil edilirse edilsin taşınmazla birlikte geçer]]; (S) tescille yeni hak sahibi olur (TMK 779).",
+     "d": false,
+     "n": "Belirleyici olan amaç değil tescildir; hak (P) lehine tescil edilmiştir."
+    },
+    {
+     "x": "Kullanamaz. [[Geçit hakkı hiçbir hâlde taşınmaz lehine kurulamaz]]; daima belirli bir kişiye bağlıdır. (P) taşınmazı satınca hak sona erer ve (S) ancak (R) ile yeniden anlaşabilir.",
+     "d": false,
+     "n": "Geçit hakkı taşınmaz lehine de kurulabilir (TMK 779); o zaman yeni malik kullanırdı."
+    },
+    {
+     "x": "Kullanamaz. Hak (P) lehine tescil edildiğinden kişi lehine geçit irtifakıdır; aksi kararlaştırılmadıkça devredilemez (TMK 838). (P)'nin taşınmazı lehine tescil edilseydi (S) kullanabilirdi (TMK 779).",
+     "d": true,
+     "n": "Tescilin kimin lehine olduğuna bakar ve öbür olasılığı da yazar."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 2 (04.11.2026)",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(D)'nin, (A)'nın arazisindeki kaynaktan her ay su alma hakkı vardır. (D) bunu (F)'ye devreder; (A) hakkın devredilemeyeceğini söyler.",
+   "s": "(A) haklı mı?",
+   "c": [
+    {
+     "x": "Haklı değildir. Hak kaynak hakkıdır (TMK 837). Aksine bir anlaşma bulunmadıkça devredilebilir ve mirasçılara geçer. Devri yasaklayan bir kayıt olmadığından (F)'ye devir geçerlidir.",
+     "d": true,
+     "n": "Doğru nitelendirme ve 837/II'deki kural."
+    },
+    {
+     "x": "Haklıdır. Hak kişi lehine kurulmuş bir irtifaktır. [[Bu tür irtifaklar aksi kararlaştırılmadıkça devredilemez]] ve mirasçılara geçmez (TMK 838). Olayda devre izin veren bir anlaşma da yoktur.",
+     "d": false,
+     "n": "838 diğer irtifaklar içindir; kaynaktan su alma hakkına özel kural 837 uygulanır."
+    },
+    {
+     "x": "Kısmen haklıdır. [[Hakkın kendisi devredilemez, ama kullanılması (F)'ye bırakılabilir]] (TMK 806). (F) suyu ancak (D)'nin hakkı sürdükçe alır; (D) ölünce kullanımı da kendiliğinden sona erer.",
+     "d": false,
+     "n": "Bu rejim intifa hakkına özgüdür; kaynak hakkının kendisi devredilebilir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Pratik Hap Kitabı · Olay 2",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(B)'nin alım hakkı tapuya şerh edilmiştir. Taşınmazı sonradan (C) satın alır. (B) hakkını (C)'ye karşı kullanmak istiyor.",
+   "s": "Kullanabilir mi?",
+   "c": [
+    {
+     "x": "Kullanabilir, çünkü [[şerh alım hakkını ayni hakka dönüştürmüştür]]. Ayni haklar mutlaktır ve herkese karşı ileri sürülür; (C) de taşınmazı bu ayni hakla yüklü olarak kazanmıştır (TMK 1009).",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: şerh hakkın niteliğini değiştirmez."
+    },
+    {
+     "x": "Kullanabilir. Alım hakkı nisbi bir haktır; şerh onu ayni hak yapmaz ama sonraki maliklere karşı da ileri sürülür kılar (TMK 736/I). (C), hak kullanılınca devirle yükümlü olur.",
+     "d": true,
+     "n": "Nitelik aynı kalır, etki genişler; (C) eşyaya bağlı borcun altına girer."
+    },
+    {
+     "x": "Kullanamaz. Alım hakkı nisbidir ve [[yalnız sözleşmeyi yapan (A)'ya karşı ileri sürülebilir]]. Şerh kaydı (C)'yi bilgilendirir ama borç altına sokmaz; (B) ancak (A)'dan tazminat isteyebilir.",
+     "d": false,
+     "n": "Şerhin işlevi tam da bu nisbi hakkı yeni malike karşı ileri sürülür kılmaktır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 12",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Alacaklı A, borçlu B'ye mesaj atar: “Alacağımdan vazgeçtim.” B hiç cevap vermez.",
+   "s": "Borç sona erdi mi?",
+   "c": [
+    {
+     "x": "Sona ermiştir. [[Alacaklı alacağından tek taraflı feragat edebilir]]; feragat ulaşması gereken bir beyandır ve B'ye ulaşmıştır. B'nin kabulü gerekmez, çünkü feragat yalnız onun yararınadır.",
+     "d": false,
+     "n": "Tek taraflı feragat alacakta olmaz; yalnız ayni ve yenilik doğuran haklarda olur."
+    },
+    {
+     "x": "Sona ermemiştir. [[Alacak ancak ifa ile sona erer]]; vazgeçme beyanı alacaklıyı bağlamaz ve hukuken sonuç doğurmaz. A, fikrini değiştirip borcun tamamını her zaman isteyebilir.",
+     "d": false,
+     "n": "Vazgeçme beyanı ibra icabıdır; borçlu kabul ederse ibra sözleşmesiyle borç biter."
+    },
+    {
+     "x": "Kural olarak hayır. Alacak tek taraflı feragatle bitmez; A'nın beyanı bir ibra icabıdır. Borç, B'nin kabulüyle kurulacak ibra sözleşmesiyle sona erer. B henüz kabul beyanında bulunmamıştır.",
+     "d": true,
+     "n": "Feragat–ibra ayrımını ve kabul gereğini gösterir."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 1 (04.11.2026)",
+   "b": "b4",
+   "on": "İntifa sahibi (B) hakkını (E)'ye devredebilir mi?",
+   "arka": [
+    "Hakkın kendisini hayır, kullanılmasını evet (TMK 806/I).",
+    "(A) haklarını doğrudan (E)'ye karşı ileri sürer (806/II)."
+   ],
+   "hatirla": "Hak değil, kullanım."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 2 (04.11.2026)",
+   "b": "b4",
+   "on": "Kaynaktan her ay su alma hakkı (F)'ye devredildi. Geçerli mi?",
+   "arka": [
+    "Geçerli: kaynak hakkı, aksine anlaşma yoksa devredilir (TMK 837/II).",
+    "Su kaynaktan değilse TMK 838: devredilemez."
+   ],
+   "hatirla": "837 yürür, 838 durur."
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 3 (04.11.2026)",
+   "b": "b4",
+   "on": "İpotekli banka satışı engeller mi, borç ödenmezse malik olur mu?",
+   "arka": [
+    "İkisi de hayır.",
+    "Satış serbest, güvence sürer (888/I).",
+    "Paraya çevirtir (873/I); mülkiyet kaydı geçersiz (873/II)."
+   ],
+   "hatirla": "Lex commissoria yasağı"
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay 1, Soru 4 (04.11.2026)",
+   "b": "b4",
+   "on": "Geçit hakkı (P) lehine tescilli; (P) taşınmazı (S)'ye sattı. (S) kullanır mı?",
+   "arka": [
+    "Kullanamaz: kişi lehine irtifak, devredilemez (TMK 838).",
+    "Taşınmaz lehine tescil edilseydi kullanırdı (TMK 779)."
+   ],
+   "hatirla": "Tescil kimin lehine?"
+  },
+  {
+   "id": "k5",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 1",
+   "b": "b4",
+   "on": "Oturma hakkı sahibi boş odaları kiraya verebilir mi?",
+   "arka": [
+    "Hayır; oturma hakkının kullanımı da devredilemez.",
+    "İntifada ise kullanım devredilebilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 1",
+   "b": "b4",
+   "on": "Üst hakkına dayanan yapı tek başına devredilir mi?",
+   "arka": [
+    "Hayır; yapı mülkiyeti üst hakkının içeriğindedir.",
+    "Üst hakkının devriyle birlikte geçer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 2",
+   "b": "b3",
+   "on": "Şerhli alım hakkı yeni malike karşı kullanılır mı?",
+   "arka": [
+    "Evet, her malike karşı (TMK 736/I).",
+    "Hak nisbi kalır; şerh yalnız etkisini genişletir."
+   ],
+   "hatirla": "Nitelik aynı, etki geniş."
+  },
+  {
+   "id": "k8",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 2",
+   "b": "b3",
+   "on": "Şerhten sonra kurulan intifa, alım hakkını kullananı bağlar mı?",
+   "arka": [
+    "Hayır, kaldırılmasını isteyebilir (TMK 1009/II).",
+    "Şerhin munzam (ayni) etkisi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 2, S3",
+   "b": "b5",
+   "on": "Geri alım hakkı şarta bağlanabilir mi?",
+   "arka": [
+    "Kural hayır.",
+    "Şart yalnız muhatabın iradesine bağlıysa ve belirsizlik doğurmuyorsa evet."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 5",
+   "b": "b5",
+   "on": "Yenilik doğuran haklar neden şarta bağlanamaz?",
+   "arka": [
+    "Karşı taraf katılmadan hukuki durumu değişir.",
+    "Şart ona ayrıca belirsizlik yükler."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Kısım III, kart 12",
+   "b": "b3",
+   "on": "Alacaklı tek taraflı feragatle borcu bitirebilir mi?",
+   "arka": [
+    "Hayır; beyan ibra icabıdır, kabul gerekir.",
+    "Feragat yalnız ayni ve yenilik doğuran haklarda."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Karışık test 20",
+   "b": "b1",
+   "on": "Kumar borcunu kendi isteğiyle ödeyen geri isteyebilir mi?",
+   "arka": [
+    "Hayır (TBK 604).",
+    "Eksik borç: dava edilemez ama ödenen geri alınamaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 13",
+   "b": "b3",
+   "on": "Yeni malik oturma hakkı sahibini mi, kiracıyı mı çıkarabilir?",
+   "arka": [
+    "Oturma hakkı ayni: çıkaramaz.",
+    "Kiracının hakkı nisbi: kanuni şartlarla çıkarabilir (TBK 351)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
