@@ -485,7 +485,7 @@ function vAna() {
       ${programGun(Date.now()) ? `<button class="km-link small" data-act="km-oto">${U.oto ? 'Çalışma programıma göre sırala' : 'Yalnız sınav tarihine göre sırala'}</button>` : ''}
       ${pl.tempo > 4 ? `<p class="small muted">Bütün duraklara yetişmek için günde ${Math.ceil(pl.tempo)} durak gerekiyor. Önce ağırlığı yüksek (üç noktalı) durakları bitir.</p>` : ''}</section>` : ''}
     <div class="km-hiz"><button data-act="km-bes">${ik('simsek')}<span><b>5 dakikam var</b><span>8 soruluk karışık tur</span></span></button><a href="#kamp-defter">${ik('defter')}<span><b>Yanlış defterim</b><span class="tnum">${nd ? nd + ' soru' : 'boş'}</span></span></a></div>
-    </div><section class="km-dersler" aria-label="Dersler"><h2>Sınav sırasıyla dersler</h2><ul>${gel.concat(gec).map(satir).join('')}</ul></section></div></section>`;
+    </div><section class="km-dersler" aria-label="Dersler"><h2>Sınav sırasıyla dersler</h2><ul>${gel.concat(gec).map(satir).join('')}</ul>${K.offSatir()}</section></div></section>`;
 }
 function bugunKart() {
   if (!D) { if (!dHata) dizinYukle(); return ''; }
@@ -920,18 +920,12 @@ return {
   bagla() { KS.bind(DOC); },
   birak() { KS.stop(); KS.set('local'); },
   ice(v) { R = birlestir(R, temiz(v)); R.t = Date.now(); lsSet(LS, R); KS.schedule(0); },
-  /* "Çevrimdışı indir": hazır kampların paketleri ve kullandıkları şema dosyaları */
-  async indir() {
-    if (!K.off()) return true;
-    await dizinYukle(); if (!D) return false;
-    let ok = true; const c = await caches.open(K.PKC), figs = new Set();
-    for (const e of D.dersler) {
-      if (!e.hazir) continue;
-      if (!(await K.offDosya(c, `kamp-${e.id}.json`, true))) { ok = false; continue; }
-      await paket(e.id); if (P[e.id]) P[e.id].duraklar.forEach(o => o.tekrar.forEach(b => b.blocks.forEach(x => { if (x.t === 'fig') figs.add(x.p); })));
-    }
-    for (const f of figs) ok = await K.offDosya(c, f + '.fig.json', true) && ok;
-    return ok;
+  /* çevrimdışı indirme: kampların kullandığı şema dosyaları (paketler inmişken çağrılır) */
+  async sekiller() {
+    await dizinYukle(); if (!D) return [];
+    const figs = new Set();
+    for (const e of D.dersler) if (e.hazir) { await paket(e.id); if (P[e.id]) P[e.id].duraklar.forEach(o => o.tekrar.forEach(b => b.blocks.forEach(x => { if (x.t === 'fig') figs.add(x.p + '.fig.json'); }))); }
+    return [...figs];
   }
 };
 };

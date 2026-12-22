@@ -1911,8 +1911,9 @@ function render() {
   });
   const crs = $('.course'); if (crs) crs.textContent = PAKET ? konuAd() : 'Hukuk çalışma sistemi';
   SEMA_N = 0;
-  const view = $('#view');
+  const view = $('#view'), fe = view.querySelector('.hesap-form'), fv = fe && [...fe.elements].filter(x => x.name).map(x => [x.name, x.value]);
   view.innerHTML = S.loading || (v === 'konu' && S.hata) ? vYukleniyor() : v === 'kamp' && KAMP ? KAMP.gorunum() : v === 'dersler' ? vDersler() : v === 'ders' ? vDers() : v === 'yol' ? vYol() : v === 'karisik' ? vKarisik() : v === 'ck' ? vCk() : v === 'oyun' ? (KATALOG ? vOyun() : vYukleniyor()) : v === 'hesap' ? vHesap() : v === 'gelisim' ? (PAKET ? vGelisim() : vGelisimBos()) : v === 'konu' ? (PAKET ? vKonu() : vYukleniyor()) : vBugun();
+  if (fv) { const f = view.querySelector('.hesap-form'); if (f) fv.forEach(([n, d]) => { if (d) f.elements[n].value = d; }); }   // yazılmış e-posta/şifre kaybolmasın
   showSync();
   mermaidCiz();
   figCiz();
@@ -3055,6 +3056,7 @@ async function init() {
     }
   }
   await route();
+  offBasla();
 }
 /* ================= 8. HESAP, UYGULAMA (PWA) VE YEDEK =================
    Claude içinde: senkron Claude'un db'si ile. Uygulama sürümünde (window.RATIO_PWA): Firebase Auth + Firestore,
@@ -3102,8 +3104,8 @@ function pwaInit() {
     PWA.auth.getRedirectResult().catch(e => { PWA.hata = authHata(e); renderSoon(); });
     PWA.auth.onAuthStateChanged(u => {
       PWA.user = u || null; PWA.durum = u ? 'girdi' : 'cikti';
-      if (u) { DBX.db = fsSarmal(fs); DBX.uid = u.uid; GS.bind('ratio-genel'); if (DOC_ID) TS.bind(DOC_ID); if (CK.ders) CKS.bind(ckDoc(CK.ders)); if (KAMP) KAMP.bagla(); }
-      else { TS.stop(); GS.stop(); CKS.stop(); if (KAMP) KAMP.birak(); DBX.db = null; DBX.uid = null; TS.set('local'); GS.set('local'); CKS.set('local'); }
+      if (u) { DBX.db = fsSarmal(fs); DBX.uid = u.uid; GS.bind('ratio-genel'); if (DOC_ID) TS.bind(DOC_ID); if (CK.ders) CKS.bind(ckDoc(CK.ders)); if (KAMP) KAMP.bagla(); klsBagla(fs, u.uid).catch(() => {}); esitIlk(fs, u.uid); }
+      else { klsBirak(); TS.stop(); GS.stop(); CKS.stop(); if (KAMP) KAMP.birak(); DBX.db = null; DBX.uid = null; TS.set('local'); GS.set('local'); CKS.set('local'); }
       renderSoon();
     });
   } catch (e) { PWA.durum = 'hata'; PWA.hata = 'Firebase başlatılamadı: ' + (e && e.message || e); showSync(); }
@@ -3213,7 +3215,7 @@ function vHesap() {
     ${gorHesap()}
     ${offHesap()}
     <h2 class="h-ara">Yedek</h2>
-    <p class="small">Bu cihazdaki bütün ilerlemeyi, görünüm ayarlarını ve kalem notlarını tek dosyaya al ya da bir yedeği birleştir (hiçbir şey silinmez; aynı kartta yeni olan kalır). Kalem notları hesapla eşitlenmez; başka cihaza yedekle taşınır.</p>
+    <p class="small">Bu cihazdaki bütün ilerlemeyi, görünüm ayarlarını ve kalem notlarını tek dosyaya al ya da bir yedeği birleştir (hiçbir şey silinmez; aynı kartta yeni olan kalır). Hesaba girdiysen kalem notları da kendiliğinden eşitlenir; bu yedek ek güvencedir.</p>
     <div class="row"><button class="btn" data-act="yedek-al" type="button">Dışa aktar</button><label class="btn quiet">İçe aktar<input type="file" accept="application/json,.json" data-chg="yedek-yukle" hidden></label></div>
     ${PWA.on ? `<p class="small muted">Sürüm ${esc(window.RATIO_SURUM || '')}${navigator.onLine ? '' : ' · çevrimdışı'}</p>` : ''}
   </section>`;
@@ -3900,100 +3902,119 @@ function krBitir() {
 
 /* ---------- Çevrimdışı (yalnız uygulama sürümünde): paketler isteğe bağlı önbelleğe alınır ---------- */
 const PKC = 'ratiop-paket';
-const OFF = { on: !!window.RATIO_PWA && typeof caches !== 'undefined', hazir: {}, is: {}, tum: null, bak: {}, rt: null };
+/* İnecekler paket/index.json'daki dosya listesinden bulunur (parse gerekmez). Sıra: Vize Kampı → kampın şemaları → bütün dersler.
+   Uygulama açılınca kendiliğinden iner; hücresel veride yalnız kamp iner, gerisi düğmeyle (seçim hatırlanır). */
+const LS_OFF = 'ratio.cevrimdisi';
+const OFF = { on: !!window.RATIO_PWA && typeof caches !== 'undefined', hazir: {}, kamp: false, l: null, is: null, n: 0, tot: 0, hata: 0, durdu: false, rt: null, tek: {} };
 const pkUrl = f => new URL('paket/' + f, location.href).href;
-function offRender() { clearTimeout(OFF.rt); OFF.rt = setTimeout(() => { if (['ders', 'hesap', 'dersler', 'yol'].includes(S.ui.view)) renderSoon(); }, 250); }
+/* Yalnız ilgili satır yenilenir: bütün ekran çizilirse Hesap formuna yazılan e-posta ve şifre silinirdi */
+function offRender() {
+  if (OFF.rt) return;
+  OFF.rt = setTimeout(() => {
+    OFF.rt = null;
+    const k = document.querySelector('[data-off-kamp]'), a = document.querySelector('[data-off-hesap]');
+    if (k) k.outerHTML = offSatir(); if (a) a.outerHTML = offHesap();
+    const o = JSON.stringify([OFF.hazir, !!OFF.is, OFF.tek]);      // ders listelerindeki rozetler: yalnız durum değişince
+    if (o !== OFF.son && ['ders', 'dersler', 'yol'].includes(S.ui.view)) renderSoon();
+    OFF.son = o;
+  }, 400);
+}
+/* true: önbellekte (gerekirse yenilendi ya da internet yokken eskisi duruyor) */
 async function offDosya(c, f, zorunlu) {
-  const u = pkUrl(f);
-  if (await c.match(u)) return true;
+  const u = pkUrl(f), var_ = !!(await c.match(u));
+  if (var_ && !(await c.match(pkUrl('__b__/' + f)))) return true;
   try {
-    const r = await fetch(u, { cache: 'no-cache' });
-    if (!r.ok) return !zorunlu;
-    await c.put(u, r.clone());
+    const r = await fetch(u, { cache: 'no-cache' });   // service worker yenisini alıp yazar, bayat işaretini kaldırır
+    if (!r.ok) return var_ || !zorunlu;
+    if (!navigator.serviceWorker || !navigator.serviceWorker.controller) await c.put(u, r.clone());
     return true;
-  } catch (e) { return false; }
+  } catch (e) { return var_; }
 }
-async function offDers(dId, tumu) {
-  if (!OFF.on || OFF.is[dId]) return OFF.is[dId] && OFF.is[dId].p;
-  const d = dersOf(dId); if (!d) return false;
-  const ks = d.konular.filter(k => k.paket);
-  const st = OFF.is[dId] = { n: 0, tot: ks.length, ok: true };
-  st.p = (async () => {
-    const c = await caches.open(PKC);
-    let i = 0;
-    const isci = async () => {
-      while (i < ks.length) {
-        const k = ks[i++], f = dId + '-' + k.id;
-        let ok = await offDosya(c, f + '.json', true);
-        if (ok) {
-          let figs = !!(k.st && +k.st.f);
-          if (!figs) { try { const r = await c.match(pkUrl(f + '.json')); const p = r && await r.clone().json(); figs = !!(p && (p.figs || arr(p.oku).some(s => arr(s.blocks).some(b => b && b.t === 'fig')))); } catch (e) { /* yok */ } }
-          if (figs) ok = await offDosya(c, f + '.fig.json', false) && ok;
-        }
-        if (!ok) st.ok = false;
-        st.n++;
-        if (tumu) tumu.n++;
-        offRender();
-      }
-    };
-    await Promise.all([isci(), isci(), isci()]);
-    if (OYUN_DERS.includes(dId)) await offDosya(c, dId + '-oyun.json', false);
-    OFF.hazir[dId] = st.ok;
-    delete OFF.is[dId];
-    offRender();
-    return st.ok;
-  })();
-  return st.p;
+/* Önbellek dökümü: {var: Set, bayat: Set} ve ders/kamp hazır bilgisi */
+async function offDokum() {
+  if (!OFF.l) OFF.l = Object.keys((await loadJSON('paket/index.json')).dosyalar);
+  const c = await caches.open(PKC), v = new Set(), b = new Set();
+  for (const r of await c.keys()) { const ad = decodeURIComponent(new URL(r.url).pathname.split('/paket/')[1] || ''); ad.startsWith('__b__/') ? b.add(ad.slice(6)) : v.add(ad); }
+  const L = new Set(OFF.l);
+  if (KATALOG) KATALOG.dersler.forEach(d => { const f = offListe(d, L); OFF.hazir[d.id] = f.length > 0 && f.every(x => v.has(x)); });
+  OFF.kamp = OFF.l.filter(x => x.startsWith('kamp-')).every(x => v.has(x));
+  return { c, v, b, eksik: f => !v.has(f) || b.has(f) };
 }
-async function offKontrol(dId) {
-  if (!OFF.on || OFF.bak[dId] || OFF.hazir[dId]) return;
-  OFF.bak[dId] = true;
-  try {
-    const d = dersOf(dId), c = await caches.open(PKC);
-    const ks = d.konular.filter(k => k.paket);
-    let ok = ks.length > 0;
-    for (const k of ks) {
-      if (!(await c.match(pkUrl(d.id + '-' + k.id + '.json')))) { ok = false; break; }
-      if (k.st && +k.st.f && !(await c.match(pkUrl(d.id + '-' + k.id + '.fig.json')))) { ok = false; break; }
-    }
-    OFF.hazir[dId] = ok;
-    if (!ok && navigator.onLine) setTimeout(() => offDers(dId), 1500);
-  } catch (e) { /* yok */ }
+function offListe(d, L) {
+  L = L || new Set(OFF.l || []); const o = [];
+  d.konular.filter(k => k.paket).forEach(k => { const f = d.id + '-' + k.id; o.push(f + '.json'); if (L.has(f + '.fig.json')) o.push(f + '.fig.json'); });
+  if (L.has(d.id + '-oyun.json')) o.push(d.id + '-oyun.json');
+  return o;
+}
+async function offCek(c, fs, ilerle) {
+  let i = 0, hata = 0;
+  const isci = async () => { while (i < fs.length) { if (!navigator.onLine) { hata += fs.length - i; i = fs.length; return; } const f = fs[i++]; if (!(await offDosya(c, f, true))) hata++; if (ilerle) ilerle(); } };
+  await Promise.all([isci(), isci(), isci()]);
+  return hata;
+}
+const offHucresel = () => { const n = navigator.connection; return !!n && (n.type === 'cellular' || n.saveData === true); };
+/* Hepsini indir: elle (düğme) ya da açılışta kendiliğinden */
+function offIndir(elle) {
+  if (!OFF.on || !navigator.onLine) return Promise.resolve(false);
+  if (elle) lsSet(LS_OFF, { hep: true });
+  if (OFF.is) { if (elle) OFF.elle = true; return OFF.is; }
+  OFF.elle = !!elle; OFF.hata = 0;
+  OFF.is = (async () => {
+    let d = await offDokum(), hata = 0;
+    const kur = fs => { OFF.n = 0; OFF.tot = fs.length; offRender(); return offCek(d.c, fs, () => { OFF.n++; offRender(); }); };
+    const kamp = OFF.l.filter(f => f.startsWith('kamp-'));
+    const hepsi = OFF.elle || !offHucresel() || (lsGet(LS_OFF) || {}).hep;
+    let k = kamp.filter(d.eksik), kalan = OFF.l.filter(d.eksik);
+    if (!kalan.length) return true;
+    if (k.length) hata += await kur(k);
+    if (KAMP) { const sek = await KAMP.sekiller(); k = sek.filter(f => OFF.l.includes(f) && d.eksik(f)); if (k.length) hata += await kur(k); }
+    if (hepsi || OFF.elle) { d = await offDokum(); kalan = OFF.l.filter(d.eksik); if (kalan.length) hata += await kur(kalan); }
+    await offDokum(); OFF.hata = hata;
+    return !hata;
+  })().catch(() => { OFF.hata = 1; return false; }).then(ok => {
+    const e = OFF.elle; OFF.is = null; OFF.elle = false; OFF.tot = 0;
+    if (e) toast(ok ? 'Bütün dersler internetsiz kullanıma hazır.' : 'Bazı paketler indirilemedi. Bağlantın gelince kendiliğinden sürer.');
+    if (!ok && navigator.onLine) { clearTimeout(OFF.yine); OFF.yine = setTimeout(() => offIndir(), 90000); }
+    offRender(); return ok;
+  });
   offRender();
+  return OFF.is;
 }
-async function offTumu() {
-  if (!OFF.on || OFF.tum) return;
-  const ds = KATALOG.dersler.filter(d => d.konular.some(k => k.paket));
-  OFF.tum = { n: 0, tot: ds.reduce((s, d) => s + d.konular.filter(k => k.paket).length, 0), hata: false };
-  render();
-  for (const d of ds) {
-    if (OFF.hazir[d.id]) { OFF.tum.n += d.konular.filter(k => k.paket).length; continue; }
-    const ok = await (OFF.is[d.id] ? OFF.is[d.id].p : offDers(d.id, OFF.tum));
-    if (!ok) OFF.tum.hata = true;
-  }
-  if (KAMP && !(await KAMP.indir())) OFF.tum.hata = true;
-  const h = OFF.tum.hata; OFF.tum = null;
-  toast(h ? 'Bazı paketler indirilemedi. Bağlantın gelince tekrar dene.' : 'Bütün dersler çevrimdışı kullanıma hazır.');
-  render();
+/* Açılış: service worker hazır olunca, arayüz oturduktan sonra */
+function offBasla() {
+  if (!OFF.on || !navigator.serviceWorker) return;
+  offDokum().then(offRender, () => {});
+  navigator.serviceWorker.ready.then(() => setTimeout(() => offIndir(), 2500));
+  window.addEventListener('online', () => setTimeout(() => offIndir(), 2000));
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});   // tarayıcı yer açarken silmesin
+}
+/* Bir ders açılınca eksiklerini öne al (hücresel veride de) */
+async function offDers(dId) {
+  if (!OFF.on || OFF.tek[dId] || OFF.hazir[dId] || !navigator.onLine) return;
+  const d = dersOf(dId); if (!d) return;
+  OFF.tek[dId] = true;
+  try { const k = await offDokum(); await offCek(k.c, offListe(d).filter(k.eksik)); await offDokum(); } catch (e) { /* yok */ }
+  delete OFF.tek[dId]; offRender();
 }
 function offRozet(dId) {
   if (!OFF.on) return '';
-  const is = OFF.is[dId];
-  if (is) return `<span class="pill tnum" role="status">Çevrimdışı için iniyor ${is.n}/${is.tot}</span>`;
   if (OFF.hazir[dId]) return '<span class="pill ok">Çevrimdışı hazır</span>';
-  offKontrol(dId);
-  return '';
+  return OFF.is || OFF.tek[dId] ? '<span class="pill" role="status">Çevrimdışı için iniyor</span>' : '';
+}
+/* Kamp ana ekranındaki tek satır */
+function offSatir() {
+  if (!OFF.on) return '';
+  const x = OFF.is && OFF.tot ? `İnternetsiz kullanım için iniyor: ${OFF.n}/${OFF.tot}` : OFF.kamp ? 'Vize Kampı internetsiz de açılır.' : navigator.onLine ? '' : 'İnternet yok. Kampın inmemiş bölümleri bağlanınca iner.';
+  return `<p class="small muted tnum" data-off-kamp role="status">${x}</p>`;
 }
 function offHesap() {
   if (!OFF.on) return '';
-  const ds = KATALOG ? KATALOG.dersler.filter(d => d.konular.some(k => k.paket)) : [];
-  ds.forEach(d => offKontrol(d.id));
-  const hazir = ds.filter(d => OFF.hazir[d.id]).length, t = OFF.tum;
-  return `<h2 class="h-ara">Çevrimdışı kullanım</h2>
-    <p class="small">Uygulama kabuğu kuruluda hazır. Ders paketleri bir dersi ilk açtığında arka planda iner. Hepsini şimdi indirirsen internetsiz her konu açılır.</p>
-    <p class="small muted tnum">${hazir}/${ds.length} ders çevrimdışı hazır.</p>
-    ${t ? `<div class="bos-olcer" role="status"><span class="tnum">${t.n}/${t.tot}</span><span class="pbar"><i style="width:${t.tot ? Math.round(t.n / t.tot * 100) : 0}%"></i></span><span class="muted small">paket indirildi</span></div>`
-      : `<div class="row"><button class="btn" data-act="off-tumu" type="button"${navigator.onLine ? '' : ' disabled'}>Bütün dersleri çevrimdışı için indir</button>${navigator.onLine ? '' : '<span class="muted small">İnternet yok.</span>'}</div>`}`;
+  const ds = KATALOG ? KATALOG.dersler.filter(d => d.konular.some(k => k.paket)) : [], hazir = ds.filter(d => OFF.hazir[d.id]).length, tam = OFF.kamp && hazir === ds.length;
+  return `<div data-off-hesap><h2 class="h-ara">Çevrimdışı kullanım</h2>
+    <p class="small">Vize Kampı ve bütün dersler uygulama açıkken arka planda kendiliğinden iner; sonra hepsi internetsiz çalışır. Mobil veride yalnız kamp iner.</p>
+    <p class="small tnum">${OFF.kamp ? '<span class="pill ok">Vize Kampı hazır</span>' : '<span class="pill">Vize Kampı inmedi</span>'} <span class="pill${hazir === ds.length ? ' ok' : ''}">${hazir}/${ds.length} ders hazır</span></p>
+    ${OFF.is && OFF.tot ? `<div class="bos-olcer" role="status"><span class="tnum">${OFF.n}/${OFF.tot}</span><span class="pbar"><i style="width:${Math.round(OFF.n / OFF.tot * 100)}%"></i></span><span class="muted small">dosya indi</span></div>`
+      : tam ? '' : `<div class="row"><button class="btn" data-act="off-tumu" type="button"${navigator.onLine ? '' : ' disabled'}>Hepsini şimdi indir</button>${navigator.onLine ? '' : '<span class="muted small">İnternet yok.</span>'}</div>`}</div>`;
 }
 
 /* ---------- Eylemler ---------- */
@@ -4013,7 +4034,7 @@ Object.assign(ACT, {
   'kr-cev': el => { const i = Math.min(KR.i, KR.items.length - 1); if (KR.ans[i] != null) return; KR.ans[i] = +el.dataset.v; render(); },
   'kr-ileri': () => { if (KR.i + 1 >= KR.items.length) krBitir(); else { KR.i++; render(); } },
   'kr-yeni': () => { KR.durum = null; krKur(S.ui.ders); },
-  'off-tumu': () => offTumu()
+  'off-tumu': () => { offIndir(true); render(); }
 });
 function saveCikUnsur(qid) {
   const q = QMAP[qid]; if (!q || !q.unsurlar.length) return;
@@ -4102,21 +4123,34 @@ function klmHepsi() {
     c.onsuccess = () => { const cur = c.result; if (cur) { o[cur.key] = cur.value; cur.continue(); } };
   }).then(o => o && o !== KLM_HATA ? o : {});
 }
+/* d'yi bellekteki kayda yerinde kat (nesne kimlikleri ve geri al yığını korunur). Aynı çizginin iki hâli varsa yenisi,
+   eşitse metni büyük olan kalır: iki cihaz da aynı sonuca varır. Dönüş: eklenen + değişen + silinen çizgi sayısı. */
+function klmKat(mem, d) {
+  let say = 0;
+  for (const id in d.del) mem.del[id] = Math.max(mem.del[id] || 0, d.del[id]);
+  const m = new Map(mem.s.map(x => [x.id, x]));
+  for (const x of d.s) {
+    const y = m.get(x.id), rx = x.r || x.t;
+    if (!y) { if (!(mem.del[x.id] > rx)) { mem.s.push(x); say++; } continue; }
+    const ry = y.r || y.t; if (rx < ry) continue;
+    const T = o => stable(klmTemiz({ s: [JSON.parse(JSON.stringify(o))] }, mem.key).s[0]), a = T(x), b = T(y);
+    if (a !== b && (rx > ry || a > b)) { delete y._b; for (const k of ['b', 'g', 'o', 'L', 'm']) delete y[k]; Object.assign(y, x); say++; }
+  }
+  const n = mem.s.length; mem.s = mem.s.filter(x => !(mem.del[x.id] > (x.r || x.t))); say += n - mem.s.length;
+  if (say) mem.s.sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1));
+  if (d._eski) { const e = mem._eski || (mem._eski = []), j = new Set(e.map(q => JSON.stringify(q))); d._eski.forEach(q => { if (!j.has(JSON.stringify(q))) e.push(q); }); }
+  if ((d.t || 0) > (mem.t || 0)) mem.zemin = d.zemin;
+  mem.sayfa = Math.max(mem.sayfa || 1, d.sayfa || 1);
+  mem.t = Math.max(mem.t || 0, d.t || 0);
+  return say;
+}
 /* Diskteki kaydı bellektekine kayıpsız kat: bellekte olmayan (ve silinmemiş) çizgiler eklenir, nesne kimlikleri
    korunur (geri al yığını bozulmaz). Dönüş: KLM_HATA (okunamadı) | eklenen çizgi sayısı. */
 async function klmDiskKat(key) {
   const v = await klmOkuG(key); if (v === KLM_HATA) return KLM_HATA;
   const mem = KLM.notlar[key]; if (!mem) { KLM.notlar[key] = klmTemiz(v, key); return KLM.notlar[key].s.length; }
   if (!v) return 0;
-  const d = klmTemiz(v, key); let say = 0;
-  for (const id in d.del) mem.del[id] = Math.max(mem.del[id] || 0, d.del[id]);
-  const var_ = new Set(mem.s.map(x => x.id));
-  for (const x of d.s) if (!var_.has(x.id) && !(mem.del[x.id] > (x.r || x.t))) { mem.s.push(x); say++; }
-  mem.s = mem.s.filter(x => !(mem.del[x.id] > (x.r || x.t)));
-  if (say) mem.s.sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1));
-  if (d._eski) { const e = mem._eski || (mem._eski = []), j = new Set(e.map(q => JSON.stringify(q))); d._eski.forEach(q => { if (!j.has(JSON.stringify(q))) e.push(q); }); }
-  mem.t = Math.max(mem.t || 0, d.t || 0);
-  return say;
+  return klmKat(mem, klmTemiz(v, key));
 }
 
 /* ---------- Veri modeli ---------- */
@@ -4188,7 +4222,7 @@ function klmKaydet() {
   clearTimeout(KLM.kayT); KLM.kayT = null;
   const n = klmNot(); if (!n) return Promise.resolve();
   const key = KLM.key, v = JSON.parse(JSON.stringify(n));
-  return klmYaz(key, v).then(ok => { if (KLM.key === key) klmDurum(ok ? 'Kaydedildi' : 'Bu tarayıcıda kaydedilemiyor'); if (!ok && !klmKaydet.uyar) { klmKaydet.uyar = true; toast('Kalem notları bu tarayıcıda kaydedilemiyor (gizli pencere ya da site verisi kapalı).'); } });
+  return klmYaz(key, v).then(ok => { if (ok) klsKirli(key); if (KLM.key === key) klmDurum(ok ? 'Kaydedildi' : 'Bu tarayıcıda kaydedilemiyor'); if (!ok && !klmKaydet.uyar) { klmKaydet.uyar = true; toast('Kalem notları bu tarayıcıda kaydedilemiyor (gizli pencere ya da site verisi kapalı).'); } });
 }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden' && KLM.kayT) klmKaydet(); });
 window.addEventListener('pagehide', () => { if (KLM.kayT) klmKaydet(); });
@@ -4639,11 +4673,120 @@ async function klmIce(k) {
     const cur = KLM.notlar[key] || klmTemiz(await klmOku(key), key);
     const m = klmBirlestir(cur, o[key]);
     KLM.notlar[key] = m;
-    if (await klmYaz(key, JSON.parse(JSON.stringify(m)))) say++;
+    if (await klmYaz(key, JSON.parse(JSON.stringify(m)))) { say++; klsKirli(key); }
   }
   if (KLM.key && o[KLM.key]) { KLM.undo = []; KLM.redo = []; klmSayfalar(); klmHepsiniCiz(); }
   okiIceSonra();
   return say;
+}
+
+/* ---------- Kalem notları: hesapla eşitleme (yalnız uygulama sürümü, Firestore) ----------
+   Not parçalara bölünür: "h" (silinenler, zemin, sayfa sayısı) + sayfa başına çizgiler (p0, p1…); bölüm işaretleri tek parça.
+   Gönderme işlemle (transaction) yapılır: önce buluttaki parça yerel kayda katılır, sonra birleşimi yazılır; hiçbir cihazın
+   çizgisi ezilmez. İnternet yokken not bu cihazda "kirli" kalır, bağlanınca gider. Alma: kt (sunucu saati) artımlı dinlenir. */
+const LS_KLS = 'ratioesit.kalem', KLM_KEY_RE = /^[\w-]+-[\w]+\/(bos|oku\/[\w.-]+)$/;
+const KLS = { fs: null, col: null, unsub: null, st: null, is: false, zam: null, sira: Promise.resolve() };
+const klsSakla = () => lsSet(LS_KLS, KLS.st);
+const klsAd = (key, b) => 'kalem~' + key.replace(/\//g, '~') + '~' + b;
+function klsKirli(key) {
+  const st = KLS.st || lsGet(LS_KLS); if (!st) return;      // hiç giriş yapılmadıysa ilk girişte bütün notlar gider
+  st.kirli[key] = Date.now(); KLS.st = st; klsSakla(); klsPlanla(3000);
+}
+function klsPlanla(ms) { clearTimeout(KLS.zam); if (KLS.col) KLS.zam = setTimeout(klsGonder, ms); }
+function klsParcala(n) {
+  const c = klmTemiz(JSON.parse(JSON.stringify(n)), n.key), o = {}, del = {};
+  Object.keys(c.del).sort().forEach(k => { del[k] = c.del[k]; });
+  if (c.yer === 'bos' || Object.keys(del).length) o.h = stable({ zemin: c.zemin, sayfa: c.sayfa, del });
+  c.s.sort((a, b) => a.t - b.t || (a.id < b.id ? -1 : 1)).forEach(s => { const b = c.yer === 'bos' ? 'p' + Math.max(0, Math.min(KLM_SAYFA_MAX, Math.floor((s.p[1] || 0) / KLM_H))) : 'p0'; (o[b] = o[b] || []).push(s); });
+  for (const b in o) if (b !== 'h') o[b] = stable({ s: o[b] });
+  return o;
+}
+const klsOz = x => { let a = 5381, b = 52711; for (let i = 0; i < x.length; i++) { const c = x.charCodeAt(i); a = (a * 33) ^ c; b = (b * 31) ^ c; } return (a >>> 0).toString(36) + (b >>> 0).toString(36); };
+async function klsSik(x) {
+  if (typeof CompressionStream === 'function') { try { return { z: 1, d: b64(new Uint8Array(await new Response(new Blob([x]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer())) }; } catch (e) { /* düz */ } }
+  return { z: 0, d: x };
+}
+const klsAc = async v => JSON.parse(v.z ? await new Response(new Blob([unb64(v.d)]).stream().pipeThrough(new DecompressionStream('gzip'))).text() : v.d);
+function klsCiz(key) {
+  if (kalemCiziyor()) { setTimeout(() => klsCiz(key), 500); return; }
+  if (KLM.key === key && KLM.root) { klmSayfalar(); klmHepsiniCiz(); }
+  if (OKI.secs.length) okiPlanla();
+}
+/* Buluttan gelen parçayı yerel kayda kat ve diske yaz */
+async function klsKat(v) {
+  if (!v || !KLM_KEY_RE.test(v.key || '')) return;
+  const n = await klmYukle(v.key); if (n._okunmadi) throw new Error('okunamadı');
+  const j = await klsAc(v), d = klmTemiz(Object.assign({ t: v.t || 0, zemin: n.zemin }, j), v.key);
+  const once = Object.keys(n.del).length + '/' + n.zemin + '/' + n.sayfa, say = klmKat(n, d);
+  if (!say && once === Object.keys(n.del).length + '/' + n.zemin + '/' + n.sayfa) return;
+  if (!(await klmYaz(v.key, JSON.parse(JSON.stringify(n))))) throw new Error('yazılamadı');
+  klsCiz(v.key);
+}
+async function klsGonder() {
+  clearTimeout(KLS.zam); KLS.zam = null;
+  if (KLS.is || !KLS.col || !navigator.onLine) return;
+  KLS.is = true; let yine = 0;
+  try {
+    for (const key of Object.keys(KLS.st.kirli)) {
+      const col = KLS.col, st = KLS.st, z = st.kirli[key]; if (!col) break;
+      if (KLM_KEY_RE.test(key)) {
+        const n = await klmYukle(key); if (n._okunmadi) { yine = 5000; continue; }
+        for (const b of Object.keys(klsParcala(n))) {
+          const ad = klsAd(key, b), ref = col.doc(ad); let j = klsParcala(n)[b];
+          if (!j || st.oz[ad] === klsOz(j)) continue;
+          try {
+            await KLS.fs.runTransaction(async tx => {
+              const s = await tx.get(ref); if (s.exists) await klsKat(s.data());
+              j = klsParcala(n)[b]; if (!j) return;
+              const p = await klsSik(j); if (p.d.length > 950000) throw { code: 'buyuk' };
+              tx.set(ref, Object.assign({ v: 1, key, b, t: n.t || 0, kt: firebase.firestore.FieldValue.serverTimestamp() }, p));
+            });
+            if (j) st.oz[ad] = klsOz(j);
+          } catch (e) {
+            if (e && e.code === 'buyuk') { toast('Bir kalem sayfası eşitlenemeyecek kadar dolu; bu cihazda duruyor.'); st.oz[ad] = klsOz(j); continue; }
+            throw e;
+          }
+        }
+      }
+      if (st.kirli[key] === z) delete st.kirli[key]; else yine = yine || 3000;
+      klsSakla();
+    }
+  } catch (e) { yine = e && e.code === 'resource-exhausted' ? 3600000 : 30000; }
+  finally { KLS.is = false; if (yine) klsPlanla(yine); }
+}
+async function klsBagla(fs, uid) {
+  klsBirak(); let st = lsGet(LS_KLS);
+  if (!st || st.uid !== uid) {
+    st = { uid, son: 0, kirli: {}, oz: {} };
+    const H = await klmHepsi(); Object.keys(H).forEach(k => { if (H[k] && (arr(H[k].s).length || Object.keys(H[k].del || {}).length)) st.kirli[k] = Date.now(); });
+  }
+  if (!PWA.user || PWA.user.uid !== uid) return;
+  KLS.st = st; klsSakla(); KLS.fs = fs; const col = KLS.col = fs.collection('data/users/' + uid); let ilk = true;
+  KLS.unsub = col.where('kt', '>', new Date(Math.max(0, st.son - 120000))).onSnapshot(s => {
+    const D = s.docChanges().filter(c => c.type !== 'removed' && !c.doc.metadata.hasPendingWrites).map(c => c.doc.data());
+    KLS.sira = KLS.sira.then(async () => {
+      if (KLS.col !== col) return;
+      for (const v of D) { await klsKat(v); const t = v.kt && v.kt.toMillis ? v.kt.toMillis() : 0; if (t > st.son && !s.metadata.fromCache) st.son = t; }
+      if (D.length) klsSakla();
+      if (ilk && !s.metadata.fromCache) { ilk = false; klsPlanla(500); }
+    }).catch(() => {});
+  }, () => {});
+}
+function klsBirak() { clearTimeout(KLS.zam); if (KLS.unsub) { try { KLS.unsub(); } catch (e) { /* yok */ } } KLS.unsub = KLS.col = KLS.fs = null; }
+window.addEventListener('online', () => klsPlanla(3000));
+
+/* İlk girişte: bu cihazda hesapsız yapılmış bütün konu ilerlemeleri hesaba katılır (yoksa konu açılana kadar beklerdi). */
+async function esitIlk(fs, uid) {
+  const im = 'ratioesit.ilk.' + uid; if (lsGet(im) || !navigator.onLine) return;
+  const col = fs.collection('data/users/' + uid), ks = [];
+  for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i), m = /^ratio\.(.+)\.([^.]+)\.v1$/.exec(k || ''); if (m && k !== LS_STATE && dersOf(m[1] === 'ck' ? m[2] : m[1])) ks.push([k, 'ratio-' + m[1] + '-' + m[2]]); }
+  try {
+    for (const [k, id] of ks) {
+      const y = sane(lsGet(k)); if (!hasData(y)) continue;
+      await fs.runTransaction(async tx => { const s = await tx.get(col.doc(id)); const m = s.exists ? mergeState(y, s.data()) : y; if (k !== LS_STATE) lsSet(k, m); tx.set(col.doc(id), JSON.parse(JSON.stringify(m))); });
+    }
+    lsSet(im, 1);
+  } catch (e) { /* sonraki açılışta */ }
 }
 
 /* ---------- Boş sayfa: kalemle değerlendirme ---------- */
@@ -5082,7 +5225,7 @@ function okiKaydet() {
     if (r === KLM_HATA) { OKI.kirli.add(k); return false; }
     if (r) yeniden = true;
     delete KLM.notlar[k]._okunmadi;
-    return klmYaz(k, JSON.parse(JSON.stringify(KLM.notlar[k])));
+    const ok = await klmYaz(k, JSON.parse(JSON.stringify(KLM.notlar[k]))); if (ok) klsKirli(k); return ok;
   }))
     .then(r => { const ok = r.every(Boolean); if (yeniden && OKI.secs.length) okiPlanla(); if (OKI.kirli.size && !OKI.kayT) OKI.kayT = setTimeout(okiKaydet, 3000); okiDurum(ok ? 'Kaydedildi' : 'Kaydedilemedi'); if (!ok && !klmKaydet.uyar) { klmKaydet.uyar = true; toast('Kalem notları bu tarayıcıda kaydedilemiyor (gizli pencere ya da site verisi kapalı).'); } });
 }
@@ -5765,7 +5908,7 @@ Object.assign(ACT, {
 });
 /* ================= 13e. VİZE KAMPI KÖPRÜSÜ (kamp.js, kamp.css) ================= */
 window.RATIO_KOPRU = { S, ACT, CHG, OKI, FIG, DBX, render, renderSoon, toast, esc, fmt, IC, aaBtn, lsGet, lsSet, syncer, stable, shuffle, mmss, fmtDate, loadJSON, isTyping,
-  figYukle, figZoom, okiAc, klmKaydet, offDosya, PKC, off: () => OFF.on };
+  figYukle, figZoom, okiAc, klmKaydet, offSatir };
 if (typeof window.RATIO_KAMP === 'function') { try { KAMP = window.RATIO_KAMP(window.RATIO_KOPRU); } catch (e) { KAMP = null; console.error('kamp', e); } }
 if (!KAMP) document.querySelectorAll('[data-tab="kamp"]').forEach(a => a.remove());
 /* ================= 14. BAŞLAT (bütün modüller yüklendikten sonra) ================= */
