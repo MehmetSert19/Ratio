@@ -1,0 +1,1741 @@
+{
+ "id": "d12",
+ "no": "5d",
+ "sira": 5.3,
+ "ad": "Sebepsiz zenginleşme",
+ "alt": "Sebepsiz verilen paranın ya da malın hangi yolla, ne kadar ve hangi süre içinde geri isteneceğini yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [],
+ "isinma": {
+  "kanca": {
+   "b": "Tatile giden prim",
+   "x": "Maaş günü hesabında beklediğinden 10.000 TL fazla prim görüyorsun. Primini kendin hesaplamıştın, farkı hemen anlıyorsun. “Demek ödül verdiler” deyip tatile çıkıyorsun. Üç hafta sonra şirket arıyor: muhasebe yanılmış, para geri istensin. “Harcadım, bitti” diyebilir misin?",
+   "c": "Hayır: sebebini kolayca öğrenebilecekken sormayan kötüniyetlidir; tamamını, ödeme gününden faiziyle verir (TBK 79/2, 117/2)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Geri alma yolunu bul",
+   "adim": [
+    {
+     "s": "Geçerli sözleşme var mı?",
+     "e": "Sözleşmeye git",
+     "h": "devam"
+    },
+    {
+     "s": "Mülkiyet sende mi kaldı?",
+     "e": "İstihkak ya da tapu düzeltme",
+     "h": "devam"
+    },
+    {
+     "s": "Borç ödeme düşüncesiyle mi verdin?",
+     "e": "devam",
+     "h": "İfa dışı: 77, yanılma aranmaz"
+    },
+    {
+     "s": "Borçlu olduğunu sanarak mı?",
+     "e": "78: yanılmanı ispatla",
+     "h": "Beklenti ya da kalkan sebep: 77/2"
+    },
+    {
+     "s": "Amacın hukuka ya da ahlaka aykırı mıydı?",
+     "e": "81: iade yok",
+     "h": "İste: 79–80 ve 82"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Hesabına tanımadığın biri yanlışlıkla 5.000 TL yatırdı. Sen de harcadın. Sonuç?",
+    "o": [
+     "Sende kalır, hata onun",
+     "Tamamını geri verirsin",
+     "Yarısını verirsin",
+     "Yalnız elinde kalanı verirsin"
+    ],
+    "a": 1,
+    "x": "Kime ait olduğunu bilmesen de iade edeceğini bilirsin; kötüniyetli tamamını verir (79/2).",
+    "b": "b7"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Borcun zamanaşımına uğradığını bilmeden ödeyen, parasını geri alabilir.",
+    "d": false,
+    "x": "Borç vardır; ifası geri istenemez (78/2).",
+    "b": "b3"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Olayı türüyle eşleştir",
+    "c": [
+     [
+      "Hesap hatasıyla fazla prim",
+      "Borçlanılmamış ifa"
+     ],
+     [
+      "Tapudan önce ödenen bedel",
+      "Gerçekleşmeyen sebep"
+     ],
+     [
+      "Dönülen satışta ödenen bedel",
+      "Sona eren sebep"
+     ],
+     [
+      "Fırtınada karışan ekin",
+      "İfa dışı"
+     ]
+    ],
+    "x": "Türü bulunca yanılma ispatının gerekip gerekmediği de bellidir.",
+    "b": "b4"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Hesabına yanlışlıkla para yatan bebek, küçük olduğu için iade borçlusu olmaz.",
+    "d": false,
+    "x": "Fiil ehliyeti aranmaz; hak ehliyeti yeter.",
+    "b": "b1"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Geçersiz taşınmaz satışı tapuya tescil edildi. Eski malik hangi davayı açar?",
+    "o": [
+     "Sebepsiz zenginleşme",
+     "Tapu kütüğünün düzeltilmesi",
+     "Tazminat",
+     "Takas"
+    ],
+    "a": 1,
+    "x": "Tescil yolsuzdur, mülkiyet hiç geçmemiştir.",
+    "b": "b2"
+   },
+   {
+    "id": "w6",
+    "t": "bosluk",
+    "s": "Hukuka aykırı amaçla verilen şey geri istenemez; hâkim onu ____ mal edebilir.",
+    "a": "Devlete",
+    "o": [
+     "Devlete",
+     "verene",
+     "belediyeye"
+    ],
+    "x": "TBK 81.",
+    "b": "b6"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Geçersiz bir başlık parası anlaşmasıyla verilen para, ahlaka aykırılık yüzünden asla geri istenemez.",
+    "d": false,
+    "x": "Verenin amacı aile kurmaktır; 81 engeli uygulanmaz, iade istenir.",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi sebepsiz zenginleşmenin şartı değildir?",
+    "o": [
+     "Zenginleşme",
+     "Kusur",
+     "Fakirleşme",
+     "Geçerli sebebin yokluğu"
+    ],
+    "a": 1,
+    "x": "Kusur ve hukuka aykırılık aranmaz.",
+    "b": "b1"
+   },
+   {
+    "id": "w9",
+    "t": "sira",
+    "s": "Cevabın sırasını diz",
+    "o": [
+     "Geçerli sözleşme ya da mülkiyet hakkı var mı?",
+     "Dört şart (77)",
+     "Tür ve yanılma (78)",
+     "İade kapsamı (79–80)",
+     "Faiz ve zamanaşımı (117, 82)"
+    ],
+    "x": "Önce öteki yollar elenir, sonra şartlar kurulur.",
+    "b": "b2"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kurum ve dört şart (77)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Haklı bir sebep olmadan başkasının malvarlığından ya da emeğinden zenginleşen geri verir; hâkim görüşte zenginleşme, fakirleşme, dolaysız illiyet ve sebepsizlik aranır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Şart",
+      "Özü"
+     ],
+     "sat": [
+      [
+       "**Zenginleşme**",
+       "Fark teorisi: aktif artar, pasif azalır ya da **masraftan kurtulunur**"
+      ],
+      [
+       "**Fakirleşme**",
+       "Hâkim görüşte şart ve iadenin **üst sınırı**"
+      ],
+      [
+       "**İlliyet + dolaysızlık**",
+       "Değer, isteyenin malvarlığından **doğrudan** geçmiş olmalı"
+      ],
+      [
+       "**Geçerli sebebin yokluğu**",
+       "Arkada geçerli borç ya da iktisabı koruyan hüküm yok"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Aranmaz**: kusur, hukuka aykırılık, **fiil ehliyeti**. Hesabına yanlışlıkla para yatan bebek de borçludur."
+    },
+    {
+     "t": "p",
+     "x": "Talep **nispidir**: yalnız zenginleşene ve külli haleflerine karşı. Malı ondan alan üçüncü kişi **kötüniyetli** olsa bile ona gidilmez."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Lastik zinciri: (A) kimden ister?",
+     "adim": [
+      {
+       "b": "(A)",
+       "x": "Lastiğin ilk sahibi"
+      },
+      {
+       "b": "(B)",
+       "x": "Lastiği kendi arabasına takar; (A)'ya borçlu"
+      },
+      {
+       "b": "(C)",
+       "x": "Lastiği (B)'den alır; (B)'ye borçlu"
+      },
+      {
+       "b": "Sonuç",
+       "x": "(A), (C)'ye gidemez; (B)'den ister ya da (B)'nin alacağının devrini"
+      }
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Emanetçi 100 liralık malı 200 liraya satar. Sebepsiz zenginleşmeyle **100** istenir (fakirleşme sınırı); kazancın tamamı **TBK 530** ile istenir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 77",
+     "b": "Koşullar",
+     "x": "Haklı sebep olmaksızın başkasının malvarlığından veya emeğinden zenginleşen geri verir. Yükümlülük özellikle geçerli olmayan, gerçekleşmemiş ya da sona ermiş sebepte doğar."
+    }
+   ],
+   "karistirma": [
+    "Haksız fiil **zararı** giderir ve hukuka aykırılık arar; sebepsiz zenginleşme **değeri iade** ettirir, hukuka aykırılık aramaz.",
+    "Geçerli sözleşme ayakta iken karşı taraf ifa etmiyorsa zenginleşme **sebepsiz değildir**: önce ifa istenir."
+   ],
+   "kanca": "Zenginleşme, Fakirleşme, Bağ, Sebepsizlik.",
+   "sinav": "",
+   "yokla": {
+    "q": "Zenginleşen, malı kötüniyetli birine sattı. Fakirleşen ona gidebilir mi?",
+    "c": "Hayır; talep nispidir. Üçüncü kişi sırf iadeyi engellemek için davrandıysa 49/2 düşünülür."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Sebepsiz zenginleşme, sözleşme ve haksız fiilden sonra **üçüncü borç kaynağıdır**; borç kanundan doğar. Üç işlevi vardır: **denkleştirici adalet**, iadeyi sağlama, başka kurumların sonuçlarını **tamamlama** (iptal, dönme, yetkisiz temsil, işleme)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Borçtan kurtulmak** başlı başına zenginleşmedir; borçlunun zaten ödeyecek gücü olmadığı savunulamaz.",
+      "Emek ve hizmet **masraftan kurtulma** biçiminde zenginleştirir. Yalnız **manevi** tatmin konu olmaz.",
+      "İlliyet haksız fiildekinden **geniştir**; davranış da gerekmez: rüzgârın savurduğu tahılı komşunun koyunları yer.",
+      "Üçüncü kişi, değeri kendisine katmadan başkasına geçirdiyse dolaysızlık vardır: (B), (A)'nın boyasıyla (C)'nin evini boyarsa (A), (C)'ye gider."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Fakirleşme tartışması**: Alman hukuku ve büyüyen bir görüş (Eren, Serozan) bu şartı aramaz. Yazar arar: TBK'daki “hak sahibi” sözü yalnız terim değişikliğidir. Fark **kaçak yolcuda** görünür: boş koltukta giden için taşıyıcı fakirleşmemiştir, talep yoktur."
+    },
+    {
+     "t": "p",
+     "x": "**İflasta** ayrıcalık yoktur; fakirleşen masaya yazılır. Tutar belirlenemezse hâkim **50/2**'ye kıyasla takdir eder. Zenginleştiren işlem hukuki işlemse ve taraf ehliyetsizse mülkiyet geçmez: **istihkak** açılır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "Sebepsiz zenginleşme"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "İstihkak mı, sebepsiz zenginleşme mi? Öteki talepler",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Önce mülkiyetin geçip geçmediğine bak: geçmediyse istihkak ya da tapu düzeltme, geçtiyse sebepsiz zenginleşme; ikisi yarışmaz.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Hangi yol?",
+     "adim": [
+      {
+       "s": "Geçerli sözleşme ayakta mı?",
+       "e": "Sözleşmeden iste (ifa, 112)",
+       "h": "devam"
+      },
+      {
+       "s": "Mülkiyet karşı tarafa geçti mi?",
+       "e": "devam",
+       "h": "İstihkak; taşınmazda tapu düzeltme"
+      },
+      {
+       "s": "Özel iade hükmü var mı?",
+       "e": "Önce o uygulanır",
+       "h": "Sebepsiz zenginleşme (77)"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Taşınmaz",
+      "Taşınır (yazara göre)"
+     ],
+     "sat": [
+      [
+       "Devir işlemi",
+       "**Sebebe bağlı** (TMK 1024)",
+       "**Soyut**"
+      ],
+      [
+       "Sözleşme geçersizse",
+       "Mülkiyet geçmez, tescil **yolsuz**",
+       "Mülkiyet **geçer**"
+      ],
+      [
+       "Yol",
+       "**Tapu kütüğünün düzeltilmesi**",
+       "**Sebepsiz zenginleşme**"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "(A), panik atakla ayırt etme gücünü yitirdiği sırada pay satış sözleşmesi yapar, kendine gelince tescil ister. Sözleşme kesin hükümsüz, tescil yolsuzdur; (A) hâlâ maliktir ve tapu düzeltme davası açar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Öteki talep",
+      "İlişki"
+     ],
+     "sat": [
+      [
+       "Geçerli sözleşme, gerçek vekâletsiz iş görme",
+       "**Yarışmaz**"
+      ],
+      [
+       "Gerçek olmayan vekâletsiz iş görme (530)",
+       "**Yarışır**; kazancın tamamını verdiği için elverişli"
+      ],
+      [
+       "**Haksız fiil**",
+       "Tartışmalı; yarışır diyenlere göre biri ödendikçe öteki daralır"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 1024",
+     "b": "Yolsuz tescil",
+     "x": "Bağlayıcı olmayan ya da hukuki sebepten yoksun işleme dayanan tescil yolsuzdur; mülkiyet geçmez."
+    },
+    {
+     "m": "TBK 530",
+     "b": "Gerçek olmayan vekâletsiz iş görme",
+     "x": "İş, iş sahibinin menfaatine yapılmamış olsa bile iş sahibi ondan doğan faydaları edinir; zenginleştiği ölçüde masrafları öder."
+    }
+   ],
+   "karistirma": [
+    "İstihkak **ayni**, malı elinde tutan herkese karşı ve zamanaşımsız; sebepsiz zenginleşme **nispi** ve **82**'ye tabi.",
+    "Sözleşmenin sonradan **ifa edilmesi** ya da sakatlığın kalkması kesin hükümsüzlüğü düzeltmez."
+   ],
+   "kanca": "Tapu geçmediyse tapu davası, para geçtiyse iade davası.",
+   "sinav": "Pratik kitabı: “Devrettiği payı geri almak isteyen (A)'nın herhangi bir hukuki yola başvurması mümkün müdür?”",
+   "yokla": {
+    "q": "5.000 yerine 6.000 lira ödeyen, fazla 1.000 lirayı hangi yolla ister?",
+    "c": "Sebepsiz zenginleşmeyle; sözleşmenin çerçevesini aşan kazandırmadır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**İkincil mi?** Mutlak ikincillik “başka yol yoksa” der; nispi ikincillik bazı taleplere öncelik tanır; bağımsızlık görüşü her zaman yarıştırır. Yazar ek bir **son çare** şartı aramaz: başka hak çoğu kez zenginleşme şartını ortadan kaldırdığı için sebepsiz zenginleşme zaten doğmaz. **Özel hükümler** önce gelir; başkasının arazisine yapıda TMK 722–724."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İyiniyetli haksız zilyet** kira gelirini iade etmez (TMK 993); iyiniyetli sebepsiz zenginleşen eder. Kötüniyetli zilyet ihmal ettiği semereyi de öder (995); sebepsiz zenginleşen ödemez.",
+      "**Condictio possessionis**: malı kendisine ait olmayan kişi, geçersiz kirayla yalnız zilyetliği verdiyse zilyetliği bu yolla geri alır.",
+      "Sözleşme sonunda kiralananın, ödüncün geri verilmesi **sözleşmeye** dayanır; aykırılıkta 112 işler.",
+      "Gerçek vekâletsiz iş görmede karşılanmayan masraf için 529/2 sebepsiz zenginleşmeye gönderir."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "(A), (B)'nin parasını çalıp (C)'nin hesabına yatırır. (B), (A)'dan **haksız fiille**, (C)'den **sebepsiz zenginleşmeyle** ister; biri ödedikçe ötekinin borcu azalır."
+    },
+    {
+     "t": "p",
+     "x": "**136/2** (kusursuz imkânsızlıkta iade) yazara göre gerçek sebepsiz zenginleşme değildir; kanundan doğan ayrı bir borçtur ve yalnız iadenin **kapsamı** için bu hükümlere gönderir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "Diğer talepler karşısındaki durum"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Borçlanılmamış edimin ifası (78)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Borç yokken ifa eden, ancak kendini borçlu sanarak ifa ettiğini ispat ederse geri ister; zamanaşımına uğramış borç ile ahlaki ödevin ifası geri istenmez.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "78'in şartları",
+     "adim": [
+      {
+       "b": "İfa amacı",
+       "x": "Bağış değil, borç ödeme"
+      },
+      {
+       "b": "Borç yok",
+       "x": "Hiç doğmamış, sona ermiş, aşılmış"
+      },
+      {
+       "b": "Kendi isteği",
+       "x": "Zor ya da tehdit yok"
+      },
+      {
+       "b": "Yanılma",
+       "x": "Kendini borçlu sandığını ispat"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ödenen",
+      "Geri istenir mi?"
+     ],
+     "sat": [
+      [
+       "Hesap hatasıyla **fazla ödeme**",
+       "**Evet**, fazlası"
+      ],
+      [
+       "Geçersiz ya da **sona ermiş** borç",
+       "**Evet**"
+      ],
+      [
+       "**Vadesi gelmemiş** borç",
+       "**Hayır** (96: erken ifa geçerli)"
+      ],
+      [
+       "**Dönemi gelmemiş** kira",
+       "**Evet**"
+      ],
+      [
+       "**Zamanaşımına** uğramış borç",
+       "**Hayır** (78/2)"
+      ],
+      [
+       "**Ahlaki ödev**, kumar borcu",
+       "**Hayır**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yanılmanın **kusurlu** olması iadeyi engellemez. Temel yanılması da gerekmez. **Bilerek** ödeyen isteyemez; bu yüzden şüphede **ihtirazi kayıtla** öde."
+    },
+    {
+     "t": "p",
+     "x": "**Hata ispatı gerekmeyen** hâller: sebepte anlaşma yoksa (biri ödeme, öteki bağış sanıyor), gerçekleşmeyen ve sona eren sebep, ifa dışı zenginleşme. Bunlar **77**'ye tabidir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 78/1",
+     "b": "Yanılma şartı",
+     "x": "Borçlanmadığı edimi kendi isteğiyle yerine getiren, kendini borçlu sanarak yerine getirdiğini ispat ederse geri isteyebilir."
+    },
+    {
+     "m": "TBK 78/2",
+     "b": "İade edilmeyenler",
+     "x": "Zamanaşımına uğramış borcun ifasından ve ahlaki ödevin yerine getirilmesinden doğan zenginleşme geri istenemez."
+    },
+    {
+     "m": "İİK 72/7",
+     "b": "İstirdat",
+     "x": "İcra tehdidi altında ödeyen, kendini borçlu sanmasa da geri isteyebilir (78/3 bu hükümleri saklı tutar)."
+    }
+   ],
+   "karistirma": [
+    "78'deki yanılma **saik** yanılmasıdır: sözleşmeyi iptal ettirmez, yalnız iade şartıdır.",
+    "**Muaccel olmayan** borç mevcuttur, geri istenmez; **koşulu gerçekleşmemiş** borç henüz yoktur, istenir."
+   ],
+   "kanca": "Sanarak ödeyen alır, bilerek ödeyen alamaz.",
+   "sinav": "Pratik kitabı: “(A)'ya yapılan fazla prim ödemesinin iadesi hangi yolla sağlanabilir?”",
+   "yokla": {
+    "q": "Makbuzunu kaybeden borçlu ikinci kez ödedi, sonra makbuzu buldu. İster mi?",
+    "c": "Evet; ispat imkânındaki yanılma da yeter, borç zaten sona ermişti."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Baskı altında** ödeyen, borcun olmadığını bilse de isteyebilir: haksız **hapis hakkı** tehdidiyle malını kurtarmak için ödeyen gibi. Tehdidin TBK 38'deki ağırlığa ulaşması gerekmez."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Temsilciyle ifada **temsilcinin** yanılması aranır.",
+      "Kusurla yanılıp ödeyen, karşı tarafın **olumsuz zararını** 35'e kıyasen öder.",
+      "**Şüpheyle** ödeme tartışmalıdır: kimi iadeyi reddeder, kimi şüpheyi bir tür yanılma sayar.",
+      "78 **fiille** ifaya da kıyasen uygulanır: geçersiz eser sözleşmesiyle ev boyayan da yanılmasını ispatlar."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Savunma imkânı varken ödenen",
+      "İade"
+     ],
+     "sat": [
+      [
+       "**Sürekli** def'i (soyut borç tanımasında 82/2)",
+       "Evet"
+      ],
+      [
+       "**Geçici** def'i (97 ödemezlik)",
+       "Hayır"
+      ],
+      [
+       "Kullanılmayan **takas** ya da dönme hakkı",
+       "Hayır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Eksik borçlar** da geri istenmez: kumar, bahis (605/2), evlenme simsarlığı (524). Kumarın **hileli** olduğunu bilmeden ödeyen isteyebilir. Ahlaki ödevde kendini **borçlu** sanmak yetmez; ödevin gerçekte hiç bulunmaması gerekir. Zamanaşımı def'i alacaklının **aldatması** yüzünden kullanılmadıysa alacaklının itirazı hakkın kötüye kullanılmasıdır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "Borç olmayan şeyin ifası (m. 78)"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Gerçekleşmeyen ve sona eren sebep",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Beklenen sebep gerçekleşmezse ya da var olan sebep sonradan geçmişe etkili ortadan kalkarsa verilen, yanılma ispatı olmadan 77'ye göre geri istenir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki sebepsizlik",
+     "sol": "Gerçekleşmeyen sebep",
+     "sag": "Sona eren sebep",
+     "sat": [
+      [
+       "Verildiği anda",
+       "Sebep yok, bekleniyor",
+       "Sebep geçerli"
+      ],
+      [
+       "Sonra",
+       "Beklenti boşa çıkar",
+       "Geçmişe etkili kalkar"
+      ],
+      [
+       "Örnek",
+       "Tapudan önce ödenen taşınmaz bedeli",
+       "Dönme (125), bağışlamanın geri alınması"
+      ],
+      [
+       "İspat",
+       "Beklenti ve boşa çıkması",
+       "Sebebin kalktığı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Şekle aykırı** taşınmaz satışı üzerine, geçersizliği **bilerek** para veren, 78'e takılmaz: işlemin yapılacağı **beklentisiyle** ödemiştir, gerçekleşmeyen sebebe dayanır."
+    },
+    {
+     "t": "p",
+     "x": "**Belirsizlik** sürerken iade istenemez. Beklenti, sebep gerçekleşmeyince, süre dolunca ya da gerçekleşme **imkânsızlaşınca** boşa çıkar."
+    },
+    {
+     "t": "p",
+     "x": "**Dönme** geçmişe etkilidir, iade doğurur. **Fesih** ileriye etkilidir, sebepsiz zenginleşme **doğurmaz**."
+    },
+    {
+     "t": "ornek",
+     "x": "Elbise parası ödendi, satıcı teslim etmiyor. Sözleşme ayaktaysa yalnız **ifa** istenir. Alıcı 125'e göre dönerse temel ilişki kalkar ve parasını geri ister."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 77/2",
+     "b": "Sebep türleri",
+     "x": "Yükümlülük özellikle geçerli olmayan, gerçekleşmemiş ya da sona ermiş sebebe dayanan zenginleşmede doğar; sayım sınırlı değildir."
+    },
+    {
+     "m": "TBK 125/3",
+     "b": "Dönme",
+     "x": "Dönmede taraflar ifa yükümlülüğünden kurtulur ve verdiklerini geri ister."
+    }
+   ],
+   "karistirma": [
+    "Sebebin gerçekleşmeyeceğini **bilerek** veren isteyemez (78'e kıyasen).",
+    "**136/2** ve nişan hediyeleri (TMK 122/2) sona eren sebebe benzer ama yazara göre iade kanunun kendisinden doğar."
+   ],
+   "kanca": "Bekledi gelmedi; vardı kalktı.",
+   "sinav": "",
+   "yokla": {
+    "q": "Koşulun gerçekleşmediğini bile bile önceden ödeyen, koşul hiç gerçekleşmezse ne yapar?",
+    "c": "Geri ister; beklenti boşa çıkmıştır, yanılma ispatı gerekmez."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Latince adları: _condictio ob causam futuram_ (beklenen), _condictio ob causam finitam_ (sona eren), _condictio indebiti_ (borç olmayan). İlk ikisinde zenginleşme, beklenti boşa çıkınca ya da sebep kalkınca **baştan itibaren** sebepsiz sayılır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Beklenti örnekleri: mirasçı atanacağını umarak teyzesinin arsasına **inşaat** yapan; ana borç doğmadan peşin ödenen **faiz**; sözleşme sona erince kalan dönemlerin **peşin kirası**.",
+      "Sona eren sebep örnekleri: ihalenin iptali (İİK 134), takas hakkı doğduktan sonra ama kullanılmadan ödenen **faiz**."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dönmede iade",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Geçmişe etkili sona erme** (yazar)",
+       "77 vd.; süre **82**"
+      ],
+      [
+       "**Karma** görüş (bazı Yargıtay kararları)",
+       "77 vd. uygulanır, süre **146: 10 yıl**"
+      ],
+      [
+       "Sözleşmesel iade ilişkisi",
+       "Sebepsiz zenginleşmeye yer yok"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Taşınmazdan dönme**: hâkim görüşte tescil yolsuz olmaz, **tescile zorlama** davası (TMK 716) açılır. Yazara göre sebep baştan geçersiz sayıldığından tescil **yolsuzdur**, düzeltme davası (1025) açılır. **Bozucu koşulda** da iki görüş vardır: sona eren sebep ya da tarafların anlaşması. Edimlerin geri istenemeyeceğine dair kayıtlar Yargıtay'a göre **kesin hükümsüzdür**."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "Gerçekleşmeyen ve ortadan kalkan sebep"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "İfa dışı zenginleşme",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Zenginleştirenin ifa düşüncesi yoksa zenginleşme kural olarak sebepsizdir; 78'deki yanılma ispatı ve 81'deki iade engeli burada uygulanmaz.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Nasıl olur?",
+     "kok": "İfa düşüncesi yok",
+     "dal": [
+      {
+       "b": "Müdahale",
+       "x": "Birinin davranışı",
+       "alt": [
+        "Başkasının boyasıyla ev boyamak",
+        "Kaçak elektrik"
+       ]
+      },
+      {
+       "b": "Olay",
+       "x": "Kimse yapmadı",
+       "alt": [
+        "Fırtınada karışan ekin",
+        "Kendiliğinden otlayan koyun"
+       ]
+      },
+      {
+       "b": "Harcama",
+       "x": "Başkasının malına kendi malı sanarak masraf",
+       "alt": [
+        "Miras kaldığını sandığı evi onarmak"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yanılma neyle ilgili?",
+      "Tür"
+     ],
+     "sat": [
+      [
+       "Şeyin **kime ait** olduğu",
+       "İfa dışı: harcama"
+      ],
+      [
+       "Kazandırmanın **sebebi**",
+       "Sebepte anlaşma yok (77)"
+      ],
+      [
+       "Kendini **borçlu** sanmak",
+       "Borçlanılmamış ifa (**78**)"
+      ],
+      [
+       "**Beklentinin** boşa çıkması",
+       "Gerçekleşmeyen sebep (77)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kanun zenginleşmeyi koruyorsa** talep yoktur: kazandırıcı zamanaşımı (TMK 712, 713, 777), bulunmuş eşya (771), kovana giren arılar (774), **iyiniyetli haksız zilyet** (993)."
+    },
+    {
+     "t": "p",
+     "x": "**Kanun açıkça iade der**: işleme (**TMK 775/2**) ve karışma, birleşme (**776/3**). Mermerden heykel yapan malik olursa **işlenmemiş mermerin** değerini öder."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 77/1",
+     "b": "Genel hüküm",
+     "x": "İfa dışı zenginleşmede de temel budur; 79, 80 ve 82 tam olarak uygulanır."
+    },
+    {
+     "m": "TMK 775–776",
+     "b": "İşleme, karışma, birleşme",
+     "x": "Mülkiyeti kaybeden, sebepsiz zenginleşmeye göre istemde bulunabilir."
+    }
+   ],
+   "karistirma": [
+    "Harcama zenginleşmesinde ölçü, senin **masrafın** değil karşı tarafın **kurtulduğu masraftır**."
+   ],
+   "kanca": "Müdahale, olay, harcama.",
+   "sinav": "",
+   "yokla": {
+    "q": "Kendi malı sanarak başkasının evini boyayan, yanıldığını 78'e göre ispatlamalı mı?",
+    "c": "Hayır; borç ödeme düşüncesi yoktur, 77 uygulanır."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Müdahalede **kusur** gerekmez: boyayı kendisinin sanmakta haklı olan da iade eder. Fırsatı fakirleşenin yaratmış olması talebi engellemez.",
+      "**Üçüncü kişi** de yol açabilir: çalışan, işverenin parasını (C)'nin hesabına yatırır; işveren (C)'ye başvurur.",
+      "**Fakirleşenin bilinçsiz davranışı**: tarlasını uçakla ilaçlarken komşununkini de ilaçlamak."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sebepsiz zenginleşme sayılmayanlar**: hukuka uygun rekabetle müşteri kazanmak, rakibin hastalanması, yakına fabrika kurulunca arsanın **değerlenmesi**. Bunlar katlanılacak yaşam riskleri ya da harcamanın **dolaylı** yan etkisidir."
+    },
+    {
+     "t": "p",
+     "x": "**Dayatılmış zenginleşme**: kişi, sebepsiz olduğunu bilerek başkasını zenginleştirir. Talebi sınırlamak için 78, 51, 52, 528 ve TMK 723/2'ye kıyas önerilir. **Rücu zenginleşmesi** (başkasının borcunu rızasız ödemek) çok dardır; çoğu kez vekâletsiz iş görme uygulanır."
+    },
+    {
+     "t": "ornek",
+     "x": "Hükümsüz devirle yalnız zilyetliği geçen para, alanın parasına **karışınca** mülkiyet kazanılır. Bu ifa değil **müdahale** zenginleşmesidir."
+    },
+    {
+     "t": "p",
+     "x": "Harcamada önce **özel hükümlere** bak: haksız zilyedin giderleri (TMK 994–995), vekâletsiz iş görme (526 vd.). Yalnız emek harcandıysa emeğin **piyasa değeri** alınır. TMK 777: taşınırda 5 yıl; 712: taşınmazda 10 yıl; 713: 20 yıl."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "İfa dışında sebepsiz zenginleşme"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Hukuka ya da ahlaka aykırı amaç (81)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hukuka ya da ahlaka aykırı bir sonucun gerçekleşmesi amacıyla verilen şey geri istenemez; hâkim onu Devlete mal edebilir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "81 sorusunda üç adım",
+     "adim": [
+      {
+       "b": "Saik",
+       "x": "Verenin amacı aykırı mı?"
+      },
+      {
+       "b": "Kazandırma",
+       "x": "Tasarruf işlemiyle mi verildi?"
+      },
+      {
+       "b": "Hâkim",
+       "x": "Devlete mal edebilir; verene iade yok"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**27** sözleşmenin **konusuna** ve ortak amacına, **81** yalnız **verenin amacına** bakar. İki hüküm kesişen iki daire gibidir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "27",
+      "81",
+      "Verene iade"
+     ],
+     "sat": [
+      [
+       "Suç işletmek için verilen para",
+       "Var",
+       "Var",
+       "**Yok**"
+      ],
+      [
+       "**Başlık parası**",
+       "Var",
+       "**Yok**: amaç aile kurmak",
+       "**Mümkün**"
+      ],
+      [
+       "Hukuka uygun işini yaptırmak için **tapu memuruna** verilen para",
+       "Var",
+       "**Yok**",
+       "**Mümkün**"
+      ],
+      [
+       "Şoförü kaçakçılıkta kullanmak için verilen peşin ücret",
+       "Yok: şoför bilmiyordu",
+       "**Var**",
+       "**Yok**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hâkim **kural** olarak Devlete mal eder; hakkaniyet açıkça gerektirirse gerekçeyle **alanda** bırakır (yazar)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 81",
+     "b": "Geri istenememe",
+     "x": "Hukuka veya ahlaka aykırı bir sonucun gerçekleşmesi amacıyla verilen şey geri istenemez. Açılan davada hâkim, bu şeyin Devlete mal edilmesine karar verebilir."
+    },
+    {
+     "m": "TBK 27",
+     "b": "Kesin hükümsüzlük",
+     "x": "Kanunun emredici hükümlerine, ahlaka, kamu düzenine, kişilik haklarına aykırı ya da konusu imkânsız sözleşme kesin hükümsüzdür."
+    }
+   ],
+   "karistirma": [
+    "Sözleşmenin ahlaka aykırı ve **batıl** olması, verilenin geri istenemeyeceği anlamına **gelmez**; 81 için verenin amacına ayrıca bak.",
+    "81 **ifa dışı** zenginleşmede uygulanmaz."
+   ],
+   "kanca": "Devlete gider, verene dönmez.",
+   "sinav": "",
+   "yokla": {
+    "q": "Başlık parası veren damat adayı parasını geri ister mi?",
+    "c": "Evet; anlaşma batıldır ama verenin amacı ahlaka aykırı değildir, 81 engel olmaz."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Eski BK 65'te verilen şey her durumda **alanda** kalıyordu ve bu eleştiriliyordu; TBK 81 **Devlete mal etmeyi** getirdi. Arkasındaki eski ilkeler: kimse kendi ahlaksızlığına dayanamaz; iki taraf da kusurluysa zilyet üstündür."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Dar yorum** (Gaunerlohn): 81 yalnız karşı tarafı aykırı davranışa **teşvik eden**, onun karşılığı olan kazandırmayı kapsar. Cinayet için silah alan, geçersiz satımda parasını bu yoruma göre geri alabilir.",
+      "“Verilen” sözü **tasarruf işlemini** anlatır. Kambiyo senedi ve soyut borç tanıması bu engele takılmaz; **alacağın devri** takılır.",
+      "**İstihkak** davasına kıyasen uygulanıp uygulanmayacağı tartışmalıdır; yazar uygulamaz, çünkü ayni hak mutlaktır.",
+      "İade borcu doğuran ayrı anlaşma ancak ifadan **sonra** yapılmışsa işe yarar."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Hâkim kendiliğinden** uygular (yazar): savunma yapılmasa da yetkisini kullanır. Alan kendi isteğiyle geri verdiyse artık geri **isteyemez**. Mülkiyet kararla değil, kararın icrasıyla geçer; taşınmazda kesinleşen karar yeter."
+    },
+    {
+     "t": "ornek",
+     "x": "Şoför: (B), (A)'yı peşin ücretle tutar; (A) uyuşturucu taşınacağını anlayınca haklı sebeple fesheder. Sözleşme **geçerlidir**. (B) yapılmamış seferlerin parasını isterse (A) **81**'e dayanır; hâkim parayı iyiniyetli şoförde bırakabilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "Hukuka veya ahlaka aykırı amaç (m. 81)"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "İadenin kapsamı ve giderler (79–80)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İyiniyetli zenginleşen geri istendiği anda elinde kalanı verir; iyiniyetli olmayan ya da geri vereceğini hesaba katması gereken, elden çıkardığı dahil tamamını verir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**İyiniyet** ölçüsü **TMK 3**'tür: özen gösterseydi bilebilecek olan da **kötüniyetlidir**. Kapsam için şeyin **elden çıktığı** ana, gider için giderin **yapıldığı** ana bakılır."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Kim ne öder?",
+     "sol": "İyiniyetli",
+     "sag": "Kötüniyetli",
+     "sat": [
+      [
+       "Kapsam",
+       "Elinde kalan (79/1)",
+       "Tamamı (79/2)"
+      ],
+      [
+       "Harcadı, bağışladı",
+       "Elden çıktığını ispatlarsa o kısım düşer",
+       "Fark etmez, değeri öder"
+      ],
+      [
+       "Faydalı gider",
+       "İster",
+       "Yalnız iade anındaki değer artışı"
+      ],
+      [
+       "Zorunlu gider",
+       "İster",
+       "İster"
+      ],
+      [
+       "Lüks gider",
+       "İsteyemez, söküp alabilir",
+       "İsteyemez, söküp alabilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**“Harcadım” her zaman kurtarmaz**: para **ihtiyaca** harcandıysa ya da mal **tüketildiyse** kişi masraftan kurtulmuştur, zenginleşme sürer. Satıldıysa **satış bedeli** (kaim değer) istenir."
+    },
+    {
+     "t": "ornek",
+     "x": "Şirket, müdür (A)'ya hesap hatasıyla 10.000 TL fazla prim öder. (A) primini önceden hesaplamıştır, farkı hemen görür, “ödül” sayıp tatile harcar. Özen gösterse bilirdi: **kötüniyetli**; tamamını **faiziyle** öder."
+    },
+    {
+     "t": "p",
+     "x": "Önce **aynen iade**: mal duruyorsa ne borçlu para vererek kurtulur ne alacaklı bedel ister. Karışma ya da tüketmede **değer** ödenir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 79/1",
+     "b": "İyiniyetli",
+     "x": "Geri istenme sırasında elden çıktığını ispat ettiği kısmın dışında kalanı geri verir."
+    },
+    {
+     "m": "TBK 79/2",
+     "b": "İyiniyetli olmayan",
+     "x": "İyiniyetli olmaksızın elden çıkarmışsa ya da geri vermek zorunda kalabileceğini hesaba katması gerekiyorsa tamamını geri verir."
+    },
+    {
+     "m": "TBK 80",
+     "b": "Giderler",
+     "x": "İyiniyetli zorunlu ve yararlı giderini ister. İyiniyetli olmayan zorunlu gideri ve yararlı giderden yalnız mevcut değer artışını ister. Diğer giderler istenmez; karşılık önerilmezse zararsız ayrılan ekleme alınabilir."
+    }
+   ],
+   "karistirma": [
+    "Söküp alma hakkı burada **kötüniyetliye** de tanınır; haksız zilyetlikte yalnız iyiniyetliye (TMK 994).",
+    "Kötüniyet için **kime** iade edeceğini bilmek gerekmez; iade etmesi gerektiğini bilmesi yeter."
+   ],
+   "kanca": "İyi niyetli kalanı, kötü niyetli tamamını.",
+   "sinav": "Pratik kitabı: “(A)'nın iade yükümlülüğünün kapsamını belirleyiniz.”",
+   "yokla": {
+    "q": "İyiniyetli kişi, sebepsiz aldığı elmaları yedi. Bir şey öder mi?",
+    "c": "Evet; elmaların piyasa değerini, çünkü masraftan kurtuldu."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**İspat sırası**: davacı sebepsiz zenginleşmeyi (78'de yanılmayı da) ispatlar. İyiniyet asıldır; davalı azalmayı ispatlar. Davacı azalmanın **kötüniyet döneminde** olduğunu gösterirse değer ödenir. Kötüniyetli, şeyin **kusursuz** ve yarar sağlamadan yok olduğunu ispatlarsa kurtulur."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Kötüniyetin başlangıcı**: beklenen sebepte boşa çıkmayı öğrenince; dönmede dönen için en geç **bildirimi gönderince**, karşı taraf için alınca; her hâlde **iade istenince**.",
+      "İyiniyetli, haklı olarak kendisinin sandığı şeyi **kasten** yaksa bile kurtulur.",
+      "Kaim değer bir **alacaksa** (sigorta ya da failden tazminat) onun **devri** istenir.",
+      "Artış da verilir: **yavru**, faiz, malın kullanılmasından kazanç; kişisel çabanın ürünü istenmez."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Güven zararı**: iyiniyetli, zenginleşmenin kalıcı olduğuna **güvenerek** uğradığı kaybı düşer: altın saati alıp kendi gümüş saatini bağışlayan gibi. Güvenle ilgisiz zarar (köpeğin halıyı parçalaması) düşülmez."
+    },
+    {
+     "t": "p",
+     "x": "**Gider türleri**: zorunlu (besleme, onarım), faydalı (boya, cila), lüks (zevk için süs). Borçlu, giderler ödenene kadar iadeden **kaçınabilir** (97 kıyasen). Kötüniyetli, yardımcısının verdiği zarardan 116'ya kıyasen sorumludur; ihmal ettiği **semereden** ise yazara göre sorumlu değildir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "İadenin kapsamı ve giderler"
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "ad": "Faiz, zamanaşımı ve karşılıklı iade (82, 117)",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İstem, geri isteme hakkını öğrenmeden 2, zenginleşmeden 10 yılda zamanaşımına uğrar; faiz kötüniyetlide zenginleşme anından, iyiniyetlide bildirimden işler.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Hangi süre nereden işler?",
+     "nokta": [
+      {
+       "z": "Zenginleşme günü",
+       "b": "10 yıl başlar",
+       "x": "Kötüniyetli için faiz de başlar"
+      },
+      {
+       "z": "Öğrenme",
+       "b": "2 yıl başlar",
+       "x": "Hak sahibi geri isteyebileceğini öğrenir"
+      },
+      {
+       "z": "Bildirim",
+       "b": "İyiniyetli temerrüde düşer",
+       "x": "Faiz buradan"
+      },
+      {
+       "z": "Süre sonunda",
+       "b": "Zamanaşımı def'i",
+       "x": "Borçlu ileri sürmeli"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**10 yıl** her türde **zenginleşme** anından işler. Kazandırmadan 11 yıl sonra dönülürse talep zamanaşımına uğramış olur."
+    },
+    {
+     "t": "p",
+     "x": "**82/2, süresiz def'i**: geçersiz sebebe dayanan **soyut borç tanıması** gibi bir **alacak** kazandırılmışsa, borçlu süre geçse de **her zaman ifadan kaçınabilir**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Karşılıklı ifa edilmiş geçersiz sözleşme",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Çift talep** (yazar)",
+       "İki bağımsız iade; değerde **takas** beyanı gerekir"
+      ],
+      [
+       "**Hesap artışı** teorisi",
+       "Edimler mahsup edilir, tek borç kalır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İki taraf da iadeyi **aynı anda** yapar: karşı taraf vermedikçe ya da önermedikçe kendi iadenden kaçınırsın (97 kıyasen)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 82",
+     "b": "Zamanaşımı ve def'i",
+     "x": "Geri isteme hakkının öğrenilmesinden iki, zenginleşmenin gerçekleşmesinden on yıl. Zenginleşme bir alacak hakkı kazanılmasıysa, süre dolsa da borç ifadan kaçınılabilir."
+    },
+    {
+     "m": "TBK 117/2",
+     "b": "Temerrüt",
+     "x": "Sebepsiz zenginleşen, zenginleşme tarihinde temerrüde düşer; iyiniyetliyse bildirim şarttır."
+    }
+   ],
+   "karistirma": [
+    "Haksız fiilde 10 yıl **fiilden**, sebepsiz zenginleşmede **zenginleşmeden** işler; kısa süre ikisinde de 2 yıl.",
+    "Haksız fiilde faiz her zaman ihtarsızdır; sebepsiz zenginleşmede **iyiniyetliye** bildirim gerekir."
+   ],
+   "kanca": "2 öğren, 10 zenginleş; iyiye ihtar, kötüye ilk gün.",
+   "sinav": "",
+   "yokla": {
+    "q": "Fazla prim ödemesi 3 yıl sonra fark edildi. Dava açılabilir mi?",
+    "c": "Evet; 2 yıl öğrenmeden başlar, 10 yıl dolmamıştır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Eski BK'da kısa süre **1 yıldı** ve uzun süre hakkın “doğduğu” tarihten işliyordu; TBK “zenginleşmenin gerçekleştiği” tarih diyerek dönme ve beklenen sebepteki tartışmayı bitirdi. Kısa süre için zenginleşeni ve miktarı **yaklaşık** bilmek yeter. Alacak **elbirliğiyle** birden çok kişinin ise hepsi öğrenmeden süre başlamaz."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Zamanaşımı **def'idir**, hâkim kendiliğinden gözetmez. Süresi geçmiş borcu ödeyen geri isteyemez.",
+      "**İade talebi** faizi kesin başlatır; borçlu “talep haklı sanmadım” diyemez. Sonradan öğrenen iyiniyetlide faiz, iyiniyetin **bittiği** andan işler.",
+      "Para **alacaklının yerleşim yerinde** ödenir. Mal, iade borcu doğduğunda bulunduğu yerde verilir."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Değerin hesap anı",
+      "Kim?"
+     ],
+     "sat": [
+      [
+       "**İktisap** anı",
+       "Baskın görüş"
+      ],
+      [
+       "**Talep** anı",
+       "Yazar: enflasyona karşı korur"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**İade masrafı** (taşıma, tapu harcı) iyiniyetliye yüklenmez; baştan kötüniyetli hepsini öder. Yazara göre taşınırı 5 yıl TMK 777 şartlarıyla elinde tutan, iade talebinden de korunur. Soyut borç tanımasında borçlu süre içinde alacağın **kaldırılmasını** da dava edebilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "borclar-k5",
+     "ad": "İade, faiz ve zamanaşımı"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 16 · Soru 1",
+   "b": "b2",
+   "baslik": "Panik atakta satılan pay",
+   "olay": "Panik atak tedavisi gören (A), 1/2 payını paydaş (B)'ye satmak için tapuya gider. Satış sözleşmesi yapılırken dışarıdan anlaşılmayan bir atakla ayırt etme gücünü geçici olarak yitirir ve bu hâlde iradesini açıklar. Hemen kendine gelip tescil ister; pay (B) adına tescil edilir. (A) satışın geçersiz olduğunu ileri sürer.",
+   "sorular": [
+    {
+     "s": "Satış geçerli mi?",
+     "kural": "Ayırt etme gücü olmayanın işlemi kesin hükümsüzdür; sonraki iyileşme ya da ifa düzeltmez.",
+     "uygula": "(A) sözleşme anında ayırt etme gücünden yoksundu; (B)'nin bunu anlamaması önemsizdir.",
+     "sonuc": "Geçersizdir.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) payını hangi yolla alır?",
+     "kural": "Taşınmazda tasarruf işlemi sebebe bağlıdır (TMK 1024); mülkiyet geçmezse zenginleşme yoktur.",
+     "uygula": "Tescil istemi anında gücü yerindeydi, ama satış geçersiz olduğundan tescil yolsuzdur; malik hâlâ (A)'dır.",
+     "sonuc": "Sebepsiz zenginleşme değil, tapu kütüğünün düzeltilmesi davası.",
+     "dikkat": "İstihkak ile sebepsiz zenginleşme yarışmaz."
+    }
+   ],
+   "akil": "Tapu geçmediyse 77'ye gitme."
+  },
+  {
+   "id": "h2",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 16 · Soru 2–3",
+   "b": "b7",
+   "baslik": "Ödül sanılan 10.000 TL",
+   "olay": "(C) şirketinde filo kiralama müdürü olan (A)'ya, muhasebe hatasıyla 10.000 TL fazla prim ödenir. Primini önceden hesaplamış olan (A) farkı derhâl fark eder, ödül sayıp parayı tatilde harcar.",
+   "sorular": [
+    {
+     "s": "(C) fazlayı hangi yolla ister?",
+     "kural": "78/1: borç yok, ifa amacı, kendi isteği, yanılma. Süre 82/1.",
+     "uygula": "Şirket borçlu olduğunu sanarak fazla ödemiştir; hatanın kendi kusuru olması önemsizdir.",
+     "sonuc": "78/1'e göre iade ister; öğrenmeden 2, ödemeden 10 yıl içinde.",
+     "dikkat": ""
+    },
+    {
+     "s": "(A) “harcadım” diyebilir mi?",
+     "kural": "79/2 ve TMK 3: özen gösterse bilecek olan iyiniyet iddia edemez.",
+     "uygula": "(A) kayıtlara ulaşabilir, farkı görmüş, sebebini sormamıştır.",
+     "sonuc": "Diyemez; 10.000 TL'nin tamamını öder.",
+     "dikkat": ""
+    },
+    {
+     "s": "Faiz ne zaman başlar?",
+     "kural": "117/2: kötüniyetli zenginleşme tarihinde temerrüde düşer.",
+     "uygula": "(A) ödeme günü farkı bilmektedir.",
+     "sonuc": "Ödeme tarihinden, bildirim olmadan.",
+     "dikkat": "İyiniyetli olsaydı bildirim gerekirdi."
+    }
+   ],
+   "akil": "Fark ettin, sormadın: tamamı artı faiz."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme (Nr. 882, 897)",
+   "b": "b1",
+   "baslik": "Hükümsüz satış, karışan para",
+   "olay": "(A), sonradan kesin hükümsüz olduğu anlaşılan bir taşınır satışında (B)'ye nakit öder. Para (B)'nin kendi parasına karışır. (B)'nin kusuru yoktur. (B) bu parayla aldığı bisikleti durumu bilen (C)'ye satar.",
+   "sorular": [
+    {
+     "s": "(A) parasını hangi yolla ister?",
+     "kural": "Sırayla ele: sözleşme, haksız fiil, istihkak, 77.",
+     "uygula": "Sözleşme hükümsüz; kusur yok; para karışınca mülkiyet (B)'ye geçti.",
+     "sonuc": "Sebepsiz zenginleşme (77).",
+     "dikkat": ""
+    },
+    {
+     "s": "(A), (C)'ye gidebilir mi?",
+     "kural": "Talep nispidir; dolaysızlık aranır.",
+     "uygula": "(C) doğrudan (A)'dan değil (B)'den kazanmıştır; kötüniyeti sonucu değiştirmez.",
+     "sonuc": "Gidemez; yalnız (B)'den ister.",
+     "dikkat": "(C) sırf iadeyi engellemek için davrandıysa 49/2 düşünülür."
+    }
+   ],
+   "akil": "Sözleşme yok, kusur yok, mülkiyet gitti: 77."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme (Nr. 1029–1036)",
+   "b": "b4",
+   "baslik": "Noterde değil, masada satış",
+   "olay": "(A), (B)'nin arsasını adi yazılı sözleşmeyle alır; geçersiz olduğunu bilir ama tapuda işlemin yapılacağına güvenerek bedeli öder. (B) sonra satmaktan vazgeçer.",
+   "sorular": [
+    {
+     "s": "(A) geçersizliği bildiği için parasını kaybeder mi?",
+     "kural": "78 yanılma ister; ama gerçekleşmeyen sebepte (77/2) beklenti ve boşa çıkması yeter.",
+     "uygula": "(A) borçlu olduğunu sanarak değil, tapu işlemi beklentisiyle ödemiştir. (B)'nin vazgeçmesiyle beklenti boşa çıkar.",
+     "sonuc": "Kaybetmez; bedeli 77'ye göre geri ister.",
+     "dikkat": "Beklenti sürerken keyfi olarak isteyemezdi."
+    },
+    {
+     "s": "10 yıl ne zaman başlar?",
+     "kural": "82/1: zenginleşme tarihi.",
+     "uygula": "Zenginleşme ödeme günü gerçekleşmiştir.",
+     "sonuc": "Ödeme gününden; 2 yıl ise hakkın öğrenilmesinden.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Bilerek ama bekleyerek öden: beklenti boşsa geri al."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme (Nr. 1048–1057)",
+   "b": "b6",
+   "baslik": "Başlık parası, rüşvet, kaçakçı işveren",
+   "olay": "1) (D), evleneceği kişinin babasına başlık parası verir, evlilik olmaz. 2) (E), hukuka uygun işini geciktiren tapu memuruna para verir. 3) (B), (A)'yı peşin ücretle şoför tutar; (A), uyuşturucu taşınacağını anlayınca sözleşmeyi haklı sebeple fesheder, (B) yapılmayan seferlerin parasını ister.",
+   "sorular": [
+    {
+     "s": "(D) ve (E) parasını geri alabilir mi?",
+     "kural": "27 konuya, 81 verenin amacına bakar.",
+     "uygula": "Anlaşmalar batıldır; ama (D) aile kurmayı, (E) hukuka uygun işinin yapılmasını istemiştir.",
+     "sonuc": "Alabilirler; 81 engel olmaz.",
+     "dikkat": "(E) baskı altında ödediğinden 78 de engel değildir."
+    },
+    {
+     "s": "(B) parasını alabilir mi?",
+     "kural": "81: verenin hukuka aykırı amacı.",
+     "uygula": "Sözleşme geçerlidir, çünkü (A) amacı bilmiyordu. Ama (B) parayı kaçakçılık için vermiştir.",
+     "sonuc": "Alamaz; hâkim parayı Devlete mal edebilir ya da hakkaniyetle şoförde bırakabilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Verenin amacına bak: temizse döner, kirliyse Devlete gider."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme (Nr. 1097, 1103)",
+   "b": "b5",
+   "baslik": "Başkasının mermeri",
+   "olay": "(B), depoda bulduğu mermeri kendisinin sanarak heykel yapar. Mermer (A)'nındır; heykelin değeri mermerinkinden çok fazladır ve mülkiyet işleme yoluyla (B)'ye geçer.",
+   "sorular": [
+    {
+     "s": "(A) ne isteyebilir?",
+     "kural": "TMK 775/2 ve TBK 77; fakirleşme üst sınırdır.",
+     "uygula": "(A) mülkiyeti kaybetti; fakirleşmesi işlenmemiş mermer kadardır.",
+     "sonuc": "İşlenmemiş mermerin değerini.",
+     "dikkat": "Heykelin değerini isteyemez."
+    },
+    {
+     "s": "(A), (B)'nin yanılmasını ya da kendi yanılmasını ispatlamalı mı?",
+     "kural": "78 yalnız ifa sonucu zenginleşmede uygulanır.",
+     "uygula": "Ortada borç ödeme düşüncesi yoktur; zenginleşme müdahaleyle olmuştur.",
+     "sonuc": "Hayır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Heykel onun, mermerin parası senin."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Pratik kitabı · Olay 16 · Soru 1",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(A), satış sözleşmesi anında ayırt etme gücünden yoksundur; kendine gelir gelmez tescil ister ve pay (B) adına tescil edilir.",
+   "s": "(A) payını hangi yolla geri alır?",
+   "c": [
+    {
+     "x": "Sebepsiz zenginleşme davasıyla. [[Tescil istemi geçerli olduğundan mülkiyet (B)'ye geçmiştir]]; satış hükümsüz olduğu için (B) payı 77 uyarınca geri vermekle yükümlüdür.",
+     "d": false,
+     "n": "Taşınmazda tasarruf işlemi sebebe bağlıdır; mülkiyet geçmemiştir."
+    },
+    {
+     "x": "Tapu kütüğünün düzeltilmesi davasıyla. Satış kesin hükümsüzdür; taşınmazda devir sebebe bağlı olduğundan tescil yolsuzdur (TMK 1024). (A) hâlâ maliktir, zenginleşme yoktur.",
+     "d": true,
+     "n": "Sebebe bağlılıktan yolsuz tescile, oradan doğru davaya gider."
+    },
+    {
+     "x": "Hiçbir yolla. [[Kendine geldikten sonra tescil istemesi, sözleşmeyi onadığı anlamına gelir]] ve baştaki sakatlığı giderir; (B) de durumu bilemeyecek hâlde olduğundan korunur.",
+     "d": false,
+     "n": "Kesin hükümsüzlük onama ya da ifayla düzelmez."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Pratik kitabı · Olay 16 · Soru 2",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Şirket, muhasebe hatasıyla çalışanına 10.000 TL fazla prim öder. Hata tümüyle şirketin dikkatsizliğindendir.",
+   "s": "Şirket fazlayı isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. [[78, yanılmanın mazur görülebilir olmasını arar]]; kendi muhasebesindeki dikkatsizlik yüzünden yanılan şirket, bu hatanın sonucuna katlanmak zorundadır.",
+     "d": false,
+     "n": "Yanılmanın kusurlu olması iadeyi engellemez."
+    },
+    {
+     "x": "İsteyebilir, ama [[dayanağı iş sözleşmesidir ve on yıllık süreye tabidir]]; fazla ödeme de sözleşme gereği yapıldığından sebepsiz zenginleşme hükümlerine gidilmez.",
+     "d": false,
+     "n": "Fazla kısım sözleşmenin çerçevesini aşar; 78 ve 82 uygulanır."
+    },
+    {
+     "x": "İsteyebilir (78/1). Borç olmayan kısmı, ifa amacıyla ve kendini borçlu sanarak ödemiştir; yanılmanın kusurlu olması önemsizdir. Süre öğrenmeden 2, ödemeden 10 yıldır.",
+     "d": true,
+     "n": "Şartları, kusurun etkisizliğini ve süreyi yazar."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Pratik kitabı · Olay 16 · Soru 3",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Fazla ödemeyi hemen fark eden (A), parayı ödül sayıp tatilde harcar. Şirket iade ister.",
+   "s": "(A) ne öder?",
+   "c": [
+    {
+     "x": "Tamamını ve ödeme gününden faizi. Özen gösterse sebepsizliği bilebilecek durumdaydı; kötüniyetli olduğundan elden çıkarmaya dayanamaz (79/2, 117/2).",
+     "d": true,
+     "n": "TMK 3 ölçüsüyle kötüniyeti ve iki sonucunu kurar."
+    },
+    {
+     "x": "Hiçbir şey. [[İade borcu yalnız geri istendiği anda elde kalan kısımla sınırlıdır]] (79/1); para tatilde tümüyle harcandığından zenginleşme ortadan kalkmıştır.",
+     "d": false,
+     "n": "79/1 iyiniyetli içindir; (A) farkı görmüştür."
+    },
+    {
+     "x": "10.000 TL'yi öder, ama [[faiz ancak şirketin ihtarından sonra işler]]; sebepsiz zenginleşmede temerrüt için her durumda bildirim yapılması gerekir.",
+     "d": false,
+     "n": "Bildirim yalnız iyiniyetli zenginleşende şarttır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme · TBK 77–78",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), geçersiz olduğunu bildiği adi yazılı arsa satışında, tapuda devir yapılacağına güvenerek bedeli öder. (B) devirden vazgeçer.",
+   "s": "(A) bedeli geri isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. [[Borçlu olmadığını bilerek ödeyen, 78 uyarınca verdiğini geri alamaz]]; (A) sözleşmenin geçersizliğini bildiğine göre yanıldığını ispatlaması da mümkün değildir.",
+     "d": false,
+     "n": "Ödeme beklentiyle yapılmıştır; 78 değil gerçekleşmeyen sebep uygulanır."
+    },
+    {
+     "x": "İsteyebilir. Ödeme ileride kurulacak geçerli işlem beklentisiyle yapılmıştır; beklenti boşa çıkınca 77/2'ye göre gerçekleşmeyen sebep vardır, yanılma ispatı aranmaz.",
+     "d": true,
+     "n": "Doğru türü bulur ve 78 engelini aşar."
+    },
+    {
+     "x": "İsteyebilir, çünkü [[geçersiz satışta paranın mülkiyeti hiç geçmez]]; (A) ödediği bedeli zamanaşımına bağlı olmadan istihkak davasıyla (B)'den aynen geri alır.",
+     "d": false,
+     "n": "Para karışınca mülkiyet geçer; talep nispidir ve 82'ye tabidir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme · TBK 81",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(D), evleneceği kişinin babasına başlık parası verir. Evlilik gerçekleşmez, (D) parasını ister.",
+   "s": "Sonuç nedir?",
+   "c": [
+    {
+     "x": "Geri alamaz. [[Ahlaka aykırı sözleşmeyle verilen her şey 81'in kapsamına girer]]; hâkim, istem üzerine paranın Devlete mal edilmesine karar verebilir.",
+     "d": false,
+     "n": "81 sözleşmenin konusuna değil verenin amacına bakar."
+    },
+    {
+     "x": "Geri alamaz, çünkü [[başlık parası ahlaki bir ödevin yerine getirilmesidir]]; 78/2 uyarınca bu tür kazandırmalardan doğan zenginleşme iade edilmez.",
+     "d": false,
+     "n": "Başlık parası ahlaki ödev değildir; anlaşma ahlaka aykırıdır."
+    },
+    {
+     "x": "Geri alır. Anlaşma 27'ye göre batıldır; 81 ise verenin amacına bakar ve (D) yalnız aile kurmak istemiştir. İade engeli yoktur.",
+     "d": true,
+     "n": "27 ile 81'in farklı şeye baktığını gösterir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme · Nr. 950",
+   "b": "b1",
+   "zor": 2,
+   "olay": "(B), (A)'nın lastiğini kendi arabasına takıp malik olur. (C), aynı lastiği (B)'nin arabasından alıp kendi arabasına takar.",
+   "s": "(A) kime başvurur?",
+   "c": [
+    {
+     "x": "(C)'ye. [[Lastik şu anda onun arabasında olduğundan zenginleşen odur]]; sebepsiz zenginleşme talebi, değeri son elinde bulunduran kişiye karşı ileri sürülür.",
+     "d": false,
+     "n": "Talep nispidir; (C) (A)'dan doğrudan zenginleşmemiştir."
+    },
+    {
+     "x": "(B)'ye. (C), (A)'dan doğrudan zenginleşmemiştir; dolaysızlık yoktur. (A), (B)'den iadeyi ya da (B)'nin (C)'ye karşı alacağının devrini ister.",
+     "d": true,
+     "n": "Dolaysızlığı uygular, kaim değeri de gösterir."
+    },
+    {
+     "x": "(B)'ye ve (C)'ye birlikte. [[İkisi de aynı lastikten zenginleştiği için 61'e göre müteselsil sorumludur]]; (A) değerin tamamını dilediğinden isteyebilir.",
+     "d": false,
+     "n": "61 tazminat sorumluluğu içindir; burada (C)'ye karşı talep hiç yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme · TBK 82",
+   "b": "b8",
+   "zor": 3,
+   "olay": "(A), geçersiz bir sebebe dayanarak (B)'ye 100.000 TL borçlu olduğunu yazılı ikrar eder. On iki yıl sonra (B) ödeme ister.",
+   "s": "(A) ne yapabilir?",
+   "c": [
+    {
+     "x": "Ödemek zorundadır. [[Geçersizliği ileri sürme hakkı 82'deki on yılın dolmasıyla sona ermiştir]]; soyut borç tanıması artık bağımsız ve kesin bir alacak doğurmuştur.",
+     "d": false,
+     "n": "82/2 bu durumda süresiz def'i tanır."
+    },
+    {
+     "x": "Öder, sonra geri ister. [[Önce ifa edip ardından iki yıl içinde 78'e göre iade davası açması gerekir]]; çünkü zenginleşme ancak ödemeyle gerçekleşmiş olur.",
+     "d": false,
+     "n": "Alacak kazandırılması da zenginleşmedir; ödemeden kaçınabilir."
+    },
+    {
+     "x": "Ödemekten kaçınabilir. Zenginleşme bir alacak hakkı kazandırılmasıyla olmuştur; iade istemi zamanaşımına uğrasa da borçlu her zaman ifadan kaçınır (82/2).",
+     "d": true,
+     "n": "Def'inin süresiz olduğunu ve nedenini yazar."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 16",
+   "b": "b2",
+   "on": "Hükümsüz taşınmaz satışı tescil edildi. Sebepsiz zenginleşme mi?",
+   "arka": [
+    "**Hayır**: tescil yolsuz, mülkiyet geçmedi",
+    "**Tapu düzeltme** davası (TMK 1024–1025)"
+   ],
+   "hatirla": "Tapu geçmediyse tapu davası."
+  },
+  {
+   "id": "k2",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 16",
+   "b": "b3",
+   "on": "Muhasebe hatasıyla fazla ödenen prim hangi maddeyle istenir?",
+   "arka": [
+    "**78/1**: kendini borçlu sanarak ifa",
+    "Yanılmanın kusurlu olması önemsiz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 16",
+   "b": "b7",
+   "on": "Fazlayı fark edip harcayan ne öder?",
+   "arka": [
+    "**Tamamı** (79/2) + ödeme gününden **faiz** (117/2)"
+   ],
+   "hatirla": "Fark ettin, sormadın."
+  },
+  {
+   "id": "k4",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 16",
+   "b": "b8",
+   "on": "Fazla ödemenin iadesinde süre?",
+   "arka": [
+    "Hakkı öğrenmeden **2**, zenginleşmeden **10** yıl (82/1)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b1",
+   "on": "77'nin dört şartı?",
+   "arka": [
+    "**Zenginleşme**, **fakirleşme**",
+    "**Dolaysız illiyet**",
+    "**Geçerli sebebin yokluğu**"
+   ],
+   "hatirla": "Z-F-B-S"
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b1",
+   "on": "Sebepsiz zenginleşme malı kötüniyetli alana karşı işler mi?",
+   "arka": [
+    "**Hayır**: nispi hak",
+    "Yalnız zenginleşen ve külli halefleri"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b1",
+   "on": "100'lük emanet malı 200'e satandan ne istenir?",
+   "arka": [
+    "77: **100** (fakirleşme sınırı)",
+    "530: kazancın **tamamı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b3",
+   "on": "Ödediği hâlde geri isteyemeyen dört kişi?",
+   "arka": [
+    "Borçlu olmadığını **bilen**",
+    "**Zamanaşımına** uğramış borcu ödeyen",
+    "**Ahlaki ödevi** yerine getiren",
+    "**Kumar** borcunu ödeyen"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b3",
+   "on": "Vadesinden önce yanılarak ödenen bedel ile gelmemiş ayın kirası?",
+   "arka": [
+    "Bedel: **geri istenmez** (96)",
+    "Kira: **istenir**, borç henüz yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b4",
+   "on": "Geçersizliği bilerek, tapu işlemi umarak ödenen bedel?",
+   "arka": [
+    "**Gerçekleşmeyen sebep** (77/2)",
+    "Yanılma ispatı gerekmez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b4",
+   "on": "Dönme ve fesihte iade?",
+   "arka": [
+    "Dönme: geçmişe etkili, **iade var**",
+    "Fesih: ileriye etkili, sebepsiz zenginleşme **yok**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b5",
+   "on": "İfa dışı zenginleşmede hangi iki madde uygulanmaz?",
+   "arka": [
+    "**78** (yanılma ispatı)",
+    "**81** (iade engeli)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b6",
+   "on": "27 neye, 81 neye bakar?",
+   "arka": [
+    "27: sözleşmenin **konusu** ve ortak amaç",
+    "81: **verenin amacı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b6",
+   "on": "81'de hâkim parayı verene iade edebilir mi?",
+   "arka": [
+    "**Hayır**",
+    "Devlete mal eder; hakkaniyetle alanda bırakabilir"
+   ],
+   "hatirla": "Devlete gider, verene dönmez."
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b7",
+   "on": "Kötüniyetli zenginleşen hangi gideri ister?",
+   "arka": [
+    "**Zorunlu**: ister",
+    "**Faydalı**: yalnız mevcut değer artışı",
+    "**Lüks**: istemez, söküp alır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b8",
+   "on": "Soyut borç tanımasında 10 yıl geçti, alacaklı istiyor. Def'i?",
+   "arka": [
+    "**Süresizdir** (82/2): ifadan kaçınılır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b8",
+   "on": "İyi ve kötüniyetlide faiz başlangıcı?",
+   "arka": [
+    "Kötü: **zenginleşme** günü",
+    "İyi: **bildirim**"
+   ],
+   "hatirla": "İyiye ihtar, kötüye ilk gün."
+  }
+ ]
+}
