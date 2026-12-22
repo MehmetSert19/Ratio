@@ -1,0 +1,1365 @@
+{
+ "id": "d5",
+ "no": 5,
+ "ad": "Mallar: kim üretir, kim öder?",
+ "alt": "Bir malı görünce türünü, kimin ödediğini ve hangi iktisatçıyla anıldığını söyleyeceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  15,
+  16,
+  17
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Beş kapı, tek ülke",
+   "x": "Sabah sokak lambası altında yürüdün, para vermedin. Okula girdin, harç yatırmıştın. Telefonuna paket aldın, fiyatını ödedin. Okulda bedava aşı yaptılar. Akşam öğretmen arkadaşın seni öğretmenevine çağırdı ama kapıda kart sordular. Beşinde de bir hizmet aldın. Neden beşinde de başka türlü ödedin?",
+   "c": "Çünkü beşi ayrı mal: yerel kamusal (vergi), yarı kamusal (harç), özel (fiyat), erdemli (devlet babadan), kulüp (üyelik)."
+  },
+  "resim": {
+   "tip": "harita",
+   "ad": "Beş mal, beş ödeme yolu",
+   "merkez": "Kim öder?",
+   "kol": [
+    {
+     "b": "Tam kamusal",
+     "x": "herkes, vergiyle"
+    },
+    {
+     "b": "Yarı kamusal",
+     "x": "yararlanan harçla, devlet destekle"
+    },
+    {
+     "b": "Özel",
+     "x": "alan, fiyatıyla"
+    },
+    {
+     "b": "Erdemli",
+     "x": "devlet; ücretsiz ya da ucuz"
+    },
+    {
+     "b": "Kulüp",
+     "x": "üye, üyelikle"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Bugün 1.000 bebek doğdu. Ordu artık seni biraz daha az koruyor.",
+    "d": false,
+    "x": "Tam kamusal malda nüfus artışının etkisi yoktur; tüketimde rekabet olmaz.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Hangisinin kapısına turnike koyup “ödemeyen yararlanamaz” diyemezsin?",
+    "o": [
+     "Yüzme havuzu",
+     "Hastane",
+     "Ülke savunması",
+     "Spor salonu"
+    ],
+    "a": 2,
+    "x": "Savunmadan kimse mahrum bırakılamaz: dışlanamama.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "dy",
+    "s": "Apartman ışıklandırılsın mı diye soruluyor. “Bana gerekmez” diyen komşu, ışıktan yine de yararlanıyor. Bu bedavacılıktır.",
+    "d": true,
+    "x": "Yararlanır ama maliyete katılmak istemez; bu yüzden talebini gizler.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Örneği mal türüyle eşleştir",
+    "c": [
+     [
+      "Diplomasi",
+      "Tam kamusal"
+     ],
+     [
+      "Eğitim",
+      "Yarı kamusal"
+     ],
+     [
+      "Elektrik",
+      "Özel"
+     ],
+     [
+      "Polisevi",
+      "Kulüp"
+     ]
+    ],
+    "x": "Her türü tek bir örnekle aklında tut.",
+    "b": "b7"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Havuza 50 kişi daha girdi, artık kulaç atamıyorsun. Bunun adı ne?",
+    "o": [
+     "Bedavacılık",
+     "Mali tekel",
+     "Sıkışıklık maliyeti",
+     "İçsel fayda"
+    ],
+    "a": 2,
+    "x": "Ek kişinin gelişi öncekilerin faydasını azaltır.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "dy",
+    "s": "Devlet üretiyorsa o mal kamusal maldır.",
+    "d": false,
+    "x": "KİT ürünleri de özel maldır. Türü üreten değil, malın niteliği belirler.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "bosluk",
+    "s": "Devlet “emniyet kemerini tak” derken ____ davranır: baba gibi.",
+    "a": "paternalist",
+    "o": [
+     "paternalist",
+     "tarafsız",
+     "bedavacı"
+    ],
+    "x": "Paternalizm erdemli ve erdemsiz mallarda müdahalenin gerekçesidir.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Aşı",
+     "Okul sütü",
+     "Sigara",
+     "Öğrenci bursu"
+    ],
+    "a": 2,
+    "x": "Sigara erdemsiz (demerit) maldır, ötekiler erdemli.",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "sira",
+    "s": "Bedavacılık zincirini diz",
+    "o": [
+     "Kimse dışlanamaz",
+     "Talep gizlenir",
+     "Gönüllü ödeme olmaz",
+     "Devlet vergi alır"
+    ],
+    "x": "Tam kamusal malın neden vergiyle ödendiğini bu zincir açıklar.",
+    "b": "b2"
+   },
+   {
+    "id": "w10",
+    "t": "esle",
+    "s": "Malı iktisatçısıyla eşleştir",
+    "c": [
+     [
+      "Tam kamusal mal",
+      "Samuelson"
+     ],
+     [
+      "Erdemli mal",
+      "Musgrave"
+     ],
+     [
+      "Kulüp malı",
+      "Buchanan"
+     ]
+    ],
+    "x": "Yarı kamusal mal da Musgrave ile anılır.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Tam kamusal mal",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Faydası bölünemez, fiyatlandırılamaz, kimse dışlanamaz; bu yüzden parasını vergiyle hepimiz öderiz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Öteki adları: **sosyal, kolektif, bölünemez, fiyatlandırılamaz** mal. Çağdaş tanımı ilk yapan **P. Samuelson**'dur."
+    },
+    {
+     "t": "p",
+     "x": "**Tanım (KPSS'de soruldu):** Faydası bölünemeyen, piyasada fiyat karşılığı satılamayan ve bireylerin tüketiminden mahrum bırakılamadığı mal ve hizmettir."
+    },
+    {
+     "t": "sema",
+     "tip": "harita",
+     "ad": "Tam kamusal malın kimliği",
+     "merkez": "Tam kamusal mal",
+     "kol": [
+      {
+       "b": "Dışlanamama",
+       "x": "1. temel özellik"
+      },
+      {
+       "b": "Ortak tüketim",
+       "x": "2. temel özellik"
+      },
+      {
+       "b": "Bölünemez",
+       "x": "fiyatı ve piyasası yok"
+      },
+      {
+       "b": "Rekabet yok",
+       "x": "sen kullanınca bana azalmaz"
+      },
+      {
+       "b": "Vergi",
+       "x": "zorunlu finansman"
+      },
+      {
+       "b": "Siyasal süreç",
+       "x": "ne üretileceği oyla belli olur"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Nüfus artışının etkisi yoktur** (KPSS'de soruldu). Bir bebek daha doğdu diye savunma hizmeti azalmaz.",
+      "Üretim kararını **politik otorite** verir.",
+      "**Dışsal** ekonomiler oluşturur.",
+      "**Özel kesimde üretilemez.**"
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Örnekler: **ulusal güvenlik, iç güvenlik, adalet, diplomasi**, genel polis hizmeti."
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Neden kamusal finansman? Bu hizmetler bütün vatandaşlara yöneliktir ve toplumsal ihtiyacı karşılar. Kimin ne kadar yararlandığı ölçülemediği için tek tek fatura kesilemez. Masraf devlet bütçesinden karşılanır."
+    },
+    {
+     "t": "p",
+     "x": "İki temel özelliği ezberle: dışlanamama ve ortak tüketim. Diğerleri bunların sonucudur. Kimse dışlanamıyorsa kimse gönüllü ödemez. Kimse ödemiyorsa piyasa kurulmaz, mal pazarlanamaz. Piyasa kurulmuyorsa kararı siyaset verir."
+    },
+    {
+     "t": "p",
+     "x": "Bölünen ve bölünemeyen mal ayrımının ilk hâlini birinci durakta görmüştün; burada aynı ayrımın sınavda sorulan ayrıntısı var."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Dışlanamama = kimseyi **mahrum bırakamazsın**. Rekabet olmaması = birinin tüketmesi **ötekinin payını azaltmaz**. İkisi ayrı özelliktir.",
+    "Tam kamusal malda nüfus artışı **etkisizdir**; yarı kamusal malda ek kişi **sıkışıklık** yaratır."
+   ],
+   "kanca": "Ordu herkesi korur: bölemezsin, satamazsın, kimseyi dışarıda bırakamazsın.",
+   "sinav": "Gerçek sınavda soruldu: “Özel sektörün üretemediği, faydası bölünemeyen, fiyatlandırılamayan mal?” Olumsuz kökte aranan yanlış şık genelde “fiyatlandırılır” ya da “rekabet vardır” olur.",
+   "yokla": {
+    "q": "Kitaba bakmadan: tam kamusal malın iki temel özelliği nedir?",
+    "c": "Dışlanamama ve ortak tüketim."
+   }
+  },
+  {
+   "id": "b2",
+   "ad": "Bedavacılık; küresel ve yerel kamusal mallar",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Dışlanamayan malda herkes yararlanmak ister ama kimse ödemek istemez: bedavacılık sorunu.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Bedavacılık sorunu:** Kişiler kamusal maldan **yararlanmak** ister, **finansmanına katılmak** istemez. Tam kamusal mal sunumunun **en önemli sorunudur**. Bu yüzden talebini de **açıklamaz**: talebi açıklarsa maliyete katlanması gerekir."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Bedavacılık nasıl doğar?",
+     "adim": [
+      {
+       "b": "Kimse dışlanamaz",
+       "x": "ödemeyen de yararlanır"
+      },
+      {
+       "b": "Talep gizlenir",
+       "x": "“ben istemiyorum ki”"
+      },
+      {
+       "b": "Gönüllü ödeme olmaz",
+       "x": "piyasa çalışmaz"
+      },
+      {
+       "b": "Zorunlu finansman",
+       "x": "vergi"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tür",
+      "Kim sunar?",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Küresel** (uluslararası) kamusal mal",
+       "Organizasyonu **küresel yönetim** sağlar",
+       "Salgın hastalıkla mücadele, **WHO, UNESCO, ILO** çalışmaları"
+      ],
+      [
+       "**Yerel** kamusal mal",
+       "Faydası belirli yörede",
+       "**Deniz feneri**, sokak temizliği ve aydınlatması, trafik lambası"
+      ]
+     ]
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Notun örneği: Viktorya Gölü'nü üç ülke kullanır. Kenya temizlemeye çalışır, Tanzanya ve Uganda çaba göstermez. Göl temizlenirse onlar da yararlanacaktır. Yani bedavacılık yalnız kişiler arasında değil, devletler arasında da olur."
+    },
+    {
+     "t": "p",
+     "x": "Küresel kamusal malda da iki ölçüt aranır: tüketimde rekabet olmaması ve tüketimden mahrum bırakılamama. Bu mallar ekonomik ve sosyal konularla ilgili olabilir. Çevresel ve kurumsal konularla da ilgili olabilir."
+    },
+    {
+     "t": "p",
+     "x": "Yerel kamusal mallara notun eklediği öteki örnekler: su yolları ve haşarat kontrolü."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Deniz feneri **yerel kamusal** maldır; özel mal ya da kulüp malı değildir.",
+    "Küresel mal da **kamusal** maldır: rekabet yok, dışlama yok. Farkı kapsamıdır."
+   ],
+   "kanca": "Apartmanda çatı akıyor, herkes “benim daire kuru” diyor: bedavacılık.",
+   "sinav": "Sınavda böyle sorulabilir: “Kamusal mala olan talebin gizlenmesinin nedeni nedir?” Maliyetine katlanmamak.",
+   "yokla": {
+    "q": "Kitaba bakmadan: kişi kamusal mala olan talebini neden gizler?",
+    "c": "Malın maliyetine katlanmamak için."
+   }
+  },
+  {
+   "id": "b3",
+   "ad": "Yarı kamusal mal ve sıkışıklık maliyeti",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Topluma faydası kamusal mal gibi, bireye faydası özel mal gibi olan maldır: eğitim ve sağlık.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kavramı **Musgrave** ile an. Öteki adları: yarı bölünebilir, yarı fiyatlandırılabilir, **karma mal**. En tipik örnekleri **eğitim ve sağlıktır**."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Tam kamusal ve yarı kamusal",
+     "sol": "Tam kamusal",
+     "sag": "Yarı kamusal",
+     "sat": [
+      [
+       "Bölünme",
+       "Bölünemez",
+       "Kısmen bölünür"
+      ],
+      [
+       "Fiyat",
+       "Fiyatlandırılamaz",
+       "Fiyatlandırılabilir, pazarlanabilir"
+      ],
+      [
+       "Dışlama",
+       "Mümkün değil",
+       "Mümkün"
+      ],
+      [
+       "Tüketimde rekabet",
+       "Yok",
+       "Var"
+      ],
+      [
+       "Ödeme",
+       "Vergi",
+       "Genelde harç"
+      ],
+      [
+       "Örnek",
+       "Adalet, diplomasi",
+       "Eğitim, sağlık"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hem **bireye** hem **topluma** fayda sağlar.",
+      "Devlet bunları **sübvanse** eder; üretimini ya da tüketimini **teşvik** eder.",
+      "Tamamen özel sektöre bırakılmaz: özel sektörün amacı **kâr maksimizasyonudur**; geliri düşük olan yararlanamaz."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sıkışıklık maliyeti:** Bir kişi daha yararlanınca, önceden kullananların **faydasının azalmasıdır**. Kalabalık havuzu düşün."
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Notun sıkışıklık örnekleri: Kamuya açık havuzda yüzen sayısı artınca herkesin keyfi azalır. İtfaiye ve zabıta da böyledir. Bir bölgede belli sayıda itfaiye aracı vardır. Hizmet verilen kişi arttıkça kişi başına fayda düşebilir; çünkü yangın çıktığında araç başka görevde olabilir."
+    },
+    {
+     "t": "p",
+     "x": "Teknik tanım: Bir malı daha fazla kişiye açmanın fırsat maliyeti, malı önceden kullananların faydasındaki azalmadır."
+    },
+    {
+     "t": "p",
+     "x": "Bu mallar kamu ekonomisince üretilir ama tam kamusal sayılmaz. Sebep: parçalar hâlinde bölünebilir ve fiyatlandırılabilirler."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Eğitim ve sağlık **yarı kamusal**; iç güvenlik ve adalet **tam kamusaldır**.",
+    "Yarı kamusal malın bedeli genelde **harç**, tam kamusalınki **vergidir**."
+   ],
+   "kanca": "Okul ve hastane: hem bana hem topluma.",
+   "sinav": "Gerçek sınavda soruldu: “Hangisi yarı kamusal maldır?” Şıklarda güvenlik, adalet ve diplomasi varsa cevap eğitim ya da sağlıktır.",
+   "yokla": {
+    "q": "Kitaba bakmadan: yarı kamusal mal neden tamamen özel sektöre bırakılmaz?",
+    "c": "Özel sektör kâr peşindedir; geliri düşük olan yararlanamaz."
+   }
+  },
+  {
+   "id": "b4",
+   "ad": "Özel mal; devlet neden özel mal üretir?",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Bölünebilir ve fiyatlandırılabilir mal özel maldır; üreten devlet olsa bile özel mal kalır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Özel mal: **tam bölünebilir**, **fiyatlandırılır**, tüketiminde **rekabet vardır**, **dışlama mümkündür**, faydası **içseldir** (kullanana)."
+    },
+    {
+     "t": "p",
+     "x": "Dikkat: Ada aldanma. **KİT ürünleri**, elektrik, su, telefon, doğal gaz da özel maldır. Malın türünü **üreten değil, niteliği** belirler."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Devlet neden özel mal üretir?",
+     "kok": "Üç neden",
+     "dal": [
+      {
+       "b": "Yan ürün",
+       "x": "sıfır maliyetle ikinci mal",
+       "alt": [
+        "baraj: elektrik + su"
+       ]
+      },
+      {
+       "b": "Doğal tekel",
+       "x": "ölçek ekonomisi, azalan maliyet",
+       "alt": [
+        "elektrik dağıtımı",
+        "doğal gaz dağıtımı"
+       ]
+      },
+      {
+       "b": "Mali tekel",
+       "x": "amaç gelir elde etmek",
+       "alt": [
+        "fiyat yüksek tutulur",
+        "dolaylı vergi türü"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Doğal tekel (KPSS'de soruldu):** Üretimle ve tüketiciye sunulmasıyla ilgili kuralları **devlet belirler**.",
+      "**Mali tekel:** Devlet malın üretimini tekeline alır, fiyatı yüksek tutar; aradaki farkla **vergi geliri** sağlar."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sosyal refah devleti (KPSS'de soruldu):** Devlet artık yalnız kolektif ihtiyaçları değil, **özel ihtiyaçları da** karşılar."
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Notta KİT'ler “İDT + KİK” diye açılır. İkisinin ürettiği mal da özel maldır; çünkü birim birim satılır ve bedelini ödeyen kullanır."
+    },
+    {
+     "t": "p",
+     "x": "Yan ürün örneğini zincirle hatırla: Elektrik için baraj yapılır, baraj olunca su da elde edilir. İkinci mal ek maliyet doğurmaz."
+    },
+    {
+     "t": "p",
+     "x": "Doğal tekelde üretim arttıkça birim maliyet düşer. Bu yüzden tek büyük üretici, birçok küçük üreticiden ucuza çalışır. Notta bu durum “azalan maliyet koşullarından yararlanma” diye geçer."
+    },
+    {
+     "t": "p",
+     "x": "Mali tekelde ise maliyet değil gelir konuşulur: tekeldeki malın her satışında tüketici farkında olmadan dolaylı vergi öder."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**Doğal** tekelin nedeni maliyet yapısı, **mali** tekelin nedeni devlete gelir sağlamaktır.",
+    "Kamusal mal **dışsal** fayda, özel mal **içsel** fayda sağlar."
+   ],
+   "kanca": "Y-D-M: Yan ürün, Doğal tekel, Mali tekel.",
+   "sinav": "Gerçek sınavda soruldu: “Doğal tekel özelliği taşıyan, kuralları kamu otoritesince düzenlenen mal?” Radyo, ayakkabı, telefon değil; elektrik.",
+   "yokla": {
+    "q": "Kitaba bakmadan: devletin özel mal üretmesinin üç nedeni?",
+    "c": "Yan ürün, ölçek ekonomisi (doğal tekel), mali tekel."
+   }
+  },
+  {
+   "id": "b5",
+   "ad": "Erdemli ve erdemsiz mallar",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Devlet baba gibi davranır: yararlı ama az talep edileni teşvik eder, zararlı olanı frenler.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Erdemli (merit, değerlendirilmiş) mal:** Halk sağlığı için gerekli olduğu hâlde **gelir, bilgi, eğitim** yetersizliğinden **talebi yetersiz** kalan mal. Kavramı **Musgrave** ile an. **Belirli kalite koşullarını sağlayan mal** diye de sorulur (KPSS'de soruldu)."
+    },
+    {
+     "t": "p",
+     "x": "**Paternalist (babacan) devlet (KPSS'de soruldu):** Baba çocuğunun ihtiyacını nasıl düzenliyorsa devlet de toplumunkini öyle düzenler."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Erdemli ve erdemsiz",
+     "sol": "Erdemli (merit)",
+     "sag": "Erdemsiz (demerit)",
+     "sat": [
+      [
+       "Etki",
+       "Sağlığa ve topluma yararlı",
+       "Toplum sağlığına zararlı"
+      ],
+      [
+       "Dışsallık",
+       "Topluma sosyal fayda",
+       "Negatif dışsallık"
+      ],
+      [
+       "Müdahale yoksa",
+       "Az üretilir ve tüketilir",
+       "Fazla tüketilir"
+      ],
+      [
+       "Devlet ne yapar?",
+       "Teşvik eder ya da zorunlu tutar",
+       "Müdahale eder"
+      ],
+      [
+       "Örnek",
+       "Aşı, burs, okul sütü",
+       "İçki, sigara, kumar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Aslında **özel** ya da **yarı kamusal** maldırlar. Onları erdemli yapan devletin üç tutumudur: **ücretsiz sunmak**, **piyasa fiyatının altında satmak**, **kullanımını zorunlu tutmak** (emniyet kemeri)."
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Notun erdemli mal örnekleri: ücretsiz aşı kampanyası, toplu sünnet, okulda süt dağıtımı, öğrenci bursu ve yeşil kart, sosyal konut, kreş, öğrenci yurdu, huzurevi, kadın sığınma evi."
+    },
+    {
+     "t": "p",
+     "x": "Aşı neden kamusal değil? Ortak tüketim için üretilmez; tek tek kişilere uygulanır. Sağlık ocağında ücret alınmaması onu erdemli mal yapar."
+    },
+    {
+     "t": "p",
+     "x": "Erdemsiz mal düşük kaliteli ve zararlı maldır; tüketene de yaşadığı topluma da maliyet yükler."
+    },
+    {
+     "t": "p",
+     "x": "**Tercih çarpıklığı:** Devlet karışmazsa erdemli mal yeterince üretilmez, erdemsiz mal fazla tüketilir. Nottaki cümlede “yeterince üretilmesi” yazıyor; doğrusu “yeterince **üretilmemesi**”."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Aşı **erdemli** maldır, tam kamusal değildir: tek tek kişilere sunulur.",
+    "Paternalizm yalnız erdemli malda değil, **erdemsiz** malda da müdahalenin gerekçesidir."
+   ],
+   "kanca": "Baba devlet: “Sütünü iç, kemerini tak, sigarayı bırak.”",
+   "sinav": "Gerçek sınavda soruldu: “Paternalistik devletin üretimini ve tüketimini teşvik ettiği mal?” Erdemli mal.",
+   "yokla": {
+    "q": "Kitaba bakmadan: bir malı erdemli yapan üç devlet tutumu?",
+    "c": "Ücretsiz sunma, piyasa fiyatının altında satma, kullanımını zorunlu tutma."
+   }
+  },
+  {
+   "id": "b6",
+   "ad": "Kulüp mallar",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Faydası yalnız üyelere açık olan, bedeli üyelikle ödenen maldır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kavram **J. Buchanan**'ındır. **Pozitif dışsallığı** vardır ama fayda yalnız **belirli bir grubun üyelerine** gider. Bedel **üye olmakla** ödenir."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Kulüp malı mı?",
+     "adim": [
+      {
+       "s": "Üye olmayan dışarıda bırakılıyor mu?",
+       "e": "devam",
+       "h": "Kulüp malı değil"
+      },
+      {
+       "s": "Fayda yalnız üyelere mi gidiyor?",
+       "e": "Kulüp malı",
+       "h": "Yarı kamusal ya da özel malı düşün"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Dışlama vardır:** Üye olmayan tüketemez.",
+      "Üye sayısı arttıkça **kalabalıklaşma maliyeti** doğar."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "**Polisevi, orduevi, öğretmenevi**, lojman, spor kulübü, kooperatif, **SGK**."
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Notun açıklaması polisevi üzerinden gider: Polisevinden yalnız polisler yararlanır. Kapıdaki kimlik kontrolü, dışlamanın gözle görülen hâlidir. Para ödemek yetmez, gruba ait olmak gerekir."
+    },
+    {
+     "t": "p",
+     "x": "Yarı kamusal maldan farkı da buradadır. Devlet okulunun ya da hastanenin faydası topluma yayılır; kulüp malının faydası üyelerle sınırlı kalır."
+    },
+    {
+     "t": "p",
+     "x": "Üye arttıkça ortaya çıkan maliyetin adı kalabalıklaşma maliyetidir. Yarı kamusal maldaki sıkışıklık maliyetinin akrabasıdır: spor salonuna yeni üyeler geldikçe alet sırası uzar."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**Sıkışıklık** maliyeti yarı kamusal, **kalabalıklaşma** maliyeti kulüp malı için kullanılır.",
+    "Kulüp malı **Buchanan**, yarı kamusal ve erdemli mal **Musgrave**, tam kamusal mal **Samuelson**."
+   ],
+   "kanca": "Kartını göster, içeri gir: kulüp malı.",
+   "sinav": "Sınavda böyle sorulabilir: “Orduevi ve öğretmenevi hangi mal türüne örnektir?”",
+   "yokla": {
+    "q": "Kitaba bakmadan: kulüp malında bedel nasıl ödenir?",
+    "c": "Üye olarak."
+   }
+  },
+  {
+   "id": "b7",
+   "ad": "Beş mal yan yana",
+   "k": [
+    15,
+    16,
+    17
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Üç soru sor: dışlanabilir mi, fiyatı var mı, kime fayda sağlıyor?",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Mal",
+      "Dışlama",
+      "Finansman",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Tam kamusal** (Samuelson)",
+       "Yok",
+       "**Vergi**",
+       "Adalet, savunma, diplomasi"
+      ],
+      [
+       "**Yarı kamusal** (Musgrave)",
+       "Var",
+       "**Harç**, sübvansiyon",
+       "Eğitim, sağlık"
+      ],
+      [
+       "**Özel**",
+       "Var",
+       "**Fiyat**",
+       "Elektrik, su, telefon"
+      ],
+      [
+       "**Erdemli** (Musgrave)",
+       "Var",
+       "Ücretsiz ya da **ucuz**",
+       "Aşı, burs, okul sütü"
+      ],
+      [
+       "**Kulüp** (Buchanan)",
+       "Üye olmayana var",
+       "**Üyelik**",
+       "Polisevi, orduevi"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Bu hangi mal?",
+     "adim": [
+      {
+       "s": "Faydası bölünemez, kimse dışlanamaz mı?",
+       "e": "Tam kamusal",
+       "h": "devam"
+      },
+      {
+       "s": "Yalnız üyeler mi yararlanır?",
+       "e": "Kulüp",
+       "h": "devam"
+      },
+      {
+       "s": "Devlet babacan tavırla teşvik mi ediyor?",
+       "e": "Erdemli",
+       "h": "devam"
+      },
+      {
+       "s": "Bireye de topluma da fayda mı var?",
+       "e": "Yarı kamusal",
+       "h": "Özel"
+      }
+     ]
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Aynı mal iki kapıya birden uyuyor gibi görünebilir. Sağlık hizmeti yarı kamusal maldır; ücretsiz aşı kampanyası erdemli maldır. Sorudaki ipucuna bak: “paternalist”, “teşvik”, “ücretsiz” geçiyorsa erdemli; “hem birey hem toplum”, “harç”, “sıkışıklık” geçiyorsa yarı kamusal."
+    },
+    {
+     "t": "p",
+     "x": "Elektrikte de iki bilgi birleşir. Tür olarak özel maldır, piyasa yapısı olarak doğal tekeldir. Biri malın niteliğini, öteki üretimin maliyet yapısını anlatır."
+    },
+    {
+     "t": "p",
+     "x": "Erdemsiz mal tabloya ayrıca yazılmadı: içki, sigara ve kumar. İpucu kelimesi negatif dışsallıktır."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Dışlama **tek** bir türde hiç yoktur: tam kamusal mal.",
+    "“Pazarlanabilir” ifadesi yarı kamusal ve özel mala uyar, tam kamusala uymaz."
+   ],
+   "kanca": "Ordu – Okul – Ocak – Aşı – Orduevi: tam, yarı, özel, erdemli, kulüp.",
+   "sinav": "Sınavda böyle sorulabilir: mal türü–örnek ya da mal türü–iktisatçı eşleştirmesi.",
+   "yokla": {
+    "q": "Kitaba bakmadan: beş malı birer örnekle say.",
+    "c": "Tam kamusal (adalet), yarı kamusal (eğitim), özel (elektrik), erdemli (aşı), kulüp (polisevi)."
+   }
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 14",
+   "b": "b1",
+   "baslik": "Tam kamusal mal",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Özel sektörün üretemediği, faydası bölünemeyen ve fiyatlandırılamayan mal hangisidir?",
+     "cevap": [
+      "**Tam kamusal mal.**",
+      "Anahtar üçlü: özel kesim üretemez + bölünemez + fiyatı yok.",
+      "Yarı kamusal mal **kısmen** bölünür; özel mal **tam** bölünür; kulüp malından üye olmayan **dışlanır**."
+     ],
+     "dikkat": "“Giffen malı” notta geçmez; yalnızca çeldiricidir."
+    }
+   ],
+   "akil": "Bölemezsen satamazsın."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 10",
+   "b": "b3",
+   "baslik": "Yarı kamusal malı bul",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Ulusal güvenlik, iç güvenlik, adalet, sağlık, diplomasi: hangisi yarı kamusaldır?",
+     "cevap": [
+      "**Sağlık.** Bireye de topluma da fayda sağlar; dışlama mümkündür.",
+      "Ötekiler tam kamusaldır: bölünemez, vergiyle ödenir."
+     ],
+     "dikkat": "Aynı sorunun ikiz cevabı **eğitimdir**."
+    }
+   ],
+   "akil": "Okul ve hastane yarı yarıya."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 3",
+   "b": "b4",
+   "baslik": "Doğal tekel",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Üretimi piyasada yapılan ama doğal tekel olduğu için kurallarını kamu otoritesinin koyduğu mal hangisidir?",
+     "cevap": [
+      "**Elektrik.** Azalan maliyet, yani ölçek ekonomisi vardır.",
+      "Aynı gruptaki öteki örnek: **doğal gaz dağıtımı**.",
+      "Radyo, ayakkabı, çamaşır makinesi ve taşınabilir telefon notta doğal tekel örneği değildir."
+     ],
+     "dikkat": "Elektrik doğal tekeldir ama tür olarak **özel** maldır."
+    }
+   ],
+   "akil": "Tel tek, tekel doğal."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 12",
+   "b": "b4",
+   "baslik": "Sosyal refah devleti ne değiştirdi?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Sosyal refah devleti ile kamu ekonomisinde hangi temel dönüşüm yaşandı?",
+     "cevap": [
+      "Devlet yalnız **kolektif** ihtiyaçları değil, **özel ihtiyaçları da** karşılamaya yöneldi.",
+      "Piyasa tümden **terk edilmedi**; ekonomi karma hâle geldi.",
+      "Devlet özel ihtiyaçlardan çekilmedi, tam tersine **girdi**."
+     ],
+     "dikkat": "“Yalnız kolektif ihtiyaçlara döndü” şıkkı yönü ters çevirir."
+    }
+   ],
+   "akil": "Refah devleti: ordu + okul + yurt."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 19",
+   "b": "b5",
+   "baslik": "Paternalist devletin malı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Paternalistik anlayışla üretimi ve tüketimi teşvik edilen mal hangisidir?",
+     "cevap": [
+      "**Erdemli (merit) mal.**",
+      "Neden teşvik? Gelir, bilgi ve eğitim yetersizliğinden **talep yetersizdir**.",
+      "Yollar: ücretsiz sunma, piyasa altı fiyat, zorunlu kullanım."
+     ],
+     "dikkat": "Yarı kamusal mal da teşvik edilir; ama “paternalist” kelimesi erdemli malı işaret eder."
+    }
+   ],
+   "akil": "Baba = erdemli."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b1",
+   "baslik": "Hangisi tam kamusal malın özelliği değildir?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Dışlanamama, ortak tüketim, siyasal süreç, tüketimde rekabet, vergiyle finansman: hangisi özellik değildir?",
+     "cevap": [
+      "**Tüketimde rekabet.** Tam kamusal malda rekabet yoktur.",
+      "Rekabet **yarı kamusal ve özel** malda vardır.",
+      "Aynı kalıpta aranan öteki yanlışlar: “pazarlanabilir”, “nüfus artışından etkilenir”."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Rekabet görürsen kamusal malı ele."
+  },
+  {
+   "id": "h7",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b4",
+   "baslik": "Devletin özel mal üretme nedenleri",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kamu kesimi hangi durumlarda özel mal üretir?",
+     "cevap": [
+      "**Yan ürün:** Sıfır maliyetle ikinci mal; baraj hem elektrik hem su sağlar.",
+      "**Doğal tekel:** Azalan maliyetten yararlanma.",
+      "**Mali tekel:** Gelir elde etme; fiyat yüksek tutulur, dolaylı vergi alınır."
+     ],
+     "dikkat": "“Bedavacılığı önlemek” bu nedenlerden değildir; o, kamusal malın sorunudur."
+    }
+   ],
+   "akil": "Y-D-M."
+  },
+  {
+   "id": "h8",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b6",
+   "baslik": "Kulüp malını tanı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Lojman, spor kulübü, kooperatif, orduevi hangi mal türüdür?",
+     "cevap": [
+      "**Kulüp malı** (J. Buchanan).",
+      "Fayda yalnız üyelere gider, üye olmayan dışlanır.",
+      "Üye arttıkça **kalabalıklaşma maliyeti** doğar."
+     ],
+     "dikkat": "SGK da notta kulüp malı örneğidir."
+    }
+   ],
+   "akil": "Kart yoksa giriş yok."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Vize notu 2 · s. 1 · kurgu vaka",
+   "b": "b2",
+   "zor": 1,
+   "olay": "Köy meydanına sinek ilaçlaması yapılacak. Selim “Bizim evde sinek yok” deyip para vermiyor. İlaçlamadan sonra bahçesinde rahatça oturuyor.",
+   "s": "Bu durum hangi sorundur, neden doğar?",
+   "c": [
+    {
+     "x": "Bedavacılık sorunudur. Haşarat kontrolü yerel kamusal maldır; ödemeyen de dışlanamaz. Selim maliyete katlanmamak için talebini gizler; ilaçlamadan yine yararlanır.",
+     "d": true,
+     "n": "Sorun, malın türü ve gizlenen talep doğru."
+    },
+    {
+     "x": "Bedavacılık sorunudur. Haşarat kontrolü [[kulüp malıdır; köyün üyesi olmayan]] dışlanabilir. Selim üyelik bedelini ödemediği için ilaçlamadan yararlanmaması gerekir.",
+     "d": false,
+     "n": "Not haşarat kontrolünü yerel kamusal mal sayar; dışlama yoktur."
+    },
+    {
+     "x": "[[Sıkışıklık maliyetidir]]. Selim ilaçlamadan yararlanınca öteki köylülerin faydası azalır. Bu yüzden köy, her yeni kişi için ayrı bir bedel belirlemelidir.",
+     "d": false,
+     "n": "Burada kimsenin faydası azalmıyor; sorun ödemeden yararlanmaktır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Vize notu 2 · s. 1 · kurgu vaka",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Bir ilçede iki itfaiye aracı var. Nüfus iki katına çıkıyor, araç sayısı değişmiyor.",
+   "s": "Bu örnek hangi mal türünü ve hangi maliyeti anlatır?",
+   "c": [
+    {
+     "x": "Yarı kamusal malı ve sıkışıklık maliyetini. Hizmetten yararlanan arttıkça kişi başına fayda azalabilir; yangında araç başka görevde olabilir.",
+     "d": true,
+     "n": "Not itfaiyeyi sıkışan mal olarak verir."
+    },
+    {
+     "x": "[[Tam kamusal malı; ek maliyet doğmaz]]. Nüfus artışı bu tür malları etkilemez. İtfaiye herkese aynı anda ve aynı ölçüde hizmet vermeyi sürdürür.",
+     "d": false,
+     "n": "Nüfustan etkilenmeyen, tam kamusal maldır; itfaiye notta yarı kamusaldır."
+    },
+    {
+     "x": "Kulüp malını ve [[kalabalıklaşma maliyetini]]. İlçede oturanlar itfaiyenin [[üyesidir]]; üye sayısı arttıkça her bir üyenin aldığı hizmet yavaş yavaş azalır.",
+     "d": false,
+     "n": "Üyelik yok; maliyetin adı da sıkışıklık maliyetidir."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Vize notu 2 · s. 1–2",
+   "b": "b4",
+   "zor": 1,
+   "olay": "",
+   "s": "Bir KİT'in ürettiği elektrik hangi mal türüdür?",
+   "c": [
+    {
+     "x": "Özel maldır. Bölünebilir, fiyatlandırılır ve ödemeyen dışlanır. Üretenin devlet olması malın türünü değiştirmez; KİT ürünleri böyledir.",
+     "d": true,
+     "n": "Ölçüt üreten değil, malın niteliğidir."
+    },
+    {
+     "x": "[[Tam kamusal maldır]]. Üreten devlettir ve herkes elektriğe ihtiyaç duyar. Bu nedenle bedeli de vergilerle karşılanır.",
+     "d": false,
+     "n": "Elektrik sayaçla ölçülür, fiyatı vardır; tam kamusal olamaz."
+    },
+    {
+     "x": "[[Yarı kamusal maldır]]. Üreten devlet olduğu için topluma, satın alan olduğu için de bireye fayda sağlar; bedeli harçtır.",
+     "d": false,
+     "n": "Notta elektrik özel mal örneğidir; harç yarı kamusal malın bedelidir."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Vize notu 2 · s. 2 · kurgu vaka",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Devlet bir malın üretimini yalnız kendisi yapıyor. Maliyeti 10 lira olan malı 40 liraya satıyor; amacı bütçeye gelir sağlamak.",
+   "s": "Bu uygulamanın adı ve niteliği nedir?",
+   "c": [
+    {
+     "x": "Mali tekeldir. Devlet üretimi tekeline alır, fiyatı yüksek tutar. Aradaki fark, dolaylı vergiler içinde yer alan bir tüketim vergisidir.",
+     "d": true,
+     "n": "Amaç gelir; tür dolaylı vergi."
+    },
+    {
+     "x": "[[Doğal tekeldir]]. Üretim arttıkça birim maliyet düştüğü için tek üretici yeterlidir. Yüksek fiyat, ölçek ekonomisinin doğal bir sonucudur.",
+     "d": false,
+     "n": "Doğal tekelin nedeni maliyet yapısıdır; burada amaç gelirdir."
+    },
+    {
+     "x": "Mali tekeldir. Devlet üretimi tekeline alır, fiyatı yüksek tutar. Aradaki fark, [[doğrudan (dolaysız) vergiler]] içinde yer alan bir gelir vergisidir.",
+     "d": false,
+     "n": "Mali tekel dolaylı vergilere giren bir tüketim vergisidir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Vize notu 2 · s. 2 · kurgu vaka",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Bakanlık okullarda ücretsiz süt dağıtıyor. Bir veli “Süt içmek benim tercihim, devlet neden karışıyor?” diye soruyor.",
+   "s": "Devletin tutumunu hangi kavramlarla açıklarsın?",
+   "c": [
+    {
+     "x": "Süt burada erdemli maldır. Gelir ya da bilgi yetersizliğinden talebi az kalabilir. Devlet paternalist anlayışla ücretsiz sunar.",
+     "d": true,
+     "n": "Erdemli mal, yetersiz talep ve paternalizm bir arada."
+    },
+    {
+     "x": "Süt burada erdemli maldır. Devlet [[tarafsız devlet anlayışıyla]] davranır; tüketim kararını etkilemeden yalnız arzı artırmaktadır.",
+     "d": false,
+     "n": "Müdahalenin adı paternalizmdir; tarafsız devlet karışmaz."
+    },
+    {
+     "x": "Süt burada [[tam kamusal maldır]]. Bütün öğrenciler birlikte tükettiği için kimse dışlanamaz; devlet bu yüzden vergiyle finanse eder.",
+     "d": false,
+     "n": "Süt tek tek kişilere verilir, bölünebilir; ücretsiz olması onu kamusal yapmaz."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Devlet müdahalesi olmazsa erdemli ve erdemsiz mallarda ne olur?",
+   "c": [
+    {
+     "x": "Tercih çarpıklığı ortaya çıkar. Erdemli mal yeterince üretilmez ve tüketilmez, erdemsiz mal ise gereğinden çok tüketilir.",
+     "d": true,
+     "n": "İki yön de doğru: biri az, öteki fazla."
+    },
+    {
+     "x": "Tercih çarpıklığı ortaya çıkar. [[Erdemli mal fazla, erdemsiz mal az]] tüketilir; bu yüzden devlet erdemli malı sınırlamak zorundadır.",
+     "d": false,
+     "n": "Yönler ters çevrilmiş."
+    },
+    {
+     "x": "[[Bedavacılık sorunu]] ortaya çıkar. Kişiler erdemsiz mallardan yararlanır, finansmanına katılmaz; devlet de bunun için vergi koyar.",
+     "d": false,
+     "n": "Bedavacılık tam kamusal malın sorunudur."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Vize notu 2 · s. 2 · kurgu vaka",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Bir öğretmenevinde yalnız öğretmenler ucuza konaklıyor. Üye sayısı artınca oda bulmak zorlaşıyor.",
+   "s": "Mal türünü ve ortaya çıkan maliyeti belirle.",
+   "c": [
+    {
+     "x": "Kulüp malıdır. Yalnız grubun üyeleri yararlanır, öğretmen olmayan dışlanır. Üye sayısı arttıkça kalabalıklaşma maliyeti oluşur.",
+     "d": true,
+     "n": "Tür de maliyetin adı da doğru."
+    },
+    {
+     "x": "[[Yarı kamusal maldır]]. Hem öğretmene hem topluma fayda sağlar ve herkese açıktır. Üye arttıkça sıkışıklık maliyeti oluşur.",
+     "d": false,
+     "n": "Fayda topluma değil üyelere gidiyor."
+    },
+    {
+     "x": "Kulüp malıdır. Kavramı [[Musgrave]] ortaya koymuştur. Yalnız üyeler yararlanır; üye sayısı artınca kalabalıklaşma maliyeti oluşur.",
+     "d": false,
+     "n": "Kulüp malları J. Buchanan'ındır."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 14",
+   "b": "b1",
+   "on": "Bölünemeyen, fiyatlandırılamayan, özel sektörün üretemediği mal?",
+   "arka": [
+    "Tam kamusal mal."
+   ],
+   "hatirla": "Bölemezsen satamazsın"
+  },
+  {
+   "id": "k2",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b1",
+   "on": "Kamusal malın çağdaş tanımını ilk kim yaptı?",
+   "arka": [
+    "P. Samuelson."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b1",
+   "on": "Tam kamusal malın iki temel özelliği?",
+   "arka": [
+    "Dışlanamama ve ortak tüketim."
+   ],
+   "hatirla": "Kimse dışarıda kalmaz, herkes birlikte"
+  },
+  {
+   "id": "k4",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b1",
+   "on": "Nüfus artışının tam kamusal mala etkisi? (KPSS'de soruldu)",
+   "arka": [
+    "Etkisi yoktur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b1",
+   "on": "Tam kamusal mala dört örnek?",
+   "arka": [
+    "Savunma, adalet, iç güvenlik, diplomasi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b2",
+   "on": "Bedavacılık sorunu nedir?",
+   "arka": [
+    "Kamusal maldan yararlanmak isteyip finansmanına katılmak istememek."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b2",
+   "on": "Küresel ve yerel kamusal mala birer örnek?",
+   "arka": [
+    "Küresel: salgınla uluslararası mücadele (WHO).",
+    "Yerel: deniz feneri, sokak aydınlatması."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 10",
+   "b": "b3",
+   "on": "Güvenlik, adalet, diplomasi, sağlık: hangisi yarı kamusal?",
+   "arka": [
+    "Sağlık.",
+    "İkizi: eğitim."
+   ],
+   "hatirla": "Okul ve hastane"
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b3",
+   "on": "Sıkışıklık maliyeti nedir?",
+   "arka": [
+    "Ek bir kişi yararlanınca öncekilerin faydasının azalması.",
+    "Örnek: havuz, itfaiye."
+   ],
+   "hatirla": "Kalabalık havuz"
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1",
+   "b": "b3",
+   "on": "Yarı kamusal malın bedeli genelde nedir?",
+   "arka": [
+    "Harç."
+   ],
+   "hatirla": "Tam → vergi, yarı → harç, özel → fiyat"
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 1–2",
+   "b": "b4",
+   "on": "KİT'in ürettiği mal hangi türdür?",
+   "arka": [
+    "Özel mal. Türü üreten değil, nitelik belirler."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 3",
+   "b": "b4",
+   "on": "Doğal tekel özelliği taşıyan mala örnek?",
+   "arka": [
+    "Elektrik (ve doğal gaz dağıtımı).",
+    "Neden: ölçek ekonomisi, azalan maliyet."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b4",
+   "on": "Mali tekel nedir, hangi vergi türüne girer?",
+   "arka": [
+    "Devletin gelir için malın üretimini tekeline alıp fiyatı yüksek tutması.",
+    "Dolaylı vergi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 12",
+   "b": "b4",
+   "on": "Sosyal refah devletiyle gelen temel dönüşüm?",
+   "arka": [
+    "Devlet kolektif ihtiyaçların yanında özel ihtiyaçları da karşılamaya yöneldi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "cikmis",
+   "kaynak": "Gerçek sınav · Soru 19",
+   "b": "b5",
+   "on": "Paternalist devletin teşvik ettiği mal?",
+   "arka": [
+    "Erdemli (merit) mal."
+   ],
+   "hatirla": "Baba devlet"
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b5",
+   "on": "Erdemli malda talep neden yetersizdir?",
+   "arka": [
+    "Gelir, bilgi ve eğitim düzeyi yetersiz olduğu için."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b5",
+   "on": "Erdemsiz (demerit) mala üç örnek; hangi dışsallığı yayar?",
+   "arka": [
+    "İçki, sigara, kumar.",
+    "Negatif dışsallık."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b6",
+   "on": "Kulüp malı kimin kavramı? İki örnek?",
+   "arka": [
+    "J. Buchanan.",
+    "Polisevi, orduevi."
+   ],
+   "hatirla": "Kart yoksa giriş yok"
+  },
+  {
+   "id": "k19",
+   "tur": "not",
+   "kaynak": "Vize notu 2 · s. 2",
+   "b": "b6",
+   "on": "Kulüp malında üye artınca doğan maliyet?",
+   "arka": [
+    "Kalabalıklaşma maliyeti."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
