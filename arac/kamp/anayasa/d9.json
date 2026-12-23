@@ -1211,6 +1211,99 @@
     }
    ],
    "akil": "“Kanunla” = münhasır."
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Md. 89 ve 96",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Geri gönderilen kanunda iki yol",
+   "olay": "600 üyeli TBMM'de 230 üye toplanır, kanun 160 oyla kabul edilir. Cumhurbaşkanı 12. gün gerekçesiyle geri gönderir. Meclis metni aynen 290 oyla yeniden kabul eder.",
+   "sorular": [
+    {
+     "s": "İlk kabul geçerli mi, Cumhurbaşkanı süresinde mi davrandı?",
+     "dikkat": "",
+     "kural": "Toplantı **200**; karar katılanların salt çoğunluğu, ama en az **151** (md. 96). Cumhurbaşkanı **15 gün** içinde yayımlar ya da geri gönderir (md. 89).",
+     "uygula": "230 üye toplantı için yeter. 160 oy hem 116'yı hem 151'i aşar. 12. gün süre içindedir.",
+     "sonuc": "Kabul geçerli, iade süresindedir."
+    },
+    {
+     "s": "290 oyla aynen kabul edilen kanunu Cumhurbaşkanı yayımlamak zorunda mı?",
+     "dikkat": "",
+     "kural": "Geri gönderilen kanunun **aynen** kabulü üye tamsayısının salt çoğunluğunu, yani **301** oyu gerektirir.",
+     "uygula": "290 oy ilk kabule yeterdi, aynen kabule yetmez.",
+     "sonuc": "Hayır; kanun yeniden kabul edilmiş sayılmaz."
+    },
+    {
+     "s": "Meclis metni değiştirerek kabul etseydi ne olurdu?",
+     "dikkat": "",
+     "kural": "Değiştirilen metin **yeni bir metindir**.",
+     "uygula": "Aynen kabul söz konusu olmadığından Cumhurbaşkanının geri gönderme yetkisi yeniden doğar.",
+     "sonuc": "Cumhurbaşkanı değişen metni bir kez daha geri gönderebilir."
+    }
+   ],
+   "akil": "200 toplar, 151 geçirir, 301 ısrar eder."
+  },
+  {
+   "id": "h11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Md. 119 süreleri",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "OHAL takvimindeki hatalar",
+   "olay": "Cumhurbaşkanı salgın nedeniyle yurdun tamamında sekiz ay için OHAL ilan eder. Karar üç gün sonra Meclise sunulur. Sonra Meclis, Cumhurbaşkanının talebiyle süreyi bir defada altı ay uzatır.",
+   "sorular": [
+    {
+     "s": "Hangi noktalar md. 119'a aykırıdır?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Konu",
+       "Kural",
+       "Olayda"
+      ],
+      "sat": [
+       [
+        "Sebep",
+        "Tehlikeli salgın sayılıdır",
+        "**Uygun**"
+       ],
+       [
+        "Yer",
+        "Tamamı ya da bir bölge",
+        "**Uygun**"
+       ],
+       [
+        "İlan süresi",
+        "En çok **6 ay**",
+        "8 ay: **aykırı**"
+       ],
+       [
+        "Meclise sunma",
+        "**Aynı gün**",
+        "3 gün sonra: **aykırı**"
+       ],
+       [
+        "Uzatma",
+        "Her defasında en çok **4 ay**",
+        "6 ay: **aykırı**"
+       ]
+      ]
+     },
+     "cevap": [
+      "Dört aylık uzatma sınırı yalnız **savaş** hâlinde aranmaz."
+     ]
+    },
+    {
+     "s": "Meclis ilan edilen süreyi kısaltabilir mi?",
+     "dikkat": "",
+     "kural": "AY 119: TBMM gerekli görürse süreyi **kısaltabilir**, uzatabilir ya da OHAL'i **kaldırabilir**.",
+     "uygula": "Kısaltma ve kaldırma Cumhurbaşkanının talebine bağlı değildir.",
+     "sonuc": "Evet."
+    }
+   ],
+   "akil": "İlan 6 ay, uzatma 4 ay, kararname 3 ay."
   }
  ],
  "dene": [
@@ -1386,6 +1479,143 @@
      "x": "Cumhurbaşkanı en çok altı ay için ilan eder. Karar aynı gün yayımlanır. [[İlana karşı AYM'de iptal davası açılabilir]]; TBMM ise yalnız bilgilendirilir ve süreyi en çok altı ay daha uzatabilir.",
      "d": false,
      "n": "İlan yerindelik kararıdır, TBMM onayına tabidir; uzatma dört aydır."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · CBK ve kanun",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Olağan Cumhurbaşkanlığı kararnamesiyle ilgili hangi cümle yanlıştır?",
+   "c": [
+    {
+     "x": "Yetki kanununa gerek yoktur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Siyasi haklar CBK ile düzenlenemez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "CBK ile kanunda farklı hüküm varsa kanun uygulanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "CBK, yayımlandığı gün Meclisin onayına sunulur.",
+     "d": true,
+     "n": "Bu kural **OHAL CBK'si** içindir (md. 119). Olağan CBK Meclis onayına gitmez; denetimi AYM yapar."
+    },
+    {
+     "x": "Meclis aynı konuda kanun çıkarırsa CBK hükümsüz kalır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Md. 104/17 ve md. 119",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Olağan dönemde Cumhurbaşkanı, toplantı ve gösteri yürüyüşü hakkına yeni bir sınırlama getiren kararname çıkarır.",
+   "s": "Temel olayda sonuç: CBK Anayasaya aykırıdır. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Kararname OHAL'de ve onun gerekli kıldığı konuda çıkarılsaydı",
+     "d": true,
+     "n": "Hak yasağı uygulanmaz (md. 119). Ama ölçülülük ve md. 15 çekirdek alanı sınırdır; kararname aynı gün Meclise sunulur."
+    },
+    {
+     "x": "Kararname \"hak yürütme yetkisini ilgilendiriyor\" gerekçesiyle çıkarılsaydı",
+     "d": false,
+     "n": "Sonuç aynı. Kişi hakları ve siyasi haklar olağan CBK ile düzenlenemez."
+    },
+    {
+     "x": "Kararname bir bakanlığın teşkilatını düzenleseydi",
+     "d": true,
+     "n": "Uygundur. Bakanlıkların kuruluşunu Anayasa md. 106 CBK'ye bırakmıştır."
+    },
+    {
+     "x": "Meclis önceden yetki kanunu çıkarsaydı",
+     "d": false,
+     "n": "Sonuç aynı. 2017'den sonra yetki kanununa dayanan KHK yoktur; yasak anayasadan gelir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "04.01.2018 II. Öğretim · Soru 2'den uyarlama (2017 öncesi)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Yalnız 2017 öncesi dikkate alındığında hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlıştır: OHAL KHK'sine karşı dava yolu md. 148 ile kapalıydı; olağan KHK şekil ve esas yönünden denetlenirdi."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Olağan KHK için yetki kanunu gerekirdi.",
+    "OHAL KHK'si temel hakları da düzenleyebilirdi.",
+    "İki KHK türüne karşı da AYM'de iptal davası açılabilirdi."
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Final 2016 · Soru 3'ten uyarlama",
+   "b": "b6",
+   "zor": 3,
+   "olay": "2016'da çıkarılan bir OHAL KHK'si, OHAL'in konusuyla ilgisiz bir alanda kalıcı kural koyar. Muhalefet iptal davası açar.",
+   "s": "AYM'nin 1991 ve 2016 yaklaşımlarına göre sonuç ne olur?",
+   "c": [
+    {
+     "x": "1991 yaklaşımında AYM önce metnin gerçekten OHAL kararnamesi olup olmadığına bakar; konuyu aşan hükmü olağan KHK sayıp denetler. 2016'da bundan dönmüş, md. 148'in lafzına dayanıp davayı incelememiştir.",
+     "d": true,
+     "n": "İki yaklaşımı ayırıyor ve her birinin olaydaki sonucunu yazıyor."
+    },
+    {
+     "x": "İki yaklaşımda da sonuç aynıdır: [[AYM her OHAL KHK'sini esastan denetler]]. Çünkü metnin adıyla bağlı değildir ve temel hakları ilgilendiren her düzenlemeyi inceleme yetkisi vardır.",
+     "d": false,
+     "n": "2016'da AYM denetimi reddetti. 1991'de de yalnız OHAL'i aşan hüküm denetlenirdi."
+    },
+    {
+     "x": "1991 yaklaşımında dava reddedilir, [[2016 yaklaşımında ise hüküm iptal edilir]]. AYM zamanla denetimini genişletmiş, OHAL'in konusunu aşan kararnameleri incelemeye başlamıştır.",
+     "d": false,
+     "n": "Sıra ters: denetim 1991'de vardı, 2016'da terk edildi."
     }
    ]
   }
@@ -1604,6 +1834,64 @@
    "arka": [
     "CB, bakanlıklar, kamu tüzel kişileri (md. 124).",
     "İdari yargı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Soru 2 (30 p.) · kanun yapım öyküsü",
+   "b": "b1",
+   "tur": "cikmis",
+   "on": "İptal davasını kimler açabilir, şekil bozukluğunda süre ne?",
+   "arka": [
+    "**CB**, en çok üyeli **iki parti grubu**, üyelerin **1/5'i**",
+    "Şekilden yalnız **CB** ve üyelerin **1/5'i** (md. 148/2)",
+    "Şekilde süre yayımdan itibaren **10 gün**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · OHAL ve olağan CBK",
+   "b": "b8",
+   "tur": "not",
+   "on": "OHAL CBK'si olağan CBK'den hangi dört noktada ayrılır?",
+   "arka": [
+    "Hak yasağı **uygulanmaz**",
+    "**Kanun hükmündedir**",
+    "Aynı gün Meclise; **3 ayda** karar çıkmazsa kalkar",
+    "AYM'de **dava açılamaz**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "2016-17 Büt. Yıllık · Soru 5 (20 p.)",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "OHAL KHK'sini yetki, usul, konu, denetim yönünden özetle.",
+   "arka": [
+    "Yetki: **CB başkanlığında** Bakanlar Kurulu, yetki kanunu yok",
+    "Usul: aynı gün RG ve TBMM",
+    "Konu: OHAL'in **gerekli kıldığı** konular",
+    "Denetim: AYM'de dava **yok**, Meclis onayı var"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Soru 3 (25 p.)",
+   "b": "b7",
+   "tur": "cikmis",
+   "on": "CBK ile kanun arasındaki ilişkiyi belirleyen üç kural?",
+   "arka": [
+    "**Açıkça düzenlenen** konuda CBK çıkmaz",
+    "Farklı hüküm varsa **kanun** uygulanır",
+    "Aynı konuda kanun çıkarsa CBK **hükümsüz** kalır"
    ],
    "hatirla": ""
   }

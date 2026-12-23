@@ -1269,6 +1269,87 @@
     }
    ],
    "akil": "Birleşen, esnek, katı."
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "kaynak": "Ders notu · GG md. 67–68",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Meclis düşürmek istiyor ama anlaşamıyor",
+   "olay": "A Devleti anayasasına göre meclis, başbakanı ancak salt çoğunlukla **yerine yenisini seçerek** düşürebilir. Başbakanın güven önergesi reddedilirse devlet başkanı, onun önerisiyle 21 gün içinde meclisi feshedebilir. 600 üyeli mecliste 340 üye başbakana karşıdır, ama bu üyeler ortak aday bulamaz.",
+   "sorular": [
+    {
+     "s": "340 üye başbakanı düşürebilir mi?",
+     "dikkat": "",
+     "kural": "**Kurucu güvensizlik oyunda** eski başbakan, halefi salt çoğunlukla seçilmeden düşmez.",
+     "uygula": "Karşı olanların sayısı 301'i aşar ama üzerinde birleştikleri bir halef yoktur.",
+     "sonuc": "Düşüremezler. Araç, yıkan ama kuramayan çoğunluğa karşı istikrarı korur."
+    },
+    {
+     "s": "Başbakan güven önergesi verir, 340 üye reddeder. Fesih istenir; o sırada meclis 305 oyla yeni başbakan seçer. Fesih yapılabilir mi?",
+     "dikkat": "",
+     "kural": "**Fesih tehdidi altında güvenoyunda** meclis yeni başbakanı salt çoğunlukla seçerse **fesih hakkı düşer**.",
+     "uygula": "305 oy salt çoğunluğu (301) aşar.",
+     "sonuc": "Fesih yapılamaz; yeni başbakan göreve gelir."
+    }
+   ],
+   "akil": "Halef varsa düşer, halef seçilirse fesih de düşer."
+  },
+  {
+   "id": "h11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ayrılığın derecesi",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Üç ülke, üç derece",
+   "olay": "(K) ülkesinde başkanı halk seçer, meclis onu düşüremez. (L) ülkesinde hükümet meclisin içinden çıkar, güvenoyuyla düşer, meclis de feshedilebilir. (M) ülkesinde vekilleri meclis seçer, onlara talimat verir, fesih yoktur.",
+   "sorular": [
+    {
+     "s": "Erkler ayrılığının derecesine göre sınıflandır ve rejimi yaz.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ülke",
+       "Derece",
+       "Rejim",
+       "Belirleyici araç"
+      ],
+      "sat": [
+       [
+        "(K)",
+        "**Sert** ayrılık",
+        "Başkanlık",
+        "Veto, impeachment, Senato onayı"
+       ],
+       [
+        "(L)",
+        "**Yumuşak** ayrılık",
+        "Parlamenter",
+        "Gensoru, güvenoyu, fesih"
+       ],
+       [
+        "(M)",
+        "Erkler **birliği**",
+        "Meclis hükümeti",
+        "Tek yönlü denetim"
+       ]
+      ]
+     },
+     "cevap": [
+      "Üç soruyla ayır: yürütme **nasıl oluşur**, meclise **bağlı mı**, elinde **karşı araç var mı**?",
+      "**Yargı** demokratik her rejimde bağımsızdır; sınıflandırmada ölçüt değildir."
+     ]
+    },
+    {
+     "s": "(K) ülkesi üniter ise sınıflandırma değişir mi?",
+     "dikkat": "",
+     "kural": "Hükümet sistemini **yatay**, devlet biçimini **düşey** ayrılık belirler.",
+     "uygula": "Üniterlik yatay ayrılığı değiştirmez. Ancak düşey fren olmadığından başkanlıkta erk yoğunlaşması riski artar.",
+     "sonuc": "Değişmez; yalnız denge zayıflar."
+    }
+   ],
+   "akil": "Sertte düşürme de fesih de yok, yumuşakta ikisi de var, birlikte yalnız meclisin silahı var."
   }
  ],
  "dene": [
@@ -1444,6 +1525,133 @@
      "x": "Fesihte mevcut meclis yenisi gelene kadar çalışır, [[yenilemede ise üyelik derhal sona erer]]. Bu nedenle 1961 ve 1982 anayasa koyucuları daha sert bir araç olan yenilemeyi tercih etmiştir.",
      "d": false,
      "n": "Tam tersi; yenileme daha yumuşak sonuç doğurur."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Parlamenter rejim",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "Parlamenter rejimle ilgili hangi cümle yanlıştır?",
+   "c": [
+    {
+     "x": "Devlet başkanı siyaseten sorumsuzdur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hükümet meclisin güvenine dayanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Karşı imza, sorumluluğu devlet başkanı ile bakan arasında paylaştırır.",
+     "d": true,
+     "n": "Paylaştırmaz: sorumluluğu **imzalayan bakan** üstlenir. Devlet başkanı sorumsuz kalır."
+    },
+    {
+     "x": "Parlamenter rejim federal bir devlette de kurulabilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bakanların sorumluluğu",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Parlamenter rejimle yönetilen bir ülkede bakanın ekonomi politikası başarısız olur. Ortada suç ya da kişisel kusur yoktur.",
+   "s": "Temel olayda sonuç: yalnız siyasi sorumluluk doğar. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Bakan ihalede göreviyle ilgili suç işleseydi",
+     "d": true,
+     "n": "Cezai sorumluluk da doğar; meclisin sevk kararıyla Yüce Divan yolu işler."
+    },
+    {
+     "x": "Meclis güvensizlik oyu verseydi",
+     "d": true,
+     "n": "Siyasi sorumluluk sonucunu doğurur, bakan görevden düşer. Bunun için suç aranmaz."
+    },
+    {
+     "x": "Zarar gören kişi, idarenin kötü işleyişinden doğan zararı için bakana dava açsaydı",
+     "d": false,
+     "n": "Hizmet kusurunda bakana doğrudan dava açılamaz; bakanın kişisel sorumluluğu yine doğmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · 1876'dan 2017'ye fesih",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Fesih ve seçimlerin yenilenmesiyle ilgili hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlıştır: TBMM için üye tamsayısının 3/5'i (360) gerekir; Cumhurbaşkanı ise şartsız karar verebilir."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "1924'te seçimleri yalnız Meclis yenileyebilirdi.",
+    "1961'de ağır şartlara bağlanan yenileme yolu hiç işletilmemiştir.",
+    "2017 sisteminde TBMM, seçimlerin yenilenmesine salt çoğunlukla karar verir."
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Vize 2020 · Uygulama · Soru 1/b (5 p.)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "",
+   "s": "Almanya'da yürütmenin meclisçe denetimi neden zayıf kalabilir?",
+   "c": [
+    {
+     "x": "Çünkü Almanya'da [[hükümet meclise karşı sorumlu değildir]]. Başbakanı halk seçtiği için Federal Meclis onu düşüremez; yalnız kamuoyu ve basın yoluyla dolaylı olarak denetleyebilir.",
+     "d": false,
+     "n": "Başbakan meclisten çıkar ve ona sorumludur. Anlatılan daha çok başkanlık rejimidir."
+    },
+    {
+     "x": "Parlamenter rejimde hükümet meclis çoğunluğundan çıkar ve onunla birlikte hareket eder. Başbakan kendi partisi üzerinde nüfuz sahibidir; bu yüzden çoğunluk hükümeti sıkı denetlemek istemez.",
+     "d": true,
+     "n": "Zayıflığı rejimin işleyişine, yani hükümet ile çoğunluğun birliğine bağlıyor."
+    },
+    {
+     "x": "Çünkü federal yapıda [[denetim yetkisi eyalet meclislerine aittir]]. Federal Meclis yalnız kanun yapar, hükümetin işlemlerine karışamaz ve ona soru yöneltemez.",
+     "d": false,
+     "n": "Federallik devlet biçimidir. Sorunun cevabı parlamenter rejimin işleyişindedir."
     }
    ]
   }
@@ -1646,6 +1854,64 @@
    "arka": [
     "Md. 49/3.",
     "2024'te ilk kez başarısız: Barnier hükümeti düştü."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "2016-17 Ara sınav · Soru 1 (30 p.)",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Bakan için hizmet kusuru ile kişisel kusur ayrımı neden önemlidir?",
+   "arka": [
+    "**Hizmet kusuru**: bakana doğrudan dava açılamaz",
+    "**Kişisel kusur**: bakan kendisi sorumlu olabilir",
+    "Siyasi sorumlulukta kusur aranmaz; güven kaybı yeter"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "2016-17 Büt. · Uygulama · Soru 2 (10 p.)",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "Kurucu güvensizlik oyu ile fesih tehdidi altında güvenoyu farkı?",
+   "arka": [
+    "**Kurucu güvensizlik**: girişim meclisten; halef seçilmeden düşme yok",
+    "**Fesih tehdidi**: girişim başbakandan; ret hâlinde fesih istenebilir",
+    "Ortak amaç: hükümet **istikrarı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · 1982'nin ilk hâli",
+   "b": "b6",
+   "tur": "not",
+   "on": "1982'nin ilk hâlinde güvenoyu süreleri?",
+   "arka": [
+    "Program **bir hafta** içinde okunur",
+    "Görüşme **iki tam gün** sonra",
+    "Oylama görüşmeden **bir tam gün** sonra",
+    "Güven istemi ancak **salt çoğunlukla** reddedilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Parlamenter rejim",
+   "b": "b3",
+   "tur": "not",
+   "on": "Parlamenter rejimin dört unsuru nedir?",
+   "arka": [
+    "**İki başlı** yürütme",
+    "**Meclisten doğan** hükümet",
+    "Meclise karşı **siyasi sorumluluk**",
+    "**Fesih** yetkisi"
    ],
    "hatirla": ""
   }
