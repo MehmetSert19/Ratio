@@ -1446,6 +1446,85 @@
     }
    ],
    "akil": "Yardım et, tamamla, düzelt."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel tekrar 1",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Dört siyasi devir",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Roma devletinin dört siyasi devrini tarihleri ve yönetim biçimleriyle açıkla.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Devir",
+       "Tarih",
+       "Yönetim"
+      ],
+      "sat": [
+       [
+        "Krallık",
+        "MÖ 753–510",
+        "Ömür boyu tek magistra: rex. Senatus danışma organı"
+       ],
+       [
+        "Cumhuriyet",
+        "MÖ 510–27",
+        "Yıllık, çift, ücretsiz, sorumlu magistralar; senatus; halk meclisleri"
+       ],
+       [
+        "Principatus",
+        "MÖ 27 – MS 284",
+        "Görünüşte Cumhuriyet; yetki princeps’te toplanır"
+       ],
+       [
+        "Dominatus",
+        "MS 284–565",
+        "Mutlakiyet: _Dominus et Deus_"
+       ]
+      ]
+     },
+     "cevap": [
+      "İlk üç devirde magistra, senatus, halk meclisi üçlüsü vardır; Dominatus’ta yoktur.",
+      "Principatus’ta princeps’in gücü **imperium proconsulare** ile **tribunicia potestas**’tan gelir.",
+      "Principatus’un zayıf noktası: halefiyet kuralı yoktur."
+     ]
+    }
+   ],
+   "akil": "Tek kral, çift magistra, tek princeps, tek efendi."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Praetor ve edictum",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Beyannameden Edictum Perpetuum’a",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Edictum nedir? Edictum repentinum ve edictum tralaticium ne demektir?",
+     "dikkat": "",
+     "cevap": [
+      "Edictum, göreve gelen praetorun hangi hâllerde dava ve defi vereceğini ilan ettiği beyannamedir; bir yıl geçerlidir.",
+      "**Repentinum**: yıl içinde yeni bir olay için çıkarılan ek beyanname.",
+      "**Tralaticium**: yeni praetorun öncekinden aynen aldığı kısım; istikrarı sağlar.",
+      "Lex Cornelia (MÖ 67) praetoru kendi beyannamesiyle bağladı."
+     ]
+    },
+    {
+     "s": "MS 130’da ne oldu ve bunun anlamı nedir?",
+     "dikkat": "Edictum Perpetuum kanun olmadı, ama hukuk kaynağı olarak şerh edildi.",
+     "kural": "Praetorun hukuk yaratması, beyannameyi her yıl değiştirebilmesine dayanır.",
+     "uygula": "Hadrianus’un emriyle Salvius Iulianus metni kesinleştirdi, senatus onayladı.",
+     "sonuc": "Yeni praetorlar aynı metni yayımladı; hukuk yaratma imparatora geçti."
+    }
+   ],
+   "akil": "130’dan önce praetor yazar, sonra yalnız yayımlar."
   }
  ],
  "dene": [
@@ -1596,6 +1675,138 @@
      "x": "Ius gentium uygulanır. Bu, fides’e dayanan, Romalı ile yabancı arasındaki ilişkiye uygulanan Roma hukukudur; praetor peregrinus geliştirmiştir.",
      "d": true,
      "n": "Tanım, dayanak ve geliştiren magistra tam."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Formula usulü",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir arkadaşın formula usulünü anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "In iure aşamasında praetor davayı verip vermeyeceğini söyler ve formula’yı yazar.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Formula, yargılamanın çerçevesini çizer ve yargıcı görevlendirir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Lex Aebutia, legis actio’ları kaldırıp yerine formula usulünü koymuştur.",
+     "d": true,
+     "n": "Lex Aebutia eski usulü kaldırmadı; formula usulü legis actio’ların yanında vatandaşlar arasında da uygulanır oldu."
+    },
+    {
+     "x": "Apud iudicem aşamasında kararı praetor değil yargıç verir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ius civile ve ius gentium",
+   "b": "b8",
+   "zor": 2,
+   "olay": "MÖ 100’de Roma vatandaşı (A), kölesini Roma vatandaşı (B)’ye mancipatio ile devrediyor.",
+   "s": "Temel olayda sonuç: işlem ius civile’ye tabidir. Şu değişikliklerde uygulanacak hukuk değişir mi?",
+   "c": [
+    {
+     "x": "(B) vatandaş değil, Yunan bir tüccar olsaydı",
+     "d": true,
+     "n": "Değişir: ius civile yabancıya uygulanmaz, ilişki ius gentium’a girer."
+    },
+    {
+     "x": "Köle yerine at devredilseydi",
+     "d": false,
+     "n": "Değişmez: iki taraf da vatandaş, at da res mancipi’dir."
+    },
+    {
+     "x": "İki taraf da yabancı olsaydı",
+     "d": true,
+     "n": "Değişir: yabancılar arasındaki ilişkiyi praetor peregrinus ius gentium’a göre çözer."
+    },
+    {
+     "x": "Yunan tüccar yerine MS 230’da yaşayan, imparatorlukta hür doğmuş bir Yunan olsaydı",
+     "d": false,
+     "n": "Değişmez: MS 212’den sonra hür halk vatandaştır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Cumhuriyet organları",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Cumhuriyet dönemi için hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "II yanlış: meclis müzakere edemez, yalnız evet ya da hayır der."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Imperium; consul, praetor ve dictator’da bulunur.",
+    "Halk meclisi, magistranın tasarısını tartışıp değiştirebilir.",
+    "Senatus kararı hukuken istişaridir ama fiilen yön verir."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Praetor ve edictum",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(A)’nın talebinin ius civile’de hiçbir dayanağı yok. Ama praetor ilişkiyi korunmaya değer buluyor.",
+   "s": "Praetor ne yapabilir?",
+   "c": [
+    {
+     "x": "Praetor hiçbir şey yapamaz; çünkü [[yalnız ius civile’nin tanıdığı davaları verebilir]]. (A) ancak halk meclisinden yeni bir kanun çıkmasını beklemelidir.",
+     "d": false,
+     "n": "Praetor, hiçbir hukukta yeri olmayan ama korunmaya değer ilişkiye de dava verebilir."
+    },
+    {
+     "x": "Praetor bu ilişki için [[kanun çıkarır ve ius civile’ye yeni bir kural ekler]]. Bu kural bütün vatandaşları süresiz bağlar; sonraki praetorlar da onu değiştiremez.",
+     "d": false,
+     "n": "Praetor kanun koyamaz; gücü iurisdictio’dan gelir ve beyannamesi bir yıl geçerlidir."
+    },
+    {
+     "x": "Praetor kanun koyamaz, ama iurisdictio yetkisiyle (A)’ya actio in factum verebilir. Dava tanıyınca ilişki korunur; ius honorarium fiilen böyle doğar.",
+     "d": true,
+     "n": "Tam puan: yetkinin kaynağı, aracı ve sonucu birlikte yazılmış."
     }
    ]
   }
@@ -1821,6 +2032,74 @@
     "Legis actio: kanuni dava şekilleri",
     "Formula: praetor dava programını yazar, yargıç karar verir",
     "Cognitio extra ordinem: davaya maaşlı memur hâkim bakar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ara Sınav 25.01.2024 · S2",
+   "b": "b8",
+   "tur": "cikmis",
+   "on": "D. 1.1.7.1 metnindeki üç fiil: yardım, tamamlama, düzeltme. Latinceleri?",
+   "arka": [
+    "Yardım: **adiuvandi**",
+    "Tamamlama: **supplendi**",
+    "Düzeltme: **corrigendi gratia**"
+   ],
+   "hatirla": "Kamu yararı için"
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ius honorarium",
+   "b": "b8",
+   "tur": "not",
+   "on": "Praetor bir kişiyi ius civile maliki ya da mirasçısı yapabilir mi?",
+   "arka": [
+    "**Hayır.**",
+    "Dava, defi ve bonorum possessio gibi kendi araçlarıyla benzer sonuç yaratır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Cumhuriyet organları",
+   "b": "b2",
+   "tur": "not",
+   "on": "Senatus Cumhuriyette kanun yapar mı?",
+   "arka": [
+    "Hayır, yasama **halk meclislerindedir**.",
+    "Kararı istişaridir; gücü **auctoritas**’tan gelir.",
+    "Meclis kararlarını auctoritas patrum ile tasdik eder."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Eski hukuk",
+   "b": "b3",
+   "tur": "not",
+   "on": "Örf ve âdet hangi üç şartla hukuk kuralı olur?",
+   "arka": [
+    "Uzun süre **tekrarlanma**",
+    "**Zorunluluk fikri** (opinio necessitatis)",
+    "**Müeyyide**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 1,
+   "kaynak": "Ders notu · 12 Levha",
+   "b": "b3",
+   "tur": "not",
+   "on": "12 Levha mancipatio’yu kurdu mu, sonradan ilga edildi mi?",
+   "arka": [
+    "Kurmadı; var olan işlemi **teyit etti**.",
+    "Açıkça **ilga edilmedi**."
    ],
    "hatirla": ""
   }

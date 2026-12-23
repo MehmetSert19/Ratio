@@ -1394,6 +1394,68 @@
     }
    ],
    "akil": "Zilyet detentor’a düşer: hükmen."
+  },
+  {
+   "id": "h12",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel tekrar 10",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Usuli görüş ve hak ayrımları",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Romalıların usuli görüşü nedir? Mutlak ve nisbi hak ayrımıyla ilişkisini kur.",
+     "dikkat": "",
+     "cevap": [
+      "Romalıya göre **davası olmayan hak yoktur**; praetor önce davaları ilan eder, hak davanın arkasında görünür.",
+      "Bu yüzden hakları değil davaları ayırdılar: **actio in rem** ve **actio in personam**.",
+      "Aynî ve şahsi hak ayrımını Ortaçağ hukuku bu dava ayrımından çıkardı; sonra mutlak ve nisbi hak ayrımı geldi.",
+      "Mutlak hak herkese, nisbi hak yalnız borçluya karşı ileri sürülür."
+     ]
+    },
+    {
+     "s": "(A) atını (B)’ye kiralar, sonra (C)’ye mancipatio ile devreder. (B) atı elinde tutabilir mi?",
+     "dikkat": "",
+     "kural": "Aynî hak herkese, kiracının alacak hakkı yalnız kiraya verene karşıdır.",
+     "uygula": "(C) yeni maliktir; kira sözleşmesinin tarafı değildir.",
+     "sonuc": "Tutamaz. (C) rei vindicatio ile atı alır; (B) zararını (A)’dan actio conducti ile ister."
+    }
+   ],
+   "akil": "Önce dava, sonra hak."
+  },
+  {
+   "id": "h13",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 7",
+   "b": "b7",
+   "tur": "kitap",
+   "baslik": "Evini satıp kiracı kalan Nasidius",
+   "olay": "Klasik dönemde Nasidius, Roma’daki evini Tiberius’a satar. Ev bir yıl için 1500 sesters karşılığında kendisinde kalacaktır; Tiberius kabul eder.",
+   "sorular": [
+    {
+     "s": "Tiberius zilyetliği kazandı mı, nasıl?",
+     "dikkat": "",
+     "kural": "Satıcı malı özel bir hukuki sebeple (kira, ödünç, saklama) tutmaya devam ederse hükmen teslim olur.",
+     "uygula": "Bedel karşılığı kullanma kiradır; Nasidius artık evi kiracı olarak tutar.",
+     "sonuc": "Kazandı: **constitutum possessorium**. Nasidius zilyetken detentor oldu."
+    },
+    {
+     "s": "Tiberius ius civile maliki oldu mu?",
+     "dikkat": "",
+     "kural": "İtalya’daki arazi ve üstündeki bina res mancipi’dir; mancipatio ya da in iure cessio ister.",
+     "uygula": "Yalnız teslim yapılmıştır.",
+     "sonuc": "Olmadı. Satan malik olduğu için praetorca korunur, usucapio ile tam malik olur."
+    },
+    {
+     "s": "Olay Iustinianus döneminde geçseydi?",
+     "dikkat": "",
+     "kural": "Ayrım taşınır ve taşınmaz ayrımıdır; her mal traditio ile geçer.",
+     "uygula": "Hükmen teslim de bir traditio’dur.",
+     "sonuc": "Anlaşma anında mülkiyet de geçerdi."
+    }
+   ],
+   "akil": "Hükmen teslim zilyetliği geçirir; res mancipi’de mülkiyeti geçirmez."
   }
  ],
  "dene": [
@@ -1569,6 +1631,133 @@
      "x": "Satabilir ama devredemez. Satım yalnız borç doğurur; başkasının malı da satılabilir. Mülkiyet ise geçmez, çünkü Seia malik değildir (nemo plus iuris).",
      "d": true,
      "n": "Borçlandırıcı işlem ile tasarruf ayrılmış."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Devir yolları",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Devir yolları hakkında hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "In iure cessio hem res mancipi hem res nec mancipi için kullanılabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Satış geçersizse mancipatio da mülkiyeti geçirmez, satıcı rei vindicatio açar.",
+     "d": true,
+     "n": "Mancipatio mücerrettir: satış geçersiz olsa da mülkiyet geçer. Satıcıya yalnız condictio kalır."
+    },
+    {
+     "x": "Traditio’da tarafların sebepte anlaşması gerekir; biri satış, öteki bağış sanıyorsa mülkiyet geçmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Mancipatio’ya şart ya da vade eklenemez.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mal ayrımı",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Klasik dönemde malik (A), Ostia’daki arazisini (B)’ye satıp traditio ile teslim ediyor.",
+   "s": "Temel olayda sonuç: (B) ius civile maliki olamaz, praetorca korunur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Arazi Sicilya’da olsaydı",
+     "d": true,
+     "n": "Değişir: eyalet arazisi res nec mancipi’dir, traditio devir için yeterlidir."
+    },
+    {
+     "x": "(B) bedelin tamamını ödeseydi",
+     "d": false,
+     "n": "Değişmez: eksik olan bedel değil, res mancipi’nin gerektirdiği şekildir."
+    },
+    {
+     "x": "Taraflar praetor önünde in iure cessio yapsaydı",
+     "d": true,
+     "n": "Değişir: in iure cessio res mancipi’yi geçirir, (B) ius civile maliki olur."
+    },
+    {
+     "x": "Olay Iustinianus döneminde geçseydi",
+     "d": true,
+     "n": "Değişir: res mancipi ayrımı önemini yitirmiştir, mülkiyet traditio ile geçer."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zilyetlik ve detentio",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Roma hukukunda aşağıdakilerden hangisi zilyet sayılmaz?",
+   "c": [
+    {
+     "x": "Hırsız",
+     "d": false,
+     "n": "Zilyettir: malı kendi mülkü gibi tutar, ama malik olamaz."
+    },
+    {
+     "x": "Rehinli alacaklı",
+     "d": false,
+     "n": "Başkası için tuttuğu hâlde istisnaen zilyet sayılır."
+    },
+    {
+     "x": "Precarium alan",
+     "d": false,
+     "n": "İstisnaen zilyet sayılır, interdictum ile korunur."
+    },
+    {
+     "x": "Malı saklamak için alan kişi",
+     "d": true,
+     "n": "Detentor’dur: malı kendi mülkü gibi tutmaz, interdictum isteyemez."
+    },
+    {
+     "x": "Satın aldığı malın çalıntı olduğunu bilmeyen alıcı",
+     "d": false,
+     "n": "Kendi mülkü gibi tuttuğu için zilyettir."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zilyetliğin sebebi",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(A), saklaması için gümüş vazosunu (B)’ye bırakır. (B) bir süre sonra “artık geri vermiyorum, vazo benim” der ve iki yıl elinde tutar.",
+   "s": "(B) vazoya usucapio ile malik olur mu?",
+   "c": [
+    {
+     "x": "Olur. (B) “vazo benim” dediği anda [[detentor olmaktan çıkıp zilyet]] olmuştur; klasik dönemde taşınır için bir yıl yeterlidir ve iki yıl geçmiştir.",
+     "d": false,
+     "n": "Kimse zilyetliğinin sebebini kendi iradesiyle değiştiremez."
+    },
+    {
+     "x": "Olmaz. (B) baştan beri [[zilyettir ama süre yetmez]]: klasik dönemde taşınırda üç yıl gerekir. Bir yıl daha tutarsa vazoya malik olur.",
+     "d": false,
+     "n": "Saklayan detentor’dur; ayrıca klasikte taşınırda süre bir yıldır."
+    },
+    {
+     "x": "Olmaz. (B) vazoyu saklama sebebiyle tutar, detentor’dur. Kimse tuttuğu malın sebebini tek taraflı sözüyle değiştiremez; yeni bir hukuki sebep yoktur. Usucapio’ya elverişli zilyetlik doğmaz.",
+     "d": true,
+     "n": "Tam puan: nitelik, kural ve sonuç birlikte."
     }
    ]
   }
@@ -1777,6 +1966,73 @@
     "B, A’ya actio empti ile tazminat davası açar"
    ],
    "hatirla": "Satış borç doğurur, teslim malik yapar."
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 4, S4",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Satıcı satış diye, alıcı bağış sanarak atı teslim aldı. Mülkiyet geçer mi?",
+   "arka": [
+    "**Geçmez.**",
+    "Traditio illidir; sebepte (iusta causa) anlaşma yoktur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mülkiyetin içeriği",
+   "b": "b5",
+   "tur": "not",
+   "on": "Usus, fructus, abusus?",
+   "arka": [
+    "**Usus**: kullanma",
+    "**Fructus**: ürün ve kira alma",
+    "**Abusus**: devir, yük koyma, yok etme"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kazanma yolları",
+   "b": "b2",
+   "tur": "not",
+   "on": "Aslen kazanma ile devren kazanma?",
+   "arka": [
+    "**Aslen**: önceki hakka dayanmaz. İhraz, usucapio.",
+    "**Devren**: önceki hak kadar kazanılır; nemo plus iuris burada geçerli."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Interdictum",
+   "b": "b6",
+   "tur": "not",
+   "on": "Interdictum nedir, neyi korur?",
+   "arka": [
+    "Praetorun **emri ya da yasağı**; dava değildir.",
+    "**Zilyetliği** korur, malik kim diye sormaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Farazi teslim",
+   "b": "b7",
+   "tur": "not",
+   "on": "Satıcı malı “bedel ödenene kadar bende kalsın” diye tutuyor. Hükmen teslim var mı?",
+   "arka": [
+    "**Yok.**",
+    "Kira, ödünç, saklama gibi özel bir sebep gerekir.",
+    "Zilyetlik geçmemiştir."
+   ],
+   "hatirla": ""
   }
  ]
 }

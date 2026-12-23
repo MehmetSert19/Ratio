@@ -1400,6 +1400,99 @@
     }
    ],
    "akil": "Işık olur, keyif olmaz."
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 9",
+   "b": "b1",
+   "tur": "kitap",
+   "baslik": "Didius’un zeytin bahçesi",
+   "olay": "Iustinianus döneminde Tacitus, Perugia’daki zeytin bahçesi üzerinde Didius lehine intifa hakkı kurar.",
+   "sorular": [
+    {
+     "s": "Didius aşağıdakilerden hangilerini yapabilir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "İstek",
+       "Olur mu?",
+       "Neden?"
+      ],
+      "sat": [
+       [
+        "Bahçeyi üzüm bağına çevirmek",
+        "Hayır",
+        "Malın özü ve ekonomik amacı korunur"
+       ],
+       [
+        "Bahçeyi kiraya vermek",
+        "**Evet**",
+        "Kullanım bırakılabilir"
+       ],
+       [
+        "Hakkı eşine devretmek",
+        "Hayır",
+        "Hak kişiye bağlıdır"
+       ],
+       [
+        "Kullanımı eşine bırakmak",
+        "**Evet**",
+        "Hak kendisinde kalır"
+       ],
+       [
+        "Komşuya geçit irtifakı kurmak",
+        "Hayır",
+        "Üzerinde aynî hak kuramaz"
+       ]
+      ]
+     },
+     "cevap": [
+      "Ölçü: tedbirli bir aile babası gibi davranmak."
+     ]
+    },
+    {
+     "s": "Didius on yıl sonra “usucapio ile malik oldum” diyebilir mi?",
+     "dikkat": "",
+     "kural": "Usucapio kendi mülkü gibi zilyetlik ister.",
+     "uygula": "Didius bahçeyi başkasının malı olarak kullanır; Roma’da zilyet de sayılmaz.",
+     "sonuc": "Diyemez."
+    }
+   ],
+   "akil": "Kullan, topla, kiraya ver; devretme, değiştirme."
+  },
+  {
+   "id": "h11",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 11",
+   "b": "b5",
+   "tur": "kitap",
+   "baslik": "Kiracının tarım aletleri",
+   "olay": "Carus tarım arazisini Livius’a üç yıllığına kiraya verir. Livius, kira borcunun teminatı olarak araziye getirdiği aletler üzerinde Carus lehine rehin kurar; aletleri kullanmaya devam eder.",
+   "sorular": [
+    {
+     "s": "Hangi rehin kurulmuştur, şartları nelerdir?",
+     "dikkat": "",
+     "kural": "Zilyetlik borçluda kalıyorsa hypotheca’dır. Şartlar: geçerli alacak, malın borçluya ait olması, şekilsiz anlaşma.",
+     "uygula": "Aletler Livius’undur ve onda kalmıştır; alacak kira bedelidir.",
+     "sonuc": "Hypotheca geçerli kurulmuştur, teslim gerekmez."
+    },
+    {
+     "s": "Livius kirayı ödemezse Carus ne yapar?",
+     "dikkat": "",
+     "kural": "Rehin hakkı satma yetkisi verir; rehni actio Serviana korur.",
+     "uygula": "Aletler kimin elindeyse dava ona açılır.",
+     "sonuc": "Aletleri alıp satar, alacağını tahsil eder, artanı Livius’a verir."
+    },
+    {
+     "s": "Aletleri Livius’un arkadaşı kendisine ödünç vermiş olsaydı?",
+     "dikkat": "",
+     "kural": "Malik olmayanın verdiği rehin, rehin hakkını doğurmaz.",
+     "uygula": "Livius malik değildir.",
+     "sonuc": "Rehin hakkı doğmaz; yalnız sözleşme kurulur."
+    }
+   ],
+   "akil": "Borçlu kullanıyorsa hypotheca."
   }
  ],
  "dene": [
@@ -1575,6 +1668,138 @@
      "x": "Zorunda değildir; çünkü [[geçit hakkı yalnız Publicus’un şahsına tanınmıştır]]. Publicus ölünce hak biter; Quartus’un araziyi satması da hakkı sona erdirir.",
      "d": false,
      "n": "Geçit taşınmaz lehinedir; ölüm ve satışla bitmez."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dört aynî sözleşme",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Dört aynî sözleşme hakkında hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "“Yarın sana atımı ödünç vereceğim” sözü Roma’da commodatum kurmaz; teslim gerekir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Mutuum tek taraflı borç doğurur; faiz için ayrı stipulatio gerekir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Depositum’da saklayan, malı aynen geri vermek şartıyla kullanabilir.",
+     "d": true,
+     "n": "Saklama kullanma yetkisi vermez. Kullanma hakkı yalnız commodatum’dadır."
+    },
+    {
+     "x": "Pignus’ta malı alan alacaklı zilyettir, ama malı kullanamaz.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Teminat türleri",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Klasik dönemde (A), (B)’ye olan borcu için kendi atını teminat gösteriyor. At (A)’da kalıyor, (A) onu işinde kullanıyor.",
+   "s": "Temel olayda sonuç: hypotheca. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "At borç ödenene kadar (B)’ye teslim edilseydi",
+     "d": true,
+     "n": "Değişir: zilyetlik alacaklıya geçer, pignus olur."
+    },
+    {
+     "x": "At, borç ödenince geri verilmek üzere (B)’ye mancipatio ile devredilseydi",
+     "d": true,
+     "n": "Değişir: mülkiyet de geçer, fiducia olur."
+    },
+    {
+     "x": "At ikinci bir alacaklıya da teminat gösterilseydi",
+     "d": false,
+     "n": "Değişmez: hypotheca sürer; sırada önce kurulan önce gelir."
+    },
+    {
+     "x": "(A)’nın borcu hiç doğmamış olsaydı",
+     "d": true,
+     "n": "Değişir: rehin fer’idir, alacak yoksa rehin de yoktur."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Rehnin özellikleri",
+   "b": "b6",
+   "zor": 2,
+   "olay": "330 yılında (A), 100 birimlik borcu için bağını (B)’ye rehnediyor. “Borç ödenmezse bağ (B)’nin olur” kaydı konuyor. (A) 90 birim ödüyor, kalanı ödemiyor.",
+   "s": "Hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "I yanlış: rehin bölünmez, bağın tamamında sürer. Lex commissoria 326’dan sonra yasaktır."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Rehin yalnız bağın onda birinde sürer.",
+    "(B) bağın maliki olamaz.",
+    "(B) bağı satarsa alacağını alır, artanı (A)’ya verir."
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 17",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Celsus, aile reisi arkadaşı Probatius’a Capua’daki evi üzerinde oturma hakkı kurar. Probatius sonra başka bir aile reisi tarafından evlat edinilir.",
+   "s": "Oturma hakkı devam eder mi?",
+   "c": [
+    {
+     "x": "Etmez. Probatius evlat edinilince alieni iuris olur ve hak ehliyetini yitirir. Oturma hakkı da [[intifa gibi hak ehliyeti kaybıyla]] kendiliğinden sona erer; ev Celsus’a döner.",
+     "d": false,
+     "n": "Bu sonuç intifa için doğrudur; oturma hakkı hak ehliyeti kaybıyla bitmez."
+    },
+    {
+     "x": "Eder. Aile reisi evlat edinilince alieni iuris olur ve hak ehliyetini yitirir. Hak intifa olsaydı biterdi; ama oturma hakkı (habitatio) hak ehliyeti kaybıyla sona ermez.",
+     "d": true,
+     "n": "Tam puan: status değişikliği ve intifadan farkı görülmüş."
+    },
+    {
+     "x": "Eder. Çünkü Probatius [[evlat edinilince hak ehliyetini korur]]; yalnız ailesi değişmiştir. Statusunda bir kayıp olmadığı için intifa da oturma hakkı da etkilenmez.",
+     "d": false,
+     "n": "Sui iuris kişinin evlat edinilmesi onu alieni iuris yapar; hak ehliyeti kaybolur."
     }
    ]
   }
@@ -1780,6 +2005,72 @@
    "arka": [
     "Klasik: taşınmaz 2, taşınır 1 yıl.",
     "Iustinianus: 10/20 ve 3 yıl."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S3",
+   "b": "b1",
+   "tur": "cikmis",
+   "on": "İşyeri res mancipi’dir. Üzerindeki intifa neden mancipatio ile kurulmaz?",
+   "arka": [
+    "İntifa, malın türüne bakılmadan **res nec mancipi** sayılır.",
+    "Klasikte **in iure cessio** ile kurulur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fiducia",
+   "b": "b5",
+   "tur": "not",
+   "on": "Fiducia’yı pignus’tan ayıran nedir?",
+   "arka": [
+    "Fiducia’da **mülkiyet** de alacaklıya geçer.",
+    "Geri verme borcu **pactum fiduciae**’ye dayanır.",
+    "Pignus’ta yalnız zilyetlik geçer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Rehnin satışı",
+   "b": "b6",
+   "tur": "not",
+   "on": "Borç 100. Rehinli bağ 160’a ya da 70’e satıldı: ne olur?",
+   "arka": [
+    "160: artan **60** (superfluum) borçluya verilir.",
+    "70: kalan **30** alacak sürer, ama rehinsizdir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mutuum",
+   "b": "b7",
+   "tur": "not",
+   "on": "Ödünç alınan para neden malik yapar, ödünç alınan at neden yapmaz?",
+   "arka": [
+    "Para tüketilir: **mutuum**, mülkiyet geçer, aynı miktar iade edilir.",
+    "At aynen iade edilir: **commodatum**, yalnız detentio geçer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Arazi irtifakları",
+   "b": "b4",
+   "tur": "not",
+   "on": "Köy ve şehir irtifakı hangi mal grubunda?",
+   "arka": [
+    "**Köy** (geçit, su yolu): res mancipi",
+    "**Şehir** (ışık, duvar): res nec mancipi"
    ],
    "hatirla": ""
   }

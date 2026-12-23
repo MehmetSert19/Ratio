@@ -1644,6 +1644,86 @@
     }
    ],
    "akil": "Haberci, munzam dava, procurator, icazet."
+  },
+  {
+   "id": "h12",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel tekrar 16",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Hata: Roma ve modern hukuk",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Roma’da hatanın dissensus sayılmasının sonuçlarını modern hukukla karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Roma",
+       "Modern hukuk"
+      ],
+      "sat": [
+       [
+        "Ne uyuşmalı?",
+        "İradeler",
+        "Beyanlar (güven)"
+       ],
+       [
+        "Esaslı hatada akit",
+        "Doğmaz, **batıl**",
+        "Kurulur, yanılan **iptal** eder"
+       ],
+       [
+        "Süre",
+        "Yok",
+        "Bir yıl (TBK 39)"
+       ]
+      ]
+     },
+     "cevap": [
+      "Esaslı hata: türde (in negotio), konuda (in corpore), önemliyse kişide (in persona).",
+      "Nitelikte hata (in substantia) tartışmalıdır: Marcellus geçerli, Iulianus batıl der.",
+      "Saik hatası kural olarak önemsizdir; mirasta dikkate alınır."
+     ]
+    },
+    {
+     "s": "Teklif 1.000.000 idi, sen 100.000 okuyup yalnız “kabul ediyorum” yazdın. İki hukukta sonuç nedir?",
+     "dikkat": "",
+     "kural": "Roma iradeye, modern hukuk beyana bakar.",
+     "uygula": "Beyanlar uyuşuyor, ama iradeler uyuşmuyor.",
+     "sonuc": "Bugün akit 1.000.000 üzerinden kurulur, esaslı hata ile iptal edebilirsin. Roma’da hata dissensus sayılır."
+    }
+   ],
+   "akil": "Roma: hata yok eder. Bugün: hata iptal ettirir."
+  },
+  {
+   "id": "h13",
+   "yeni": 1,
+   "kaynak": "Ders notu · Munzam davalar",
+   "b": "b8",
+   "tur": "not",
+   "baslik": "Kölenin borcu, efendinin sorumluluğu",
+   "olay": "Köle Stichus’un 20’lik peculium’u var. Efendisi (A)’dan habersiz, peculium’uyla (B)’den 50’ye kumaş alıyor, bedeli ödemiyor.",
+   "sorular": [
+    {
+     "s": "(B) (A)’ya hangi davayı açar, ne kadar alır?",
+     "dikkat": "",
+     "kural": "Efendi, kölenin işleminden peculium miktarınca ve malvarlığına giren fayda ölçüsünde sorumludur.",
+     "uygula": "(A) izin vermemiş, Stichus’u dükkânın başına da koymamıştır. Peculium 20’dir.",
+     "sonuc": "**Actio de peculio** ile 20; (A)’nın malvarlığı ayrıca arttıysa o artış kadar **de in rem verso**."
+    },
+    {
+     "s": "Hangi hâllerde 50’nin tamamını alırdı?",
+     "dikkat": "Stichus (B)’yi yaralasaydı munzam dava değil, **actio noxalis** açılırdı.",
+     "cevap": [
+      "(A) bu işlem için izin ya da talimat verseydi: **actio quod iussu**.",
+      "(A) Stichus’u dükkânın başına koysaydı ve kumaş dükkân içinse: **actio institoria**.",
+      "Stichus gemi kaptanı olsaydı ve borç gemi için doğsaydı: **actio exercitoria**."
+     ]
+    }
+   ],
+   "akil": "Habersizse peculium kadar, görevliyse tamamı."
   }
  ],
  "dene": [
@@ -1819,6 +1899,138 @@
      "x": "İsteyebilir. Taahhüt geciktirici şarta bağlıdır; evlenme gerçekleşene kadar borç doğmaz. Erken ifa sebepsizdir ve geri istenir.",
      "d": true,
      "n": "Şart + borç yok + sebepsiz ifa."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hükümsüzlük",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Hükümsüzlük hakkında hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "Magistra önünde yapılmayan in iure cessio yoktur; kurucu unsur eksiktir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Mutlak muvazaada taraflar hiçbir işlem istemez, görünen işlem hükümsüzdür.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Nisbi muvazaada gizli işlem, kendi şartlarını taşıyorsa geçerlidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Akıl hastasının yaptığı satış, iyileşip onaylamasıyla baştan geçerli olur.",
+     "d": true,
+     "n": "Akıl hastasının işlemi batıldır; butlan onayla ya da zamanla düzelmez."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tehdit",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(A), (B)’yi “oğlunu kaçırırım” diye korkutup atını mancipatio ile devralıyor. (B) altı ay sonra dava açacak.",
+   "s": "Temel olayda sonuç: mülkiyet geçer; (B) actio quod metus causa ile zararının dört katını ister. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(B) davayı on beşinci ayda açsaydı",
+     "d": true,
+     "n": "Değişir: bir yıl geçince dört kat değil, zarar kadar ister."
+    },
+    {
+     "x": "(A) atı bu arada (C)’ye devretmiş olsaydı",
+     "d": false,
+     "n": "Değişmez: dava in rem scripta’dır, üçüncü kişiye de açılır."
+    },
+    {
+     "x": "(A) tehdit değil hile kullansaydı ve at (C)’de olsaydı",
+     "d": true,
+     "n": "Değişir: actio doli yalnız aldatana, (A)’ya açılır; (C)’ye açılamaz."
+    },
+    {
+     "x": "(A)’nın sözü, magistranın yasal yetkisini kullanacağını haber vermekten ibaret olsaydı",
+     "d": true,
+     "n": "Değişir: haksız tehdit yoktur, dava açılamaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şart ve vade",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdaki kayıtlardan hangileri şarttır?",
+   "c": [
+    {
+     "x": "Yalnız III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "İkisinde de olay şüphelidir. I’de ölüm kesin, yalnız zamanı belirsizdir: vadedir."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "“Yeğenim öldüğünde evi vereceğim.”",
+    "“Yeğenim bu yıl içinde ölürse evi vereceğim.”",
+    "“Tacitus vali atanırsa evi kiralayacağım.”"
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 16",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Mancinus, babasının doğum günü sandığı için kuyumcudan yüzük alır. Sonra tarihi yanlış hatırladığını fark eder ve satışı geçersiz saydırmak ister.",
+   "s": "İsteği kabul edilir mi?",
+   "c": [
+    {
+     "x": "Kabul edilir. Roma’da her hata dissensus sayılır; Mancinus [[tarihte yanıldığı için iradeler uyuşmamıştır]]. Satış batıldır, Mancinus bedeli geri alır ve yüzüğü iade eder.",
+     "d": false,
+     "n": "Taraflar mal ve bedelde uyuşmuştur; yanılma yalnız satın alma sebebindedir."
+    },
+    {
+     "x": "Kabul edilmez. Mancinus yüzükte ve bedelde yanılmamıştır; yanıldığı şey satın alma nedenidir. Bu bir saik hatasıdır ve kural olarak satışın geçerliliğini etkilemez.",
+     "d": true,
+     "n": "Tam puan: hatanın türü, neden esaslı olmadığı ve sonuç."
+    },
+    {
+     "x": "Kabul edilir. Yüzüğün niteliğinde yanılma olduğundan [[error in substantia]] vardır. Bu hata tartışmalı olsa da Iulianus’un görüşüne göre satış batıldır, bedel geri istenir.",
+     "d": false,
+     "n": "Yüzüğün niteliği doğrudur; altın yerine kaplama satılsaydı bu tartışma açılırdı."
     }
    ]
   }
@@ -2038,6 +2250,71 @@
     "Lex Cincia’ya aykırı bağışta bağışlayan ölürse",
     "Yasak ödüncü baba kabul eder ya da evlat sui iuris olunca üstlenirse",
     "Rehneden sonradan malik olursa"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ara Sınav 20.01.2020 · 1. Öğretim · Olay 6",
+   "b": "b6",
+   "tur": "cikmis",
+   "on": "Actio quod metus causa: süre, miktar, davalı?",
+   "arka": [
+    "1 yıl içinde **dört kat**, sonra zarar kadar.",
+    "**In rem scripta**: üçüncü kişiye de açılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hile",
+   "b": "b6",
+   "tur": "not",
+   "on": "Actio doli’nin üç sınırı?",
+   "arka": [
+    "Süre: **1 yıl**",
+    "**Tali**: başka dava varsa açılamaz.",
+    "Yalnız **aldatana** karşı; mahkûm olan infamis olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Muvazaa",
+   "b": "b4",
+   "tur": "not",
+   "on": "Mutlak ve nisbi muvazaanın sonucu?",
+   "arka": [
+    "**Mutlak**: hiç işlem istenmez, görünen işlem hükümsüz.",
+    "**Nisbi**: görünen batıl, gizli işlem şartları tamsa geçerli."
+   ],
+   "hatirla": "Bağışı satış gibi göstermek"
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şart",
+   "b": "b3",
+   "tur": "not",
+   "on": "Taraf, şartın gerçekleşmesini dürüstlüğe aykırı engellerse?",
+   "arka": [
+    "Şart **gerçekleşmiş sayılır** (TBK 175)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 1,
+   "kaynak": "Ders notu · Modus",
+   "b": "b3",
+   "tur": "not",
+   "on": "Modus ile şartın farkı?",
+   "arka": [
+    "**Şart** kazandırmayı bekletir ya da bitirir.",
+    "**Modus** kazandırmayı bekletmez; mal hemen geçer, yararlanana davranış yüklenir."
    ],
    "hatirla": ""
   }
