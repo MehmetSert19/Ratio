@@ -846,6 +846,79 @@
     }
    ],
    "akil": "Kapatmak öldürür (81); çalıştırmamak garantörü öldürtür (83)."
+  },
+  {
+   "id": "h6",
+   "yeni": 1,
+   "kaynak": "Ders notu · Garantörlükte yanılma",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Boğulan kendi oğluydu",
+   "olay": "Baba (A), kıyıda yürürken bir çocuğun boğulduğunu görür ve yardım etmeden uzaklaşır. Yüzme bilmektedir, kurtarması kolaydır. Çocuk ölür. Boğulan, (A)'nın kendi oğludur; (A) bunu bilmemektedir.",
+   "sorular": [
+    {
+     "s": "(A), kasten öldürmenin ihmali davranışla işlenmesinden (TCK 83) sorumlu mu?",
+     "dikkat": "Yardım etmemek yine de serbest değildir: herkes için geçerli olan **98** tartışılır; ölüm varsa 98/2.",
+     "kural": "Baba, velayet nedeniyle garantördür (83/2-a). Ama fail garantörlüğü doğuran **olguyu** bilmiyorsa kastı yoktur (30/1).",
+     "uygula": "(A), çocuğun oğlu olduğunu bilmemektedir; garantör konumunda olduğunun farkında değildir.",
+     "sonuc": "Kast olmadığı için 83'ten sorumlu olmaz."
+    },
+    {
+     "s": "(A), oğlu olduğunu bilse ama “yardım zorunda değilim” diye düşünseydi?",
+     "dikkat": "",
+     "kural": "Yükümlülüğün kendisinde yanılmak **emir yanılgısıdır**; kastı kaldırmaz.",
+     "uygula": "(A) bütün olguları bilmektedir. Yanıldığı şey yalnız hukuki yükümlülüktür ve bir baba bunu bilebilirdi.",
+     "sonuc": "Kast vardır; hata kaçınılabilir olduğundan 83'ten sorumludur."
+    }
+   ],
+   "akil": "“Oğlum olduğunu bilmiyordum” kastı kaldırır, “zorunda olduğumu bilmiyordum” kaldırmaz."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Terk ve öldürme",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Terk mi, öldürme mi?",
+   "olay": "Bakıcı (B), kendini idare edemeyen yaşlı (Y)'yi bir gece ıssız bir evde yalnız bırakır. (Y) ölür. (B), sözleşme gereği (Y)'yi korumakla yükümlüdür.",
+   "sorular": [
+    {
+     "s": "(B)'nin ölüm karşısındaki tavrı sonucu nasıl değiştirir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "(B) ölümü...",
+       "Sonuç"
+      ],
+      "sat": [
+       [
+        "Öngöremezdi",
+        "Yalnız terk (97/1)"
+       ],
+       [
+        "Öngörmeliydi, öngörmedi",
+        "Ağırlaşmış terk (97/2)"
+       ],
+       [
+        "Öngördü ve kabullendi",
+        "Olası kastla öldürme"
+       ]
+      ]
+     },
+     "cevap": [
+      "97'nin faili, **koruma yükümlülüğü** altındaki kişidir; 98'in faili ise herkestir.",
+      "Olası kastla öldürme varsa terkten **ayrıca** ceza verilmez."
+     ]
+    },
+    {
+     "s": "Issız evdeki (Y)'yi oradan geçen (C) görüp hiçbir şey yapmasaydı?",
+     "dikkat": "",
+     "kural": "Kendini idare edemeyen kişiye elverdiği ölçüde yardım etmeyen ya da durumu bildirmeyen herkes sorumludur (TCK 98).",
+     "uygula": "(C) koruma yükümlüsü değildir ve tehlikeyi yaratmamıştır; garantör olmaz. Ama durumu bildirebilirdi.",
+     "sonuc": "98'den, bu yüzden ölüm gerçekleştiyse **98/2**'den sorumludur."
+    }
+   ],
+   "akil": "Koruyan bırakırsa 97, geçen bakıp giderse 98, ölümü kabullenen koruyucu öldürmeden."
   }
  ],
  "dene": [
@@ -996,6 +1069,133 @@
      "x": "85 oluşur. Anne bebeğe zarar veren bir hareket yapmamıştır; [[ihmali davranışta kast bulunamayacağından]] ölümden ancak taksirle öldürme hükmüne göre sorumlu tutulabilir.",
      "d": false,
      "n": "İhmal kastla da işlenir; olası kast da yeter."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Garantörlüğün kaynakları",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(N), garantör olanları ve olmayanları listeliyor.",
+   "s": "Listede hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "Çocuk bakıcısı, sözleşme sözlü olsa da garantördür.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Uzun yıllardır yakın arkadaş olan kişi, arkadaşına karşı garantördür.",
+     "d": true,
+     "n": "Arkadaşlık garantörlük doğurmaz; bu kişi en çok 98'den sorumlu olur."
+    },
+    {
+     "x": "Kusuruyla kaza yapan sürücü, yaraladığı kişiye karşı önceki tehlikeli davranışı nedeniyle garantördür.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Baskın görüşe göre eşler birbirine karşı garantördür.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Yardım yükümlülüğü",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(A), yolda bilinci kapalı bir yaralı görür. Yaralanmaya kendisi yol açmamıştır, yaralıyı tanımaz. Kimseye haber vermeden gider; yaralı başkasınca kurtarılır.",
+   "s": "Temel olayda sonuç: 98/1. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Yaralı, yardım gelmediği için ölür.",
+     "d": true,
+     "n": "98/2 uygulanır; ölüm bakımından en az taksir yeter."
+    },
+    {
+     "x": "Yaralı kurtulur ama bitkisel hayata girer.",
+     "d": false,
+     "n": "Yine 98/1. 98/2 yalnız **ölümü** sayar; genişletmek kıyas olur."
+    },
+    {
+     "x": "Yaralıya dikkatsizce çarpan sürücü (A)'nın kendisidir ve yaralı bakımsızlıktan ölür; (A) ölümü göze almıştır.",
+     "d": true,
+     "n": "(A), önceki tehlikeli davranışıyla garantördür (83/2-b); 83 uygulanır."
+    },
+    {
+     "x": "(A) yaklaşmaktan korkar ama hemen ambulansı arar.",
+     "d": true,
+     "n": "Bildirim yükümlülüğü yerine getirilmiştir; 98 oluşmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · TCK 83'ün şartları",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri TCK 83'ün uygulanması için aranır?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III aranmaz: olası kast da yeter. Kast hiç yoksa 85 gündeme gelir."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Beklenen hareketin ölümü büyük olasılıkla önleyecek olması",
+    "Garantörün o hareketi yapabilecek durumda olması",
+    "Garantörün ölümü doğrudan kastla istemesi"
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki tür ihmali suç",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Gece bekçisi (G), depoya giren hırsızı kamerada görür. İşverenine kızgın olduğu için alarma basmaz, polise haber vermez. Hırsızla anlaşması yoktur.",
+   "s": "(G) hırsızlıktan sorumlu mudur?",
+   "c": [
+    {
+     "x": "Sorumludur. (G) iş sözleşmesiyle garantördür ve [[garantör, önlemediği her suçun faili sayılır]]. Hırsızlığı önlemesi mümkünken bilerek hareketsiz kaldığı için hırsızlık ihmali davranışla işlenmiş olur.",
+     "d": false,
+     "n": "Garantörlük yetmez; kanun o suçun ihmalle işlenmesini öngörmüş olmalıdır."
+    },
+    {
+     "x": "Sorumlu değildir. (G) garantör olsa da kanun hırsızlığın ihmalle işlenmesini öngörmemiştir. İşlenmekte olan suçu bildirmediği için TCK 278'den sorumludur.",
+     "d": true,
+     "n": "Kanunilik sınırını ve kalan suçu gösteriyor."
+    },
+    {
+     "x": "Hiçbir suçtan sorumlu değildir. (G) hırsızla anlaşmamıştır, hareketsiz kalmıştır ve [[suçu bildirmemek ancak kamu görevlisi için suçtur]]. Olsa olsa işvereni onu işten çıkarabilir ya da uğradığı zararı ondan isteyebilir.",
+     "d": false,
+     "n": "278'in faili herkestir; kamu görevlisi için ayrıca 279 vardır."
     }
    ]
   }
@@ -1155,6 +1355,112 @@
     "İndirim zorunlu değil."
    ],
    "hatirla": "20–25 / 15–20"
+  },
+  {
+   "id": "k13",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki tür ihmali suç",
+   "b": "b1",
+   "tur": "not",
+   "on": "Gerçek ihmali suç ile görünüşte ihmali suç farkı?",
+   "arka": [
+    "Gerçek: kanun yapmamayı doğrudan cezalandırır (98, 278)",
+    "Görünüşte: icrai suç garantörün ihmaliyle işlenir (83, 88)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki tür ihmali suç",
+   "b": "b1",
+   "tur": "not",
+   "on": "Garantör, önlemediği hırsızlıktan neden sorumlu olmaz?",
+   "arka": [
+    "Hırsızlık **bağlı hareketlidir**",
+    "Kanun ihmalle işlenmesini öngörmez: kanunilik sınırı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki tür ihmali suç",
+   "b": "b1",
+   "tur": "not",
+   "on": "278, 279 ve 280'in faili kim?",
+   "arka": [
+    "278: herkes",
+    "279: kamu görevlisi",
+    "280: sağlık mensubu"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · TCK 83",
+   "b": "b3",
+   "tur": "not",
+   "on": "Garantör ölümü istemedi, dikkatsizlikle hareketsiz kaldı. Hangi madde?",
+   "arka": [
+    "83 değil, **85**",
+    "83 için kast gerekir; olası kast yeter"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · TCK 83",
+   "b": "b3",
+   "tur": "not",
+   "on": "İmkân ile beklenebilirlik farkı?",
+   "arka": [
+    "İmkân: maddi unsur (yüzme bilmeyen)",
+    "Beklenebilirlik: kusur (oğluna böbreğini vermeyen baba)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · TCK 83",
+   "b": "b3",
+   "tur": "not",
+   "on": "83/3'teki indirim zorunlu mu?",
+   "arka": [
+    "Hayır, hâkimin takdirindedir",
+    "Ağırlaştırılmış müebbet yerine 20–25, müebbet yerine 15–20 yıl"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Önceki davranış",
+   "b": "b4",
+   "tur": "not",
+   "on": "Yaralıyı bırakan sürücü 83'ten mi, 98'den mi sorumlu?",
+   "arka": [
+    "Tehlikeyi kusuruyla kendisi yarattıysa **83**",
+    "Olaya sebep olmayan üçüncü kişiyse **98**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · TCK 98",
+   "b": "b5",
+   "tur": "not",
+   "on": "Yardım etmek tehlikeliyse 98 yükümlülüğü biter mi?",
+   "arka": [
+    "Hayır",
+    "**Bildirim** çoğu zaman yine mümkündür",
+    "Ölçü: o kişi, o anda ne yapabilirdi?"
+   ],
+   "hatirla": ""
   }
  ]
 }

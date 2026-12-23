@@ -1042,6 +1042,81 @@
     }
    ],
    "akil": "Kusur kadar ceza, fiil kadar kusur."
+  },
+  {
+   "id": "h6",
+   "yeni": 1,
+   "kaynak": "Ders notu · İlkeler haritası",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Dört hüküm, dört ilke",
+   "olay": "Bir tasarıda dört hüküm var. (1) Çok hafif bir fiile en ağır suçların cezası verilir. (2) Aynı fiilde belli bir mezhepten olanlara daha ağır ceza verilir. (3) Mahkûm ömür boyu bütün haklarını kaybeder. (4) Babanın suçundan oğlu da cezalandırılır.",
+   "sorular": [
+    {
+     "s": "Her hüküm hangi ilkeye aykırıdır, dayanağı nedir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Hüküm",
+       "İlke",
+       "Dayanak"
+      ],
+      "sat": [
+       [
+        "1",
+        "Orantılılık",
+        "TCK 3/1"
+       ],
+       [
+        "2",
+        "Eşitlik",
+        "TCK 3/2"
+       ],
+       [
+        "3",
+        "İnsanilik",
+        "AY 17/3; TCK 53 yoksunluğu süreli tutar"
+       ],
+       [
+        "4",
+        "Şahsilik",
+        "AY 38/7; TCK 20/1"
+       ]
+      ]
+     },
+     "cevap": [
+      "Önce hükmün neyi bozduğunu bul: miktar mı, ayrım mı, insan onuru mu, kişi mi?",
+      "Sonra ilkeyi **dayanağıyla** yaz; yalnız adını yazmak eksik kalır."
+     ]
+    }
+   ],
+   "akil": "Miktar 3/1, ayrım 3/2, onur 17/3, kişi 20/1."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suç ve kabahat",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "On dört yaşında, yarım kalan kabahat",
+   "olay": "14 yaşındaki (A) ile 30 yaşındaki (B) birlikte bir kabahat işlemeye başlar. Zabıta gelince davranışı tamamlayamazlar. Kanunda bu kabahatin teşebbüsü için özel hüküm yoktur.",
+   "sorular": [
+    {
+     "s": "(B)'ye idari para cezası verilir mi?",
+     "dikkat": "",
+     "kural": "Kabahate teşebbüs kural olarak cezalandırılmaz; özel hüküm varsa durum değişir (**KK 13**).",
+     "uygula": "Davranış tamamlanmamıştır ve kanunda özel hüküm yoktur.",
+     "sonuc": "(B)'ye ceza verilmez."
+    },
+    {
+     "s": "Kabahat tamamlansaydı ikisinin durumu ne olurdu?",
+     "dikkat": "Aynı (A) bir **suç** işleseydi 12 yaş sınırını geçtiği için sorumluluğu ayrıca araştırılırdı. Yaşları karıştırma.",
+     "kural": "Kabahate katılan **herkes fail** sayılır (KK 14). Kabahatte sorumluluk yaşı **15**'tir (KK 11/1).",
+     "uygula": "(B) yetişkindir ve faildir. (A) henüz 15 yaşını doldurmamıştır.",
+     "sonuc": "Yalnız (B)'ye idari para cezası verilir."
+    }
+   ],
+   "akil": "Kabahat: yarım kalırsa ceza yok, 15 yaş altına ceza yok."
   }
  ],
  "dene": [
@@ -1192,6 +1267,123 @@
      "x": "Haksız fiil vardır, suç yoktur. Tehlikeli davranış hukuka aykırı olduğundan [[tazminat için zararın doğması beklenmez]]; suç ise ancak somut bir zarar meydana geldiğinde tamamlanmış sayılır.",
      "d": false,
      "n": "Tam tersi: zarar haksız fiilin şartıdır, suçun değil."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Disiplin suçu",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(T), suç ile disiplin suçunu karşılaştıran bir not hazırlıyor.",
+   "s": "Notta hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "Disiplin yaptırımını mahkeme dışındaki makamlar uygulayabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Memur hakkında ceza davası açılınca disiplin soruşturması dava bitene kadar bekler.",
+     "d": true,
+     "n": "Memurda beklemez: ceza kovuşturması disiplin soruşturmasını geciktirmez (DMK 131). Bekletme avukat içindir."
+    },
+    {
+     "x": "Disiplin cezası adli sicile geçmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Zabıta tedbirinin amacı cezalandırmak değil, önlemektir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suç ve kabahat",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(A)'nın tek fiili hem bir kabahat hem de resen soruşturulan bir suç oluşturur.",
+   "s": "Temel olayda sonuç: yalnız suçtan yaptırım uygulanır (KK 15). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Suç şikâyete bağlıdır ve mağdur şikâyetçi olmaz.",
+     "d": true,
+     "n": "Suçtan yaptırım uygulanamıyor; kabahatin yaptırımı devreye girer (KK 15/3)."
+    },
+    {
+     "x": "Kabahatin para cezası, suçun para cezasından yüksektir.",
+     "d": false,
+     "n": "Yine yalnız suç. Miktar karşılaştırması bir fiilin birden çok **kabahat** oluşturduğu durumda yapılır."
+    },
+    {
+     "x": "Fiil suç değildir, iki ayrı kabahat oluşturur.",
+     "d": true,
+     "n": "Suç yoktur; en ağır idari para cezası verilir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kusur ve şahsilik",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi kusur ya da şahsilik ilkesine aykırı **değildir**?",
+   "c": [
+    {
+     "x": "Kasten işlenen fiilin ağır neticesinden, taksir aranmadan ceza vermek",
+     "d": false,
+     "n": "TCK 23 en az taksir arar."
+    },
+    {
+     "x": "Araç sahibini sırf malik olduğu için, sürücünün suçundan cezalandırmak",
+     "d": false,
+     "n": "Şahsiliğe aykırıdır."
+    },
+    {
+     "x": "Şirket yararına işlenen suçta tüzel kişiye güvenlik tedbiri uygulamak",
+     "d": true,
+     "n": "TCK 20: tüzel kişiye ceza verilemez, ama güvenlik tedbiri uygulanabilir."
+    },
+    {
+     "x": "Taksirli fiile, sanığın kötü yaşamı yüzünden kast cezası vermek",
+     "d": false,
+     "n": "Ceza kusuru aşamaz; fiil kusuru esastır, hayat kusuru değil."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kanun koyucunun sınırları",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Bir kanun aynı suçta ağır sonuç doğarsa en az 20 gün, daha hafif sonuç doğarsa en az 3 yıl hapis öngörür. Savunma iptal ister. Meclis, “cezayı belirlemek bizim takdirimizdir” der.",
+   "s": "Anayasaya uygunluğu değerlendir.",
+   "c": [
+    {
+     "x": "Hüküm aykırı değildir. Suçu ve cezayı belirlemek kanun koyucunun takdiridir ve [[AYM ceza miktarını hiçbir ölçüyle denetleyemez]]; aksi hâlde yerindelik denetimi olur.",
+     "d": false,
+     "n": "Takdir geniştir ama sınırsız değildir: Anayasa, adil denge ve ölçülülük sınırı vardır."
+    },
+    {
+     "x": "Hüküm aykırıdır. AYM bu durumda hükmü iptal eder ve [[iki sonuç için uygun cezayı kendisi belirler]]. Böylece adil denge kurulur, kanunda boşluk doğmaz ve Meclisin yeniden düzenleme yapmasına gerek kalmaz.",
+     "d": false,
+     "n": "AYM iptal eder ama yasa koyucu gibi hüküm kuramaz."
+    },
+    {
+     "x": "Hüküm aykırıdır. Kanun koyucunun takdiri geniştir, ama Anayasa ve ölçülülükle sınırlıdır (AY 13). Hafif sonuca daha ağır ceza verilmesi adil dengeyi bozar. AYM iptal eder, yeni cezayı kanun koyucu belirler.",
+     "d": true,
+     "n": "Takdiri, sınırını ve AYM'nin yetkisini birlikte gösteriyor."
     }
    ]
   }
@@ -1345,6 +1537,113 @@
     "Tanım: TCK 6",
     "Yorum: TCK 2/3 son cümle",
     "Atıf: TCK 19"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "yeni": 1,
+   "kaynak": "Ders notu · İlkeler haritası",
+   "b": "b1",
+   "tur": "not",
+   "on": "“Kocasının yanında suç işleyen kadın zorlanmıştır” karinesi neden kabul edilmez?",
+   "arka": [
+    "Fiilin ispatı karineye dayandırılamaz",
+    "Şüpheden özgürlük yararlanır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kusur ilkesi",
+   "b": "b2",
+   "tur": "not",
+   "on": "Fiil kusuru mu, hayat kusuru mu?",
+   "arka": [
+    "**Fiil kusuru** esastır",
+    "Kötü geçmiş, cezayı fiildeki kusurun üstüne çıkaramaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ölçülülük",
+   "b": "b3",
+   "tur": "not",
+   "on": "Ölçülülüğün üç alt ilkesi?",
+   "arka": [
+    "Elverişlilik",
+    "Gereklilik",
+    "Orantılılık"
+   ],
+   "hatirla": "Orantılılık yalnız üçüncüsüdür"
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suç ve haksız fiil",
+   "b": "b4",
+   "tur": "not",
+   "on": "Suç ile haksız fiilin üç farkı?",
+   "arka": [
+    "Suçta tipiklik ve ceza vardır; haksız fiilde zarar ödenir",
+    "Suçta zarar şart değildir; haksız fiilde şarttır",
+    "Suçta mahkeme kararı gerekir; haksız fiilde fail kendiliğinden ödeyebilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suç ve kabahat",
+   "b": "b5",
+   "tur": "not",
+   "on": "Kabahatte kanunilik ve zaman kuralı suçtan nasıl ayrılır?",
+   "arka": [
+    "Çerçeveyi idare doldurabilir (KK 4)",
+    "Yaptırımın infazında derhal uygulama (KK 5/1)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suç ve kabahat",
+   "b": "b5",
+   "tur": "not",
+   "on": "Kabahat kararına karşı nereye gidilir, sicile geçer mi?",
+   "arka": [
+    "**Sulh ceza hâkimliği** (KK 27)",
+    "Adli sicile geçmez",
+    "HAGB ve erteleme yoktur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suç ve kabahat",
+   "b": "b5",
+   "tur": "not",
+   "on": "Yurt dışında işlenen kabahate Türk kanunu uygulanır mı?",
+   "arka": [
+    "Kural olarak hayır (KK 6)",
+    "Suçta ise TCK 10–13 şartlarıyla mümkündür"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Muhakeme",
+   "b": "b6",
+   "tur": "not",
+   "on": "Soruşturma ne zaman biter, kovuşturma ne zaman başlar?",
+   "arka": [
+    "Sınır, iddianamenin **kabulüdür**",
+    "Yazılması yetmez"
    ],
    "hatirla": ""
   }

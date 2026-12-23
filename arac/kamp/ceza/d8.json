@@ -1406,6 +1406,81 @@
     }
    ],
    "akil": "Öngörülemeyen ağır netice yüklenmez."
+  },
+  {
+   "id": "h11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Gönüllü vazgeçme",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Vazgeçti mi, engellendi mi?",
+   "olay": "(A), öldürmek için (B)'yi bıçaklar. Kan kaybını görünce acır, yarasına tampon yapar, ambulans çağırır; (B) kurtulur. (C) ise bir eve hırsızlık için girer, ev sahibinin uyandığını duyunca hiçbir şey almadan kaçar.",
+   "sorular": [
+    {
+     "s": "(A), öldürmeye teşebbüsten cezalandırılır mı?",
+     "dikkat": "",
+     "kural": "İcra bittikten sonra neticeyi **kendi çabasıyla** önleyen, teşebbüsten cezalandırılmaz; tamamlanan kısım suçsa ondan sorumludur (**TCK 36**).",
+     "uygula": "(A) aktif ve başarılı biçimde ölümü önlemiştir. Acıma gönüllülüğe engel değildir.",
+     "sonuc": "Öldürmeye teşebbüsten ceza almaz; gerçekleşen **kasten yaralamadan** sorumludur."
+    },
+    {
+     "s": "(C), gönüllü vazgeçmeden yararlanır mı?",
+     "dikkat": "(B)'yi (A) değil, tesadüfen gelen komşu kurtarsaydı (A) da 36'dan yararlanamazdı.",
+     "kural": "Ölçü: “istesem giderim ama istemiyorum.” Dış engel varsa teşebbüs vardır.",
+     "uygula": "(C) kendi kararıyla değil, ev sahibi uyandığı için bırakmıştır.",
+     "sonuc": "Yararlanamaz; hırsızlığa **teşebbüsten** sorumludur."
+    }
+   ],
+   "akil": "İcra sürüyorsa durmak yeter, bittiyse kurtarmak gerekir."
+  },
+  {
+   "id": "h12",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hata",
+   "b": "b8",
+   "tur": "not",
+   "baslik": "Aynı “yanıldım”, dört ayrı sonuç",
+   "olay": "(1) (A), avda çalılıktaki insanı hayvan sanıp vurur; insan ölür. (2) (B), karanlıkta hasmı sanıp bir yabancıyı öldürür. (3) (C), arkasından sarılan kişiyi hırsız sanıp öldürür; hatası kaçınılmazdır. (4) (D), öldürdüğü kişinin babası olduğunu bilmez.",
+   "sorular": [
+    {
+     "s": "Her hatanın türü ve sonucu nedir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Olay",
+       "Hata",
+       "Sonuç"
+      ],
+      "sat": [
+       [
+        "1",
+        "Maddi unsur (30/1)",
+        "Kast yok; taksir varsa 85"
+       ],
+       [
+        "2",
+        "Şahısta hata",
+        "Önemsiz; kasten öldürme"
+       ],
+       [
+        "3",
+        "Sebebin maddi şartı (30/3)",
+        "Kaçınılmaz; hatasından yararlanır"
+       ],
+       [
+        "4",
+        "Nitelikli hâl (30/2)",
+        "Ağırlatıcı hâl uygulanmaz; 81"
+       ]
+      ]
+     },
+     "cevap": [
+      "(1) ile (2) farkı: (A) “insan” unsurunu bilmiyor, (B) insan olduğunu biliyor.",
+      "30/3 ve 30/4 **kaçınılmazlık** arar; 30/1 ve 30/2 aramaz."
+     ]
+    }
+   ],
+   "akil": "Unsuru bilmiyorsa kast yok; yalnız kişiyi karıştırdıysa kast tam."
   }
  ],
  "dene": [
@@ -1581,6 +1656,123 @@
      "x": "Basit taksirle öldürme. Patlama teknik bir olaydır ve [[yetkili onu öngörmüş sayılamaz]]. Önceki patlamalar yalnız cezanın belirlenmesinde dikkate alınır.",
      "d": false,
      "n": "Önceki patlama ve uyarılar öngörmeyi açıkça gösterir."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Taksir",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(P), taksir konusunu dört cümlede topluyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Taksirle mala zarar verme kanunda düzenlenmediği için cezalandırılmaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Birden çok kişinin taksirinde herkes kendi kusurundan sorumludur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Bilinçli taksirde fail neticeyi öngörür, ama gerçekleşmeyeceğine güvenir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Taksirle iki kişinin ölümüne yol açan kişiye iki ayrı taksirle öldürme cezası verilir.",
+     "d": true,
+     "n": "Birden çok ölüm 85/2'de **tek suçtur**. Her ölen için ayrı ceza, kastla öldürmede verilir."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kast ve taksir sınırı",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), arkadaşını korkutmak için tüfeği bacağına doğrultur. “İçinde mermi olabilir” uyarısına aldırmaz, yakın mesafeden tetiğe basar. Arkadaşı kan kaybından ölür. Aralarında husumet yoktur.",
+   "s": "Temel olayda sonuç: ölümü göze almıştır, olası kast vardır. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Uyarı yoktur; (A) tüfeği şaka diye doğrultur, silah patlar, yaralıyı hemen hastaneye götürür.",
+     "d": true,
+     "n": "CGK benzer olayda bilinçli taksir kabul etti; kabullenmeyi gösteren veri yoktur."
+    },
+    {
+     "x": "(A), “öldürmek istemedim” diye savunur.",
+     "d": false,
+     "n": "Olası kastta isteme zaten aranmaz; uyarıya rağmen kabullenme yeter."
+    },
+    {
+     "x": "(A), husumetli olduğu kişiyi öldürmek amacıyla göğsüne ateş eder.",
+     "d": true,
+     "n": "Netice failin amacıdır: doğrudan kast."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Teşebbüs",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisinde teşebbüsten ceza verilir?",
+   "c": [
+    {
+     "x": "Öldürmek için silah satın alıp evinde bekleyen kişi",
+     "d": false,
+     "n": "Hazırlık hareketidir."
+    },
+    {
+     "x": "Cansız mankeni düşmanı sanıp ateş eden kişi",
+     "d": false,
+     "n": "Konu yoktur; işlenemez suç."
+    },
+    {
+     "x": "Öldürmek için ateş eden, ama mermisi çelik yeleğe takılan kişi",
+     "d": true,
+     "n": "Araç yetersiz kalmıştır, elverişsiz değildir; icra başlamıştır."
+    },
+    {
+     "x": "Dikkatsizliğiyle neredeyse kazaya yol açan sürücü",
+     "d": false,
+     "n": "Taksirli suça teşebbüs olmaz."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hedefte sapma",
+   "b": "b8",
+   "zor": 3,
+   "olay": "(A), öldürmek için (B)'ye ateş eder. Mermi (B)'yi ıskalar, o sırada köşeden çıkan ve (A)'nın görmediği (C)'ye isabet eder; (C) ölür.",
+   "s": "(A)'nın sorumluluğunu tartış.",
+   "c": [
+    {
+     "x": "Şahısta hata vardır. (A) kimi vurduğunda yanılmıştır; [[bu hata her görüşe göre önemsizdir]] ve tartışma çıkarmaz. (A), tamamlanmış kasten öldürmeden sorumludur.",
+     "d": false,
+     "n": "Tanımada yanılma yok, mermi sapmıştır; burada iki görüş vardır."
+    },
+    {
+     "x": "Hedefte sapma vardır. Yazara göre tek kasten öldürme oluşur. TCK 44 gerekçesine göre (B) için öldürmeye teşebbüs, (C) için taksirle öldürme bulunur ve fikri içtima uygulanır.",
+     "d": true,
+     "n": "Sapmayı tanıyor, iki görüşü de yazıyor."
+    },
+    {
+     "x": "Maddi unsurda hata vardır. (A), (C)'yi görmediği için 30/1 uygulanır; [[hem (B) hem (C) bakımından kast kalkar]]. Geriye yalnız taksirle öldürme kalır, teşebbüs de tartışılmaz.",
+     "d": false,
+     "n": "(B)'ye yönelen öldürme kastı tamdır; hiçbir görüş onu yok saymaz."
     }
    ]
   }
@@ -1851,6 +2043,47 @@
     "Yazar: konular aynı, tek kasten öldürme.",
     "TCK 44 gerekçesi: A'ya teşebbüs + B'yi taksirle öldürme, fikri içtima.",
     "A sanıp B'yi vursaydı: şahısta hata, önemsiz; tek kasten öldürme."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kast",
+   "b": "b1",
+   "tur": "not",
+   "on": "1. derece, 2. derece ve olası kast nasıl ayrılır?",
+   "arka": [
+    "1. derece: netice **amaç**",
+    "2. derece: amacın **kaçınılmaz** yan sonucu",
+    "Olası: **muhtemel** görülür, kabullenilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 1,
+   "kaynak": "Ders notu · Teşebbüs",
+   "b": "b2",
+   "tur": "not",
+   "on": "Olası kastla hareket etti, kimse ölmedi. Öldürmeye teşebbüs var mı?",
+   "arka": [
+    "Ağırlıklı görüş: hayır",
+    "Yaralanma varsa **gerçekleşen** yaralamadan sorumlu"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "yeni": 1,
+   "kaynak": "Ders notu · Teşebbüsün cezası",
+   "b": "b6",
+   "tur": "not",
+   "on": "Teşebbüste ceza (35/2, 2025 değişikliği)?",
+   "arka": [
+    "Ağırlaştırılmış müebbet yerine **14–21 yıl**",
+    "Müebbet yerine **10–18 yıl**",
+    "Diğer hâllerde dörtte birden dörtte üçe indirim"
    ],
    "hatirla": ""
   }

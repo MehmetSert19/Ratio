@@ -1071,6 +1071,78 @@
     }
    ],
    "akil": "Söz risk değilse, sonuç isnat değildir."
+  },
+  {
+   "id": "h15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Doktor Durdu olayı",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Bıçak, serum, alerjik şok",
+   "olay": "(A), öldürme kastıyla (B)'yi bıçaklar. Hastanede doktor (D), yan etkisini okumadan bir serum verir. (B), seruma karşı gelişen alerjik şoktan ölür.",
+   "sorular": [
+    {
+     "s": "(A)'nın hareketi ile ölüm arasında nedensellik var mı?",
+     "dikkat": "",
+     "kural": "Şart teorisine göre hareket düşünülmediğinde somut netice de kalkıyorsa bağ vardır.",
+     "uygula": "Bıçaklama olmasaydı (B) hastaneye gelmez, serum da verilmezdi. Zincir kopmamıştır.",
+     "sonuc": "Nedensellik bağı **vardır**."
+    },
+    {
+     "s": "Ölüm (A)'ya yüklenir mi; (A) ve (D) neden sorumludur?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Çözüm",
+       "Gerekçe",
+       "(A)'nın suçu"
+      ],
+      "sat": [
+       [
+        "Notun çözümü",
+        "Tehlikeyi yaratan, onu gidermeye çalışanın hatasına sığınamaz",
+        "Tamamlanmış öldürme (81)"
+       ],
+       [
+        "Savunulabilir öteki çözüm",
+        "Süreç atipiktir",
+        "Öldürmeye teşebbüs (81, 35)"
+       ]
+      ]
+     },
+     "cevap": [
+      "(D), özen yükümlülüğüne aykırı davrandığı için iki çözümde de taksirle öldürmeden (**85**) sorumludur.",
+      "Bu olay sollama değildir: serum, bıçaklamanın yarattığı duruma **bağlıdır**."
+     ]
+    }
+   ],
+   "akil": "Serum bıçağın sonucuysa zincir kopmaz; tartışma isnattadır."
+  },
+  {
+   "id": "h16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sollayan ve ortak nedensellik",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Zehirden kıvranırken vurulan",
+   "olay": "(F), annesini öldürmek için zehirler. Zehirin acısıyla kıvranan anneyi gören (M), acısına son vermek için onu vurur; anne hemen ölür. (F) ile (M) anlaşmamıştır.",
+   "sorular": [
+    {
+     "s": "(F)'nin zehirlemesi sollanmış mıdır?",
+     "dikkat": "",
+     "kural": "Sollama için ikinci neden **tamamen bağımsız**, yeni bir süreç kurmalıdır. İlk hareketin etkisi sürüyorsa o da nedenseldir.",
+     "uygula": "(M), anne zehirden kıvrandığı için ateş etmiştir. Vurma, zehrin yarattığı duruma bağlıdır.",
+     "sonuc": "Sollama yoktur; (F)'nin hareketi de ölümün **şartıdır**."
+    },
+    {
+     "s": "Zehir etkisini göstermeden, anneyi başka bir husumetten dolayı biri vursaydı?",
+     "dikkat": "",
+     "kural": "Bağımsız süreç ilk hareketi geride bırakırsa ilk hareket somut ölümün şartı olmaz.",
+     "uygula": "Vurma zehirle hiç ilgili değildir; zehir ölüme katkı yapmamıştır.",
+     "sonuc": "Sollayan nedensellik vardır; (F) yalnız **teşebbüsten** sorumludur."
+    }
+   ],
+   "akil": "İkinci kişi birincinin yarattığı durum yüzünden mi davrandı? Evetse sollama yok."
   }
  ],
  "dene": [
@@ -1246,6 +1318,123 @@
      "x": "Edilir ve (A) 81'den sorumludur. Riskin yüksek olduğunu bilerek izin verdiğinden [[ölümü kabullenmiş sayılır]]; hükümlüyle birlikte kasten öldürmenin müşterek faili olur.",
      "d": false,
      "n": "Olayda ölüme yönelik kast ve ortak karar yok; tartışma taksirdedir."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki fail, bir ölüm",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Birbirinden habersiz iki kişinin yol açtığı ölümler tartışılıyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "İki doz da tek başına öldürücüyse iki fail de tamamlanmış öldürmeden sorumludur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hangi kurşunun öldürdüğü bulunamazsa düzeltilmiş formülle iki fail de tamamlanmış suçtan sorumlu olur.",
+     "d": true,
+     "n": "Bu bir ispat sorunudur; şüpheden sanık yararlanır ve ikisi de teşebbüsten sorumlu olur. Formül yalnız alternatif nedensellikte işe yarar."
+    },
+    {
+     "x": "Yetersiz iki doz birleşip öldürürse şart bağı vardır, isnat yoktur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Ortak karar olsaydı iki kişi de müşterek fail olarak tamamlanmış suçtan sorumlu olurdu.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Objektif isnadiyet",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(A), öldürme kastıyla (B)'yi vurur. (B)'yi hastaneye götüren ambulans, başka bir sürücünün hatasıyla kaza yapar; (B) kazadan ölür.",
+   "s": "Temel olayda sonuç: ölüm (A)'ya isnat edilmez, (A) öldürmeye teşebbüsten sorumludur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Kaza olmaz; (B) hastanede kurşunun yol açtığı kan kaybından ölür.",
+     "d": true,
+     "n": "(A)'nın yarattığı risk neticede gerçekleşmiştir; tamamlanmış öldürme (81)."
+    },
+    {
+     "x": "Kazayı yapan sürücü hiç kusurlu değildir.",
+     "d": false,
+     "n": "Trafik kazası yine genel hayat riskidir; (A) bakımından teşebbüs. Yalnız sürücünün sorumluluğu kalkar."
+    },
+    {
+     "x": "(A)'nın kastı yalnız yaralamadır.",
+     "d": true,
+     "n": "Ölüm yine yüklenmez; (A) teşebbüsten değil kasten **yaralamadan** sorumludur."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Objektif isnadiyet",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisinde netice faile **yüklenir**?",
+   "c": [
+    {
+     "x": "Kafaya inecek darbeyi omza saptırıp omuzdan yaralanmaya yol açan kişi",
+     "d": false,
+     "n": "Riski azaltmıştır."
+    },
+    {
+     "x": "Alıcı fazlasını bilerek kullanıp ölünce uyuşturucuyu satan kişi",
+     "d": false,
+     "n": "Notta mağdurun kendini tehlikeye atması sayılır; ölüm satıcıya yüklenmez."
+    },
+    {
+     "x": "Bayılttığı kişiyi sahilde bırakıp suların yükselmesiyle boğulmasına yol açan kişi",
+     "d": true,
+     "n": "Suların yükselmesi olağandır; yarattığı risk gerçekleşmiştir."
+    },
+    {
+     "x": "Yıldırım çarpsın diye birini ormana gönderen kişi",
+     "d": false,
+     "n": "Süreç egemenlik alanı dışındadır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Normun koruma alanı",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Hırsızlar trende (B)'nin çantasını alıp iner. (B), arkalarından kendi iradesiyle hareket hâlindeki trenden atlar ve ölür.",
+   "s": "Ölüm hırsızlara yüklenir mi?",
+   "c": [
+    {
+     "x": "Yüklenir. Çanta çalınmasaydı (B) trenden atlamazdı. Şart teorisine göre bağ kurulduğuna göre [[netice de kendiliğinden yüklenmiş olur]]; hırsızlar ölümden de sorumludur.",
+     "d": false,
+     "n": "Şart bağı yalnız ilk basamaktır; isnat ayrıca aranır."
+    },
+    {
+     "x": "Yüklenmez. (B) kendi iradesiyle atlamıştır; bu yüzden hırsızlık ile ölüm arasında [[şart teorisine göre de hiçbir nedensellik bağı kurulamaz]]. İsnat sorusuna geçmeye gerek yoktur.",
+     "d": false,
+     "n": "Şart bağı vardır: hırsızlık olmasaydı (B) atlamazdı. Kesilen isnattır."
+    },
+    {
+     "x": "Yüklenmez. Şart teorisine göre bağ vardır, ama (B) kendi özgür kararıyla atlamıştır ve hırsızlık yasağı bu tehlikeyi önlemek için konmamıştır. Hırsızlar yalnız hırsızlıktan sorumludur.",
+     "d": true,
+     "n": "Bağ ile isnadı ayırıyor ve kalan suçu yazıyor."
     }
    ]
   }
@@ -1446,6 +1635,58 @@
    "arka": [
     "Yargıtay: tamamlanmış öldürme; ölüm eylemden bağımsız değil.",
     "Yazar: hepatitli kan tipik değil, ölüm yüklenmez; öldürmeye teşebbüs."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Objektif isnadiyet",
+   "b": "b4",
+   "tur": "not",
+   "on": "Nedensellik ile objektif isnadiyet farkı?",
+   "arka": [
+    "Nedensellik: **olgu** sorusu, doğal bağ",
+    "İsnat: **değerlendirme** sorusu, hukuken yüklenir mi?"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Objektif isnadiyet",
+   "b": "b4",
+   "tur": "not",
+   "on": "Netice yüklenemiyorsa fail kurtulur mu?",
+   "arka": [
+    "Hayır: kastına göre **teşebbüs** ya da **yaralama** kalır",
+    "Hiç tehlike yaratılmadıysa ceza yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şart teorisi",
+   "b": "b1",
+   "tur": "not",
+   "on": "Ölümcül hastayı öldüren kişi “zaten ölecekti” diyebilir mi?",
+   "arka": [
+    "Hayır",
+    "Şart teorisi **somut neticeye** bakar; neticeyi hızlandırmak da nedenseldir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kaçarken yaralanma",
+   "b": "b6",
+   "tur": "not",
+   "on": "Failden kaçarken yaralanan mağdurun neticesi faile yüklenir mi?",
+   "arka": [
+    "Mağdurun tepkisi **makulse** yüklenir",
+    "Örnek: tehditten kaçıp pencereden atlayan mağdur"
    ],
    "hatirla": ""
   }

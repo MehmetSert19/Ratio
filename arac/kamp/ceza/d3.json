@@ -905,6 +905,76 @@
     }
    ],
    "akil": "Netice gecikir, suç tarihi gecikmez."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lehe kanun",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Havuzda dört kanun",
+   "olay": "(A) suçu işlediğinde ceza 3–6 yıl hapistir. Dava sürerken ceza 1–4 yıla iner. Karardan önce çıkan yeni kanun cezayı 1–5 yıl yapar. Resmî Gazete'de yayımlanan, ama henüz yürürlüğe girmemiş bir kanun ise 6 ay–2 yıl der.",
+   "sorular": [
+    {
+     "s": "(A)'ya hangi kanun uygulanır?",
+     "dikkat": "",
+     "kural": "Suç tarihindeki kanun ile sonraki kanunlar, **ara kanun** dahil, karşılaştırılır; en lehe olan uygulanır (**TCK 7/2**). Yürürlüğe girmeyen kanun havuza girmez.",
+     "uygula": "Havuzda 3–6, 1–4 ve 1–5 yıl vardır. 1–4 ve 1–5'in alt sınırı aynıdır; üst sınırı az olan 1–4 lehedir. 6 ay–2 yıl henüz yürürlükte değildir.",
+     "sonuc": "Ara kanun olan **1–4 yıl** uygulanır; karar günü yürürlükten kalkmış olması sonucu değiştirmez."
+    },
+    {
+     "s": "Dördüncü kanun, hüküm kesinleştikten sonra ama infaz bitmeden yürürlüğe girerse?",
+     "dikkat": "",
+     "kural": "Lehe kanundan **hükümlü** de infaz bitene kadar yararlanır.",
+     "uygula": "6 ay–2 yıl hem alt hem üst sınırda daha azdır ve infaz sürmektedir.",
+     "sonuc": "Yeni kanun uygulanır, ceza **uyarlanır**. Takdir ya da araştırma gerekiyorsa duruşma açılır (5252 s. K. 9/1)."
+    }
+   ],
+   "akil": "Havuza suç anından infaz bitene kadar yürürlüğe giren her kanun atılır."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kovuşturma şartında değişiklik",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Suç şikâyete bağlanırsa",
+   "olay": "(A), (B), (C) aynı türden birer suç işler. (A) ve (B) işlediğinde suç resen, (C) işlediğinde şikâyete bağlı kovuşturulur. Sonradan kural değişir: ilk iki dosyada suç **şikâyete** bağlanır, üçüncüde **resen** kovuşturulur hâle gelir. (A) hakkında dava açılmamıştır, (B)'nin davası sürmektedir, (C) için süresinde şikâyet yapılmamıştır.",
+   "sorular": [
+    {
+     "s": "Üç dosyada ne olur?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Dosya",
+       "Değişiklik",
+       "Sonuç"
+      ],
+      "sat": [
+       [
+        "(A), dava yok",
+        "Resen → şikâyet",
+        "Şikâyetsiz dava açılamaz; süre yeni kanunla başlar"
+       ],
+       [
+        "(B), dava sürüyor",
+        "Resen → şikâyet",
+        "Şikâyet beklenir; gelmezse **düşme**"
+       ],
+       [
+        "(C), süre geçti",
+        "Şikâyet → resen",
+        "Artık resen başlanamaz"
+       ]
+      ]
+     },
+     "cevap": [
+      "Ölçü **lehe kanundur**: şikâyet şartı failin lehinedir.",
+      "(C) için yeni kural aleyhedir; geçmişe yürütülmez."
+     ]
+    }
+   ],
+   "akil": "Şikâyet şartı gelirse fail yararlanır, kalkarsa eski fail etkilenmez."
   }
  ],
  "dene": [
@@ -1055,6 +1125,133 @@
      "x": "5 Haziran'daki kanun uygulanır. Yaralama ile ölüm arasındaki süreç [[kesintisiz suç sayılır]] ve kesinti ölümle gerçekleşir; bu yüzden aleyhe olan yeni kanun uygulanabilir.",
      "d": false,
      "n": "Öldürme ani suçtur; kesintisizlik failin iradesiyle süren hukuka aykırı durum ister."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suçun işlendiği zaman",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(E), suç tarihini gösteren bir liste hazırlıyor.",
+   "s": "Listede hangi satır yanlış?",
+   "c": [
+    {
+     "x": "Kesintisiz suçta suç tarihi, kesintinin gerçekleştiği gündür.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İhmali suçta, hareketin yapılması gereken an esas alınır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Teşebbüste son icra hareketinin yapıldığı an esas alınır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Zincirleme suçta suç tarihi, ilk suçun işlendiği gündür.",
+     "d": true,
+     "n": "Zincirleme suçta **son suçun** işlendiği gün esas alınır (TCK 66/6 da aynı mantıktadır)."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · İnfaz hükümleri",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(H) hapis cezasını çekerken mektuplaşma ve ziyaret kuralları ağırlaştırılır.",
+   "s": "Temel olayda sonuç: aleyhe olsa da yeni kural hemen uygulanır (TCK 7/3). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Değişen kural koşullu salıverilme oranını yükseltir.",
+     "d": true,
+     "n": "7/3'ün istisnasıdır; aleyhe değişiklik (H)'ye uygulanmaz, eski oran geçerlidir."
+    },
+    {
+     "x": "Değişen kural kurum içi disiplin düzenidir.",
+     "d": false,
+     "n": "Hükümlünün içeride **nasıl** kalacağını düzenler; derhal uygulanır."
+    },
+    {
+     "x": "Kanun, (H)'nin suçu için ilk kez yeni bir güvenlik tedbiri koyar.",
+     "d": true,
+     "n": "Yeni tedbir aleyhedir, geçmişe yürümez."
+    },
+    {
+     "x": "Değişen kural koşullu salıverilme oranını düşürür.",
+     "d": true,
+     "n": "Lehe kanundur; (H) yararlanır ve daha erken çıkar (7/2)."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dört temel kural",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": true,
+     "n": "II yanlış: infaz bitene kadar uygulanır. III yanlış: ilga edilmek kanunu geçici yapmaz."
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Süreli kanun yürürlükten kalksa da kendi döneminde işlenen suça uygulanır.",
+    "Lehe kanun, hüküm kesinleştikten sonra artık uygulanmaz.",
+    "Yürürlükten sonradan kaldırılan her kanun geçici kanun sayılır."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · İlga ve suç olmaktan çıkarma",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A)'nın fiilini 2–5 yıl hapisle cezalandıran madde yargılama sürerken kaldırılır. Aynı fiil başka bir kanunda 6 ay–2 yıl hapisle suç sayılmaya devam etmektedir. Müdafi beraat ister.",
+   "s": "Mahkeme ne yapmalı?",
+   "c": [
+    {
+     "x": "Beraat kararı vermelidir. Fiili cezalandıran madde kaldırılmıştır ve [[ilga, fiili suç olmaktan çıkarır]]. TCK 7/1 uyarınca sonradan suç sayılmayan fiile ceza verilemez.",
+     "d": false,
+     "n": "Aynı fiil başka maddede suçsa fiil suç olmaktan çıkmamıştır."
+    },
+    {
+     "x": "Beraat veremez. Aynı fiil başka bir maddede suç olduğu için haksızlık sürmektedir; TCK 7/1 değil 7/2 uygulanır. İki kanun karşılaştırılır; 6 ay–2 yıl daha lehe olduğundan ceza bu hükme göre verilir.",
+     "d": true,
+     "n": "İlga ile suç olmaktan çıkarmayı ayırıyor, lehe kanunu gösteriyor."
+    },
+    {
+     "x": "Eski maddeden ceza vermelidir. (A) suçu o madde yürürlükteyken işlemiştir ve [[suç tarihindeki kanun her durumda uygulanır]]. Sonraki madde ancak yeni suçları kapsar.",
+     "d": false,
+     "n": "Sonraki kanun lehe ise geçmişe yürür (TCK 7/2)."
     }
    ]
   }
@@ -1209,6 +1406,112 @@
    "arka": [
     "Yeni güvenlik tedbiri: hayır, aleyhedir.",
     "AYM iptali: hayır (AY 153/5)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lehe kanun",
+   "b": "b2",
+   "tur": "not",
+   "on": "Ceza 1–4 yıldan 1–6 yıla, başka suçta 4–6 yıldan 3–6 yıla döndü. Hangileri lehe?",
+   "arka": [
+    "1–4 yıl: alt sınır aynı, üstü az olan",
+    "3–6 yıl: üst sınır aynı, altı az olan"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lehe kanun",
+   "b": "b2",
+   "tur": "not",
+   "on": "1–8 yıl mı lehe, 3–6 yıl mı?",
+   "arka": [
+    "Tartışmalıdır",
+    "Yazar: **alt sınırı az** olan, yani 1–8",
+    "Karşı görüş iki kanunun lehe sınırlarını birleştirir; yazar bunu karma sayar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lehe kanun",
+   "b": "b2",
+   "tur": "not",
+   "on": "Ara kanun nedir, uygulanır mı?",
+   "arka": [
+    "Suçtan sonra çıkıp karardan önce kalkan kanun",
+    "En lehe olan oysa uygulanır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · İlga",
+   "b": "b3",
+   "tur": "not",
+   "on": "Madde ilga edildi. İlk soracağın soru?",
+   "arka": [
+    "Aynı fiil başka bir maddede suç mu?",
+    "Hayırsa TCK 7/1, evetse 7/2"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dört temel kural",
+   "b": "b1",
+   "tur": "not",
+   "on": "Süreli kanun ile geçici kanun farkı?",
+   "arka": [
+    "Süreli: bitiş günü baştan yazılı",
+    "Geçici: bir olay sürdükçe, sonu belirsiz",
+    "İkisi de ileriye yürür (TCK 7/4)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kabahat ve zaman",
+   "b": "b3",
+   "tur": "not",
+   "on": "Suç kabahate, kabahat suça çevrilirse?",
+   "arka": [
+    "Suç → kabahat: lehedir, geçmişe yürür",
+    "Kabahat → suç: aleyhedir, yürümez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kesintisiz suç",
+   "b": "b5",
+   "tur": "not",
+   "on": "Kesintisiz suçta yeni ağır kanunun uygulanması geriye yürüme midir?",
+   "arka": [
+    "Hayır",
+    "Fail, yeni kanun yürürlükteyken de fiili sürdürmüştür"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suçun işlendiği zaman",
+   "b": "b5",
+   "tur": "not",
+   "on": "Ateşten 10 gün sonra ölüm. Suç tarihi hangi gün?",
+   "arka": [
+    "**Ateş edilen** gün (hareket teorisi)",
+    "Aradaki aleyhe kanun uygulanmaz"
    ],
    "hatirla": ""
   }

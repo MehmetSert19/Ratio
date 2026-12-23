@@ -1185,6 +1185,95 @@
     }
    ],
    "akil": "Netice karada, kanun karada."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mülkilik",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Gemide yaralama: üç ihtimal",
+   "olay": "Yabancı uyruklu (A), Türk bayraklı bir ticaret gemisinde yolcu (B)'yi yaralar.",
+   "sorular": [
+    {
+     "s": "Suç Türkiye'de işlenmiş sayılır mı?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Geminin yeri ve türü",
+       "Türkiye'de mi?",
+       "Dayanak"
+      ],
+      "sat": [
+       [
+        "Sivil gemi, açık denizde",
+        "Evet",
+        "8/2-b"
+       ],
+       [
+        "Sivil gemi, yabancı karasuyunda",
+        "Hayır; ancak 10–13 düşünülür",
+        "8/2-b'nin dışında"
+       ],
+       [
+        "Savaş gemisi, yabancı karasuyunda",
+        "Evet",
+        "8/2-c"
+       ],
+       [
+        "Sivil gemi, Türk karasuyunda",
+        "Evet",
+        "8/2-a"
+       ]
+      ]
+     },
+     "cevap": [
+      "Suç Türkiye'de sayılıyorsa failin **uyruğuna bakılmaz**.",
+      "Sayılmıyorsa sırayla TCK 13, 11, 12 şartları aranır."
+     ]
+    },
+    {
+     "s": "(A), açık denizdeki sivil Türk gemisinde işlediği bu suçtan yurt dışında hüküm giyip cezasını çekmişse?",
+     "dikkat": "",
+     "kural": "Türkiye'de işlenen suçtan yurt dışında hüküm verilse de fail Türkiye'de **yeniden yargılanır** (TCK 9). Yabancı ülkede geçirdiği süre **mahsup** edilir (TCK 16).",
+     "uygula": "Suç 8/2-b uyarınca Türkiye'de işlenmiş sayılır; mülkilik uygulanır.",
+     "sonuc": "Yeniden yargılanır, çektiği süre yeni cezadan düşülür."
+    }
+   ],
+   "akil": "Sivil gemi açık denizde, savaş gemisi her yerde Türkiye'dir."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Faile göre şahsilik",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Türk, yurt dışında suç işlerse",
+   "olay": "Türk vatandaşı (A), Fransa'da bir Türk'e karşı, Türk kanununda alt sınırı 2 yıl hapis olan bir suç işler ve Türkiye'ye döner. Fransa'da hüküm verilmemiştir. Suç TCK 13'te sayılan suçlardan değildir.",
+   "sorular": [
+    {
+     "s": "Türkiye'de yargılanır mı?",
+     "dikkat": "",
+     "kural": "Türk vatandaşı yurt dışında, alt sınırı **1 yıldan az olmayan** hapisli suç işler ve Türkiye'de bulunursa, orada hüküm verilmemişse yargılanır (**TCK 11/1**).",
+     "uygula": "(A) fiil anında Türk'tür, alt sınır 2 yıldır, Türkiye'dedir, yabancı hüküm yoktur.",
+     "sonuc": "Şikâyet aranmadan yargılanır."
+    },
+    {
+     "s": "Suçun alt sınırı 6 ay olsaydı?",
+     "dikkat": "",
+     "kural": "Alt sınır 1 yıldan azsa **şikâyet** gerekir; süre failin Türkiye'ye girişinden itibaren **6 aydır**.",
+     "uygula": "6 ay, 1 yılın altındadır.",
+     "sonuc": "Süresinde şikâyet yoksa yargılanamaz."
+    },
+    {
+     "s": "Fransa'da mahkûm olup cezasını çekseydi?",
+     "dikkat": "",
+     "kural": "11'de yabancı hüküm yeniden yargılamaya engeldir.",
+     "uygula": "Fransa'da hüküm verilmiştir.",
+     "sonuc": "Türkiye'de yeniden yargılanamaz."
+    }
+   ],
+   "akil": "11 için dört kontrol: Türk mü, 1 yıl mı, burada mı, orada hüküm var mı?"
   }
  ],
  "dene": [
@@ -1335,6 +1424,133 @@
      "x": "Yargılanamaz. Fail de mağdur da yabancıdır ve suç yurt dışında işlenmiştir. [[Türkiye ile hiçbir bağ bulunmadığından]] tek yol (K)'nin Tanzanya'ya iade edilmesidir.",
      "d": false,
      "n": "TCK 12/3 tam bu durum için vardır; şartları varsa yargılanır."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · İade",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(S), iade konusunu özetliyor.",
+   "s": "Özetteki yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Türk vatandaşı, suç işlediği gerekçesiyle yabancı ülkeye iade edilmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Vatandaşlıkta fiilin işlendiği an esas alınır; sonradan Türk olan kişi iade edilir.",
+     "d": true,
+     "n": "**Geri verme anındaki** vatandaşlık esastır. Fiil anı, TCK 11'de failin Türk olup olmadığı için önemlidir."
+    },
+    {
+     "x": "Fiil Türk kanununa göre suç değilse iade istemi reddedilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İade edilen kişi yalnız iadeye konu olan suçtan yargılanabilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Milletvekili",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Milletvekili (M), seçildikten sonra sokakta basit bir suç işler. Suçüstü yakalanmamıştır ve suç ağır cezalık değildir. Meclisin kararı yoktur.",
+   "s": "Temel olayda sonuç: (M) tutulamaz, sorguya çekilemez, tutuklanamaz, yargılanamaz. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(M), ağır cezalık bir suçu işlerken suçüstü yakalanır.",
+     "d": true,
+     "n": "Ağır cezalık suçüstü dokunulmazlığın istisnasıdır; Meclis kararı beklenmez (AY 83/2)."
+    },
+    {
+     "x": "Meclis tatildedir.",
+     "d": false,
+     "n": "Dokunulmazlık tatilde de sürer."
+    },
+    {
+     "x": "(M)'nin davranışı suç değil kabahattir.",
+     "d": true,
+     "n": "Kabahatte dokunulmazlık yoktur; idari yaptırım uygulanabilir."
+    },
+    {
+     "x": "(M)'nin üyeliği sona ermiştir.",
+     "d": true,
+     "n": "Dokunulmazlık yalnız üyelik süresini kapsar; artık yargılanabilir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Yeniden yargılama",
+   "b": "b4",
+   "zor": 3,
+   "olay": "",
+   "s": "Yurt dışında hüküm verilmiş olması aşağıdakilerden hangilerinde Türkiye'de yargılamayı **engeller**?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız II",
+     "d": true,
+     "n": "I ve III'te yabancı hüküm engel değildir (TCK 9 ve 10); 11/1 ise yurt dışında hüküm verilmemiş olmasını arar."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Suçun Türkiye'de işlenmiş olması",
+    "Türk vatandaşının yurt dışında işlediği şahsi suç",
+    "Türkiye adına görevli kişinin yurt dışında görevi nedeniyle işlediği suç"
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mağdura göre şahsilik",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Alman (A), Berlin'de Türk vatandaşı (B)'ye karşı, Türk kanununda alt sınırı 1 yıl hapis olan bir suç işler. Suç TCK 13'te sayılanlardan değildir. (A) tatil için Türkiye'ye gelir. Almanya'da hüküm verilmemiştir, (B) şikâyetçidir.",
+   "s": "(A) Türkiye'de yargılanabilir mi?",
+   "c": [
+    {
+     "x": "Yargılanamaz. Suç Almanya'da, Alman tarafından işlenmiştir. [[Fail yabancıysa yurt dışında işlediği suça Türk kanunu hiçbir zaman uygulanmaz]]; yalnız Türk failler yargılanır.",
+     "d": false,
+     "n": "Türk'ün zararına suçta 12/2 yabancı faile de uygulanır."
+    },
+    {
+     "x": "Yargılanamaz. Yabancının yurt dışında işlediği suç için [[alt sınırın en az 3 yıl olması]] gerekir. Burada alt sınır yalnız 1 yıldır; (A) Türkiye'de bulunsa ve (B) şikâyetçi olsa bile bu eksiklik giderilemez, dava açılamaz.",
+     "d": false,
+     "n": "3 yıl yalnız ikame yargı (12/3), yani yabancının yabancıya karşı suçu içindir."
+    },
+    {
+     "x": "Yargılanabilir. Yabancı, yurt dışında bir Türk'ün zararına suç işlemiştir (TCK 12/2). Alt sınır en az 1 yıldır, fail Türkiye'dedir, yurt dışında hüküm yoktur ve zarar gören şikâyetçidir.",
+     "d": true,
+     "n": "Sistemi doğru seçiyor ve bütün şartları olaya uyguluyor."
     }
    ]
   }
@@ -1488,6 +1704,113 @@
    "arka": [
     "İade: talep üzerine, talep eden ülkeye.",
     "Sınır dışı: talep yok, yabancı istediği ülkeye gider."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "yeni": 1,
+   "kaynak": "Ders notu · Yurt dışında işlenen suç",
+   "b": "b3",
+   "tur": "not",
+   "on": "Yurt dışında işlenen suçta hangi sırayla bakarsın?",
+   "arka": [
+    "Suç Türkiye'de sayılıyor mu (TCK 8)?",
+    "TCK 13 kataloğunda mı?",
+    "Fail Türk mü (11), mağdur Türk mü (12/2)?",
+    "İkame yargı (12/3)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · Evrensellik",
+   "b": "b3",
+   "tur": "not",
+   "on": "TCK 13'ü ötekilerden ayıran iki özellik?",
+   "arka": [
+    "Failin uyruğuna ve suç yerine bakılmaz",
+    "Failin Türkiye'de bulunması aranmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Faile göre şahsilik",
+   "b": "b3",
+   "tur": "not",
+   "on": "TCK 11'de alt sınır 1 yıldan azsa?",
+   "arka": [
+    "Şikâyet aranır",
+    "Süre: Türkiye'ye girişten itibaren **6 ay**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mülkilik",
+   "b": "b1",
+   "tur": "not",
+   "on": "Türkiye'deki yabancı büyükelçilikte işlenen suça hangi kanun uygulanır?",
+   "arka": [
+    "Türk kanunu",
+    "Büyükelçilik bulunduğu ülkenin toprağıdır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ek kurallar",
+   "b": "b4",
+   "tur": "not",
+   "on": "TCK 16 ve TCK 19 ne der?",
+   "arka": [
+    "16: yurt dışında geçen süre cezadan **mahsup** edilir",
+    "19: ceza, suç ülkesindeki **üst sınırı** aşamaz (istisnalar: mülkilik, 12/2, Türkiye'nin zararına suç)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Milletvekili",
+   "b": "b7",
+   "tur": "not",
+   "on": "Sorumsuzluk ile dokunulmazlık farkı?",
+   "arka": [
+    "Sorumsuzluk: Meclisteki oy ve söz; **sürekli**, kaldırılamaz",
+    "Dokunulmazlık: diğer suçlar; **üyelik süresince**, Meclis kaldırabilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Milletvekili",
+   "b": "b7",
+   "tur": "not",
+   "on": "Dokunulmazlığın iki istisnası?",
+   "arka": [
+    "Ağır cezalık **suçüstü**",
+    "Seçimden önce soruşturmasına başlanmış **AY 14** hâlleri"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · NATO SOFA",
+   "b": "b2",
+   "tur": "not",
+   "on": "SOFA olayında izlenecek üç adım?",
+   "arka": [
+    "Suç yeri: Türkiye mi (TCK 8)?",
+    "Failin statüsü: kuvvet mensubu, sivil unsur, bağımlı",
+    "Yetki çakışıyorsa öncelik kimde?"
    ],
    "hatirla": ""
   }

@@ -1447,6 +1447,82 @@
     }
    ],
    "akil": "Ev sahibi savunur, gözcü saldırır, yoldan geçen yakalar."
+  },
+  {
+   "id": "h13",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hareket",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Uyuyan şoför, arı sokan operatör",
+   "olay": "Şoför (A), uykusu geldiğini fark eder ama yola devam eder; uyuyakalıp yayaya çarpar ve yaya ölür. Aynı gün vinç operatörü (B)'yi arı sokar; (B) istemsizce kumandayı bırakır, düşen yük bir işçiyi yaralar.",
+   "sorular": [
+    {
+     "s": "(A), ölümden sorumlu mu?",
+     "dikkat": "",
+     "kural": "Uyku sırasında irade yoktur, **hareket** de yoktur. Ama incelemede **önceki iradi harekete** bakılır.",
+     "uygula": "Çarpma anında hareket yoktur. (A)'nın uykusu geldiği hâlde sürmeye devam etmesi ise iradidir ve özene aykırıdır.",
+     "sonuc": "(A), sürmeye devam ettiği için **taksirle öldürmeden** (TCK 85) sorumludur."
+    },
+    {
+     "s": "(B), yaralanmadan sorumlu mu?",
+     "dikkat": "Hayvana çarpmamak için direksiyon kırmak refleks değil, **harekettir**.",
+     "kural": "Refleks iradeye dayanmaz; hareket sayılmaz.",
+     "uygula": "(B) kumandayı arı sokmasına verdiği ani tepkiyle bırakmıştır. Olayda önceki bir özensizliği yoktur.",
+     "sonuc": "Fiil yoktur, suç oluşmaz."
+    }
+   ],
+   "akil": "Hareket yoksa bir adım geriye bak: ondan önce iradi bir hareket var mı?"
+  },
+  {
+   "id": "h14",
+   "yeni": 1,
+   "kaynak": "Ders notu · Neticeye göre ayrımlar",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Bir mi, iki mi, bitti mi?",
+   "olay": "(1) (A), (B)'yi üç gün bir eve kilitler. (2) (C), aynı öfkeyle (D)'ye peş peşe üç yumruk atar. (3) (E), tek kurşunla iki kişiyi yaralar. (4) (F), evliyken bir başkasıyla nikâh kıyar ve iki yıl birlikte yaşar.",
+   "sorular": [
+    {
+     "s": "Her olayda suç ani mi kesintisiz mi, kaç suç vardır?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Olay",
+       "Türü",
+       "Suç sayısı"
+      ],
+      "sat": [
+       [
+        "1. Hürriyetten yoksun kılma",
+        "Kesintisiz",
+        "Tek suç; suç tarihi bırakıldığı gün"
+       ],
+       [
+        "2. Üç yumruk",
+        "Ani",
+        "Tek yaralama: hukuki fiil tekliği"
+       ],
+       [
+        "3. Tek kurşun, iki yaralı",
+        "Ani",
+        "İki yaralama"
+       ],
+       [
+        "4. Birden fazla evlilik",
+        "Ani",
+        "Tek suç; ikinci nikâhla biter"
+       ]
+      ]
+     },
+     "cevap": [
+      "Kesintisizlik ölçüsü: hukuka aykırı **durumu fail iradesiyle sürdürüyor** mu?",
+      "Suç sayısında temel kural: kaç netice varsa o kadar suç.",
+      "(4)'te süren şey birlikte yaşamadır; suç nikâh anında tamamlanıp biter."
+     ]
+    }
+   ],
+   "akil": "Süren etki suçu kesintisiz yapmaz; süren fiil yapar."
   }
  ],
  "dene": [
@@ -1622,6 +1698,128 @@
      "x": "Hiçbirinde. (S) kapalı listeye yazmıştır; (T) ise [[metnin sahibi olmadığından yayma hareketini yapmış sayılmaz]]. Başkasının içeriğini aktarmak ancak kabahat oluşturabilir.",
      "d": false,
      "n": "Başkasının içeriğini kamuya açmak da yaymadır."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fail ve özgü suç",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(Y), özgü suçları çalışırken dört cümle yazıyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Zimmetin faili yalnız kamu görevlisi olabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İşkence özgü suçtur; eziyeti ise herkes işleyebilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalan tanıklık bizzat işlenebilen suçtur; dolaylı faillik olmaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Zimmete bilerek katılan sivil kişi de müşterek fail olarak cezalandırılır.",
+     "d": true,
+     "n": "Özgü suçta niteliği olmayan kişi fail olamaz; azmettiren ya da yardım eden olarak sorumlu olur (TCK 40/2)."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Cebir ve tehdit",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(T), (A)'nın elini zorla tutup bastırarak sahte bir belgeye imza attırır. (A)'nın direnme imkânı yoktur.",
+   "s": "Temel olayda sonuç: mutlak cebir vardır, (A) bakımından **hareket yoktur**. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(T), (A)'nın başına silah dayar ve “imzala” der; (A) imzalar.",
+     "d": true,
+     "n": "(A)'nın hareketi vardır, çünkü irade baskı altında da olsa işler. Kusur kalkar (28/1); fail (T) sayılır."
+    },
+    {
+     "x": "(T) kolu değil, (A)'nın bütün bedenini iterek mührü bastırır.",
+     "d": false,
+     "n": "(A) yine alet gibi kullanılmıştır; hareket yoktur."
+    },
+    {
+     "x": "(A), kendisini kovalayan saldırgandan kaçmak için yoldaki arabayı alır; kimse ona bunu yapmasını söylememiştir.",
+     "d": true,
+     "n": "Tehdit belli bir suça yönelik değildir. 28 değil, zorunluluk hâli (25/2) tartışılır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hareketin türleri",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "II yanlış: 116 seçimlik hareketlidir; birden çok hareket tek suç oluşturur."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Resmî belgede sahtecilikte (204) düzenleme tek başına yeter.",
+    "Konuta hem girip hem de istenince çıkmayan kişi iki ayrı suç işler.",
+    "Yağma bağlı hareketli bir suçtur; cebir ya da tehdit gerekir."
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mağdur ve zarar gören",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A), oğlu (B)'yi kasten öldüren (C)'den şikâyetçidir. Dilekçesinde “bu suçun mağduru benim” yazar. (B)'nin çalıştığı şirket de iş kaybı nedeniyle kendisini mağdur sayar.",
+   "s": "Mağdur kimdir, (A) ve şirketin durumu nedir?",
+   "c": [
+    {
+     "x": "Mağdur (A)'dır. Ölen kişinin hakkı kalmadığından [[mağdurluk mirasçıya geçer]]; şirket ise gerçek kişi olmadığı için hiçbir şekilde ilgili sayılmaz ve olayda adı geçmez.",
+     "d": false,
+     "n": "Öldürmede mağdur ölendir; mirasçı zarar görendir."
+    },
+    {
+     "x": "Mağdur, yaşam hakkının sahibi olan (B)'dir. Mirasçı (A) suçtan zarar görendir. Şirket tüzel kişidir; mağdur olamaz, olsa olsa zarar gören olabilir.",
+     "d": true,
+     "n": "Hukuki değerin sahibini buluyor, zarar göreni ayırıyor."
+    },
+    {
+     "x": "Mağdur (B)'dir. (A) ve şirket de ölüm yüzünden kayba uğradığı için [[ikinci derecede mağdurdur]]; çünkü suçtan zarar gören herkes aynı zamanda mağdur sayılır.",
+     "d": false,
+     "n": "Her mağdur zarar görendir, ama her zarar gören mağdur değildir."
     }
    ]
   }
@@ -1858,6 +2056,58 @@
     "Kasten aşan: tam ceza."
    ],
    "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Özgü suç",
+   "b": "b2",
+   "tur": "not",
+   "on": "Zimmete yardım eden sivil kişi hangi sıfatla sorumlu olur?",
+   "arka": [
+    "Fail olamaz",
+    "**Azmettiren ya da yardım eden** olur (TCK 40/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Suçun katmanları",
+   "b": "b1",
+   "tur": "not",
+   "on": "Objektif şart ile şahsi cezasızlık sebebi farkı?",
+   "arka": [
+    "Objektif şart yoksa **hiçbir** ortak cezalandırılmaz (hileli iflasta iflas kararı)",
+    "Şahsi sebep yalnız **kendisinde bulunana** yarar (TCK 40/1)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Nitelikli hâl",
+   "b": "b3",
+   "tur": "not",
+   "on": "Hırsız silahlıydı ama silahı hiç kullanmadı. Nitelikli hâl uygulanır mı?",
+   "arka": [
+    "Hayır",
+    "Araç ile fiil arasında **nedensellik** gerekir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fiil icrai mi ihmali mi",
+   "b": "b6",
+   "tur": "not",
+   "on": "Solunum cihazını hekim ya da üçüncü kişi kapatırsa?",
+   "arka": [
+    "Hekim: normatif olarak **ihmal**",
+    "Üçüncü kişi: **icra**"
+   ],
+   "hatirla": "Ağırlık noktasına bak"
   }
  ]
 }
