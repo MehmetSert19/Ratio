@@ -1,0 +1,1884 @@
+{
+ "id": "d10",
+ "no": 10,
+ "ad": "Meşru savunma",
+ "alt": "Bir kavgada kimin meşru savunmada olduğunu beş şartla gösterecek, sınır aşıldıysa doğru fıkrayı seçeceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "sira": 10,
+ "konular": [],
+ "isinma": {
+  "kanca": {
+   "b": "Hırsız arkasını dönmüş kaçıyor",
+   "x": "Gece dükkânının kepenginin kırıldığını duyuyorsun. Biri mallarını araca yüklemiş, sana bıçak gösteriyor. Havaya üç el ateş ediyorsun; aldırmıyor, mallarla kaçıyor. Bir el daha ateş ediyorsun ve sırtından vuruluyor. Adam ölüyor. Kaçan adama ateş etmek savunma olur mu?",
+   "c": "Yargıtay'a göre bu olayda evet: mallar götürülürken saldırı sürüyordu, aşırıya da kaçılmamıştı (25/1, beraat)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Beş şart, sonra sınır",
+   "adim": [
+    {
+     "s": "Bir hakka yönelik, insandan gelen bir saldırı var mı?",
+     "e": "devam",
+     "h": "Sözse: tahrik. Doğa, hayvansa: zorunluluk"
+    },
+    {
+     "s": "Saldırı güncel mi (başlamak üzere, sürüyor, tekrarı muhakkak)?",
+     "e": "devam",
+     "h": "Bittiyse olsa olsa tahrik"
+    },
+    {
+     "s": "Saldırı haksız mı?",
+     "e": "devam",
+     "h": "Savunma olmaz: katlanma yükü var"
+    },
+    {
+     "s": "Savunma zorunlu muydu?",
+     "e": "devam",
+     "h": "25/1 yok"
+    },
+    {
+     "s": "Araç ve kullanımı saldırıyla orantılı mı?",
+     "e": "25/1: beraat",
+     "h": "Sınır aşıldı: 27"
+    },
+    {
+     "s": "Aşma mazur görülebilir korku, heyecan, telaştan mı?",
+     "e": "27/2: ceza yok",
+     "h": "Taksirle 27/1; kasten tam ceza"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "t": "dy",
+    "s": "Bıçakla saldırana tüfekle karşılık vermek orantıyı kendiliğinden bozar.",
+    "d": false,
+    "x": "Aynı araç şart değildir; aracın nasıl kullanıldığına bakılır.",
+    "b": "b5",
+    "id": "w1"
+   },
+   {
+    "t": "sec",
+    "s": "Biri sana ağır küfürler ediyor. Yumruk attın.",
+    "o": [
+     "Meşru savunma",
+     "Olsa olsa haksız tahrik",
+     "Zorunluluk hâli",
+     "Hakkın kullanılması"
+    ],
+    "a": 1,
+    "x": "Sözle saldırıya karşı meşru savunma yoktur.",
+    "b": "b2",
+    "id": "w2"
+   },
+   {
+    "t": "esle",
+    "s": "Saldırının kaynağını kurumla eşleştir",
+    "c": [
+     [
+      "Kendiliğinden saldıran köpek",
+      "Zorunluluk hâli"
+     ],
+     [
+      "Üstüne kışkırtılan köpek",
+      "Meşru savunma"
+     ],
+     [
+      "Bitmiş dayak",
+      "Haksız tahrik"
+     ]
+    ],
+    "x": "Hayvan araç olarak kullanılıyorsa saldıran insandır.",
+    "b": "b2",
+    "id": "w3"
+   },
+   {
+    "t": "dy",
+    "s": "Kaçma imkânın varken kaçmayıp kendini savunursan meşru savunmadan yararlanamazsın.",
+    "d": false,
+    "x": "Kaçma yükümlülüğü yoktur (CGK 1975).",
+    "b": "b5",
+    "id": "w4"
+   },
+   {
+    "t": "sira",
+    "s": "Saldırının zaman çizgisi",
+    "o": [
+     "Gerçekleşmesi muhakkak",
+     "Başlamış ve sürüyor",
+     "Durmuş ama tekrarı muhakkak",
+     "Tamamen bitmiş"
+    ],
+    "x": "İlk üçünde savunma olur; sonuncusunda intikam vardır.",
+    "b": "b3",
+    "id": "w5"
+   },
+   {
+    "t": "fazla",
+    "s": "Hangisine karşı meşru savunma yapılamaz?",
+    "o": [
+     "Akıl hastasının saldırısı",
+     "Diplomatın saldırısı",
+     "Usulüne uygun baskın yapan polis",
+     "Uyurgezerin saldırısı"
+    ],
+    "a": 2,
+    "x": "Hukuka uygun hareket haksız saldırı değildir. Kusur ya da cezalandırılabilirlik ise aranmaz.",
+    "b": "b4",
+    "id": "w6"
+   },
+   {
+    "t": "bosluk",
+    "s": "Üçüncü kişi lehine savunmada yakın akrabalık ____.",
+    "a": "aranmaz",
+    "o": [
+     "aranmaz",
+     "aranır",
+     "yalnız malda aranır"
+    ],
+    "x": "25/1 “başkasına ait” hak der.",
+    "b": "b6",
+    "id": "w7"
+   },
+   {
+    "t": "dy",
+    "s": "Meşru savunmada kural olarak korunan hak ile zarar verilen hak tartılmaz.",
+    "d": true,
+    "x": "Yalnız katlanılamaz orantısızlıkta istisna yapılır: meyve çalana öldürücü ateş.",
+    "b": "b5",
+    "id": "w8"
+   },
+   {
+    "t": "sec",
+    "s": "Üstüne çöken saldırganı panikle, gereğinden ağır yaraladın. Hüküm?",
+    "o": [
+     "27/1: indirimli taksir cezası",
+     "27/2: ceza yok",
+     "29: tahrik indirimi",
+     "Tam ceza"
+    ],
+    "a": 1,
+    "x": "Yalnız meşru savunmada, mazur görülebilir heyecan, korku ya da telaş.",
+    "b": "b7",
+    "id": "w9"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Fikri, tanımı ve korunan haklar",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Meşru savunma, haksız ve güncel bir saldırıyı zorunlu ve orantılı bir fiille defetmektir; fiil hukuka uygundur (25/1).",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Temel fikir: **hak haksızlığa boyun eğmez**. Saldırıyı defeden hem kendini hem hukuku korur."
+    },
+    {
+     "t": "fig",
+     "p": "ceza-k3_10",
+     "id": "cz021",
+     "cap": "Meşru savunmanın şartları"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Saldırı (3 şart)",
+      "Savunma (2 şart)"
+     ],
+     "sat": [
+      [
+       "**Varlığı**",
+       "**Zorunluluk**"
+      ],
+      [
+       "**Güncelliği** (notta: fil hal)",
+       "**Orantı** (araçlar bakımından)"
+      ],
+      [
+       "**Haksızlığı**",
+       "—"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kanun hakları **sınırlamaz**: hayat, vücut, cinsel özgürlük, **hürriyet**, **konut**, **malvarlığı**. Hak kendine ya da **başkasına** ait olabilir."
+    },
+    {
+     "t": "p",
+     "x": "Sonuç: **beraat** (CMK 223/2-d). Saldırgana **tazminat ödenmez**; iştirak ve güvenlik tedbiri yoktur."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 25/1",
+     "b": "Meşru savunma",
+     "x": "Madde özü: kendisine ya da başkasına ait hakka yönelen, gerçekleşen, gerçekleşmesi veya tekrarı muhakkak haksız saldırıyı o anda, orantılı biçimde defetme zorunluluğuyla işlenen fiile ceza verilmez."
+    }
+   ],
+   "karistirma": [
+    "Meşru savunmada “tipiklik yok” yazma: fiil **tipiktir**, hukuka aykırı değildir."
+   ],
+   "kanca": "Var, güncel, haksız; zorunlu, orantılı.",
+   "sinav": "“Meşru savunmanın şartları nelerdir? Sözlü saldırıya karşı mümkün müdür?”",
+   "yokla": {
+    "q": "Mal için meşru savunma olur mu?",
+    "c": "Evet; kanun hakları sınırlamaz, malvarlığı da korunur."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Kendisini eve **hapsedeni** yaralayarak çıkmak, kalabalıkta **sarkıntılık** edeni tokatlamak, çalınmış bisikleti hırsızdan zorla almak meşru savunmadır.",
+      "Konutuna haksız girenlere tabanca çekip çıkaran kişi savunma sınırı içindedir (CGK 1987).",
+      "Haksız aramaya karşı da mümkündür (4. CD 2011).",
+      "306/6: fiilî savaşta işgalciye karşı meşru savunma amaçlı direnişe madde uygulanmaz."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Mal için öldürmek ve İHAS md. 2",
+      "Görüş"
+     ],
+     "sat": [
+      [
+       "LK, Tezcan ve diğerleri",
+       "Olmaz: açıkça orantısız"
+      ],
+      [
+       "Karşı görüş (yazar haklı bulur)",
+       "İHAS devleti bağlar, bireyi değil; gasıba karşı olur"
+      ],
+      [
+       "Heinrich",
+       "Ölümcül savunma son çare; önemsiz mal için olmaz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Mahkeme saldırganın da suç işlediğini kabul ediyorsa önce onun hakkında soruşturma başlatılmalı, sonucuna göre hüküm kurulmalıdır (1. CD 2006)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_10",
+     "ad": "Meşru savunma"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Saldırı var mı?",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Saldırı, bireysel bir hakka yönelen ve zarar ya da tehlike doğuran insan hareketidir; söz, alışılmış temas ve doğa olayı saldırı değildir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Sözle** saldırı",
+       "Yok; olsa olsa **haksız tahrik**"
+      ],
+      [
+       "Alışılmış temas (tramvayda omuz)",
+       "Saldırı değil"
+      ],
+      [
+       "**Toplumsal** değere yönelme",
+       "Savunma devletin işi"
+      ],
+      [
+       "**Doğa** olayı",
+       "**Zorunluluk hâli**"
+      ],
+      [
+       "**Hayvan**",
+       "Zorunluluk hâli; **araç** olarak kullanılıyorsa meşru savunma"
+      ],
+      [
+       "Köpeğini durdurmayan sahip",
+       "İhmali saldırı: meşru savunma"
+      ],
+      [
+       "Uyurgezer",
+       "Saldırı olabilir: meşru savunma"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Saldırının **ağır** olması gerekmez; maddi biçimde ortaya çıkması yeter."
+    },
+    {
+     "t": "ornek",
+     "x": "Gerçek tabanca gibi görünen **kurusıkıyla** kovalayan kişiyi vurup öldürmek: görüntü önemlidir, meşru savunma vardır (CGK 1995)."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Söz + üzerine yürüme farklıdır: fiilî hareket başladıysa saldırı doğar."
+   ],
+   "kanca": "Taş, sopa saldırır; söz yalnız kızdırır.",
+   "sinav": "“Sözle saldırıya karşı fiziksel karşılık veren hangi kurumdan yararlanır?”",
+   "yokla": {
+    "q": "Köpek kendiliğinden saldırdı, öldürdün. Hangi kurum?",
+    "c": "Zorunluluk hâli; insan saldırısı yoktur."
+   },
+   "ayrinti": [
+    {
+     "t": "ornek",
+     "x": "Gece kapıya taş atıp kadına ısrarla sevişme teklif eden kişi, kadın tüfekle çıkınca kaçar ve öldürülür. Saldırı yoktur; teklif **haksız tahriktir** (1. CD 2004)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Saldırı **ihmali** de olabilir: tahliye emrine rağmen mahkûmu bırakmamak.",
+      "Erotik film gösteren sinemaya koku bombası atan kişi savunmada değildir: korunan değer bireysel değildir.",
+      "Yumrukla vurup üzerine yürüyeni kürekle yaralamak yazara göre meşru savunmadır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yaralıyı “arabam kirlenir” diye hastaneye götürmeyen sürücüye zor kullanan kişi: yazar saldırı kastı görmediği için **zorunluluk hâline** gider."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_10",
+     "ad": "Saldırının varlığı"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Saldırı güncel mi?",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Gerçekleşmesi muhakkak, süren ya da tekrarı muhakkak saldırıya karşı savunma olur; saldırı bittiyse hareket intikamdır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Saldırının dört anı",
+     "nokta": [
+      {
+       "z": "1",
+       "b": "Eli kulağında",
+       "x": "Gerçekleşmesi muhakkak: savunma olur"
+      },
+      {
+       "z": "2",
+       "b": "Başladı, sürüyor",
+       "x": "Tam bitene kadar savunma olur"
+      },
+      {
+       "z": "3",
+       "b": "Durdu, tekrarı muhakkak",
+       "x": "Bitmemiş sayılır: savunma olur"
+      },
+      {
+       "z": "4",
+       "b": "Bitti",
+       "x": "İntikam; olsa olsa tahrik (29)"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ölçü: “Savunma ancak **şimdi** olur, beklersem imkânsızlaşır” diyebiliyor musun?"
+    },
+    {
+     "t": "p",
+     "x": "**Malla kaçan hırsız**: kaçırılan şey henüz **güvenceye alınmadıysa** ve belirgin zaman aralığı yoksa saldırı **sürer**. Malı bırakıp kaçarsa biter."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Tabancası **tutukluk** yapan saldırgana ateş",
+       "Tekrar tehlikesi var: meşru savunma (1. CD 2003)"
+      ],
+      [
+       "Saldırganın bıçağını alıp **kovalayarak sırtından** vurma",
+       "Savunma yok (1. CD 2003)"
+      ],
+      [
+       "Tabancasını zorla aldıktan sonra sırtından vurma",
+       "Bitmiş saldırı: ağır tahrik (CGK 2000)"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 29",
+     "b": "Haksız tahrik",
+     "x": "Madde özü: haksız fiilin yarattığı hiddet ya da şiddetli elemle işlenen suçta ceza indirilir."
+    }
+   ],
+   "karistirma": [
+    "**Gelecekte** beklenen saldırıya karşı meşru savunma yoktur; resmî mercie başvurulur, şartları varsa zorunluluk hâli düşünülür."
+   ],
+   "kanca": "Şimdi değilse savunma değil.",
+   "sinav": "Okul pratiği: “Hırsız bahçeye kaçarken eşya fırlatmak savunma mı?”",
+   "yokla": {
+    "q": "Saldırgan bayıldı, sen vurmaya devam ettin. Neden meşru savunma değil?",
+    "c": "Saldırı bitmiş, tekrarı da muhakkak değildir; olsa olsa tahrik."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Biten saldırı üç türlüdür: **başarısız** kalan, **vazgeçilen**, sonuna kadar **icra edilen**."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "“Sattım lan” deyip tabancasını doldurmaya çalışan kişiyi bıçaklamak savunmadır (1. CD 2014).",
+      "Kardeşinin katilini taşla düşüren kişi için olay bitmemişti; ama ardı ardına ateş sınırı aştı (CGK 1985).",
+      "Aylarca kızına silah zoruyla tecavüz eden ve “bugün olmazsa yarın” diyen baba uyurken öldürüldü: tekrarı muhakkak saldırı, sınır mazur görülebilir heyecanla aşıldı, **27/2** (1. CD 2011).",
+      "Uyuyan şiddet uygulayıcısını öldüren eş konusunda yabancı mahkemeler çoğunlukla savunmayı reddeder (BGH 2003; Norman).",
+      "Meyve hırsızı: bahçe sahibi görüyor ve müdahale edebiliyorsa saldırı günceldir."
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_10",
+     "ad": "Saldırının güncelliği"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Saldırı haksız mı? Kışkırtma ve kavga",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hukuk düzeni sana katlanma yükü yüklemiyorsa saldırı haksızdır; saldırının suç olması ya da saldırganın kusurlu olması gerekmez.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Saldıran",
+      "Meşru savunma"
+     ],
+     "sat": [
+      [
+       "**Akıl hastası**, çocuk",
+       "Var; ama önce **kaçma** imkânına bakılır"
+      ],
+      [
+       "Diplomat",
+       "Var; cezalandırılamaması önemsiz"
+      ],
+      [
+       "Hakkını kötüye kullanan, kendiliğinden hak almaya kalkan",
+       "Var"
+      ],
+      [
+       "Meşru savunmada bulunan",
+       "**Yok**"
+      ],
+      [
+       "Hukuka uygun baskın yapan polis",
+       "**Yok**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Saldırıya yol açan** (küfreden, radyoyu kıran) da savunabilir; ölçü karşı saldırının **haksız** olmasıdır (CGK 1990). İstisna: saldırıyı **kasten kışkırtıp** savunma örtüsü altında suç işlemeyi **planlayan** yararlanamaz."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "İlk saldıran belli değilse",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Yargıtay**",
+       "25/1 yok; **29** ile indirim"
+      ],
+      [
+       "**Yazar** (Dönmezer/Erman ile)",
+       "**Şüpheden sanık yararlanır**: iki tarafa da 25/1"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Haksız saldırı ≠ suç: suç oluşturmayan ama hukuka aykırı hareket de yeter."
+   ],
+   "kanca": "Katlanmak zorunda mıyım? Değilsem haksız.",
+   "sinav": "“İlk ateş edenin belirlenemediği çatışmada Yargıtay ile yazarın görüşünü yazın.”",
+   "yokla": {
+    "q": "Kocasını zina hâlinde yakalayan kadın onu öldürmeye kalkarsa koca savunabilir mi?",
+    "c": "Evet; kadının saldırısı haksızdır, kocanın katlanma yükü yoktur."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Taşla saldırana karşı silahla hayati bölgesi hedef alınırsa bu ağır tepkiye karşı **ilk saldıranın da** savunma hakkı doğar.",
+      "Polis, soru sormak için kadını kolundan tutamaz; kolunu tırmalayan kadın haksız yakalamaya direnmiştir (Collins v. Wilcock).",
+      "Parkta sevişenlerin, kendilerini izleyeni itip sarsma hakkı yoktur; izleyen savunabilir (BayObLG 1962).",
+      "Tartışmadan ayrılıp silahla dönen kişi: yazar, kimseye saldırmadıysa savunmayı kabul eder."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yazar Yargıtay'ı iki yerde eleştirir: şüpheyi sanık aleyhine çözmesi ve **meşru savunmayı hiç tartışmadan** tahrik uygulaması. Olayda önce 25/1'i, sonra 29'u tartış."
+    },
+    {
+     "t": "p",
+     "x": "**Haksız tahrikte** Yargıtay tersini yapar: kavgayı kimin başlattığı belirsizse şüpheyi lehe yorumlayıp 29'u uygular."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_10",
+     "ad": "Saldırının haksızlığı"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Savunma: zorunluluk ve orantı",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Savunma, saldırıyı güvenle bitirecek en hafif etkili araçla yapılmalıdır; kaçma yükü ve kural olarak yarar tartısı yoktur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Zorunluluk**: saldırıdan başka türlü kurtulamama. Daha yumuşak ama **aynı derecede etkili** araç varsa o seçilir. Etkisi **şüpheli** araç denemek zorunda değilsin."
+    },
+    {
+     "t": "p",
+     "x": "**Kaçma yükümlülüğü yoktur** (CGK 1975). Karşı görüş (Önder): hakkından fedakârlık etmeden kaçabiliyorsan zorunluluk yoktur. **Çocuk ve akıl hastasında** önce kaçma imkânına bakılır."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Orantıyı iki yerde sor",
+     "kok": "Orantı",
+     "dal": [
+      {
+       "b": "Araçlar",
+       "x": "Aranır",
+       "alt": [
+        [
+         "Aynı araç şart değil",
+         "Havaya, ayağa ateş yeterliyse öldürmek aşma"
+        ]
+       ]
+      },
+      {
+       "b": "Yararlar",
+       "x": "Kural olarak aranmaz",
+       "alt": [
+        [
+         "Irzına geçmek isteyeni öldüren yararlanır",
+         "İstisna: katlanılamaz orantısızlık (meyve, oyuncak)"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Takdir **o anki** ortama göre yapılır; sonradan, sakin kafayla değil."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Orantı"
+     ],
+     "sat": [
+      [
+       "Kadının, bıçaklı güçlü erkeğin **kalçasına** tek darbesi",
+       "Var (CGK 1998)"
+      ],
+      [
+       "Küçük çocuğun sopasına ağır silah",
+       "Yok"
+      ],
+      [
+       "4,3 metredeki satırlıya başka odadan tüfek alıp üç el ateş",
+       "Yok (1. CD 2004)"
+      ],
+      [
+       "Çocuk elma çalıyor: öldürücü ateş",
+       "Yok"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 25/1",
+     "b": "Zorunluluk ve orantı",
+     "x": "Madde özü: saldırı o anda, hâl ve koşullara göre saldırıyla orantılı biçimde defedilmelidir."
+    }
+   ],
+   "karistirma": [
+    "Zorunluluk = savunmaya **ihtiyaç**. Orantı = savunmanın **ölçüsü**. İkisini ayrı paragrafta yaz."
+   ],
+   "kanca": "Kaçma, tartma; ama ölç.",
+   "sinav": "“Kaçma imkânı olan kişi meşru savunmadan yararlanır mı?”",
+   "yokla": {
+    "q": "Silahsız saldırgana silahla hangi sırayla karşılık verilir?",
+    "c": "Göstererek tehdit, uyarı ateşi, ayağa ateş; son çare hedef gözetmeden ateş."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Kartal “zorunluluk”u **gereklilik** olarak okur: gerçek ihtiyaç + ölçülülük. Sorumluluğun merkezinde saldırgan durur."
+    },
+    {
+     "t": "p",
+     "x": "**Kademeli sıra mutlak kural değildir.** Vakit yoksa ya da hafif aracın etkisi şüpheliyse doğrudan silah kullanılabilir; belirsizlik savunanın aleyhine yorumlanmaz (BGH 2012). Soğukkanlılıkla hayati olmayan bölgeye nişan alması da her zaman beklenemez (CGK 1979)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Bedensel üstünlüğüyle saldırıyı savacak kişi ateşli silah ya da bıçak kullanamaz.",
+      "Tezgâhtaki bıçağa yönelen, elinde alet olmayan kişiyi önce davranıp vurmak zorunlu değildir (1. CD 2006).",
+      "Maaşını ve telefonunu çarpıp kaçan yağmacıyı öldüren savunmadadır (1. CD 2001).",
+      "Arazisine giren piknikçilere iki el havaya ateş: orantılı, beraat (4. CD 2016).",
+      "Uyuyan boksör akrabadan yardım istememek aleyhe yorumlanmaz (1. CD 2000).",
+      "Yakın kişiler, özellikle eşler arasında hak sınırlıdır; ufak yaralanma riski varsa öldürücü olmayan yol seçilir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Savunma **ihmali** de olabilir: tecavüzcüye saldıran köpeğini geri çağırmamak. Başkasının sandalyesiyle savunan kişi, sandalye bakımından ayrıca değerlendirilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_10",
+     "ad": "Savunmaya ilişkin şartlar"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Başkası için, önceden ve yanlış kişiye",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Üçüncü kişi lehine ve önceden kurulan düzenekle savunma mümkündür; savunma sırasında ilgisiz kişi zarar görürse savunan cezalandırılmaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Üçüncü kişi lehine**: yakınlık aranmaz. Saldırıya uğrayan açıkça ya da örtülü **istemiyorsa** olmaz; tasarruf edemeyeceği hakta, yani **hayatta** yine olur."
+    },
+    {
+     "t": "p",
+     "x": "**Önceden kurulan düzenek** (_offendicula_): elektrikli tel, tuzak, dikenli tel. Saldırıdan **önce** kurulur, saldırı **anında** kendiliğinden işler. Meşru savunma kurallarına tabidir."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Masum üçüncü kişileri** koruyan tedbir alınmış olmalı.",
+      "**Öldürme kastı** taşımamalı.",
+      "Zarar **orantılı** kalmalı; aşarsa sınırın aşılması tartışılır."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Zarar gören",
+      "Ceza",
+      "Tazminat"
+     ],
+     "sat": [
+      [
+       "Saldırgan",
+       "Yok",
+       "**Yok**"
+      ],
+      [
+       "İlgisiz üçüncü kişi (mermi saptı)",
+       "Yok",
+       "Yazar: **zorunluluk hâli**, hakkaniyete göre **var**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yargıtay sapmada da meşru savunmayı kabul eder (1. CD 2002)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 64",
+     "b": "Haklı savunma ve zarar",
+     "x": "Madde özü: saldırgana verilen zarar tazmin edilmez; başkasına verilen zararda giderim yükümlülüğünü hâkim hakkaniyete göre belirler."
+    }
+   ],
+   "karistirma": [
+    "Düzenek saldırıdan önce kuruldu diye “güncellik yok” deme: etkisini saldırı **anında** gösterir."
+   ],
+   "kanca": "Tuzak hırsızı bekler, postacıyı değil.",
+   "sinav": "“Kasasına 220 volt bağlayan D meşru savunmadan yararlanır mı?”",
+   "yokla": {
+    "q": "“Bana karışmayın” diyen kişi öldürülmek üzereyken onu savunabilir misin?",
+    "c": "Evet; hayatı üzerinde tasarruf edemez, isteksizliği önemsizdir."
+   },
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Karar",
+      "Olay",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "CGK 1986",
+       "Ağıl teline elektrik, komşulara duyuru; hırsız ölür",
+       "Yeterli tedbir yok: taksirle öldürme"
+      ],
+      [
+       "2. CD 2001",
+       "Bakkalın 220 voltluk tel kafesi; yağmurdan sığınan ölür",
+       "Gayrimuayyen kast ya da taksir tartışılmalı"
+      ],
+      [
+       "Ceballos 1974",
+       "Garaja kendiliğinden ateşleyen silah",
+       "Hırsızlığa karşı ölümcül güç olmaz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yazar iki Yargıtay kararını da düzeneği meşru savunma yönünden **hiç tartışmadığı** için eleştirir."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Banka önünde bıçaklı gaspçıya havaya ateşten sonra tek el ateş eden güvenlik görevlisi üçüncü kişi lehine savunmadadır (1. CD 2001).",
+      "Rehin alınan çocuğun yerini öğrenmek için işkenceyle tehdit eden polis cezalandırılmıştır (LG Frankfurt); işkence savunma sayılmaz."
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_10",
+     "ad": "Üçüncü kişi, offendicula, tazminat"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Sınır aşıldıysa ve komşu kurumlar",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Meşru savunmanın bütün şartları varken ölçü kaçarsa 27 uygulanır; heyecan, korku ya da telaşla aşan ceza almaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Ön şart: meşru savunma **gerçekten doğmuş** olmalı. Saldırı yoksa ya da bittiyse sınır da aşılamaz; bakılacak yer **29**'dur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Nasıl aşıldı?",
+      "Hüküm",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Mazur görülebilir** heyecan, korku, telaş",
+       "**27/2** (yalnız meşru savunmada)",
+       "**Ceza yok**; CMK 223/3-c"
+      ],
+      [
+       "**Taksirle**",
+       "**27/1**",
+       "Taksirli suç cezası **1/6–1/3** iner; taksirlisi yoksa ceza yok"
+      ],
+      [
+       "**Kasten** (“fırsat bu fırsat”)",
+       "—",
+       "**Tam ceza**"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Komşuları bir bakışta ayır",
+     "sol": "Meşru savunma (25/1)",
+     "sag": "Komşu kurum",
+     "sat": [
+      [
+       "Kaynak",
+       "İnsanın haksız saldırısı",
+       "25/2: doğa, hayvan, başka tehlike"
+      ],
+      [
+       "Kime yönelir?",
+       "Saldırgana",
+       "25/2: kusursuz üçüncü kişiye"
+      ],
+      [
+       "Yarar tartısı",
+       "Kural olarak yok",
+       "25/2: üstün ya da eşit yarar"
+      ],
+      [
+       "Zaman",
+       "Saldırı güncel",
+       "29: haksız fiil sona ermiş"
+      ],
+      [
+       "Sonuç",
+       "Beraat",
+       "25/2: ceza verilmez · 29: indirim"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Üstüne çöken kişiyi yumrukla durdurabilecekken panikle eline geçen makası saplamak: 27/2."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 27/1",
+     "b": "Sınırın kast olmadan aşılması",
+     "x": "Madde özü: fiil taksirle de cezalandırılıyorsa taksirli suçun cezası altıda birden üçte bire kadar indirilir."
+    },
+    {
+     "m": "TCK 27/2",
+     "b": "Meşru savunmada mazur görülebilir aşma",
+     "x": "Madde özü: aşma heyecan, korku veya telaştan ileri gelmişse ceza verilmez."
+    },
+    {
+     "m": "TCK 25/2",
+     "b": "Zorunluluk hâli",
+     "x": "Madde özü: bilerek neden olunmayan ağır ve muhakkak tehlikeden, başka yolla korunma imkânı yokken orantılı fiille kurtulana ceza verilmez."
+    }
+   ],
+   "karistirma": [
+    "27/2'de fiil artık hukuka uygun **değildir**; cezasızlığın nedeni kusurun bulunmamasıdır. Beraat yazma."
+   ],
+   "kanca": "Korktuysa sıfır, dikkatsizse az, kasten aştıysa tam.",
+   "sinav": "“Sınırı aşan failin durumunu üç ihtimale göre açıklayın.”",
+   "yokla": {
+    "q": "Kaçan ve tekrar saldırmayacağı belli kişiyi vuran 27/2'den yararlanır mı?",
+    "c": "Hayır; saldırı bitmiştir, savunma yoktur. Olsa olsa 29."
+   },
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Karar",
+      "Olay",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "CGK 2013/264",
+       "Yere yatırılıp boğazı sıkılan, ayaklarından tutulan sanık",
+       "**27/2** zorunlu"
+      ],
+      [
+       "CGK 2008",
+       "Gece cinsel saldırı için eve gireni rastgele ateşle öldürme",
+       "**27/2**"
+      ],
+      [
+       "1. CD 2007",
+       "Kardeşine ateş eden kişiye panikle 10 el",
+       "**27/2**"
+      ],
+      [
+       "CGK 2013/150",
+       "Eve girip bebeği alan, sonra dolapta saklanan ve kaçmaya çalışan kişiyi bıçaklama",
+       "Saldırı bitmiş: **27/2 yok**"
+      ],
+      [
+       "CGK 1995",
+       "Vurulmasına rağmen yeniden bıçakla gelen kişiye tüm mermiler",
+       "Saldırı yoğunlaşıyor: sınır **aşılmamış**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yargıç **kendini sanığın yerine** koyup o anki ruh hâline bakar. İlk kurşunla etkisiz kalan kişiye ateşe devam etmek ve hayati bölgeyi seçmek aşma işaretidir."
+    },
+    {
+     "t": "p",
+     "x": "Taksirle aşma çoğu kez yanlış ölçmeden doğar: rızayı “bahçede ye” yerine “eve götür” sanmak, konut için verilen arama kararıyla alt kattaki işyerini de aramak."
+    },
+    {
+     "t": "p",
+     "x": "Kin tatmini için aşan kişi savunmayı değil, ancak **tahriki** ileri sürebilir."
+    },
+    {
+     "t": "p",
+     "x": "Ek bilgi: notta 27/2 kararı için bir yerde CMK 223/2-c, başka yerlerde 223/3-c yazar. Kusur yokluğuna dayanan “ceza verilmesine yer olmadığı” kararının yeri **223/3-c**'dir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_15",
+     "ad": "Sınırın aşılması"
+    },
+    {
+     "p": "ceza-k3_13",
+     "ad": "Zorunluluk hâli"
+    },
+    {
+     "p": "ceza-k3_14",
+     "ad": "Haksız tahrik"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "b": "b3",
+   "tur": "okul",
+   "baslik": "Salondaki hırsız ve gözcü",
+   "olay": "Gece salonda çekmeceleri karıştıran (H)'yi gören (A), “İmdat!” diye bağırıp ona eşya fırlatır. (H) çaldığı eşyalarla bahçeye kaçar; (A) biblo fırlatarak kovalar. Gözcü (G), (H)'yi kurtarmak için (A)'ya taş atar; (A)'nın kaşında iz kalır.",
+   "sorular": [
+    {
+     "s": "(A)'nın salonda ve bahçede eşya fırlatması hukuka uygun mudur?",
+     "dikkat": "(H) malı bırakıp kaçsaydı savunma biterdi; yalnız ölçülü yakalama kalırdı.",
+     "kural": "Haksız ve güncel saldırı zorunlu, orantılı biçimde defedilebilir (25/1). Hırsız malla kaçarken mala saldırı sürer.",
+     "uygula": "Gece konuta ve mala yönelik saldırı vardır. (H) malı bırakmadığı için saldırı bahçede de günceldir; biblo fırlatmak ölçülüdür.",
+     "sonuc": "(A) iki anda da **meşru savunmadadır**; ceza verilmez."
+    },
+    {
+     "s": "(G), arkadaşını koruduğunu söyleyebilir mi?",
+     "dikkat": "",
+     "kural": "Meşru savunmaya karşı meşru savunma olmaz; saldırının haksız olması gerekir.",
+     "uygula": "(A)'nın fiili hukuka uygundur. (H)'nin katlanma yükü vardır; (G)'nin amacı suç ortağını kaçırmaktır.",
+     "sonuc": "(G) silahla kasten yaralamadan sorumludur (86, 86/3-e); iz sabitse 87/1-c."
+    }
+   ],
+   "akil": "Ev sahibi savunur, gözcü saldırır."
+  },
+  {
+   "id": "h2",
+   "kaynak": "Okul Pratiği 3 · Olay III (19.11.2026)",
+   "b": "b1",
+   "tur": "okul",
+   "baslik": "Savundu, yaraladı, gitti",
+   "olay": "(A), bıçakla saldıran (B)'yi meşru savunma sınırları içinde bacağından yaralar ve gider. Kimseye haber vermez; (B) kan kaybından ölür.",
+   "sorular": [
+    {
+     "s": "Yaralama ve ölüm bakımından (A)'nın durumu nedir?",
+     "dikkat": "Karşı görüş 83/2-b'de hukuka aykırılık aramaz.",
+     "kural": "Meşru savunma fiili hukuka uygun yapar. Önceki tehlikeli davranıştan garantörlük, ağırlıklı görüşe göre davranışın hukuka aykırı olmasını ister.",
+     "uygula": "Bıçaklı saldırıya karşı bacaktan yaralama zorunlu ve orantılıdır. Davranış uygun olduğundan (A) garantör değildir; ama yaralıya yardım ya da bildirim herkesin görevidir.",
+     "sonuc": "Yaralamadan sorumlu değildir, **83 uygulanmaz**. Ölüm nedeniyle **98/2**'den sorumlu olabilir."
+    }
+   ],
+   "akil": "Savunma yarayı aklar, sessizliği değil."
+  },
+  {
+   "id": "h3",
+   "kaynak": "Genel tekrar · Soru 13",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Klasik: şartlar ve sözlü saldırı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Meşru savunmanın şartları nelerdir? Sözlü saldırıya karşı meşru savunma mümkün müdür?",
+     "dikkat": "En sık hata: küfre karşı meşru savunma kabul etmek.",
+     "cevap": [
+      "**Saldırı**: bir hakka yönelik olmalı, güncel olmalı (gerçekleşen, gerçekleşmesi veya tekrarı muhakkak) ve haksız olmalı.",
+      "**Savunma**: o anda zorunlu ve saldırıyla orantılı olmalı (25/1).",
+      "**Sözlü saldırı**: meşru savunma yoktur; haksız tahrik olabilir (29).",
+      "Artı puan: kaçma yükümlülüğü yoktur; mazur görülebilir heyecanla aşma 27/2'dir."
+     ]
+    }
+   ],
+   "akil": "Üç saldırı şartı, iki savunma şartı."
+  },
+  {
+   "id": "h4",
+   "kaynak": "Ders notu · Örnek olay (offendicula)",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Kasaya bağlı 220 volt",
+   "olay": "(C) maymuncukla (D)'nin kasasını açmaya uğraşırken, (D)'nin güvenlik için kasaya bağladığı 220 volta kapılır; sağ kolu tamamen yanar.",
+   "sorular": [
+    {
+     "s": "(D) meşru savunmadan yararlanır mı?",
+     "dikkat": "",
+     "kural": "Muhtemel saldırıya karşı önceden kurulan, saldırı anında kendiliğinden işleyen düzenek (_offendicula_) meşru savunma şartlarına tabidir. Masum kişileri koruyan tedbir alınmalı, öldürme kastı olmamalıdır.",
+     "uygula": "Mal da korunan haktır; düzenek saldırı anında çalışmıştır. Masum kişileri koruyan bir tedbir alınıp alınmadığı olayda yazmaz. 220 volt ise insana ağır zarar verecek ölçüdedir.",
+     "sonuc": "Masumlar korunmuşsa ve öldürme kastı yoksa (D) **yararlanabilir**. Orantının bulunmadığı ve **sınırın aşıldığı** da savunulabilir; iki ihtimali yaz."
+    }
+   ],
+   "akil": "Düzenek serbest, ölçüsü şart."
+  },
+  {
+   "id": "h5",
+   "kaynak": "Ders notu · Kitaptaki örnek (Lokman)",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Bu gece öldürecekler",
+   "olay": "Lokantacı (L), üç müşterisinin kendisini gece öldüreceğini öğrenir. Ayranlarına ağır ilaç koyar; üçü bayılır.",
+   "sorular": [
+    {
+     "s": "(L) meşru savunmada mıdır?",
+     "dikkat": "",
+     "kural": "Saldırı güncel olmalıdır: gerçekleşen, gerçekleşmesi ya da tekrarı muhakkak. Gelecekteki saldırıda ancak zorunluluk hâli düşünülür.",
+     "uygula": "Müşteriler henüz saldırıya geçmemiştir; saldırı geceye planlanmıştır. Yaralama tipi gerçekleşmiştir (86).",
+     "sonuc": "Meşru savunma **yoktur**; notun çözümüne göre **zorunluluk hâli** vardır ve (L) sorumlu olmaz."
+    }
+   ],
+   "akil": "Gece gelecek saldırıya öğlen savunma olmaz."
+  },
+  {
+   "id": "h6",
+   "kaynak": "Ders notu · Örnek olay (Faik ve Faike)",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Kalbe üç dört darbe",
+   "olay": "Sarhoş (F), (K)'ye cinsel saldırıya kalkışır. (K), bıçağı hayati olmayan bir yere bir kez saplayarak kurtulabilecekken kalp bölgesine üç dört kez saplar; (F) ölür.",
+   "sorular": [
+    {
+     "s": "Meşru savunma var mı, (K)'nin cezası ne olur?",
+     "dikkat": "Aşmayı görünce hemen 27/1 yazma; önce ruh hâlini tartış.",
+     "kural": "Sınırın aşılması için önce savunmanın bütün şartları doğmalıdır. Aşmada 27/2, 27/1 ya da tam ceza uygulanır.",
+     "uygula": "Haksız ve süren bir saldırı vardır, savunma zorunludur. Darbelerin yeri ve sayısı ise ölçüyü aşar.",
+     "sonuc": "Meşru savunma vardır ama **sınır aşılmıştır**. Aşma mazur görülebilir korku, heyecan ya da telaştansa **ceza yok** (27/2); taksirleyse 85'in cezası 1/6–1/3 iner (27/1); kastenyse tam ceza."
+    }
+   ],
+   "akil": "Önce “savunma var”, sonra “ama fazla”."
+  },
+  {
+   "id": "h7",
+   "kaynak": "Son tekrar · Kart 38 (1. CD 2013)",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Mallarla kaçan hırsız",
+   "olay": "(H), marketin kepengini kırıp malları araca yükler, sahibi (S)'ye bıçak gösterir. (S) havaya üç el ateş eder; (H) durmaz, mallarla kaçar. (S)'nin ateşiyle sırtından vurulup ölür.",
+   "sorular": [
+    {
+     "s": "(S) hakkında 25/1 mi, 27/2 mi uygulanır?",
+     "dikkat": "Mal için öldürmeyi İHAS md. 2'ye aykırı bulan görüşü bir cümleyle ekle.",
+     "kural": "Mal için de meşru savunma olur. Mallar götürülürken ve henüz güvenceye alınmamışken saldırı sürer.",
+     "uygula": "(S) önce havaya ateşle uyarmıştır. (H) mallarla uzaklaşmaktadır; saldırı bitmemiştir. Yargıtay aşırıya kaçılmadığını kabul etmiştir.",
+     "sonuc": "**25/1**, karar **beraat** (CMK 223/2-d). 27/2 uygulanması bozma nedenidir, çünkü aşılan sınır yoktur."
+    }
+   ],
+   "akil": "Mal gidiyorsa saldırı sürüyor."
+  },
+  {
+   "id": "h8",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Kim başlattı, bilinmiyor",
+   "olay": "Aralarında husumet olan (A) ve (B) silahla çatışır, (B) ölür. İlk ateşi kimin açtığı belirlenemez.",
+   "sorular": [
+    {
+     "s": "(A) meşru savunmadan yararlanır mı?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Görüş",
+       "Çözüm",
+       "Gerekçe"
+      ],
+      "sat": [
+       [
+        "Yargıtay",
+        "25/1 yok, 29 ile indirim",
+        "İlk saldırının ölenden geldiği kesin saptanmalı"
+       ],
+       [
+        "Yazar (Dönmezer/Erman ile)",
+        "İki tarafa da 25/1",
+        "Şüpheden sanık yararlanır"
+       ],
+       [
+        "Önder, Özbek",
+        "25/1 uygulanamaz",
+        "İlk saldıran belirsiz"
+       ]
+      ]
+     },
+     "cevap": [
+      "Önce “esas olan saldırıyı başlatanın belirlenmesidir” de.",
+      "Sonra iki görüşü yaz. Yazar Yargıtay'ın çözümünü adaletsiz bulur: savunmada olan ama bunu ispatlayamayan kişi ceza alır."
+     ]
+    }
+   ],
+   "akil": "Yargıtay tahrik der, yazar şüphe der."
+  },
+  {
+   "id": "h9",
+   "kaynak": "Ders notu · Kitaptaki soru (Faik, Mahcup)",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Mermi rehineye geldi",
+   "olay": "(F), (R)'yi rehin alır. (M), (R)'yi kurtarmak için (F)'ye ateş eder; mermi (R)'ye isabet eder ve yaralar.",
+   "sorular": [
+    {
+     "s": "(M), (R)'nin yaralanmasından sorumlu mudur; tazminat öder mi?",
+     "dikkat": "",
+     "kural": "Üçüncü kişi lehine savunma mümkündür. Savunma sırasında ilgisiz kişi zarar görürse savunan cezalandırılmaz.",
+     "uygula": "(F)'nin saldırısı sürmektedir, (M) (R)'yi savunur. Hedefte sapma olmuştur. Yargıtay sapmada da meşru savunmayı kabul eder; yazar (R) saldırgan olmadığı için zorunluluk hâlini daha isabetli bulur.",
+     "sonuc": "İki görüşte de **ceza yoktur**. Fark tazminattadır: yazara göre hakkaniyete uygun **tazminat** ödenir."
+    }
+   ],
+   "akil": "Saldırgana sıfır, masuma hakkaniyet."
+  },
+  {
+   "id": "h10",
+   "kaynak": "Son tekrar · Olay çözüm akışı",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Taksiden inmek isteyen müşteri",
+   "olay": "Taksici (T), park etmiş araca çarpıp kaçan sarhoş (S)'yi izler. Müşterisi (M) inmek ister; (T) taksimetreyi kapatır ama polis gelene dek, en fazla on dakika, onu indirmez.",
+   "sorular": [
+    {
+     "s": "(T), (M)'yi alıkoyduğu için meşru savunmaya dayanabilir mi?",
+     "dikkat": "",
+     "kural": "Meşru savunma **saldırgana** yönelir. Masum üçüncü kişiye zarar vererek tehlikeden kurtulma zorunluluk hâlidir (25/2).",
+     "uygula": "Saldırının kaynağı (S)'dir, (M) değil. CMK 90 da üçüncü kişinin hürriyetini kapsamaz. Trafik için süren ağır tehlike vardır; kısıtlama çok kısadır ve tek yoldur.",
+     "sonuc": "Meşru savunma yoktur. Notun çözümü **zorunluluk hâlidir**: beraat değil, ceza verilmesine yer olmadığı kararı."
+    }
+   ],
+   "akil": "Kime dokundun? Saldırgana değilse 25/1 değil."
+  },
+  {
+   "id": "h11",
+   "kaynak": "Ders notu · Sınırın aşılması kararları",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Boğazı sıkılan, dolapta yakalayan",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İki olayda 27/2 neden farklı uygulanır?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Boğazı sıkılan sanık",
+       "Dolapta saklanan kişi"
+      ],
+      "sat": [
+       [
+        "Olay",
+        "Yere yatırılmış, boğazı sıkılıyor, ayakları tutuluyor",
+        "Gece eve girip bebeği almış; sonra dolaba saklanmış, kaçmaya çalışıyor"
+       ],
+       [
+        "Saldırı",
+        "Sürüyor",
+        "Bitmiş"
+       ],
+       [
+        "Sonuç",
+        "27/2: ceza yok (CGK 2013/264)",
+        "27/2 yok (CGK 2013/150)"
+       ]
+      ]
+     },
+     "cevap": [
+      "27/2 yalnız **doğmuş ve süren** bir savunma hakkının ölçüsü kaçınca işler.",
+      "Korku tek başına yetmez; önce güncel saldırıyı göster."
+     ]
+    }
+   ],
+   "akil": "Korku, bitmiş saldırıyı geri getirmez."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · Sözle saldırı (1. CD 2004)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Gece (B), (A)'nın kapısına taş atıp ısrarla uygunsuz teklifte bulunur. (A) tüfekle çıkınca (B) kaçmaya başlar; (A) ateş edip onu öldürür.",
+   "s": "(A)'nın hukuki durumu nedir?",
+   "c": [
+    {
+     "x": "(A) meşru savunmadadır. (B)'nin sözleri kişilik haklarına yöneliktir; [[kanun hakları sınırlamadığından sözle saldırıya karşı da savunma yapılabilir]]. Gece vakti tüfek kullanılması bu nedenle orantılı kabul edilir.",
+     "d": false,
+     "n": "Sözle saldırıya karşı meşru savunma yoktur."
+    },
+    {
+     "x": "(A) sınırı aşmıştır. Teklifle başlayan saldırı sürerken korkuya kapılmıştır; [[27/2 gereği ceza verilmez]]. Kaçan kişiye ateş edilmesi savunmanın ölçüsünü kaçırmak anlamına gelir.",
+     "d": false,
+     "n": "Güncel bir saldırı yoktur; doğmayan savunmanın sınırı aşılamaz."
+    },
+    {
+     "x": "Meşru savunma yoktur. Ortada sözlü rahatsızlık vardır, (B) kaçmaktadır; konuta girme girişimi de yoktur. (A) kasten öldürmeden sorumludur; ısrarlı teklif haksız fiil olduğundan haksız tahrik indirimi uygulanır.",
+     "d": true,
+     "n": "Saldırı yokluğunu ve tahriki birlikte yazıyor."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · Güncellik (1. CD 2003)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(B), (A)'ya ateş edip yaralar. Yeniden tetiğe basar ama tabanca tutukluk yapar. (A) o anda silahını çekip (B)'yi vurur.",
+   "s": "(A) meşru savunmada mıdır?",
+   "c": [
+    {
+     "x": "Değildir. (B)'nin tabancası ateş almadığı anda [[saldırı sona ermiştir]]; (A)'nın sonraki atışı intikamdır. Yaralanmış olması yalnız haksız tahrik indirimine yol açar, hukuka uygunluk sağlamaz.",
+     "d": false,
+     "n": "Tutukluk saldırıyı bitirmez; tekrarı her an mümkündür."
+    },
+    {
+     "x": "Meşru savunmadadır. Tutukluk saldırıyı bitirmez; tehlikenin tekrarı her an mevcuttur ve (A) ateşin neden kesildiğini bilemez. Silahlı saldırıya silahla karşılık orantılıdır, sınır da aşılmamıştır.",
+     "d": true,
+     "n": "Tekrarı muhakkak saldırıyı ve savunanın bakış açısını kullanıyor."
+    },
+    {
+     "x": "Sınırı aşmıştır. Saldırı güncel olsa da [[(A) önce kaçmayı denemek zorundaydı]]; kaçmadığı için savunma zorunlu sayılmaz. Heyecanı nedeniyle 27/2'den yararlanır ve ceza almaz.",
+     "d": false,
+     "n": "Kaçma yükümlülüğü yoktur; sınır aşılmamıştır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · Kasten kışkırtma",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), (B)'yi öldürmek ister. Onun kolay sinirlendiğini bilerek önceden plan yapar, ağır küfürlerle kışkırtır. (B) sopayla saldırınca (A) hazırladığı bıçakla onu öldürür.",
+   "s": "(A), meşru savunmaya dayanabilir mi?",
+   "c": [
+    {
+     "x": "Dayanabilir. Saldırıya sebep olan kişi de savunma yapabilir; ölçü saldırının haksız olmasıdır. (B)'nin sopayla saldırması haksızdır ve [[(A)'nın önceki planı değerlendirmede rol oynamaz]].",
+     "d": false,
+     "n": "Planlı kışkırtma bu kuralın istisnasıdır."
+    },
+    {
+     "x": "Dayanamaz. Saldırıya yalnız yol açmış olmak savunmayı engellemez; ama (A) saldırıyı bilerek doğurup savunma örtüsü altında öldürmeyi planlamıştır. Kasten yaratılan sebep korumaz.",
+     "d": true,
+     "n": "Kuralı ve istisnayı ayırıp plana bağlıyor."
+    },
+    {
+     "x": "Dayanamaz. Küfreden kişi ilk haksızlığı yapmıştır; [[saldırıya kendi davranışıyla yol açan hiç kimse meşru savunmadan yararlanamaz]]. (A)'nın planının bulunup bulunmaması sonucu değiştirmez.",
+     "d": false,
+     "n": "Yol açmak tek başına engel değildir (CGK 1990); belirleyici olan plandır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Kaçma ve orantı",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(A)'ya parkta (B) bıçakla saldırır. (A) koşup kaçabilecekken kaçmaz; yerden aldığı sopayla (B)'nin koluna vurup bıçağı düşürür. (B)'nin kolu kırılır.",
+   "s": "(A)'nın fiilini değerlendir.",
+   "c": [
+    {
+     "x": "Hukuka uygundur (25/1). Saldırı haksız ve günceldir. Kaçma yükümlülüğü yoktur. Sopayla kola vurmak bıçaklı saldırıyı defetmeye yeten, ölçülü bir harekettir.",
+     "d": true,
+     "n": "Beş şartı kısa ve eksiksiz uyguluyor."
+    },
+    {
+     "x": "Hukuka aykırıdır. Savunma için [[saldırıdan başka türlü kurtulma imkânının, kaçma dâhil, bulunmaması]] gerekir. (A) kaçabilecekken kavgayı seçmiştir; yalnız haksız tahrik indiriminden yararlanabilir.",
+     "d": false,
+     "n": "Yargıtay ve yazar kaçma yükümlülüğü kabul etmez."
+    },
+    {
+     "x": "Sınır aşılmıştır. (B) yalnız bıçak göstermiş, (A) ise kemik kırmıştır; [[korunan hak ile verilen zarar tartıldığında denge bozulur]]. Bu nedenle 27/1 gereği taksirle yaralama cezası indirilir.",
+     "d": false,
+     "n": "Yararlar kural olarak tartılmaz; araçlar da orantılıdır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Haksızlık ve akıl hastası",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Akıl hastası (B), otobüste bıçakla (A)'ya saldırır. Kapılar kapalıdır, kaçacak yer yoktur. (A), (B)'nin elini bükerek bileğini kırar.",
+   "s": "(A) meşru savunmadan yararlanır mı?",
+   "c": [
+    {
+     "x": "Yararlanamaz. (B) kusur yeteneğinden yoksundur; [[kusursuz kişinin hareketi haksız saldırı sayılmaz]]. (A) ancak zorunluluk hâline dayanabilir, bu nedenle beraat değil ceza verilmesine yer olmadığı kararı çıkar.",
+     "d": false,
+     "n": "Saldırıda kusur aranmaz; haksızlık yeter."
+    },
+    {
+     "x": "Yararlanır. Saldırının haksız olması yeter; saldırganın kusurlu olması aranmaz. Akıl hastasında önce kaçma imkânına bakılır, burada yoktur. Bileği bükmek saldırganı koruyan, ölçülü bir savunmadır.",
+     "d": true,
+     "n": "Kusur aranmadığını ve kaçma istisnasını birlikte yazıyor."
+    },
+    {
+     "x": "Yararlanır. Meşru savunmada kaçma yükümlülüğü hiçbir hâlde yoktur; [[akıl hastasının saldırısında da kaçma imkânı araştırılmaz]]. Kapılar açık olsaydı bile (A) aynı biçimde davranabilirdi.",
+     "d": false,
+     "n": "Çocuk ve akıl hastasında önce kaçma imkânına bakılır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Orantı (meyve hırsızı)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(A), bahçesinden meyve çalan 12 yaşındaki (B)'yi görür. Bağırmadan tüfeğiyle ateş eder ve ağır yaralar.",
+   "s": "(A)'nın mal için meşru savunma savunmasını değerlendir.",
+   "c": [
+    {
+     "x": "Kabul edilmez. Meşru savunma [[yalnız hayat ve vücut bütünlüğü için tanınmıştır]]; malvarlığına yönelik saldırıda kişi polise başvurmakla yetinmelidir. (A) kasten yaralamadan sorumludur.",
+     "d": false,
+     "n": "Mal da korunur; sorun katlanılamaz orantısızlıktır."
+    },
+    {
+     "x": "Kabul edilir. Meyveler götürülürken saldırı günceldir ve [[yararlar arasında hiçbir durumda oran aranmaz]]. Hırsız sonucuna katlanmak zorunda olduğundan ağır yaralama da hukuka uygun sayılır.",
+     "d": false,
+     "n": "Katlanılamaz orantısızlık bu kuralın istisnasıdır."
+    },
+    {
+     "x": "Kabul edilmez. Mal korunan bir haktır ve saldırı günceldir; ama birkaç meyve için ağır yaralama katlanılamaz bir orantısızlıktır. Üstelik saldırgan çocuktur ve uyarı gibi hafif yollar denenmemiştir.",
+     "d": true,
+     "n": "Malı dışlamadan istisnayı doğru yerden kuruyor."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Ders notu · Sınırın aşılması",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Öğrenci sınırın aşılmasını özetliyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Sınırın aşılması için önce meşru savunmanın şartları doğmuş olmalıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Taksirle aşmada, suçun taksirli hâli yoksa ceza verilmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kasten aşan ne 25/1'den ne 27/1'den yararlanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "27/2, rıza ya da kanun hükmünü icrada telaşla sınırı aşan kişiyi de cezasız bırakır.",
+     "d": true,
+     "n": "27/2 yalnız meşru savunma için konmuştur; ötekilerde 27/1'e bakılır."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "kaynak": "Ders notu · Üçüncü kişi ve düzenek",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Öğrenci özel durumları özetliyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Tanımadığın biri için de meşru savunma yapabilirsin.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Önceden kurulan elektrikli düzenek, saldırı anında kurulmadığı için hiçbir durumda meşru savunma sayılmaz.",
+     "d": true,
+     "n": "Düzenek etkisini saldırı anında gösterir; şartları varsa meşru savunma kurallarına tabidir."
+    },
+    {
+     "x": "Saldırgana verilen zarar için tazminat ödenmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Saldırıya uğrayanın istememesi, hayatı söz konusuysa savunmayı engellemez.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "kaynak": "Okul pratiğinden uyarlama · Salondaki hırsız",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Hırsız (H), çaldığı bilgisayarla bahçeden kaçmaktadır. Ev sahibi (A) hemen peşinden koşar ve fırlattığı sopayla onu bacağından yaralar.",
+   "s": "Temel olayda sonuç: (A) meşru savunmadadır (25/1). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(H) bilgisayarı yere bırakıp kaçar, sopa ondan sonra atılır.",
+     "d": true,
+     "n": "Mala saldırı bitmiştir; meşru savunma yoktur, yalnız ölçülü yakalama kalır."
+    },
+    {
+     "x": "(A), (H)'yi bir hafta sonra sokakta görüp döver.",
+     "d": true,
+     "n": "Güncel saldırı yoktur; intikamdır, olsa olsa tahrik."
+    },
+    {
+     "x": "Bilgisayar (A)'nın değil, evde misafir olan arkadaşınındır.",
+     "d": false,
+     "n": "25/1 başkasına ait hakkı da korur; yakınlık aranmaz."
+    },
+    {
+     "x": "(H) saldırıya geçmez, yalnız kaçar.",
+     "d": false,
+     "n": "Malı götürdüğü sürece saldırı malvarlığına karşı sürer."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "kaynak": "Ders notu · Sınırın aşılması",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(B), (A)'yı yere yatırıp boğazını sıkar. (A), yumrukla kurtulabilecekken korku içinde eline geçen makası saplayıp (B)'yi öldürür.",
+   "s": "Temel olayda sonuç: sınır mazur görülebilir korkuyla aşılmıştır, ceza verilmez (27/2). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(A) soğukkanlıdır; “fırsat bu fırsat” diyerek eski husumeti yüzünden bilerek öldürür.",
+     "d": true,
+     "n": "Kasten aşma: ne 27/2 ne 27/1, tam ceza."
+    },
+    {
+     "x": "(B) boğazını bırakıp uzaklaşmış, tekrar saldırmayacağı anlaşılmıştır.",
+     "d": true,
+     "n": "Saldırı bitmiştir; sınır aşımı değil, olsa olsa haksız tahrik."
+    },
+    {
+     "x": "Karanlıkta (B)'nin kim olduğu ve silahlı olup olmadığı anlaşılamamaktadır.",
+     "d": false,
+     "n": "Bu yalnız korkuyu daha anlaşılır kılar; aleyhe sonuç doğurmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t11",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerin hangisinde meşru savunma **mümkündür**?",
+   "c": [
+    {
+     "x": "Depremde kaçarken önündekini iten kişi",
+     "d": false,
+     "n": "Kaynak doğa olayıdır; zorunluluk hâli düşünülür."
+    },
+    {
+     "x": "Kendisine küfredeni yumruklayan kişi",
+     "d": false,
+     "n": "Sözle saldırı; olsa olsa tahrik."
+    },
+    {
+     "x": "Üzerine köpeğini kışkırtan kişiyi iterek kurtulan kişi",
+     "d": true,
+     "n": "Hayvan araçtır; saldıran insandır."
+    },
+    {
+     "x": "Usulüne uygun yakalama yapan polise vuran şüpheli",
+     "d": false,
+     "n": "Yakalama hukuka uygundur; haksız saldırı yoktur."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t12",
+   "kaynak": "Ders notu · Şartlar",
+   "b": "b5",
+   "zor": 3,
+   "olay": "",
+   "s": "Meşru savunma bakımından hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "I yanlış: haksız olması yeter, suç olması aranmaz."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Saldırının ayrıca suç oluşturması gerekir.",
+    "Etkisi şüpheli olan daha hafif aracı denemek zorunlu değildir.",
+    "Araç bakımından orantı aranır, yararlar kural olarak tartılmaz."
+   ]
+  },
+  {
+   "id": "t13",
+   "kaynak": "Ders notu · Karşılaştırma",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Meşru savunma ile zorunluluk hâli için hangisi **yanlıştır**?",
+   "c": [
+    {
+     "x": "Meşru savunma saldırgana, zorunluluk hâli kusursuz üçüncü kişiye yönelir.",
+     "d": false,
+     "n": "Doğru; ilk ayrım budur."
+    },
+    {
+     "x": "Zorunluluk hâlinde yararlar arasında oran aranır.",
+     "d": false,
+     "n": "Doğru; korunan yarar üstün ya da eşit olmalı."
+    },
+    {
+     "x": "İki hâlde de fiil hukuka uygun olduğundan yardım eden cezalandırılmaz.",
+     "d": true,
+     "n": "Zorunluluk hâlinde fiil hukuka aykırı kalır; yardım eden cezalandırılır."
+    },
+    {
+     "x": "Zorunluluk hâlindeki kişiye karşı meşru savunma yapılabilir.",
+     "d": false,
+     "n": "Doğru; fiili hukuka aykırıdır."
+    }
+   ],
+   "tip": "test"
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "kaynak": "Genel tekrar · Soru 13",
+   "b": "b1",
+   "tur": "not",
+   "on": "Meşru savunmanın beş şartı?",
+   "arka": [
+    "Saldırı: **var, güncel, haksız**",
+    "Savunma: **zorunlu, orantılı** (25/1)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "kaynak": "Ders notu · Korunan haklar",
+   "b": "b1",
+   "tur": "not",
+   "on": "Meşru savunmayla hangi haklar korunur?",
+   "arka": [
+    "Hepsi; kanun sınırlamaz: hayat, vücut, cinsel özgürlük, **hürriyet, konut, mal**",
+    "Kendinin ya da **başkasının** hakkı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "kaynak": "Okul Pratiği 3 · Olay III (19.11.2026)",
+   "b": "b1",
+   "tur": "okul",
+   "on": "Saldırganı savunma sınırları içinde yaralayıp gittin; kan kaybından öldü. Sorumluluk?",
+   "arka": [
+    "Yaralama hukuka uygun",
+    "Ağırlıklı görüş: garantör değilsin, **83 yok**",
+    "Yardım ve bildirim yoksa **98/2**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "kaynak": "Genel tekrar · Soru 13",
+   "b": "b2",
+   "tur": "not",
+   "on": "Küfre yumrukla karşılık. Meşru savunma mı?",
+   "arka": [
+    "Hayır; sözle saldırıya savunma yok",
+    "Olsa olsa **haksız tahrik** (29)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b2",
+   "tur": "not",
+   "on": "Saldıran köpeğe zarar verdin. Hangi kurum?",
+   "arka": [
+    "Kendiliğinden saldırı: **zorunluluk hâli**",
+    "Köpek **araç** olarak kullanılıyorsa: meşru savunma"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "kaynak": "Ders notu · CGK 1995",
+   "b": "b2",
+   "tur": "not",
+   "on": "Kurusıkıyla kovalayanı gerçek tabanca sanıp vurdun?",
+   "arka": [
+    "Meşru savunma **var**: gerçek tabanca **görüntüsü** yeter"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b3",
+   "tur": "not",
+   "on": "Saldırı hangi üç hâlde günceldir?",
+   "arka": [
+    "Gerçekleşmesi **muhakkak**",
+    "Başlamış ve **sürüyor**",
+    "Durmuş ama **tekrarı muhakkak**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "b": "b3",
+   "tur": "okul",
+   "on": "Hırsız malla bahçeye kaçarken ona eşya fırlattın?",
+   "arka": [
+    "**Meşru savunma**: mal götürülürken saldırı sürer",
+    "Malı bırakırsa savunma **biter**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "kaynak": "Ders notu · Banu olayı (1. CD 2011)",
+   "b": "b3",
+   "tur": "not",
+   "on": "Aylarca tecavüz eden, “bugün olmazsa yarın” diyen babasını uyurken öldürdü. Sonuç?",
+   "arka": [
+    "Saldırının **tekrarı muhakkak**",
+    "Sınır mazur görülebilir heyecanla aşılmış: **27/2**, ceza yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b4",
+   "tur": "not",
+   "on": "Akıl hastasının saldırısına karşı savunma olur mu?",
+   "arka": [
+    "Evet; saldırıda **kusur aranmaz**",
+    "Ama önce **kaçma** imkânına bakılır (çocukta da)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "b": "b4",
+   "tur": "okul",
+   "on": "Gözcü, hırsızı kurtarmak için ev sahibine taş attı. Savunma mı?",
+   "arka": [
+    "Hayır: meşru savunmaya karşı meşru savunma **olmaz**",
+    "Kasten yaralama (86, 86/3-e; iz varsa 87/1-c)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "kaynak": "Son tekrar · Kart 39",
+   "b": "b4",
+   "tur": "not",
+   "on": "Önce küfreden kişi, saldırıya uğrarsa savunabilir mi?",
+   "arka": [
+    "**Evet**; ölçü karşı saldırının haksızlığı (CGK 1990)",
+    "Kasten kışkırtıp suç **planlayan** yararlanamaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b4",
+   "tur": "not",
+   "on": "İlk ateş eden belli değil. Yargıtay ve yazar?",
+   "arka": [
+    "Yargıtay: 25/1 yok, **29** indirimi",
+    "Yazar: **şüpheden sanık yararlanır**, iki tarafa da 25/1"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b5",
+   "tur": "not",
+   "on": "Kaçabilecekken savunmak?",
+   "arka": [
+    "Meşru savunmadır; **kaçma yükümlülüğü yok** (CGK 1975)",
+    "Karşı görüş: Önder"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b5",
+   "tur": "not",
+   "on": "Orantı nerede aranır, nerede aranmaz?",
+   "arka": [
+    "**Araçlarda** aranır; aynı araç şart değil",
+    "**Yararlarda** kural olarak aranmaz",
+    "İstisna: katlanılamaz orantısızlık (meyve hırsızı)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "kaynak": "Ders notu · Kademeli kullanım",
+   "b": "b5",
+   "tur": "not",
+   "on": "Silahla savunmada önerilen dört basamak?",
+   "arka": [
+    "Göstererek tehdit → uyarı ateşi → ayağa ateş → son çare",
+    "**Mutlak kural değil**: vakit yoksa atlanabilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "kaynak": "Son tekrar · 3.10",
+   "b": "b6",
+   "tur": "not",
+   "on": "Üçüncü kişi lehine savunmanın sınırı?",
+   "arka": [
+    "Yakınlık aranmaz",
+    "Saldırılan **istemiyorsa olmaz**; hayatta isteksizlik önemsiz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "kaynak": "Ders notu · Offendicula",
+   "b": "b6",
+   "tur": "not",
+   "on": "Önceden kurulan düzenek ne zaman meşru savunma sayılır?",
+   "arka": [
+    "Saldırı **anında** kendiliğinden işler",
+    "**Masum üçüncü kişiler** korunmuş, öldürme kastı yok, ölçülü"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "kaynak": "Ders notu · Üçüncü kişinin zararı",
+   "b": "b6",
+   "tur": "not",
+   "on": "Kendini savunurken mermi yoldan geçene geldi?",
+   "arka": [
+    "**Ceza yok**",
+    "Yargıtay: meşru savunma; yazar: **zorunluluk hâli**, tazminat var"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "kaynak": "Son tekrar · 3.15",
+   "b": "b7",
+   "tur": "not",
+   "on": "Meşru savunmada sınır üç türlü aşılır; sonuçları?",
+   "arka": [
+    "Heyecan, korku, telaş: **ceza yok** (27/2)",
+    "Taksir: taksir cezası **1/6–1/3** iner (27/1)",
+    "Kast: **tam ceza**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "kaynak": "Son tekrar · 3.15",
+   "b": "b7",
+   "tur": "not",
+   "on": "27/2'de karar neden beraat değildir?",
+   "arka": [
+    "Fiil hukuka uygun değil, fail **kusursuz**",
+    "**Ceza verilmesine yer olmadığı** (CMK 223/3-c)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "kaynak": "Son tekrar · 3.13, 3.14",
+   "b": "b7",
+   "tur": "not",
+   "on": "Meşru savunmayı komşularından ayıran iki soru?",
+   "arka": [
+    "Kime yöneldi? Saldırgana: 25/1, **masuma: 25/2**",
+    "Saldırı sürüyor mu? Sürüyor: 25/1, **bitmiş: 29**"
+   ],
+   "hatirla": ""
+  }
+ ]
+}

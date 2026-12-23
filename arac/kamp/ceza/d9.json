@@ -1,0 +1,2004 @@
+{
+ "id": "d9",
+ "no": 9,
+ "ad": "Hukuka aykırılık: emir, hak, rıza",
+ "alt": "Tipik bir fiilin hangi sebeple hukuka uygun olduğunu bulup şartlarını tek tek uygulayacak, sınırını gösterebileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "sira": 9,
+ "konular": [],
+ "isinma": {
+  "kanca": {
+   "b": "Komşunun evine izinsiz girdin",
+   "x": "Komşun tatilde. Kapısının altından su sızıyor; mutfak musluğu patlamış. Arıyorsun, telefonu kapalı. Pencereden girip vanayı kapatıyorsun. Konuta rızasız girmek suç. Kimse sana “gir” demedi. Suçlu musun?",
+   "c": "Hayır: komşun olayı bilseydi razı olurdu denebilir; varsayılan rıza fiilini hukuka uygun yapar."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Fiil tipik; hukuka aykırı mı?",
+   "adim": [
+    {
+     "s": "Kanun ya da başka bir hukuk kuralı bu fiile yetki veriyor mu?",
+     "e": "24/1: yetki, kanun çerçevesi, orantı",
+     "h": "devam"
+    },
+    {
+     "s": "Yetkili amirin zorunlu ve hukuka uygun emri var mı?",
+     "e": "24/2: hukuka uygun",
+     "h": "devam"
+    },
+    {
+     "s": "Haksız ve süren bir saldırı mı defediliyor?",
+     "e": "25/1: sonraki durak",
+     "h": "devam"
+    },
+    {
+     "s": "Fail tanınmış bir hakkını sınırı içinde mi kullanıyor?",
+     "e": "26/1: hukuka uygun",
+     "h": "devam"
+    },
+    {
+     "s": "Hak sahibi geçerli rıza verdi mi ya da bilseydi verir miydi?",
+     "e": "26/2 ya da varsayılan rıza",
+     "h": "Hukuka aykırı; sıra kusurda"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "t": "dy",
+    "s": "Tipik bir fiil, bir hukuka uygunluk sebebi bulunmadıkça hukuka aykırı sayılır.",
+    "d": true,
+    "x": "Tipiklik hukuka aykırılığın karinesidir.",
+    "b": "b1",
+    "id": "w1"
+   },
+   {
+    "t": "sec",
+    "s": "Suçüstü yakaladığın hırsıza bir de hakaret ettin. Sonuç?",
+    "o": [
+     "İkisi de hukuka uygun",
+     "Yakalama uygun, hakaret aykırı",
+     "İkisi de aykırı",
+     "Yalnız hakaret uygun"
+    ],
+    "a": 1,
+    "x": "Yalnız doğal bağlantı içindeki hareketler korunur.",
+    "b": "b2",
+    "id": "w2"
+   },
+   {
+    "t": "esle",
+    "s": "Fiili sebebiyle eşleştir",
+    "c": [
+     [
+      "Haciz yapan icra memuru",
+      "Kanun hükmü"
+     ],
+     [
+      "Futbolda faul",
+      "Hakkın kullanılması"
+     ],
+     [
+      "Bisikletini ödünç veren kişi",
+      "Rıza"
+     ],
+     [
+      "Patlayan musluk için eve girme",
+      "Varsayılan rıza"
+     ]
+    ],
+    "x": "Dördü de tipik görünen fiilin neden cezasız kaldığını anlatır.",
+    "b": "b1",
+    "id": "w3"
+   },
+   {
+    "t": "dy",
+    "s": "Sivil bir kişi, suçüstü yakaladığı kişiye kaçmasın diye silah kullanabilir.",
+    "d": false,
+    "x": "CMK 90 yakalamasında sivil silah kullanamaz.",
+    "b": "b3",
+    "id": "w4"
+   },
+   {
+    "t": "bosluk",
+    "s": "Kaçan kişiye karşı ____ kastıyla atış yapılamaz.",
+    "a": "öldürme",
+    "o": [
+     "öldürme",
+     "yakalama",
+     "durdurma"
+    ],
+    "x": "Silah son çaredir; amaç yakalamaktır.",
+    "b": "b3",
+    "id": "w5"
+   },
+   {
+    "t": "sec",
+    "s": "Amir, ruhsatsız silah tutanağını yırtmanı emretti. Yırttın.",
+    "o": [
+     "Sorumlu yalnız amir",
+     "İkiniz de sorumlusunuz",
+     "Kimse sorumlu değil",
+     "Sorumlu yalnız sensin"
+    ],
+    "a": 1,
+    "x": "Konusu suç olan emir hiçbir surette yerine getirilmez (24/3).",
+    "b": "b4",
+    "id": "w6"
+   },
+   {
+    "t": "fazla",
+    "s": "Hangisinde hukuka uygunluk yoktur?",
+    "o": [
+     "Boksta kurala uygun yumruk",
+     "Eldivene demir muşta koymak",
+     "Futbolda kafaların çarpışması",
+     "Duruşmada olayla ilgili somut isnat"
+    ],
+    "a": 1,
+    "x": "Spor yalnız kurallara uygun kaldıkça hakkın kullanılmasıdır.",
+    "b": "b5",
+    "id": "w7"
+   },
+   {
+    "t": "dy",
+    "s": "Rıza fiilden sonra verilirse fiil baştan hukuka uygun olur.",
+    "d": false,
+    "x": "Sonraki onay geçmişe etkili değildir; rıza fiilden önce ya da fiil sırasında verilir.",
+    "b": "b6",
+    "id": "w8"
+   },
+   {
+    "t": "sira",
+    "s": "Rızayı hangi sırayla incelersin?",
+    "o": [
+     "Suç tipi rızanın yokluğunu arıyor mu?",
+     "Rıza veren ehil hak sahibi mi?",
+     "Rıza açıklanmış ve sakat değil mi?",
+     "Hak üzerinde tasarruf edebilir mi?"
+    ],
+    "x": "İlk soruya evet dersen rıza tipikliği kaldırır; ötekiler 26/2'nin şartlarıdır.",
+    "b": "b6",
+    "id": "w9"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Üçüncü unsur: hukuka aykırılık",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hukuka aykırılık fiilin bütün hukuk düzeniyle çatışmasıdır; tipik fiil, bir hukuka uygunluk sebebi yoksa hukuka aykırıdır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Suçta sıra: **tipiklik → hukuka aykırılık → kusur**. Tipiklik, hukuka aykırılığın **karinesidir**. Suç tipi **kural**, hukuka uygunluk sebebi **istisnadır**."
+    },
+    {
+     "t": "p",
+     "x": "Değerlendirme **bütün hukuk düzeni** bakımından yapılır (hukuk düzeninin birliği). Fiil ya uygundur ya değildir; ortası yoktur."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Hukuka uygunluk mu, kusur yokluğu mu?",
+     "sol": "Hukuka uygunluk sebebi",
+     "sag": "Kusuru kaldıran sebep",
+     "sat": [
+      [
+       "Fiil",
+       "Hukuka uygun",
+       "Hukuka aykırı kalır"
+      ],
+      [
+       "Karar",
+       "Beraat",
+       "Ceza verilmesine yer olmadığı"
+      ],
+      [
+       "Karşısında meşru savunma",
+       "Yok",
+       "Var"
+      ],
+      [
+       "İştirakçi",
+       "Cezasız",
+       "Cezalandırılır"
+      ],
+      [
+       "Saldırgana / zarar görene tazminat",
+       "Yok",
+       "Mümkün"
+      ],
+      [
+       "Örnek",
+       "24/1, 25/1, 26",
+       "Bağlayıcı aykırı emir, 25/2"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Ağır basan yarar**: meşru savunma gibi. Daha önemli yarar korunur.",
+      "**Koruma ilgisinin yokluğu**: rıza ve varsayılan rıza. Hak sahibi korunmak istemez."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 24–26",
+     "b": "Hukuka uygunluk sebepleri",
+     "x": "Madde özü: 24 kanun hükmü ve emir, 25/1 meşru savunma, 26 hakkın kullanılması ve ilgilinin rızası."
+    },
+    {
+     "m": "CMK 223/2-d",
+     "b": "Beraat",
+     "x": "Madde özü: fiil sabit olsa da hukuka uygunluk sebebi varsa beraat kararı verilir."
+    }
+   ],
+   "karistirma": [
+    "Hukuka aykırılık **derecelendirilemez**; haksızlık derecelendirilir (öldürmenin haksızlığı daha ağırdır)."
+   ],
+   "kanca": "Biri izin verir, öteki yalnız affeder.",
+   "sinav": "“Hukuka uygunluk sebepleri ile kusuru kaldıran sebepler arasındaki farkları yazın.”",
+   "yokla": {
+    "q": "Kusuru kaldıran sebepte yardım eden neden cezalandırılır?",
+    "c": "Fiil hukuka aykırı kalır; yalnız failin kusuru kalkar."
+   },
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Cezaya engel sebep",
+      "Özelliği"
+     ],
+     "sat": [
+      [
+       "Hukuka uygunluk sebebi",
+       "Fiil tipik ama hukuka uygun"
+      ],
+      [
+       "Kusuru kaldıran sebep",
+       "Failin iradesi etkilenmiş; kusurlu davranamaz"
+      ],
+      [
+       "Şahsi cezasızlık sebebi",
+       "Fiil tipik ve aykırı; failin kişisel durumu nedeniyle ceza yok"
+      ],
+      [
+       "Cezalandırılabilme şartı",
+       "Kusur ve aykırılıkla ilgisiz objektif engel"
+      ],
+      [
+       "Kovuşturma şartı",
+       "Suç oluşmuş; dava için ayrıca aranır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Haksızlık için **hareketin haksızlığı** yeter; neticenin haksızlığı ayrıca aranmaz. Teşebbüste neticenin haksızlığı bulunmadığından ceza indirilir."
+    },
+    {
+     "t": "p",
+     "x": "Suç tipindeki “**hukuka aykırı olarak**” sözü çoğunlukla yalnız hâkimi uyarır; kastın bunu kapsaması gerekmez (124/1, 136/1). Nadiren suçun unsurudur; o zaman kast onu da kapsamalıdır (123: “hukuka aykırı başka bir davranış”)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_9",
+     "ad": "Hukuka aykırılık unsuru"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Bütün sebeplerin ortak kuralları",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hukuka uygunluk sebebi sınırlı sayıda değildir, bilerek kullanılmalıdır ve karşısında ne meşru savunma ne iştirak ne tedbir bulunur.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kural",
+      "Ne demek?"
+     ],
+     "sat": [
+      [
+       "**Sınırlı sayıda değil**",
+       "Fail lehine olduğu için **kıyas yasağına** takılmaz; örf ve âdetle genişleyebilir"
+      ],
+      [
+       "**Derecesi yok**",
+       "Sebep ya vardır ya yoktur; birden çok sebep yan yana olabilir"
+      ],
+      [
+       "**Bilinç** gerekir (yazar)",
+       "Fail sebebin varlığını bilerek davranmalı"
+      ],
+      [
+       "**Kasten yaratılamaz**",
+       "Hileli saldırıya “açık çek” verilmez"
+      ],
+      [
+       "**Doğal bağlantı**",
+       "Yalnız uygun fiile bağlı hareketler korunur"
+      ],
+      [
+       "**Karşısında savunma olmaz**",
+       "Meşru savunmaya karşı meşru savunma yok; **sınır aşılırsa** var"
+      ],
+      [
+       "**İştirak ve tedbir yok**",
+       "40/1 hukuka aykırı fiil arar; güvenlik tedbiri de uygulanmaz"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Pusu kurup düşmanını öldürdün. Sonradan anlaşıldı ki o an başkasına ateş etmek üzereydi. Savunma bilincin yoktu: yazara göre yararlanamazsın."
+    },
+    {
+     "t": "ornek",
+     "x": "Ruhsatsız silahla kendini savundun: öldürme hukuka uygun, **ruhsatsız silah taşıma** hukuka aykırıdır."
+    },
+    {
+     "t": "p",
+     "x": "**Yanılgı**: sebebin şartlarında hata **TCK 30/3**'e tabidir. Hata **kaçınılmaz** olmalıdır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 40/1",
+     "b": "Bağlılık kuralı",
+     "x": "Madde özü: iştirak için kasten ve hukuka aykırı işlenmiş bir fiil gerekir."
+    },
+    {
+     "m": "TCK 30/3",
+     "b": "Sebepte yanılgı",
+     "x": "Madde özü: ceza sorumluluğunu kaldıran ya da azaltan nedenlerin şartlarında kaçınılmaz hataya düşen bundan yararlanır."
+    }
+   ],
+   "karistirma": [
+    "Zorunluluk hâline karşı meşru savunma **mümkündür**; çünkü o yalnız kusuru kaldırır."
+   ],
+   "kanca": "Uygun fiile karşı savunma yok, ortak yok, tedbir yok.",
+   "sinav": "“Hukuka uygunluk sebeplerinin ortak özelliklerini açıklayın.”",
+   "yokla": {
+    "q": "Hırsızı linç etmeye kalkan kalabalığa karşı hırsız kendini savunabilir mi?",
+    "c": "Evet; yakalama yetkisinin sınırı aşılmıştır."
+   },
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Bilinç konusunda görüş",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Objektif görüş (Önder, Demirbaş)",
+       "Bilinç olmasa da sorumluluk yok"
+      ],
+      [
+       "Sübjektif unsur görüşü (yazar)",
+       "Bilinç yoksa yararlanamaz"
+      ],
+      [
+       "Üçüncü görüş (Wessels/Beulke)",
+       "Bilinç yoksa yalnız teşebbüs"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hukuka uygun hareket eden kişiyi **araç** olarak kullanan **dolaylı fail** olabilir.",
+      "Müşteriye zorla bulaşık yıkatmak isteyen lokantacıya direnmek hukuka uygundur; lokantacı yalnız kimlik tespiti ya da polise teslim için tutabilir.",
+      "Salatalık koparan çocuğu yakalamak uygun, zincirle bağlayıp köye getirmek yaralamadır (8. CD 1978).",
+      "Hasmını savunmaya zorlayan kişi, onun karşı atışına yeniden ateş ederse meşru savunmada değildir (1. CD 2000)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sebebi kendi kastıyla hazırlayan yararlanamaz. Ama yalnız kusuruyla saldırıya yol açmış olmak savunmayı kendiliğinden engellemez (sonraki durak)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_9",
+     "ad": "Ortak özellikler"
+    },
+    {
+     "p": "ceza-k3_15",
+     "ad": "Yanılma"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Kanun hükmünü icra, yakalama ve silah",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kanun hükmünü icra (24/1) için kişi yetkili olmalı, kanunun çerçevesinde kalmalı ve orantılı davranmalıdır.",
+   "blocks": [
+    {
+     "t": "ol",
+     "items": [
+      "**Yetki**: görev belirli kişilere verilmişse yalnız onlar yararlanır (haciz yapan icra memuru).",
+      "**Kanun çerçevesi**: “kanun” burada **hukuk kuralı** demektir. **Yönetmelik** de olur; dinî ya da ahlaki norm olmaz.",
+      "**Orantılılık**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Örnekler: tutuklama, arama, el koyma, haciz, bilirkişilik, şikâyet, disiplin soruşturması. Avukatın sır saklama yükümlülüğü gereği müvekkilinin yerini bildirmemesi de böyledir."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Yakalama ile meşru savunma",
+     "sol": "CMK 90 yakalaması",
+     "sag": "Meşru savunma",
+     "sat": [
+      [
+       "Kim?",
+       "Suçüstünde herkes",
+       "Saldırıya karşı herkes"
+      ],
+      [
+       "Sivilin silahı",
+       "Kullanamaz",
+       "Kullanabilir"
+      ],
+      [
+       "Ağır yaralama, öldürme",
+       "Yok",
+       "Şartları varsa mümkün"
+      ],
+      [
+       "Amaç",
+       "Yetkililere teslim",
+       "Saldırıyı defetmek"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kolluğun silahı** (PVSK 16): zor **kademeli** artar, silah **son çaredir**. Hâller:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**meşru savunma** kapsamında",
+      "kuvvetle **kırılamayan direnişi** kırmak için",
+      "hakkında karar ya da yakalama emri bulunan ya da **suçüstü** şüphelisini yakalamak için",
+      "**molotof** ve benzeri silahla saldıranı etkisiz kılmak için"
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kaçana karşı **öldürme kastıyla** atış yapılamaz; **saldırgana** yapılabilir."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 24/1",
+     "b": "Kanun hükmünü yerine getirme",
+     "x": "Madde özü: kanun hükmünü yerine getiren kişiye bu fiilinden dolayı ceza verilmez."
+    },
+    {
+     "m": "CMK 90/1",
+     "b": "Herkesin yakalaması",
+     "x": "Madde özü: suç işlerken rastlanan ya da suçüstü kaçan kişiyi herkes geçici olarak yakalayabilir."
+    },
+    {
+     "m": "PVSK 16",
+     "b": "Zor ve silah",
+     "x": "Madde özü: direnişe göre kademeli artan kuvvet; silah yalnız sayılan hâllerde ve ölçülü."
+    }
+   ],
+   "karistirma": [
+    "Yakalama hakkı yalnız yakalamaya izin verir; kaçanı öldürerek durdurmak hukuka aykırıdır (CGK 2005)."
+   ],
+   "kanca": "Yetki, çerçeve, ölçü.",
+   "sinav": "Okul pratiği: hırsızı tutan yoldan geçenler hürriyetten yoksun kılmadan sorumlu mu?",
+   "yokla": {
+    "q": "Polis dur ihtarına uymayan silahsız kişiyi ensesinden vurursa?",
+    "c": "24/1 yok; PVSK 16'daki hâllerin hiçbiri bulunmuyorsa hukuka aykırıdır."
+   },
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Karar",
+      "Olay",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "1. CD 2014",
+       "Direnmeyen, başka yolla yakalanabilecek kişi ensesinden vurulur",
+       "87/4"
+      ],
+      [
+       "1. CD 2002",
+       "Firari askere dur ihtarı, havaya atış, sonra atış emri",
+       "Emri veren sorumsuz; vuranın durumu ayrı"
+      ],
+      [
+       "1. CD 2001",
+       "Kaçan örgüt mensubuna mevzuata uygun ateş",
+       "24/1"
+      ],
+      [
+       "19. CD 2015",
+       "Yaralı kızını acile yetiştirirken hız ihlali",
+       "Yönetmelikteki geçiş üstünlüğü gözetilmeli"
+      ],
+      [
+       "3. CD 2015",
+       "Ödemeden kaçan sarhoş sürücüye 4–5 el ateş",
+       "Tekere ateş edilmemiş: sınır aşılmış"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Üçüncü kişiyi tehlikeye sokacaksa silah kullanılmaz; çocuğa karşı kullanmamaya gayret edilir.",
+      "AİHM: başka çare yoksa ve şartlar çok katı yorumlanarak (Jordan). ABD: silahsız ve tehlikesiz kaçana öldürücü ateş olmaz (Garner).",
+      "Yazar AY 17/son'u eleştirir: saldırı yokken öldürme yetkisi yaşam hakkına aykırıdır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Şikâyet ve ihbar**: elinde **emare** bulunan kişinin suçlaması, sonradan doğru çıkmasa da hukuka uygundur. Haklı gösterecek hiçbir olgu yoksa ya da hak kasten kötüye kullanılmışsa koruma kalkar. Hak arama **meşru vasıta ve yollarla** yapılır (AY 36)."
+    },
+    {
+     "t": "p",
+     "x": "**Devletin piyangosu**: kumar için yer ve imkân sağlamak suçtur (228); piyangoyu düzenleyen kanun bu suç bakımından hukuka uygunluk sebebidir."
+    },
+    {
+     "t": "p",
+     "x": "Suçüstü ya da soruşturma yokken soyut bir telefon ihbarıyla 20 saat gözaltında tutmak hürriyetten yoksun kılmadır (4. CD 2003): sebep hiç yoksa sınırın aşılması da konuşulmaz."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_9",
+     "ad": "Kanun hükmünü icra ve silah kullanma"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Amirin emri: üç ihtimal",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Emir hukuka uygunsa astın fiili de uygundur; aykırı ama bağlayıcıysa yalnız kusuru kalkar; konusu suçsa ast da sorumludur.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Emir",
+      "Astın durumu",
+      "Emri veren"
+     ],
+     "sat": [
+      [
+       "Yetkili, zorunlu, **hukuka uygun**",
+       "Fiil **hukuka uygun**: beraat",
+       "Sorumsuz"
+      ],
+      [
+       "**Aykırı ama bağlayıcı**",
+       "Fiil aykırı, **kusur yok**: ceza verilmesine yer yok (CMK 223/3-b)",
+       "**Sorumlu**"
+      ],
+      [
+       "**Konusu suç** (24/3)",
+       "**Sorumlu**; emir hiçbir surette yapılmaz",
+       "Sorumlu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Şartlar: kamu hukuku ilişkisinde bir **emir**, **yetkili** amir, **görev gereği zorunlu** olma, konunun **suç olmaması**."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Emri aykırı bulan memur",
+     "adim": [
+      {
+       "b": "Bildir",
+       "x": "Aykırılığı amirine söyler"
+      },
+      {
+       "b": "Yazılı ısrar",
+       "x": "Amir yazıyla yenilerse yerine getirir"
+      },
+      {
+       "b": "Sınır",
+       "x": "Konusu suçsa yine yapmaz"
+      },
+      {
+       "b": "Sorumluluk",
+       "x": "Yazılı ısrarda amirindir"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Emir hukuka uygun, ama **ast sınırı aştıysa** sorumlu olan **asttır**. Emri veren, aşmadan sorumlu tutulmaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 24/2",
+     "b": "Emri yerine getirme",
+     "x": "Madde özü: yetkili merciin verdiği, görev gereği zorunlu emri uygulayan sorumlu olmaz."
+    },
+    {
+     "m": "TCK 24/3–4",
+     "b": "Suç oluşturan emir",
+     "x": "Madde özü: konusu suç olan emir yerine getirilmez; getiren de veren de sorumludur. Denetim kanunla engellenmişse yalnız emri veren sorumludur."
+    },
+    {
+     "m": "AY 137",
+     "b": "Kanunsuz emir",
+     "x": "Madde özü: memur aykırılığı bildirir; üst yazıyla yenilerse yerine getirir ve sorumlu olmaz. Konusu suçsa yerine getirmez."
+    }
+   ],
+   "karistirma": [
+    "24/2 iki hâli açıkça ayırmaz; ayrım **yorumla** yapılır. Bağlayıcı aykırı emir hukuka uygunluk sebebi **değildir**."
+   ],
+   "kanca": "Uygun emir aklar, aykırı emir mazur gösterir, suç emri ikinizi de yakar.",
+   "sinav": "“24/2 hukuka uygunluk sebebi mi, kusuru kaldıran sebep mi?”",
+   "yokla": {
+    "q": "Bağlayıcı ama aykırı emirde neden beraat verilmez?",
+    "c": "Fiil hukuka aykırı kalır, yalnız astın kusuru kalkar; karar CMK 223/3-b'dir."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Özel hukuktaki patronun ya da dinî önderin sözü bu anlamda emir değildir.",
+      "Amir yer, konu ve zaman bakımından yetkili olmalı; memur bunu araştırmakla yükümlüdür.",
+      "PVSK 2/III: polise verilen sözlü emir derhâl yerine getirilir, yazı istenemez; sorumluluk amirindir. Emir suçsa yine yapılmaz."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Emniyet amiri istedi diye ruhsatsız silah tutanağını yırtıp silahı geri veren polis görevi kötüye kullanmadan sorumludur (4. CD 1998)."
+    },
+    {
+     "t": "p",
+     "x": "Kusur boyutu (bağlayıcı aykırı emir) vize kapsamının dışındadır. Burada yalnız ayrımı kurabilmen için duruyor."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_9",
+     "ad": "Hukuka uygun emir"
+    },
+    {
+     "p": "ceza-k3_13",
+     "ad": "Aykırı ama bağlayıcı emir"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Hakkın kullanılması",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hakkını kullanana ceza verilmez (26/1); hak hukuken tanınmış ve doğrudan kullanılabilir olmalı, kendi sınırı içinde kalmalıdır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kaynak: kanun, tüzük, yönetmelik ya da **düzenlenmiş bir meslek**. Hak ancak bir **mercie başvurarak** kullanılabiliyorsa 26/1 işlemez. Kamu görevlisinde eylem **görev kapsamında** olmalı; işkence asla değildir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hak",
+      "Nerede biter?"
+     ],
+     "sat": [
+      [
+       "**Haber verme**",
+       "**Gerçeklik, güncellik, kamu yararı, düşünsel bağ**"
+      ],
+      [
+       "**İddia ve savunma** (128)",
+       "İsnat **gerçek ve somut vakıaya** dayanmalı, **uyuşmazlıkla bağlantılı** olmalı"
+      ],
+      [
+       "**Eğitim**",
+       "Amaç, gereklilik, keyfî olmama; **dövme** yazara göre hiç yok"
+      ],
+      [
+       "**Spor**",
+       "**Kurallara uygunluk**: faul cezasız, yumruk cezalı"
+      ],
+      [
+       "**Eleştiri, sanat, bilim**",
+       "Kötüye kullanma; küçültücü değer yargısı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Gerçeklik** mutlak doğruluk değildir: olayın haber verildiği **andaki beliriş biçimine** uygunluktur. Burada yanılgıya **30/3** uygulanır."
+    },
+    {
+     "t": "ornek",
+     "x": "“Devlet hazinesini talan şebekesi” başlığı: haber gerçek ve güncel olsa da düşünsel bağ bozulmuştur, hukuka aykırıdır (4. CD 1998)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 26/1",
+     "b": "Hakkın kullanılması",
+     "x": "Madde özü: hakkını kullanan kimseye ceza verilmez."
+    },
+    {
+     "m": "TCK 128",
+     "b": "İddia ve savunma dokunulmazlığı",
+     "x": "Madde özü: yargı ya da idare önündeki başvuru, iddia ve savunmada gerçek ve somut vakıaya dayanan, uyuşmazlıkla bağlantılı isnat cezasızdır."
+    },
+    {
+     "m": "TCK 232/2",
+     "b": "Disiplin yetkisi",
+     "x": "Madde özü: terbiye hakkından doğan disiplin yetkisini kötüye kullanan cezalandırılır."
+    }
+   ],
+   "karistirma": [
+    "128 **hakaret ve iftira** içindir; **tehdit** bu korumadan yararlanmaz.",
+    "“Diyorlar ki” demek ya da haberin başka yerde yayımlanmış olması gazeteciyi kurtarmaz."
+   ],
+   "kanca": "Haber: gerçek, güncel, kamuya yararlı, ölçülü.",
+   "sinav": "“Haber verme hakkının ölçütlerini yazıp olaya uygulayın.”",
+   "yokla": {
+    "q": "Yargıtay ile yazar “bir tokat”ta nasıl ayrılır?",
+    "c": "Yargıtay evden kaçan 16 yaşındaki kıza atılan bir tokatı tedip hakkı saydı; yazar dövmenin hiçbir türünü kabul etmez."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Dövme tartışması**: yazar MK 339–340'a, eski MK 267'nin kaldırılmasına ve İHAM'ın Tyrer kararına (okulda sopa, md. 3 ihlali) dayanır. Yargıtay da öğretmenin cetvel, tekme ve tokatını sınır aşımı sayar (4. CD 2012)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Savunma örtüsü altında hakaret edilemez. Tanığa “şerefsizlik yapıyorsun” demek Yargıtay'a göre 128 içinde, yazara göre sınır dışıdır (4. CD 2015).",
+      "Hırsızlıkta kullandığı kamyonetin çalındığını ihbar eden sanık savunma hakkı içindedir; suç uydurma oluşmaz (16. CD 2016).",
+      "Halka mal olmuş kişide güncellik geniş yorumlanır.",
+      "Uydurma haber **hakaret** (125), öteki şartlar da varsa **iftira** (267) olabilir.",
+      "Soruşturma, haber verme sınırları aşılmadan haber yapılabilir (285/6).",
+      "Bankanın kredi isteyen hakkında araştırma yapması ticari faaliyet hakkıdır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**226/7**: müstehcenlik hükümleri bilimsel esere uygulanmaz. Sanat ve edebiyat eserinde iki koşul vardır: üçüncü fıkra hariç ve çocuklara ulaşması engellenmiş olacak."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_11",
+     "ad": "Hakkın kullanılması"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "İlgilinin rızası",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Suç tipi rızanın yokluğunu arıyorsa rıza tipikliği kaldırır; aramıyorsa ancak 26/2'nin şartları varsa hukuka aykırılığı kaldırır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki rıza",
+     "sol": "Tipikliği kaldıran",
+     "sag": "26/2 rızası",
+     "sat": [
+      [
+       "Örnek",
+       "116 konut, 141 hırsızlık",
+       "Malvarlığı, şeref"
+      ],
+      [
+       "Fiil",
+       "Tipik bile değil",
+       "Tipik ama hukuka uygun"
+      ],
+      [
+       "Ehliyet",
+       "İsteme yeteneği yeter",
+       "Rıza ehliyeti şart"
+      ],
+      [
+       "Var sanma",
+       "30/1: kast yok",
+       "30/3: hata kaçınılmaz olmalı"
+      ],
+      [
+       "Var olanı yok sanma",
+       "İşlenemez suç",
+       "Yararlanamaz"
+      ]
+     ]
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Ehliyet**: rıza veren **hak sahibi** olmalı ve vazgeçmenin anlamını kavramalı. **12 yaşından küçük** ehil değildir; 12–18 arası somut olaya bakılır.",
+      "**Açıklama**: açık ya da **örtülü**; **cebir, tehdit** ve hileden arınmış; fiilden **önce** ya da fiil sırasında. **Geri alınırsa** o andan sonrası hukuka aykırıdır.",
+      "**Konu**: kişinin **mutlak tasarruf** edebildiği hak."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hak",
+      "Rıza"
+     ],
+     "sat": [
+      [
+       "Malvarlığı, şeref",
+       "**Geçerli** (sınırlarıyla)"
+      ],
+      [
+       "**Yaşam**",
+       "Başkasına devredilemez; **ötanazi kasten öldürmedir**"
+      ],
+      [
+       "Vücut",
+       "Öğretide sınırlı; yazar: ahlak ve adaba aykırı değilse"
+      ],
+      [
+       "Aile düzeni, **devlet ve toplum** yararı",
+       "**Geçersiz**"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TCK 26/2",
+     "b": "İlgilinin rızası",
+     "x": "Madde özü: kişinin üzerinde mutlak surette tasarruf edebileceği hakkına ilişkin, açıkladığı rıza çerçevesinde işlenen fiilden ceza verilmez."
+    },
+    {
+     "m": "TCK 116, 141",
+     "b": "Rızasızlığı arayan suçlar",
+     "x": "Madde özü: konuta rızaya aykırı girme; malı zilyedin rızası olmadan alma."
+    }
+   ],
+   "karistirma": [
+    "Rıza sanıp eve giren: kast yok (30/1). Rıza sanıp komşunun ağacını kesen: ancak hatası **kaçınılmazsa** kurtulur (30/3)."
+   ],
+   "kanca": "Ehil, açık, elinde olan hak.",
+   "sinav": "Okul pratiği: “Hasta yakınının rızası doktoru kurtarır mı?”",
+   "yokla": {
+    "q": "7 yaşındaki çocuk bisikletini arkadaşına verdi. Hırsızlık mı?",
+    "c": "Hayır; 141'de rıza tipikliği kaldırır, isteme yeteneği yeter."
+   },
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Hile ya da hata",
+      "Rıza (yazar)"
+     ],
+     "sat": [
+      [
+       "Kan bağışında para ödenecek sanma",
+       "Geçerli: hukuksal değerle ilgisiz"
+      ],
+      [
+       "Evlenme vaadi",
+       "Geçerli: aynı neden"
+      ],
+      [
+       "Hukuksal değere ilişkin hile",
+       "Geçersiz"
+      ],
+      [
+       "“Çocuğun kör olacak” yalanıyla kornea bağışlatma",
+       "Geçersiz: zaruret benzeri baskı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Başka görüş: **her türlü** hata ve hile rızayı geçersiz kılar. Cebir ve tehditte tartışma yoktur, rıza geçersizdir."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Yargıtay 15 yaşından büyüklerin rıza ehliyetini kabul eder (5. CD 2006). Açıkça akıl hastası 17 yaşındaki kişinin rızası geçersizdir.",
+      "Birden çok mağdurda razı olmayanlar bakımından suç oluşur.",
+      "Çocuklara acıyıp ses çıkarmayan dükkâncıda örtülü rıza vardır; suçüstü yakalatmak için susan dükkâncıda yoktur.",
+      "Sarhoş sürücünün aracına **bilerek** binen riski üstlenir; yalnız araca binmek rıza değildir.",
+      "Havadaki uçak, istasyon dışındaki tren: rıza istisnaen geri alınamaz.",
+      "Konutta yetki **oturanındır**; mal sahibi olmak girme hakkı vermez. Hileyle alınan izin geçersizdir (2. CD 2008)."
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Şeref**: özünden, yani sürekli hakarete vazgeçilemez; görevi nedeniyle kamu görevlisine hakarette rıza geçersizdir.",
+      "**Hürriyet**: köleliğe rıza olmaz (MK 23); alkolü bırakmak için evde tutulmaya rıza geçerlidir.",
+      "**Cinsel özgürlük**: 103, 104, 225, 226 ve 227'de rızanın değeri yoktur.",
+      "**Yaralama**: CGK 2005 rızayı hukuka uygunluk sebebi saymadı; yazar şikâyete bağlı basit yaralamada kabul eder.",
+      "**Kendi binasının** çökmesine rıza (170), yalan tanıklıkta ve özel belgede sahtecilikte rıza geçersizdir.",
+      "**Kolluk aramasına rıza**: Danıştay her zaman sakat sayar; yazar hakları hatırlatılmış kişinin özgür davetini geçerli bulur, delil yine kullanılamaz."
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_11",
+     "ad": "Rıza"
+    },
+    {
+     "p": "ceza-k3_3",
+     "ad": "Konut ve hırsızlıkta rıza"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Varsayılan rıza, tıp ve yükümlülüklerin çatışması",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Kanunda yazmayan iki sebep: kişi bilseydi razı olurdu denebilen fiil ve iki kurtarma görevinden birini yapabilen kişinin ihmali.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Varsayılan rıza**: hak sahibi olayı bilmez ya da açıklama yapamaz. Hâkim “**bilseydi razı olurdu**” diyebiliyorsa fiil hukuka uygundur. **Zımni rızada** ise irade **vardır**, davranışla gösterilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tıbbi müdahalenin şartı",
+      "Yoksa"
+     ],
+     "sat": [
+      [
+       "**Hekim** olma",
+       "Kast"
+      ],
+      [
+       "**Endikasyon** (tıbbi gereklilik, AY 17/2)",
+       "Kast"
+      ],
+      [
+       "**Aydınlatılmış rıza**",
+       "Kast"
+      ],
+      [
+       "Tıbba uygun **özen**",
+       "**Taksir**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hâkim görüş müdahaleyi **hakkın kullanılmasıyla** açıklar; yazar **hastanın rızasını** ana unsur sayar."
+    },
+    {
+     "t": "p",
+     "x": "**Yükümlülüklerin çatışması**: yalnız **ihmali suçlarda**. İki hareket yükümlülüğünden biri yapılabiliyorsa **üstün** olan, **eşitse** herhangi biri yeter."
+    },
+    {
+     "t": "ornek",
+     "x": "Kayık batıyor; K yüzme bilmeyen eşini değil arkadaşını kurtarıyor. Yazar: iki yaşam eşittir, K hukuka uygun davranmıştır. Karşı görüş: garantörlük üstündür, eşini kurtarmalıydı."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 17/2",
+     "b": "Vücut bütünlüğü",
+     "x": "Madde özü: tıbbi zorunluluk ve kanunda yazılı hâller dışında vücut bütünlüğüne dokunulamaz."
+    }
+   ],
+   "karistirma": [
+    "Yargıtay varsayılan rızaya çoğu kez “**zımni rıza**” der (sütçü, postacı, gazeteci).",
+    "Yükümlülüklerin çatışması icrai suçta olmaz."
+   ],
+   "kanca": "Bilmiyor ama isterdi: varsayılan. Biliyor ve susuyor: zımni.",
+   "sinav": "Okul pratiği: betondan iterek kurtarmada varsayılan rızayı yaz.",
+   "yokla": {
+    "q": "Hekimde hangi şartın yokluğu taksire götürür?",
+    "c": "Özen; ilk üç şartın yokluğu kast sorumluluğu doğurur."
+   },
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Sebep"
+     ],
+     "sat": [
+      [
+       "Unutulmuş gazlı bezi başka ameliyatta çıkarmak",
+       "Varsayılan rıza"
+      ],
+      [
+       "Boğulanı kurtarırken ağır yaralamak",
+       "Varsayılan rıza"
+      ],
+      [
+       "Dayısının telefonunu yakınlığa güvenip kullanmak",
+       "Yargıtay: örtülü izin düşüncesi"
+      ],
+      [
+       "Randevu alıp jinekoloğa giden hasta",
+       "Zımni rıza"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Varsayılan rızayı reddedenler (Özgenç; Koca/Üzülmez) “varsayımla hüküm kurulmaz” der; kanun hükmü ya da hakkın kullanılmasına gider.",
+      "Hekim olmayan kişide ek şart: hekime ulaşma imkânının yokluğu ya da müdahalenin önemsizliği.",
+      "Hastayı iyileştirme amacı **kastı kaldırmaz**; fiil tipiktir, hukuka uygunluk sebebiyle cezasız kalır.",
+      "Çatışmada önce tehlikedeki yarara, sonra tehlikenin yakınlığına bakılır. İki çocuğundan birini kurtarabilen baba sorumlu değildir."
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "ceza-k3_11",
+     "ad": "Varsayılan rıza, tıbbi müdahale, yükümlülükler"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "b": "b3",
+   "tur": "okul",
+   "baslik": "Yoldan geçenler hırsızı tutuyor",
+   "olay": "Gece (A)'nın evinden eşya çalan (H) bahçeye kaçar. Gözcü (G), (H)'yi kurtarmak için (A)'ya taş atar. Sokaktan geçen (M) ve (N), (H) ile (G)'yi yakalar, hemen polisi arar ve ekipler gelene kadar tutar.",
+   "sorular": [
+    {
+     "s": "(M) ve (N) kişiyi hürriyetinden yoksun kılmadan sorumlu mudur?",
+     "dikkat": "Tutarken dövselerdi yakalama uygun, dövme hukuka aykırı olurdu.",
+     "kural": "Suç işlerken rastlanan ya da suçüstü kaçan kişiyi **herkes** geçici olarak yakalayabilir (CMK 90/1). Bu, kanun hükmünü yerine getirmedir (24/1).",
+     "uygula": "(H) ve (G) suçüstüdür, kaçma olasılıkları vardır. (M) ve (N) hemen polisi aramış, yalnız ekipler gelene kadar tutmuştur; yetki, çerçeve ve ölçü tamamdır.",
+     "sonuc": "109'un tipi gerçekleşse de fiil **hukuka uygundur**; ceza verilmez."
+    }
+   ],
+   "akil": "Yakala, ara, teslim et; fazlası suç."
+  },
+  {
+   "id": "h2",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b6",
+   "tur": "okul",
+   "baslik": "Abinin “fişini çekseniz” sözü",
+   "olay": "(A) yoğun bakımda bilinçsizdir. Abisi (K), doktor (D)'ye “fişini çekseniz” der; (D) reddeder. Saatler sonra cihaz arızalanır; (D) acıyarak yedek oksijeni bilerek açmaz. (A) başkasınca kurtarılır.",
+   "sorular": [
+    {
+     "s": "(K)'nın rızası ya da (D)'nin merhameti fiili hukuka uygun yapar mı?",
+     "dikkat": "",
+     "kural": "Rıza yalnız hak sahibinin **mutlak tasarruf edebileceği** hakta geçerlidir (26/2).",
+     "uygula": "Hak sahibi (A)'dır, (K) değil. Üstelik yaşam başkasına devredilemez; (A) istese bile sonuç değişmezdi. Merhamet yalnız bir saiktir.",
+     "sonuc": "Hukuka uygunluk yoktur. (D) ihmali davranışla öldürmeye teşebbüsten sorumludur (82/1-e, 83, 35). (K)'nın önerisi reddedildiği ve kastı sonraki fiili kapsamadığı için suçu yoktur."
+    }
+   ],
+   "akil": "Yanlış kişi, yanlış hak: rıza iki kez geçersiz."
+  },
+  {
+   "id": "h3",
+   "kaynak": "Okul Pratiği 5 · Olay IV (24.11.2026)",
+   "b": "b7",
+   "tur": "okul",
+   "baslik": "Betondan iterek kurtarma",
+   "olay": "Üst kattan kopan beton (B)'nin başına düşmektedir. Uyaracak vakti olmayan (A), (B)'yi sertçe iter. Beton sıyırıp geçer; (B)'nin köprücük kemiği kırılır.",
+   "sorular": [
+    {
+     "s": "Netice isnat edilseydi bile (A) hangi sebeplerle cezasız kalırdı?",
+     "dikkat": "Sırayı bozma: önce isnat, sonra hukuka uygunluk.",
+     "kural": "Hak sahibi olayı bilseydi razı olurdu denebiliyorsa **varsayılan rıza** vardır. Ayrıca başkasını ağır ve muhakkak tehlikeden kurtaran fiil 25/2'ye girebilir.",
+     "uygula": "(B) tehlikeyi görmemiş, rıza açıklayamamıştır. Kemik kırığını ölüme tercih edeceği kuvvetle varsayılır.",
+     "sonuc": "(A)'ya ceza verilmez. Okul çözümünün **ilk** gerekçesi ise riskin azaltılmasıdır: netice zaten isnat edilmez."
+    }
+   ],
+   "akil": "Bilseydi “it beni” derdi."
+  },
+  {
+   "id": "h4",
+   "kaynak": "Okul Pratiği 3 · Metin sorusu (10.11.2026)",
+   "b": "b6",
+   "tur": "okul",
+   "baslik": "Rızasızlığı arayan suçlar",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "116, 133 ve 141'de rızanın işlevi nedir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Suç",
+       "Kanunun aradığı",
+       "Rıza varsa"
+      ],
+      "sat": [
+       [
+        "116 konut",
+        "Rızaya aykırı girme ya da çıkmama",
+        "Tipik değil"
+       ],
+       [
+        "133/1 konuşma",
+        "Taraflardan birinin rızası olmaksızın dinleme, kayıt",
+        "Bir taraf razıysa 133/1 yok"
+       ],
+       [
+        "141 hırsızlık",
+        "Zilyedin rızası olmadan alma",
+        "Tipik değil"
+       ]
+      ]
+     },
+     "cevap": [
+      "Üçünde de rızasızlık **tipik unsurdur**; 26/2'ye gitmeden tipiklikte bitirirsin.",
+      "116'da ölçü mülkiyet değil fiilî kullanımdır: ev sahibi de kiracının rızasına aykırı giremez.",
+      "133/1'de fail konuşmaya katılmayan üçüncü kişidir; katılanın kaydı 133/2'dedir."
+     ]
+    }
+   ],
+   "akil": "Maddede “rıza” yazıyorsa önce tipiklik."
+  },
+  {
+   "id": "h5",
+   "kaynak": "Ders notu · Ortak özellikler",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Kaçan müşteri ve taksici",
+   "olay": "Ücreti ödemeden kaçan (M)'yi taksici (T) kolunu bükerek durdurur. Polisi beklerken ona ağır hakaretler eder.",
+   "sorular": [
+    {
+     "s": "(T)'nin iki fiilini hukuka aykırılık yönünden değerlendir.",
+     "dikkat": "",
+     "kural": "Sebepler yan yana bulunabilir. Yalnız hukuka uygun fiille **doğal bağlantı** içindeki hareketler korunur.",
+     "uygula": "Alıkoymada CMK 90 yakalaması ile mal için meşru savunma birlikte vardır. Hakaret ne yakalama ne savunma için gereklidir.",
+     "sonuc": "Alıkoyma **hukuka uygundur**; **hakaretten** sorumludur."
+    }
+   ],
+   "akil": "Tutmak evet, sövmek hayır."
+  },
+  {
+   "id": "h6",
+   "kaynak": "Ders notu · Silah kullanma yetkisi",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Firari askere atış emri",
+   "olay": "Firari (F) kaçmaya çalışınca devriye komutanı (K) erata sırasıyla dur ihtarı, havaya ikaz ve ayaklara atış emri verir. Er (E), emri aşar ve (F) ölür.",
+   "sorular": [
+    {
+     "s": "(K) ve (E)'nin durumu aynı mıdır?",
+     "dikkat": "",
+     "kural": "Silah kullanma yetkisini çerçevesi içinde kullanan 24/1'den yararlanır. Hukuka uygun emrin sınırını aşan **ast** sorumludur.",
+     "uygula": "(K) kademeyi izlemiş, öldürmeyi değil ayaklara atışı emretmiştir. Ölüm, (E)'nin emrin sınırını aşmasından doğmuştur.",
+     "sonuc": "(K) sorumlu değildir. (E)'nin durumu ayrı incelenir: aşmanın kasten mi taksirle mi olduğuna göre tam ceza ya da 27/1."
+    }
+   ],
+   "akil": "Emri verenle vuranı ayrı yaz."
+  },
+  {
+   "id": "h7",
+   "kaynak": "Ders notu · Aykırı emir (4. CD 1998)",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Yırtılan silah tutanağı",
+   "olay": "Emniyet amiri (Ü), polis (P)'ye bir tanıdığın ruhsatsız silahı için tutulan tutanağı yırtmasını ve silahı geri vermesini emreder. (P) yapar.",
+   "sorular": [
+    {
+     "s": "(P) emri yerine getirdiği için kurtulur mu?",
+     "dikkat": "Emir yalnız mevzuata aykırı olsa ve yazıyla ısrar edilseydi (P)'nin kusuru kalkardı.",
+     "kural": "Konusu **suç** olan emir hiçbir surette yerine getirilmez; getiren de veren de sorumludur (24/3, AY 137).",
+     "uygula": "Tutanağı yok edip silahı iade etmek görevi kötüye kullanmadır. (P) emri otomat gibi uygulayamaz.",
+     "sonuc": "(P) ve (Ü) **ikisi de sorumludur**."
+    }
+   ],
+   "akil": "Suç emri kimseyi korumaz."
+  },
+  {
+   "id": "h8",
+   "kaynak": "Ders notu · Haber verme hakkı",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "“Diyorlar ki rüşvet almış”",
+   "olay": "Gazeteci (G), “diyorlar ki” diye başlayan yazısında belediye görevlisi (B)'nin rüşvet aldığını yazar. Elinde hiçbir veri yoktur, araştırma yapmamıştır; haberin başka bir sitede çıktığını söyler.",
+   "sorular": [
+    {
+     "s": "(G) haber verme hakkına dayanabilir mi?",
+     "dikkat": "Somut veriye dayanıp makul biçimde yanılsaydı 30/3 tartışılırdı.",
+     "kural": "Dört ölçüt aranır: gerçeklik, güncellik, kamu yararı, düşünsel bağ (26/1). Gerçeklik, haber anındaki beliriş biçimine uygunluktur.",
+     "uygula": "Kamu yararı olabilir; ama gerçekliği destekleyen somut veri yoktur. “Diyorlar ki” kalıbı ve önceki yayın araştırma yükümlülüğünü kaldırmaz.",
+     "sonuc": "Hak sınırı aşılmıştır; fiil **hukuka aykırıdır**. Hakaret (125), şartları varsa iftira (267) gündeme gelir."
+    }
+   ],
+   "akil": "Söylenti kaynak değildir."
+  },
+  {
+   "id": "h9",
+   "kaynak": "Ders notu · Rızada yanılma",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Eve giren ve ağaç kesen",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Komşusunun izin verdiğini sanan iki kişiden biri onun evine girer, öteki ağacını keser. Sonuçları karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Eve giren",
+       "Ağacı kesen"
+      ],
+      "sat": [
+       [
+        "Suç tipi",
+        "116: rızaya aykırılık unsur",
+        "151: rıza unsur değil"
+       ],
+       [
+        "Rızanın işlevi",
+        "Tipikliği kaldırır",
+        "Hukuka aykırılığı kaldırır"
+       ],
+       [
+        "Yanılma",
+        "30/1",
+        "30/3"
+       ],
+       [
+        "Kurtulma şartı",
+        "Kaçınılmazlık aranmaz",
+        "Hata kaçınılmaz olmalı"
+       ]
+      ]
+     },
+     "cevap": [
+      "Eve girende kast yoktur, çünkü kast rızanın yokluğunu da kapsamalıdır.",
+      "Ağacı kesen ancak hatası **kaçınılmazsa** cezasız kalır."
+     ]
+    }
+   ],
+   "akil": "Unsurda 30/1, sebepte 30/3."
+  },
+  {
+   "id": "h10",
+   "kaynak": "Ders notu · Yükümlülüklerin çatışması",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Batan kayıkta tek kişi",
+   "olay": "Kayık batarken (K), yüzme bilmeyen eşi (E) ile arkadaşı (A)'dan yalnız birini kurtarabilir. (A)'yı kurtarır, (E) boğulur.",
+   "sorular": [
+    {
+     "s": "(K), eşinin ölümünden sorumlu mudur?",
+     "dikkat": "",
+     "kural": "Yükümlülüklerin çatışması yalnız ihmali suçlarda görülür. Üstün yükümlülük yapılır; eşitse birini yapmak yeter.",
+     "uygula": "(K), (E) için garantördür; (A) için genel yardım yükümlülüğü vardır. Bir görüşe göre garantörlük üstündür. Yazar ise değere bakar: iki tarafta da insan yaşamı vardır ve yaşamlar eşittir.",
+     "sonuc": "Yazara göre (E) bakımından ihmal **hukuka uygundur**, sorumluluk yoktur. Karşı görüşte ihmali davranışla öldürme doğar. İki görüşü de yaz."
+    }
+   ],
+   "akil": "İki el, iki can, tek imkân: birini kurtarmak yeter."
+  },
+  {
+   "id": "h11",
+   "kaynak": "Son tekrar · 3.9",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Klasik: ortak özellikler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Hukuka uygunluk sebeplerinin ortak özelliklerini açıkla.",
+     "dikkat": "Bu sonuçları kusuru kaldıran sebeplere taşıma; orada fiil aykırı kalır.",
+     "cevap": [
+      "Sınırlı sayıda değildir; fail lehine olduğu için kıyas yasağına takılmaz.",
+      "Derecelendirilemez: ya vardır ya yoktur; birden çok sebep yan yana olabilir.",
+      "Yazara göre fail sebebin **bilinciyle** davranmalıdır. Kasten yaratılan sebepten yararlanılmaz.",
+      "Uygun fiile karşı meşru savunma, iştirak ve güvenlik tedbiri olmaz. Sınır aşılırsa karşı koymak hukuka uygundur.",
+      "Sebebin şartlarında kaçınılmaz hata 30/3'e girer. Karar **beraattir**."
+     ]
+    }
+   ],
+   "akil": "Sınırsız, derecesiz, bilinçli; karşısı kapalı."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · Silah kullanma yetkisi",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Polis (P), dur ikazına uymadan yaya kaçan silahsız (K)'yı ensesinden vurup öldürür. (K) direnmemiştir; başka yolla yakalanması mümkündür.",
+   "s": "(P) kanun hükmünü icradan yararlanır mı?",
+   "c": [
+    {
+     "x": "Yararlanır. (P) kolluk görevlisidir ve PVSK 16 ona silah yetkisi verir. [[Dur ikazına uymamak tek başına ateş etmek için yeterlidir]]; ölüm yetkinin istenmeyen sonucu sayılır, 24/1 gereği ceza verilmez.",
+     "d": false,
+     "n": "İkaza uymamak yetmez; PVSK 16'daki hâllerden biri ve başka çarenin kalmaması gerekir."
+    },
+    {
+     "x": "Yararlanamaz. Silah son çaredir ve yalnız PVSK 16'daki hâllerde, ölçülü kullanılır. Direniş yoktur, başka yolla yakalama mümkündür; kaçana öldürücü bölgeden ateş edilemez. Fiil hukuka aykırıdır.",
+     "d": true,
+     "n": "Yetkiyi değil, çerçeve ve orantı eksikliğini gerekçe yapıyor."
+    },
+    {
+     "x": "Yararlanamaz. Silah kullanma yetkisi yalnız meşru savunmada doğar; [[saldırı yoksa polis hiçbir hâlde ateş edemez]]. (K) saldırmadığına göre 24/1'in şartlarına bakmaya gerek kalmadan fiil hukuka aykırıdır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: direnişi kırma ve yakalama hâlleri de vardır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · Amirin emri",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Amir (Ü), memur (M)'ye mevzuata aykırı bir işlem emreder. (M) aykırılığı bildirir; (Ü) yazıyla ısrar eder. Emrin konusu suç değildir. (M) yerine getirir.",
+   "s": "(M)'nin durumu nedir?",
+   "c": [
+    {
+     "x": "(M) beraat eder. Yazılı ısrarla emir bağlayıcı olmuş ve [[fiil hukuka uygun hâle gelmiştir]]. 24/2 bir hukuka uygunluk sebebidir; bu nedenle zarar görenin tazminat istemesi de mümkün değildir.",
+     "d": false,
+     "n": "Aykırı emir fiili uygun yapmaz; yalnız kusuru kaldırır, tazminat mümkündür."
+    },
+    {
+     "x": "(M) sorumludur. Aykırılığı fark eden memur emri hiçbir surette yerine getiremez; [[yazılı ısrar yalnız amirin sorumluluğunu ağırlaştırır]]. Emri uygulayan ast, amiriyle birlikte cezalandırılır.",
+     "d": false,
+     "n": "Bu kural yalnız konusu suç olan emir içindir."
+    },
+    {
+     "x": "(M)'ye ceza verilmez, ama fiil hukuka aykırı kalır. Emir aykırı fakat bağlayıcıdır; (M)'nin kusuru kalkar ve ceza verilmesine yer olmadığı kararı verilir (CMK 223/3-b). Sorumluluk (Ü)'dedir.",
+     "d": true,
+     "n": "Sebebi, karar türünü ve sorumluyu doğru ayırıyor."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · Eğitim ve spor",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Futbol maçında (A) topa kafayla çıkarken (B)'nin kafasına çarpar; kural ihlali yoktur. (B) ölür.",
+   "s": "(A)'nın sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "(A) sorumlu değildir. Devletin tanıdığı spor kurallarına uygun oynandığı sürece hareket hakkın kullanılmasıdır (26/1). Kafaların çarpışması oyunun olağan akışındadır; taksirle öldürmenin unsuru oluşmaz.",
+     "d": true,
+     "n": "Hakkı, sınırını (kural) ve sonucu birlikte yazıyor."
+    },
+    {
+     "x": "(A) taksirle öldürmeden sorumludur. Kafa topuna çıkmak tehlikelidir; [[ölüm gerçekleştiğinde spor hakkının koruması sona erer]]. Kurallara uymuş olması yalnız cezanın belirlenmesinde dikkate alınır.",
+     "d": false,
+     "n": "Korumayı netice değil, kurallara uygunluk belirler."
+    },
+    {
+     "x": "(A) sorumlu değildir. Maça çıkan (B), [[yaşamı üzerinde tasarruf ederek ölüme rıza göstermiştir]] (26/2). Rıza açıklaması davranışla da olabileceğinden ayrıca kurallara uygunluk araştırılmaz.",
+     "d": false,
+     "n": "Yaşam hakkında rıza geçersizdir; dayanak kurallara uygun spordur."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Savunma bilinci",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(A), husumetlisi (B)'yi pusudan vurup öldürür. Sonradan (B)'nin o anda (C)'ye ateş etmek üzere olduğu anlaşılır. (A) bunu bilmiyordur.",
+   "s": "Yazarın görüşüne göre (A) meşru savunmadan yararlanır mı?",
+   "c": [
+    {
+     "x": "Yararlanır. Hukuka uygunluk sebepleri objektiftir; [[failin saldırıdan haberdar olup olmaması önemsizdir]]. Üçüncü kişi lehine savunma mümkün olduğundan ve (C) kurtulduğundan (A)'nın fiili hukuka uygundur.",
+     "d": false,
+     "n": "Bu, yazarın katılmadığı objektif görüştür."
+    },
+    {
+     "x": "Yararlanamaz. Fail, hukuka uygunluk sebebinin varlığını bilerek davranmalıdır. (A) savunma bilinciyle değil öldürme kastıyla ateş etmiştir; (C)'nin kurtulması rastlantıdır. Fiil hukuka aykırıdır.",
+     "d": true,
+     "n": "Sübjektif unsuru adıyla kurup olaya uyguluyor."
+    },
+    {
+     "x": "Yararlanamaz. Çünkü (C), (A)'nın yakını değildir; [[üçüncü kişi lehine savunma ancak yakın akrabalar için mümkündür]]. (A), (C)'yi hiç tanımadığından 25/1'in şartları gerçekleşmez ve ceza alır.",
+     "d": false,
+     "n": "Yakınlık şartı yoktur; eksik olan savunma bilincidir."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Rızanın geri alınması",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(B), (A)'nın arabasıyla İstanbul'a gitmeye razı olur. Aralarında taşıma sözleşmesi yoktur. Kocaeli'de inmek ister; (A) aldırmaz ve onu İstanbul'a götürür.",
+   "s": "(A)'nın fiilini rıza yönünden değerlendir.",
+   "c": [
+    {
+     "x": "Fiil baştan sona hukuka uygundur. Rıza bir kez açıklanınca [[iş bitene kadar geri alınamaz]]; (B) yolculuğun tamamına razı olmuştur. İnmek istemesi yalnız özel hukuk bakımından önem taşıyabilir.",
+     "d": false,
+     "n": "Kural geri alınabilmedir; uçak ya da istasyon dışındaki tren istisnadır."
+    },
+    {
+     "x": "Fiil baştan sona hukuka aykırıdır. Rızanın geri alınması [[geçmişe etkilidir ve ilk rızayı hiç verilmemiş sayar]]. Bu nedenle (A), yolun başından itibaren hürriyetten yoksun kılmadan sorumlu tutulur.",
+     "d": false,
+     "n": "Geri alma yalnız sonrası için etkilidir."
+    },
+    {
+     "x": "Kocaeli'ye kadar olan kısım hukuka uygundur. Rıza kural olarak her zaman geri alınabilir ve o andan sonrası için etkilidir. Sonrasında (B)'nin götürülmesi rızaya dayanmaz, aykırıdır.",
+     "d": true,
+     "n": "Geri almayı ve zaman bakımından etkisini doğru kuruyor."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Hekim (H), gerekli bir ameliyatı hastayı hiç aydınlatmadan ve rızasını almadan yapar. Hasta bilinçlidir. Ameliyat tıbba uygun ve özenlidir, hasta iyileşir.",
+   "s": "Yazarın görüşüne göre sonuç nedir?",
+   "c": [
+    {
+     "x": "(H) taksirle yaralamadan sorumludur. Aydınlatma, hekimin özen yükümlülüğünün parçasıdır; [[şartlardan hangisi eksik olursa olsun hekimin sorumluluğu taksirdir]]. Şifa amacı kastın kabulüne engeldir.",
+     "d": false,
+     "n": "İlk üç şartın yokluğunda sorumluluk kasttır; şifa amacı kastı kaldırmaz."
+    },
+    {
+     "x": "Müdahale hukuka aykırıdır ve sorumluluk kasttandır. Hekimlik, endikasyon ve özen tamdır; aydınlatılmış rıza yoktur. Bilinci açık hastada varsayılan rızaya da gidilemez. İyileşme sonucu değiştirmez.",
+     "d": true,
+     "n": "Eksik şartı buluyor ve kast sonucuna bağlıyor."
+    },
+    {
+     "x": "(H) sorumlu değildir. Müdahale gerekli ve başarılıdır; [[mesleğin icrası rıza aranmaksızın hukuka uygunluk sağlar]]. Hastanın rızası ancak estetik gibi zorunlu olmayan müdahalelerde aranır.",
+     "d": false,
+     "n": "Yazar bu yaklaşımı reddeder; hastanın rızası ana unsurdur."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Son tekrar · 3.9",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Öğrenci hukuka uygunluk ile kusuru karşılaştırıyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Tipiklik hukuka aykırılığın karinesidir; sebep varsa yasak kalkar.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hukuka uygunluk sebebi varsa güvenlik tedbiri de uygulanmaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kusuru kaldıran sebepte fiil hukuka uygun olduğundan azmettiren de cezasız kalır.",
+     "d": true,
+     "n": "Fiil hukuka aykırı kalır; yalnız failin kusuru kalkar, azmettiren cezalandırılır."
+    },
+    {
+     "x": "Değerlendirme yalnız ceza hukukuna göre değil, bütün hukuk düzenine göre yapılır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "kaynak": "Ders notu · Hakkın kullanılması",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Öğrenci hakkın kullanılmasının sınırlarını yazıyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Ancak mahkemeye başvurarak kullanılabilen bir hak 26/1'e girmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Savunma dokunulmazlığı, uyuşmazlıkla ilgiliyse duruşmada savrulan tehdidi de cezasız bırakır.",
+     "d": true,
+     "n": "128 hakaret ve iftira içindir; tehditte uygulanmaz."
+    },
+    {
+     "x": "Haberin gerçekliği, haber verildiği andaki beliriş biçimine göre ölçülür.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İşkence, kamu görevlisinin görev kapsamında sayılamaz.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "kaynak": "Ders notu · Yakalama",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Markette hırsızlık yapan (H) kaçarken müşteri (M) onu kolundan tutar, polisi arar ve bekler.",
+   "s": "Temel olayda sonuç: (M)'nin fiili hukuka uygundur (24/1, CMK 90/1). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(M) olayı yalnız dışarıdan gören bir yoldan geçendir; mağazayla ilgisi yoktur.",
+     "d": false,
+     "n": "Suçüstünde yakalama yetkisi herkesindir."
+    },
+    {
+     "x": "(M), kaçan (H)'yi tabancayla bacağından vurarak durdurur.",
+     "d": true,
+     "n": "Yakalama yetkisi sivile silah kullanma hakkı vermez; bu aşan kısım hukuka aykırıdır."
+    },
+    {
+     "x": "(M), (H)'yi polise vermez, depoda zorla temizlik yaptırır.",
+     "d": true,
+     "n": "Amaç teslim değildir; sınır aşılmıştır ve (H) direnebilir."
+    },
+    {
+     "x": "(H)'nin aldığı mal çok ucuzdur.",
+     "d": false,
+     "n": "Yakalama için ağır suç aranmaz; suçüstü olması yeter."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "kaynak": "Ders notu · Rızanın şartları",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(A), ergin ve aklı yerinde komşusu (B)'nin açık izniyle onun eski çitini kırar.",
+   "s": "Temel olayda sonuç: fiil tipiktir (mala zarar verme) ama rıza nedeniyle hukuka uygundur (26/2). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(B) izni, çit kırıldıktan sonra verir.",
+     "d": true,
+     "n": "Sonraki onay geçmişe etkili değildir; fiil hukuka aykırı kalır."
+    },
+    {
+     "x": "(A), izni (B)'yi tehdit ederek almıştır.",
+     "d": true,
+     "n": "Tehditle alınan rıza kesin geçersizdir."
+    },
+    {
+     "x": "(B) izni sözle değil, başıyla onaylayarak verir.",
+     "d": false,
+     "n": "Rıza açık ya da örtülü, sözle ya da hareketle açıklanabilir."
+    },
+    {
+     "x": "Çit (B)'nin değil, karşı komşunundur.",
+     "d": true,
+     "n": "Rıza hak sahibinden gelmelidir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t11",
+   "kaynak": "Ders notu · Rıza ve tasarruf",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerin hangisinde rıza fiili cezasız bırakır?",
+   "c": [
+    {
+     "x": "İyileşmesi imkânsız hastanın isteğiyle öldürülmesi",
+     "d": false,
+     "n": "Ötanazi kasten öldürmedir; yaşam devredilemez."
+    },
+    {
+     "x": "Aleyhine yalan tanıklık yapılan kişinin izni",
+     "d": false,
+     "n": "Korunan yarar adliyedir."
+    },
+    {
+     "x": "Alkolü bırakmak isteyen kişinin isteğiyle evde alıkonulması",
+     "d": true,
+     "n": "Bu amaçla verilen rıza geçerlidir; geri alırsa biter."
+    },
+    {
+     "x": "Kamu görevlisinin, görevi nedeniyle kendisine hakaret edilmesine izin vermesi",
+     "d": false,
+     "n": "Yalnız kendi hakkı değildir; rıza geçersizdir."
+    },
+    {
+     "x": "Eşin öteki eşin başka biriyle evlenmesine izin vermesi",
+     "d": false,
+     "n": "Aile düzeninde mutlak tasarruf yoktur."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t12",
+   "kaynak": "Son tekrar · 3.11",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "I yanlış: bilip susan kişide zımni rıza vardır; varsayılanda olay bilinmez."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Varsayılan rızada hak sahibi olayı bilir ama susar.",
+    "Yükümlülüklerin çatışması yalnız ihmali suçlarda söz konusu olur.",
+    "Tıbbi müdahalede özen şartının yokluğu taksir sorumluluğu doğurur."
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "kaynak": "Son tekrar · 3.9",
+   "b": "b1",
+   "tur": "not",
+   "on": "Hukuka aykırılık nedir, tipiklikle ilişkisi ne?",
+   "arka": [
+    "Fiilin **bütün hukuk düzeniyle** çatışması",
+    "Tipiklik onun **karinesidir**; hukuka uygunluk sebebi karineyi çürütür"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "kaynak": "Son tekrar · 3.9",
+   "b": "b1",
+   "tur": "not",
+   "on": "Hukuka aykırılık ile haksızlık farkı?",
+   "arka": [
+    "Hukuka aykırılık: norma uymama, **derecesi yok**",
+    "Haksızlık: sosyal-etik değersizlik, **derecesi var**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "kaynak": "Son tekrar · Hiyerarşi",
+   "b": "b1",
+   "tur": "not",
+   "on": "Hukuka uygunluk ile kusuru kaldıran sebebin dört sonuç farkı?",
+   "arka": [
+    "Beraat / ceza verilmesine yer olmadığı",
+    "Karşısında meşru savunma yok / var",
+    "İştirakçi cezasız / cezalı",
+    "Tazminat yok / mümkün"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "kaynak": "Ders notu · Ortak özellikler",
+   "b": "b2",
+   "tur": "not",
+   "on": "Hukuka uygunluk sebepleri neden kıyas yasağına takılmaz?",
+   "arka": [
+    "Fail **lehinedir**; sınırlı sayıda da değildir",
+    "Örf ve âdetle genişleyebilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "kaynak": "Ders notu · Ortak özellikler",
+   "b": "b2",
+   "tur": "not",
+   "on": "Meşru savunmaya karşı meşru savunma olur mu?",
+   "arka": [
+    "Hayır; karşı tarafın **katlanma yükü** vardır",
+    "Savunmanın **sınırı aşılırsa** olur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "kaynak": "Ders notu · Ortak özellikler",
+   "b": "b2",
+   "tur": "not",
+   "on": "Ruhsatsız silahla kendini savunan neden sorumlu olur?",
+   "arka": [
+    "Öldürme ya da yaralama hukuka uygun",
+    "**Ruhsatsız silah taşıma** hukuka aykırı kalır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "kaynak": "Ders notu · Yanılgı",
+   "b": "b2",
+   "tur": "not",
+   "on": "Hukuka uygunluk sebebinin şartlarında yanılan kişi?",
+   "arka": [
+    "**30/3**: hata **kaçınılmazsa** yararlanır"
+   ],
+   "hatirla": "Tipikliği kaldıran rızada 30/1"
+  },
+  {
+   "id": "k8",
+   "kaynak": "Son tekrar · 3.9",
+   "b": "b3",
+   "tur": "not",
+   "on": "Kanun hükmünü icranın üç şartı?",
+   "arka": [
+    "**Yetki**",
+    "**Kanun çerçevesi** (kanun = hukuk kuralı, yönetmelik de olur)",
+    "**Orantılılık**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "b": "b3",
+   "tur": "okul",
+   "on": "Yoldan geçenler hırsızı ve gözcüyü polis gelene kadar tuttu. Suç mu?",
+   "arka": [
+    "Hayır, hukuka uygun",
+    "**CMK 90/1** herkese yakalama yetkisi verir; bu **24/1**'dir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "kaynak": "Ders notu · Yakalama",
+   "b": "b3",
+   "tur": "not",
+   "on": "CMK 90 yakalamasında sivil neyi yapamaz?",
+   "arka": [
+    "**Silah** kullanamaz",
+    "Ağır yaralayamaz, öldüremez",
+    "Yakaladığını dövemez, ona hakaret edemez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "kaynak": "Ders notu · PVSK 16",
+   "b": "b3",
+   "tur": "not",
+   "on": "Polis hangi dört hâlde silah kullanabilir?",
+   "arka": [
+    "Meşru savunma",
+    "Kırılamayan direniş",
+    "Kararlı, yakalama emirli ya da suçüstü şüphelinin yakalanması",
+    "Molotof ve benzeri silahla saldırı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "kaynak": "Ders notu · Şikâyet hakkı",
+   "b": "b3",
+   "tur": "not",
+   "on": "Şikâyet ettin, kişi suçsuz çıktı. İftira mı?",
+   "arka": [
+    "Elinde **emare** varsa hayır; hukuka uygun",
+    "Haklı gösterecek olgu hiç yoksa ya da hak kasten kötüye kullanılmışsa koruma yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "kaynak": "Son tekrar · 3.13",
+   "b": "b4",
+   "tur": "not",
+   "on": "Emrin üç türü ve sonucu?",
+   "arka": [
+    "Hukuka uygun: fiil **uygun**",
+    "Aykırı ama bağlayıcı: astın **kusuru yok**, veren sorumlu",
+    "Konusu suç: **ikisi de** sorumlu"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "kaynak": "Ders notu · AY 137",
+   "b": "b4",
+   "tur": "not",
+   "on": "Emri aykırı bulan memur ne yapar?",
+   "arka": [
+    "Amirine **bildirir**",
+    "Amir **yazıyla** ısrar ederse yerine getirir",
+    "Konusu suçsa yine yapmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "kaynak": "Son tekrar · 3.11",
+   "b": "b5",
+   "tur": "not",
+   "on": "Haber verme hakkının dört ölçütü?",
+   "arka": [
+    "**Gerçeklik**, **güncellik**",
+    "**Kamu yararı**, **düşünsel bağ**"
+   ],
+   "hatirla": "“Talan şebekesi” düşünsel bağı bozar"
+  },
+  {
+   "id": "k16",
+   "kaynak": "Son tekrar · 3.11",
+   "b": "b5",
+   "tur": "not",
+   "on": "İddia ve savunma dokunulmazlığının iki şartı ve sınırı?",
+   "arka": [
+    "Gerçek ve somut vakıaya dayanma",
+    "Uyuşmazlıkla bağlantı",
+    "Hakaret ve iftirada geçerli, **tehditte** değil (128)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "kaynak": "Son tekrar · 3.11",
+   "b": "b5",
+   "tur": "not",
+   "on": "Eğitim hakkı dövmeyi kapsar mı?",
+   "arka": [
+    "Yazar: **hiçbir türünü**",
+    "Yargıtay: bir tokatı tedip hakkı saydı (3. CD 2014); cetvel ve tekmeyi saymadı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
+   "b": "b6",
+   "tur": "okul",
+   "on": "Hasta yakını “fişi çekin” dedi. Rıza doktoru kurtarır mı?",
+   "arka": [
+    "Hayır",
+    "Yakın **hak sahibi değil**; yaşamda **tasarruf da yok** (26/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "kaynak": "Okul Pratiği 3 · Metin sorusu (10.11.2026)",
+   "b": "b6",
+   "tur": "okul",
+   "on": "116 ve 141'de rıza neyi kaldırır?",
+   "arka": [
+    "**Tipikliği**; hukuka aykırılığa geçmeden bitir",
+    "İsteme yeteneği yeter, ehliyet aranmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "kaynak": "Son tekrar · 3.11",
+   "b": "b6",
+   "tur": "not",
+   "on": "26/2 rızasının üç şartı?",
+   "arka": [
+    "**Ehliyet**: hak sahibi, anlayan kişi",
+    "**Açıklama**: önce, sakat olmadan",
+    "**Konu**: mutlak tasarruf edilebilen hak"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "kaynak": "Ders notu · Ters yanılma",
+   "b": "b6",
+   "tur": "not",
+   "on": "Hak sahibi razıyken fail razı olmadığını sanıyor. Sonuç?",
+   "arka": [
+    "Rıza tipikliği kaldırıyorsa: **işlenemez suç**",
+    "26/2 rızasıysa: rızadan **yararlanamaz**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "kaynak": "Son tekrar · 3.11",
+   "b": "b7",
+   "tur": "not",
+   "on": "Zımni rıza ile varsayılan rıza?",
+   "arka": [
+    "Zımni: irade **var**, davranışla gösterilir",
+    "Varsayılan: kişi **bilmez**; “bilseydi razı olurdu”"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "kaynak": "Son tekrar · Kart 40",
+   "b": "b7",
+   "tur": "not",
+   "on": "Tıbbi müdahalenin dört şartı ve yokluğunun sonucu?",
+   "arka": [
+    "Hekim, endikasyon, aydınlatılmış rıza: yoksa **kast**",
+    "Özen: yoksa **taksir**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "kaynak": "Son tekrar · 3.11",
+   "b": "b7",
+   "tur": "not",
+   "on": "Yükümlülüklerin çatışması nerede olur, ne ister?",
+   "arka": [
+    "Yalnız **ihmali** suçta; kanunda yazmaz",
+    "Üstün olanı, eşitse **birini** yapmak yeter"
+   ],
+   "hatirla": ""
+  }
+ ]
+}
