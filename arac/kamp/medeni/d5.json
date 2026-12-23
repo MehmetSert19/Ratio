@@ -1190,6 +1190,79 @@
     }
    ],
    "akil": "İyiniyet ilk güvenende aranır."
+  },
+  {
+   "id": "h13",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S4",
+   "b": "b3",
+   "tur": "cikmis",
+   "baslik": "Kitabı ikinci el kitapçıdan almak",
+   "olay": "(M) kitabını sınıfta unutur. Görevli (E) kitabı bulur ve ikinci el kitapçıya satar. İyiniyetli (Ö) kitabı oradan alır.",
+   "sorular": [
+    {
+     "s": "(M) kitabı (Ö)'den geri isteyebilir mi? “Bedelini ödemek şartıyla her zaman ister.” cümlesi doğru mu?",
+     "dikkat": "“Her zaman” yalnız **kötüniyetli** edinene karşı doğrudur (TMK 991/I). O hâlde bedel de ödenmez.",
+     "kural": "Rıza dışı çıkan eşya iyiniyetli zilyetten **5 yıl** içinde istenir (TMK 989/I). Benzeri eşya satandan alınmışsa **bedel ödenir** (TMK 989/II).",
+     "uygula": "Unutulan kitap rıza dışı çıkmıştır. Kitapçı benzeri eşya satan kişidir, (Ö) iyiniyetlidir.",
+     "sonuc": "İsteyebilir, ama elden çıkmadan itibaren **5 yıl** içinde ve ödediği bedeli vererek. “Her zaman” sözü yanlıştır."
+    }
+   ],
+   "akil": "Bedel iyiniyetlinin hakkıdır, süresizlik kötüniyetlinin cezasıdır."
+  },
+  {
+   "id": "h14",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 3 · Ek A, dava tablosu",
+   "b": "b4",
+   "tur": "okul",
+   "baslik": "Taşınır davası mı, istihkak davası mı?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Taşınır davası ile istihkak davasını karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Taşınır davası",
+       "İstihkak davası"
+      ],
+      "sat": [
+       [
+        "Madde",
+        "TMK 989–991",
+        "TMK 683/II"
+       ],
+       [
+        "Dayanak",
+        "Önceki zilyetlik",
+        "Mülkiyet"
+       ],
+       [
+        "Davacı",
+        "Rızası dışında zilyetliği sona eren; malik olması gerekmez",
+        "Malik"
+       ],
+       [
+        "Konu",
+        "Yalnız taşınır",
+        "Taşınır ve taşınmaz"
+       ],
+       [
+        "Süre",
+        "İyiniyetliye karşı 5 yıl, kötüniyetliye her zaman",
+        "Süreye bağlı değil"
+       ]
+      ]
+     },
+     "cevap": [
+      "Eşyası çalınan malik ikisinden **dilediğini** açabilir. Taşınır davası, mülkiyetin ispatını gerektirmediği için daha elverişlidir.",
+      "Kira bittiği hâlde eşyayı vermeyen kiracıya karşı taşınır davası değil, **istihkak davası** açılır: eşya rızayla teslim edilmiştir."
+     ]
+    }
+   ],
+   "akil": "Taşınır davası zilyetliğe, istihkak davası mülkiyete dayanır."
   }
  ],
  "dene": [
@@ -1340,6 +1413,128 @@
      "x": "Dayanamaz, çünkü [[iyiniyetini kendisi ispatlamalıdır]] ve ayırt etme gücünün yokluğunu bilmediğini kanıtlaması mümkün değildir. İspat edebilseydi satış geçerli olur, mülkiyeti kazanırdı.",
      "d": false,
      "n": "İyiniyet asıldır, ispatı istenmez; koruma olmamasının sebebi ehliyetsizliktir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S5",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(Y) yedek telefonunu kullanması için (N)'ye verir. (Z), kabinde unutulan çantadan bu telefonu ve (N)'nin 250 TL'sini çalar. Parayla iyiniyetli (X)'ten mont alır, telefonu iyiniyetli (Ü)'ye satar.",
+   "s": "Olayı çözen öğrencinin hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "(N), telefon bakımından emin sıfatıyla zilyettir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Telefon (Z)'de kalsaydı (Y) onu her zaman geri isteyebilirdi.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Para, iyiniyetli (X)'ten geri istenemez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(Y) telefonu rızasıyla verdiği için (Ü)'ye karşı taşınır davası açamaz.",
+     "d": true,
+     "n": "Telefon (N)'den çalınmıştır. Emin sıfatıyla zilyetten çalınan eşya malikin elinden de rıza dışı çıkmış sayılır; (Y) de dava açabilir (TMK 989/I)."
+    },
+    {
+     "x": "(N), telefonu (Ü)'den 5 yıl içinde isteyebilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S18",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(H), (Z)'nin köstekli saatini çalar, bir yıl sonra tamir için (T)'ye bırakır. (T) saati iyiniyetli (E)'ye satıp teslim eder.",
+   "s": "Temel olayda (E) derhal malik olamaz. Şu değişikliklerde (E)'nin durumu ne olur?",
+   "c": [
+    {
+     "x": "Saati (T)'ye tamir için bırakan (H) değil, malik (Z)'dir.",
+     "d": true,
+     "n": "Değişir: (T) emin sıfatıyla zilyettir. İyiniyetli (E) teslimle derhal malik olur (TMK 988)."
+    },
+    {
+     "x": "(E), saati (T)'nin emanet eşyayı satmasını gösteren bir şey görmediği için hiç kuşkulanmamıştır.",
+     "d": false,
+     "n": "Aynı: (E) zaten iyiniyetlidir. Eşya rıza dışı çıktığı için iyiniyet tek başına yetmez; 5 yıllık süreler işler."
+    },
+    {
+     "x": "(H)'nin çaldığı saat değil, paradır; (E) parayı iyiniyetle edinmiştir.",
+     "d": true,
+     "n": "Değişir: para çalınmış olsa da iyiniyetli edinenden geri istenemez (TMK 990)."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S19",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(S) altın kolyesini yolda düşürür. (D) bulur, bir yıl kullanır ve kuyumcu (K)'ye satar. İyiniyetli (A) aynı gün (K)'den alır, iki yıl kullanır ve iyiniyetli (B)'ye satar.",
+   "s": "Aşağıdakilerden hangisi yanlıştır?",
+   "c": [
+    {
+     "x": "Kolye (D)'de kalsaydı (D) hiçbir zaman malik olamazdı.",
+     "d": false,
+     "n": "Doğru; bulan kişi iyiniyetli değildir, TMK 777 işlemez."
+    },
+    {
+     "x": "(A), kuyumcudan aldığı için (S) dava açsaydı ödediği bedeli isteyebilirdi.",
+     "d": false,
+     "n": "Doğru; kuyumcu benzeri eşya satandır (TMK 989/II)."
+    },
+    {
+     "x": "(B) kolyeyi iyiniyetle devraldığı anda malik olur.",
+     "d": true,
+     "n": "Yanlış ifade budur. Kolye rıza dışı çıkmıştır; (B) ancak TMK 777'deki 5 yıl dolunca malik olur."
+    },
+    {
+     "x": "(B), (A)'nın iki yılını kendi süresine ekleyebilir.",
+     "d": false,
+     "n": "Doğru; (A) da iyiniyetlidir (TMK 996)."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Taşınmaz: tapuya güven",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Tapuda (D) adına yolsuz tescil vardır. (D)'nin alacaklısı (R), yolsuzluğu bilmeden ve bilmesi gerekmeden bu taşınmaz üzerinde ipotek kazanır. Gerçek malik (B) sicilin düzeltilmesini ister.",
+   "s": "(R)'nin ipoteği korunur mu?",
+   "c": [
+    {
+     "x": "Korunmaz. (D) malik olmadığı için taşınmaz üzerinde tasarruf edemez. [[TMK 1023 yalnız mülkiyet kazananı korur]]; (R) malik olmadığından tapuya güveni sonucu değiştirmez ve ipotek silinir.",
+     "d": false,
+     "n": "TMK 1023 “mülkiyet ya da başka bir ayni hak” der. İpotek de ayni haktır."
+    },
+    {
+     "x": "Korunur. (R) iyiniyetlidir. [[Üstelik on yıl geçince (R) hakkını kesinleştirir]]; o zamana kadar (B) düzeltme davasıyla ipoteği de sildirebilir. Bu yüzden (R) beklemek zorundadır.",
+     "d": false,
+     "n": "1023'te süre beklenmez; kazanım tescille hemen korunur."
+    },
+    {
+     "x": "Korunur. (R) yolsuz tescile iyiniyetle güvenerek ipotek, yani ayni hak kazanmıştır (TMK 1023). (B) mülkiyet kaydını düzelttirebilir (TMK 1025), ama ipoteğe katlanır. Kazanım tescille hemen korunur.",
+     "d": true,
+     "n": "Şartları tek tek gösterdi, mülkiyet ile ipoteğin kaderini ayırdı."
     }
    ]
   }
@@ -1523,6 +1718,74 @@
    "on": "Çok ucuza mal alan mağaza sahibi iyiniyet iddia edebilir mi?",
    "arka": [
     "Hayır; piyasa fiyatını bilir, araştırmalıydı (TMK 3/II)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S4",
+   "b": "b3",
+   "tur": "cikmis",
+   "on": "Çalıntı malı kötüniyetle alan kişiye karşı süre ve bedel var mı?",
+   "arka": [
+    "**Süre yok**: her zaman istenir (TMK 991/I).",
+    "**Bedel ödenmez**; zilyet tazminat da öder (TMK 995)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S5",
+   "b": "b2",
+   "tur": "cikmis",
+   "on": "Ödünç alandan çalınan telefon: kimler geri isteyebilir?",
+   "arka": [
+    "**Ödünç alan**: zilyetliği rızası dışında sona erdi.",
+    "**Malik**: eşya onun elinden de rıza dışı çıkmış sayılır.",
+    "İyiniyetli edinene karşı süre **5 yıl** (TMK 989/I)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 3 · Ek A, dava tablosu",
+   "b": "b4",
+   "tur": "okul",
+   "on": "Kira bitti, kiracı kamerayı vermiyor. Taşınır davası açılır mı?",
+   "arka": [
+    "**Hayır**: eşya rızayla teslim edildi.",
+    "Malik **istihkak davası** açar (TMK 683/II); süresi yoktur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Taşınmaz: tapuya güven",
+   "b": "b5",
+   "tur": "not",
+   "on": "TMK 1023'ün üç şartı?",
+   "arka": [
+    "Sicilde **yolsuz tescil**",
+    "Üçüncü kişinin kayda **iyiniyetle** güvenmesi",
+    "**Ayni hak** kazanması (cüz'i halefiyetle)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Koruma dereceleri",
+   "b": "b6",
+   "tur": "not",
+   "on": "İyiniyetli kişi hangi üç hâlde derhal korunur?",
+   "arka": [
+    "**Emin sıfatıyla zilyetten** edinme (TMK 988)",
+    "**Para, hamiline senet** (TMK 990)",
+    "**Yolsuz tapu kaydına** güven (TMK 1023)"
    ],
    "hatirla": ""
   }

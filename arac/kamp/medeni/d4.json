@@ -1246,6 +1246,68 @@
     }
    ],
    "akil": "Önce kurulur, sonra iptal edilir."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Üç kademe",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Muvazaalı satış, gizli bağış",
+   "olay": "(A) evini kızı (B)'ye bağışlamak ister. Öteki çocukları duymasın diye tapuda satış gösterilir; bedel hiç ödenmez.",
+   "sorular": [
+    {
+     "s": "Görünüşteki satış geçerli mi? Gizli bağışlamanın durumu nedir?",
+     "dikkat": "Yazarlar görünüşteki işlemde işlem iradesi bulunmadığı için yaptırımın yokluk olması gerektiğini savunur.",
+     "kural": "Muvazaada görünüşteki işlem tarafların gerçek iradesine uymaz; hâkim görüş ve uygulamada **kesin hükümsüzdür**. **Gizli işlem** ise kendi şartlarını taşıyorsa geçerli olabilir.",
+     "uygula": "(A) ile (B) satış istememiş, üçüncü kişilere karşı satış görünüşü yaratmıştır. Gerçek iradeleri bağışlamadır.",
+     "sonuc": "Satış hükümsüzdür. Bağışlama, özellikle **resmî şekil** bakımından ayrıca incelenir."
+    }
+   ],
+   "akil": "Muvazaada iki işlem vardır: görünen düşer, gizli olan kendi şartına bakar."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · İtiraz ve defi",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Savunmayı nitelendir",
+   "olay": "(A), satış bedelini ister. (B) sırayla şunları söyler: “Sözleşme şekle aykırı.” “Zaten ödedim.” “Alacak zamanaşımına uğradı.”",
+   "sorular": [
+    {
+     "s": "Her savunma itiraz mı, defi mi? (B) söylemese hâkim hangisini kendiliğinden gözetir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Savunma",
+       "Niteliği",
+       "Hâkim"
+      ],
+      "sat": [
+       [
+        "Şekle aykırılık",
+        "İtiraz: hak hiç doğmadı",
+        "Re'sen gözetir"
+       ],
+       [
+        "Ödeme",
+        "İtiraz: hak sona erdi",
+        "Re'sen gözetir"
+       ],
+       [
+        "Zamanaşımı",
+        "Defi: hak ayakta, ifadan kaçınma yetkisi",
+        "İleri sürülmedikçe gözetemez (TBK 161)"
+       ]
+      ]
+     },
+     "cevap": [
+      "Ödemeyi (B) ispat eder: hakkı **sona erdiren** olguyu davalı ispatlar (TMK 6)."
+     ]
+    }
+   ],
+   "akil": "Hak yoksa itiraz, hak var ama ödemem diyorsa defi."
   }
  ],
  "dene": [
@@ -1421,6 +1483,133 @@
      "x": "C maliktir. Ancak bunun sebebi teslim değil, [[C'nin iyiniyetli olmasıdır]]: malik olmayan A'dan kazandığı için TMK 988 ile korunur. Kötüniyetli olsaydı mülkiyet B'de kalırdı.",
      "d": false,
      "n": "A teslime kadar hâlâ maliktir; C malikten kazanır, iyiniyete gerek yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S9",
+   "b": "b7",
+   "zor": 3,
+   "olay": "",
+   "s": "İspat kurallarını özetleyen beş cümleden hangisi yanlış?",
+   "c": [
+    {
+     "x": "Kanunda aksine hüküm yoksa taraflar haklarını dayandırdıkları olguları ispat eder.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kesin karinede ispat yükü, karinenin aksini iddia edenin üzerindedir.",
+     "d": true,
+     "n": "Kesin karinenin aksi zaten ispat edilemez. Aksini iddia edenin ispatladığı karine adi karinedir."
+    },
+    {
+     "x": "İyiniyetin korunduğu hâllerde iyiniyetli olmak asıldır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Resmî sicil ve senetler, aksi ispat edilinceye kadar belgeledikleri olguya kanıttır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Ölüm karinesinin aksi ispat edilebilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · İşlemin kademeleri",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Ayırt etme gücü olan 16 yaşındaki (K), velisinin izni olmadan bilgisayar satın alır. Veli sonradan onay verir.",
+   "s": "Temel olayda işlem onayla baştan itibaren geçerli olur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(K)'nın işlem anında ayırt etme gücü yoktur.",
+     "d": true,
+     "n": "Değişir: işlem kesin hükümsüzdür, onayla düzelmez (TMK 15)."
+    },
+    {
+     "x": "Veli onayı işlemden bir hafta sonra verir.",
+     "d": false,
+     "n": "Aynı: tamamlayıcı unsur sonradan da gelebilir; işlem baştan geçerli olur."
+    },
+    {
+     "x": "İşlem bilgisayar alımı değildir. Evli (E), eşinin yazılı rızası olmadan kefil olmuş, eşi bir hafta sonra onay vermiştir.",
+     "d": true,
+     "n": "Değişir: kefalette rıza önceden ya da en geç kurulurken gerekir (TBK 584). Sonradan onay kefaleti geçerli kılmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hükümsüzlük türleri",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdaki işlemlerden hangisi kesin hükümsüz değil, iptal edilebilir niteliktedir?",
+   "c": [
+    {
+     "x": "Ahlâka aykırı bir hizmet için ücret kararlaştırılması",
+     "d": false,
+     "n": "Ahlâka aykırılık: kesin hükümsüzlük (TBK 27)."
+    },
+    {
+     "x": "Geçerlilik şekline uyulmadan yapılan taşınmaz satışı",
+     "d": false,
+     "n": "Şekle aykırılık: kesin hükümsüzlük (TBK 12)."
+    },
+    {
+     "x": "Ayırt etme gücü olmayan kişinin yaptığı satım",
+     "d": false,
+     "n": "Ehliyetsizlik: kesin hükümsüzlük (TMK 15)."
+    },
+    {
+     "x": "Satıcının aldatmasıyla yapılan araba satımı",
+     "d": true,
+     "n": "Aldatılan taraf öğrenmeden itibaren 1 yıl içinde bağlı olmadığını bildirebilir (TBK 39)."
+    },
+    {
+     "x": "Konusu baştan imkânsız olan sözleşme",
+     "d": false,
+     "n": "Kesin hükümsüzlük (TBK 27)."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Borçlandırıcı ve tasarruf işlemi",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(A), arkadaşı (M)'nin bisikletini kendi malı olmadığını söyleyerek (B)'ye satar ve “(M)'den alıp vereceğim.” der. (M) bisikleti satmaz.",
+   "s": "Satım sözleşmesi geçerli mi, (B) ne isteyebilir?",
+   "c": [
+    {
+     "x": "Geçerlidir. Satım borçlandırıcı işlemdir, yalnız borç doğurur; bunun için malik olmak gerekmez. Tasarruf yetkisi mülkiyeti geçirirken aranır. (A) borcunu yerine getiremediği için (B) ondan tazminat ister.",
+     "d": true,
+     "n": "Borçlandırıcı ve tasarruf işlemini ayırdı, sonucu tazminata bağladı."
+    },
+    {
+     "x": "Geçersizdir. (A) bisikletin maliki değildir ve [[kimse başkasının malını satamaz]]. Sözleşme baştan kesin hükümsüz olduğundan (B) yalnız ödediği parayı geri alır; tazminat isteyemez.",
+     "d": false,
+     "n": "Tasarruf yetkisi borçlandırıcı işlemde aranmaz. Satım sözleşmesi geçerlidir."
+    },
+    {
+     "x": "Geçerlidir ve bisiklet (B)'nindir. Satım sözleşmesi yapılınca [[mülkiyet alıcıya geçer]]. (B), geçerli sözleşmesine dayanarak bisikleti doğrudan (M)'den isteyebilir; (M) vermek zorundadır.",
+     "d": false,
+     "n": "Sözleşme mülkiyeti geçirmez, teslim gerekir. Sözleşme (M)'yi de borç altına sokmaz."
     }
    ]
   }
@@ -1604,6 +1793,73 @@
    "arka": [
     "Aile konutu: noksan, sonradan onayla geçerli (TMK 194/I).",
     "Kefalet: sonradan onay yok (TBK 584)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Üç kademe",
+   "b": "b3",
+   "tur": "not",
+   "on": "Kurucu unsur, geçerlilik şartı, tamamlayıcı unsur eksikse ne olur?",
+   "arka": [
+    "Kurucu unsur: **yokluk**",
+    "Geçerlilik şartı: **kesin hükümsüzlük** (irade sakatlığında iptal)",
+    "Tamamlayıcı unsur: **askı** (noksanlık)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · İtiraz ve defi",
+   "b": "b6",
+   "tur": "not",
+   "on": "İtiraz ile defi farkı?",
+   "arka": [
+    "**İtiraz**: hak doğmadı ya da sona erdi; hâkim re'sen gözetir (ödeme).",
+    "**Defi**: hak ayakta, ifadan kaçınma yetkisi; ileri sürülmesi gerekir (zamanaşımı)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hükümsüzlük türleri",
+   "b": "b4",
+   "tur": "not",
+   "on": "Aldatılan ya da korkutulan tarafın 1 yıllık süresi ne zaman başlar?",
+   "arka": [
+    "Aldatmada: **öğrenince**.",
+    "Korkutmada: **korkunun kalkmasıyla**.",
+    "Bildirmezse sözleşmeyi onamış sayılır (TBK 39)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hakkın kazanılması ve süreler",
+   "b": "b5",
+   "tur": "not",
+   "on": "Hak düşürücü süre ile zamanaşımı farkı?",
+   "arka": [
+    "**Hak düşürücü**: hak sona erer, hâkim re'sen bakar.",
+    "**Zamanaşımı**: borç durur, defi olarak ileri sürülmelidir; ödeyen geri isteyemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · İspat yükü",
+   "b": "b6",
+   "tur": "not",
+   "on": "“Aldım ama bağıştı” ile “aldım ama geri verdim”: kim ispatlar?",
+   "arka": [
+    "**Bağıştı** (vasıflı ikrar): inkârdır, ödüncü **davacı** ispatlar.",
+    "**Geri verdim** (bileşik ikrar): itirazdır, iadeyi **davalı** ispatlar."
    ],
    "hatirla": ""
   }

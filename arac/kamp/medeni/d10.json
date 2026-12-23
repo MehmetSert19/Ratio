@@ -1133,6 +1133,78 @@
     }
    ],
    "akil": "Aciz: ölüm. Anlam kaybı: yeni yön."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dernek ve vakıf",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Dernek ile vakfı ayır",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Dernek ile vakfı temel unsur, kuruluş, üyelik ve amaç değişikliği bakımından karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Dernek",
+       "Vakıf"
+      ],
+      "sat": [
+       [
+        "Temel unsur",
+        "Kişi topluluğu, en az 7 kişi",
+        "Mal topluluğu"
+       ],
+       [
+        "Kişilik kazanma",
+        "Belgeler mülki amire verilince (TMK 59)",
+        "Asliye mahkemesi siciline tescille (TMK 102)"
+       ],
+       [
+        "Üyelik",
+        "Vardır",
+        "Yoktur"
+       ],
+       [
+        "Amacın değişmesi",
+        "Genel kurul, tüzük değişikliğiyle",
+        "Yalnız mahkeme (TMK 113)"
+       ],
+       [
+        "Kendi iradesiyle sona erme",
+        "Genel kurul feshedebilir",
+        "Mümkün değildir"
+       ]
+      ]
+     },
+     "cevap": [
+      "İkisinin de amacı kazanç paylaşma **dışındadır**."
+     ]
+    }
+   ],
+   "akil": "Derneği üyeler yaşatır, vakfı vakfedenin iradesi bağlar."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel kurul",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Doksan üyeli derneğin hesabı",
+   "olay": "Dernekte 90 üye, 5 asıl yönetim kurulu ve 3 asıl denetleme kurulu üyesi vardır.",
+   "sorular": [
+    {
+     "s": "Olağan iş için ilk ve ikinci toplantıda kaç üye gerekir? Tüzük değişikliğinde en az katılım ve bu katılımda en az lehte oy kaçtır?",
+     "dikkat": "Oy oranı bütün üyelere göre değil, **katılanlara** göre hesaplanır.",
+     "kural": "Olağan işte ilk toplantı **salt çoğunluk**; ikinci toplantıda sayı yönetim ve denetleme kurulu asıl üye toplamının **iki katından** az olamaz (TMK 78). Tüzük değişikliğinde **2/3 katılım** ve katılanların **2/3 oyu** aranır (TMK 78, 81).",
+     "uygula": "90'ın salt çoğunluğu 46'dır. (5 + 3) × 2 = 16. 90'ın 2/3'ü 60, 60'ın 2/3'ü 40'tır.",
+     "sonuc": "İlk toplantı **46**, ikinci toplantı **16** üye. Tüzük değişikliği için **60** katılım ve en az **40** lehte oy."
+    }
+   ],
+   "akil": "Önce katılımı say, sonra oyu."
   }
  ],
  "dene": [
@@ -1283,6 +1355,133 @@
      "x": "Edilmez. Vakfın amacı vakfedenin iradesidir ve [[hiçbir durumda değiştirilemez]]. Yöneticiler genel kurulu toplayıp fesih kararı almalı ve kalan malları benzer bir vakfa devretmelidir.",
      "d": false,
      "n": "Amaç TMK 113 şartlarıyla değişebilir; vakfın genel kurulu yoktur, kendi iradesiyle bitmez."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Derneğin kuruluşu",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Derneğin kuruluşunu anlatan beş cümleden hangisi yanlış?",
+   "c": [
+    {
+     "x": "En az yedi gerçek ya da tüzel kişi gerekir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kuruluş için önceden izin alınmaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Tüzel kişilik, mülki amir belgeleri inceleyip uygun bulduğu anda kazanılır.",
+     "d": true,
+     "n": "Kişilik, belgeler mülki amire verildiği anda doğar (TMK 59). İnceleme sonradan yapılır."
+    },
+    {
+     "x": "Dernek gelir getiren faaliyet yapabilir, ama geliri üyelerine paylaştıramaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Giderilebilir bir eksiklik 30 günde giderilmezse fesih davası açılabilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel kurul kararının iptali",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Genel kurul 1 Mart'ta tüzüğe aykırı bir karar alır. (A) toplantıya katılıp aleyhte oy verir ve 20 Mart'ta iptal davası açar.",
+   "s": "Temel olayda dava süresindedir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(A) davayı 20 Nisan'da açar.",
+     "d": true,
+     "n": "Değişir: katılıp karşı çıkan üyenin süresi karardan 1 aydır (TMK 83). Süre hak düşürücüdür, dava reddedilir."
+    },
+    {
+     "x": "(A) toplantıya katılmamış, kararı 10 Nisan'da öğrenmiş, davayı 5 Mayıs'ta açmıştır.",
+     "d": false,
+     "n": "Aynı: öğrenmeden 1 ay ve karardan 3 ay dolmamıştır. Dava süresindedir."
+    },
+    {
+     "x": "(A) toplantıda kararın lehine oy vermiştir.",
+     "d": true,
+     "n": "Değişir: karara olumlu oy veren üyenin iptal davası hakkı yoktur."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Derneğin sona ermesi",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi derneğin kendiliğinden sona erme sebeplerinden değildir?",
+   "c": [
+    {
+     "x": "Amacın gerçekleşmesi",
+     "d": false,
+     "n": "Kendiliğinden sona erer (TMK 87)."
+    },
+    {
+     "x": "Olağan genel kurulun üst üste iki kez yapılamaması",
+     "d": false,
+     "n": "Kendiliğinden sona erer."
+    },
+    {
+     "x": "Borçlarını ödemede sürekli acze düşmesi",
+     "d": false,
+     "n": "Kendiliğinden sona erer."
+    },
+    {
+     "x": "Genel kurulun fesih kararı vermesi",
+     "d": true,
+     "n": "Bu bir karardır (TMK 88). Kendiliğinden sona ermede karar değil, yalnız tespit vardır."
+    },
+    {
+     "x": "Yönetim kurulunun kurulmasının olanaksızlaşması",
+     "d": false,
+     "n": "Kendiliğinden sona erer."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Üyelikten çıkarma",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Tüzükte “aidatını iki yıl ödemeyen çıkarılır” hükmü vardır. (A) aidatını iki yıl ödememiştir. Yetkili kurul, (A)'yı dinlemeden çıkarır; genel kurula itirazı da reddedilir. (A) iptal davası açar.",
+   "s": "Dava nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Reddedilir. Çıkarma sebebi tüzükte yazılıdır ve gerçekleşmiştir. [[Sebep doğruysa usule bakılmaz]]; (A) aidatını ödemediğini kabul ettiği için dinlenmesi sonucu değiştirmez (TMK 67/II).",
+     "d": false,
+     "n": "Çıkarmada usul de denetlenir. Savunma alınmaması kararı sakatlar."
+    },
+    {
+     "x": "Kabul edilir. Üye ancak haklı sebeple çıkarılabilir (TMK 67/III). [[Aidat borcu haklı sebep sayılamaz]]; hâkim takdir yetkisini (A) lehine kullanıp çıkarma kararını iptal etmelidir.",
+     "d": false,
+     "n": "67/III tüzük susarsa uygulanır. Burada sebep tüzükte yazılıdır."
+    },
+    {
+     "x": "Kabul edilir. Sebep tüzükte yazılıdır ve gerçekleşmiştir; esas yönünden itiraz sonuç vermez (TMK 67/II). Ama çıkarmada usul de denetlenir. (A)'nın savunması alınmadığı için karar usulden sakattır.",
+     "d": true,
+     "n": "Sebep ile usulü ayırdı, doğru fıkrayı uyguladı."
     }
    ]
   }
@@ -1456,6 +1655,84 @@
    "arka": [
     "Ad, amaç, malvarlığı, örgüt, yerleşim yeri (TMK 106).",
     "Eksikse mahkeme tamamlatır (TMK 107)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dernek ve vakıf",
+   "b": "b5",
+   "tur": "not",
+   "on": "Dernek ve vakfın temel unsuru ile kişilik kazanma anı?",
+   "arka": [
+    "**Dernek**: kişi topluluğu; belgeler mülki amire verilince.",
+    "**Vakıf**: mal topluluğu; mahkeme siciline tescille."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tüzel kişi",
+   "b": "b1",
+   "tur": "not",
+   "on": "Tüzel kişi fiil ehliyetini ne zaman kazanır?",
+   "arka": [
+    "**Zorunlu organları** oluşunca (TMK 49).",
+    "Hak ehliyeti ise kuruluşla başlar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tüzel kişi",
+   "b": "b1",
+   "tur": "not",
+   "on": "Tüzel kişi hangi haklara sahip olamaz?",
+   "arka": [
+    "**Cins, yaş, hısımlık** gibi insana özgü niteliklere bağlı olanlara (TMK 48).",
+    "Ama şerefi, saygınlığı ve sırrı korunur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel kurul",
+   "b": "b3",
+   "tur": "not",
+   "on": "Olağanüstü genel kurulu üyelerin kaçta kaçı isteyebilir?",
+   "arka": [
+    "**Beşte biri**, yazılı olarak.",
+    "Tüzük bu oranı azaltabilir, artıramaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Üyelikten çıkarma",
+   "b": "b4",
+   "tur": "not",
+   "on": "Üyelikten çıkarmaya tüzükte sebep varsa ve yoksa?",
+   "arka": [
+    "**Varsa**: yalnız sebebin **gerçekleşmediği** ileri sürülür (67/II).",
+    "**Yoksa**: ancak **haklı sebeple** çıkarılır (67/III)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Üyelikten çıkma",
+   "b": "b4",
+   "tur": "not",
+   "on": "Üye dernekten nasıl çıkar, kabul gerekir mi?",
+   "arka": [
+    "**Yazılı bildirimle** (TMK 66).",
+    "Yönetim kuruluna ulaşınca sonuç doğurur; **kabul gerekmez**."
    ],
    "hatirla": ""
   }

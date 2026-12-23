@@ -1208,6 +1208,74 @@
     }
    ],
    "akil": "Önce ayırt etme gücü, sonra ilân."
+  },
+  {
+   "id": "h11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dört grup",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Üç soruyla ehliyet grubu",
+   "olay": "(A) 30 yaşında, sağlıklı ve kısıtsızdır. (B) 16 yaşında ve ayırt etme gücüne sahiptir. (C) 40 yaşında, ayırt etme gücü olmayan akıl hastasıdır, kısıtlanmamıştır. (D) 50 yaşındadır ve kendisine oy danışmanı atanmıştır.",
+   "sorular": [
+    {
+     "s": "Her birinin ehliyet grubunu ve borçlandırıcı işlemin sonucunu yaz.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Kişi",
+       "Grup",
+       "İşlemin sonucu"
+      ],
+      "sat": [
+       [
+        "(A)",
+        "Tam ehliyetli",
+        "Tek başına geçerli"
+       ],
+       [
+        "(B)",
+        "Sınırlı ehliyetsiz",
+        "Rıza gelene kadar askıda"
+       ],
+       [
+        "(C)",
+        "Tam ehliyetsiz",
+        "Kesin hükümsüz"
+       ],
+       [
+        "(D)",
+        "Sınırlı ehliyetli",
+        "Sayılan işlemlerde danışmanın görüşü gerekir"
+       ]
+      ]
+     },
+     "cevap": [
+      "Sırayla sor: ayırt etme gücü var mı, küçük ya da kısıtlı mı, yasal danışmanı var mı?",
+      "(C)'nin kısıtlanmamış olması sonucu değiştirmez; ölçü **ayırt etme gücüdür**."
+     ]
+    }
+   ],
+   "akil": "İlk soru her zaman ayırt etme gücüdür."
+  },
+  {
+   "id": "h12",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S20",
+   "b": "b4",
+   "tur": "cikmis",
+   "baslik": "Temsilci izin verirse yeter mi?",
+   "olay": "40 yaşındaki (M), ayırt etme gücünü kaldıracak ölçüde akıl hastasıdır. Yasal temsilcisi (V), “İzin verdim, arabanı kendin sat.” der. (M) arabayı satar. (M) ayrıca arkadaşı (F)'yi temsilen bir sözleşme imzalar.",
+   "sorular": [
+    {
+     "s": "Araba satışı ve (F) adına yapılan sözleşme geçerli mi?",
+     "dikkat": "(V) de yasak işlemleri yapamaz: önemli bağış, vakıf kurma, kefalet (TMK 449).",
+     "kural": "Ayırt etme gücü olmayanın fiilleri hukuki sonuç doğurmaz (TMK 15). İşlemi izin ya da onay düzeltmez.",
+     "uygula": "(M)'nin beyanı kendi adına da başkası adına da sonuç doğurmaz. İzin yöntemi yalnız **sınırlı ehliyetsiz** için geçerlidir.",
+     "sonuc": "İkisi de geçersizdir. Arabayı ancak (V), (M) adına **bizzat** satabilir."
+    }
+   ],
+   "akil": "Sınırlı ehliyetsize rıza verilir, tam ehliyetsizin yerine işlem yapılır."
   }
  ],
  "dene": [
@@ -1358,6 +1426,128 @@
      "x": "Geçersizdir. Kefalet için veli onayı yetmez; [[vesayet makamının izni de gerekir]]. Sulh hukuk mahkemesi sonradan izin verirse kefalet baştan itibaren geçerli hâle gelir.",
      "d": false,
      "n": "Hiçbir makamın izni yasak işlemi geçerli kılmaz."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S11",
+   "b": "b2",
+   "zor": 3,
+   "olay": "15 yaşını dolduran Ahmet, ölen babasının marangoz dükkânını işletmek için ergin kılınmak ister.",
+   "s": "Hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "Karar için Ahmet'in kendi isteği gerekir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Annesinin, yani velisinin rızası da aranır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Karardan sonra dükkânla ilgili sözleşmeleri tek başına yapar.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Ergin kılındığı için artık evlenmesinde de bir engel kalmaz.",
+     "d": true,
+     "n": "Erginlik evlenme yaşını doldurmuş saydırmaz. Evlenme için 17 yaşın doldurulması, olağanüstü durumda hâkim izniyle 16 yaşın doldurulması gerekir (TMK 124)."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sınırlı ehliyetsiz",
+   "b": "b5",
+   "zor": 3,
+   "olay": "17 yaşındaki, ayırt etme gücü olan (K), velisinden habersiz bir motosiklet satın alır.",
+   "s": "Temel olayda satım, veli rıza verene kadar askıdadır. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(K) motosikleti satın almamış, dedesinin yüksüz bağışını kabul etmiştir.",
+     "d": true,
+     "n": "Değişir: karşılıksız kazanmada rıza gerekmez (TMK 16/I). Kabul geçerlidir."
+    },
+    {
+     "x": "Satıcı, (K)'yı ergin sanmıştır.",
+     "d": false,
+     "n": "Aynı: küçüklükte karşı tarafın iyiniyeti korunmaz; işlem yine askıdadır."
+    },
+    {
+     "x": "(K) satım anında ayırt etme gücünden yoksundur.",
+     "d": true,
+     "n": "Değişir: işlem kesin hükümsüzdür, velinin rızası da düzeltmez (TMK 15)."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S13",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "17 yaşını dolduran, ayırt etme gücü olan ve evlenmemiş (A) aşağıdakilerden hangisini tek başına ya da rızayla yapamaz?",
+   "c": [
+    {
+     "x": "Kendisine yapılan bağışlamayı kabul etmek",
+     "d": false,
+     "n": "Tek başına yapar; temsilci yalnız yasaklayabilir ya da geri verdirebilir (TBK 287)."
+    },
+    {
+     "x": "Yasal temsilcisinin izniyle bisiklet satın almak",
+     "d": false,
+     "n": "Rızayla geçerli olur."
+    },
+    {
+     "x": "Vasiyetname düzenlemek",
+     "d": false,
+     "n": "15 yaşını doldurmuş ve ayırt etme gücü olan kişi yapabilir (TMK 502)."
+    },
+    {
+     "x": "Resmî senetle vakıf kurmak",
+     "d": true,
+     "n": "Yasak işlemdir; temsilcinin rızasıyla da yapılamaz (TMK 449)."
+    },
+    {
+     "x": "Kişilik hakkına saldırının durdurulmasını dava etmek",
+     "d": false,
+     "n": "Kişiye sıkı bağlı haktır, tek başına kullanır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sınırlı ehliyetsiz",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(F), arabasını satması için 17 yaşındaki, ayırt etme gücü olan yeğeni (K)'ya temsil yetkisi verir. (K) arabayı (F) adına (A)'ya satar. (F) sonradan “(K) küçük, velisi de izin vermedi.” deyip satışı tanımaz.",
+   "s": "(F)'nin itirazı yerinde mi?",
+   "c": [
+    {
+     "x": "Yerindedir. (K) sınırlı ehliyetsizdir ve [[bütün işlemleri velisinin rızasına bağlıdır]]. Veli izin vermediği için satış askıdadır; onay gelmezse baştan hükümsüz olur ve (F) arabasını geri alır.",
+     "d": false,
+     "n": "Rıza, (K) kendini borç altına sokarken aranır. Burada borçlanan (F)'dir."
+    },
+    {
+     "x": "Yerinde değildir. Ayırt etme gücü olan küçük, başkasını temsil işini tek başına yapar. İşlemden (K) değil (F) borçlanır, bu yüzden velinin rızası aranmaz. Satış (F)'yi bağlar.",
+     "d": true,
+     "n": "Kuralı ve koruma amacını birlikte açıkladı."
+    },
+    {
+     "x": "Yerinde değildir. (A), [[(K)'yı ergin sandığı için iyiniyeti korunur]] ve satış bu sebeple geçerli olur. (A) yaşı bilseydi satış geçersiz sayılırdı; (F) bunu ispat edemezse sonuca katlanır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış. Küçüklükte iyiniyet korunmaz; satış temsil kuralı yüzünden geçerlidir."
     }
    ]
   }
@@ -1554,6 +1744,61 @@
    "arka": [
     "Ehliyet kişinin niteliğine bakar; yetki işlemin konusu üzerindedir",
     "Haczedilen malı satanın ehliyeti var, yetkisi yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fiil ehliyeti",
+   "b": "b1",
+   "tur": "not",
+   "on": "Fiil ehliyetinin üç şartı?",
+   "arka": [
+    "**Erginlik**",
+    "**Ayırt etme gücü**",
+    "**Kısıtlı olmama** (TMK 10)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dört grup",
+   "b": "b3",
+   "tur": "not",
+   "on": "Dört ehliyet grubu ve işlemlerinin kaderi?",
+   "arka": [
+    "**Tam ehliyetli**: geçerli",
+    "**Sınırlı ehliyetli**: bazı işlemler danışmana bağlı",
+    "**Sınırlı ehliyetsiz**: askıda, rıza gerekir",
+    "**Tam ehliyetsiz**: kesin hükümsüz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S12",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "Küçüğün izinsiz işlemi baştan hükümsüz müdür?",
+   "arka": [
+    "**Hayır**, rıza gelene kadar **askıdadır**.",
+    "Onay geçmişe etkilidir; verilmezse baştan hükümsüz olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tam ehliyetsiz",
+   "b": "b4",
+   "tur": "not",
+   "on": "Sürekli ve geçici ayırt etme gücü yokluğunda haksız fiil sorumluluğu?",
+   "arka": [
+    "**Sürekli**: kural olarak yok; hakkaniyet gerektirirse var (TBK 65).",
+    "**Geçici**: var; duruma kusursuz düştüğünü ispat eden kurtulur (TBK 59)."
    ],
    "hatirla": ""
   }

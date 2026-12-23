@@ -1135,6 +1135,73 @@
     }
    ],
    "akil": "Statü eski, miras yeni."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S3",
+   "b": "b6",
+   "tur": "cikmis",
+   "baslik": "Yaratma ve takdir: beş ifade",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Şu ifadeleri değerlendir: (1) Hukuk yaratmada hâkim kanun koyucu gibi davranır. (2) Takdir yetkisini kullanıp kullanmamak hâkimin isteğine kalmıştır. (3) İkisi de üst yargı denetimine tâbidir. (4) İkisinin sonucu da genel ve soyuttur.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "İfade",
+       "Doğru mu?",
+       "Neden"
+      ],
+      "sat": [
+       [
+        "1",
+        "Doğru",
+        "Takdirde ise hukuka ve hakkaniyete göre karar verir (TMK 4)"
+       ],
+       [
+        "2",
+        "Yanlış",
+        "Kanun yetki tanımışsa hâkim onu kullanmak zorundadır"
+       ],
+       [
+        "3",
+        "Doğru",
+        "Takdir kararı da gerekçelidir ve denetlenir"
+       ],
+       [
+        "4",
+        "Yanlış",
+        "Yaratılan kural genel ve soyut, takdir somut olaya özgüdür"
+       ]
+      ]
+     },
+     "cevap": [
+      "Sınavdaki yanlış şık **dördüncü** ifadeydi."
+     ]
+    }
+   ],
+   "akil": "Yaratma kural koyar, takdir olayı çözer."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Örf ve âdet hukuku",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Gelenek ne zaman kural olur?",
+   "olay": "Bir yörede yarıcılıkta ürünün paylaşımı öteden beri belli bir usulle yapılır. (A) “Bu yalnız gelenek, hukuk kuralı değil, beni bağlamaz.” der.",
+   "sorular": [
+    {
+     "s": "(A) haklı mı?",
+     "dikkat": "Yollama olmasaydı uygulama ancak **süreklilik** ve **zorunluluk inancı** birlikte varsa örf ve âdet hukuku olarak uygulanırdı.",
+     "kural": "Alelâde gelenek kendiliğinden hukuk kuralı değildir. Ama kanun ona **yollama yaparsa** uygulanır. TBK 357/II yarıcılıkta yöresel âdete gönderir.",
+     "uygula": "Yollama bulunduğu için zorunluluk inancının (opinio necessitatis) oluşup oluşmadığı araştırılmaz. Geleneğin varlığı yeter.",
+     "sonuc": "Haklı değildir. Yöresel âdet uygulanır."
+    }
+   ],
+   "akil": "Yollama varsa gelenek yeter; yollama yoksa iki unsur aranır."
   }
  ],
  "dene": [
@@ -1285,6 +1352,138 @@
      "x": "Eski tarihli özel kanun uygulanır. [[Özel kanun genel kanuna karşı daima önce gelir]]; tarihlerin sırası önem taşımaz. Genel kanun ancak özel kanunun açık bıraktığı noktaları tamamlar.",
      "d": false,
      "n": "“Daima özel” de yanlıştır; tamamlama kuralı önce genel, sonra özel kanun çıkmışsa geçerlidir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S2",
+   "b": "b4",
+   "zor": 3,
+   "olay": "",
+   "s": "Boşluk konusunda beş cümle kuran öğrenci nerede yanıldı?",
+   "c": [
+    {
+     "x": "Yazılı kaynaklarda uygulanacak hüküm yoksa kanun boşluğu vardır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yazılı kaynaklar da örf ve âdet hukuku da susuyorsa hukuk boşluğu vardır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hukuk dışı alanda kanun boşluğundan söz edilmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kanunda düzenlenmesi gereken bir konuda hiç hüküm yoksa gerçek boşluk vardır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Gerçek olmayan boşluk, kanun koyucunun bilerek ve isteyerek bıraktığı boşluktur.",
+     "d": true,
+     "n": "Bu, kural (hüküm) içi boşluktur. Gerçek olmayan boşlukta hüküm vardır ama olaya uygulanması tatmin edici değildir."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Takdir ve boşluk",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Derneğin tüzüğünde çıkarma sebebi yazmıyor. (A) haklı sebeple çıkarılıyor ve kararın iptalini istiyor. Hâkim haklı sebebi TMK 67/III ve TMK 4'e göre değerlendiriyor.",
+   "s": "Temel olayda hâkim takdir yetkisini kullanır, boşluk doldurmaz. Şu değişikliklerde hâkimin rolü ne olur?",
+   "c": [
+    {
+     "x": "Uyuşmazlık konusunda kanunda ve örf-âdet hukukunda uygulanabilir hiçbir hüküm yoktur.",
+     "d": true,
+     "n": "Değişir: hukuk boşluğu vardır; hâkim genel ve soyut bir kural koyar (TMK 1/II)."
+    },
+    {
+     "x": "Dava dernekten çıkarma değil, adın haklı sebeple değiştirilmesi hakkındadır.",
+     "d": false,
+     "n": "Aynı: “haklı sebep” sözü yine takdir yetkisinin işaretidir (TMK 4)."
+    },
+    {
+     "x": "Uyuşmazlık, süt kardeşlerin evlenip evlenemeyeceği hakkındadır.",
+     "d": true,
+     "n": "Değişir: TMK 129 yasak hısımları sınırlı sayar. Bilinçli susma vardır; ne takdir ne boşluk söz konusudur, hüküm zıt anlamıyla uygulanır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Doktrin ve yargı kararları",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Yargı kararlarıyla ilgili aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": "III de doğrudur."
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": "I yanlıştır; olay kararı bağlamaz."
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "I yanlış: olay kararı kanunu basitçe uygular ve bağlayıcı değildir. Tek istisna İçtihadı Birleştirme Kararıdır."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": "I yanlıştır, II doğrudur."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": "I yanlıştır."
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Yargıtay'ın olay kararı, benzer davalarda öteki mahkemeleri bağlar.",
+    "İçtihadı Birleştirme Kararı benzer konularda bütün mahkemeleri bağlar.",
+    "Hâkim, ağırlıklı görüşün aksine karar verebilir ama gerekçesini göstermelidir."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hukuk yaratma",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Hâkim, kanunda ve örf-âdette hüküm bulamadığı bir davada kendisi kural koyar. Bir yıl sonra başka bir şehirde aynı sorun çıkar. Davacı “O mahkemenin koyduğu kural artık hukuk kuralıdır, sizi de bağlar.” der.",
+   "s": "Davacı haklı mı?",
+   "c": [
+    {
+     "x": "Haklıdır. Hâkim kanun koyucu gibi davranır ve koyduğu kural genel ve soyuttur (TMK 1/II). [[Genel ve soyut olan kural herkesi bağlar]], bu yüzden ikinci mahkeme de onu uygulamak zorundadır.",
+     "d": false,
+     "n": "Kuralın genel ve soyut olması nasıl kurulacağını anlatır; başka mahkemeleri bağladığı anlamına gelmez."
+    },
+    {
+     "x": "Haklı değildir. Hâkimin koyduğu kural [[yalnız o olaya özgü, kazuistik bir çözümdür]]. Hakkaniyete göre verildiği için başka bir olayda kullanılması mümkün değildir ve ikinci mahkeme onu dikkate alamaz.",
+     "d": false,
+     "n": "Bu takdir yetkisinin tarifidir. Yaratılan kural benzer her olaya uygulanabilecek nitelikte olmalıdır."
+    },
+    {
+     "x": "Haklı değildir. Hâkim kuralı genel ve soyut nitelikte kurar, ama bu kural yalnız önündeki davada uygulanır ve başka mahkemeyi bağlamaz. İkinci hâkim ondan bilgi kaynağı olarak yararlanabilir (TMK 1/III).",
+     "d": true,
+     "n": "Kuralın niteliği ile bağlayıcılığını ayırdı, yararlanma imkânını da ekledi."
     }
    ]
   }
@@ -1457,6 +1656,85 @@
    "arka": [
     "Edimler aynı anda ifa edilir (TBK 207/II).",
     "Tamamlayıcı yedek kuraldır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S3",
+   "b": "b6",
+   "tur": "cikmis",
+   "on": "Hâkim takdir yetkisini kullanmamayı seçebilir mi?",
+   "arka": [
+    "**Hayır.** Kanun yetki tanımışsa kullanmak zorundadır.",
+    "Hukuka ve hakkaniyete göre, **gerekçeli** karar verir (TMK 4)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S2",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Gerçek boşluk ile gerçek olmayan boşluk farkı?",
+   "arka": [
+    "**Gerçek**: düzenlenmesi gereken konuda hiç hüküm yok.",
+    "**Gerçek olmayan**: hüküm var ama uygulanması tatmin etmiyor."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S2",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Hukuk dışı alanda kanun boşluğu var mıdır?",
+   "arka": [
+    "**Yoktur.** Hukuk o alanı düzenlemeyi gerekli görmez.",
+    "Örnek: arkadaşlık daveti."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Örf ve âdet hukuku",
+   "b": "b5",
+   "tur": "not",
+   "on": "Örf ve âdet hukukunun iki unsuru?",
+   "arka": [
+    "**Maddi**: sürekli uygulama (kesin yıl sayısı yok).",
+    "**Manevi**: uymanın zorunlu olduğu inancı (opinio necessitatis)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Emredici ve yedek kural",
+   "b": "b2",
+   "tur": "not",
+   "on": "Tamamlayıcı kural ile yorumlayıcı kural farkı?",
+   "arka": [
+    "**Tamamlayıcı**: tarafların hiç düzenlemediği noktayı doldurur.",
+    "**Yorumlayıcı**: belirsiz kalan sözü açıklar (ayın ortası = 15., TBK 91)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Takdir yetkisi",
+   "b": "b3",
+   "tur": "not",
+   "on": "Hangi sözler hâkime takdir yetkisi verildiğini gösterir?",
+   "arka": [
+    "“**Haklı sebep**”",
+    "“**Durumun gereği**”, “hakkaniyet”",
+    "“Hâkim ... karar verebilir”"
    ],
    "hatirla": ""
   }
