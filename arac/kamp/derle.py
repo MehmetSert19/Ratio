@@ -174,7 +174,7 @@ def durak(d, o, konular, sayac):
         if k.get('tur') not in TUR: d.hata(y, 'tur')
         if k.get('b') not in bl: d.hata(y, 'b bölümü yok')
         if not isinstance(k.get('arka'), list): d.hata(y, 'arka liste değil')
-    return {'id': o.get('id'), 'no': o.get('no'), 'ad': o.get('ad'), 'alt': o.get('alt'), 'dk': o.get('dk'), 'agirlik': o.get('agirlik'),
+    return {'id': o.get('id'), 'no': o.get('no'), 'ad': o.get('ad'), 'alt': o.get('alt'), 'dk': o.get('dk'), 'agirlik': o.get('agirlik'), **({'ek': o['ek']} if o.get('ek') else {}),
             'n': {'w': len(S), 'b': len(o.get('tekrar') or []), 'h': len(H), 't': len(T), 'k': len(K)}}
 
 def ders(d, yaz, kesin):
@@ -246,7 +246,7 @@ if __name__ == '__main__':
             e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
-                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar']])
+                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
             dizin['dersler'].append(e)
         pr = os.path.join(BURA, 'program.json')
         if os.path.exists(pr): dizin['program'] = json.load(open(pr, encoding='utf-8'))['gunler']   # gün → [ders, dk, tür]
