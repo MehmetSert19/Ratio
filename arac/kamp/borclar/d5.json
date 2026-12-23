@@ -602,6 +602,41 @@
     {
      "t": "p",
      "x": "Başkasını kurtaran, ödediği hakkaniyet tazminatı için yararlanana **vekâletsiz iş görme** (529) ile döner. Zorunluluk ödemesinde temerrüt için **ihtar** gerekir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Haklı savunma (64/1)",
+      "Zorunluluk hâli (64/2)",
+      "Kendi gücüyle koruma (64/3)"
+     ],
+     "sat": [
+      [
+       "Tehlike",
+       "Bir insanın hukuka aykırı saldırısı",
+       "Kişi, hayvan ya da doğa kaynaklı zarar tehlikesi",
+       "Hakkın kaybı ya da kullanılmasının önemli ölçüde zorlaşması"
+      ],
+      [
+       "Zarar",
+       "Saldıranın şahsına ya da malına",
+       "Başkasının **malına**",
+       "Hakkı korumaya yetecek ölçüde"
+      ],
+      [
+       "Sınır",
+       "Denge, en az zararlı yol",
+       "Önlenen zarar daha büyük",
+       "Kolluk yetişemez, başka yol yok, denge"
+      ],
+      [
+       "Sonuç",
+       "Ödemez; hâkimin takdiri yok",
+       "Hakkaniyete göre öder",
+       "Ödemez"
+      ]
+     ]
     }
    ],
    "notlar": [
@@ -761,6 +796,10 @@
     {
      "t": "p",
      "x": "Kamu görevlisinin görevle ilgili fiilinde 66 uygulanmaz; dava **idareye** açılır (AY 129/5). 66'da ayırt etme gücü olmayan çalışanın fiili de sorumluluk doğurur, çünkü çalışanın **kusuru** aranmaz."
+    },
+    {
+     "t": "p",
+     "x": "**TBK dışındaki kusursuz hâller** (pratik kitabı): ev başkanı (TMK 369), taşınmaz maliki (TMK 730), tapu sicilinin tutulmasından Devlet (TMK 1007), araç işleteni ve teşebbüs sahibi (KTK 85), çevreyi kirleten (Çevre K. 28)."
     }
    ],
    "notlar": [
@@ -1515,6 +1554,128 @@
      "n": "Hem nitelendirme hem sonucu doğru."
     }
    ]
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 2 · Olay III · Soru 1 (uyarlama)",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), borcunu ödemeyen (B)'nin bacağına bıçak saplar. Bıçak hâlâ (A)'nın elindeyken (B) tek yumruk atar; (A) kısa süre bayılır.",
+   "s": "Temel olayda sonuç: (B) haklı savunmadadır, (A)'nın zararını ödemez (TBK 64/1). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(A) bıçağı atıp kaçarken (B) arkasından yetişip yumruk atar",
+     "d": true,
+     "n": "Saldırı bitmiştir. Yumruk misillemedir; (B) TBK 49'a göre sorumludur. Hâkim 52/1'e göre indirim yapabilir."
+    },
+    {
+     "x": "(A), o sırada ayırt etme gücünden yoksundur",
+     "d": false,
+     "n": "Sonuç aynı. Saldırının hukuka aykırı olması yeter, saldıranın kusuru aranmaz."
+    },
+    {
+     "x": "Yumruk (A)'ya değil, yoldan geçen (K)'ye isabet eder",
+     "d": true,
+     "n": "(K) saldırgan değildir. Haklı savunma yalnız saldırana verilen zararı kapsar; (B), (K)'ye karşı buna dayanamaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 5 · Olay I (uyarlama)",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(A) İnşaat A.Ş., (B)'nin arsasında bina yapar. (A)'nın vinç operatörü (C), telefonla konuşurken yükü (D)'nin park hâlindeki aracına düşürür.",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": "III de doğru: 116'da özen kurtuluş kanıtı yoktur."
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": "I yanlış: zarar yapının bozukluğundan değil, çalışanın fiilinden doğdu."
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "I yanlış: zarar yapım bozukluğundan ya da bakım eksikliğinden doğmadı; 69 uygulanmaz."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": "I yanlış: 69 burada uygulanmaz."
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "(D), zararı için TBK 69'a göre yapı malikine başvurur.",
+    "(A), operatörüne eğitim verdiğini ispatlasa da denetim ve çalışma düzenindeki özenini ayrıca göstermelidir.",
+    "Araç (B)'nin olsaydı (A), TBK 116'ya dayanan istemden özen kanıtıyla kurtulamazdı."
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 2 · Olay II · Soru 1 (uyarlama)",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Alkollü sürücü (S), mimar (M)'yi hafif yaralar. Bir hafta raporlu kalan (M) projeyi geç teslim eder ve iş sahibine 20.000 TL sözleşme cezası öder; ödeme belgelidir. (M) süre uzatımı isteyebilecekken istememiştir.",
+   "s": "(M) bu 20.000 TL'yi (S)'den isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. Teslim edilemeyen proje [[her durumda belirsiz bir ihtimaldir]]; kaza yalnız bedensel zarar doğurmuştur ve 54'teki kalemler dışında bir şey istenmez.",
+     "d": false,
+     "n": "Kayıp burada somut ve belgelidir; belirsiz ihtimal değildir."
+    },
+    {
+     "x": "İsteyebilir. Ödenen ceza somut ve ispatlı bir zarardır. Ancak (M) süre uzatımı istemeyerek zararın artmasında etkili olduğundan hâkim 52/1'e göre indirim yapabilir.",
+     "d": true,
+     "n": "Zarar ve indirim birlikte değerlendirildi."
+    },
+    {
+     "x": "Tamamını ister. (S) alkollü olduğu için ağır kusurludur; ağır kusur varsa [[zarar görenin davranışı 52/1'e göre hiç incelenmez]] ve hâkim cezanın tümüne hükmetmek zorundadır.",
+     "d": false,
+     "n": "52/1 failin hafif kusurunu şart koşmaz; hâkim mağdurun payını değerlendirir."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 5 · Olay III (uyarlama)",
+   "b": "b7",
+   "zor": 2,
+   "olay": "(L), otomobilini ehliyetli oğlu (N)'ye verir. (N) hız sınırını aşıp motosikletli (O)'ya çarpar; araçtaki hatır yolcusu (P) kemersizdir ve malul kalır. (N), kusuru ispatlanamadığından beraat eder.",
+   "s": "Öğrencinin cevabındaki yanlış cümleyi bul.",
+   "c": [
+    {
+     "x": "(L), aracı ehliyetli birine verdiğini söyleyerek (O)'ya karşı sorumluluktan kurtulamaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(P)'nin emniyet kemeri takmaması tazminatta indirim sebebidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(N) beraat ettiği için hukuk hâkimi de (N)'yi kusursuz saymak zorundadır.",
+     "d": true,
+     "n": "TBK 74: hukuk hâkimi beraat kararıyla bağlı değildir; kusuru kendisi belirler."
+    },
+    {
+     "x": "(O), sigortacıya dava açmadan önce yazılı başvuruda bulunup 15 gün beklemelidir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
   }
  ],
  "kartlar": [
@@ -1767,6 +1928,75 @@
    "arka": [
     "Culpa: zarar **görüşme** sırasında; sözleşmenin kurulması gerekmez",
     "Ard etki: zarar sözleşme **bittikten sonra** (vekilin sırrı açması)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 2 · Olay III",
+   "b": "b4",
+   "tur": "okul",
+   "on": "Bıçaklı saldırgan bıçağı bırakıp kaçtı, arkasından yumruk attın. Sonuç?",
+   "arka": [
+    "Haklı savunma yok; saldırı bitti, yumruk misilleme",
+    "TBK 49'a göre sorumlusun",
+    "Hâkim 52/1'e göre indirebilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 5 · Olay III · Soru 1-b",
+   "b": "b6",
+   "tur": "okul",
+   "on": "Kemersiz hatır yolcusunun tazminatını ne indirir, ne artırır?",
+   "arka": [
+    "İndirir: kemer takmama (52/1), hatır taşıması (51)",
+    "Artırır: sürücünün ağır kusuru, kalıcı maluliyet, genç yaş"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 2,
+   "kaynak": "Ders notu · TBK 64/3",
+   "b": "b4",
+   "tur": "not",
+   "on": "Kendi gücüyle hakkını korumanın şartları?",
+   "arka": [
+    "Kolluk zamanında yetişemeyecek",
+    "Hak kaybolacak ya da kullanılması önemli ölçüde zorlaşacak",
+    "Başka yol yok, kuvvet dengeli"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 13 · Soru 1",
+   "b": "b5",
+   "tur": "kitap",
+   "on": "TBK dışındaki kusursuz sorumluluk hâlleri?",
+   "arka": [
+    "TMK 369 ev başkanı, TMK 730 taşınmaz maliki",
+    "TMK 1007 tapu sicilinden Devlet",
+    "KTK 85 işleten, Çevre K. 28 kirleten"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k25",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 2 · Olay II · Soru 1",
+   "b": "b3",
+   "tur": "okul",
+   "on": "Kazada yaralanan, işini geç teslim edip ceza ödedi. İster mi?",
+   "arka": [
+    "Somut ve ispatlıysa ister",
+    "Belirsiz ihtimal zarar sayılmaz",
+    "Süre uzatımı isteyebilecekken istemediyse 52/1 indirimi"
    ],
    "hatirla": ""
   }
