@@ -126,7 +126,7 @@ def durak(d, o, konular, sayac):
     # hap
     TUR = ('okul', 'cikmis', 'kitap', 'not')
     H = o.get('hap') or []
-    if not 3 <= len(H) <= 14: d.hata(y0, f'{len(H)} hap (4–10)')
+    if not 3 <= len(H) <= 18: d.hata(y0, f'{len(H)} hap (3–18)')
     for h in H:
         y = f"{y0}.{h.get('id')}"; kim(y, h.get('id')); d.dolu(y, h, 'tur', 'kaynak', 'b', 'baslik', 'sorular')
         if h.get('tur') not in TUR: d.hata(y, 'tur')
@@ -137,11 +137,26 @@ def durak(d, o, konular, sayac):
             d.dolu(y, s, 'kural', 'uygula', 'sonuc')
     # dene
     T = o.get('dene') or []
-    if not 5 <= len(T) <= 10: d.hata(y0, f'{len(T)} dene (5–8)')
+    if not 5 <= len(T) <= 15: d.hata(y0, f'{len(T)} dene (5–15)')
     for t in T:
         y = f"{y0}.{t.get('id')}"; kim(y, t.get('id')); d.dolu(y, t, 'kaynak', 'b', 'zor', 's', 'c')
         if t.get('b') not in bl: d.hata(y, 'b bölümü yok')
-        C = t.get('c') or []
+        C = t.get('c') or []; tip = t.get('tip')
+        if tip:                                          # hata · degis · test
+            dg = sum(c.get('d') is True for c in C)
+            for c in C: d.dolu(y, c, 'x')
+            if '[[' in json.dumps(t, ensure_ascii=False): d.hata(y, f'{tip} türünde [[ ]] olmaz')
+            if tip == 'hata':
+                if not 3 <= len(C) <= 6 or dg != 1: d.hata(y, 'hata: 3–6 cümle, tam 1 yanlış')
+                if not all(c.get('n') for c in C if c.get('d')): d.hata(y, 'hata: doğrusu yazılmamış')
+            elif tip == 'degis':
+                if not 3 <= len(C) <= 4 or dg in (0, len(C)): d.hata(y, 'degis: 3–4 değişiklik, en az biri değişir biri değişmez')
+                if not all(c.get('n') for c in C): d.hata(y, 'degis: neden eksik')
+            elif tip == 'test':
+                if not 4 <= len(C) <= 5 or dg != 1: d.hata(y, 'test: 4–5 şık, tam 1 doğru')
+                if not t.get('on') and not all(c.get('n') for c in C): d.hata(y, 'test: her şıkta neden')
+            else: d.hata(y, f'bilinmeyen dene türü {tip}')
+            continue
         if len(C) != 3 or sum(c.get('d') is True for c in C) != 1: d.hata(y, 'tam 3 cevap, tam 1 doğru'); continue
         L = [len(c.get('x', '').replace('[[', '').replace(']]', '')) for c in C]
         for c in C:
@@ -153,7 +168,7 @@ def durak(d, o, konular, sayac):
         g = [i for i, c in enumerate(C) if c['d']][0]; sayac['top'] += 1; sayac['uzun'] += L[g] == max(L)
     # kart
     K = o.get('kartlar') or []
-    if not 8 <= len(K) <= 24: d.hata(y0, f'{len(K)} kart (10–18)')
+    if not (8 if o.get('id') == 'd1' and d.ders == 'ornek' else 20) <= len(K) <= 32: d.hata(y0, f'{len(K)} kart (20–32)')
     for k in K:
         y = f"{y0}.{k.get('id')}"; kim(y, k.get('id')); d.dolu(y, k, 'tur', 'kaynak', 'b', 'on', 'arka')
         if k.get('tur') not in TUR: d.hata(y, 'tur')

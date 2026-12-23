@@ -570,3 +570,22 @@ body.km-ses-acik:not(.oki-acik) .oki-bar{display:none}
   .km-kar li,.km-kan li{background:none!important;border:1px solid #bbb}
   .km-metin[data-perde="1"] strong:not(.ac){color:inherit!important;background:none}
 }
+/* kendini dene: yeni türler */
+.km-onc{list-style:upper-roman;padding-left:30px;margin-top:14px;line-height:1.55}
+.km-onc li+li{margin-top:8px}
+.km-hb{background:var(--sheet);border:1.5px solid var(--rule);border-radius:var(--r-m);padding:8px}
+.km-hb button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;padding:12px;border-radius:var(--r-s,8px);line-height:1.55;font-family:var(--serif,inherit)}
+.km-hb button+button{border-top:1px solid var(--rule)}
+.km-hb button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.km-hb button:disabled{cursor:default}
+.km-hb .sec{background:var(--accent-soft);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.km-hb .y{background:var(--bad-soft);text-decoration:line-through;text-decoration-color:var(--bad)}
+.km-hb .s{box-shadow:inset 0 0 0 1.5px var(--line)}
+.km-hbd{margin-top:14px;padding:14px 16px;border-radius:var(--r-m);background:var(--good-soft);line-height:1.55}
+.km-dg{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.km-dg li{background:var(--sheet);border:1.5px solid var(--rule);border-radius:var(--r-m);padding:14px;line-height:1.5}
+.km-dg li.d{border-color:var(--good)} .km-dg li.y{border-color:var(--bad)}
+.km-dg .seg{margin-top:10px} .km-dg .km-kn{margin-top:10px}
+.km-htb{overflow-x:auto;margin:10px 0}
+.km-htb table{width:100%;border-collapse:collapse;font-size:.95em;line-height:1.45}
+.km-htb th,.km-htb td{padding:8px 10px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
