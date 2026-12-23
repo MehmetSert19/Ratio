@@ -279,7 +279,9 @@ function durum(key) {
 }
 const tohum = key => { const [d, dk] = key.split('/'); return (OT && otEkranda() ? OT.r + OT.i : ui(d + '/' + dk).r) + key; };
 function karis(L, key) { const s = shuffle(L.map((_, i) => i), tohum(key)); return s; }
-const rozet = x => `<p class="km-roz">${x.tur ? `<span class="pill${x.tur === 'okul' || x.tur === 'cikmis' ? ' accent' : ''}">${TUR_AD[x.tur] || ''}</span>` : ''}<span>${esc(x.kaynak || '')}</span></p>`;
+const rozet = x => `<p class="km-roz">${x.tur ? `<span class="pill${x.tur === 'okul' || x.tur === 'cikmis' ? ' accent' : ''}">${TUR_AD[x.tur] || ''}</span>` : ''}<span>${esc(x.kaynak || '')}</span>${x.yeni ? '<span class="pill km-yeni">Yeni</span>' : ''}</p>`;
+/* sonradan eklenip henüz çözülmemiş hap ve dene soruları */
+const yeniKeys = (p, d) => [].concat(...p.duraklar.map(o => o.hap.concat(o.dene).filter(x => x.yeni && !R.o[`${d}/${o.id}/${x.id}`]).map(x => `${d}/${o.id}/${x.id}`)));
 const olayV = x => x ? `<div class="km-olay"><span class="km-et">Olay</span><p>${mt(x)}</p></div>` : '';
 const geriB = (ok, bas, x) => `<div class="km-geri ${ok ? 'ok' : 'no'}" role="status"><span class="km-gi">${ik(ok ? 'tik' : 'carpi')}</span><div><b>${bas}</b>${x ? `<p>${mt(x)}</p>` : ''}</div></div>`;
 
@@ -524,7 +526,7 @@ function vDers(e, p) {
   const pr = (R.o[e.id + '/prova/~'] || {}).p, zy = zayiflar(e.id), bolAd = b => { const [dk, bb] = b.split('/'), o = p.duraklar.find(z => z.id === dk); return [o.tekrar.find(z => z.id === bb).ad, o.no]; };
   const klO = arr(p.klasik).map(q => klkP(e.id, q.id)).filter(x => x != null);
   const tl = [arr(p.klasik).length && ['klasik', 'kalem', 'Klasik sorular', null, klO.length + '/' + p.klasik.length + ' yazıldı'], ['anlat', 'ses', 'Kapat–anlat'], maddeVar(e.id) && ['madde', 'liste', 'Madde ve sayı'], ['prova', 'saat', 'Karışık prova', pr], arr(p.test).length && ['test', 'test', 'Test denemesi', tr.length ? Math.max(...tr) : null]].filter(Boolean);
-  const tur = `<section class="km-turlar"><h2>Çalışma turları</h2><nav aria-label="Çalışma turları" style="--n:${tl.filter(z => z[0] !== 'klasik').length}">${tl.map(([a, i, ad, x, y]) => `<a href="#kamp-${e.id}-${a}"${a === 'klasik' ? ' class="gen"' : ''}>${ik(i)}<b>${ad}</b>${x != null ? `<span class="tnum">${x} puan</span>` : y ? `<span class="tnum">${y}</span>` : ''}</a>`).join('')}</nav></section>`;
+  const tur = `<section class="km-turlar"><h2>Çalışma turları</h2><nav aria-label="Çalışma turları" style="--n:${tl.filter(z => z[0] !== 'klasik').length}">${tl.map(([a, i, ad, x, y]) => `<a href="#kamp-${e.id}-${a}"${a === 'klasik' ? ' class="gen"' : ''}>${ik(i)}<b>${ad}</b>${x != null ? `<span class="tnum">${x} puan</span>` : y ? `<span class="tnum">${y}</span>` : ''}</a>`).join('')}</nav>${(n => n ? `<button class="btn km-ynb" data-act="km-yeni-tur">Yeni eklenen sorular <span class="tnum">${n}</span></button>` : '')(yeniKeys(p, e.id).length)}</section>`;
   const zk = zy.length ? `<section class="km-zyf"><h2>En zayıf ${zy.length > 1 ? zy.length + ' bölüm' : 'bölüm'}</h2><ul class="km-ylist">${zy.map(z => { const [ad, no] = bolAd(z.b); return `<li><button data-act="km-bolum" data-k="${e.id}/${z.b}"><span><b>${mt(ad)}</b><span>${no}. durak · ${z.n} sorudan %${z.o} doğru</span></span>${IC('ileri')}</button></li>`; }).join('')}</ul></section>` : '';
   return `<section class="km">${geri('#kamp', 'Vize Kampı')}<header class="km-dh"><h1 class="title">${esc(p.ad)}</h1><p class="lead">${tarih(e)}${gecti(e) ? '' : ` · <span data-kalan="${T(e)}" class="tnum">${kalanAd(T(e))}</span>`}</p></header>
     <div class="km-iki-s ders"><div><ol class="km-yol">${p.duraklar.map(o => { const n = durakN(e.id, o.id), akt = o === sr; return `<li class="${n === 5 ? 'bitti' : akt ? 'akt' : ''}"><a href="#kamp-${e.id}-${o.id}"><span class="km-dn tnum">${n === 5 ? ik('tik') : o.no}</span><span class="km-dm"><b>${mt(o.ad)}</b><span class="km-da">${mt(o.alt)}</span><span class="km-dalt"><span class="km-bes" aria-label="${n}/5 adım bitti">${[1, 2, 3, 4, 5].map(i => `<i${adimBitti(e.id, o.id, i) ? ' class="on"' : ''}></i>`).join('')}</span><span class="tnum">${o.dk} dk</span>${agirlik(o.agirlik)}</span></span>${akt ? `<span class="btn sm pri">${n || (U.d[e.id + '/' + o.id] || {}).wi ? 'Devam' : 'Başla'}</span>` : IC('ileri')}</a></li>`; }).join('')}</ol></div>
@@ -891,6 +893,7 @@ Object.assign(ACT, {
   'km-k-sor': el => { const u = ui(Y.ders + '/klasik'); Object.assign(u, { y: 'tek', q: [el.dataset.v], i: 0, o: {}, isk: {}, oku: 0, bit: Date.now() + 15 * 6e4 }); if (Y.alt === 'klasik') ciz(true); else { uiYaz(); location.hash = `#kamp-${Y.ders}-klasik`; } },
   'km-k-sinav': () => { const u = ui(Y.ders + '/klasik'); Object.assign(u, { y: 'sinav', q: klkSinav(P[Y.ders], Y.ders), i: 0, o: {}, isk: {}, oku: 0, bit: Date.now() + 75 * 6e4 }); ciz(true); },
   'km-y-cik': () => { uD().y = null; ciz(true); },
+  'km-yeni-tur': () => { const p = P[Y.ders]; turBasla(p.kisa + ': yeni sorular', '#kamp-' + Y.ders, karis(yeniKeys(p, Y.ders), 'y' + Date.now()).map(i => yeniKeys(p, Y.ders)[i]).slice(0, 12)); },
   'km-k-isk': el => { const u = uD(); u.isk = Object.assign({}, u.isk, { [el.dataset.v]: 1 }); ciz(); },
   'km-y-git': el => { uD().i = +el.dataset.i; ciz(true); },
   'km-y-kalem': el => { uD().kl = el.dataset.v; ciz(); },
