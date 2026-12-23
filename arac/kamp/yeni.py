@@ -1,7 +1,9 @@
 """Düz metinden yeni hap / dene / kart ekler; eskilere dokunmaz. python3 arac/kamp/yeni.py <ders> <dosya.txt>
-Aynı durak için yeniden çalıştırınca yalnız önceki "yeni" öğeler değişir. Döküm: python3 arac/kamp/yeni.py <ders> --dok d3
+--parti N: ekleme dalgası (sabah 1, Borçlar pratik 2); başka dalganın öğelerine dokunmaz. Aynı durak ve dalga için yeniden çalıştırınca yalnız önceki "yeni" öğeler değişir. Döküm: python3 arac/kamp/yeni.py <ders> --dok d3
 Biçim: arac/kamp/YENI.md"""
 import json, os, re, sys
+PARTI = 1
+if '--parti' in sys.argv: i = sys.argv.index('--parti'); PARTI = int(sys.argv[i + 1]); del sys.argv[i:i + 2]
 BU = os.path.dirname(os.path.abspath(__file__)); ders = sys.argv[1]
 yol = lambda i: f'{BU}/{ders}/{i}.json'
 if sys.argv[2] == '--dok':
@@ -37,7 +39,7 @@ for no, L in enumerate(open(sys.argv[2], encoding='utf-8'), 1):
     if s[0] == '@':
         bitir(); m = KAY.match(s)
         if not m or not dk: hata.append(f'{no}: başlık hatalı {s[:80]}'); continue
-        t, tur, kay, b, zor, bas = m.groups(); o = {'id': '', 'yeni': 1, 'kaynak': kay, 'b': b}
+        t, tur, kay, b, zor, bas = m.groups(); o = {'id': '', 'yeni': PARTI, 'kaynak': kay, 'b': b}
         if t == 'hap': o.update(tur=tur or 'not', baslik=bas or '', olay='', sorular=[], akil=''); cur = {'dk': dk, 'tur': 'hap', 'o': o, 't': t}
         elif t == 'kart': o.update(tur=tur or 'not', on='', arka=[], hatirla=''); cur = {'dk': dk, 'tur': 'kartlar', 'o': o, 't': t}
         elif t in ('uc', 'hata', 'degis', 'test'):
@@ -73,7 +75,7 @@ sade = lambda x: re.sub(r'\W+', '', x or '').casefold()
 for i, Y in D.items():
     o = json.load(open(yol(i), encoding='utf-8')); bol = {b['id'] for b in o['tekrar']}
     for alan, on in (('hap', 'h'), ('dene', 't'), ('kartlar', 'k')):
-        eski = [x for x in o[alan] if not x.get('yeni')]; n = max([int(x['id'][1:]) for x in eski if x['id'][1:].isdigit()] or [0])
+        eski = [x for x in o[alan] if x.get('yeni') != PARTI]; n = max([int(x['id'][1:]) for x in eski if x['id'][1:].isdigit()] or [0])
         var = {sade(x.get('on') if alan == 'kartlar' else (x.get('olay') or '') + (x.get('s') or x.get('baslik') or '')) for x in eski}
         for x in Y[alan]:
             n += 1; x['id'] = f'{on}{n}'; a = sade(x.get('on') if alan == 'kartlar' else (x.get('olay') or '') + (x.get('s') or x.get('baslik') or ''))
