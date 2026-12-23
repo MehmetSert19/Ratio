@@ -1258,6 +1258,69 @@
     }
    ],
    "akil": "Kişi durdurmaz, yolculuk borcu durdurur."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zararsız geçiş",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Durdu, geçiş bozuldu mu?",
+   "olay": "(A)'nın karasularında üç yabancı gemi durur. Birincisinin motoru arızalanmıştır. İkincisi batan bir teknenin yolcularını kurtarmaktadır. Üçüncüsü manzara için demirlemiştir.",
+   "sorular": [
+    {
+     "s": "Hangi geminin geçişi sürer?",
+     "dikkat": "Keyfî yatan gemi **içsudaymış gibi** kıyı devletinin tam ceza ve hukuk yetkisine girer.",
+     "kural": "Geçiş kesintisiz ve çabuk olmalıdır. Durma yalnız **olağan seyrüsefer**, **mücbir sebep**, **tehlike** ya da **yardım** için geçişe dâhildir (m.18/2).",
+     "uygula": "Arıza ve yardım bu nedenlerdendir. Manzara için demirleme hiçbirine girmez.",
+     "sonuc": "İlk iki geminin geçişi **sürer**. Üçüncüsü geçişte sayılmaz."
+    }
+   ],
+   "akil": "Zorunlu duran geçiyor sayılır, keyfî duran geçmiyor."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 3 ve 4",
+   "b": "b6",
+   "tur": "okul",
+   "baslik": "Aynı kavga, üç yer",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Yabancı ticaret gemisindeki ağır yaralamada kıyı devletinin ceza yetkisini geminin yerine göre karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Geminin yeri",
+       "Kıyı devletinin yetkisi",
+       "Dayanak"
+      ],
+      "sat": [
+       [
+        "Limanda",
+        "Tam yetki",
+        "Ülkesellik; m.2, 8, 11"
+       ],
+       [
+        "Limana uğramadan karasularından geçiyor",
+        "Yalnız dört istisnada",
+        "m.27/1"
+       ],
+       [
+        "İçsulardan çıkmış, karasularından geçiyor",
+        "Kanununun izin verdiği her önlem",
+        "m.27/2"
+       ]
+      ]
+     },
+     "cevap": [
+      "Dört istisna: sonuçların kıyı devletine **sirayeti**, ülkenin **barış ve düzeninin** bozulması, kaptanın ya da bayrak devleti temsilcisinin **yardım istemesi**, **uyuşturucu** kaçakçılığıyla mücadele.",
+      "Suçun limanda işlenmesi şart değildir; farkı geminin **nereden geldiği** yaratır."
+     ]
+    }
+   ],
+   "akil": "Liman tam, uğramayan dar, limandan çıkan yine geniş."
   }
  ],
  "dene": [
@@ -1433,6 +1496,133 @@
      "x": "Yönetmelikte hüküm yoktur; bu nedenle [[1978 Yönetmeliği’nin 15 gün önce ihbar şartı uygulanmaya devam eder]]. Üç ve daha fazla gemi birlikte geçecekse ayrıca diplomatik yoldan izin alınmalıdır.",
      "d": false,
      "n": "1978 yürürlükte değildir; 1983 onun yerini aldı."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 6",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(B) bayraklı balıkçı teknesi (A)'nın karasularından geçerken ağ atıp balık tutar.",
+   "s": "Hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "Balıkçılık, geçişi zararlı kılan eylemler arasında sayılmıştır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(A)'nın müdahale edebilmesi için avlanmanın ülkesine ayrıca somut zarar verdiğini ispat etmesi gerekir.",
+     "d": true,
+     "n": "m.19/2'deki eylem yapılınca geçiş zararlı sayılır, ayrıca zarar ispatı aranmaz."
+    },
+    {
+     "x": "(A), zararlı geçişi önlemek için gerekli önlemi alabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(A)'nın önlemi zorunlu ve makul ölçüyü aşmamalıdır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 8",
+   "b": "b5",
+   "zor": 3,
+   "olay": "İki açık deniz alanını bağlayan boğaz uluslararası ulaşımda kullanılır, özel andlaşması yoktur. (B)'nin denizaltısı dalmış hâlde geçer. (A) yüzeye çıkmasını emreder.",
+   "s": "Temel olayda transit geçiş vardır ve emir hukuka aykırıdır. Şu değişikliklerde emir hukuka uygun olur mu?",
+   "c": [
+    {
+     "x": "Denizaltı boğazdan değil, (A)'nın olağan karasularından geçmektedir.",
+     "d": true,
+     "n": "Değişir: zararsız geçişte denizaltı su üstünde ve bayrağını göstererek seyreder (m.20). Emir uygundur."
+    },
+    {
+     "x": "Boğaz, açık denizi yabancı bir devletin karasularına bağlamaktadır.",
+     "d": true,
+     "n": "Değişir: transit değil, ertelenemez zararsız geçiş uygulanır (m.45). Denizaltı su üstünde gider, emir uygundur."
+    },
+    {
+     "x": "(A), emri güvenlik gerekçesiyle verdiğini açıklar.",
+     "d": false,
+     "n": "Aynı: transit geçiş engellenemez ve askıya alınamaz (m.44); denizaltı olağan biçimde, dalmış geçer."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kıyı devletinin yükümlülükleri",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "Kıyı devletinin karasularındaki yetki ve ödevleriyle ilgili aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": "III de doğrudur (m.24)."
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": "I yanlıştır; ücret ancak özel hizmet karşılığında alınır."
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "I yanlış: sırf geçiş için ücret alınamaz (m.26)."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": "I yanlıştır, II doğrudur (m.25/3)."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": "I yanlıştır."
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Yalnız geçiş yaptığı için gemiden ücret alabilir.",
+    "Güvenlik için, ilan ederek ve ayrım yapmadan geçişi geçici olarak durdurabilir.",
+    "Bildiği seyir tehlikelerini duyurmak zorundadır."
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hukuki yetki",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Yabancı ticaret gemisi limana uğramadan (A)'nın karasularından geçmektedir. Gemideki bir yolcunun (A)'da ödenmemiş kira borcu vardır. Alacaklı, geminin durdurulup yolcunun indirilmesini ister.",
+   "s": "Gemi durdurulabilir mi?",
+   "c": [
+    {
+     "x": "Durdurulabilir. Karasuları (A)'nın egemenliğindedir. [[Alacak (A)'da doğduğu için (A) mahkemesi gemiyi durdurup]] yolcuya ulaşabilir; zararsız geçiş yalnız ceza işlerinde koruma sağlar.",
+     "d": false,
+     "n": "m.28 hukuk işlerinde de koruma sağlar; kişi üzerindeki yetki için gemi durdurulmaz."
+    },
+    {
+     "x": "Durdurulamaz. m.28'e göre geçen gemi, içindeki bir kişiye karşı hukuk yetkisi kullanmak için durdurulmaz ve rotası değiştirilmez. Borç geminin bu yolculuğundan da doğmamıştır; haciz istisnası da uygulanmaz.",
+     "d": true,
+     "n": "Kuralı yazdı, haciz istisnasını da kontrol etti."
+    },
+    {
+     "x": "Durdurulamaz. Yabancı ticaret gemisi karasularında [[savaş gemisi gibi tam bağışıktır]]. Bu yüzden (A), geminin bu yolculuktan doğan borçları için bile hiçbir hukuki işlem yapamaz.",
+     "d": false,
+     "n": "Ticaret gemisi bağışık değildir. O yolculuktan doğan borç için haczedilebilir (m.28/2)."
     }
    ]
   }
@@ -1658,6 +1848,62 @@
    "arka": [
     "20 yıllık süre 1956’da doldu; fesih ihbarından iki yıl sonra biter (m.28).",
     "Geçiş serbestliği ilkesi süresizdir, fesihle kalkmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zararsız geçiş",
+   "b": "b1",
+   "tur": "not",
+   "on": "Karasularında hangi durmalar geçişi bozmaz?",
+   "arka": [
+    "**Olağan seyrüsefer**",
+    "**Mücbir sebep** ya da **tehlike**",
+    "Tehlikedekine **yardım** (m.18/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ceza yetkisi",
+   "b": "b6",
+   "tur": "not",
+   "on": "m.27/1'in dört istisnası?",
+   "arka": [
+    "Sonuçların kıyı devletine **sirayeti**",
+    "**Barış ve düzenin** bozulması",
+    "Kaptanın ya da bayrak devletinin **yardım istemesi**",
+    "**Uyuşturucu** kaçakçılığıyla mücadele"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 8",
+   "b": "b5",
+   "tur": "okul",
+   "on": "Zararsız geçiş ile transit geçişin üç farkı?",
+   "arka": [
+    "**Uçak**: zararsızda yok, transitte var.",
+    "**Denizaltı**: zararsızda su üstü, transitte dalmış.",
+    "**Askıya alma**: zararsızda geçici mümkün, transitte yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Boğazlar",
+   "b": "b5",
+   "tur": "not",
+   "on": "Türk Boğazları'nda transit geçiş uygulanır mı?",
+   "arka": [
+    "**Hayır.** Özel andlaşma olan **Montrö** uygulanır.",
+    "BMDHS m.35/c özel rejimleri saklı tutar."
    ],
    "hatirla": ""
   }

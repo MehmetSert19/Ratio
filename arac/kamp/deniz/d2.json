@@ -1196,6 +1196,84 @@
     }
    ],
    "akil": "Geçiş serbestliği ≠ açık deniz."
+  },
+  {
+   "id": "h6",
+   "yeni": 1,
+   "kaynak": "Ders notu · Deniz alanları cetveli",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Altı alan, tek cetvel",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kıyıdan açığa doğru deniz alanlarını, kıyı devletinin yetkisini ve ilan gerekip gerekmediğini yaz.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Alan",
+       "Yetki",
+       "İlan ya da sınır"
+      ],
+      "sat": [
+       [
+        "İçsular",
+        "Tam egemenlik",
+        "Esas hattın gerisi"
+       ],
+       [
+        "Karasuları",
+        "Egemenlik, zararsız geçişle sınırlı",
+        "En çok 12 mil"
+       ],
+       [
+        "Bitişik bölge",
+        "Gümrük, maliye, göç, sağlık denetimi",
+        "İlan gerekir, en çok 24 mil"
+       ],
+       [
+        "Kıta sahanlığı",
+        "Yatak kaynaklarında egemen haklar",
+        "İlan gerekmez"
+       ],
+       [
+        "MEB",
+        "Su tabakası dâhil kaynaklarda egemen haklar",
+        "İlan gerekir, en çok 200 mil"
+       ],
+       [
+        "Açık deniz",
+        "Yetki bayrak devletinde",
+        "Ulusal alanların ötesi"
+       ]
+      ]
+     },
+     "cevap": [
+      "Bütün miller **esas hattan** ölçülür.",
+      "İlk iki alan ülkenin parçasıdır: “Egemenliği sınırlayan kural var mı?” Sonrakiler ülke değildir: “Yetki veren kural var mı?”"
+     ]
+    }
+   ],
+   "akil": "Önce geminin yerini bul, sonra yetkiyi sor."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · İçsuların rejimi",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "İki içsu, iki cevap",
+   "olay": "(A) devleti düz esas hat çizer. Hattın içinde kalan X alanı önceden karasuyuydu, Y alanı ise eskiden beri içsudur. (B) bayraklı bir yük gemisi ikisinden de geçmek ister.",
+   "sorular": [
+    {
+     "s": "(B) gemisinin X ve Y alanlarında zararsız geçiş hakkı var mı?",
+     "dikkat": "X'te yalnız geçilir. Gemi orada balık avlarsa geçiş zararlı olur (m.19/2-i).",
+     "kural": "İçsularda kural olarak zararsız geçiş yoktur. Düz esas hat, önceden içsu sayılmayan bir alanı içsuya kattıysa orada geçiş hakkı **sürer** (BMDHS m.8/2).",
+     "uygula": "X alanı düz hat yüzünden içsu olmuştur. Y alanı zaten içsuydu.",
+     "sonuc": "X'te **vardır**, Y'de **yoktur**."
+    }
+   ],
+   "akil": "Sonradan içsu olan yerde eski geçiş hakkı yaşar."
   }
  ],
  "dene": [
@@ -1346,6 +1424,133 @@
      "x": "Hayır, Türk iç denizidir. [[Bu nedenle Türkiye yabancı gemilerin geçişini dilediği an yasaklayabilir]]. İçsularda zararsız geçiş olmadığından Boğazlardan geçen gemiler Marmara’da izin almak zorundadır.",
      "d": false,
      "n": "Montrö Boğazlar’ı tek bütün sayar ve geçişi güvenceye alır."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Düz esas hatları anlatan öğrencinin hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Hat, kıyının genel yönünden belirgin biçimde sapmamalıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hattın gerisinde kalan sular içsu olur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kıyının hem derin girintili çıkıntılı olması hem de önünde ada dizisi bulunması gerekir.",
+     "d": true,
+     "n": "Şartlar seçimliktir, biri yeter (m.7/1)."
+    },
+    {
+     "x": "Hat çizmek için komşu devletin rızası gerekmez.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(C) devletinin bütün ülkesi adalardan oluşur. En dıştaki adaları, m.47'deki sınırlara uyan hatlarla birleştirir.",
+   "s": "Temel olayda (C) takımada esas hattı çizebilir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(C)'nin adalarının yanında bir de anakarası vardır.",
+     "d": true,
+     "n": "Değişir: takımada devleti, tamamı takımadalardan oluşan devlettir (m.46). Anakarası olan devlet bu hattı çizemez."
+    },
+    {
+     "x": "Hat, komşu devletin karasularını açık denizden kesmektedir.",
+     "d": true,
+     "n": "Değişir: hat başka devletin karasularını kesmemelidir; bu biçimde çizilemez."
+    },
+    {
+     "x": "Komşu devlet hatta rıza göstermemiştir.",
+     "d": false,
+     "n": "Aynı: esas hat tek taraflı işlemdir, rıza aranmaz. Geçerliliği uluslararası hukuka uygunluğuna bağlıdır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Körfezler",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Körfezlerle ilgili aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": true,
+     "n": "II yanlış: içeride 24 millik hat çekilir, gerisi içsudur. III yanlış: kesintisiz egemenlik ve öbür devletlerin kabulü aranır."
+    },
+    {
+     "x": "Yalnız III",
+     "d": false,
+     "n": "III yanlıştır; ilan yetmez."
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": "II yanlıştır; 24 millik hat körfezin içinde çizilir."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": "III yanlıştır."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": "II ve III yanlıştır."
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Girintinin alanı, çapı ağız çizgisi olan yarım dairenin alanından küçük olmamalıdır.",
+    "Ağzı 24 mili aşan körfezde hiçbir içsu alanı doğmaz.",
+    "Tarihi körfez için devletin tek yanlı ilanı yeterlidir."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Takımada devleti (C), sularındaki belirlenmiş takımada yolunu güvenlik gerekçesiyle bir ay bütün gemilere kapatır.",
+   "s": "Kapatma hukuka uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. Sular (C)'nin egemenliğindedir (m.49). (C) güvenlik için, ayrım yapmadan ve ilan ederek [[geçişi geçici olarak durdurabilir (m.52/2)]]. Kapatma bir ayla sınırlı olduğundan şartlar tamamdır.",
+     "d": false,
+     "n": "m.52/2 zararsız geçiş içindir. Takımada yolundan geçiş askıya alınamaz."
+    },
+    {
+     "x": "Uygun değildir. Takımada yolundan geçiş askıya alınamaz (m.54, m.44). Güvenlik için geçici durdurma yalnız takımada sularındaki zararsız geçişte mümkündür (m.52/2). (C) yolun dışındaki sularda bu yetkiyi kullanabilirdi.",
+     "d": true,
+     "n": "İki geçiş hakkını ayırdı ve doğru maddeye bağladı."
+    },
+    {
+     "x": "Uygun değildir. Takımada suları [[açık deniz sayılır ve hiçbir devlet orada yetki kullanamaz]]. Bu yüzden (C) ne yolda ne de sularının başka bir yerinde herhangi bir geçişi durdurabilir.",
+     "d": false,
+     "n": "Takımada suları (C)'nin egemenliğindedir (m.49); açık deniz değildir."
     }
    ]
   }
@@ -1526,6 +1731,86 @@
     "Askeri limanlar sürekli.",
     "Öbürleri salgın ya da kamu güvenliği nedeniyle geçici.",
     "1923 Cenevre: ticarete açık limanda eşit muamele."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Deniz alanları cetveli",
+   "b": "b1",
+   "tur": "not",
+   "on": "Hangi iki deniz alanı devlet ülkesinin parçasıdır?",
+   "arka": [
+    "**İçsular**",
+    "**Karasuları**",
+    "Bitişik bölge, kıta sahanlığı ve MEB ülke değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Deniz alanları cetveli",
+   "b": "b1",
+   "tur": "not",
+   "on": "Olayda “MEB ilan etmemiştir” yazıyorsa ne anlarsın?",
+   "arka": [
+    "Karasularının ötesindeki su tabakası **açık denizdir**; balıkçılık serbesttir.",
+    "**Kıta sahanlığı** hakları yine vardır, ilan istemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 1",
+   "b": "b2",
+   "tur": "okul",
+   "on": "Düz esas hattın iki seçimlik coğrafi şartı?",
+   "arka": [
+    "**Derin girintili çıkıntılı** kıyı",
+    "Kıyının hemen yakınında **ada dizisi**",
+    "Biri yeter (m.7/1)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · İçsuların rejimi",
+   "b": "b6",
+   "tur": "not",
+   "on": "İçsularda zararsız geçiş var mıdır?",
+   "arka": [
+    "**Kural: yoktur.**",
+    "**İstisna**: düz esas hattın yeni içsu yaptığı alanda sürer (m.8/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Körfezler",
+   "b": "b4",
+   "tur": "not",
+   "on": "Tek devlete ait körfezin ağzı 24 mili aşarsa?",
+   "arka": [
+    "Körfezin **içinde 24 millik** düz hat çekilir.",
+    "Hat en geniş alanı kapatmalıdır; gerisi **içsudur**."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 1 · Soru 2",
+   "b": "b3",
+   "tur": "okul",
+   "on": "Takımada sularında hangi geçiş askıya alınabilir?",
+   "arka": [
+    "**Zararsız geçiş**: güvenlik için geçici olarak, evet (m.52/2).",
+    "**Takımada yolundan geçiş**: hayır (m.54)."
    ],
    "hatirla": ""
   }

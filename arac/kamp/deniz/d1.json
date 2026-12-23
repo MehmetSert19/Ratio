@@ -1225,6 +1225,69 @@
     }
    ],
    "akil": "Dört parça → tek metin."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Savaş gemisi",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Silahlı ama savaş gemisi değil",
+   "olay": "(X) devletine ait gemi silah taşır ve devlet bayrağı çeker. Ama mürettebatı sivildir, askeri disipline bağlı değildir. (X) “Silahı var, savaş gemisidir.” der.",
+   "sorular": [
+    {
+     "s": "Gemi savaş gemisi sayılır mı?",
+     "dikkat": "Bağışıklığı bununla bitmez: ticari olmayan bir kamu hizmetinde kullanılıyorsa **m.32** ile yine bağışık olabilir.",
+     "kural": "BMDHS m.29 dört unsuru **birlikte** arar: silahlı kuvvetlere ait olma, dış milliyet işareti, listede kayıtlı bir subayın komutası, askeri disipline bağlı mürettebat.",
+     "uygula": "Mürettebat askeri disipline bağlı değildir. Silah ise m.29'da aranan bir unsur değildir.",
+     "sonuc": "Savaş gemisi sayılmaz."
+    }
+   ],
+   "akil": "Silah değil, dört unsur."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kodifikasyon",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Taraf olmayana hangi kural uygulanır?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "BMDHS hükmü üç devlete karşı ileri sürülüyor: taraf devlet, taraf olmayan devlet, ısrarlı itirazcı. Hangisi neyle bağlıdır?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Devlet",
+       "Sözleşme hükmü",
+       "Örf ve adet kuralı"
+      ],
+      "sat": [
+       [
+        "Taraf",
+        "Bağlar",
+        "Bağlar"
+       ],
+       [
+        "Taraf olmayan",
+        "Bağlamaz",
+        "Bağlar"
+       ],
+       [
+        "Israrlı itirazcı (taraf değil)",
+        "Bağlamaz",
+        "İtiraz ettiği kural bağlamaz"
+       ]
+      ]
+     },
+     "cevap": [
+      "Israrlı itirazcı, kuralın **oluşumuna baştan beri açıkça** karşı çıkan devlettir. Sonradan itiraz yetmez.",
+      "Türkiye BMDHS'ye taraf değildir. Örneğin MEB kavramı örf ve adet kuralı olduğu için Türkiye bakımından da geçerlidir."
+     ]
+    }
+   ],
+   "akil": "Önce sor: taraf mı? Değilse sor: örf ve adet kuralı mı, baştan itiraz etti mi?"
   }
  ],
  "dene": [
@@ -1375,6 +1438,123 @@
      "x": "Uluslararası deniz hukuku devletler arasındaki yetkiyi, deniz ticaret hukuku taşıma ilişkilerini düzenler. İkincisinin kaynağı [[1958 Cenevre sözleşmeleridir]]; bu nedenle ikisi de uluslararası nitelik taşır.",
      "d": false,
      "n": "Deniz ticaretinin kaynağı TTK 6102 V. Kitap’tır."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Savaş gemisi",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Karasularında kurala uymayan savaş gemisi için yazılan notta hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "Kıyı devleti önce gemiden kurallara uymasını ister.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Uyarı dinlenmezse geminin karasularını derhâl terk etmesini ister.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Gemi yine ayrılmazsa kıyı devleti zararın karşılığı olarak gemiye el koyabilir.",
+     "d": true,
+     "n": "Savaş gemisi mutlak dokunulmazdır, el konulamaz. Zarardan bayrak devleti sorumludur (m.31)."
+    },
+    {
+     "x": "Geminin verdiği zarar bayrak devletinden istenir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bağışıklık ve tahsis amacı",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(X) devletinin mülkiyetindeki gemi, yabancı limanda satılmak üzere kömür taşımaktadır.",
+   "s": "Temel olayda gemi bağışık değildir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Aynı gemi kömür satmıyor, (X) adına yalnız bilimsel araştırma hizmeti görüyor.",
+     "d": true,
+     "n": "Değişir: ticari olmayan kamu hizmetine tahsislidir ve savaş gemisi gibi bağışıktır (m.32)."
+    },
+    {
+     "x": "Gemi bu seferden hiç kâr etmemiştir.",
+     "d": false,
+     "n": "Aynı: önemli olan geminin ticari amaca tahsisidir, o seferde kazanıp kazanmadığı değil."
+    },
+    {
+     "x": "Gemi (X)'e değil, özel bir şirkete aittir.",
+     "d": false,
+     "n": "Aynı: ticaret gemisidir ve kıyı devletinin yetkisine tabidir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Gemi kavramı",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "TTK m.931'e göre gemi kavramıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+   "c": [
+    {
+     "x": "Gemi, suda hareket etmesi amaçlanan bir araçtır.",
+     "d": false,
+     "n": "Doğru; tahsis amacı aranır."
+    },
+    {
+     "x": "Yüzme özelliği bulunmalıdır.",
+     "d": false,
+     "n": "Doğru; ikinci unsurdur."
+    },
+    {
+     "x": "Kendi motoruyla hareket edemeyen araç gemi sayılmaz.",
+     "d": true,
+     "n": "Yanlış ifade budur. Kendiliğinden hareket şart değildir; başka gemiyle çekilen araç da gemi olabilir."
+    },
+    {
+     "x": "Pek küçük olan araç gemi sayılmaz.",
+     "d": false,
+     "n": "Doğru; sandal bu yüzden gemi değildir."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sicil ve TUGS",
+   "b": "b5",
+   "zor": 3,
+   "olay": "TTK m.940 şartlarını taşıyan bir Türk gemisi, iki yıllığına yabancı bir işletmeye bırakılır. Bakanlık izniyle geçici olarak yabancı bayrak çeker. İşletme bu gemiyle Mersin'den İzmir'e yük taşımak ister.",
+   "s": "Bu taşımayı yapabilir mi?",
+   "c": [
+    {
+     "x": "Yapabilir. Geminin maliki Türktür ve m.940 şartları vardır. [[Kabotajda malikin milliyetine bakılır]]; geçici yabancı bayrak yalnız dış seferlerde önem taşır ve iç taşımayı engellemez.",
+     "d": false,
+     "n": "Kabotaj maliki değil bayrağı izler."
+    },
+    {
+     "x": "Yapamaz. Türk limanları arasındaki taşıma kabotajdır ve Türk bayraklı gemilere aittir (815 s. K.). Kabotaj bayrağı izler. Geçici olarak yabancı bayrak taşıyan Türk gemisi bu haktan yararlanamaz.",
+     "d": true,
+     "n": "Kuralı, ölçütü ve sonucu yazdı."
+    },
+    {
+     "x": "Yapamaz. Çünkü [[bir Türk gemisi hiçbir hâlde yabancı bayrak çekemez]]. İzin geçersizdir, gemi vatansız sayılır ve Türk limanlarına yük taşıması bu nedenle yasaktır.",
+     "d": false,
+     "n": "TTK m.941 en az 1 yıllık işletme devri ve Bakanlık izniyle, en çok 2 yıl için istisna tanır."
     }
    ]
   }
@@ -1552,6 +1732,84 @@
    "arka": [
     "Gemi kazası: taşıyan kusursuzluğunu ispatlar.",
     "Kaza dışı: yolcu taşıyanın kusurunu ispatlar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki dal",
+   "b": "b1",
+   "tur": "not",
+   "on": "Uluslararası deniz hukuku ile deniz ticaret hukuku neyi düzenler?",
+   "arka": [
+    "**Uluslararası deniz hukuku**: deniz alanlarında devletlerin yetkisi.",
+    "**Deniz ticaret hukuku**: geminin taşıma, kira gibi özel hukuk ilişkileri."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kodifikasyon",
+   "b": "b3",
+   "tur": "not",
+   "on": "BMDHS Türkiye'yi sözleşme olarak bağlar mı?",
+   "arka": [
+    "**Hayır**, Türkiye taraf değildir.",
+    "**Örf ve adet** kuralı hâline gelen hükümler yine bağlar (MEB kavramı gibi)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kodifikasyon",
+   "b": "b3",
+   "tur": "not",
+   "on": "Israrlı itirazcı kimdir?",
+   "arka": [
+    "Kuralın oluşumuna **baştan beri, açıkça** karşı çıkan devlet.",
+    "O örf ve adet kuralıyla **bağlı olmaz**."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bağışıklık ve tahsis amacı",
+   "b": "b7",
+   "tur": "not",
+   "on": "Devlet gemisinde bağışıklığı belirleyen ölçüt nedir?",
+   "arka": [
+    "Mülkiyet değil, **tahsis amacı**.",
+    "Kamu hizmeti: bağışık (m.32). Ticari amaç: bağışık değil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bağışıklık ve tahsis amacı",
+   "b": "b7",
+   "tur": "not",
+   "on": "Özel yat hangi rejime tabidir?",
+   "arka": [
+    "**Ticaret gemisi** rejimine.",
+    "Ticaret yapmaması bağışıklık vermez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sicil ve TUGS",
+   "b": "b5",
+   "tur": "not",
+   "on": "TUGS'a kayıt kabotaj hakkı verir mi?",
+   "arka": [
+    "**Tek başına vermez.**",
+    "Gemi ayrıca **TTK m.940** şartlarını taşımalıdır."
    ],
    "hatirla": ""
   }
