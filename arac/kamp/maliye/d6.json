@@ -974,6 +974,97 @@
     }
    ],
    "akil": "Tapu, tazminat, pazarlık."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dışsallığın yönü",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Dört örnek, dört yön",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Şu örneklerin yönünü ve işaretini yaz.",
+     "dikkat": "Balıkçı ve çiftçi üreticidir.",
+     "tablo": {
+      "bas": [
+       "Örnek",
+       "Yön",
+       "İşaret"
+      ],
+      "sat": [
+       [
+        "Arıcının arıları elma bahçesini döllüyor",
+        "Üretici → üretici",
+        "Pozitif"
+       ],
+       [
+        "Otobüs egzozu insanları rahatsız ediyor",
+        "Üretici → tüketici",
+        "Negatif"
+       ],
+       [
+        "Misafir evde sigara içiyor",
+        "Tüketici → tüketici",
+        "Negatif"
+       ],
+       [
+        "Öğrenci ayakkabıyı bedava övüyor",
+        "Tüketici → üretici",
+        "Pozitif"
+       ]
+      ]
+     },
+     "cevap": [
+      "Önce etkiyi kimin **yaydığını**, sonra kimin **etkilendiğini** bul."
+     ]
+    }
+   ],
+   "akil": "Kim yaydı, kim etkilendi, iyi mi kötü mü?"
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dışsallığa çözümler",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Devlet çözümü mü, piyasa çözümü mü?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Dışsallığa karşı devlet ve piyasa çözümlerini ayır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Devlet müdahalesi",
+       "Piyasa çözümü"
+      ],
+      "sat": [
+       [
+        "Pigou vergisi",
+        "Coase: mülkiyet hakkı, anlaşma"
+       ],
+       [
+        "Yasaklama ve düzenleme",
+        "Hicks–Kaldor: zarar veren tazmin eder"
+       ],
+       [
+        "Sübvansiyon",
+        "Scitovsky: pazarlık"
+       ],
+       [
+        "Permi",
+        "—"
+       ]
+      ]
+     },
+     "cevap": [
+      "**Permi** piyasada alınıp satılır ama devlet müdahalesi sayılır; sınırı devlet koyar."
+     ]
+    }
+   ],
+   "akil": "Pigou devlet, Coase piyasa."
   }
  ],
  "dene": [
@@ -1175,6 +1266,139 @@
      "d": false,
      "n": "Vergiyi devlet koyar."
     }
+   ]
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dışsallığın özellikleri",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci dışsallığı anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Dışsallık üretimde de tüketimde de ortaya çıkabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Pozitif dışsallık topluma yarar sağladığı için kaynak dağılımında etkinliği bozmaz.",
+     "d": true,
+     "n": "Pozitif dışsallıkta da etkinlik bozulur: mal **düşük** miktarda üretilir."
+    },
+    {
+     "x": "Dışsal fayda ve zarar piyasa dışıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Dışsallık bir piyasa başarısızlığıdır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Maliye sınavı, soru 16 (değiştirilerek)",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Bir maden işletmesi zehirli atığını nehre akıtıyor. Nehirde balıkçılık yapanların avı azalıyor.",
+   "s": "Temel olay üreticiden üreticiye negatif dışsallıktır. Hangi değişiklikte bu niteleme değişir?",
+   "c": [
+    {
+     "x": "Atıktan yalnız nehir kıyısında oturan bölge halkı etkileniyor.",
+     "d": true,
+     "n": "Etkilenen tüketicidir; yön üreticiden tüketiciye olur."
+    },
+    {
+     "x": "Balıkçılar yerine nehirden tarla sulayan çiftçiler etkileniyor.",
+     "d": false,
+     "n": "Çiftçi de üreticidir; yön ve işaret aynı kalır."
+    },
+    {
+     "x": "Maden, nehri temizliyor ve balıkçıların avı artıyor.",
+     "d": true,
+     "n": "Etki olumludur; üreticiden üreticiye pozitif dışsallık olur."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Özel ve sosyal maliyet",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Devlet müdahalesi yokken negatif dışsallık için hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Sosyal maliyet özel maliyetten küçüktür, üretim fazladır.",
+     "d": false,
+     "n": "Eşitsizlik terstir: sosyal maliyet büyüktür."
+    },
+    {
+     "x": "Sosyal maliyet özel maliyetten büyüktür, üretim düşüktür.",
+     "d": false,
+     "n": "Üretici zararı hesaba katmaz, bu yüzden fazla üretir."
+    },
+    {
+     "x": "Sosyal fayda özel faydadan büyüktür, üretim düşüktür.",
+     "d": false,
+     "n": "Bu, pozitif dışsallıktır."
+    },
+    {
+     "x": "Sosyal maliyet özel maliyetten büyüktür, üretim fazladır.",
+     "d": true,
+     "n": "Üretici dışsal maliyeti görmez, fazla üretir."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t12",
+   "yeni": 1,
+   "kaynak": "Ders notu · Pigou, permi, Viner",
+   "b": "b6",
+   "zor": 3,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlış: parasal dışsallık piyasadan geçtiği için gerçek dışsallık sayılmaz."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Pigou vergisi, marjinal sosyal maliyet ile marjinal özel maliyetin farkı kadardır.",
+    "Permide toplam kirlilik miktarını baştan devlet belirler.",
+    "Parasal dışsallık gerçek dışsallıktır."
    ]
   }
  ],
@@ -1391,6 +1615,57 @@
    "on": "Dışsallığı piyasanın çözebileceği fikri esasta kimin?",
    "arka": [
     "Marshall."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Vergi ve permi",
+   "b": "b6",
+   "tur": "not",
+   "on": "Vergide ve permide devlet neyi belirler?",
+   "arka": [
+    "Vergide **bedeli**",
+    "Permide **miktarı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Coase ve Hicks–Kaldor",
+   "b": "b7",
+   "tur": "not",
+   "on": "Tazminatı kim öder: Coase ve Hicks–Kaldor?",
+   "arka": [
+    "Coase: mülkiyet hakkının kimde olduğuna bağlı",
+    "Hicks–Kaldor: **zarar veren**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · İçselleştirme",
+   "b": "b5",
+   "tur": "not",
+   "on": "Dışsallığın içselleştirilmesi ne demektir?",
+   "arka": [
+    "Dışarıya yıkılan maliyeti, onu yaratanın hesabına yazmak"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 1,
+   "kaynak": "Ders notu · Viner",
+   "b": "b4",
+   "tur": "not",
+   "on": "Yeni yol sayesinde kârı artan petrol istasyonu: hangi dışsallık?",
+   "arka": [
+    "**Parasal** dışsallık",
+    "Etki piyasadan geçer, gerçek dışsallık sayılmaz"
    ],
    "hatirla": ""
   }

@@ -799,6 +799,83 @@
     }
    ],
    "akil": "Merkez dar; yerel, parafiskal, KİT eklenince geniş."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu kurumları",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Kurumu türüne yerleştir",
+   "olay": "Liste: DSİ, PTT, SGK, TÜBİTAK, baro, belediye.",
+   "sorular": [
+    {
+     "s": "Hangileri kamu kurumudur ve türleri nedir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Kurum",
+       "Tür"
+      ],
+      "sat": [
+       [
+        "DSİ",
+        "İdari"
+       ],
+       [
+        "PTT",
+        "İktisadi (KİT)"
+       ],
+       [
+        "SGK",
+        "Sosyal"
+       ],
+       [
+        "TÜBİTAK",
+        "Bilimsel, teknik, kültürel"
+       ],
+       [
+        "Baro",
+        "Meslek kuruluşu"
+       ]
+      ]
+     },
+     "cevap": [
+      "**Belediye** kamu kurumu değil, kamu kuruluşudur; görev ve yetkisi geneldir."
+     ]
+    }
+   ],
+   "akil": "Genel yetki kuruluş, sınırlı hizmet kurum."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu ve özel kesim",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Kamu kesimini özel kesimden ayır",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kamu kesimini özel kesimden ayıran özellikler nelerdir?",
+     "dikkat": "",
+     "cevap": [
+      "**Mal:** Kamusal mal ve hizmet sunulur.",
+      "**Karar:** Miktarı arz ve talep değil, **siyasal karar mekanizması** belirler.",
+      "**Üretim:** Bürokrasi aracılığıyla yapılır.",
+      "**Finansman:** Vergiyle sağlanır."
+     ]
+    },
+    {
+     "s": "Kamu kesiminde amaç ve denge koşulu nedir?",
+     "dikkat": "",
+     "cevap": [
+      "Amaç kamu yararını ve sosyal faydayı en çoğa çıkarmaktır.",
+      "Denge: marjinal sosyal maliyet = marjinal sosyal fayda."
+     ]
+    }
+   ],
+   "akil": "Kamusal mal, siyasal karar, bürokrasi, vergi."
   }
  ],
  "dene": [
@@ -975,6 +1052,150 @@
      "d": false,
      "n": "Özel bütçe ile düzenleyici ve denetleyici kurum bütçeleri merkezi yönetim bütçesinin parçasıdır."
     }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · KİT'ler",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci KİT'leri anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "KİT, iktisadi kamu kurumudur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İDT ticari esaslara göre çalışır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "KİK'in sermayesinin yarısı devletindir.",
+     "d": true,
+     "n": "İDT'de de KİK'te de sermayenin **tamamı** devletindir; fark çalışma biçimindedir."
+    },
+    {
+     "x": "KİT özel mal üretir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bağlı ortaklık ve iştirak",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir İDT, bir anonim şirketin sermayesinin %40'ına sahiptir. Şirket iştiraktir.",
+   "s": "Pay oranı şöyle olsaydı nitelendirme değişir miydi?",
+   "c": [
+    {
+     "x": "Pay %50 olsaydı",
+     "d": false,
+     "n": "%50 iştirakin üst sınırına dahildir; şirket yine iştiraktir."
+    },
+    {
+     "x": "Pay %51 olsaydı",
+     "d": true,
+     "n": "%50'den fazlası bağlı ortaklıktır."
+    },
+    {
+     "x": "Pay %10 olsaydı",
+     "d": true,
+     "n": "İştirak için en az %15 gerekir; şirket iştirak sayılmaz."
+    },
+    {
+     "x": "Pay %15 olsaydı",
+     "d": false,
+     "n": "%15 alt sınırdır ve dahildir; şirket iştiraktir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Maliye sınavı, soru 5",
+   "b": "b2",
+   "zor": 1,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi kamu kesimini özel kesimden ayıran özelliklerden biri değildir?",
+   "c": [
+    {
+     "x": "Kamusal mal ve hizmet sunulması",
+     "d": false,
+     "n": "Kamu kesiminin temel işidir."
+    },
+    {
+     "x": "Üretimin bürokrasi aracılığıyla yapılması",
+     "d": false,
+     "n": "Kamu kesimine özgüdür."
+    },
+    {
+     "x": "Finansmanın vergilerle yapılması",
+     "d": false,
+     "n": "Özel kesimde finansman fiyattır."
+    },
+    {
+     "x": "Miktarın siyasal karar mekanizmasınca belirlenmesi",
+     "d": false,
+     "n": "Kamu kesiminde karar siyasal süreçte alınır."
+    },
+    {
+     "x": "Sunulacak mallarda arz ve talep koşullarının belirleyici olması",
+     "d": true,
+     "n": "Bu, piyasanın yani özel kesimin ölçütüdür."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dar ve geniş kamu kesimi",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri merkezi yönetim bütçesinin içindedir?",
+   "c": [
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, III ve IV",
+     "d": true,
+     "n": "II yanlış: belediye yerel yönetimdir, geniş anlamda kamu kesimine girer."
+    },
+    {
+     "x": "II, III ve IV",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II, III ve IV",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Genel bütçe",
+    "Belediye bütçeleri",
+    "Özel bütçe",
+    "Düzenleyici ve denetleyici kurum bütçeleri"
    ]
   }
  ],
@@ -1193,6 +1414,58 @@
    "arka": [
     "Özel kesimin.",
     "Kamu kesiminde kararı siyaset verir, finansman vergiyledir, üretim bürokrasiyle yapılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu kurumlarının özellikleri",
+   "b": "b4",
+   "tur": "not",
+   "on": "Kamu kurumunun özerkliği vesayeti kaldırır mı?",
+   "arka": [
+    "Hayır, vesayet denetimi sürer",
+    "İç işlerinde bağımsız, dış işlerinde bağımlıdır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · KİT birimleri",
+   "b": "b6",
+   "tur": "not",
+   "on": "Müessese, bağlı ortaklık, iştirak: hangileri anonim şirkettir?",
+   "arka": [
+    "Bağlı ortaklık ve iştirak",
+    "Müessese işletme ya da işletmeler topluluğudur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu kesimi",
+   "b": "b7",
+   "tur": "not",
+   "on": "KİT ve belediye hangi anlamda kamu kesimine girer?",
+   "arka": [
+    "**Geniş** anlamda",
+    "Dar anlam yalnız merkezi yönetim bütçesidir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Maliyenin temel ilkeleri",
+   "b": "b1",
+   "tur": "not",
+   "on": "Bütçe hakkı bugünkü ilkede kimindir, ilk adımları kim attı?",
+   "arka": [
+    "Hak **TBMM**'nindir",
+    "İlk adımlar: merkantilistler"
    ],
    "hatirla": ""
   }

@@ -965,6 +965,104 @@
     }
    ],
    "akil": "Kart yoksa giriş yok."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tam ve yarı kamusal mal",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Adalet mi, sağlık mı?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Adalet ile sağlık hizmetini mal türü bakımından karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Adalet (tam kamusal)",
+       "Sağlık (yarı kamusal)"
+      ],
+      "sat": [
+       [
+        "Bölünme",
+        "Bölünemez",
+        "Kısmen bölünür"
+       ],
+       [
+        "Dışlama",
+        "Yok",
+        "Mümkün"
+       ],
+       [
+        "Rekabet",
+        "Yok",
+        "Var"
+       ],
+       [
+        "Ödeme",
+        "Vergi",
+        "Genelde harç"
+       ]
+      ]
+     },
+     "cevap": [
+      "Sağlık hem **bireye** hem **topluma** fayda sağlar; devlet sübvanse eder."
+     ]
+    },
+    {
+     "s": "Yarı kamusal mal neden tümüyle özel sektöre bırakılmaz?",
+     "dikkat": "",
+     "cevap": [
+      "Özel sektör kârını en çoklar; geliri düşük olan yararlanamaz."
+     ]
+    }
+   ],
+   "akil": "Adalet vergiyle, sağlık harçla."
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Doğal ve mali tekel",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Doğal tekel, mali tekel",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Doğal tekel ile mali tekel nasıl ayrılır?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Doğal tekel",
+       "Mali tekel"
+      ],
+      "sat": [
+       [
+        "Neden",
+        "Üretim arttıkça birim maliyet düşer",
+        "Devlete gelir sağlamak"
+       ],
+       [
+        "Devletin işi",
+        "Üretim ve sunum kurallarını belirler",
+        "Üretimi tekeline alır, fiyatı yüksek tutar"
+       ],
+       [
+        "Örnek ya da sonuç",
+        "Elektrik, doğal gaz dağıtımı",
+        "Tüketici dolaylı vergi öder"
+       ]
+      ]
+     },
+     "cevap": [
+      "İkisinde de üretilen mal **özel maldır**; türü üreten değil nitelik belirler."
+     ]
+    }
+   ],
+   "akil": "Doğal tekel maliyetten, mali tekel gelirden doğar."
   }
  ],
  "dene": [
@@ -1141,6 +1239,144 @@
      "d": false,
      "n": "Kulüp malları J. Buchanan'ındır."
     }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mal türleri",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci mal türlerini özetliyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Diplomasi tam kamusal maldır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Orduevi kulüp maldır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Okulda dağıtılan ücretsiz süt erdemli maldır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "KİT'in ürettiği elektrik, üreten devlet olduğu için kamusal maldır.",
+     "d": true,
+     "n": "Malın türünü üreten değil **niteliği** belirler; elektrik özel maldır."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kulüp malı",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir spor tesisinden yalnız üyeler yararlanıyor. Üye olmayan içeri alınmıyor.",
+   "s": "Tesis kulüp malıdır. Hangi değişiklikte mal türü değişir?",
+   "c": [
+    {
+     "x": "Tesis yerine herkesin yararlandığı sokak aydınlatması yapılıyor.",
+     "d": true,
+     "n": "Kimse dışlanamaz; mal yerel kamusal mal olur."
+    },
+    {
+     "x": "Üye sayısı iki katına çıkıyor.",
+     "d": false,
+     "n": "Kalabalıklaşma maliyeti doğar ama mal yine kulüp malıdır."
+    },
+    {
+     "x": "Üyelik ücreti artırılıyor.",
+     "d": false,
+     "n": "Bedel hâlâ üyelikle ödenir, dışlama sürer."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Maliye sınavı, soru 14 (değiştirilerek)",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Özel sektörün üretemediği, faydası bölünemeyen ve fiyatlandırılamayan mallar için hangisi yanlıştır?",
+   "c": [
+    {
+     "x": "Finansmanı vergiyle sağlanır.",
+     "d": false,
+     "n": "Doğru: fiyat konamadığı için vergi gerekir."
+    },
+    {
+     "x": "Yararlanan kişi artınca ötekilerin payı azalır.",
+     "d": true,
+     "n": "Yanlış ifade budur; tam kamusal malda tüketimde rekabet yoktur."
+    },
+    {
+     "x": "Bedavacılık sorunu doğurur.",
+     "d": false,
+     "n": "Doğru: ödemeyen de dışlanamaz."
+    },
+    {
+     "x": "Üretim kararını politik otorite verir.",
+     "d": false,
+     "n": "Doğru: karar siyasal süreçte alınır."
+    },
+    {
+     "x": "Adalet ve diplomasi örnektir.",
+     "d": false,
+     "n": "Doğru: ikisi de tam kamusaldır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Erdemli mallar",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Erdemli mallarla ilgili hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlış: aslında özel ya da yarı kamusal maldır; tek tek kişilere sunulur, dışlama mümkündür."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Devlet üretimini ve tüketimini teşvik eder.",
+    "Talebi gelir, bilgi ya da eğitim eksikliğinden yetersiz kalır.",
+    "Dışlama mümkün olmadığı için tam kamusal maldır."
    ]
   }
  ],
@@ -1358,6 +1594,60 @@
    "on": "Kulüp malında üye artınca doğan maliyet?",
    "arka": [
     "Kalabalıklaşma maliyeti."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mal kuramcıları",
+   "b": "b7",
+   "tur": "not",
+   "on": "Samuelson, Musgrave, Buchanan hangi malla anılır?",
+   "arka": [
+    "Samuelson: tam kamusal",
+    "Musgrave: yarı kamusal ve erdemli",
+    "Buchanan: kulüp"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Yerel kamusal mal",
+   "b": "b2",
+   "tur": "not",
+   "on": "Deniz feneri hangi mal türüdür?",
+   "arka": [
+    "**Yerel kamusal** mal",
+    "Özel mal ya da kulüp malı değildir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tam kamusal mal",
+   "b": "b1",
+   "tur": "not",
+   "on": "Dışlanamama ile rekabet olmamasının farkı?",
+   "arka": [
+    "Dışlanamama: kimse **mahrum bırakılamaz**",
+    "Rekabet yokluğu: birinin tüketmesi **ötekinin payını azaltmaz**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 1,
+   "kaynak": "Ders notu · Erdemli mal",
+   "b": "b5",
+   "tur": "not",
+   "on": "Bir malı erdemli yapan üç devlet tutumu?",
+   "arka": [
+    "Ücretsiz sunmak",
+    "Piyasa fiyatının altında satmak",
+    "Kullanımını zorunlu tutmak"
    ],
    "hatirla": ""
   }

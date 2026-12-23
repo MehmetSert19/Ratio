@@ -650,6 +650,80 @@
     }
    ],
    "akil": "Para basmak kaynak değil, enflasyondur."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamusal ihtiyaçtan gelire",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "İhtiyaçtan gelire zincir",
+   "olay": "Bir ilçede hırsızlık artıyor. Devlet yeni polis ekipleri kuruyor, maaşları vergiyle ödüyor.",
+   "sorular": [
+    {
+     "s": "Maliyenin dört unsurunu bu örnekte göster.",
+     "dikkat": "Bütçe ve borçlanma unsur değil, mali **araçtır**.",
+     "kural": "Unsurlar sırayla **ihtiyaç, mal, harcama, gelir**dir; her biri bir sonrakini doğurur.",
+     "uygula": "Güvenlik ihtiyaçtır. Polis hizmeti kamusal maldır. Maaş ve araç gideri harcamadır. Vergi gelirdir.",
+     "sonuc": "Dört unsurun dördü de vardır; zincir vergiyle tamamlanır."
+    }
+   ],
+   "akil": "İhtiyaç malı, mal harcamayı, harcama geliri çağırır."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamusal ihtiyaç",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Altı ölçütle ihtiyaç ayrımı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kamusal ve bireysel ihtiyacı karar, finansman, nitelik ve fayda bakımından ayır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Kamusal",
+       "Bireysel"
+      ],
+      "sat": [
+       [
+        "Karar",
+        "Oy ve bütçe",
+        "Arz, talep, fiyat"
+       ],
+       [
+        "Finansman",
+        "Vergi",
+        "Fiyat"
+       ],
+       [
+        "Nitelik",
+        "Vazgeçilemez",
+        "Vazgeçilebilir"
+       ],
+       [
+        "Fayda",
+        "Dışsal: kamu yararı",
+        "İçsel: özel yarar"
+       ]
+      ]
+     },
+     "cevap": [
+      "Maliye **kamusal** ihtiyaçla ilgilenir; bireysel ihtiyaç piyasanın işidir."
+     ]
+    },
+    {
+     "s": "Kamusal ihtiyaçta hedef nedir?",
+     "dikkat": "",
+     "cevap": [
+      "Sosyal faydayı en çoğa çıkarmak, sosyal maliyeti en aza indirmektir."
+     ]
+    }
+   ],
+   "akil": "Kamusal: oy, vergi, dışsal. Bireysel: talep, fiyat, içsel."
   }
  ],
  "dene": [
@@ -827,6 +901,144 @@
      "n": "Açıklama doğru, ad yanlış: özelden genele giden yöntem tümevarımdır."
     }
    ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Maliyenin tanımı ve unsurları",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci maliyeyi özetliyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Maliye mali olayları inceleyen bir sosyal bilim dalıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Maliye önce iktisadın alt dalı sayılmıştır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Maliye ilminin dört unsuru gelir, gider, bütçe ve borçlanmadır.",
+     "d": true,
+     "n": "Bunlar mali **araçlardır**. Unsurlar ihtiyaç, mal, harcama ve gelirdir."
+    },
+    {
+     "x": "Maliyede özelden genele gidilir, gözlemle sonuca varılır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamusal mal ve finansman",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Belediye bir sokağı lambayla aydınlatıyor. Işıktan kimin ne kadar yararlandığı ölçülemiyor.",
+   "s": "Temel örnekte mal bölünemez, fiyat konamaz. Hangi değişiklikte sonuç değişir?",
+   "c": [
+    {
+     "x": "Belediye lamba yerine tane hesabıyla ekmek satıyor.",
+     "d": true,
+     "n": "Ekmek bölünür ve fiyatlandırılır; artık bölünebilir maldır."
+    },
+    {
+     "x": "Sokakta oturanların sayısı artıyor.",
+     "d": false,
+     "n": "Kimin ne kadar yararlandığı yine ölçülemez; mal bölünemez kalır."
+    },
+    {
+     "x": "Sokakta oturan bir kişi ışığı istemediğini söylüyor.",
+     "d": false,
+     "n": "Malın niteliği isteğe göre değişmez; fayda yine kişilere bölünemez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamusal ihtiyaç",
+   "b": "b3",
+   "zor": 1,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi kamusal ihtiyacın özelliği değildir?",
+   "c": [
+    {
+     "x": "Siyasal süreçte belirlenmesi",
+     "d": false,
+     "n": "Kamusal ihtiyaçta karar siyasal süreçte verilir."
+    },
+    {
+     "x": "Vergiyle finanse edilmesi",
+     "d": false,
+     "n": "Finansman aracı vergidir."
+    },
+    {
+     "x": "Arz ve talebe göre fiyatla karşılanması",
+     "d": true,
+     "n": "Bu, bireysel ihtiyacın özelliğidir."
+    },
+    {
+     "x": "Karşılanmasının zorunlu olması",
+     "d": false,
+     "n": "Vazgeçilemez niteliktedir."
+    },
+    {
+     "x": "Kişilerin tek başına karşılayamaması",
+     "d": false,
+     "n": "Tanımın kendisidir."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Maliyenin tanımı, yöntemi ve gelişimi",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlış: “mali iktisat” deyimi Samuelson'undur."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Maliyenin yöntemi tümevarımdır.",
+    "Maliye 19. yüzyılda bağımsız disiplin olarak ele alınmıştır.",
+    "“Mali iktisat” deyimini Keynes ortaya koymuştur."
+   ]
   }
  ],
  "kartlar": [
@@ -999,6 +1211,97 @@
    "arka": [
     "Harcama: kamusal malların sunulması için katlanılan gider.",
     "Gelir: bu giderin finansmanında kullanılan kaynak; başta vergi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mali araçlar",
+   "b": "b1",
+   "tur": "not",
+   "on": "Mali araç mı, mali olay mı: bütçe ve bütçe kullanılınca doğan sonuç?",
+   "arka": [
+    "Bütçe: mali **araç**",
+    "Doğan sonuç: mali **olay**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu maliyesi",
+   "b": "b1",
+   "tur": "not",
+   "on": "Kamu maliyesi neyi inceler?",
+   "arka": [
+    "Devletin harcama, vergileme ve borçlanma faaliyetlerini",
+    "Mali olayları"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dört unsur",
+   "b": "b2",
+   "tur": "not",
+   "on": "Mali araçlar ile maliyenin unsurlarını ayır.",
+   "arka": [
+    "Araç: gelir, gider, bütçe, borçlanma",
+    "Unsur: ihtiyaç, mal, harcama, gelir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamusal ihtiyaç",
+   "b": "b3",
+   "tur": "not",
+   "on": "Dışsal fayda ve içsel fayda hangi yarardır?",
+   "arka": [
+    "Dışsal: **kamu** yararı",
+    "İçsel: **özel** yarar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bölünemez mal",
+   "b": "b4",
+   "tur": "not",
+   "on": "Bölünemez mala neden fiyat konamaz?",
+   "arka": [
+    "Kimin ne kadar yararlandığı ölçülemez",
+    "Kişi başına fatura kesilemez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamusal gelir",
+   "b": "b6",
+   "tur": "not",
+   "on": "Kamu harcamasının sağlıklı finansman kaynağı nedir?",
+   "arka": [
+    "Kamu gelirleri, başta **vergi**",
+    "Para basmak enflasyon doğurur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamusal ihtiyaç",
+   "b": "b3",
+   "tur": "not",
+   "on": "Kamu kesiminde üretim kararı hangi iki yolla alınır?",
+   "arka": [
+    "Bütçe",
+    "Siyasal süreç"
    ],
    "hatirla": ""
   }

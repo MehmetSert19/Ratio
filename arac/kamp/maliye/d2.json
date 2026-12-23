@@ -953,6 +953,54 @@
     }
    ],
    "akil": "Küçük Gini iyi Gini."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Üretim imkânları eğrisi",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Eğride üç nokta, iki kayma",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Üretim imkânları eğrisinin üstündeki, içindeki ve dışındaki nokta ne anlatır?",
+     "dikkat": "",
+     "cevap": [
+      "**Üstünde:** tam istihdam vardır.",
+      "**İçinde:** eksik istihdam, yani işsizlik vardır.",
+      "**Dışında:** kısa dönemde ulaşılamaz."
+     ]
+    },
+    {
+     "s": "Eğrinin kendisi kayarsa ne olur?",
+     "dikkat": "",
+     "cevap": [
+      "**Sağa ve dışa** kayma büyümedir.",
+      "**Sola ve içe** kayma küçülmedir (negatif büyüme)."
+     ]
+    }
+   ],
+   "akil": "Nokta istihdamı, eğrinin kayması büyümeyi anlatır."
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tam istihdam",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Tam istihdamın iki anlamı",
+   "olay": "Bir ülkede bütün işçiler çalışıyor, ama makinelerin bir bölümü boş duruyor.",
+   "sorular": [
+    {
+     "s": "Bu ülkede tam istihdam var mı?",
+     "dikkat": "Ölçü gönülsüz işsizliğin sıfır olmasıdır; cari ücretle çalışmak istemeyen kişi bu hesaba girmez.",
+     "kural": "Dar anlamda tam istihdam yalnız **emeğin**, geniş anlamda **bütün üretim faktörlerinin** tam kullanımıdır.",
+     "uygula": "Emek tam kullanılıyor. Sermaye ise tam kullanılmıyor.",
+     "sonuc": "Dar anlamda tam istihdam vardır, geniş anlamda yoktur."
+    }
+   ],
+   "akil": "Dar: emek. Geniş: bütün faktörler."
   }
  ],
  "dene": [
@@ -1154,6 +1202,149 @@
      "d": false,
      "n": "Öneren Milton Friedman'dır; Lerner'in görüşü borçlanmanın normal bir kamu geliri olduğudur."
     }
+   ]
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Gelir dağılımı",
+   "b": "b8",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci gelir dağılımını anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Birincil dağılımı piyasa yapar.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Lorenz eğrisi mutlak eşitlik doğrusuna yaklaştıkça dağılım iyileşir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Negatif gelir vergisi, geliri belirli düzeyin altında kalana yapılan transferdir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Gini katsayısı 0,30'dan 0,42'ye çıkınca gelir dağılımı daha adil olur.",
+     "d": true,
+     "n": "Gini 1'e yaklaştıkça dağılım **bozulur**; adalet 0'a yaklaşınca artar."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fiyat istikrarı",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Bir ülkede toplam talep toplam arza eşittir. Fiyatlar genel düzeyi değişmiyor.",
+   "s": "Temel durumda fiyat istikrarı vardır. Hangi değişiklikte sonuç değişir?",
+   "c": [
+    {
+     "x": "Toplam talep, toplam arzı aşıyor.",
+     "d": true,
+     "n": "Talep fazlası enflasyon doğurur; fiyat istikrarı bozulur."
+    },
+    {
+     "x": "Yalnız domatesin fiyatı artıyor, genel düzey aynı kalıyor.",
+     "d": false,
+     "n": "Ölçü tek malın fiyatı değil, fiyatların genel düzeyidir."
+    },
+    {
+     "x": "Toplam talep, toplam arzın altına iniyor.",
+     "d": true,
+     "n": "Talep eksikliği deflasyon doğurur; istikrar bozulur."
+    },
+    {
+     "x": "Talep ve arz aynı miktarda artıyor.",
+     "d": false,
+     "n": "Eşitlik sürdüğü için istikrar da sürer."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Maliye sınavı, soru 17",
+   "b": "b7",
+   "zor": 1,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi devletin temel görevlerinden biri değildir?",
+   "c": [
+    {
+     "x": "Tam istihdama ulaşılması",
+     "d": false,
+     "n": "İstikrar amacının bir parçasıdır."
+    },
+    {
+     "x": "Fiyat istikrarının sağlanması",
+     "d": false,
+     "n": "İstikrar amacının öteki parçasıdır."
+    },
+    {
+     "x": "Gelir dağılımında adaletin sağlanması",
+     "d": false,
+     "n": "Maliyenin sosyal amacıdır."
+    },
+    {
+     "x": "Özel faydanın artırılması",
+     "d": true,
+     "n": "Devlet sosyal faydayı gözetir; özel fayda bireyin amacıdır."
+    },
+    {
+     "x": "Kaynak tahsisinde etkinliğin artırılması",
+     "d": false,
+     "n": "Ekonomik amaçlardandır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t12",
+   "yeni": 1,
+   "kaynak": "Ders notu · Büyüme ve kalkınma",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "II yanlış: net büyüme = brüt büyüme eksi nüfus artışı; sonuç %4'tür."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Faktör miktarının artmasına dayanan büyüme ekstansiftir.",
+    "Brüt büyüme %6, nüfus artışı %2 ise net büyüme %8'dir.",
+    "Kalkınmada gelir artışına yapısal değişim eklenir."
    ]
   }
  ],
@@ -1374,6 +1565,59 @@
    "arka": [
     "Özel faydanın artırılması.",
     "Ötekiler tahsis, dağıtım ve istikrar görevleridir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kıtlık sorunu",
+   "b": "b1",
+   "tur": "not",
+   "on": "“Ne”, “nasıl”, “kimin için” soruları hangi sorunlardır?",
+   "arka": [
+    "Ne, ne kadar: **tahsis**",
+    "Nasıl: **teknoloji**",
+    "Kimin için: **bölüşüm**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Pareto",
+   "b": "b3",
+   "tur": "not",
+   "on": "Pareto iyileştirmesi ne zaman vardır?",
+   "arka": [
+    "Bir kişinin refahı artar",
+    "Ötekilerin refahı **değişmez**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Büyüme",
+   "b": "b6",
+   "tur": "not",
+   "on": "Sürdürülebilir büyüme nedir?",
+   "arka": [
+    "Doğal ve insan kaynaklarını tüketmeden büyüme",
+    "Çevreyi ve ekolojik dengeyi korur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Gelir dağılımı",
+   "b": "b7",
+   "tur": "not",
+   "on": "Birincil dağılımdan pay alamayanlar kimlerdir, devlet ne yapar?",
+   "arka": [
+    "İşsizler, çocuklar, yaşlılar, engelliler",
+    "Vergiyi **transfer harcamasıyla** onlara aktarır"
    ],
    "hatirla": ""
   }
