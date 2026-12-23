@@ -1352,6 +1352,89 @@
     }
    ],
    "akil": "Heykel onun, mermerin parası senin."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Süre ve faiz, TBK 82 ve 117",
+   "b": "b8",
+   "tur": "not",
+   "baslik": "On yıl sonra fark edilen ödeme",
+   "olay": "(A), 1 Mart 2015'te aslında bulunmayan bir borcu var sanarak (B)'ye 40.000 TL öder. (B) de alacaklı olduğuna haklı olarak inanır. (A) yanılmasını 1 Haziran 2024'te öğrenir, (B)'den ilk kez 1 Nisan 2025'te açtığı davayla parayı ister. (B) zamanaşımı def'ini ileri sürer.",
+   "sorular": [
+    {
+     "s": "Dava süresinde mi?",
+     "dikkat": "",
+     "kural": "İstem, geri isteme hakkının öğrenilmesinden iki, her hâlde zenginleşmeden on yılda zamanaşımına uğrar (TBK 82).",
+     "uygula": "Öğrenmeden iki yıl geçmemiştir. Ama zenginleşme 1 Mart 2015'tedir ve on yıl 1 Mart 2025'te dolmuştur.",
+     "sonuc": "Hayır, istem zamanaşımına uğramıştır."
+    },
+    {
+     "s": "(B) hiçbir savunma yapmasaydı hâkim davayı süreden reddeder miydi?",
+     "dikkat": "",
+     "kural": "Zamanaşımı def'idir; ileri sürülmedikçe hâkim kendiliğinden gözetemez (TBK 161).",
+     "uygula": "Alacak sona ermemiş, yalnız kaçınılabilir hâle gelmiştir.",
+     "sonuc": "Hayır; öteki şartlar varsa iadeye karar verir."
+    },
+    {
+     "s": "Dava 2024'te açılmış olsaydı faiz ne zamandan işlerdi?",
+     "dikkat": "",
+     "kural": "İyiniyetli sebepsiz zenginleşen ancak bildirimle temerrüde düşer; iyiniyetli olmayan zenginleşme anında düşer (TBK 117/2).",
+     "uygula": "(B) iyiniyetlidir ve kendisinden daha önce para istenmemiştir.",
+     "sonuc": "Dava (B)'ye bildirildiğinde temerrüt başlar; 2015'ten faiz istenemez."
+    }
+   ],
+   "akil": "İki yıl öğrenmeden, on yıl zenginleşmeden; hangisi önce dolarsa."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Giderler, TBK 80",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Geri verilecek ata yapılan masraf",
+   "olay": "Mülkiyeti geçmiş bir atı hükümsüz bir satış yüzünden sebepsiz zenginleşmeye göre iade edecek olan (B); ata zorunlu tedavi yaptırmış, değerini artıran bir eğitim aldırmış ve yelesine süs taktırmıştır. Eğitimin sağladığı değer artışının yalnız bir kısmı bugün sürmektedir.",
+   "sorular": [
+    {
+     "s": "(B) hangi gideri isteyebilir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Gider",
+       "İyiniyetli",
+       "İyiniyetli olmayan"
+      ],
+      "sat": [
+       [
+        "Zorunlu (tedavi)",
+        "Tamamını ister",
+        "Tamamını ister"
+       ],
+       [
+        "Yararlı (eğitim)",
+        "Gideri ister",
+        "Yalnız iade anında **mevcut değer artışını** ister"
+       ],
+       [
+        "Lüks (süs)",
+        "İstemez; karşılık önerilmezse söküp alır",
+        "İstemez; karşılık önerilmezse söküp alır"
+       ]
+      ]
+     },
+     "cevap": [
+      "Söküp alma, eklemenin zararsızca ayrılabilmesine bağlıdır."
+     ]
+    },
+    {
+     "s": "(A) giderleri ödemeden atı isterse (B) ne yapar?",
+     "dikkat": "",
+     "kural": "Gider alacağı ile iade borcu arasında ödemezlik def'i kıyasen uygulanır (TBK 97).",
+     "uygula": "(B)'nin zorunlu ve yararlı gider alacağı vardır.",
+     "sonuc": "Giderleri ödeninceye kadar atı vermekten kaçınabilir."
+    }
+   ],
+   "akil": "Zorunluyu herkes, yararlıyı iyiniyetli tam, ötekisi kalan artış kadar ister; lüksü kimse."
   }
  ],
  "dene": [
@@ -1527,6 +1610,133 @@
      "x": "Ödemekten kaçınabilir. Zenginleşme bir alacak hakkı kazandırılmasıyla olmuştur; iade istemi zamanaşımına uğrasa da borçlu her zaman ifadan kaçınır (82/2).",
      "d": true,
      "n": "Def'inin süresiz olduğunu ve nedenini yazar."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sebepsiz zenginleşmenin şartları, TBK 77",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Sebepsiz zenginleşmeyle ilgili cümlelerden hangisi yanlış?",
+   "c": [
+    {
+     "x": "Zenginleşme, yapılacak bir masraftan kurtulma biçiminde de olabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İade için zenginleşenin kusurlu ya da hukuka aykırı davranmış olması gerekir.",
+     "d": true,
+     "n": "Kusur da hukuka aykırılık da aranmaz. Hesabına yanlışlıkla para yatan kişi hiçbir şey yapmadan **borçlu** olur."
+    },
+    {
+     "x": "Zenginleşenin fiil ehliyeti bulunmasa da iade borcu doğabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İstem kural olarak yalnız zenginleşene ve külli haleflerine yöneltilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · İadenin kapsamı, TBK 79",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Bankanın hatasıyla (B)'nin hesabına 20.000 TL yatar. (B), bunu beklediği bir ödeme sanmakta haklıdır. Paranın 8.000 TL'si çalınır, 12.000 TL'si durur. (B) çalınmayı ispatlar.",
+   "s": "Temel olayda sonuç: (B) 12.000 TL iade eder. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "8.000 TL çalınmamış, (B) onunla zaten ödeyeceği ev kirasını ödemiştir.",
+     "d": true,
+     "n": "Masraftan kurtulduğu için zenginleşme sürer; 20.000 TL iade eder."
+    },
+    {
+     "x": "(B) on yaşında bir çocuktur.",
+     "d": false,
+     "n": "Sebepsiz zenginleşmede fiil ehliyeti aranmaz; yine 12.000 TL iade edilir."
+    },
+    {
+     "x": "(B) paranın kendisine ait olmadığını bilerek 8.000 TL'yi arkadaşına bağışlamıştır.",
+     "d": true,
+     "n": "İyiniyetli olmadan elden çıkardığı için tamamını, 20.000 TL'yi iade eder (TBK 79/2)."
+    },
+    {
+     "x": "Hata tümüyle banka çalışanının dikkatsizliğindendir.",
+     "d": false,
+     "n": "Fakirleşenin kusuru iadeyi engellemez; sonuç aynıdır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hukuka ya da ahlaka aykırı amaç, TBK 81",
+   "b": "b6",
+   "zor": 3,
+   "olay": "",
+   "s": "Verilen para, aşağıdakilerin hangilerinde TBK 81 gereği verene iade edilmez?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "81 **verenin amacına** bakar; I ve III'te amaç hukuka aykırıdır. Başlık parasında sözleşme ahlaka aykırı olsa da verenin amacı aile kurmaktır, iade mümkündür."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Birini yaralaması için tutulan kişiye önceden ödenen para",
+    "Evlenmek isteyenin, aile kurmak amacıyla verdiği başlık parası",
+    "Kaçakçılıkta kullanmak için, amacı gizlenerek şoföre peşin ödenen ücret"
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Geçerli sebep varken istem",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(A), dizüstü bilgisayar için satıcı (S)'ye parayı öder. (S) temerrüde düşer, bilgisayarı göndermez. (A) sözleşmeden dönmemiştir.",
+   "s": "(A) parasını sebepsiz zenginleşmeye dayanarak isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyebilir. (S) karşılığını vermeden parayı elinde tuttuğu için [[zenginleşmesi haklı bir sebebe dayanmaz]]; (A)'nın ayrıca sözleşmeden dönmesi gerekmez.",
+     "d": false,
+     "n": "Sözleşme ayaktayken ödemenin geçerli bir sebebi vardır."
+    },
+    {
+     "x": "İsteyemez. Satış sözleşmesi ayakta olduğu için ödeme geçerli bir sebebe dayanır. (A) önce ifayı ister ya da şartları gerçekleşince dönerek parasını geri ister (TBK 125).",
+     "d": true,
+     "n": "Sebep, sözleşme durdukça geçerlidir; dönme onu ortadan kaldırır."
+    },
+    {
+     "x": "İsteyemez. Parayı kendi isteğiyle ödeyen kişi [[kendini borçlu sandığını ispatlayamadığı için]] TBK 78 gereği hem şimdi hem dönmeden sonra iade hakkını kaybeder.",
+     "d": false,
+     "n": "Borç gerçekten vardı; sorun yanılma değildir. Dönmede verilenler geri istenir (125/3)."
     }
    ]
   }
@@ -1736,6 +1946,59 @@
     "İyi: **bildirim**"
    ],
    "hatirla": "İyiye ihtar, kötüye ilk gün."
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · İşleme ve karışma, TMK 775–776",
+   "b": "b5",
+   "tur": "not",
+   "on": "Başkasının malzemesini işleyip malik oldun. Eski malik ne ister?",
+   "arka": [
+    "Malın kendisini değil, **sebepsiz zenginleşmeye göre değerini**",
+    "Dayanak: TMK 775 (işleme), 776 (karışma ve birleşme)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Haksız fiille yarışma",
+   "b": "b2",
+   "tur": "not",
+   "on": "Hırsız, çaldığı parayı başkasının hesabına yatırdı. Kimden ne istenir?",
+   "arka": [
+    "Hırsızdan: **haksız fiil** tazminatı",
+    "Hesap sahibinden: **sebepsiz zenginleşme** iadesi",
+    "Biri ödedikçe ötekinin borcu azalır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kapsam, TBK 79",
+   "b": "b7",
+   "tur": "not",
+   "on": "“Parayı harcadım” savunması ne zaman işe yaramaz?",
+   "arka": [
+    "İyiniyetli değilse ya da iadeyi hesaba katması gerekiyorsa",
+    "**Zaten yapacağı** bir masrafa harcadıysa: zenginleşme sürer"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kendini borçlu sanma, TBK 78",
+   "b": "b3",
+   "tur": "not",
+   "on": "Borçlu olmadığını bilerek ödeyen parayı geri alabilir mi?",
+   "arka": [
+    "Kural: **hayır**; kendini borçlu sandığını ispatlamalı (78/1)",
+    "Baskı ya da **icra tehdidi** altında ödediyse evet"
+   ],
+   "hatirla": ""
   }
  ]
 }

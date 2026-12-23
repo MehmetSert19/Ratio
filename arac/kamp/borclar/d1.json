@@ -1228,6 +1228,109 @@
     }
    ],
    "akil": "Eksik borç: zorlayamazsın ama verdiğini alamazsın."
+  },
+  {
+   "id": "h6",
+   "yeni": 1,
+   "kaynak": "Ders notu · Önerinin reddi ve ikinci derece noktalar",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "20.000 mi, 18.000 mi?",
+   "olay": "(A), pazartesi e-postayla bisikletini (B)'ye 20.000 TL'ye önerir ve “cumaya kadar bekliyorum” der. (B) çarşamba “18.000'e alırım” yazar; (A) susar. (B) perşembe “tamam, 20.000'e alıyorum” yazar.",
+   "sorular": [
+    {
+     "s": "Perşembe günü sözleşme kuruldu mu?",
+     "dikkat": "",
+     "kural": "Öneriyi esaslı noktada değiştiren cevap kabul değildir; ret ve yeni öneri sayılır. Ret, önerenin bağlılığını bitirir.",
+     "uygula": "Bedel esaslı noktadır. 18.000'lik yazı (A)'nın önerisini düşürür; cuma günü henüz gelmemiş olsa da artık kabul edilecek bir öneri yoktur.",
+     "sonuc": "Kurulmadı. Perşembe yazısı (B)'nin yeni önerisidir."
+    },
+    {
+     "s": "(A) perşembe yazısına “anlaştık” diye cevap verse, sözleşme ne zaman kurulur ve ne zaman hüküm doğurur?",
+     "dikkat": "",
+     "kural": "E-posta hazır olmayanlar arasıdır. Sözleşme kabulün ulaşmasıyla kurulur, gönderildiği andan hüküm doğurur (TBK 11/1).",
+     "uygula": "Bu kez kabul eden (A)'dır; (A)'nın cevabının (B)'ye ulaşmasına bakılır.",
+     "sonuc": "Cevap (B)'ye ulaşınca kurulur, (A)'nın gönderdiği andan hüküm doğurur."
+    },
+    {
+     "s": "(B) baştan “kabul, teslim yerini sonra konuşuruz” deseydi?",
+     "dikkat": "Taraflardan biri teslim yerini şart koşsaydı bu nokta sübjektif esaslı olurdu ve uyuşma aranırdı.",
+     "kural": "Esaslı noktalarda uyuşma varsa ikinci derece noktalar konuşulmasa da sözleşme kurulmuş sayılır (TBK 2).",
+     "uygula": "Mal ve bedel bellidir. Teslim yerini kimse vazgeçilmez şart yapmamıştır.",
+     "sonuc": "Kurulurdu; anlaşamazlarsa yeri hâkim işin özelliğine göre belirler."
+    }
+   ],
+   "akil": "Fiyatı değiştiren kabul etmemiştir: reddetmiş ve yeniden önermiştir."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Önerinin bağlayıcılığı",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Öneren ne kadar süre bağlı?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Önerinin bağladığı süreyi üç hâl için karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Öneri",
+       "Kabul ne zaman gelmeli?",
+       "Dayanak"
+      ],
+      "sat": [
+       [
+        "Süreli",
+        "Süre içinde **ulaşmalı**",
+        "TBK 3"
+       ],
+       [
+        "Süresiz, hazıra",
+        "Hemen, görüşme bitmeden",
+        "TBK 4"
+       ],
+       [
+        "Süresiz, hazır olmayana",
+        "Ulaşma + düşünme + cevabın dönüş süresi",
+        "TBK 5"
+       ]
+      ]
+     },
+     "cevap": [
+      "Telefon ve anlık yazışma hazırlar arasıdır; e-posta ve mektup değildir.",
+      "Temsilciye yapılan öneri hazıra, haberciyle yapılan öneri hazır olmayana yapılmış sayılır."
+     ]
+    },
+    {
+     "s": "“Bağlı olmamak kaydıyla” ile “kabul ulaşıncaya kadar dönebilirim” kayıtlarını ayır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Bağlı olmamak kaydıyla",
+       "Dönme hakkı saklı"
+      ],
+      "sat": [
+       [
+        "Nitelik",
+        "Öneriye davet (TBK 8/1)",
+        "Öneri"
+       ],
+       [
+        "“Kabul ediyorum” cevabı",
+        "Sözleşme kurmaz, kendisi öneridir",
+        "Dönülmemişse sözleşmeyi kurar"
+       ]
+      ]
+     },
+     "cevap": [
+      "İkisinde de yazan kişi kabul ulaşana kadar vazgeçebilir; fark, cevabın sözleşmeyi kurup kurmamasındadır."
+     ]
+    }
+   ],
+   "akil": "Hazırda “hemen”, uzaktakinde “gidiş, düşünme, dönüş”."
   }
  ],
  "dene": [
@@ -1378,6 +1481,133 @@
      "x": "Aynı değildir: tür–parça ayrımı iradeye, misli–gayrimisli ayrımı eşyanın niteliğine bağlıdır. Tür borcu kural olarak imkânsızlaşmaz (genus non perit); sınırlı türde stok bütünüyle telef olursa imkânsızlaşır.",
      "d": true,
      "n": "İki ölçütü ve stok istisnasını yazar."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kabul ve kurulma anı",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir arkadaşın sözleşmenin kurulmasını şöyle özetledi.",
+   "s": "Hangi cümle yanlış?",
+   "c": [
+    {
+     "x": "Hazır olmayanlar arasında kabul, önerene ulaşmadan sözleşme kurulmaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İkinci derecedeki noktalarda anlaşma olmaması kurulmaya kural olarak engel değildir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hazır olmayanlar arasında sözleşme, öneren kabulü okuyup öğrendiği anda kurulur.",
+     "d": true,
+     "n": "Öğrenme aranmaz. Kabulün önerenin alanına **ulaşması** yeter; sözleşme gönderildiği andan hüküm doğurur (TBK 11/1)."
+    },
+    {
+     "x": "Açık kabulün gerekmediği hâlde sözleşme, önerinin ulaştığı andan başlayarak hüküm doğurur.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Önerinin geri alınması ve bağlayıcılığı",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(A) 1 Mart'ta mektupla (B)'ye tablosunu satmayı önerir. (B) 5 Mart'ta kabul mektubunu yollar; mektup 8 Mart'ta, beklenen sürede (A)'nın posta kutusuna gelir.",
+   "s": "Temel olayda sonuç: sözleşme 8 Mart'ta kurulur, 5 Mart'tan hüküm doğurur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(A)'nın geri alma telgrafı (B)'ye öneri mektubundan önce ulaşır.",
+     "d": true,
+     "n": "Öneri yapılmamış sayılır (TBK 10); (B)'nin yazısı sözleşme kurmaz."
+    },
+    {
+     "x": "(A) posta kutusunu ancak 12 Mart'ta açar.",
+     "d": false,
+     "n": "Ulaşma yeter, öğrenme aranmaz: yine 8 Mart'ta kurulur."
+    },
+    {
+     "x": "(A) mektuba “bağlı olmamak kaydıyla” yazmıştır.",
+     "d": true,
+     "n": "Bu bir öneriye davettir (TBK 8/1). (B)'nin yazısı öneri olur; (A) kabul etmedikçe sözleşme yoktur."
+    },
+    {
+     "x": "(A) 6 Mart'ta ölür; tablonun kimden alındığı (B) için önemli değildir.",
+     "d": false,
+     "n": "Satımda önerenin kişiliği önemli değildir; mirasçılar öneriyle bağlıdır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Öneri ve öneriye davet",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Aksi anlaşılmadıkça aşağıdakilerden hangileri öneri sayılır?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "Fiyatını göstererek sergileme ve fiyat listesi gönderme öneridir (TBK 8/2). Ismarlanmamış şeyin gönderilmesi öneri sayılmaz (TBK 7)."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Vitrinde fiyat etiketiyle sergilenen saat",
+    "Müşterilere gönderilen fiyat listesi",
+    "Ismarlanmadan eve gönderilen kitap"
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Güven teorisi",
+   "b": "b6",
+   "zor": 3,
+   "olay": "İstanbul'da (A), (B)'ye “kameramı 1.000 dolara satarım” yazar; aklındaki Kanada dolarıdır ama bunu belirtmez. (B), dürüstlükle Amerikan doları anlar ve kabul eder.",
+   "s": "Sözleşme kuruldu mu, (A) ne yapabilir?",
+   "c": [
+    {
+     "x": "Sözleşme kurulmamıştır, çünkü [[tarafların iç iradeleri birbirine uymamaktadır]]. Ortada gizli uyuşmazlık vardır ve (A)'nın ayrıca bir şey yapmasına gerek yoktur.",
+     "d": false,
+     "n": "(B) beyanı haklı olarak anladığı için güven teorisi beyana bu anlamı verir. Uyuşma vardır."
+    },
+    {
+     "x": "Sözleşme, güven teorisine göre 1.000 Amerikan doları üzerinden kurulmuştur. (A) beyanıyla başka bir şey kastettiği için, yanılması esaslıysa iptal hakkını kullanabilir.",
+     "d": true,
+     "n": "Önce yorum, sonra yanılma. Beyan (B)'nin dürüstlükle anladığı anlamda geçerlidir; (A)'ya kalan yol yanılmadır."
+    },
+    {
+     "x": "Sözleşme Kanada doları üzerinden kurulmuştur, çünkü [[önerinin anlamını daima önerenin iç iradesi belirler]]. (B) bu bedeli istemiyorsa kendisi yanılma hükümlerine başvurmalıdır.",
+     "d": false,
+     "n": "Karşı tarafın bilemeyeceği iç irade esas alınmaz."
     }
    ]
   }
@@ -1558,6 +1788,87 @@
    "arka": [
     "**8 gün** (TTK 21/3)",
     "İtiraz etmezse mektup sözleşmeye uygun sayılır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Öneri süresi",
+   "b": "b5",
+   "tur": "not",
+   "on": "“On gün bağlıyım” ile “on gün içinde cevap verin” kayıtlarında süre ne zaman başlar?",
+   "arka": [
+    "“On gün bağlıyım”: önerinin **gönderildiği** andan",
+    "“On gün içinde cevap verin”: önerinin **ulaştığı** andan"
+   ],
+   "hatirla": "İlkinde öneren kendini, ikincisinde muhatabı ölçer."
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hazır olanlar",
+   "b": "b5",
+   "tur": "not",
+   "on": "Telefon, e-posta, temsilci, haberci: hangisi hazırlar arasıdır?",
+   "arka": [
+    "Hazır: telefon, anlık yazışma, temsilci",
+    "Hazır değil: e-posta, mektup, faks, haberci"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şartlı kabul",
+   "b": "b6",
+   "tur": "not",
+   "on": "“Kabul ediyorum ama bedel 500 TL az olsun” ne demektir?",
+   "arka": [
+    "Kabul değildir",
+    "Önerinin **reddi** + **yeni öneri**",
+    "İlk öneren artık eski önerisiyle bağlı değildir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Susma",
+   "b": "b6",
+   "tur": "not",
+   "on": "Susmanın sözleşme kurduğu iki kanuni hâl?",
+   "arka": [
+    "**TBK 6**: açık kabul beklenmiyorsa, uygun sürede ret yok",
+    "**TBK 503**: resmî sıfat, meslek ya da duyuru gereği vekâlet, hemen ret yok"
+   ],
+   "hatirla": "Bunların dışında susma kabul değildir."
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Arttırma",
+   "b": "b4",
+   "tur": "not",
+   "on": "Arttırmada öneri ve kabul hangisidir?",
+   "arka": [
+    "Arttırmaya çıkarma: öneriye davet",
+    "Pey sürme: **öneri**",
+    "İhale: **kabul**",
+    "“Mutlaka ihale edilecek” denmişse arttırma öneri, en yüksek pey kabul"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sözleşme türleri",
+   "b": "b3",
+   "tur": "not",
+   "on": "Tek tarafa borç yükleyen sözleşme ile tek taraflı hukuki işlem farkı?",
+   "arka": [
+    "Sözleşme: **iki irade**, borç tek tarafta (bağışlama vaadi, kefalet)",
+    "Tek taraflı işlem: **tek beyan** (ödül sözü, vasiyet)"
    ],
    "hatirla": ""
   }

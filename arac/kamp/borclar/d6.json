@@ -1249,6 +1249,72 @@
     }
    ],
    "akil": "Kaçınma + haksızlık = 106."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Makbuz karineleri, TBK 104",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Haziran makbuzu",
+   "olay": "Kiracı (K)'nın elinde kiraya veren (V)'nin çekincesiz verdiği haziran kirası makbuzu vardır. (V), nisan ve mayıs kiralarının ödenmediğini söyleyerek dava açar. (K)'nın ayrıca (V)'den aldığı ödüncün anaparasının tamamı için de makbuzu vardır; (V) bu ödüncün faizini de ister.",
+   "sorular": [
+    {
+     "s": "Nisan ve mayıs kiraları için (K) ne der?",
+     "dikkat": "Bu bir karinedir: (V) bu ayların ödenmediğini ispatlarsa kiraları alır.",
+     "kural": "Dönemsel edimlerden biri için çekincesiz makbuz verilmişse önceki dönemler de ifa edilmiş sayılır (TBK 104/1).",
+     "uygula": "Kira dönemsel edimdir, makbuz sonraki döneme aittir ve çekince yoktur.",
+     "sonuc": "Karine (K)'nın yararınadır; nisan ve mayıs ödenmiş sayılır."
+    },
+    {
+     "s": "(V) ödüncün faizini alabilir mi?",
+     "dikkat": "",
+     "kural": "Anaparanın tamamı için makbuz veren alacaklı faizleri de almış sayılır (TBK 104/2).",
+     "uygula": "Makbuz anaparanın tamamı içindir.",
+     "sonuc": "Karine gereği faiz de ödenmiş sayılır; aksini (V) ispatlar."
+    },
+    {
+     "s": "(V) makbuz vermekten kaçınsaydı (K) ne yapardı?",
+     "dikkat": "",
+     "kural": "Makbuz istemek borçlunun hakkıdır (TBK 103); vermek alacaklı için borç değil yükümdür.",
+     "uygula": "(K) makbuz verilmesi için dava açamaz.",
+     "sonuc": "Makbuz verilinceye kadar ifadan kaçınır."
+    }
+   ],
+   "akil": "Son ayın makbuzu öncekileri, anapara makbuzu faizi kapatır; ikisi de çürütülebilir."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Seçimlik borç",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Tablo ya da heykel",
+   "olay": "(A), (B)'ye “tablomu ya da heykelimi” satar; seçimin kimde olduğu konuşulmamıştır. Seçim yapılmadan tablo, kimsenin sorumlu olmadığı bir yangında kül olur.",
+   "sorular": [
+    {
+     "s": "Seçim kimindi ve yangından sonra borç ne olur?",
+     "dikkat": "",
+     "kural": "Seçimlik borçta aksi anlaşılmadıkça seçim borçlunundur (TBK 87). Kimsenin sorumlu olmadığı imkânsızlıkta kalan edim ifa edilir.",
+     "uygula": "Aksi konuşulmadığı için seçim (A)'nındı. Geriye yalnız heykel kalmıştır.",
+     "sonuc": "Borç sona ermez; (A) heykeli verir."
+    },
+    {
+     "s": "(A) yangından önce tabloyu seçtiğini (B)'ye bildirmiş olsaydı?",
+     "dikkat": "",
+     "kural": "Seçim yenilik doğurur; borcun konusu artık yalnız seçilen edimdir.",
+     "uygula": "Seçilen edim, (A)'nın sorumlu olmadığı bir sebeple imkânsızlaşmıştır.",
+     "sonuc": "Borç söner (TBK 136); (A) heykeli vermek zorunda değildir, bedeli de isteyemez."
+    },
+    {
+     "s": "Sözleşme “tabloyu satıyorum, istersem yerine heykeli verebilirim” olsaydı?",
+     "dikkat": "",
+     "kural": "Tek asıl edim ve onun yerine başkasını verme yetkisi varsa seçimlik borç değil, facultas alternativa vardır.",
+     "uygula": "Borcun konusu yalnız tablodur ve o imkânsızlaşmıştır.",
+     "sonuc": "Borç sona erer; heykel istenemez."
+    }
+   ],
+   "akil": "Seçimlikte iki edim de borçtur, biri yanarsa öteki kalır; yedek yetkide asıl yanarsa borç biter."
   }
  ],
  "dene": [
@@ -1399,6 +1465,123 @@
      "x": "Hemen sözleşmeden döner. [[Alacaklı temerrüdünde borçlunun asıl hakkı TBK 110 uyarınca dönmedir]]; süt üzerinde yeniden serbestçe tasarruf eder.",
      "d": false,
      "n": "TBK 110 teslim gerektirmeyen borçlar içindir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Alacaklı temerrüdü",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Alacaklı temerrüdüyle ilgili cümlelerden hangisi yanlış?",
+   "c": [
+    {
+     "x": "Alacaklının temerrüde düşmesi için kusurlu olması gerekmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Borçlunun edimi hazırlaması için alacaklının yapması gereken işi yapmaması da temerrüt sebebidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Bozulacak malda borçlu, ihtar ve hâkim izniyle satış yapıp bedeli tevdi edebilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Alacaklı temerrüde düşünce borç, borçlunun başka bir şey yapmasına gerek kalmadan sona erer.",
+     "d": true,
+     "n": "Borç **sona ermez**; yalnız borçlunun sorumluluğu hafifler. Kurtulmak için tevdi, satıp bedelini tevdi ya da dönme gerekir (TBK 107, 108, 110)."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kısmi ifa ve başka edim, TBK 84",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(B)'nin (A)'ya tek kalemde, tamamı muaccel ve belli 100.000 TL borcu vardır. (B) 60.000 TL getirir; (A) “hepsini isterim” diyerek almaz.",
+   "s": "Temel olayda sonuç: (A) kısmi ifayı reddedebilir, temerrüde düşmez. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Borcun 60.000 ve 40.000 TL'lik iki taksitte ödeneceği baştan kararlaştırılmıştır; yalnız ilk taksit muacceldir.",
+     "d": true,
+     "n": "(A) muaccel taksiti kabul etmek zorundadır; haklı sebep olmadan reddederse temerrüde düşer."
+    },
+    {
+     "x": "(B) para yerine 120.000 TL değerinde bir saat önerir.",
+     "d": false,
+     "n": "Alacaklı daha değerli olsa bile başka bir şeyi kabule zorlanamaz."
+    },
+    {
+     "x": "(B)'nin 60.000 ve 40.000 TL'lik iki ayrı borcu vardır; getirdiği para ilkinin tamamıdır.",
+     "d": true,
+     "n": "Ayrı borcun tamamı ödenmektedir; kısmi ifa yoktur, (A) reddedemez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mahsup sırası, TBK 101–102",
+   "b": "b4",
+   "zor": 3,
+   "olay": "",
+   "s": "(B)'nin (A)'ya iki muaccel borcu vardır: 1 Mart vadeli, kefille güvenceli 50.000 TL ve 1 Nisan vadeli, güvencesiz 50.000 TL. (A) hiç takip yapmamıştır. (B) mayısta hangi borç için olduğunu söylemeden 50.000 TL öder; makbuzda da açıklama yoktur. Ödeme neye sayılır?",
+   "c": [
+    {
+     "x": "1 Nisan vadeli borca, çünkü güvencesi en az olan odur",
+     "d": false,
+     "n": "En az güvenceli borç ölçütü, borçlardan **hiçbirinin vadesi gelmemişse** uygulanır."
+    },
+    {
+     "x": "İki borca eşit olarak, çünkü ikisi de muacceldir",
+     "d": false,
+     "n": "Orantılı mahsup, vadeler **aynı zamanda** gelmişse yapılır."
+    },
+    {
+     "x": "1 Mart vadeli borca, çünkü vadesi önce gelmiştir",
+     "d": true,
+     "n": "İki borç da muaccel, takip yok: vadesi ilk gelen borç için ödenmiş sayılır (TBK 102)."
+    },
+    {
+     "x": "Alacaklının ödemeden sonra seçeceği borca",
+     "d": false,
+     "n": "Alacaklı bunu ancak **makbuzda** gösterebilir (TBK 101/2); makbuzda açıklama yoktur."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Alacaklının kimliğinde duraksama, TBK 111",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(B)'nin borçlu olduğu (A) ölür. Üç kişi ayrı ayrı tek mirasçının kendisi olduğunu söyleyerek parayı ister. (B)'nin gerçeği bilmesi mümkün değildir ve borç muacceldir.",
+   "s": "(B) borcundan nasıl güvenle kurtulur?",
+   "c": [
+    {
+     "x": "Parayı ilk isteyen kişiye öder. [[İyiniyetle ödeme yapan borçlu, alan kişi alacaklı çıkmasa bile]] her durumda borcundan kurtulur ve gerçek mirasçı parayı ancak ödeme yapılan kişiden isteyebilir.",
+     "d": false,
+     "n": "Çekişmeyi bilen borçlunun yanlış kişiye ödemesi güvenli değildir."
+    },
+    {
+     "x": "Parayı, ifa yerindeki hâkimin belirleyeceği yere tevdi eder. Kusuru olmadan alacaklının kimliğinde duraksadığı için, alacaklı temerrüdündeki tevdi yolundan yararlanır (TBK 111).",
+     "d": true,
+     "n": "Dayanak, şart ve yol eksiksiz."
+    },
+    {
+     "x": "Mirasçı belli oluncaya kadar bekler. [[Alacaklı bilinmediği için borç muaccel olmaktan çıkar]]; bu sürede ne temerrüt ne faiz sorunu doğar, (B)'nin ayrıca bir şey yapması gerekmez.",
+     "d": false,
+     "n": "Muacceliyet kalkmaz; borçludan beklenen, tevdi yoluyla kurtulmaktır."
     }
    ]
   }
@@ -1588,6 +1771,71 @@
     "**Tevdi** (107)",
     "**Satış + bedel tevdii** (108): ihtar, izin",
     "**Dönme** (110): yapma borcu"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Üçüncü kişinin ifası",
+   "b": "b1",
+   "tur": "not",
+   "on": "Borcu üçüncü kişi ödemek istiyor. Alacaklı reddedebilir mi?",
+   "arka": [
+    "Bizzat ifada menfaati yoksa kural olarak hayır (TBK 83)",
+    "**Borçlu itiraz ederse** reddedebilir, temerrüde düşmez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kısmi ödeme, TBK 100",
+   "b": "b2",
+   "tur": "not",
+   "on": "Kısmi ödeme ne zaman doğrudan anaparadan düşer?",
+   "arka": [
+    "Borçlu **faiz ve giderde gecikmemişse** (100/1); aksine anlaşma yapılamaz",
+    "Gecikmişse önce faiz ve giderler kapanır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Süre hesabı, TBK 92–93",
+   "b": "b5",
+   "tur": "not",
+   "on": "31 Aralık'tan iki ay sonra hangi gün? Son gün pazarsa?",
+   "arka": [
+    "Şubatın **son günü**: karşılayan gün yoksa ayın son günü",
+    "Tatile rastlarsa izleyen ilk **iş günü**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ödemezlik def'inin sonucu",
+   "b": "b6",
+   "tur": "not",
+   "on": "Ödemezlik def'i kabul edilirse ne olur?",
+   "arka": [
+    "Dava **şimdilik** reddedilir, sözleşme sürer",
+    "Def'i ileri sürülmedikçe hâkim kendiliğinden gözetmez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tevdi, TBK 109",
+   "b": "b7",
+   "tur": "not",
+   "on": "Tevdi edilen şey geri alınabilir mi?",
+   "arka": [
+    "Alacaklı kabul etmedikçe **evet**; alacak yan haklarıyla sürer",
+    "Tevdi bir **rehni** kaldırmışsa artık geri alınamaz"
    ],
    "hatirla": ""
   }

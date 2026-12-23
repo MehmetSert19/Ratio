@@ -1282,6 +1282,65 @@
     }
    ],
    "akil": "Geri al ya da düzelt; kusur ve öneren önemsiz."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 3",
+   "b": "b3",
+   "tur": "kitap",
+   "baslik": "Boşanmadan mal kaçırma",
+   "olay": "Boşanmaya hazırlanan (A), eşi (B) hak istemesin diye taşınmazını kardeşi (C)'ye tapuda satmış gösterir; arkadaşı (D)'ye de 3.000.000 TL borçlu olduğunu yazılı olarak kabul eder. (C) ve (D) ile ayrı yazılı anlaşmalarda işlemlerin sonuç doğurmayacağı kararlaştırılır.",
+   "sorular": [
+    {
+     "s": "Satış ve borç tanıması geçerli mi?",
+     "dikkat": "",
+     "kural": "Görünüşteki işlemde gerçek ve ortak irade esas alınır (TBK 19/1). Arkasında başka bir işlem istenmiyorsa mutlak muvazaa vardır.",
+     "uygula": "Taraflar iki işlemin de hüküm doğurmasını istememiş, (B)'yi aldatmak için anlaşmıştır. Gizli bir işlem yoktur.",
+     "sonuc": "İkisi de kesin hükümsüzdür; taşınmazın (C) adına tescili yolsuzdur."
+    },
+    {
+     "s": "(B) muvazaayı neyle ispatlar? Aynı iddiayı (A) ileri sürseydi?",
+     "dikkat": "",
+     "kural": "Muvazaayı iddia eden ispat eder. Üçüncü kişi her delille, taraf kural olarak yazılı delille ispatlar.",
+     "uygula": "(B) sözleşmelere taraf değildir; tanık da dinletebilir. (A) taraftır, ayrı yazılı anlaşmalara dayanabilir.",
+     "sonuc": "(B) her türlü delille, (A) yazılı delille ispatlar."
+    },
+    {
+     "s": "(D), senedi hiçbir şeyden haberi olmayan (E)'ye devretseydi (A) öder miydi?",
+     "dikkat": "",
+     "kural": "Borçlu, yazılı borç tanımasına güvenerek alacağı kazanan üçüncü kişiye muvazaa savunması yapamaz (TBK 19/2).",
+     "uygula": "Senet yazılıdır ve (E) ona güvenmiştir. (E) muvazaayı bilse ya da bilmesi gerekseydi korunmazdı.",
+     "sonuc": "(A), (E)'ye öder."
+    }
+   ],
+   "akil": "Gizli işlem yoksa mutlak muvazaa; kâğıda güvenen iyiniyetli yine korunur."
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kefaletin şekli, TBK 583–584",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Kefilin yalnız imzası",
+   "olay": "Evli (K), arkadaşının 500.000 TL borcu için bilgisayarda hazırlanmış kefalet metnini imzalar. Azami miktar, tarih ve “müteselsil kefil” sözü metinde basılıdır; (K) el yazısıyla yalnız adını yazar. Eşi durumu sonradan öğrenir.",
+   "sorular": [
+    {
+     "s": "Kefalet geçerli mi?",
+     "dikkat": "",
+     "kural": "Kefil azami miktarı, kefalet tarihini ve müteselsil kefilse bu sıfatı kendi el yazısıyla belirtmelidir (TBK 583). Bu bir geçerlilik şeklidir.",
+     "uygula": "Bu unsurların hepsi basılıdır; imzanın elle atılması yetmez.",
+     "sonuc": "Geçersizdir. (K)'dan bir şey istenemez."
+    },
+    {
+     "s": "Bütün unsurları el yazısıyla yazsaydı, eşin durumu bir ay sonra öğrenip razı olması yeter miydi?",
+     "dikkat": "Ticaret siciline kayıtlı işletme sahibinin ya da şirket ortağının, işletme veya şirketle ilgili kefaletinde eş rızası aranmaz.",
+     "kural": "Eşlerden biri kural olarak ancak diğerinin yazılı rızasıyla kefil olur; rıza en geç kefalet kurulurken verilmelidir (TBK 584).",
+     "uygula": "Rıza bir ay sonra gelmiştir. Ayrılık kararı ya da ticari işletmeye ilişkin istisna da anlatılmamıştır.",
+     "sonuc": "Hayır, kefalet yine geçerli olmaz."
+    }
+   ],
+   "akil": "Kefil üç şeyi eliyle yazar: ne kadar, ne zaman, müteselsil mi; eş de en geç o anda yazılı evet der."
   }
  ],
  "dene": [
@@ -1432,6 +1491,133 @@
      "x": "Koşullar geçerlidir. Oyuncu imzasıyla kabul etmiştir; [[yalnız dürüstlüğe aykırılık içerik denetimiyle (TBK 25) incelenir]] ve ispat yükü oyuncudadır.",
      "d": false,
      "n": "İmza yetmez: önce TBK 21 kapsam denetimi yapılır, ispat düzenleyendedir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · İnançlı işlem",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "İnançlı işlemle ilgili cümlelerden hangisi yanlış?",
+   "c": [
+    {
+     "x": "Taraflar devri gerçekte istemediği için inançlı devir muvazaalıdır ve inanılan malik olmaz.",
+     "d": true,
+     "n": "Devir gerçekten istenir; bu yüzden muvazaa yoktur ve inanılan **maliktir**. İnanan, inanç sözleşmesine dayanarak iadeyi ister."
+    },
+    {
+     "x": "İnanç sözleşmesi yalnız taraflarını bağlar, üçüncü kişiye kural olarak ileri sürülemez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yargıtay'a göre inanç sözleşmesi şekle bağlı değildir ama yazılı delille ispatlanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Borcunu ödeyen inanan, tapu iptali ve tescil ya da tazminat isteyebilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği 6 · Olay II'den uyarlama",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Gece 03.00'te hastaneye yetişmesi gereken (M), durumu kayıkçı (N)'ye anlatır. (N), tarifesi 4.000 TL olan yolculuk için 12.000 TL ister; (M) çaresiz kabul eder.",
+   "s": "Temel olayda sonuç: aşırı yararlanma vardır, (M) TBK 28'deki seçimlik haklarını kullanabilir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(N) 4.200 TL ister.",
+     "d": true,
+     "n": "Edimler arasında açık oransızlık yoktur; objektif şart gerçekleşmez."
+    },
+    {
+     "x": "12.000 TL'yi (N) istememiş, çaresiz kalan (M) kendisi önermiştir.",
+     "d": false,
+     "n": "Önerinin kimden geldiği önemsizdir; (N) zor durumu bilerek yararlanmıştır."
+    },
+    {
+     "x": "(M) hiçbir şey anlatmaz; (N) zor durumu bilmez, yalnız dikkat etse anlayabilirdi.",
+     "d": true,
+     "n": "İstismar için bilerek yararlanma gerekir; “bilmesi gerekme” yetmez."
+    },
+    {
+     "x": "(M) taşımadan memnundur, yalnız fazla ödediği paranın bir kısmını ister.",
+     "d": false,
+     "n": "Sözleşmeyi koruyup oransızlığın giderilmesini istemek de TBK 28'deki haklardan biridir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel işlem koşulları",
+   "b": "b8",
+   "zor": 2,
+   "olay": "",
+   "s": "Genel işlem koşullarıyla ilgili aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "TBK 24 ve 22. II yanlıştır: böyle bir kayıt tek başına niteliği değiştirmez (TBK 20)."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Düzenleyene koşulu tek yanlı ve karşı taraf aleyhine değiştirme yetkisi veren kayıt yazılmamış sayılır.",
+    "“Bu hüküm tartışılarak kabul edildi” kaydı, hükmü tek başına genel işlem koşulu olmaktan çıkarır.",
+    "Düzenleyen, yazılmamış sayılan koşul olmasaydı sözleşmeyi yapmayacağını ileri süremez."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Başlangıçtaki imkânsızlık",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(A) aynı gün (B)'ye iki şey satar: ikisinin de haberi olmadan bir gün önce yanıp kül olmuş tablosunu ve aslında komşusuna ait olan bisikleti.",
+   "s": "İki satış geçerli mi?",
+   "c": [
+    {
+     "x": "İki satış da kesin hükümsüzdür. [[(A) iki edimi de yerine getiremeyeceği için]] konu başlangıçta imkânsızdır; (B) yalnız ödediği bedeli geri isteyebilir.",
+     "d": false,
+     "n": "Bisiklette imkânsızlık yalnız (A) içindir; sübjektif imkânsızlık geçerliliği etkilemez."
+    },
+    {
+     "x": "Tablo satışı kesin hükümsüzdür, çünkü edim baştan herkes için imkânsızdır (TBK 27). Bisiklet satışı geçerlidir; (A) onu sağlayamazsa borca aykırılıktan tazminat öder.",
+     "d": true,
+     "n": "Objektif ve sübjektif imkânsızlık ayrılmış, sonuçları da doğru bağlanmış."
+    },
+    {
+     "x": "İki satış da geçerlidir. [[Tarafların tablonun yandığını bilmemesi sözleşmeyi ayakta tutar]]; (A) iki borcunu da yerine getiremediği için borca aykırılıktan tazminat öder.",
+     "d": false,
+     "n": "Objektif imkânsızlıkta bilmeme sonucu değiştirmez; tablo satışı hükümsüzdür."
     }
    ]
   }
@@ -1632,6 +1818,62 @@
    "arka": [
     "21: **kabul süreci**, sonuç yazılmamış sayılma",
     "25: **içerik**, dürüstlüğe aykırılık, sonuç geçersizlik"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Aşırı yararlanma",
+   "b": "b5",
+   "tur": "not",
+   "on": "Aşırı yararlanmanın üç şartı?",
+   "arka": [
+    "Edimler arasında **açık oransızlık** (kuruluş anında)",
+    "Zarar görenin zor durumu, düşüncesizliği ya da deneyimsizliği",
+    "Karşı tarafın bunu **bilerek** kullanması"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Değişiklikte şekil, TBK 13",
+   "b": "b6",
+   "tur": "not",
+   "on": "Yazılı şekle bağlı sözleşmede hangi değişiklik şekilsiz yapılabilir?",
+   "arka": [
+    "Metinle **çelişmeyen tamamlayıcı yan hüküm**",
+    "Esaslı değişiklik aynı şekle bağlıdır (TBK 13)",
+    "Borcu kaldıran ibra şekilsizdir (TBK 132)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · İmkânsızlık",
+   "b": "b2",
+   "tur": "not",
+   "on": "Baştan ve sonradan imkânsızlık: hangi madde?",
+   "arka": [
+    "Baştan, herkes için: **TBK 27**, sözleşme hükümsüz",
+    "Sonradan, borçlu sorumlu: **TBK 112**, tazminat",
+    "Sonradan, borçlu sorumlu değil: **TBK 136**, borç söner"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · GİK denetimi",
+   "b": "b8",
+   "tur": "not",
+   "on": "Genel işlem koşulu hangi sırayla denetlenir?",
+   "arka": [
+    "**Kapsam** (21): bilgi, öğrenme imkânı, kabul; yabancı koşul",
+    "**Yorum** (23): belirsizlik düzenleyen aleyhine",
+    "**İçerik** (25): dürüstlüğe aykırı ağırlaştırma"
    ],
    "hatirla": ""
   }

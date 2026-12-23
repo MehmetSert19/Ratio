@@ -1086,6 +1086,72 @@
     }
    ],
    "akil": "Ücrete rızasız dokunulmaz."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sorumlu olunmayan imkânsızlık, TBK 136 ve 208",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Teslimden önce sele kapılan makine",
+   "olay": "(S), tek örnek bir makineyi (B)'ye satar; bedel ödenmiştir, teslim bir hafta sonradır. (S) temerrütte değilken, kusuru olmadan sel makineyi yok eder. (S)'nin sigortası vardır. (S) durumu üç hafta bildirmez; bu yüzden (B) boş yere nakliyeci tutar.",
+   "sorular": [
+    {
+     "s": "(B) ödediği bedeli geri alır mı?",
+     "dikkat": "",
+     "kural": "Borçlunun sorumlu olmadığı imkânsızlıkta borç sona erer; alınan karşı edim sebepsiz zenginleşmeye göre iade edilir (TBK 136/2). Taşınır satışında hasar kural olarak zilyetliğin devrine kadar satıcıdadır (TBK 208).",
+     "uygula": "Makine teslim edilmediği için hasar (B)'ye geçmemiştir.",
+     "sonuc": "Evet, (S) bedeli iade eder; (B) ayrıca ifa yerine tazminat isteyemez."
+    },
+    {
+     "s": "(B) bedelin iadesi yerine sigorta parasını isteyebilir mi?",
+     "dikkat": "",
+     "kural": "Kaim değer kanunda yazılı değildir; öğreti ve Yargıtay istenebileceğini kabul eder. İsteyen kendi karşı edimini yerine getirir.",
+     "uygula": "Sigorta parası makinenin yerine geçmiştir.",
+     "sonuc": "İsteyebilir; bu durumda satış bedeli (S)'de kalır."
+    },
+    {
+     "s": "Nakliyeci parasını kim karşılar?",
+     "dikkat": "",
+     "kural": "İmkânsızlığı gecikmeden bildirmeyen ve zararın artmaması için önlem almayan borçlu bundan doğan zararı öder (TBK 136/3).",
+     "uygula": "Bildirim zamanında yapılsaydı nakliyeci tutulmayacaktı.",
+     "sonuc": "(S) öder."
+    }
+   ],
+   "akil": "Mal teslim edilmediyse hasar satıcıda; geç haber vermenin zararı da satıcıda."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zamanaşımının durması ve kesilmesi, TBK 153–156",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Borçlusuyla evlenen alacaklı",
+   "olay": "(K)'nın (E)'den 1 Ocak 2015'te muaccel olan, on yıllık zamanaşımına bağlı bir alacağı vardır. (K) ile (E) 1 Ocak 2018'de evlenir, 1 Ocak 2022'de boşanır.",
+   "sorular": [
+    {
+     "s": "Zamanaşımı ne zaman dolar?",
+     "dikkat": "",
+     "kural": "Evlilik devam ettiği sürece eşlerin birbirinden alacakları için süre işlemez, başlamışsa durur (TBK 153). Durma bitince süre kaldığı yerden işler.",
+     "uygula": "Evlenmeye kadar üç yıl geçmiştir. Dört yıllık evlilik hesaba katılmaz; kalan yedi yıl boşanmadan sonra işler.",
+     "sonuc": "2029 yılının başında dolar."
+    },
+    {
+     "s": "Hiç evlenmeselerdi de (E) 1 Ocak 2018'de borcun bir kısmını ödeseydi?",
+     "dikkat": "",
+     "kural": "Kısmi ifa borcun ikrarıdır ve zamanaşımını keser (TBK 154). Kesilmede yeni süre baştan işler (TBK 156).",
+     "uygula": "Geçmiş üç yıl silinir, on yıl yeniden başlar.",
+     "sonuc": "2028 yılının başında dolar."
+    },
+    {
+     "s": "(E) süre dolduktan sonra borcu yazılı olarak ikrar etseydi?",
+     "dikkat": "",
+     "kural": "Dolmuş zamanaşımından sonraki ikrar kesme değil, def'iden feragattir ve yalnız feragat edeni bağlar (TBK 160).",
+     "uygula": "Kesilecek bir süre kalmamıştır.",
+     "sonuc": "(E) artık zamanaşımına dayanamaz; kefil ise dayanmaya devam eder."
+    }
+   ],
+   "akil": "Durma bekletir, kesilme sıfırlar, dolduktan sonraki ikrar feragattir."
   }
  ],
  "dene": [
@@ -1236,6 +1302,133 @@
      "x": "İkisi de sürer. Açık yenileme iradesi yoksa kambiyo taahhüdü yenileme sayılmaz (TBK 133/2). Senet tahsil edilince eski alacak da düşer.",
      "d": true,
      "n": "133/2 karinesini ve iki alacağın ilişkisini yazar."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Takas, TBK 139–145",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Takasla ilgili cümlelerden hangisi yanlış?",
+   "c": [
+    {
+     "x": "Alacaklardan biri çekişmeli olsa da takas ileri sürülebilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Takas hakkından önceden feragat edilebilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İki alacak karşı karşıya gelince borçlar, kimsenin bir şey bildirmesine gerek olmadan sona erer.",
+     "d": true,
+     "n": "Takas ancak **bildirimle** gerçekleşir (TBK 143). Bildirim yapılınca etkisi, takas edilebilecekleri ana geri gider."
+    },
+    {
+     "x": "Takas, borçları az olan tutarda sona erdirir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Aşırı ifa güçlüğü, TBK 138",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(S), (B)'ye altı ay sonra teslim edilmek üzere mal satar. Kimsenin öngöremeyeceği bir savaş maliyeti beş katına çıkarır. (S) henüz ifa etmemiştir ve temerrütte değildir.",
+   "s": "Temel olayda sonuç: (S) hâkimden uyarlama isteyebilir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(S) çok zengindir; maliyet artışı onu iflasa götürmez.",
+     "d": false,
+     "n": "Ekonomik mahv aranmaz; dengenin büyük ölçüde bozulması yeter."
+    },
+    {
+     "x": "Savaş çıkmadan önce (S) kendi kusuruyla temerrüde düşmüştür.",
+     "d": true,
+     "n": "Temerrütteki borçlu kusursuzluğunu ispatlamadıkça TBK 138'den yararlanamaz."
+    },
+    {
+     "x": "(S) hiçbir hakkını saklı tutmadan malı teslim etmiştir.",
+     "d": true,
+     "n": "Uyarlama için borcun ifa edilmemiş ya da hakların saklı tutularak ifa edilmiş olması gerekir."
+    },
+    {
+     "x": "Satış bedeli yabancı parayla kararlaştırılmıştır.",
+     "d": false,
+     "n": "TBK 138 yabancı para borçlarında da uygulanır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Beş ve on yıllık süreler, TBK 146–147",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdaki alacaklardan hangisi on yıllık zamanaşımına bağlıdır?",
+   "c": [
+    {
+     "x": "Aylık kira bedeli",
+     "d": false,
+     "n": "Dönemsel edimdir, beş yıl (147/b. 1)."
+    },
+    {
+     "x": "Avukatın vekâlet ücreti",
+     "d": false,
+     "n": "Vekâletten doğan alacak, beş yıl (147/b. 5)."
+    },
+    {
+     "x": "Lokantadaki yemek bedeli",
+     "d": false,
+     "n": "Yeme içme bedeli, beş yıl (147/b. 2)."
+    },
+    {
+     "x": "Ödünç verilen paranın anaparası",
+     "d": true,
+     "n": "147'de sayılmamıştır, genel süre on yıldır (TBK 146). Anapara **faizi** ise beş yıla bağlıdır."
+    },
+    {
+     "x": "Yüklenicinin eser bedeli alacağı",
+     "d": false,
+     "n": "Eser sözleşmesinden doğan alacak, beş yıl (147/b. 6)."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kesilmenin kefile etkisi, TBK 155",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Alacaklı (A), zamanaşımının dolmasına bir ay kala yalnız kefil (K)'ya karşı icra takibi yapar. İki ay sonra asıl borçlu (B)'ye dava açar. (B) zamanaşımı def'ini ileri sürer.",
+   "s": "Def'i yerinde midir?",
+   "c": [
+    {
+     "x": "Yerindedir. Zamanaşımı kefile karşı kesilince asıl borçluya karşı kesilmiş olmaz; (B) bakımından süre işlemeye devam etmiş ve davadan önce dolmuştur (TBK 155).",
+     "d": true,
+     "n": "Sirayetin tek yönlü olduğu doğru uygulanmış."
+    },
+    {
+     "x": "Yerinde değildir. Kefalet asıl borca bağlı olduğundan [[kefile karşı yapılan takip asıl borçluya karşı da süreyi keser]] ve (B) için yeni bir süre başlamıştır.",
+     "d": false,
+     "n": "Etki yalnız ters yöndedir: asıl borçluya karşı kesilme kefile geçer."
+    },
+    {
+     "x": "Yerindedir. Ancak bunun nedeni [[icra takibinin zamanaşımını kesen işlemlerden sayılmamasıdır]]; (A) aynı ay kefile dava açsaydı (B)'ye karşı süre de kesilirdi.",
+     "d": false,
+     "n": "İcra takibi keser (TBK 154); sorun işlemin türü değil, kime karşı yapıldığıdır."
     }
    ]
   }
@@ -1421,6 +1614,73 @@
    "arka": [
     "Taşınmaz rehni: alacak **uğramaz**",
     "Taşınır rehni: uğrar ama rehin paraya çevrilir (159)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bağlı haklar, TBK 131",
+   "b": "b1",
+   "tur": "not",
+   "on": "Asıl borç ödendi. İşlemiş faiz yine istenebilir mi?",
+   "arka": [
+    "Kural: rehin, kefalet, faiz ve ceza koşulu da sona erer",
+    "Faiz ve ceza koşulu **saklı tutulmuşsa** ya da durumdan anlaşılıyorsa istenir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Yenileme, TBK 133",
+   "b": "b2",
+   "tur": "not",
+   "on": "Yenilemenin dört şartı?",
+   "arka": [
+    "Geçerli **eski borç**",
+    "Geçerli doğan **yeni borç**",
+    "Anlaşma",
+    "**Açık yenileme iradesi**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kısmi imkânsızlık, TBK 137",
+   "b": "b3",
+   "tur": "not",
+   "on": "Edimin yarısı kusursuz olarak imkânsızlaştı. Sonuç?",
+   "arka": [
+    "Borçlu yalnız **o kısımdan** kurtulur; alacaklı razıysa karşı edim oranında azalır",
+    "Alacaklı razı değilse ya da karşı edim bölünemezse **tam imkânsızlık**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zamanaşımının niteliği, TBK 161",
+   "b": "b6",
+   "tur": "not",
+   "on": "Zamanaşımı dolunca alacak biter mi, hâkim gözetir mi?",
+   "arka": [
+    "Alacak **bitmez**; borçluya kaçınma def'i verir",
+    "Hâkim **kendiliğinden** gözetemez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kesilme sonrası süre, TBK 156",
+   "b": "b7",
+   "tur": "not",
+   "on": "Beş yıllık alacak senetle ikrar edildi. Yeni süre kaç yıl?",
+   "arka": [
+    "**On yıl**",
+    "Senetle ikrarda ve mahkeme ya da hakem kararında yeni süre her zaman on yıldır"
    ],
    "hatirla": ""
   }
