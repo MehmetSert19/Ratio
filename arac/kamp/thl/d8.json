@@ -1070,6 +1070,80 @@
     }
    ],
    "akil": "7 prensip, 7 ceza."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hakkullah ve hakkulibad",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Allah hakkı mı, kul hakkı mı?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Allah hakkına ve kul hakkına karşı suçları karşılaştır.",
+     "dikkat": "**Hırsızlık** iki hakkı da ihlal eder: cezası haddir, takibi şikâyete bağlıdır.",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Allah hakkı",
+       "Kul hakkı"
+      ],
+      "sat": [
+       [
+        "Ağır basan",
+        "Cemiyetin hakkı",
+        "Kişinin hakkı"
+       ],
+       [
+        "Örnek",
+        "Zina, şarap içme",
+        "Adam öldürme"
+       ],
+       [
+        "Mağdurun affı",
+        "Etkisiz",
+        "Etkili"
+       ],
+       [
+        "Zamanaşımı",
+        "Vardır",
+        "Yoktur"
+       ]
+      ]
+     },
+     "cevap": [
+      "Cemiyete karşı suçta şikâyet aranmaz; **re'sen** takip edilir."
+     ]
+    }
+   ],
+   "akil": "Allah hakkında af yok, kul hakkında af var."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tövbe ve af",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Tövbe eden iki fail",
+   "olay": "(A) şarap içer, mahkemeye götürülmeden tövbe eder. (B) birini kasten öldürür, o da mahkemeden önce tövbe eder.",
+   "sorular": [
+    {
+     "s": "Vize notuna göre tövbe (A)'nın cezasını düşürür mü?",
+     "dikkat": "",
+     "kural": "Tövbe hadd cezasını **mahkemeden önce** düşürür.",
+     "uygula": "Şarap içme hadd suçudur; tövbe mahkemeden öncedir.",
+     "sonuc": "Hadd düşer."
+    },
+    {
+     "s": "(B)'nin cezası düşer mi?",
+     "dikkat": "",
+     "kural": "Tövbe **cinayette hiç** etki etmez.",
+     "uygula": "Kısası yakınların **affı** ya da **sulh** düşürür.",
+     "sonuc": "Tövbeyle düşmez."
+    }
+   ],
+   "akil": "Haddde erken tövbe, kısasta yakınların affı."
   }
  ],
  "dene": [
@@ -1220,6 +1294,133 @@
      "x": "Altı sebep vardır: ölüm, tövbe, af, sulh, kısasa tevarüs ve mürur-ı zaman yani zamanaşımı. Tövbe haddi yalnız mahkemeden önce düşürür; cinayette etkisizdir.",
      "d": true,
      "n": "Listeyi ve tövbenin sınırını verir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hukuka uygunluk ve kusur",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci suçun unsurlarını anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Fiil dışa vurmadıkça düşünce suç sayılmaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Zaruret halinde kişiye yönelmiş haksız bir saldırı bulunmalıdır.",
+     "d": true,
+     "n": "Haksız saldırı **meşru müdafaanın** şartıdır; zarurette kişiyi zorlayan bir **tehlike** vardır."
+    },
+    {
+     "x": "Meşru müdafaada saldırı o anda mevcut olmalıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Cezanın infazı, vazifenin icrasıdır; hukuka uygundur.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Meşru müdafaa",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), (B)'ye sopayla saldırır. (B)'nin kaçma ya da yardım isteme imkânı yoktur. (B), (A)'yı iter ve saldırı durur.",
+   "s": "Temel olayda meşru müdafaa vardır. Hangi değişiklikte yoktur?",
+   "c": [
+    {
+     "x": "(A) saldırıyı bitirip gitmiştir; (B) ertesi gün (A)'yı döver.",
+     "d": true,
+     "n": "Tecavüz o anda mevcut değildir."
+    },
+    {
+     "x": "(A)'nın sopası yerine taşı vardır.",
+     "d": false,
+     "n": "Haksız ve mevcut bir saldırı sürer; şartlar değişmez."
+    },
+    {
+     "x": "(B), saldırıyı itmekle durdurabilecekken (A)'yı öldürür.",
+     "d": true,
+     "n": "Fiil ile korunan menfaat arasında orantı kalmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hadd, cinayet, tazir",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Hadd ile tazir farkı bakımından hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlış: tam tersidir; çocuğa hadd verilmez, tazir verilebilir."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Haddde hâkimin takdiri yoktur.",
+    "En ufak şüphe haddi düşürür.",
+    "Çocuğa hadd verilebilir, tazir verilemez."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kanunilik ve geçmişe yürümeme",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A), darülharbde yaşarken birinin malını çalar. Sonra Müslüman olup İslam ülkesine yerleşir. Eski komşusu cezalandırılmasını ister.",
+   "s": "Vize notundaki kurallara göre (A) cezalandırılır mı?",
+   "c": [
+    {
+     "x": "Cezalandırılır. Hırsızlık her yerde suçtur; [[İslam ceza hukuku darülharbde de uygulanır]]. (A)'nın sonradan Müslüman olması cezayı düşürmez.",
+     "d": false,
+     "n": "İslam ceza hukuku yalnız darülislamda uygulanır."
+    },
+    {
+     "x": "Cezalandırılmaz. [[Müslüman olmak her suçu siler]]; (A) İslam ülkesinde suç işledikten sonra din değiştirseydi bile bütün cezalardan kurtulurdu.",
+     "d": false,
+     "n": "Kural, Müslüman olmadan önceki suç içindir; ülkeye gelişten sonraki suçları toptan silen bir kural yoktur."
+    },
+    {
+     "x": "Cezalandırılmaz. İslam ceza hukuku yalnız darülislamda uygulanır. İslam devletine gelmeden ve Müslüman olmadan önce işlenen suçtan ceza verilmez; (A)'nın fiili ikisine de girer.",
+     "d": true,
+     "n": "Ülke kuralı ve iki istisna birlikte uygulandı."
     }
    ]
   }
@@ -1411,6 +1612,58 @@
    "arka": [
     "Kural: olmaz, insan haysiyetini sarsar.",
     "İstisna: yol kesen hem mal alıp hem öldürdüyse asılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şikâyet",
+   "b": "b1",
+   "tur": "not",
+   "on": "Re'sen takip hangi suçlarda olur?",
+   "arka": [
+    "Cemiyete karşı suçlarda",
+    "Şikâyet aranmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şüphe",
+   "b": "b2",
+   "tur": "not",
+   "on": "Şüphe haddde ve tazirde ne yapar?",
+   "arka": [
+    "Haddi **düşürür**",
+    "Tazirde rol oynamaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Meşru müdafaa ve zaruret",
+   "b": "b4",
+   "tur": "not",
+   "on": "Meşru müdafaa – zaruret hali?",
+   "arka": [
+    "Müdafaa: **haksız tecavüz**",
+    "Zaruret: zorlayan **tehlike**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kusur",
+   "b": "b4",
+   "tur": "not",
+   "on": "Manevi unsurun iki şartı, kusurun üç hali?",
+   "arka": [
+    "Fail ehil ve kusurlu olmalı",
+    "Kusur: kast, ihmal, hata"
    ],
    "hatirla": ""
   }

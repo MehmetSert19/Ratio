@@ -1166,6 +1166,83 @@
     }
    ],
    "akil": "Devlet, şahsi, kan yok, ihkak yok."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kalının iadesi",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Nişan bitince kalın: beş hal",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Nişan sona erince kalın hangi hallerde geri verilir?",
+     "dikkat": "“Kardeş yok” ile “kardeş kabul etmedi” farklıdır. Kardeş yoksa kalın iade edilir.",
+     "tablo": {
+      "bas": [
+       "Olay",
+       "Kalın"
+      ],
+      "sat": [
+       [
+        "Erkek bozdu, kızın ağır kusuru yok",
+        "İade edilmez"
+       ],
+       [
+        "Kız bozdu",
+        "İade edilir"
+       ],
+       [
+        "Erkek öldü, kardeşi kabul etmedi",
+        "İade edilmez"
+       ],
+       [
+        "Erkek öldü, kadın razı değil",
+        "İade edilir"
+       ],
+       [
+        "Kız öldü, kız kardeşi yok ya da istemiyor",
+        "İade edilir"
+       ]
+      ]
+     },
+     "cevap": [
+      "Kural: evlilikten **kız tarafı** vazgeçerse kalın döner, **erkek tarafı** vazgeçerse dönmez."
+     ]
+    }
+   ],
+   "akil": "Vazgeçen kız tarafıysa kalın geri döner."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şura meclisi",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Şura ve töre",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Eski Türklerde şura nedir, ne iş yapar?",
+     "dikkat": "",
+     "cevap": [
+      "Öteki adları **kurultay, kengeş, toy**dur.",
+      "Beyler, devlet ricali ve halkın ileri gelenleri katılır.",
+      "Danışır, karar alır, **töre düzenler**."
+     ]
+    },
+    {
+     "s": "Töre hangi üç yoldan doğar?",
+     "dikkat": "Töre hakanı da bağlar. Töreye aykırı davranan hakan tahtından olabilirdi.",
+     "cevap": [
+      "Örf ve âdet",
+      "Hakanın iradesi",
+      "Kurultay kararı"
+     ]
+    }
+   ],
+   "akil": "Töreyi halk, hakan ve kurultay kurar; hepsi ona uyar."
   }
  ],
  "dene": [
@@ -1316,6 +1393,123 @@
      "x": "Kanunun kaldırılana kadar uygulanmasıyla açıklanır. Devlet değişse de yürürlükteki kural sürer. Türkiye Osmanlı'nın devamı değil varisidir; kurallar kaldırılıncaya kadar uygulanmıştır.",
      "d": true,
      "n": "Kuralı ve varislik ayrımını birlikte verir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kalın ve aile",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci eski Türk aile hukukunu anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Kalın, kadının ailesine verilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Leviratta ölen kocadır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kalın, mehir gibi konuşulmasa da nikâhın sonucu olarak doğar.",
+     "d": true,
+     "n": "Bu **mehrin** özelliğidir. Kalın evliliğin **şartıdır**; ödenmeden evlilik olmaz."
+    },
+    {
+     "x": "Evlat edinmenin birinci sebebi ailenin devamıdır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kalının iadesi",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Nişanlı erkek (A) ölür. Kardeşi (B), (A)'nın yerine geçmeyi kabul etmez. Kız (C) evliliğe hazırdır.",
+   "s": "Temel olayda kalın iade edilmez. Hangi değişiklikte sonuç değişir?",
+   "c": [
+    {
+     "x": "(B) kabul ediyor, ama (C) razı olmuyor.",
+     "d": true,
+     "n": "Vazgeçen kız tarafıdır; kalın iade edilir."
+    },
+    {
+     "x": "(A)'nın hiç erkek kardeşi yok.",
+     "d": true,
+     "n": "Kardeş yoksa kalın iade edilir."
+    },
+    {
+     "x": "(B) yerine geçiyor ve (C) ile evleniyor.",
+     "d": false,
+     "n": "Evlilik kurulur; kalın yine iade edilmez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Eski Türk ceza hukuku",
+   "b": "b3",
+   "zor": 1,
+   "olay": "",
+   "s": "Hangisi eski Türk ceza hukukunun özelliği değildir?",
+   "c": [
+    {
+     "x": "Ceza yetkisi devletindir.",
+     "d": false,
+     "n": "Dört özellikten biridir."
+    },
+    {
+     "x": "Ceza şahsidir.",
+     "d": false,
+     "n": "Dört özellikten biridir."
+    },
+    {
+     "x": "Öldürülenin ailesi kan davası güdebilir.",
+     "d": true,
+     "n": "Kan davası yoktur; ceza yetkisi devletindir."
+    },
+    {
+     "x": "Kişi hakkını kendi eliyle alamaz.",
+     "d": false,
+     "n": "İhkak-ı hak yasaktır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kut ve veraset",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Hakan ölür. Büyük oğlu tahtın yalnız kendisine ait olduğunu söyler. Hakanın küçük oğlu ve kardeşi de taht ister.",
+   "s": "Eski Türk anlayışına göre büyük oğlun iddiası doğru mudur?",
+   "c": [
+    {
+     "x": "Doğrudur. Kut yalnız hakana ve büyük oğluna verilir. [[Taht babadan büyük oğula geçer]], öteki hanedan üyeleri hak iddia edemez.",
+     "d": false,
+     "n": "Eski Türklerde büyük oğulu üstün tutan sabit bir veraset usulü yoktur."
+    },
+    {
+     "x": "Yanlıştır. Hakimiyet bütün halkındır. [[Hanedan dışından herkes de tahta geçebilir]]; şura en layık gördüğü kişiyi seçer.",
+     "d": false,
+     "n": "Hakanlık hanedan içinde geçer; kut kutalmış aileye verilmiştir."
+    },
+    {
+     "x": "Yanlıştır. Hakimiyet kutalmış ailenin ortak malıdır; hanedanın bütün üyeleri hak sahibidir. Belirli veraset usulü yoktur, liyakat aranır.",
+     "d": true,
+     "n": "Ortak hak, usul yokluğu ve liyakat birlikte yazıldı."
     }
    ]
   }
@@ -1477,6 +1671,112 @@
    "arka": [
     "Asiller, hürler (yerleşik, göçebe), köleler.",
     "Sınıflar kapalı değil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hakanın başa gelişi",
+   "b": "b3",
+   "tur": "not",
+   "on": "Hakan başa hangi üç yolla gelir?",
+   "arka": [
+    "Beylerin seçimi",
+    "Evvelki beyin tayini",
+    "Zor"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Töre",
+   "b": "b3",
+   "tur": "not",
+   "on": "Töre nedir?",
+   "arka": [
+    "Halkta doğan, beğenilmiş kaide",
+    "Hakanı da bağlar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Rejim",
+   "b": "b3",
+   "tur": "not",
+   "on": "Eski Türklerde rejim ve yetkilerin durumu?",
+   "arka": [
+    "Meşruti monarşi",
+    "Yetkiler tek elde: **tevhid-i kuvva**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Levirat ve sororat",
+   "b": "b4",
+   "tur": "not",
+   "on": "Levirat – sororat?",
+   "arka": [
+    "Levirat: **koca** ölür, kadın onun yakınıyla evlenir",
+    "Sororat: **kadın** ölür, erkek baldızıyla evlenir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Boşanma",
+   "b": "b5",
+   "tur": "not",
+   "on": "Kadının boşanma sebepleri?",
+   "arka": [
+    "Erkeğin zinası",
+    "İktidarsızlığı",
+    "Kötü muamelesi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Boşanma",
+   "b": "b5",
+   "tur": "not",
+   "on": "Erkek boşarsa kalını geri alabilir mi?",
+   "arka": [
+    "Hayır",
+    "Yalnız **kadının kusurunda** alabilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Miras",
+   "b": "b6",
+   "tur": "not",
+   "on": "Çeyizini alan kızın mirastaki durumu?",
+   "arka": [
+    "Ayrıca miras hissesi **yoktur**",
+    "Büyük oğul da payını evlenirken almıştır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Siyasi basamaklar",
+   "b": "b3",
+   "tur": "not",
+   "on": "Aileden devlete siyasi basamaklar?",
+   "arka": [
+    "Aile, boy, bodun, il",
+    "Bodun: boyların birliği"
    ],
    "hatirla": ""
   }

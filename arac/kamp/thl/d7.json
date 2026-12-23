@@ -1150,6 +1150,86 @@
     }
    ],
    "akil": "Dışarıda, içeride vatandaş, içeride misafir."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Harbin şartları",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Harbin şartları ve nefir-i amm",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Harbin şartlarını yaz.",
+     "dikkat": "",
+     "cevap": [
+      "Kararı **halife** verir.",
+      "**Meşru sebep** gerekir.",
+      "Önce **davet** yapılır.",
+      "Yetecek **kuvvet** olmalıdır.",
+      "Harp **son çaredir**."
+     ]
+    },
+    {
+     "s": "Nefir-i amm nedir, farz-ı kifayeden farkı ne?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Farz-ı kifaye",
+       "Nefir-i amm"
+      ],
+      "sat": [
+       [
+        "Anlam",
+        "Bir grup yapınca ötekilerden düşer",
+        "Umumi seferberlik"
+       ],
+       [
+        "Zaman",
+        "Genel kural",
+        "Düşman topyekûn hücum edince"
+       ],
+       [
+        "Kim",
+        "Muaflar dışındakiler",
+        "Yakında olan ve gücü yeten herkes"
+       ]
+      ]
+     },
+     "cevap": [
+      "Kural farz-ı kifayedir; nefir-i ammda muafiyet kalkar."
+     ]
+    }
+   ],
+   "akil": "Halife, sebep, davet, kuvvet, son çare."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ganimet ve toprak",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Zaferden sonra: at ve tarla",
+   "olay": "Meşru bir harp kazanılır. Düşmandan 500 at ele geçirilir, geniş tarlalar fethedilir.",
+   "sorular": [
+    {
+     "s": "Atlar nasıl paylaşılır?",
+     "dikkat": "",
+     "kural": "Menkul ganimetin **1/5'i devletin, 4/5'i gazilerindir**.",
+     "uygula": "500 at menkuldür.",
+     "sonuc": "100 at devlete, 400 at gazilere düşer."
+    },
+    {
+     "s": "Tarlalara ne olur?",
+     "dikkat": "",
+     "kural": "Gayrimenkulde hükümdar **muhayyerdir**.",
+     "uygula": "Taksim edebilir, eski sahibine bırakabilir ya da beytülmale alıp kiralayabilir.",
+     "sonuc": "1/5 – 4/5 kuralı tarlalara kendiliğinden uygulanmaz."
+    }
+   ],
+   "akil": "Menkulde oran, toprakta hükümdarın seçimi."
   }
  ],
  "dene": [
@@ -1300,6 +1380,128 @@
      "x": "Mukataa yani iltizam uygulanmıştır. Nakdi geliri olan yer mezatla kiraya verilir; bedel peşin ve taksitle ödenir, gelir doğrudan merkez hazinesine girer. Tuzla bunun tipik örneğidir.",
      "d": true,
      "n": "Mezat + taksit + merkez hazinesi üçlüsünü görür."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Beytülmal ve tahsil",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci mali hukuku özetliyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Madenler ve defineler ganimet kaleminde sayılır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Haraç topraktan alınır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Zekat gelirinden ihtiyacı olan gayrimüslim vatandaşa da pay verilir.",
+     "d": true,
+     "n": "Zekat **gayrimüslime**, usul ve füruya ve eşe verilmez."
+    },
+    {
+     "x": "Mirasçısı olmayan ölünün malı beytülmale kalır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Darlar",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Gayrimüslimlerin hâkim olduğu bir ülkeyle İslam devleti arasında anlaşma yoktur. Ülke darülharbdir.",
+   "s": "Hangi değişiklikte ülkenin niteliği değişir?",
+   "c": [
+    {
+     "x": "Ülke halkı cizye verip Müslümanların hâkimiyetini kabul ediyor.",
+     "d": true,
+     "n": "Ülke darülislama katılır; darülzimme olarak ona dahildir."
+    },
+    {
+     "x": "Ülkede birkaç Müslüman tüccar yaşamaya başlıyor.",
+     "d": false,
+     "n": "Hâkimiyet ve uygulanan hukuk değişmediği için ülke darülharb kalır."
+    },
+    {
+     "x": "Ülkeyle sulh anlaşması yapılıyor.",
+     "d": true,
+     "n": "Darülsulh olur; harp hali kalkar."
+    },
+    {
+     "x": "Ülke halkı Müslüman olup şeriatı uyguluyor.",
+     "d": true,
+     "n": "Darülislama dönüşür."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Bagiler ve yol kesiciler",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Hangi harpte esir ve ganimet alınır?",
+   "c": [
+    {
+     "x": "Hükümete ayaklanan Müslüman vatandaşlarla",
+     "d": false,
+     "n": "Bağilerdir; önce itaate davet edilir, esir ve ganimet olmaz."
+    },
+    {
+     "x": "Yol kesicilerle",
+     "d": false,
+     "n": "Yol kesicilerde esir ve ganimet olmaz."
+    },
+    {
+     "x": "Zimmet sözleşmesini bozanlarla",
+     "d": true,
+     "n": "Harbi sayılırlar; esir ve ganimet alınır."
+    },
+    {
+     "x": "Saldıran başka bir Müslüman devletle",
+     "d": false,
+     "n": "Bu harp nefsi müdafaadır; esir ve ganimet kuralı düşman için geçerlidir."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zimmi ve müstemen",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(A), Osmanlı vatandaşı bir Ermenidir. (B), ticaret için izinle gelmiş bir Venediklidir. Bir memur ikisini de “yabancı” diye kaydeder.",
+   "s": "Kayıt doğru mudur?",
+   "c": [
+    {
+     "x": "Yanlıştır. (A) zimmidir; zimmet sözleşmesiyle devletin gayrimüslim vatandaşıdır. (B) ise izinle gelen harbidir, yani müstemendir. Yabancı olan yalnız (B)'dir.",
+     "d": true,
+     "n": "İki statü ve dayanakları doğru ayrıldı."
+    },
+    {
+     "x": "Doğrudur. Gayrimüslimler [[vatandaş değil azınlıktır]]. (A) da (B) de İslam devletinde ancak izinle oturabilir; aralarında statü farkı yoktur.",
+     "d": false,
+     "n": "Zimmi azınlık ya da yabancı değil, vatandaştır."
+    },
+    {
+     "x": "Yanlıştır. (A) zimmidir, yani vatandaştır. [[(B) de izinle girdiği anda zimmi olur]]; bu yüzden ikisi de vatandaş diye yazılmalıdır.",
+     "d": false,
+     "n": "İzinle gelen müstemen olur; zimmilik için mülk alma ya da zimmiyle evlenme gerekir."
     }
    ]
   }
@@ -1480,6 +1682,84 @@
    "on": "Osmanlı'da üç millet?",
    "arka": [
     "Rum, Ermeni, Yahudi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · İkta ve mukataa",
+   "b": "b2",
+   "tur": "not",
+   "on": "Gelir nereye gider: ikta ve mukataa?",
+   "arka": [
+    "İkta: doğrudan **hak sahibine**",
+    "Mukataa: **merkez hazinesine**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Emanet",
+   "b": "b2",
+   "tur": "not",
+   "on": "Emanet usulü nedir?",
+   "arka": [
+    "Yeri **maaşlı emin** idare eder",
+    "Kalan gelir devlete gider"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Darlar",
+   "b": "b3",
+   "tur": "not",
+   "on": "Darülislam ne zaman darülharb olur?",
+   "arka": [
+    "Gayrimüslimler hâkim olup",
+    "şeriatı uygulamadan **kaldırırsa**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Nefir-i amm",
+   "b": "b4",
+   "tur": "not",
+   "on": "Nefir-i amm nedir?",
+   "arka": [
+    "Umumi seferberlik",
+    "Düşman topyekûn hücum edince"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Müstemen",
+   "b": "b6",
+   "tur": "not",
+   "on": "Müstemen ne zaman zimmi olabilir?",
+   "arka": [
+    "**Mülk alırsa**",
+    "**Zimmiyle evlenirse**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Avarız ve vakıf",
+   "b": "b1",
+   "tur": "not",
+   "on": "Beytülmal yetmezse ne alınır, okul ve hastaneyi kim yapar?",
+   "arka": [
+    "**Avarız** vergisi alınır",
+    "Okul ve hastane: **vakıflar**"
    ],
    "hatirla": ""
   }

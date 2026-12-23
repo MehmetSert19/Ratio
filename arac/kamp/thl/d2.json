@@ -1071,6 +1071,73 @@
     }
    ],
    "akil": "DESS"
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kıyas ve dört unsuru",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Vasiyet edeni öldüren",
+   "olay": "(A), malını (B)'ye vasiyet eder. (B) mala bir an önce kavuşmak için (A)'yı öldürür. Nassta yalnız katilin mirasçı olamayacağı yazılıdır.",
+   "sorular": [
+    {
+     "s": "(B) vasiyetten yararlanabilir mi?",
+     "dikkat": "İllet bilinmeseydi kıyas yapılamazdı.",
+     "kural": "**Kıyas**, nassta hükmü olmayan meseleye benzerinin hükmünü **illet** üzerinden uygulamaktır.",
+     "uygula": "Asıl: katilin mirası. Fer': vasiyet edeni öldüren. İllet: mala bir an önce kavuşma arzusu.",
+     "sonuc": "Hüküm aynıdır; (B) vasiyetten yararlanamaz."
+    }
+   ],
+   "akil": "Asıl, fer', illet, hüküm."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · İstihsan, örf, maslahat, zaruret",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Dört fer'i kaynağı ayır",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İstihsan, örf-âdet, maslahat ve zaruret nasıl ayrılır?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Kaynak",
+       "Özü",
+       "Sınırı ya da örneği"
+      ],
+      "sat": [
+       [
+        "İstihsan",
+        "Kıyas yetmeyince istisnai hüküm",
+        "Müzaraa, kitap vakfı"
+       ],
+       [
+        "Örf-âdet",
+        "Ümmetin güzel gördüğü",
+        "Nassla çatışırsa nass üstün"
+       ],
+       [
+        "Maslahat",
+        "Umumun menfaati",
+        "Çoğun menfaati aza tercih edilir"
+       ],
+       [
+        "Zaruret",
+        "Elde olmayan zorunluluk",
+        "Ölçülü olunur"
+       ]
+      ]
+     },
+     "cevap": [
+      "Kıyas çözümünden ayrılıp istisnai hüküm veriliyorsa **istihsan** yaz."
+     ]
+    }
+   ],
+   "akil": "İstihsan istisna, örf alışkanlık, maslahat menfaat, zaruret mecburiyet."
   }
  ],
  "dene": [
@@ -1221,6 +1288,133 @@
      "x": "Üç unsur vardır: şer'i hukuk, örfi hukuk ve istisnai tatbikatlar. Şer'i hukuk dinden gelen esas hukuktur. Örfi hukuku hükümdar koyar. İstisnalar cemaat, ecnebi ve mahalli hukuktur.",
      "d": true,
      "n": "Üç unsuru ve istisnaların içini sayar."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · İslam hukukunun kaynakları",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci kaynakları özetliyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Kur'an ve sünnete nass denir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kıyas için hükmün illeti bilinmelidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İcma, bir asırdaki bütün Müslümanların bir hükümde birleşmesidir.",
+     "d": true,
+     "n": "İcma bütün halkın değil, bir asırdaki **müctehidlerin** ittifakıdır."
+    },
+    {
+     "x": "Örf nassla çatışırsa nass üstündür.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sünnetin kısımları",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Bir kişi, Hz. Peygamber'in giyim tarzına uymadığı için kınanır. Bu davranış zevaid sünnettir.",
+   "s": "Temel örnekte sünnet bağlayıcı değildir. Hangi değişiklikte bağlayıcı olur?",
+   "c": [
+    {
+     "x": "Söz konusu olan, onun kumandan olarak aldığı bir savaş kararıdır.",
+     "d": false,
+     "n": "Kumandanlık gereği yapılanlar da zevaiddir; bağlamaz."
+    },
+    {
+     "x": "Söz konusu olan mehrsiz evliliktir.",
+     "d": false,
+     "n": "Ona mahsus bir hükümdür (hasais-i nebi); başkasına caiz değildir."
+    },
+    {
+     "x": "Söz konusu olan, bu iki kısma girmeyen bir sünnettir.",
+     "d": true,
+     "n": "Hüda sünnettir; başkalarını bağlar."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Altı hususiyet",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "İslam hukuku için hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlış: nass değişmez ama tefsir zamana ve zemine göre değişebilir."
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Hukukçuların içtihatlarıyla gelişmiştir.",
+    "Her mesele ayrı hükümde ele alınır; kazuistiktir.",
+    "Devamlı olduğu için tefsiri de hiç değişmez."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şeriat, fıkıh ve müeyyide",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(A), komşusunun malını telef eder. Mahkemede tazminat öder ve “artık hiçbir sorumluluğum kalmadı” der.",
+   "s": "İslam hukukunun müeyyide anlayışına göre (A) haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklı değildir. İslam hukukunda müeyyide hem dünyevi hem uhrevidir. Tazminat kazaen verilen dünyevi sonuçtur; fiilin diyaneten, ahirette de karşılığı vardır.",
+     "d": true,
+     "n": "İki müeyyide ve kazaen–diyaneten ayrımı birlikte kuruldu."
+    },
+    {
+     "x": "Haklıdır. İslam hukukunda müeyyide [[yalnız dünyevidir]]. Mahkeme tazminata hükmedip borç ödenince sorumluluk bütünüyle sona erer, geriye bir sonuç kalmaz.",
+     "d": false,
+     "n": "Dini menşe yüzünden uhrevi müeyyide de vardır."
+    },
+    {
+     "x": "Haklı değildir. İslam hukukunda müeyyide [[yalnız uhrevidir]]. Bu yüzden mahkemenin tazminata hükmetmesi de gereksizdir; karşılık ahirette görülür.",
+     "d": false,
+     "n": "Dünyevi müeyyide de vardır; malı telef eden tazminat öder."
     }
    ]
   }
@@ -1418,6 +1612,74 @@
     "Hüküm: varılan sonuç."
    ],
    "hatirla": "Örnek: murisini öldüren → vasiyet edeni öldüren"
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Sünnetin kısımları",
+   "b": "b4",
+   "tur": "not",
+   "on": "Sünnetin üç kısmı ve bağlayıcılığı?",
+   "arka": [
+    "Zevaid: bağlamaz",
+    "Hasais-i nebi: ona mahsus",
+    "Hüda: **bağlar**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Asli kaynaklar",
+   "b": "b5",
+   "tur": "not",
+   "on": "Dört asli kaynak hangi sırayla aranır?",
+   "arka": [
+    "Kur'an",
+    "Sünnet",
+    "İcma",
+    "Kıyas"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kazuistik metot",
+   "b": "b3",
+   "tur": "not",
+   "on": "Kazuistik ne demek, genel ilkelere ne denir?",
+   "arka": [
+    "Her müessese ayrı hükümde ele alınır",
+    "Genel ilkeler: **kavaid-i külliye**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kur'an'ın içeriği",
+   "b": "b4",
+   "tur": "not",
+   "on": "Ahkâm ve esbab-ı nüzul?",
+   "arka": [
+    "Ahkâm: Kur'an'daki hükümler",
+    "Esbab-ı nüzul: ayetin **iniş sebebi**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hile-i şer'iyye",
+   "b": "b6",
+   "tur": "not",
+   "on": "Hile-i şer'iyye – hile-i batıla?",
+   "arka": [
+    "Şer'iyye: kaçınılmaz durumda **meşru** çare",
+    "Batıla: kanuna karşı hile"
+   ],
+   "hatirla": ""
   }
  ]
 }
