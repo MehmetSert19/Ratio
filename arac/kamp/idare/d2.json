@@ -833,6 +833,115 @@
     }
    ],
    "akil": "Bölge kurulur, yetki genişlemez."
+  },
+  {
+   "id": "h6",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki yönetim esası",
+   "b": "b1",
+   "tur": "not",
+   "baslik": "Altı kuruluşu yerine koy",
+   "olay": "Bir uyuşmazlıkta şu kuruluşların adı geçer: İçişleri Bakanlığı, (A) Kaymakamlığı, (A) İl Özel İdaresi, bir devlet üniversitesi, TRT ve Rekabet Kurumu.",
+   "sorular": [
+    {
+     "s": "Her birinin idari teşkilattaki yerini ve merkezle bağını yaz.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Kuruluş",
+       "Yeri",
+       "Merkezle bağı"
+      ],
+      "sat": [
+       [
+        "İçişleri Bakanlığı",
+        "Merkezden yönetim, başkent",
+        "Merkezin kendisi; içinde hiyerarşi"
+       ],
+       [
+        "Kaymakamlık",
+        "Merkezden yönetim, **taşra**",
+        "Hiyerarşi"
+       ],
+       [
+        "İl özel idaresi",
+        "Yer bakımından yerinden yönetim",
+        "İdari vesayet"
+       ],
+       [
+        "Üniversite, TRT",
+        "Hizmet bakımından yerinden yönetim",
+        "İdari vesayet"
+       ],
+       [
+        "Rekabet Kurumu",
+        "Bağımsız idari otorite; hizmet bakımından yerinden yönetim",
+        "İdari vesayet, hiyerarşi değil"
+       ]
+      ]
+     },
+     "cevap": [
+      "İlk soru: ayrı **tüzel kişiliği** var mı? Yoksa merkezden yönetimdedir.",
+      "İkinci soru: belirli bir **yer** için mi, belirli bir **hizmet** için mi kurulmuş?",
+      "Çıkmış vizede yalnız “merkezden yönetim” yazıp “taşra” demeyen tam puan alamadı."
+     ]
+    }
+   ],
+   "akil": "Önce tüzel kişilik, sonra yer mi hizmet mi."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Yetki genişliği",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Genişlik, devir, yerinden yönetim",
+   "olay": "(1) Vali, bakanlığa sormadan ildeki bir kamu hizmeti için merkez adına karar alır. (2) Cumhurbaşkanı, yetkisinin bir kısmını sınırlarını yazarak bir astına bırakır. (3) Belediye meclisi, park yapılmasına karar verir.",
+   "sorular": [
+    {
+     "s": "Üç durumu hangi kurum açıklar?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Yetki genişliği",
+       "Yetki devri",
+       "Yerinden yönetim"
+      ],
+      "sat": [
+       [
+        "Olay",
+        "1",
+        "2",
+        "3"
+       ],
+       [
+        "Yetkinin kaynağı",
+        "Anayasa, illere tanır (126/2)",
+        "Üstün yazılı kararı",
+        "Kanun, ayrı idareye verir"
+       ],
+       [
+        "Kim adına?",
+        "Merkez, yani Devlet",
+        "Aynı idare",
+        "Kendi tüzel kişiliği"
+       ],
+       [
+        "Merkezle bağ",
+        "Hiyerarşi",
+        "Hiyerarşi",
+        "İdari vesayet"
+       ]
+      ]
+     },
+     "cevap": [
+      "(1)'de vali merkezin **hiyerarşisi içinde** kalır; ayrı tüzel kişilik doğmaz.",
+      "(3)'te belediye kendi organıyla, **kendi adına** karar alır."
+     ]
+    }
+   ],
+   "akil": "Vali merkez adına, belediye kendi adına karar alır."
   }
  ],
  "dene": [
@@ -958,6 +1067,123 @@
      "x": "Kısmen açıktır. Zarar için tam yargı davası açılabilir. Ancak [[işlemin kendisi yürütme organının tasarrufu olduğundan iptali istenemez]]; mahkeme yalnız tazminata hükmeder.",
      "d": false,
      "n": "CB işlemlerine karşı iptal davası da açılabilir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "yeni": 1,
+   "kaynak": "Ders notu · Taşra teşkilatı",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(C), taşra teşkilatını özetliyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "İl kurulması ve kaldırılması kanunla olur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Birden çok ili kapsayan bölge kuruluşunun başındaki yönetici de yetki genişliği kullanır.",
+     "d": true,
+     "n": "Anayasa yetki genişliğini yalnız **illerin** idaresine tanır (AY 126/2)."
+    },
+    {
+     "x": "Kaymakam, valinin gözetim ve denetimi altındadır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Bazı bakanlıkların taşra kuruluşu doğrudan merkeze bağlı olabilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Cumhurbaşkanının sorumluluğu",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Meclisin 600 üyesinden 320'si, Cumhurbaşkanı hakkında soruşturma açılması için gizli oyla “evet” der. Önerge daha önce usulüne uygun verilmiştir.",
+   "s": "Temel olayda sonuç: soruşturma açılamaz, çünkü 360 oy gerekir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "“Evet” diyen üye sayısı 365'tir.",
+     "d": true,
+     "n": "Beşte üç çoğunluk (360) aşılmıştır; soruşturma açılır."
+    },
+    {
+     "x": "320 üye soruşturma açılması için oy kullanmaz, yalnız önergeyi verir.",
+     "d": true,
+     "n": "Önerge için salt çoğunluk (301) yeter; önerge geçerlidir."
+    },
+    {
+     "x": "Soruşturma açılmış ve rapor gelmiştir; Yüce Divana sevk için 380 oy çıkar.",
+     "d": false,
+     "n": "Sevk için üçte iki (400) gerekir; bu kez de sonuç alınamaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Başkent teşkilatı",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Bakanlar, Bakanlar Kurulunun üyesi olarak yürütme yetkisini kullanır",
+     "d": false,
+     "n": "Bakanlar Kurulu 2017'den sonra yoktur."
+    },
+    {
+     "x": "Cumhurbaşkanlığı politika kurullarının ayrı tüzel kişiliği vardır",
+     "d": false,
+     "n": "Politika kurullarının tüzel kişiliği yoktur; ofislerin vardır."
+    },
+    {
+     "x": "Bakan, bakanlığın en üst hiyerarşik amiridir",
+     "d": true,
+     "n": "1 sayılı CBK m. 503."
+    },
+    {
+     "x": "Sayıştay, merkezi idarenin hiyerarşisi içinde yer alır",
+     "d": false,
+     "n": "Yardımcı kuruluşlar hiyerarşi dışındadır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Yetki genişliği ve bölge",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Bir taslak, beş ili kapsayan bölge müdürüne, merkeze sormadan her konuda merkez adına karar alma yetkisi verir.",
+   "s": "Taslağı değerlendir.",
+   "c": [
+    {
+     "x": "Taslak Anayasaya aykırıdır. Birden çok ili kapsayan merkezi teşkilat kurulabilir, ama yetki genişliği yalnız illerin idaresine tanınmıştır (AY 126/2).",
+     "d": true,
+     "n": "Bölge kurulabilmesi ile yetki genişliğini ayırıyor."
+    },
+    {
+     "x": "Taslak Anayasaya aykırıdır. Çünkü [[birden çok ili kapsayan bir merkezi teşkilat kurulamaz]]; Türkiye yalnız illere ayrılır ve illerin üstünde hangi amaçla olursa olsun hiçbir merkezi kuruluş bulunamaz.",
+     "d": false,
+     "n": "AY 126 böyle bir teşkilata izin verir; eksik olan yetki genişliğidir."
+    },
+    {
+     "x": "Taslak Anayasaya uygundur. Bölge müdürü merkeze bağlıdır ve [[merkezin her görevlisi yetki genişliğinden yararlanır]]; taslak yalnız var olan yetkiyi yazıya dökmektedir, bu yüzden sorun doğmaz.",
+     "d": false,
+     "n": "Yetki genişliği merkezin her görevlisine değil, il idaresine özgüdür."
     }
    ]
   }
@@ -1109,6 +1335,114 @@
    "arka": [
     "Hizmet bakımından yerinden yönetim (bağımsız idari otorite)",
     "Ayrı tüzel kişi: ilişki hiyerarşi değil idari vesayet"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 10, metin sorusu",
+   "b": "b2",
+   "tur": "cikmis",
+   "on": "Yetki genişliği cevabında hangi dört öğe olmalı?",
+   "arka": [
+    "Taşranın başındaki amir: **vali**",
+    "Merkeze danışmadan",
+    "Merkez **adına**",
+    "Merkezin hiyerarşisi içinde (AY 126/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki yönetim esası",
+   "b": "b1",
+   "tur": "not",
+   "on": "Bir kuruluşun yerini bulmak için iki soru?",
+   "arka": [
+    "Ayrı kamu tüzel kişiliği var mı?",
+    "Yer bakımından mı, hizmet bakımından mı kurulmuş?"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki yönetim esası",
+   "b": "b1",
+   "tur": "not",
+   "on": "Bağımsız idari otorite nedir?",
+   "arka": [
+    "Belirli bir ekonomik ya da teknik alanı düzenler ve denetler",
+    "Klasik hiyerarşiye tabi değildir",
+    "Örnek: EPDK, SPK, BDDK, RTÜK"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Başkent teşkilatı",
+   "b": "b4",
+   "tur": "not",
+   "on": "Yetki devri ile imza devri farkı?",
+   "arka": [
+    "Yetki devri: yetki asta geçer, **makama** bağlıdır",
+    "İmza devri: yalnız imza geçer, **kişiye** bağlıdır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Cumhurbaşkanının sorumluluğu",
+   "b": "b5",
+   "tur": "not",
+   "on": "Cumhurbaşkanının işlemine karşı dava açılabilir mi?",
+   "arka": [
+    "Evet: **iptal** davası",
+    "Zarar varsa **tam yargı** davası",
+    "Parlamenter dönemdeki sorumsuzluk artık uygulanmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Taşra teşkilatı",
+   "b": "b6",
+   "tur": "not",
+   "on": "Vali ile kaymakamın konum farkı?",
+   "arka": [
+    "Vali: ilde Cumhurbaşkanının temsilcisi, yetki genişliği var",
+    "Kaymakam: ilçede temsilci, **valinin** gözetimi altında"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fayda ve sakıncalar",
+   "b": "b3",
+   "tur": "not",
+   "on": "Yerinden yönetimin iki türünün en belirgin sakıncası?",
+   "arka": [
+    "Yer bakımından: aşırısı ülke birliğini zedeler",
+    "Hizmet bakımından: bütçe ve muhasebe birliğini bozar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fayda ve sakıncalar",
+   "b": "b3",
+   "tur": "not",
+   "on": "Merkezden ve yerinden yönetimin sakıncasını ne giderir?",
+   "arka": [
+    "Merkezden: **yetki genişliği**",
+    "Yerinden: **idari vesayet**"
    ],
    "hatirla": ""
   }

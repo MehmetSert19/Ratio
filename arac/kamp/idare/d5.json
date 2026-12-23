@@ -1143,6 +1143,83 @@
     }
    ],
    "akil": "Fiili tahsis de korur."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 1, metin sorusu",
+   "b": "b7",
+   "tur": "cikmis",
+   "baslik": "Uyarlama ilkesi ve sözleşmeye etkisi",
+   "olay": "Belediye, imtiyazla işletilen otobüs hattında kâğıt bileti kaldırıp elektronik kart zorunluluğu getirir. Şirket “sözleşmede kâğıt bilet yazıyor”, bir yolcu ise “yıllardır böyle kullanıyorum, kazanılmış hakkım var” der.",
+   "sorular": [
+    {
+     "s": "Kamu hizmetinin ilkelerini say, uyarlamayı açıkla.",
+     "dikkat": "",
+     "cevap": [
+      "İlkeler: **süreklilik, uyarlama, eşitlik, bedelsizlik, tarafsızlık**.",
+      "Uyarlama: hizmetin yer, zaman ve konu bakımından **değişen ihtiyaca** uygun hâle getirilmesidir."
+     ]
+    },
+    {
+     "s": "Şirket ve yolcu değişikliğe karşı çıkabilir mi?",
+     "dikkat": "",
+     "kural": "İdare, uyarlama gereği idari sözleşmenin düzenleyici hükümlerini **tek yanlı** değiştirebilir. Yararlananlar kuralların değişmezliğini isteyemez.",
+     "uygula": "Elektronik kart, hizmeti yeni teknolojiye uydurmaktadır. Yolcunun statüsü düzenleyici işlemden doğar; burada kazanılmış hak oluşmaz.",
+     "sonuc": "İkisi de eski düzenin sürmesini isteyemez. Şirket, değişiklik mali dengesini bozduysa **dengenin korunmasını** isteyebilir."
+    }
+   ],
+   "akil": "Uyarlamaya karşı “değişmesin” denmez, “dengem bozuldu” denir."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 8, metin sorusu",
+   "b": "b6",
+   "tur": "cikmis",
+   "baslik": "İmtiyaz usulü",
+   "olay": "Belediye, kent içi bir ulaşım hattını 30 yıllığına bir şirkete işlettirmek ister. Yatırımı şirket yapacak, kâr da zarar da ona ait olacak, geliri yolculardan alacaktır.",
+   "sorular": [
+    {
+     "s": "Görülüş usulü nedir, unsurları nelerdir?",
+     "dikkat": "",
+     "kural": "İmtiyaz, kamu hizmetinin **sözleşmeyle** ve belli bir süre için özel kişiye gördürülmesidir.",
+     "uygula": "Sözleşme ve uzun süre vardır; **sermaye, kâr ve zarar** şirkettedir; bedel **yararlanandan** alınır.",
+     "sonuc": "Usul **imtiyazdır**. Sözleşmeden önce **Danıştay'ın görüşü** alınmalıdır."
+    },
+    {
+     "s": "Hangi değişiklikte başka bir usul söz konusu olurdu?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Değişiklik",
+       "Usul"
+      ],
+      "sat": [
+       [
+        "Belediye kendi personeli ve bütçesiyle işletse",
+        "Emanet"
+       ],
+       [
+        "Zarar belediyede kalıp şirket hasılattan pay alsa",
+        "Müşterek emanet"
+       ],
+       [
+        "Şirket belediyeye götürü bedel ödese",
+        "İltizam"
+       ],
+       [
+        "Belediye tek taraflı izin verse",
+        "Ruhsat"
+       ]
+      ]
+     },
+     "cevap": [
+      "Ayırt edici soru: **risk kimde**, para kimden geliyor?"
+     ]
+    }
+   ],
+   "akil": "Sözleşme, süre, risk şirkette, para yolcudan, önce Danıştay."
   }
  ],
  "dene": [
@@ -1293,6 +1370,128 @@
      "x": "Yol ve kaldırım orta malıdır. Otobüsün yoldan geçmesi genel yararlanmadır. Büfe izinli, tekelci ve geçicidir; tahsisle bağdaştığından özel-istisnai yararlanmadır.",
      "d": true,
      "n": "Malı ve yararlanmayı ayrı ayrı, gerekçeli nitelendirir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu mallarının korunması",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(D), kamu mallarının hukuki rejimini özetliyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Hizmete tahsisli belediye binası haczedilemez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kamu malı üzerinde özel kişi, zamanaşımıyla mülkiyet kazanamaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hizmet malının tahsisi kaldırılırsa mal kendiliğinden sahipsiz mal olur.",
+     "d": true,
+     "n": "Tahsisi kalkan orta ya da hizmet malı **kamunun özel malı** olur; malik değişmez."
+    },
+    {
+     "x": "Belediyenin gelir için kiraya verdiği dükkân kamunun özel malıdır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu malından yararlanma",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(A), belediyeden izin alıp kaldırıma küçük bir büfe kurar ve bedel öder.",
+   "s": "Temel olayda sonuç: özel-istisnai yararlanma. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(A) büfe kurmaz, kaldırımdan yürüyüp geçer.",
+     "d": true,
+     "n": "Genel yararlanmadır: serbest, izinsiz, karşılıksız."
+    },
+    {
+     "x": "(A), belediyenin pazar yerinde izinle tezgâh açar.",
+     "d": true,
+     "n": "Özel-**kural** yararlanma: tezgâh, pazar yerinin tahsisini hayata geçirir."
+    },
+    {
+     "x": "(A)'nın izni on yıldır her yıl yenilenmektedir.",
+     "d": false,
+     "n": "Yine özel-istisnai; izin geçicidir ve kazanılmış hak doğurmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 5, 6 ve 11, metin sorusu",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Eşleştirmelerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlış: orman sahipsiz maldır, Devletin hüküm ve tasarrufu altındadır."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Park: orta malı",
+    "Üniversite binası: hizmet malı",
+    "Orman: kamunun özel malı"
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 4, olay",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Şirket, EGO ile yaptığı imtiyaz sözleşmesiyle otobüs işletir. Sözleşmeye taraf olmayan Bakanlığın yaptığı metro yüzünden güzergâh değişir, gelir çok düşer. Şirket durak bedelini ödeyemez.",
+   "s": "Şirketin başvurabileceği yolu tartış.",
+   "c": [
+    {
+     "x": "Şirket “idarenin eylemi” kuramına dayanır. Zarara bir kamu idaresi yol açmıştır ve [[hangi idarenin yol açtığı önemli değildir]]; bu yüzden zararının tamamını EGO'dan isteyebilir, öngörülemezliğin tartışılmasına da gerek kalmaz.",
+     "d": false,
+     "n": "Bu kuram, işlemi sözleşmenin **tarafı** olan idarenin yapmasını arar."
+    },
+    {
+     "x": "İdarenin eylemi uygulanmaz, çünkü değişikliği taraf olmayan Bakanlık yapmıştır. Öngörülemezlik uygulanır: öngörülemeyen, irade dışı bir olay mali dengeyi ağır biçimde bozmuştur. Şirket denge ister, tam zararı isteyemez.",
+     "d": true,
+     "n": "İki kuramı da tartışıp doğru olanı seçiyor."
+    },
+    {
+     "x": "Şirketin hiçbir yolu yoktur. İmtiyazda kâr ve zarar şirkete aittir; bu yüzden [[mali denge hiçbir durumda istenemez]]. Güzergâh değişikliği de olağan ticari risktir, idarenin bir yükümlülüğü doğmaz.",
+     "d": false,
+     "n": "Olağan risk şirkettedir, ama öngörülemeyen ağır bozulmada denge istenebilir."
     }
    ]
   }
@@ -1496,6 +1695,60 @@
    "arka": [
     "Kamunun özel malı olur.",
     "Kural: yetki ve şekilde paralellik."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 1, metin sorusu",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "Kamu hizmetinin tanımında puan alan üç unsur?",
+   "arka": [
+    "Ortak ve genel ihtiyacın karşılanması",
+    "Kamu yararı",
+    "İdarece ya da **idarenin denetiminde** görülme"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 11, metin sorusu",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "Kamu hizmeti nasıl kurulur?",
+   "arka": [
+    "**Kanunla**",
+    "Var olan kamu tüzel kişisine görev verilir ya da yeni hizmet kurulur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 6, metin sorusu",
+   "b": "b7",
+   "tur": "cikmis",
+   "on": "Süreklilik ilkesi 7/24 hizmet mi demektir, iki sonucu nedir?",
+   "arka": [
+    "Hayır: hizmetin **niteliğine uygun** kesintisizlik",
+    "Memura grev yasağı",
+    "Zorunlu kamu malının haczedilememesi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 3, metin sorusu",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Genel yararlanma ile özel yararlanma dört ölçütte?",
+   "arka": [
+    "Genel: herkes; serbest; karşılıksız; süresiz",
+    "Özel: tekelci; izinli; bedelli; geçici"
    ],
    "hatirla": ""
   }

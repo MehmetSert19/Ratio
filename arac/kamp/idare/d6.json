@@ -1163,6 +1163,116 @@
     }
    ],
    "akil": "Sıkılaştır, gevşetme; özel usulü atlama."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 9, metin sorusu",
+   "b": "b3",
+   "tur": "cikmis",
+   "baslik": "Kolluk türleri",
+   "olay": "Bir günde dört iş yapılır: (1) Polis, konser girişinde güvenlik için üst araması yapar. (2) Aynı polis, içeride birini yaralayan kişiyi yakalar. (3) İmar birimi kaçak inşaatı durdurur. (4) Orman muhafaza memuru, ormana izinsiz araç girişini engeller.",
+   "sorular": [
+    {
+     "s": "Kolluk türlerini say ve birer cümleyle açıkla.",
+     "dikkat": "",
+     "cevap": [
+      "**Adli kolluk**: düzen bozulduktan sonra çalışır, **bastırıcıdır**.",
+      "**İdari kolluk**: düzeni bozulmadan önce korur, **önleyicidir**.",
+      "**Genel idari kolluk**: dirlik ve esenlik, güvenlik, sağlık unsurlarını bütün alanlarda korur.",
+      "**Özel idari kolluk**: belirli bir alanda, uzman usullerle çalışır."
+     ]
+    },
+    {
+     "s": "Dört işi türüne yerleştir.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "İş",
+       "Tür",
+       "Neden?"
+      ],
+      "sat": [
+       [
+        "1",
+        "Genel idari",
+        "Tehlikeyi önler, güvenlik"
+       ],
+       [
+        "2",
+        "Adli",
+        "Suç işlendikten sonra yakalama"
+       ],
+       [
+        "3",
+        "Özel idari",
+        "İmar alanı, özel usul"
+       ],
+       [
+        "4",
+        "Özel idari",
+        "Orman alanı, ayrı örgüt"
+       ]
+      ]
+     },
+     "cevap": [
+      "(1) ve (2)'yi aynı polis yapar; türü belirleyen kişi değil **amaçtır**."
+     ]
+    }
+   ],
+   "akil": "Önce önlemek mi, bastırmak mı; sonra her alan mı, tek alan mı."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 1, metin sorusu",
+   "b": "b5",
+   "tur": "cikmis",
+   "baslik": "Usulleri say, yasaklamayı ayır",
+   "olay": "(1) Kanun, kapalı alanda tütün içilmesini yasaklar. (2) Kaymakam, bir sokakta çıkan kavgalar üzerine o akşamki sokak şenliğini yasaklar. (3) Eğlence yeri açmak için ruhsat aranır. (4) Toplantı, 48 saat önce kaymakamlığa haber verilir.",
+   "sorular": [
+    {
+     "s": "Kolluk usullerini say, olaydakileri yerine koy.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Usul",
+       "Olay",
+       "İdare önceden engelleyebilir mi?"
+      ],
+      "sat": [
+       [
+        "Yasaklama",
+        "1",
+        "Yasak zaten kanunda"
+       ],
+       [
+        "İzin",
+        "3",
+        "Evet"
+       ],
+       [
+        "Bildirim",
+        "4",
+        "Hayır"
+       ]
+      ]
+     },
+     "cevap": [
+      "(2) bir **usul** değil, yasaklama şeklindeki kolluk **tedbiridir**."
+     ]
+    },
+    {
+     "s": "Yasaklama usulünün yasaklama tedbirinden farkı nedir?",
+     "dikkat": "",
+     "cevap": [
+      "Usulde yasağın sahibi **kanun koyucudur**; yasak geneldir.",
+      "Tedbirde faaliyet kanunla yasaklanmış değildir; somut bir durumda **idare** yasaklar.",
+      "Tedbirin ayrıca kanuni dayanağa ve **ölçülülüğe** uygun olması gerekir."
+     ]
+    }
+   ],
+   "akil": "Usulde kanun yasaklar, tedbirde idare."
   }
  ],
  "dene": [
@@ -1338,6 +1448,123 @@
      "x": "Uygundur. İşletmeci iznin konusu dışına çıkmıştır. [[Aykırılık saptandıktan sonra hangi tedbirin seçileceği yerindelik sorunudur]] ve mahkeme bunu denetleyemez; belediye iptali seçebilir.",
      "d": false,
      "n": "Ölçülülük hukuka uygunluk denetimidir; mahkeme inceler."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kolluk usulleri",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(L), toplantı ve gösteri yürüyüşü için dört cümle yazıyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Bildirim, toplantıdan en az 48 saat önce mülki amirliğe verilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Bildirim üzerine idare haberdar olur ve gerekli tedbiri alır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Aynı yer ve gün için ilk verilen bildirim geçerlidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Valilik bildirime cevap vermezse toplantıya izin verilmemiş sayılır.",
+     "d": true,
+     "n": "Toplantı izne bağlı değildir (AY 34); bildirim için izin beklenmez."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · İdari kolluk ve adli kolluk",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Trafik polisi, kaza olmasın diye kavşakta araçları durdurup yönlendirir.",
+   "s": "Temel olayda sonuç: idari kolluktur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Kavşakta kaza olur; polis kaçan sürücüyü savcının emriyle yakalar.",
+     "d": true,
+     "n": "Suç işlenmiştir; faaliyet adli kolluktur."
+    },
+    {
+     "x": "Yönlendirmeyi polis yerine jandarma yapar.",
+     "d": false,
+     "n": "Ölçüt faaliyetin **amacıdır**, personelin türü değildir; yine idari kolluk."
+    },
+    {
+     "x": "Polis, kaza yerindeki delilleri toplar.",
+     "d": true,
+     "n": "Belirli bir suçun soruşturmasına yöneliktir; adli kolluk."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Ölçülülük",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Gürültü yapan bir işyeri, ses yalıtımı ya da saat sınırı denenmeden süresiz kapatılır. Kapatma gürültüyü kesin olarak bitirir. Ölçülülüğün **ilk** hangi öğesinde sorun çıkar?",
+   "c": [
+    {
+     "x": "Elverişlilik",
+     "d": false,
+     "n": "Kapatma gürültüyü bitirir; araç amaca ulaştırır."
+    },
+    {
+     "x": "Gereklilik",
+     "d": true,
+     "n": "Aynı sonuca götürebilecek daha hafif araç vardır."
+    },
+    {
+     "x": "Kanunilik",
+     "d": false,
+     "n": "Ölçülülüğün öğesi değildir, ayrı bir şarttır."
+    },
+    {
+     "x": "Yerindelik",
+     "d": false,
+     "n": "Ölçülülüğün öğesi değildir; yargı yerindelik denetimi yapamaz."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 5, olay",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Sendikalar, maden kazasını protesto için iki il arasında yürüyüş yapacaklarını bildirir. Valilik yalnız “suçun önlenmesi” gerekçesiyle yürüyüşü bütünüyle yasaklar.",
+   "s": "Kararın hukuka uygunluğunu tartış.",
+   "c": [
+    {
+     "x": "Karar uygundur. Valilik kamu düzenini korumakla görevlidir ve [[yürüyüş valiliğin iznine bağlıdır]]. İzin vermemek takdir yetkisi içindedir; gerekçenin somut olması gerekmez, ölçülülük de ayrıca aranmaz.",
+     "d": false,
+     "n": "Toplantı ve yürüyüş izne bağlı değildir (AY 34); müdahale ölçülülük denetimine tabidir."
+    },
+    {
+     "x": "Uygunluk yönü: kanuni dayanak, trafik ve güvenlik. Aykırılık yönü: gerekçe geneldir, somut tehlike gösterilmemiştir; güzergâh ya da saat değişikliği gibi hafif araç denenmemiştir. Müdahale ölçüsüzdür.",
+     "d": true,
+     "n": "Kanunilik ve ölçülülüğü iki yönlü tartışıyor."
+    },
+    {
+     "x": "Karar aykırıdır, çünkü yürüyüş hakkı anayasal bir haktır ve [[idare bu hakka hiçbir gerekçeyle müdahale edemez]]. Dayanağın bulunması ya da somut bir tehlikenin gösterilmesi sonucu değiştirmez; ayrıca tartışmaya gerek yoktur.",
+     "d": false,
+     "n": "Hak kanunla ve ölçülü biçimde sınırlanabilir (AY 13); “tartışınız” iki yön ister."
     }
    ]
   }
@@ -1543,6 +1770,60 @@
     "Yaşam hakkı, maddi ve manevi bütünlük.",
     "Din, vicdan, düşünceyi açıklamaya zorlanmama.",
     "Geçmişe yürümeme, masumiyet karinesi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 6, olay",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "Akaryakıt lisansı hangi kolluk usulüdür?",
+   "arka": [
+    "**İzin** usulü: lisans, ruhsat, izin aynı mantıktadır",
+    "Şart sağlanınca vermek zorundaysa bağlı yetki, seçebiliyorsa takdir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kanuni dayanak",
+   "b": "b4",
+   "tur": "not",
+   "on": "Bir kolluk tedbirinin dayanağını hangi sırayla ararsın?",
+   "arka": [
+    "Olaya özgü hüküm var mı (PVSK 8 gibi)?",
+    "Varsa hâl ve süre sınırı aşılmış mı?",
+    "Özel sınır, genel yetkiyle (11/C) aşılamaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zor kullanma",
+   "b": "b6",
+   "tur": "not",
+   "on": "Polis zoru hangi sırayla kullanır?",
+   "arka": [
+    "Önce uyarı",
+    "Bedenî kuvvet, maddî güç, şartı varsa silah",
+    "Direnişi kıracak ölçüde (PVSK 16)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kamu düzeni",
+   "b": "b1",
+   "tur": "not",
+   "on": "Kamu düzeni ile kamu yararı farkı?",
+   "arka": [
+    "Kamu yararı: bütün idarenin **genel** amacı",
+    "Kamu düzeni: kolluğun **özel** amacı, daha dar"
    ],
    "hatirla": ""
   }

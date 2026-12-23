@@ -1060,6 +1060,75 @@
     }
    ],
    "akil": "Süre tamam, kurul kararı yok: sakat."
+  },
+  {
+   "id": "h6",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 3, olay",
+   "b": "b3",
+   "tur": "cikmis",
+   "baslik": "Yazılı 75, sözlü 70, atama yok",
+   "olay": "Bay (A), görevde yükselme yazılı sınavından 75, sözlüden 70 alır. Şube müdürlüğüne yalnız sözlü puanına göre atama yapılmasını öngören düzenleme yüzünden tercihlerine yerleşemez.",
+   "sorular": [
+    {
+     "s": "(A)'nın atanmamasını hâkim ilkeler bakımından değerlendir.",
+     "dikkat": "Yalnız üç ilkeyi saymak tam puan getirmedi; olayı liyakatle ilişkilendirmek ayrıca puanlandı.",
+     "kural": "Memurluğun üç ilkesi: **sınıflandırma, kariyer, liyakat**. Liyakat, yarışma sınavıyla en uygun kişinin seçilmesini ve kayırmanın önlenmesini ister. Görevin niteliğinden başka ayrım yapılamaz (AY 70).",
+     "uygula": "Aykırılık yönü: yazılı sınavı tümüyle yok saymak, en uygun adayı seçmeyi zorlaştırır. Uygunluk yönü: atanan adayların iki sınavda da (A)'dan yüksek puan almış olması mümkündür.",
+     "sonuc": "İki yön de savunulabilir. Liyakatle bağ kurup yazılının yok sayılmasını **aykırı** bulman güçlü cevaptır."
+    }
+   ],
+   "akil": "Yükselme kariyer, sınavın adil seçimi liyakat."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 9, metin sorusu",
+   "b": "b7",
+   "tur": "cikmis",
+   "baslik": "Görevden uzaklaştırma",
+   "olay": "Kasadan para eksildiği anlaşılınca memur (A), soruşturma açılmadan görevden uzaklaştırılır. (A), “hakkımda karar yok, bana ceza verdiler; üstelik maaşım da kesildi” der.",
+   "sorular": [
+    {
+     "s": "Görevden uzaklaştırma nedir, (A) haklı mı?",
+     "dikkat": "",
+     "kural": "Görevi başında kalması sakıncalı memur hakkında alınan **ihtiyati tedbirdir**; disiplin cezası değildir. Soruşturmadan önce ya da herhangi bir aşamada alınabilir.",
+     "uygula": "Karar cezalandırmak için değil, hizmeti korumak için alınmıştır. Soruşturmanın henüz açılmamış olması tek başına engel değildir.",
+     "sonuc": "(A) bu yönden haklı değildir."
+    },
+    {
+     "s": "İdare hangi süre ve ödeme kurallarına uymalıdır?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Konu",
+       "Kural"
+      ],
+      "sat": [
+       [
+        "Soruşturma sonradan açılacaksa",
+        "İzleyen **10 iş günü** içinde (vize cevabında “10 gün”)"
+       ],
+       [
+        "Aylık",
+        "**2/3**'ü ödenir; sosyal haklar sürer"
+       ],
+       [
+        "Disiplin soruşturmasında",
+        "En çok **3 ay**"
+       ],
+       [
+        "Ceza soruşturmasında",
+        "**2 ayda bir** durum incelenir"
+       ]
+      ]
+     },
+     "cevap": [
+      "(A)'ya hiç aylık ödenmiyorsa bu aykırıdır; yalnız üçte biri kesilebilir."
+     ]
+    }
+   ],
+   "akil": "Tedbir, ceza değil: 10, 2/3, 3 ay, 2 ayda bir."
   }
  ],
  "dene": [
@@ -1210,6 +1279,123 @@
      "x": "Davayı idareye açar. AY 129/5, yetki kullanılırken işlenen kusurdan doğan davanın yalnız idareye açılmasını öngörür. İdare sonra ağır kusurlu memura rücu eder.",
      "d": true,
      "n": "Davalıyı ve rücuyu maddesiyle yazar."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · Disiplin cezaları",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(H), disiplin usulünü dört cümlede özetliyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Uyarma, kınama ve aylıktan kesmeyi disiplin amiri verir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Savunma için verilecek süre 7 günden az olamaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Disiplin kurulu, önerilen kademe durdurma cezasını hafif bulursa kendisi başka bir ceza belirler.",
+     "d": true,
+     "n": "Kurul yalnız **kabul** ya da **ret** kararı verir; başka ceza belirleyemez (657 m. 126)."
+    },
+    {
+     "x": "Memurluktan çıkarma cezasını yüksek disiplin kurulu verir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Tekerrür ve alt ceza",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Memur (A), geçen yıl aylıktan kesmeyi gerektiren bir fiilden ceza almıştır. Silinme süresi dolmadan **aynı** fiili bu yıl yeniden işler.",
+   "s": "Temel olayda sonuç: tekerrür vardır, bir üst ceza olan kademe ilerlemesinin durdurulması verilir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Geçen yılki ceza, alt ceza uygulanarak kınamaya indirilmiştir.",
+     "d": false,
+     "n": "Tekerrürde önceki cezaya değil **fiile** bakılır; sonuç aynıdır."
+    },
+    {
+     "x": "Geçen yıl ceza verilmemiş, (A) yalnız sözlü olarak uyarılmıştır.",
+     "d": true,
+     "n": "Sözlü uyarı disiplin cezası değildir; tekerrür yoktur, aylıktan kesme verilir."
+    },
+    {
+     "x": "Bu yılki fiil farklıdır, ama o da aylıktan kesmeyi gerektirir.",
+     "d": true,
+     "n": "Aynı cezayı gerektiren **farklı** fiillerde üst ceza ancak **üçüncü** kez uygulanır; şimdi aylıktan kesme verilir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 4, metin sorusu",
+   "b": "b3",
+   "zor": 1,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi memurluğa girişin **genel** şartlarından değildir?",
+   "c": [
+    {
+     "x": "Türk vatandaşı olmak",
+     "d": false,
+     "n": "Genel şarttır."
+    },
+    {
+     "x": "Askerlikle ilgisi bulunmamak ya da askerliğini yapmış olmak",
+     "d": false,
+     "n": "Genel şarttır."
+    },
+    {
+     "x": "KPSS'den belli bir puan almak",
+     "d": true,
+     "n": "Özel şarttır; her memurluk için aranmaz."
+    },
+    {
+     "x": "Kamu haklarından mahrum olmamak",
+     "d": false,
+     "n": "Genel şarttır; memurluk boyunca da taşınmalıdır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 10, olay",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Fiili memurluktan çıkarmayı gerektiren (B), daha önce hiç disiplin cezası almamıştır. İdare hiç indirim yapmadan çıkarma cezası verir.",
+   "s": "İndirim yapılmamasını tartış; indirilseydi hangi ceza verilirdi?",
+   "c": [
+    {
+     "x": "İşlem hukuka aykırıdır. Daha önce ceza almamış memura [[alt ceza uygulanması zorunludur]]; idarenin bu konuda hiç takdiri yoktur. İndirim yapılsaydı kademe ilerlemesinin durdurulması cezası verilirdi, mahkeme de bu cezayı uygular.",
+     "d": false,
+     "n": "Alt ceza takdiridir; zorunlu olan tekerrürde üst cezadır."
+    },
+    {
+     "x": "İşlem hukuka uygundur, çünkü idare takdirini kullanmıştır ve [[bu takdirin gerekçesi yargıda denetlenemez]]. İndirim yapılsaydı çıkarmanın bir altı olan aylıktan kesme cezası verilirdi; başka bir yön tartışılmaz.",
+     "d": false,
+     "n": "Gerekçe yargı denetimine tabidir; çıkarmanın bir altı da kademe durdurmadır."
+    },
+    {
+     "x": "Uygunluk yönü: fiil çıkarmayı gerektirir, alt ceza takdiridir. Aykırılık yönü: (B)'nin geçmişi temizdir; indirim yapılmaması gerekçelendirilmelidir. İndirilseydi ceza kademe ilerlemesinin durdurulması olurdu.",
+     "d": true,
+     "n": "İki yönü ve alt cezayı doğru yazıyor."
     }
    ]
   }
@@ -1401,6 +1587,77 @@
     "Emeklilik.",
     "Çekilme.",
     "Ölüm."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 11, olay",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "Disiplin cezalarını hafiften ağıra say.",
+   "arka": [
+    "Uyarma, kınama",
+    "Aylıktan kesme",
+    "Kademe ilerlemesinin durdurulması",
+    "Devlet memurluğundan çıkarma"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 1 ve 2, olay",
+   "b": "b5",
+   "tur": "cikmis",
+   "on": "Disiplin cezasının usule uygunluğu için neye bakılır?",
+   "arka": [
+    "Soruşturmacı ve cezayı veren **yetkili** mi?",
+    "**Savunma** alındı mı?",
+    "Fiil ve ceza kanunda yazılı mı?",
+    "**Süreye** uyuldu mu?"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 3, olay",
+   "b": "b7",
+   "tur": "cikmis",
+   "on": "Savcı “soruşturmaya yer yok” dedi. Disiplin cezası düşer mi?",
+   "arka": [
+    "Kendiliğinden düşmez; bu bir mahkeme kararı değildir",
+    "İki süreç bağımsızdır",
+    "Ayrıca **tipikliği** tartış: disiplin fiili gerçekleşmiş mi?"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Alt ceza ve tekerrür",
+   "b": "b6",
+   "tur": "not",
+   "on": "Alt ceza ve tekerrürde idarenin takdiri var mı?",
+   "arka": [
+    "Alt ceza: **takdiri**, gerekçesi denetlenir",
+    "Tekerrür: üst ceza **zorunlu**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Memurluğun ilkeleri",
+   "b": "b3",
+   "tur": "not",
+   "on": "Memurluğun üç ilkesi ve özü?",
+   "arka": [
+    "Sınıflandırma: görevler sınıflara ayrılır",
+    "Kariyer: sınıf içinde en üst dereceye ilerleme",
+    "Liyakat: sınavla en uygun kişinin seçilmesi"
    ],
    "hatirla": ""
   }

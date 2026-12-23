@@ -1227,6 +1227,95 @@
     }
    ],
    "akil": "AYM: vesayet zorunlu, zayıflatılamaz."
+  },
+  {
+   "id": "h7",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 1, metin sorusu",
+   "b": "b4",
+   "tur": "cikmis",
+   "baslik": "Kamu tüzel kişisi mi, değil mi?",
+   "olay": "Kanunla kurulan bir kuruluşun kanununda “kamu tüzel kişisidir” yazmaz. Kuruluş belli bir hizmeti görür, ilgililerin üye olması zorunludur, tek yanlı işlem yapar ve alacağını kamu alacağı gibi tahsil eder.",
+   "sorular": [
+    {
+     "s": "Bir tüzel kişinin kamu tüzel kişisi olup olmadığı nasıl anlaşılır?",
+     "dikkat": "",
+     "cevap": [
+      "Kanun açıkça söylüyorsa tartışma biter; söylemiyorsa **ölçütlere** bakılır.",
+      "**Kuruluş**: kanunla ya da CBK ile mi, ilgililerin iradesiyle mi?",
+      "**Amaç ve faaliyet**: kamu yararı ve kamu hizmeti mi?",
+      "**Yetki**: kamu gücü, yani tek yanlı işlem yapabiliyor mu?",
+      "**Denetim**: idari vesayet mi, kolluk mu?",
+      "**Alacak, mal, personel**: kamu alacağı, kamu malı, kamu personeli mi?"
+     ]
+    },
+    {
+     "s": "Olaydaki kuruluş hangi sonuca götürür?",
+     "dikkat": "",
+     "kural": "Kanun susuyorsa ölçütler birlikte değerlendirilir; **kamu gücü** kullanabilme en önemlilerindendir.",
+     "uygula": "Kanunla kurulma, zorunlu üyelik, tek yanlı işlem ve kamu alacağı bir aradadır.",
+     "sonuc": "Kuruluş **kamu tüzel kişisidir**."
+    }
+   ],
+   "akil": "Kim kurdu, ne için, hangi güçle, kim denetliyor?"
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 3, metin sorusu",
+   "b": "b6",
+   "tur": "cikmis",
+   "baslik": "İdarenin bütünlüğü",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İdarenin bütünlüğü ilkesi hakkında bilgi ver.",
+     "dikkat": "",
+     "cevap": [
+      "Dayanak **AY 123**: idare, kuruluş ve görevleriyle bir bütündür.",
+      "**Görev bütünlüğü**: bütün birimler aynı amaca, kamu yararına yönelir.",
+      "**Kuruluş bütünlüğü**: bütün teşkilat kaynağını tek Anayasadan alır.",
+      "Bütünlüğü sağlayan iki araç: **hiyerarşi** ve **idari vesayet**."
+     ]
+    },
+    {
+     "s": "Araçlar nerede kullanılır, neye izin verir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Hiyerarşi",
+       "İdari vesayet"
+      ],
+      "sat": [
+       [
+        "Kimler arasında?",
+        "Aynı tüzel kişi içinde ast ve üst",
+        "Ayrı kamu tüzel kişileri"
+       ],
+       [
+        "Kaynağı",
+        "Genel ve olağan; kanunda ayrıca yazması gerekmez",
+        "İstisnai; kanunda yazdığı kadar"
+       ],
+       [
+        "Emir verme",
+        "Var",
+        "Yok"
+       ],
+       [
+        "İşlemi değiştirme",
+        "Var",
+        "Kural olarak yok"
+       ]
+      ]
+     },
+     "cevap": [
+      "İki aracı **adıyla** yazmazsan cevap eksik kalır; hoca ayrıca saymanı bekler."
+     ]
+    }
+   ],
+   "akil": "Amaç tek: kamu yararı. Araç iki: hiyerarşi ve vesayet."
   }
  ],
  "dene": [
@@ -1377,6 +1466,128 @@
      "x": "CBK yürütme yetkisine ilişkin konularda çıkar. Münhasır kanun konularına giremez. [[Kamu tüzel kişiliği ve bakanlık kurulması da yalnız kanunla olacağından CBK'ya kapalıdır]]; çelişkide kanun uygulanır.",
      "d": false,
      "n": "AY 123 ve 106 bu iki konuyu CBK'ya açıkça açmıştır."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 1,
+   "kaynak": "Ders notu · CBK'nın sınırları",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(E), Cumhurbaşkanlığı kararnamesi hakkında dört cümle yazıyor.",
+   "s": "Yanlış cümle hangisi?",
+   "c": [
+    {
+     "x": "Kanunda açıkça düzenlenen konuda CBK çıkarılamaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "CBK ile kanun çelişirse kanun uygulanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Bakanlıkların kurulması ve teşkilatı CBK ile düzenlenir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kamu tüzel kişiliği yalnız kanunla kurulabilir; CBK bu konuda çıkarılamaz.",
+     "d": true,
+     "n": "AY 123 uyarınca kamu tüzel kişiliği kanunla **veya CBK ile** kurulur."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kanunsuz emir",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Müdür (M), memur (A)'ya sözlü olarak mevzuata aykırı, ama suç oluşturmayan bir işlem yapmasını emreder. (A) aykırılığı bildirir.",
+   "s": "Temel olayda sonuç: yazılı tekrar gelmedikçe (A) emri yerine getirmez. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(M) emrini yazıyla yineler.",
+     "d": true,
+     "n": "(A) emri yerine getirir ve sorumlu olmaz; sorumluluk (M)'dedir (AY 137)."
+    },
+    {
+     "x": "(M) emri daha sert bir dille ama yine sözlü tekrarlar.",
+     "d": false,
+     "n": "Yazılı yineleme aranır; sözlü tekrar yetmez."
+    },
+    {
+     "x": "(M), sahte belge düzenlemesini yazıyla emreder.",
+     "d": true,
+     "n": "Konusu suç olan emir hiçbir suretle yapılmaz. (A) yaparsa o da sorumludur."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · İdari vesayet",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız II",
+     "d": true,
+     "n": "I yanlış: yerine geçme kanunda açıkça yazmalıdır. III yanlış: aynı tüzel kişi içinde bağ hiyerarşidir."
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Vesayet makamı, kanunda yazmasa da belediyenin yerine geçip karar alabilir.",
+    "Vesayet makamı kanunun verdiği hâlde işlemi onaylayabilir ya da reddedebilir.",
+    "Bakan ile bakanlıktaki daire başkanı arasındaki bağ vesayettir."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 2, metin sorusu",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Kanuni idare ilkesini açıkla.",
+   "c": [
+    {
+     "x": "İdare kanuna aykırı davranamaz. Bunun anlamı, [[kanunun yasaklamadığı her konuda idarenin kendiliğinden yetkili olmasıdır]]. İdare kamu yararı gördüğü her alanda işlem yapabilir; yargı yalnız açık bir yasağın çiğnenip çiğnenmediğine bakar.",
+     "d": false,
+     "n": "Tam tersi: idare için yetkisizlik asıldır; yetki kanundan gelmelidir."
+    },
+    {
+     "x": "İdarenin kuruluşu da görevleri de kanunla düzenlenir (AY 123). İdare için yetkisizlik asıldır; her işlem bir dayanak ister. 2017'den sonra kamu tüzel kişiliği ve bakanlıklar CBK ile de kurulabilir.",
+     "d": true,
+     "n": "Kuruluş, görev, yetkisizlik: üç puanın üçü de var, CBK da eklenmiş."
+    },
+    {
+     "x": "İdarenin kuruluşu ve görevleri kanunla düzenlenir. Bu nedenle [[bütün ayrıntılar kanunda yazmalıdır]]; idarenin yönetmelikle ayrıntı düzenlemesi ve CBK ile bakanlık kurulması ilkeye aykırıdır.",
+     "d": false,
+     "n": "Her ayrıntının kanunda olması gerekmez; CBK istisnası da Anayasadadır."
     }
    ]
   }
@@ -1569,6 +1780,78 @@
     "Hiyerarşik denetim: aynı tüzel kişi içinde",
     "İdari vesayet denetimi: ayrı tüzel kişiler arasında",
     "Vizede amacı yazmak yetmez; araçlar adıyla sayılır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 3, metin sorusu",
+   "b": "b1",
+   "tur": "cikmis",
+   "on": "İdare hukukunun özelliklerinden beşini say.",
+   "arka": [
+    "Özerk ve **içtihadi**",
+    "Kodifiye edilmemiş, yeni bir dal",
+    "Kanunilik ilkesine tabi",
+    "Adli yargıdan ayrı yargılama"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Çıkmış · Vize 2, metin sorusu",
+   "b": "b6",
+   "tur": "cikmis",
+   "on": "Takdir yetkisi nedir, yerindeliği kim denetler?",
+   "arka": [
+    "Hukuka uygun seçenekler arasında seçme serbestisi; keyfîlik değil",
+    "Yerindeliği **idare** belirler",
+    "Yargı yerindelik denetimi yapamaz (AY 125)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · OHAL CBK'sı",
+   "b": "b2",
+   "tur": "not",
+   "on": "OHAL CBK'sı olağan CBK'dan nasıl ayrılır?",
+   "arka": [
+    "104/17 sınırlarına tabi değildir, kanun hükmündedir",
+    "Aynı gün TBMM onayına sunulur",
+    "**3 ayda** görüşülmezse kendiliğinden kalkar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · İdari vesayet",
+   "b": "b7",
+   "tur": "not",
+   "on": "AY 127'ye göre vesayetin dört amacı?",
+   "arka": [
+    "İdarenin bütünlüğüne uygunluk",
+    "Kamu görevlerinde birlik",
+    "Toplum yararı",
+    "Mahalli ihtiyacın gereği gibi karşılanması"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hiyerarşi",
+   "b": "b6",
+   "tur": "not",
+   "on": "Hiyerarşik üst, kanunda yazmasa da neler yapabilir?",
+   "arka": [
+    "Emir ve talimat verir",
+    "Astın işlemini düzeltir, değiştirir, iptal eder",
+    "Ama atama ve disiplin cezası için **kanun** gerekir"
    ],
    "hatirla": ""
   }
