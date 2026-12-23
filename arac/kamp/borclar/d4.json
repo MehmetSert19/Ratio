@@ -479,13 +479,13 @@
   },
   {
    "id": "b4",
-   "ad": "Yorum ve tamamlama",
+   "ad": "Yorum, tamamlama ve uyarlama",
    "k": [
     16
    ],
    "et": "not",
-   "onem": 2,
-   "oz": "Kurulmuş sözleşme ortak arzuya göre yorumlanır; ikinci derece noktalardaki boşluğu hâkim doldurur.",
+   "onem": 3,
+   "oz": "Kurulmuş sözleşme ortak arzuya göre yorumlanır; ikinci derece boşluğu hâkim doldurur; sonradan aşırı bozulan denge uyarlanır (TBK 138).",
    "blocks": [
     {
      "t": "ol",
@@ -501,7 +501,7 @@
     },
     {
      "t": "p",
-     "x": "Sonradan değişen koşullara uyarlama ayrı konudur (TBK 138, durak 9)."
+     "x": "**Uyarlama** (TBK 138): öngörülemeyen olağanüstü durum, borçludan kaynaklanmadan dengeyi **büyük ölçüde** bozar ve borç henüz ifa edilmemişse borçlu **dava** ile önce uyarlama ister; mümkün değilse döner, sürekli ilişkide kural olarak fesheder."
     }
    ],
    "kanun": [
@@ -509,10 +509,16 @@
      "m": "TBK 19/1",
      "b": "Ortak irade",
      "x": "Yanlışlıkla ya da gerçek amacı gizlemek için kullanılan sözcüklere değil, tarafların gerçek ve ortak iradesine bakılır."
+    },
+    {
+     "m": "TBK 138",
+     "b": "Aşırı ifa güçlüğü",
+     "x": "Öngörülmeyen ve beklenmeyen olağanüstü durum borçludan kaynaklanmadan olguları ifayı istemenin dürüstlüğe aykırı düşeceği ölçüde değiştirir ve borç ifa edilmemiş ya da haklar saklı tutulmuşsa borçlu hâkimden uyarlama ister; mümkün değilse döner, sürekli ilişkide kural olarak fesheder."
     }
    ],
    "karistirma": [
-    "Yorum **var olan** iradeyi bulur, tamamlama **boşluğu** doldurur."
+    "Yorum **var olan** iradeyi bulur, tamamlama **boşluğu** doldurur.",
+    "Güçlük **baştan** varsa yanılma, **sonradan** doğup ifa mümkünse uyarlama, ifa **imkânsızlaşmışsa** TBK 136."
    ],
    "kanca": "",
    "sinav": "",
@@ -549,6 +555,77 @@
     {
      "t": "ornek",
      "x": "Teslim yeri hiç konuşulmamışsa hâkim önce yedek hukuk kuralına, sonra örf ve âdete, sonra işin niteliğine bakar."
+    },
+    {
+     "t": "p",
+     "x": "Boşluğun nasıl doğduğu, nasıl dolacağını belirler:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Taraflar ne yaptı?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Noktayı hiç düşünmedi",
+       "Yedek hukuk kuralı, örf ve âdet, işin niteliği"
+      ],
+      [
+       "Tartıştı, anlaşamadı",
+       "Sözleşme **kurulmaz**"
+      ],
+      [
+       "İleriye bıraktı, sonra anlaşamadı",
+       "Yedek kural kullanılmaz; hâkim **işin özelliğine** göre doldurur"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Uyarlama (TBK 138).** Kural ahde vefadır (_pacta sunt servanda_). Taraflar altın, döviz ya da endeks kaydıyla değişime önceden hazırlanabilir. Kayıt yoksa TBK 138'in dört şartı birlikte aranır:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Edimler arası denge **büyük ölçüde** bozulmuş. Borçlunun ekonomik yıkımı aranmaz: maliyet beş katına çıkmışsa varlıklı borçlu da uyarlama ister.",
+      "Sebep **öngörülemeyen olağanüstü** durum. Özenle öngörebilecek olan başvuramaz.",
+      "Durum **borçludan kaynaklanmamış**. Temerrüde düşen, kusursuzluğunu ispat etmedikçe yararlanamaz.",
+      "Borç **ifa edilmemiş** ya da haklar **saklı tutularak** ifa edilmiş. Kısmi ifada yalnız kalan kısım uyarlanır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Önce **uyarlama** gelir ve **dava** ile istenir: edimi azaltma, karşı edimi artırma, taksit. Hâkim yöntemde serbesttir ama **taleple bağlıdır**: yalnız dönme istenmiş ve uyarlama mümkünse davayı reddeder. Uyarlama mümkün değilse **dönme**, sürekli edimli sözleşmede kural olarak **fesih** gelir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Durum",
+      "Kurum"
+     ],
+     "sat": [
+      [
+       "Güçlük kuruluşta zaten vardı",
+       "Yanılma (TBK 30 vd.)"
+      ],
+      [
+       "Sonradan aşırı güçleşti, ifa mümkün",
+       "Uyarlama (TBK 138)"
+      ],
+      [
+       "Sonradan imkânsızlaştı",
+       "İmkânsızlık (TBK 136)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Götürü bedelli eser sözleşmesinde özel hüküm **TBK 480/2**'dir."
+    },
+    {
+     "t": "ornek",
+     "x": "Bir yıl sabit fiyatla ithal mal satan tacirin maliyeti beklenmedik savaşla beş katına çıkarsa, kalan teslimler için uyarlama davası açabilir."
     }
    ],
    "notlar": [
@@ -811,6 +888,14 @@
     {
      "t": "ornek",
      "x": "Tezgâhtar mağaza adına satış yapar (doğrudan temsil); komisyoncu kendi adına satar, sonuç sonradan devredilir."
+    },
+    {
+     "t": "p",
+     "x": "**Dolaylı temsil**: temsilci **kendi adına**, başkası **hesabına** işlem yapar. Hukuki sonuç önce onda doğar; temsil olunana alacağın devri ve borcun üstlenilmesiyle geçer (TBK 40/3). Vekilin böyle kazandığı **alacaklar** ise kanun gereği vekâlet verene geçer (TBK 509)."
+    },
+    {
+     "t": "p",
+     "x": "**Talimat** her zaman yetkiyi daraltmaz. \"Piyasayı araştır\" yetkiyi etkilemez; \"evi şu bedelin altında satma\" yetkiye **fiyat sınırı** getirir."
     }
    ],
    "notlar": [
@@ -1249,6 +1334,88 @@
     }
    ],
    "akil": "Satmayı vaat ön sözleşme, devretmeyi vaat satışın ta kendisidir."
+  },
+  {
+   "id": "h9",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin uyarlanması, TBK 138",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Beş katına çıkan maliyet",
+   "olay": "(S), (A)'ya bir yıl boyunca her ay sabit fiyatla ithal hammadde vermeyi üstlenir. Üçüncü ayda kimsenin beklemediği bir savaş çıkar, (S)'nin maliyeti beş katına yükselir. (S) varlıklı bir tacirdir; kalan teslimleri henüz yapmamıştır.",
+   "sorular": [
+    {
+     "s": "(S) ne isteyebilir?",
+     "dikkat": "",
+     "kural": "Öngörülemeyen olağanüstü durum borçludan kaynaklanmadan dengeyi dürüstlüğe aykırı ölçüde bozmuş ve borç henüz ifa edilmemişse borçlu hâkimden uyarlama ister (TBK 138).",
+     "uygula": "Savaş öngörülemezdi, (S)'den kaynaklanmadı, maliyet beş katına çıktı, kalan aylar ifa edilmedi.",
+     "sonuc": "Kalan teslimler için uyarlama davası açar; hâkim örneğin fiyatı artırabilir. Uyarlama mümkün değilse sürekli ilişkide kural olarak fesheder."
+    },
+    {
+     "s": "(A) “sen zenginsin, bu zararı kaldırırsın” derse?",
+     "dikkat": "",
+     "kural": "Aranan, edimler arasındaki dengenin büyük ölçüde bozulmasıdır; borçlunun ekonomik olarak sarsılması şart değildir.",
+     "uygula": "(S)'nin serveti dengeyi yeniden kurmaz.",
+     "sonuc": "Savunma sonucu değiştirmez."
+    },
+    {
+     "s": "Maliyet sözleşme kurulurken zaten beş kat olsa ve (S) bunu bilmeseydi?",
+     "dikkat": "İfa hâlâ mümkün olduğu için imkânsızlık (TBK 136) da yoktur.",
+     "kural": "Uyarlama sonradan doğan güçlük içindir; baştan var olan güçlük yanılma sorunudur.",
+     "uygula": "Durum sonradan değişmemiştir, (S) var olan bir olguda yanılmıştır.",
+     "sonuc": "TBK 138 uygulanmaz; (S) ancak esaslı yanılma şartları varsa iptal eder."
+    }
+   ],
+   "akil": "Sonradan, beklenmedik, benden değil, ödenmemiş: uyarlama."
+  },
+  {
+   "id": "h10",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin tamamlanması",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Konuşulmayan nokta nasıl dolar?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Taraflar bir noktayı düzenlememiş. Dört hâli karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Hâl",
+       "Sözleşme",
+       "Boşluk nasıl dolar?"
+      ],
+      "sat": [
+       [
+        "Esaslı nokta eksik",
+        "Kurulmamıştır",
+        "Doldurulmaz"
+       ],
+       [
+        "İkinci derece nokta hiç konuşulmamış",
+        "Kurulur (TBK 2)",
+        "Yedek hukuk kuralı, örf ve âdet, işin niteliği"
+       ],
+       [
+        "Konuşulmuş ama anlaşılamamış",
+        "Kurulmaz",
+        "Doldurulmaz"
+       ],
+       [
+        "İleride kararlaştırmak üzere bırakılmış, sonra anlaşılamamış",
+        "Kurulur",
+        "Hâkim doğrudan işin özelliğine göre doldurur"
+       ]
+      ]
+     },
+     "cevap": [
+      "Önce yorum yap: boşluk olup olmadığı ancak yorumla anlaşılır.",
+      "İleriye bırakılan noktada yedek hukuk kuralına ve varsayımsal iradeye gidilmez; taraflar onu ayrıca kararlaştırmak istemiştir."
+     ]
+    }
+   ],
+   "akil": "Hiç konuşulmadıysa önce kanun, ileriye bırakıldıysa doğrudan hâkim."
   }
  ],
  "dene": [
@@ -1523,6 +1690,133 @@
      "n": "Bildirim şartı ile iki istisnası da denetlenmiş."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9 · Soru 1",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(A), makine alması için (B)'ye yetki verir, sonra e-postayla geri alır. Mesaj ulaşmıştır ama hastanedeki (B) görmemiştir. (B) ertesi gün (A) adına (C) ile satışı imzalar; (C) de yetkinin bittiğini bilmemektedir. Yetki (C)'ye önceden bildirilmemiştir.",
+   "s": "Temel olayda sonuç: satış TBK 45 gereği (A)'yı bağlar. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(B) mesajı hastanede okumuş, yine de imzalamıştır.",
+     "d": true,
+     "n": "Temsilci bildiği için TBK 45 işlemez; işlem yetkisiz temsildir, askıdadır."
+    },
+    {
+     "x": "(C), yetkinin geri alındığını (A)'nın çalışanından duymuştur.",
+     "d": true,
+     "n": "Üçüncü kişi biliyorsa TBK 45 uygulanmaz (45/2)."
+    },
+    {
+     "x": "Yetki geri almayla değil, (A)'nın bir gün önce ölmesiyle sona ermiştir; (B) de (C) de bunu bilmemektedir.",
+     "d": false,
+     "n": "TBK 45 her sona erme sebebinde uygulanır; işlem (A)'nın haleflerini bağlar."
+    },
+    {
+     "x": "(B)'ye hiç yetki verilmemiştir; kendisini temsilci olarak tanıtmıştır.",
+     "d": true,
+     "n": "Sona eren bir yetki yoktur; TBK 46 uygulanır, (A) onamadıkça bağlı değildir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9 · Soru 4",
+   "b": "b8",
+   "zor": 3,
+   "olay": "(D), yetkisinin geri alındığını bile bile (A) adına (E) ile kira sözleşmesi yapar. (E) buna güvenip (F)'nin daha elverişli önerisini reddeder. (A) sözleşmeyi onamaz.",
+   "s": "Olayla ilgili cümlelerden hangisi yanlış?",
+   "c": [
+    {
+     "x": "(E), olumsuz zararını (D)'den isterken (D)'nin kusurunu ispatlamak zorunda değildir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(A), onamayarak zarara yol açtığı için (E)'ye karşı (D) ile birlikte sorumludur.",
+     "d": true,
+     "n": "Onamamak temsil olunanın hakkıdır, sorumluluk doğurmaz; zarar yetkisiz temsilciden istenir (TBK 47/1)."
+    },
+    {
+     "x": "(F)'nin reddedilen önerisi, kaçırılan fırsat olarak olumsuz zarara girer.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(D) kusurlu olduğundan, hakkaniyet gerektiriyorsa (E) olumsuz zararını aşan tazminat da isteyebilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin uyarlanması, TBK 138",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşırı ifa güçlüğü nedeniyle uyarlama istenebilmesi için hangisi aranmaz?",
+   "c": [
+    {
+     "x": "Edimler arasındaki dengenin büyük ölçüde bozulması",
+     "d": false,
+     "n": "Aranır; ifayı istemek dürüstlüğe aykırı düşmelidir."
+    },
+    {
+     "x": "Olağanüstü durumun sözleşme yapılırken öngörülememesi",
+     "d": false,
+     "n": "Aranır; özenle öngörülebilecekse dayanılamaz."
+    },
+    {
+     "x": "Borçlunun ekonomik yıkıma uğrayacak olması",
+     "d": true,
+     "n": "Aranmaz; borçlu varlıklı olsa da denge bozulmuşsa uyarlama istenir."
+    },
+    {
+     "x": "Durumun borçludan kaynaklanmaması",
+     "d": false,
+     "n": "Aranır."
+    },
+    {
+     "x": "Borcun ifa edilmemiş ya da haklar saklı tutularak ifa edilmiş olması",
+     "d": false,
+     "n": "Aranır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t14",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin uyarlanması, TBK 138",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Öngörülemeyen bir kriz yüzünden satıcı (S)'nin edimi aşırı güçleşir; TBK 138'in şartları vardır. (S) uyarlama istemeden yalnız sözleşmeden dönmek için dava açar. Hâkim, bedel artırılarak sözleşmenin sürdürülebileceği kanısındadır.",
+   "s": "Hâkim ne karar verir?",
+   "c": [
+    {
+     "x": "Dönmeye karar verir. TBK 138 borçluya [[uyarlama ile dönme arasında serbest seçim hakkı]] tanır; şartlar gerçekleştiği için (S) hangisini isterse hâkim onunla bağlıdır.",
+     "d": false,
+     "n": "Dönme ancak uyarlama mümkün değilse gelir."
+    },
+    {
+     "x": "Davayı reddeder. Önce uyarlama istenmelidir; dönme ancak uyarlama mümkün değilse gelir. Hâkim taleple bağlı olduğundan kendiliğinden uyarlayamaz; (S) uyarlama için yeni dava açabilir.",
+     "d": true,
+     "n": "Sıra ve taleple bağlılık birlikte yazılmış."
+    },
+    {
+     "x": "Bedeli artırarak sözleşmeyi uyarlar. Hâkim yöntemde serbest olduğu için [[istenmemiş olsa da uyarlamaya kendiliğinden karar verebilir]]; dönme talebi uyarlama talebini de içerir.",
+     "d": false,
+     "n": "Serbestlik yöntem ve miktardadır; talep edilmeyen uyarlamaya karar verilemez."
+    }
+   ]
   }
  ],
  "kartlar": [
@@ -1781,6 +2075,89 @@
     "Kural: işlemin geçersizliğinden doğan zarar, **kusur aranmaz**",
     "Kusurlu + hakkaniyet: **diğer zararlar** da",
     "Karşı taraf yetkisizliği biliyor ya da bilmeliyse: **yok**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin uyarlanması, TBK 138",
+   "b": "b4",
+   "tur": "not",
+   "on": "Uyarlamanın dört şartı?",
+   "arka": [
+    "Denge büyük ölçüde bozulmuş",
+    "Öngörülemeyen olağanüstü durum",
+    "Borçludan kaynaklanmamış",
+    "Borç ifa edilmemiş ya da haklar saklı tutulmuş"
+   ],
+   "hatirla": "Bozuk, beklenmedik, benden değil, bekleyen borç."
+  },
+  {
+   "id": "k22",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin uyarlanması, TBK 138",
+   "b": "b4",
+   "tur": "not",
+   "on": "Uyarlama mı, dönme mi, fesih mi: sıra nedir?",
+   "arka": [
+    "Önce hâkimden uyarlama (dava ile).",
+    "Mümkün değilse dönme.",
+    "Sürekli ilişkide kural olarak fesih."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin uyarlanması, TBK 138",
+   "b": "b4",
+   "tur": "not",
+   "on": "Aşırı güçlük, yanılma, imkânsızlık: hangisi ne zaman?",
+   "arka": [
+    "Güçlük sonradan doğdu, ifa mümkün: uyarlama (138).",
+    "Güçlük baştan vardı: yanılma.",
+    "İfa artık mümkün değil: imkânsızlık (136)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin tamamlanması",
+   "b": "b4",
+   "tur": "not",
+   "on": "Taraflar bir noktayı ileriye bırakıp anlaşamadı. Hâkim neye bakar?",
+   "arka": [
+    "Doğrudan işin özelliğine.",
+    "Yedek hukuk kuralı ve varsayımsal irade kullanılmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k25",
+   "yeni": 2,
+   "kaynak": "Ders notu · Dolaylı temsil",
+   "b": "b6",
+   "tur": "not",
+   "on": "Dolaylı temsilde işlem kimin adına, kimin hesabına yapılır?",
+   "arka": [
+    "Temsilcinin kendi adına, başkasının hesabına (komisyoncu).",
+    "Hukuki sonuç önce temsilcide doğar.",
+    "Temsil olunana alacağın devri ve borcun üstlenilmesiyle geçer (TBK 40/3)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 9 · Soru 1",
+   "b": "b7",
+   "tur": "kitap",
+   "on": "TBK 45 ile 42/3 arasında iki fark?",
+   "arka": [
+    "45: temsilci de üçüncü kişi de bilmemeli; her sona erme sebebinde.",
+    "42/3: yetki dışa bildirilmişse temsilcinin bilmesi önemsiz; yalnız geri alma ve sınırlamada."
    ],
    "hatirla": ""
   }

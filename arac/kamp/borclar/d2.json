@@ -492,6 +492,18 @@
     {
      "t": "ornek",
      "x": "Taşınmazını satan, reddettiği 5,5 milyonluk teklifi kaçırıp sonra 4,3 milyona satabiliyorsa olumsuz zararı 1,2 milyondur."
+    },
+    {
+     "t": "p",
+     "x": "Kusur sorusunu üç adımda çöz (Olay 6):"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "Karşı taraf gerçek iradeyi biliyor ya da bilmeliyse sözleşme **gerçek iradeye göre** kurulur; yanılmaya hiç gidilmez.",
+      "Bilmiyorsa yanılan, **kusurlu olsa bile** iptal eder.",
+      "Kusurlu yanılan olumsuz zararı öder; talep _culpa in contrahendo_ olduğundan **10 yıllık** zamanaşımına tabidir (TBK 146)."
+     ]
     }
    ],
    "notlar": [
@@ -1056,6 +1068,65 @@
     }
    ],
    "akil": "Haberci taşır, temsilci ister: hata kimde aranır, oradan bul."
+  },
+  {
+   "id": "h9",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 6 · Soru 2",
+   "b": "b3",
+   "tur": "kitap",
+   "baslik": "Kendi hatasıyla yanlış parsel",
+   "olay": "(A) 26 no'lu parselini satmak isterken görüşmelerde hep 25'ten söz eder ve tapuda 25 no'lu parseli (B)'ye satar. (B)'nin bu yanlışlıkta payı yoktur, (A)'nın aslında 26'yı satmak istediğini de bilmemektedir.",
+   "sorular": [
+    {
+     "s": "(A)'nın kendi kusuruyla yanılması iptal hakkını etkiler mi?",
+     "dikkat": "",
+     "kural": "İptal (onamama) hakkı yanılanın kusurundan bağımsızdır (TBK 39). Kusur yalnız tazminat doğurur (TBK 35/1).",
+     "uygula": "Yanılma sözleşmenin konusundadır ve esaslıdır (TBK 31/b. 2). Yanlış parseli söyleyen (A)'nın kendisidir.",
+     "sonuc": "Hayır, (A) 1 yıl içinde yine iptal edebilir; ama (B)'nin zararını öder."
+    },
+    {
+     "s": "(B) hangi zararını, ne kadar süre içinde ister?",
+     "dikkat": "",
+     "kural": "Kural olumsuz zarardır; hakkaniyet gerektirirse olumlu zararı aşmamak üzere artırılır (TBK 35/2). Dayanak culpa in contrahendo olduğundan zamanaşımı 10 yıldır (TBK 146).",
+     "uygula": "(B) sözleşmenin geçerliliğine haklı olarak güvenmiştir.",
+     "sonuc": "Sözleşmeye güvendiği için uğradığı zararı 10 yıl içinde ister; üst sınır ifadan beklediği yarardır."
+    },
+    {
+     "s": "(B), (A)'nın 26'yı satmak istediğini bilseydi?",
+     "dikkat": "Bu bir geçerlilik değil, kurulma ve yorum sorunudur.",
+     "kural": "Karşı taraf gerçek iradeyi biliyor ya da bilmesi gerekiyorsa sözleşme gerçek iradeye göre değerlendirilir (TBK 19/1).",
+     "uygula": "Beyan 25 olsa da ortak anlam 26 olurdu.",
+     "sonuc": "Sözleşme 26 no'lu parsel için kurulmuş sayılır; yanılma hükümlerine hiç gerek kalmaz."
+    }
+   ],
+   "akil": "Kusur iptali engellemez, faturayı doğurur."
+  },
+  {
+   "id": "h10",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 8 · Soru 2",
+   "b": "b5",
+   "tur": "kitap",
+   "baslik": "Tehdidi arkadaş yaparsa",
+   "olay": "(C), “işyerini (B)'ye kiralamazsan babana icra takibi yapılır, bütün taşınmazları satılır” tehdidi üzerine dükkânını emsalinin çok altında (B)'ye kiralar. Bu kez tehdit eden (B) değil, arkadaşı (D)'dir.",
+   "sorular": [
+    {
+     "s": "Tehdidi (D)'nin yapması (C)'nin durumunu değiştirir mi?",
+     "dikkat": "",
+     "kural": "Korkutmanın karşı taraftan ya da üçüncü kişiden gelmesi önemsizdir; karşı tarafın bilmesi aranmaz (TBK 37/1).",
+     "uygula": "Korkutmanın şartları gerçekleşmişse (B)'nin tehdidi bilip bilmemesi (C)'nin iptal hakkına dokunmaz.",
+     "sonuc": "Cevap değişmez: (C) bağlı değildir, etki kalkınca 1 yıl içinde iptal eder."
+    },
+    {
+     "s": "(B) tehdidi bilmiyorsa kira iptal edilince zararını kim karşılar?",
+     "dikkat": "Aldatmada tam tersi: üçüncü kişi aldattıysa karşı tarafın bilmesi ya da bilecek durumda olması aranır (TBK 36/2).",
+     "kural": "Karşı taraf bilmiyor ve bilecek durumda değilse, hakkaniyet gerektiriyorsa korkutulan ona tazminat öder (TBK 37/2).",
+     "uygula": "(B) kiraya güvenmiştir; (C) de mağdurdur. Bu yüzden tazminat kendiliğinden değil, hakkaniyet gerektirirse doğar.",
+     "sonuc": "(C) öder, ödediğini korkutan (D)'ye rücu eder. (B) tehdidi biliyorsa hiçbir şey isteyemez."
+    }
+   ],
+   "akil": "Korkuda “biliyor muydu” iptali değil, yalnız tazminatı etkiler."
   }
  ],
  "dene": [
@@ -1330,6 +1401,106 @@
      "n": "Kusur iptali engellemez, yalnız TBK 35'teki tazminatı doğurur."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 7",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), aracının kilometre göstergesini düşürtür ve (C)'ye “az kullanıldı” diyerek satar. (C) gerçeği bilseydi aracı hiç almazdı.",
+   "s": "Temel olayda sonuç: (C) öğrenmeden başlayarak 1 yıl içinde aldatma nedeniyle iptal edebilir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(C) gerçeği bilseydi aracı yine alacak, ama daha az ödeyecektir.",
+     "d": false,
+     "n": "Fer'i aldatma da yeter (TBK 36/1)."
+    },
+    {
+     "x": "(A) göstergeyle önceki sahibin oynadığını bilmemekte, kilometreyi doğru sanmaktadır.",
+     "d": true,
+     "n": "(A)'da kast yoktur, aldatma olmaz; (C) şartları varsa temel yanılmasına dayanır."
+    },
+    {
+     "x": "(A) göstergeye kendisi dokunmamış, oynandığını bildiği hâlde (C)'ye söylememiştir.",
+     "d": false,
+     "n": "Dürüstlük gereği açıklanması gerekeni kasten susmak pasif aldatmadır."
+    },
+    {
+     "x": "(C) gerçeği öğrendikten sonra 13 ay boyunca hiçbir bildirim yapmadan aracı kullanır.",
+     "d": true,
+     "n": "Sözleşmeyi onamış sayılır (TBK 39/1); yalnız tazminat hakkı kalır (39/2)."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 6, 7, 8",
+   "b": "b4",
+   "zor": 3,
+   "olay": "",
+   "s": "İrade sakatlıklarıyla ilgili aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "II yanlış: kusurlu yanılan da iptal eder, yalnız karşı tarafın zararını öder (TBK 35)."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Aldatılan dikkatsiz davranmış olsa bile aldatan ondan tazminat isteyemez.",
+    "Kendi kusuruyla yanılan taraf iptal hakkını kaybeder.",
+    "Tehdidi üçüncü kişi yapmışsa, karşı tarafın bunu bilmemesi iptali engellemez."
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 8 · Soru 2",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(D), (C)'yi tehdit ederek dükkânını (B)'ye çok ucuza kiralatır. (B) tehdidi bilmemektedir ve bilebilecek durumda da değildir; dükkânı kullanmak için 80.000 TL tadilat projesi hazırlatır. (C) süresinde iptal eder.",
+   "s": "(B) proje masrafını kimden, hangi esasa göre ister?",
+   "c": [
+    {
+     "x": "(C)'den ister. (C) sözleşmeyi iptal eden taraftır ve [[iptal eden, karşı tarafın zararını her durumda ödemek zorundadır]]; hâkimin bu konuda takdir yetkisi yoktur (TBK 37/2).",
+     "d": false,
+     "n": "Tazminat ancak hakkaniyet gerektiriyorsa doğar."
+    },
+    {
+     "x": "(C)'den hiçbir şey isteyemez. Korkutulan mağdurdur ve [[kanun ona hiçbir ödeme yükü getirmez]]; (B) zararı için yalnız tehdidi yapan (D)'ye gidebilir.",
+     "d": false,
+     "n": "TBK 37/2 iyiniyetli karşı tarafı hakkaniyet ölçüsünde korur."
+    },
+    {
+     "x": "Hakkaniyet gerektiriyorsa (C)'den ister, çünkü tehdidi bilmiyordu ve bilebilecek durumda değildi (TBK 37/2). (C) de ödediği tazminat için korkutan (D)'ye rücu eder.",
+     "d": true,
+     "n": "Şart, ölçü ve rücu birlikte yazılmış."
+    }
+   ]
   }
  ],
  "kartlar": [
@@ -1581,6 +1752,74 @@
    "arka": [
     "Sakatlık: **temsilcide**",
     "İptal hakkı: **temsil olunanda**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 6 · Soru 2",
+   "b": "b3",
+   "tur": "kitap",
+   "on": "Kendi kusuruyla yanılan iptal edebilir mi?",
+   "arka": [
+    "Evet, kusur iptal hakkını etkilemez (TBK 39).",
+    "Karşı tarafın olumsuz zararını öder (TBK 35/1).",
+    "Karşı taraf yanılmayı biliyor ya da bilmeliyse tazminat yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 6 · Soru 1",
+   "b": "b3",
+   "tur": "kitap",
+   "on": "Yanılan, sözleşmeyi tek başına doğru parsele çevirebilir mi?",
+   "arka": [
+    "Hayır, yalnız iptal edebilir.",
+    "Karşı taraf kastedilen anlama razı olursa sözleşme o anlamda kurulmuş sayılır (TBK 34/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 7",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "Asli ve fer'i aldatma farkı nedir, iptali etkiler mi?",
+   "arka": [
+    "Asli: aldatılmasa hiç yapmazdı.",
+    "Fer'i: yapardı ama bu şartlarla değil.",
+    "İkisinde de iptal hakkı vardır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 7 · Soru 3",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "Aldatılan tazminatı hangi iki dayanakla ister?",
+   "arka": [
+    "Culpa in contrahendo.",
+    "Haksız fiil (TBK 49/1).",
+    "İkisi yarışır; sözleşmeyi onamış olması engel değildir (39/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k25",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 8 · Soru 2",
+   "b": "b5",
+   "tur": "kitap",
+   "on": "Üçüncü kişinin tehdidinde iyiniyetli karşı tarafın zararını kim öder?",
+   "arka": [
+    "Hakkaniyet gerektiriyorsa korkutulan öder (TBK 37/2).",
+    "Sonra korkutana rücu eder."
    ],
    "hatirla": ""
   }

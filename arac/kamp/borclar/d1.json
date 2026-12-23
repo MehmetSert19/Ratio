@@ -706,6 +706,22 @@
     {
      "t": "ornek",
      "x": "Mağaza vitrinindeki 500 TL etiketli ceket için \"satmıyorum\" diyen satıcı, etiketin öneri olmadığını kendisi ispatlamalıdır."
+    },
+    {
+     "t": "p",
+     "x": "Ismarlanmayan malda sonuçlar (Olay 1):"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Öneri yoktur; susma ya da malı kullanma da kabul sayılmaz.",
+      "Geri gönderme ve saklama borcu yoktur. Mal **bilerek** gönderildiyse haber verme borcu da doğmaz.",
+      "Gönderen zararını sözleşmeye dayanarak isteyemez; haksız fiil ve sebepsiz zenginleşme talepleri saklıdır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Karşı tarafa **seçim hakkı** tanıyan kesin açıklama (\"ya 18 ay ya 24 ay\") da öneridir; muhatap birini seçince kabul etmiş olur."
     }
    ],
    "notlar": [
@@ -1331,6 +1347,39 @@
     }
    ],
    "akil": "Hazırda “hemen”, uzaktakinde “gidiş, düşünme, dönüş”."
+  },
+  {
+   "id": "h8",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 4",
+   "b": "b4",
+   "tur": "kitap",
+   "baslik": "Kargoyla gelen makineler",
+   "olay": "Satıştan emin olan (A), öneri yazısı göndermek yerine fiyatı belirtilmiş 20 bardak yıkama makinesini kargoyla doğrudan otele yollar. Otel böyle bir sipariş vermemiştir ve makineleri istememektedir.",
+   "sorular": [
+    {
+     "s": "Otel yönetimine ne tavsiye edersin?",
+     "dikkat": "",
+     "kural": "Ismarlanmamış şeyin gönderilmesi öneri sayılmaz; alan kişi onu geri göndermek ya da saklamakla yükümlü değildir (TBK 7).",
+     "uygula": "Otel makineleri ısmarlamamıştır. Fiyatın yazılı olması göndermeyi öneriye çevirmez. Öneri olmadığı için otelin susması da kabul değildir.",
+     "sonuc": "Otel hiçbir şey yapmak zorunda değildir: satış kurulmamıştır, bedel, iade ve saklama borcu yoktur."
+    },
+    {
+     "s": "Otel, makinelerin geldiğini (A)'ya haber vermek zorunda mı?",
+     "dikkat": "",
+     "kural": "Alan kişinin bildirim yükü ancak dürüstlük kuralından doğabilir (TMK 2).",
+     "uygula": "(A) yanlışlıkla değil, bilerek ve isteyerek göndermiştir.",
+     "sonuc": "Hayır. Göndermenin rizikosu (A)'dadır."
+    },
+    {
+     "s": "(A), satış kurulmadığı için uğradığı zararı otelden isteyebilir mi?",
+     "dikkat": "Otel tüketici olmadığı için TKHK'ya değil TBK 7'ye dayan.",
+     "kural": "Kurulmamış sözleşmeden borç doğmaz; haksız fiil ve sebepsiz zenginleşme talepleri ayrıdır.",
+     "uygula": "Otelin hukuka aykırı bir davranışı yoktur, riski (A) almıştır.",
+     "sonuc": "Sözleşmeye dayanarak isteyemez; haksız fiil ve sebepsiz zenginleşme talepleri saklıdır."
+    }
+   ],
+   "akil": "İstemediğin mal gelirse: öneri yok, kabul yok, iade yok."
   }
  ],
  "dene": [
@@ -1610,6 +1659,102 @@
      "n": "Karşı tarafın bilemeyeceği iç irade esas alınmaz."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A) borçlularına “15 gün içinde temasa geçerseniz faiz istenmeyebilir ya da indirilebilir, ödeme biçimi karşılıklı değerlendirilir” yazar. (B) borcun tamamını peşin ödeyeceğini bildirir. (C) “%55 indirimle ya 18 ay ya 24 ay” diye iki plan sunar; (A) bunu okuduktan sonra (C)'den %60 isteyen ikinci bir yazı gelir.",
+   "s": "Olayla ilgili cümlelerden hangisi yanlış?",
+   "c": [
+    {
+     "x": "(A)'nın yazısı kesinlik taşımadığı için öneriye davettir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(B)'nin cevabıyla tasfiye sözleşmesi kurulmamıştır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(C)'nin ilk yazısı iki seçenek sunduğu için öneri değil, öneriye davettir.",
+     "d": true,
+     "n": "Karşı tarafa seçim hakkı tanıyan kesin açıklama da öneridir; (A) planlardan birini seçince kabul etmiş olur."
+    },
+    {
+     "x": "%60 isteyen ikinci yazı, ilk yazıyı geri alma etkisi doğurmaz.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 2",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(C), (A)'ya “%55 indirimle 18 ayda öderim” yazar. (A) yazıyı okur ve kabulünü gönderir. Kabul yoldayken (C)'nin %60 isteyen ikinci yazısı (A)'ya gelir; ardından kabul (C)'ye ulaşır.",
+   "s": "Temel olayda sonuç: sözleşme %55 indirim ve 18 ayla kurulur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "%60 isteyen yazı, (A)'ya %55'lik yazıdan önce ulaşmıştır.",
+     "d": true,
+     "n": "Geri alma öneriden önce ulaştığı için %55'lik öneri yapılmamış sayılır (TBK 10); (A)'nın önünde yalnız %60'lık öneri vardır."
+    },
+    {
+     "x": "(A), “18 ay olur ama indirim %40 olsun” diye cevap vermiştir.",
+     "d": true,
+     "n": "Şartlı kabul, ret ve yeni öneridir; sözleşme (C) bunu kabul ederse kurulur."
+    },
+    {
+     "x": "(C)'nin iş yerine gelen kabul yazısını sekreteri almış, (C) bir hafta sonra okumuştur.",
+     "d": false,
+     "n": "Kurulma için ulaşma yeter, öğrenme aranmaz."
+    },
+    {
+     "x": "%60 isteyen yazı, (A) ilk yazıyı okuduktan sonra ama kabulünü göndermeden önce gelmiştir.",
+     "d": false,
+     "n": "Öğrenilmiş öneri artık geri alınamaz; (A) süresinde %55'lik öneriyi kabul edebilir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(A)'nın ihtarnamesinde “15 gün içinde cevap vermeyen borçlu, burada yazılı borcu kabul etmiş sayılır ve artık itiraz edemez” yazmaktadır. Borçlu (Ö) hiç cevap vermez.",
+   "s": "(Ö)'nün susması hakkında hangisi doğrudur?",
+   "c": [
+    {
+     "x": "(Ö) 15 günün sonunda borcu tanımış sayılır, çünkü ihtarname eline ulaşmıştır.",
+     "d": false,
+     "n": "Ulaşma, muhataba cevap yükü getirmez."
+    },
+    {
+     "x": "Susma örtülü kabuldür; (Ö) ancak yanılmaya dayanarak kurtulabilir.",
+     "d": false,
+     "n": "Örtülü kabul için iradeyi gösteren bir davranış gerekir; salt susma yetmez."
+    },
+    {
+     "x": "Susma kural olarak kabul değildir; tek taraflı “sayılır” kaydı (Ö)'ye cevap yükü getirmez.",
+     "d": true,
+     "n": "TBK 6'daki hâllerden biri (kanun, işin özelliği, durumun gereği) yoktur."
+    },
+    {
+     "x": "Kayıt yalnız (Ö) tacirse geçersizdir.",
+     "d": false,
+     "n": "Kural tacir olmayan için de aynıdır."
+    }
+   ],
+   "tip": "test"
   }
  ],
  "kartlar": [
@@ -1869,6 +2014,73 @@
    "arka": [
     "Sözleşme: **iki irade**, borç tek tarafta (bağışlama vaadi, kefalet)",
     "Tek taraflı işlem: **tek beyan** (ödül sözü, vasiyet)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 4",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "Ismarlanmadan gelen malı geri göndermeli, saklamalı ya da haber vermeli misin?",
+   "arka": [
+    "Geri gönderme ve saklama borcu yok (TBK 7).",
+    "Bilerek gönderilmişse haber verme borcu da yok.",
+    "Riziko gönderendedir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 2",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "“Ya 18 ay ya 24 ay” diye iki seçenek sunan yazı öneri midir?",
+   "arka": [
+    "Evet, içeriği kesinse seçim hakkı tanıyan açıklama da öneridir.",
+    "Muhatap birini seçince kabul etmiş olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 1",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "“Faiz indirilebilir, karşılıklı değerlendirilir” diyen ihtarname nedir?",
+   "arka": [
+    "Öneriye davet: kesin ve bağlayıcı “son söz” değildir (TBK 8/1).",
+    "Cevap veren borçlu bununla sözleşme kurmuş olmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 2",
+   "b": "b5",
+   "tur": "kitap",
+   "on": "Öneri hangi iki hâlde geri alınabilir?",
+   "arka": [
+    "Geri alma öneriden önce ya da onunla aynı anda ulaşırsa.",
+    "Sonra ulaşmış ama muhatap önce geri almayı öğrenmişse.",
+    "Öneri öğrenildiyse artık geç (TBK 10)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k25",
+   "yeni": 2,
+   "kaynak": "Ders notu · Sözleşmenin tamamlanması",
+   "b": "b6",
+   "tur": "not",
+   "on": "Esaslı nokta ile ikinci derece nokta eksikse ne olur?",
+   "arka": [
+    "Esaslı nokta eksik: sözleşme kurulmamıştır.",
+    "İkinci derece nokta hiç konuşulmamış: kurulur, boşluğu hâkim doldurur (TBK 2)."
    ],
    "hatirla": ""
   }
