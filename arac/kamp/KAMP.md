@@ -97,3 +97,5 @@ Ayrıntı ve arayüz ilkeleri: MOTOR.md.
 
 ## Sonradan araya giren durak (22 Ara 2026)
 Bir derse sonradan durak eklenirse id sona eklenir (d10, d11…), yeri `"sira"` ile verilir (ör. d5'ten sonra: `"sira":5.1`), ekrandaki numara `"no":"5b"` olur. `sira` varsa `konular` boş olabilir (kapsam sayımına girmez). Eski id'ler ve `no`'lar değişmez.
+
+Deniz d7 (Türk Boğazları ve Montrö, Okul Pratiği 2) `sira` 5.1 ile d5'ten sonra gelir. `yeni: 3` = Deniz okul pratiklerinin ders kaydıyla denetlenmiş dalgası.
