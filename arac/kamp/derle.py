@@ -52,7 +52,7 @@ def sema(d, y, m):
 
 def durak(d, o, konular, sayac):
     y0 = o.get('id', '?'); d.dolu(y0, o, 'id', 'no', 'ad', 'alt', 'dk', 'agirlik', *([] if o.get('sira') else ['konular']), 'isinma', 'tekrar', 'hap', 'dene', 'kartlar'); d.metin(y0, o)
-    ids = set(); ek = bool(o.get('ek'))   # ek: bu vizede olmayan durak; kısa olabilir
+    ids = set()
     def kim(y, i):
         if not i or i in ids: d.hata(y, f'id tekrar/eksik: {i}')
         ids.add(i)
@@ -63,7 +63,7 @@ def durak(d, o, konular, sayac):
     I = o.get('isinma') or {}; d.dolu(y0 + '.isinma', I, 'kanca', 'resim', 'sorular'); d.dolu(y0 + '.kanca', I.get('kanca') or {}, 'b', 'x', 'c')
     if I.get('resim'): sema(d, y0 + '.resim', I['resim'])
     S = I.get('sorular') or []
-    if not (4 if ek else 8) <= len(S) <= 11: d.hata(y0 + '.isinma', f'{len(S)} soru (8–10)')
+    if not 8 <= len(S) <= 11: d.hata(y0 + '.isinma', f'{len(S)} soru (8–10)')
     if len({q.get('t') for q in S}) < 4: d.hata(y0 + '.isinma', 'en az 4 farklı soru türü')
     for q in S:
         y = f"{y0}.{q.get('id')}"; kim(y, q.get('id')); t = q.get('t'); d.dolu(y, q, 's', 'x', 'b')
@@ -122,7 +122,7 @@ def durak(d, o, konular, sayac):
     for k in o.get('konular') or []:
         if not kap[k]: d.hata(y0, f'konu {k} hiçbir tekrar bölümünde yok')
     if ns < 3: d.hata(y0, f'{ns} şema (en az 3)')
-    if not (1 if ek else 3) <= len(o.get('tekrar') or []) <= 9: d.hata(y0, f"{len(o.get('tekrar') or [])} tekrar bölümü (4–8)")
+    if not 3 <= len(o.get('tekrar') or []) <= 9: d.hata(y0, f"{len(o.get('tekrar') or [])} tekrar bölümü (4–8)")
     # hap
     TUR = ('okul', 'cikmis', 'kitap', 'not')
     H = o.get('hap') or []
@@ -137,7 +137,7 @@ def durak(d, o, konular, sayac):
             d.dolu(y, s, 'kural', 'uygula', 'sonuc')
     # dene
     T = o.get('dene') or []
-    if not (2 if ek else 5) <= len(T) <= 24: d.hata(y0, f'{len(T)} dene (5–24)')
+    if not 5 <= len(T) <= 24: d.hata(y0, f'{len(T)} dene (5–24)')
     for t in T:
         y = f"{y0}.{t.get('id')}"; kim(y, t.get('id')); d.dolu(y, t, 'kaynak', 'b', 'zor', 's', 'c')
         if t.get('b') not in bl: d.hata(y, 'b bölümü yok')
@@ -168,7 +168,7 @@ def durak(d, o, konular, sayac):
         g = [i for i, c in enumerate(C) if c['d']][0]; sayac['top'] += 1; sayac['uzun'] += L[g] == max(L)
     # kart
     K = o.get('kartlar') or []
-    if not (5 if ek else 8 if o.get('id') == 'd1' and d.ders == 'ornek' else 20) <= len(K) <= 40: d.hata(y0, f'{len(K)} kart (20–40)')
+    if not (8 if o.get('id') == 'd1' and d.ders == 'ornek' else 20) <= len(K) <= 40: d.hata(y0, f'{len(K)} kart (20–40)')
     for k in K:
         y = f"{y0}.{k.get('id')}"; kim(y, k.get('id')); d.dolu(y, k, 'tur', 'kaynak', 'b', 'on', 'arka')
         if k.get('tur') not in TUR: d.hata(y, 'tur')

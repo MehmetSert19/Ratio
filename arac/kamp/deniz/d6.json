@@ -1,13 +1,14 @@
 {
  "id": "d6",
  "no": 6,
- "ad": "Bitişik bölge ve kıta sahanlığı",
+ "ad": "Bitişik bölge, kıta sahanlığı, MEB",
  "alt": "20 mil açıktaki bir teknenin ne yaptığına bakıp hangi rejimin uygulandığını ve müdahalenin uygun olup olmadığını söyleyebileceksin.",
- "dk": 50,
+ "dk": 55,
  "agirlik": 3,
  "konular": [
   15,
-  16
+  16,
+  17
  ],
  "isinma": {
   "kanca": {
@@ -28,6 +29,11 @@
      "b": "Bitişik bölge",
      "n": 24,
      "x": "24 mil"
+    },
+    {
+     "b": "MEB",
+     "n": 200,
+     "x": "200 mil"
     },
     {
      "b": "Kıta sahanlığı: en az",
@@ -88,7 +94,7 @@
      "Toprak altındaki maden"
     ],
     "a": 2,
-    "x": "Hamsi su tabakasındadır. Kıta sahanlığı yalnız yatağı, toprak altını ve yerleşik türleri kapsar.",
+    "x": "Hamsi su tabakasındadır; onun hukuku MEB’dir.",
     "b": "b7"
    },
    {
@@ -149,6 +155,20 @@
     ],
     "x": "İlk ikisi 1976, sonuncusu 1978.",
     "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Türkiye hangi denizde 1986’da MEB ilan etti?",
+    "o": [
+     "Ege",
+     "Akdeniz",
+     "Karadeniz",
+     "Marmara"
+    ],
+    "a": 2,
+    "x": "Karadeniz’de; SSCB ile anlaşma yapıldı. Libya ile muhtıra 27 Kasım 2019 tarihlidir.",
+    "b": "b6"
    },
    {
     "id": "w10",
@@ -266,7 +286,11 @@
     },
     {
      "t": "p",
-     "x": "**Bölge neden eski önemini yitirdi?** Karasuları 12 mile çıkınca bitişik bölge **12–24 mil** arasında kaldı; kaynak bakımından da kıta sahanlığı ve MEB öne geçti. Hoca da derste buna dikkat çekti."
+     "x": "**Karasuları genişledikçe** bitişik bölge daralır; 24 millik sınır bu eğilime uyum için getirildi. **MEB** ortaya çıkınca bölge önemini yitirmeye başladı."
+    },
+    {
+     "t": "p",
+     "x": "**Derste**: karasuları 12 mile çıkınca bitişik bölge **12–24 mil** arasında kaldı; kaynak bakımından da kıta sahanlığı ve MEB öne geçti. Bölge bu yüzden eski önemini yitirdi."
     }
    ],
    "notlar": [
@@ -807,9 +831,139 @@
    ]
   },
   {
+   "id": "b6",
+   "ad": "Münhasır ekonomik bölge",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "MEB esas hattan 200 mile kadar uzanır; su tabakası, yatak ve toprak altındaki kaynaklarda egemen hak verir ve ilanla doğar.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim?",
+      "Neye sahip?"
+     ],
+     "sat": [
+      [
+       "**Kıyı devleti** (m.56): **egemen haklar**",
+       "Canlı ve cansız kaynakları araştırma, işletme, koruma, yönetme"
+      ],
+      [
+       "**Kıyı devleti**: **yetki**",
+       "**Yapay ada ve tesis**, **bilimsel araştırma**, **deniz çevresi**"
+      ],
+      [
+       "**Öbür devletler** (m.58)",
+       "**Seyrüsefer**, **uçuş**, denizaltı **kablo ve boru** döşeme"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "İlk kez **1982** BMDHS’de düzenlendi (m.55–75). Genişlik: **200 mil** (m.57).",
+      "**Kendiliğinden doğmaz**, ilan edilir.",
+      "Kıyı devleti gemiye çıkar, denetler, tutar (**m.73/1**). Balıkçılık ihlalinde, aksine anlaşma yoksa **hapis** cezası verilemez (m.73/3).",
+      "Sınırlandırma: hakkaniyete uygun çözüm için **anlaşma** (**m.74**)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Türkiye:** **1986**’da **Karadeniz**’de MEB ilan etti (SSCB ile anlaşma). Doğu Akdeniz’de Libya ile **27 Kasım 2019** Mutabakat Muhtırası’nı imzaladı. MEB kavramı örf-adet hukukuna girdiğinden ilan için BMDHS’ye taraf olmak gerekmez."
+    },
+    {
+     "t": "p",
+     "x": "**Canlı kaynak**: kıyı devleti av hacmini belirler (**m.61**), avlayamadığı **fazlayı** başkalarına açar (**m.62**). Tesis çevresinde en çok **500 m** güvenlik bölgesi kurar (m.60). El konulan gemi **teminatla** hemen bırakılır (m.73/2)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "BMDHS m.56",
+     "b": "Kıyı devletinin hakları",
+     "x": "Kaynaklar ve bölgenin ekonomik kullanımı üzerinde egemen haklar; yapay ada, bilimsel araştırma ve çevre konularında yetki."
+    },
+    {
+     "m": "BMDHS m.58",
+     "b": "Öbür devletlerin serbestlikleri",
+     "x": "Seyrüsefer, uçuş, kablo ve boru döşeme serbestlikleri sürer."
+    },
+    {
+     "m": "BMDHS m.74",
+     "b": "MEB’in sınırlandırılması",
+     "x": "Karşılıklı ya da yan yana kıyılarda hakkaniyete uygun çözüm için anlaşma yapılır."
+    }
+   ],
+   "karistirma": [
+    "Egemen haklar ≠ egemenlik: MEB ülkenin parçası değildir."
+   ],
+   "kanca": "Kaynak kıyının, yol herkesin.",
+   "sinav": "“Kıyı devletinin MEB’deki hak ve yetkilerini açıklayınız; bu haklar nasıl doğar?”",
+   "yokla": {
+    "q": "m.58 öbür devletlere hangi serbestlikleri bırakır?",
+    "c": "Seyrüsefer, uçuş, kablo ve boru hattı döşeme."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Gelişim**: 1945 sonrası Güney Amerika’nın **miras denizi** düşüncesi → 1971’de Kenya’nın önerisi → 1982. Amaç az gelişmiş kıyı devletini korumaktı; sonra ABD (1983) ve SSCB (1984) de benimsedi. UAD 1985 Libya–Malta kararında MEB’i örf ve âdetin parçası saydı. Rejim kendine özgüdür (_sui generis_)."
+    },
+    {
+     "t": "p",
+     "x": "**Canlı kaynakta iki görev**: m.61 koruma, yani kabul edilebilir av hacmini belirlemek; m.62 optimal kullanma, yani avlayamadığı kapasite fazlasını başkalarına açmak. Denize kıyısı olmayan (m.69) ve coğrafi bakımdan elverişsiz (m.70) bölge devletleri bu fazladan yararlanır; hak yalnız canlı kaynak içindir ve üçüncü devlete devredilemez (m.72)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Konu",
+      "Kural"
+     ],
+     "sat": [
+      [
+       "Yapay ada ve tesis (m.60)",
+       "Yalnız kıyı devleti; en çok **500 m** güvenlik bölgesi; ada statüsü ve karasuyu yok"
+      ],
+      [
+       "Yakalanan gemi (m.73)",
+       "Teminat verilince **gecikmeden bırakılır**; bayrak devletine bildirilir; hapis ve bedenî ceza yok"
+      ],
+      [
+       "Bilimsel araştırma (m.246–253)",
+       "**6–4–6**: 6 ay önce başvuru, 4 ayda itiraz, 6 ay sessizlik zımni rıza. Kazı, patlayıcı ya da tesis varsa izin verilmeyebilir"
+      ],
+      [
+       "Kirlilik (m.220, 230)",
+       "Önce **bilgi isteme**, önemli kirlenmede **denetleme**, ağır zararda alıkoyma; ceza yalnız para cezası"
+      ],
+      [
+       "Yazılmamış yetki (m.59)",
+       "Uyuşmazlık **hakkaniyete** göre, bütün ilgili çıkarlar tartılarak çözülür"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sudan, **akıntı ve rüzgârdan enerji** üretimi de egemen haklar içindedir (m.56/1-a)."
+    },
+    {
+     "t": "p",
+     "x": "**Karadeniz**: 5.12.1986 tarihli ve **86/11264** sayılı Kararname. Türkiye–SSCB 1978 kıta sahanlığı sınırı mektuplarla MEB’e uzatıldı; Rusya, Ukrayna ve Gürcistan için de geçerlidir. Bulgaristan ile 4.12.1997’de MEB yan sınırı andlaşması yapıldı."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-k6",
+     "ad": "MEB’in rejimi"
+    }
+   ]
+  },
+  {
    "id": "b7",
    "ad": "Aynı noktada üç rejim: ne yapıyor?",
    "k": [
+    17,
     16,
     15
    ],
@@ -894,8 +1048,7 @@
     }
    ],
    "karistirma": [
-    "Midye yatakta, balık suda: ilki kıta sahanlığı, ikincisi MEB konusu.",
-    "MEB’in kendisi bu vizede yok. Burada iki şeyi bil: **ilanla** doğar ve **balıkçılığı** kapsar."
+    "Midye yatakta, balık suda: ilki kıta sahanlığı, ikincisi MEB konusu."
    ],
    "kanca": "Sigara–midye–balık: uygun–uygun–aykırı.",
    "sinav": "“Mavi Martı’nın durdurulmasını üç ihtimalde değerlendiriniz.” (Okul Pratiği 1 · Soru 7)",
@@ -945,6 +1098,10 @@
     },
     {
      "t": "p",
+     "x": "**Sınırlar aynı mı olmalı?** Sözleşme zorunlu kılmaz; tarafların **müzakeresine** kalır. **m.74/2–3**: makul sürede anlaşma çıkmazsa çözüm usullerine gidilir, bu arada **geçici düzenleme** yapılır ve nihai anlaşma zorlaştırılmaz. Devlet **m.298** beyanıyla sınırlandırmayı yargı dışında tutabilir; o zaman uzlaştırma usulü zorunludur."
+    },
+    {
+     "t": "p",
      "x": "Yüzen balık, balina ve yunus su tabakasının; dipte **sabit** yaşayanlar yatağın kaynağıdır."
     }
    ],
@@ -960,6 +1117,142 @@
     {
      "p": "deniz-h1",
      "ad": "Okul pratiği I · Soru 7"
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "ad": "Ek: Doğu Akdeniz ve Libya muhtırası",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Doğu Akdeniz’de 200 millik alanlar çakışır; Türkiye ortay hat yerine hakkaniyete göre anlaşma ister ve bunu 2019 Libya muhtırasıyla somutlaştırdı.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Karşılıklı kıyılar arasında hiçbir yerde **400 mil** yoktur. Bu yüzden ilan yetmez, **sınırlandırma** gerekir. Kıbrıs sorunu denize yayılmıştır."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Tezler",
+     "sol": "Yunanistan ve GKRY",
+     "sag": "Türkiye",
+     "sat": [
+      [
+       "Yöntem",
+       "Ortay hat (eşit uzaklık)",
+       "Hakkaniyete uygun anlaşma (m.74)"
+      ],
+      [
+       "Adalar",
+       "Girit–Rodos–Meis hattı; tam kıta sahanlığı ve MEB",
+       "Anakaranın önünü kesemez; karasuları kadar alan"
+      ],
+      [
+       "Kıbrıs",
+       "GKRY bütün adayı temsil eder",
+       "KKTC’nin de hakkı var; GKRY andlaşmaları tanınmaz"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Adımlar",
+     "nokta": [
+      {
+       "z": "2003",
+       "b": "GKRY–Mısır",
+       "x": "MEB andlaşması; Türkiye tanımadı"
+      },
+      {
+       "z": "2004",
+       "b": "Türkiye",
+       "x": "Kıta sahanlığı haklarını BM’ye bildirdi"
+      },
+      {
+       "z": "2007",
+       "b": "GKRY",
+       "x": "Lübnan’la andlaşma, 13 ruhsat sahası"
+      },
+      {
+       "z": "2010",
+       "b": "GKRY–İsrail",
+       "x": "MEB andlaşması"
+      },
+      {
+       "z": "2011",
+       "b": "Türkiye–KKTC",
+       "x": "21 Eylül: kıta sahanlığı anlaşması"
+      },
+      {
+       "z": "2019",
+       "b": "Türkiye–Libya",
+       "x": "27 Kasım: mutabakat muhtırası"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Türkiye’nin **Akdeniz’de ilan edilmiş MEB’i yoktur**; ilan yalnız **Karadeniz**’dedir (1986)."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Türkiye–KKTC anlaşması (2011) kıta sahanlığı içindir; Libya muhtırası (2019) deniz yetki alanlarını sınırlar."
+   ],
+   "kanca": "Mısır 03, Lübnan 07, İsrail 10; KKTC 11, Libya 19.",
+   "sinav": "Sınavda böyle sorulabilir: Türkiye–Libya muhtırasının hukuki dayanağı ve önemi nedir?",
+   "yokla": {
+    "q": "Türkiye neden yalnız ortay hattı kabul etmez?",
+    "c": "Uzun kıyısının önünü keser, hakkaniyete aykırıdır; m.74 hakça çözüm ister."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Rakamlarla hakkaniyet**: ilgili alan 145.000 km². Yalnız ortay hat uygulansa Yunanistan 71.000, GKRY 33.000, Türkiye 41.000 km² alır. Oysa bu alanda batıya bakan kıyı Türkiye’de **294**, GKRY’de 28 mildir. Türkiye ortay hattın 32° 16' 18\" boylamına kadar doğuya çekilmesini ister."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Emsal",
+      "Türk tezine katkısı"
+     ],
+     "sat": [
+      [
+       "**Manş** (1977)",
+       "Ters taraftaki adalar özel durumdur; hat üzerlerinden atlar"
+      ],
+      [
+       "**Libya–Malta** (1985)",
+       "Açık denize azami erişim"
+      ],
+      [
+       "**St. Pierre ve Miquelon** (1992)",
+       "Açık denize azami erişim"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**GKRY’nin tezi**: tanınan devlet olarak bütün adayı temsil eder; Türkiye–KKTC anlaşması yok hükmündedir. Türkiye bu tekliği reddeder: adanın kaynaklarında **Kıbrıs Türklerinin** de payı vardır. 2011’de gelirlerin BM’nin açacağı bir **havuzda** toplanmasını önerdi."
+    },
+    {
+     "t": "p",
+     "x": "Türkiye her yerde ortay hatta karşı değildir: **Mısır** ile anakaralar arasında eşit uzaklığı kabul edilebilir bulur. Ölçüt her zaman **hakça sonuçtur**."
+    },
+    {
+     "t": "p",
+     "x": "**Libya muhtırası** Girit’in güneydoğusunda **18,6 millik** sınır çizer; 11 Aralık 2019’da BM’ye bildirildi. Yunan tezinin dayandığı Sevilla Haritası’nı boşa çıkarır. Mısır “hükümetin yetkisi yok” dedi; cevap, BM’nin tanıdığı meşru hükümetin o olduğudur. Yazar ayrıca bir MEB kanunu çıkarılmasını önerir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-k6",
+     "ad": "Doğu Akdeniz ve Libya muhtırası"
     }
    ]
   }
@@ -1062,6 +1355,28 @@
    "akil": "Esas yok, yetki yok."
   },
   {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Sınavda çıkabilir",
+   "b": "b6",
+   "baslik": "MEB’de hak ve yetkiler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kıyı devletinin MEB’deki haklarını açıkla; bu haklar nasıl doğar?",
+     "cevap": [
+      "Egemen haklar: canlı ve cansız kaynaklar (m.56/1-a).",
+      "Yetki: yapay ada ve tesis, bilimsel araştırma, deniz çevresi (m.56/1-b).",
+      "Öbür devletler: seyir, uçuş, kablo ve boru (m.58).",
+      "Doğuş: ilanla. Kıta sahanlığı ise kendiliğinden.",
+      "Türkiye: 1986 Karadeniz; 27 Kasım 2019 Libya muhtırası."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "İlan et, kaynağı al, yolu açık bırak."
+  },
+  {
    "id": "h6",
    "tur": "not",
    "kaynak": "Ders notu · Sınavda çıkabilir",
@@ -1081,6 +1396,82 @@
     }
    ],
    "akil": "26 – 49 – 64 – 82."
+  },
+  {
+   "id": "h7",
+   "tur": "not",
+   "kaynak": "Ders notu · Doğu Akdeniz",
+   "b": "b8",
+   "baslik": "Doğu Akdeniz’de Türk tezi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Türkiye’nin Doğu Akdeniz’de deniz alanlarının sınırlandırılmasına ilişkin tezlerini açıklayınız.",
+     "cevap": [
+      "Alanlar çakışır: kıyılar arasında 400 mil yok, sınırlandırma şart.",
+      "Kural: hakkaniyete uygun çözüm için anlaşma (BMDHS m.74 ve 83; örf ve âdet).",
+      "Ortay hat tek yöntem değildir; Türkiye’nin uzun kıyısının açık denize erişimini keser.",
+      "Ters taraftaki adalar özel durumdur: Manş tahkimi (1977).",
+      "GKRY bütün ada adına andlaşma yapamaz; KKTC’nin hakları vardır.",
+      "Uygulama: 2011 KKTC anlaşması, 27 Kasım 2019 Libya muhtırası."
+     ],
+     "dikkat": "Türkiye BMDHS’ye taraf değildir; m.74’ü örf ve âdete dayanarak yaz."
+    }
+   ],
+   "akil": "Çakışma, hakkaniyet, adalar, anlaşma."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kıta sahanlığı ve MEB",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Kıta sahanlığı ve MEB yan yana",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kıta sahanlığı ile MEB'i doğuş, konu, canlı kaynak ve sınırlandırma bakımından karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Kıta sahanlığı",
+       "MEB"
+      ],
+      "sat": [
+       [
+        "Doğuş",
+        "Kendiliğinden, ilan gerekmez (m.77)",
+        "İlanla"
+       ],
+       [
+        "Konu",
+        "Deniz yatağı ve toprak altı",
+        "Su tabakası, yatak ve toprak altı"
+       ],
+       [
+        "Canlı kaynak",
+        "Yalnız yerleşik türler",
+        "Bütün canlılar"
+       ],
+       [
+        "Dış sınır",
+        "200 mil; geniş uzantıda 350 mile kadar",
+        "En çok 200 mil"
+       ],
+       [
+        "Sınırlandırma",
+        "Hakkaniyete uygun anlaşma (m.83)",
+        "Aynı kural (m.74)"
+       ]
+      ]
+     },
+     "cevap": [
+      "İkisi de **egemenlik** değil, **egemen haklar** verir. Alan devlet ülkesi değildir."
+     ]
+    }
+   ],
+   "akil": "Sahanlık yatağa bakar ve kendiliğinden vardır; MEB suyu da kapsar ve ilan ister."
   },
   {
    "id": "h9",
@@ -1229,6 +1620,31 @@
    ]
   },
   {
+   "id": "t6",
+   "kaynak": "Ders notu · MEB (olay nottan kuruldu)",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(K) devleti MEB ilan etmiştir. Yabancı bir şirket, kıyıdan 100 mil açıkta (K)’nın izni olmadan denizaltı kablosu döşemektedir; başka bir tekne ise ağla balık avlamaktadır.",
+   "s": "(K) hangisine müdahale edebilir?",
+   "c": [
+    {
+     "x": "İkisine de. [[MEB’de kıyı devleti egemenliğe sahiptir]] ve 200 mil içindeki her faaliyet onun iznine bağlıdır. Kablo döşemek de balıkçılık da ülkede işlenmiş ihlal gibi cezalandırılabilir.",
+     "d": false,
+     "n": "MEB’de egemenlik değil, kaynaklarda egemen haklar vardır; kablo serbesttir."
+    },
+    {
+     "x": "Balıkçıya. Canlı kaynaklar üzerinde egemen hakkı vardır; denetler ve tutar (m.56, 73). Kablo döşeme ise öbür devletlerin m.58’deki serbestliğidir; (K) bunu sırf MEB’e dayanarak yasaklayamaz.",
+     "d": true,
+     "n": "Kaynak ile serbestliği ayırır."
+    },
+    {
+     "x": "Kablo döşeyene. Deniz yatağı kıyı devletinindir; [[balıkçılık ise MEB’de öbür devletlere bırakılan serbestliktir]]. Bu nedenle balıkçı tekneye yalnız bayrak devleti müdahale edebilir.",
+     "d": false,
+     "n": "Tersine: balıkçılık kıyı devletinin, kablo öbür devletlerin."
+    }
+   ]
+  },
+  {
    "id": "t7",
    "kaynak": "Ders notu · Bitişik bölge",
    "b": "b2",
@@ -1316,6 +1732,38 @@
     }
    ],
    "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "(A) devleti MEB ilan etmiştir. Başka bir devletin aşağıdaki faaliyetlerinden hangisi (A)'nın iznini gerektirir?",
+   "c": [
+    {
+     "x": "Ticaret gemisiyle bölgeden geçmek",
+     "d": false,
+     "n": "Seyrüsefer serbesttir (m.58)."
+    },
+    {
+     "x": "Bölge üzerinde uçmak",
+     "d": false,
+     "n": "Uçuş serbesttir (m.58)."
+    },
+    {
+     "x": "Denizaltı kablosu döşemek",
+     "d": false,
+     "n": "Kablo ve boru döşeme serbestliği sürer (m.58)."
+    },
+    {
+     "x": "Bölgede yapay ada kurmak",
+     "d": true,
+     "n": "Yapay ada ve tesis kurma yetkisi yalnız kıyı devletinindir (m.56, 60)."
+    }
+   ],
+   "tip": "test"
   },
   {
    "id": "t11",
@@ -1506,15 +1954,27 @@
   },
   {
    "id": "k14",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 1 · Soru 7",
-   "b": "b7",
+   "tur": "not",
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
    "on": "MEB ile kıta sahanlığının iki temel farkı?",
    "arka": [
     "MEB ilan ister; kıta sahanlığı kendiliğinden vardır.",
     "MEB su tabakasını da kapsar; kıta sahanlığı yalnız yatak ve toprak altı."
    ],
    "hatirla": "İlan ve su."
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "on": "Türkiye’nin MEB adımları?",
+   "arka": [
+    "1986: Karadeniz’de ilan (SSCB ile anlaşma).",
+    "27 Kasım 2019: Libya ile Mutabakat Muhtırası."
+   ],
+   "hatirla": ""
   },
   {
    "id": "k16",
@@ -1524,6 +1984,31 @@
    "on": "Hangi kayalıkların MEB’i ve kıta sahanlığı yoktur?",
    "arka": [
     "İnsan yaşamına ya da kendi ekonomik yaşamına elverişsiz olanların (m.121/3)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "on": "MEB’de canlı kaynaklar için m.61 ve m.62 ne der?",
+   "arka": [
+    "m.61: kabul edilebilir av hacmini belirle, tükenmeyi önle.",
+    "m.62: optimal kullan; avlayamadığın fazlayı başka devletlere aç."
+   ],
+   "hatirla": "61 koru, 62 kullan."
+  },
+  {
+   "id": "k18",
+   "tur": "not",
+   "kaynak": "Ders notu · Doğu Akdeniz",
+   "b": "b8",
+   "on": "Türkiye–Libya muhtırası (27 Kasım 2019) neden önemli?",
+   "arka": [
+    "Deniz yetki alanlarını hakkaniyete göre anlaşmayla sınırlar (m.74 ile uyumlu).",
+    "Adaların Türkiye’nin önünü kesemeyeceği tezini harita üzerinde somutlaştırır.",
+    "Sevilla Haritası’na dayanan Yunan tezini boşa çıkarır."
    ],
    "hatirla": ""
   },
@@ -1541,14 +2026,41 @@
    "hatirla": ""
   },
   {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "tur": "not",
+   "on": "MEB'de öbür devletlerin süren serbestlikleri?",
+   "arka": [
+    "**Seyrüsefer**",
+    "**Uçuş**",
+    "Denizaltı **kablo ve boru** döşeme (m.58)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · MEB",
+   "b": "b6",
+   "tur": "not",
+   "on": "MEB'de balıkçılık ihlali yapan geminin mürettebatı hapsedilir mi?",
+   "arka": [
+    "Aksine anlaşma yoksa **hayır** (m.73/3).",
+    "Gemi, teminat verilince **gecikmeden** bırakılır."
+   ],
+   "hatirla": ""
+  },
+  {
    "id": "k22",
    "yeni": 1,
    "kaynak": "Ders notu · Sınırlandırma",
    "b": "b4",
    "tur": "not",
-   "on": "Kıta sahanlığı sınırında ortak ölçüt nedir?",
+   "on": "Kıta sahanlığı ve MEB sınırında ortak ölçüt nedir?",
    "arka": [
-    "**Hakkaniyete uygun çözüm** için **anlaşma** (m.83).",
+    "**Hakkaniyete uygun çözüm** için **anlaşma** (m.83, m.74).",
     "Önemli olan yöntem değil, sonucun hakça olmasıdır."
    ],
    "hatirla": ""
@@ -1577,30 +2089,6 @@
     "**Konu**: gümrük, yatak kaynağı ya da balık."
    ],
    "hatirla": "Mil – bölge – konu."
-  },
-  {
-   "id": "k25",
-   "tur": "not",
-   "kaynak": "Ders notu · Bitişik bölge",
-   "b": "b1",
-   "on": "Bitişik bölge bugün neden eskisi kadar önemli değildir?",
-   "arka": [
-    "Karasuları 12 mile çıktı; bölge 12–24 mil arasında kaldı.",
-    "Kaynaklarda kıta sahanlığı ve MEB öne geçti."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k26",
-   "tur": "not",
-   "kaynak": "Ders notu · Ege",
-   "b": "b5",
-   "on": "1958 Kıta Sahanlığı Sözleşmesi m.6 Ege’de Türkiye’ye karşı ileri sürülebilir mi?",
-   "arka": [
-    "Hayır: Türkiye 1958’e **taraf değildir**.",
-    "Eşit uzaklık örf ve adet kuralı da değildir (UAD, 1969)."
-   ],
-   "hatirla": ""
   }
  ]
 }
