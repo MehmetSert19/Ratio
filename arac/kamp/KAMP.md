@@ -97,3 +97,9 @@ Ayrıntı ve arayüz ilkeleri: MOTOR.md.
 
 ## Sonradan araya giren durak (22 Ara 2026)
 Bir derse sonradan durak eklenirse id sona eklenir (d10, d11…), yeri `"sira"` ile verilir (ör. d5'ten sonra: `"sira":5.1`), ekrandaki numara `"no":"5b"` olur. `sira` varsa `konular` boş olabilir (kapsam sayımına girmez). Eski id'ler ve `no`'lar değişmez.
+
+## Vize kapsamı dışındaki durak: `ek` (22 Ara; Deniz MEB 25 Ara 2026)
+`"ek":"2. dönem"` ya da `"ek":"MEB"` yazılan durak plana, yüzdeye, turlara, provaya ve kart turuna girmez; ders sayfasında en altta "<ek> konuları (vizede yok)" başlığında durur, açılıp çalışılabilir.
+Kısa olabilir (ısınma 4+, bölüm 1+, dene 2+, kart 5+). Kapsama geri almak için: `ek` alanını sil, sayıları normal ölçüye tamamla, `derle.py` + `yayinla.py` çalıştır.
+Deniz: okul pratiği kıta sahanlığında bitiyor; MEB (d8) bu yüzden `ek`. Dayanak: 24.12.2026 pratik dersinin otomatik dökümü ("Münhasır ekonomik bölgeden sorumlu değilsiniz").
+Deniz d7 (Türk Boğazları ve Montrö, Okul Pratiği 2) `sira` 5.1 ile d5'ten sonra gelir. `yeni: 3` = Deniz okul pratiklerinin ders kaydıyla denetlenmiş dalgası.

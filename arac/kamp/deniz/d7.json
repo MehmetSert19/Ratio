@@ -1,0 +1,1626 @@
+{
+ "id": "d7",
+ "no": "5b",
+ "sira": 5.1,
+ "ad": "Türk Boğazları ve Montrö",
+ "alt": "Boğazlardan geçmek isteyen bir geminin geçip geçemeyeceğini türüne ve zamana göre söyleyebilecek, savaşı kimin tespit ettiğini gerekçelendirebileceksin.",
+ "dk": 45,
+ "agirlik": 3,
+ "konular": [],
+ "isinma": {
+  "kanca": {
+   "b": "Dört gemi, tek kapı",
+   "x": "Karadeniz’de iki devlet savaşıyor, Türkiye tarafsız. Boğaz’ın önünde dört gemi bekliyor: tahıl yüklü bir ticaret gemisi, evine dönen bir savaş gemisi, takviyeye giden bir savaş gemisi ve yeni devredilmiş bir mayın avlama gemisi. Kapıyı hangilerine açarsın?",
+   "c": "İlk ikisine: ticaret gemisi serbestçe geçer (m.4), savaş gemisi yalnız ayrı düştüğü bağlama limanına dönebilir (m.19/4)."
+  },
+  "resim": {
+   "tip": "akis",
+   "ad": "Her gemide aynı yol",
+   "adim": [
+    {
+     "b": "Gemi ne?",
+     "x": "ticaret mi, savaş mı"
+    },
+    {
+     "b": "Zaman ne?",
+     "x": "barış, tarafsızlık, savaş, yakın tehlike"
+    },
+    {
+     "b": "Kimin gemisi?",
+     "x": "savaşan mı, kıyıdaş mı"
+    },
+    {
+     "b": "İstisna var mı?",
+     "x": "bağlama limanına dönüş"
+    },
+    {
+     "b": "Sonuç",
+     "x": "geçer, geçemez, Türkiye’nin takdiri"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Türk Boğazları’nda BMDHS’nin transit geçiş rejimi uygulanır.",
+    "d": false,
+    "x": "Özel andlaşma olan Montrö (1936) uygulanır. BMDHS m.35/c böyle boğazların rejimine dokunmaz; Türkiye taraf da değildir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Barış zamanı, gece yarısı. Yabancı bir ticaret gemisi Boğaz’a girmek istiyor. Ne olur?",
+    "o": [
+     "Sabahı bekler",
+     "Geçer",
+     "8 gün önce haber vermesi gerekirdi",
+     "Kılavuz almadan geçemez"
+    ],
+    "a": 1,
+    "x": "Ticaret gemisi barışta gündüz de gece de geçer; kılavuz isteğe bağlıdır (m.2).",
+    "b": "b3"
+   },
+   {
+    "id": "w3",
+    "t": "bosluk",
+    "s": "Montrö’ye göre geçiş, geminin türüne ve ____ göre değişir.",
+    "a": "zamana",
+    "o": [
+     "zamana",
+     "yüküne",
+     "hızına"
+    ],
+    "x": "Dört zaman var: barış, Türkiye’nin tarafsız olduğu savaş, Türkiye’nin savaşı, pek yakın savaş tehlikesi.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Durum ile maddesi",
+    "c": [
+     [
+      "Türkiye tarafsız, ticaret gemisi",
+      "m.4"
+     ],
+     [
+      "Türkiye tarafsız, savaş gemisi",
+      "m.19"
+     ],
+     [
+      "Türkiye savaşta, savaş gemisi",
+      "m.20"
+     ],
+     [
+      "Pek yakın savaş tehlikesi, savaş gemisi",
+      "m.21"
+     ]
+    ],
+    "x": "Numarayı unutursan “Montrö’nün ilgili maddesi” yaz; hoca numara ezberini şart koşmadı.",
+    "b": "b2"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Savaşan devletin savaş gemisi Boğazlardan ne için geçebilir?",
+    "o": [
+     "Takviye için",
+     "Yakıt almak için",
+     "Ayrı düştüğü bağlama limanına dönmek için",
+     "Hiçbir şekilde geçemez"
+    ],
+    "a": 2,
+    "x": "Kural yasaktır (m.19/2). Dönüş istisnadır (m.19/4).",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "dy",
+    "s": "Savaş ilan edilmediyse Montrö anlamında savaş da yoktur.",
+    "d": false,
+    "x": "Ada değil olguya bakılır: karşılıklı silahlı çatışma ve bunun gösterdiği savaşma niyeti yeter.",
+    "b": "b6"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisi Karadeniz’e kıyıdaş olmayan devletlere özgü sınır değildir?",
+    "o": [
+     "Karadeniz’de en çok 21 gün",
+     "Toplam 30.000 ton",
+     "15 gün önce bildirim tavsiyesi",
+     "Geçişten 8 gün önce bildirim"
+    ],
+    "a": 3,
+    "x": "8 gün genel kuraldır. Kıyıdaş olmayana 15 gün tavsiye edilir (m.13); süre ve toplam tonaj sınırı yalnız onadır (m.18).",
+    "b": "b4"
+   },
+   {
+    "id": "w8",
+    "t": "sira",
+    "s": "Savaşan devletin savaş gemisini çöz",
+    "o": [
+     "Türkiye savaşa taraf mı?",
+     "Gemi savaşan bir devletin mi?",
+     "Kural: geçiş yasak",
+     "Bağlama limanına dönüyor mu?"
+    ],
+    "x": "Türkiye taraf değilse m.19’dasın; istisnayı en son ara.",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Türkiye kendisini pek yakın savaş tehlikesi altında görüyor. Önce ne yapmalı?",
+    "o": [
+     "BM’den izin almalı",
+     "Savaş ilan etmeli",
+     "Olgulara dayanan gerekçe gösterip bildirim yapmalı",
+     "Boğazları bütün ticaret gemilerine kapatmalı"
+    ],
+    "a": 2,
+    "x": "Takdir Türkiye’nindir (m.21); izin istemez, bildirir. Ama “hissettim” demek yetmez.",
+    "b": "b7"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Neden Montrö? Kapsam ve egemenlik",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Türk Boğazları’ndan geçişi 20 Temmuz 1936 tarihli Montrö düzenler; ilke geçiş serbestliğidir, ama Türkiye’nin egemenliği sürer.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Boğazlar** = Çanakkale Boğazı + Marmara Denizi + İstanbul Boğazı.",
+      "**İlke**: geçiş ve ulaşım serbestliği (**m.1**). Serbestlik, sözleşmenin kurallarıyla kullanılır.",
+      "**Transit geçiş uygulanmaz**: BMDHS **m.35/c** özel andlaşmayla düzenlenmiş boğazları dışarıda bırakır. Türkiye BMDHS’ye **taraf da değildir**."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Lozan’dan Montrö’ye",
+     "sol": "Lozan (1923)",
+     "sag": "Montrö (1936)",
+     "sat": [
+      [
+       "Denetim",
+       "Boğazlar Komisyonu",
+       "Komisyon kalktı, yetki Türkiye’de (m.24)"
+      ],
+      [
+       "Asker",
+       "Askerden arındırılmış bölge",
+       "Bölge kalktı"
+      ],
+      [
+       "Savaş gemisi",
+       "Tarafsızlıkta geniş serbestlik",
+       "Tür, tonaj, süre ve bildirim sınırı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Montrö egemenliği yalnız **geçiş ve ulaşım** konusunda sınırlar. **Zabıta ve yargı** yetkisi, kirlenmeyi önleme ve trafik düzeni **Türkiye’ye saklıdır**; bunlar geçişin **özüne dokunamaz**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Montrö m.1",
+     "b": "İlke",
+     "x": "Taraflar Boğazlardan denizden geçiş ve ulaşım serbestliği ilkesini tanır; serbestlik sözleşmenin hükümleriyle kullanılır."
+    },
+    {
+     "m": "Montrö m.24",
+     "b": "Yetkinin Türkiye’ye geçmesi",
+     "x": "Boğazlar Komisyonu’nun yetkileri Türk Hükûmeti’ne geçer; Türkiye savaş gemilerinin geçişine ilişkin hükümlerin uygulanmasını gözetir."
+    }
+   ],
+   "karistirma": [
+    "Türk Boğazları ≠ olağan uluslararası boğaz: İnce Boğaz sorusunda transit geçiş, Türk Boğazları sorusunda Montrö.",
+    "“Uğraksız geçiş” 1998 Tüzüğü’nün sözüdür; BMDHS’deki transit geçiş değildir."
+   ],
+   "kanca": "Geçiş herkesin, düzen Türkiye’nin.",
+   "sinav": "“Türk Boğazları’nda hangi rejim uygulanır, neden transit geçiş değildir?”",
+   "yokla": {
+    "q": "Boğazlar Komisyonu’nun yetkileri bugün kimdedir?",
+    "c": "Türkiye’de (Montrö m.24)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**1994 ve 1998 Tüzükleri**: Türkiye deniz trafiğini kendi tüzüğüyle düzenledi. Amaç, geçiş hakkının özüne dokunmadan seyir, can, mal ve çevre emniyetidir. 1998 Tüzüğü trafik ayırım şemaları getirdi. Rusya başta olmak üzere kıyıdaş devletler 1994 Tüzüğü’nü tanımadıklarını açıkladı."
+    },
+    {
+     "t": "p",
+     "x": "Montrö yalnız **geçen** gemi içindir. Boğazlardaki bir **limana uğrayan** gemide Türkiye’nin yetkisi sınırlanmaz."
+    },
+    {
+     "t": "p",
+     "x": "**Taraflar**: Türkiye, Bulgaristan, Fransa, Yunanistan, Romanya, Sovyetler Birliği, Yugoslavya, İngiltere ve ötekiler. İtalya 1938’de katıldı; Japonya 1951’de haklarından vazgeçti. Rusya, Sovyetler Birliği’nin devamı olarak taraf sayılır."
+    },
+    {
+     "t": "p",
+     "x": "Fesih, değiştirme, tarihçe ve Kanal İstanbul: Durak 5, “Montrö’nün sayıları” bölümünün ayrıntısında."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-k3b",
+     "ad": "Montrö: kapsam ve egemenlik"
+    },
+    {
+     "p": "deniz-h2",
+     "ad": "Okul pratiği II: kapsam ve ilke"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Harita: iki gemi, dört zaman",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Önce gemiyi ticaret ya da savaş gemisi olarak ayır, sonra dört zamandan hangisinde olduğunu bul; madde kendiliğinden çıkar.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Zaman",
+      "Ticaret gemisi",
+      "Savaş gemisi"
+     ],
+     "sat": [
+      [
+       "**Barış**",
+       "**m.2**: gündüz ve gece serbest",
+       "**m.10–18**: bildirim, gündüz, tonaj, süre"
+      ],
+      [
+       "Savaş var, **Türkiye tarafsız**",
+       "**m.4**: barıştaki gibi",
+       "**m.19**: savaşmayan geçer, savaşana **yasak**"
+      ],
+      [
+       "**Türkiye savaşta**",
+       "**m.5**: düşman gemisi yararlanamaz; öbürleri şartlı ve gündüz",
+       "**m.20**: Türkiye’nin takdiri"
+      ],
+      [
+       "**Pek yakın savaş tehlikesi**",
+       "**m.6**: gündüz ve gösterilen yoldan",
+       "**m.21**: m.20 uygulanabilir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Savaş gemisi tanımına girmeyen **her gemi ticaret gemisi** sayılır (m.7, m.8, Ek II). Donanmaya bağlı yardımcı gemi ve **mayın avlama gemisi** savaş gemisidir."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Belirleyici soru zamana göre değişir",
+     "kok": "Savaş gemisi",
+     "dal": [
+      {
+       "b": "Barışta",
+       "x": "Devlet Karadeniz’e kıyıdaş mı?",
+       "alt": [
+        "Kıyıdaş: süre ve toplam tonaj sınırı yok"
+       ]
+      },
+      {
+       "b": "Türkiye tarafsızken savaşta",
+       "x": "Devlet savaşan mı, gemi limanına mı dönüyor?",
+       "alt": [
+        "Kıyıdaş olmak yasağı kaldırmaz"
+       ]
+      },
+      {
+       "b": "Türkiye savaşta",
+       "x": "Türkiye ne diyor?",
+       "alt": [
+        "Dönüş istisnası da çalışmaz"
+       ]
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Barışta **kıyıdaşlık** önemlidir; savaşta **bağlama limanı** önemlidir."
+   ],
+   "kanca": "Gemi – zaman – madde: 2, 4, 5, 6 ticaret; 10–18, 19, 20, 21 savaş.",
+   "sinav": "“Aşağıdaki ihtimallerde ticaret ve savaş gemilerinin durumu nasıl değişirdi?” (Okul Pratiği 2 · Soru 4)",
+   "yokla": {
+    "q": "Türkiye tarafsızken ticaret ve savaş gemisi hangi maddelere bakar?",
+    "c": "Ticaret gemisi m.4, savaş gemisi m.19."
+   },
+   "notlar": [
+    {
+     "p": "deniz-h2",
+     "ad": "Okul pratiği II: dört zaman, iki gemi"
+    },
+    {
+     "p": "deniz-k3b",
+     "ad": "Montrö rejimi"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Ticaret gemisi: m.2, 4, 5, 6",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Türkiye savaşta değilse ticaret gemisi bayrağına ve yüküne bakılmadan geçer; yalnız pek yakın savaş tehlikesinde gündüze ve gösterilen yola bağlanır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Barış (m.2)**: bayrak ve yük ne olursa olsun, **gündüz ve gece** tam serbestlik. Tek işlem **sağlık denetimidir** (m.3). **Kılavuz isteğe bağlıdır**.",
+      "**Türkiye tarafsız (m.4)**: aynen barıştaki gibi. Savaşan devletin **ticaret** gemisi de geçer.",
+      "**Türkiye savaşta (m.5)**: Türkiye ile savaşan devletin gemisi serbestlikten **yararlanamaz**. Öbürleri **düşmana yardım etmemek** şartıyla, **gündüz** ve gösterilen yoldan geçer.",
+      "**Pek yakın savaş tehlikesi (m.6)**: m.2 sürer; ama gündüz ve gösterilen yoldan. Kılavuz **zorunlu** tutulabilir, ücreti alınmaz."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Savaşan devlet “gemiyi durdur, yükünü ara” derse",
+     "adim": [
+      {
+       "s": "Gemi ticaret gemisi mi?",
+       "e": "devam",
+       "h": "m.19’a git"
+      },
+      {
+       "s": "Türkiye savaşa taraf mı?",
+       "e": "m.5: yük kontrol edilebilir",
+       "h": "devam"
+      },
+      {
+       "s": "Gemi Boğazlarda somut bir suça karışıyor mu?",
+       "e": "Türkiye kendi zabıta ve yargı yetkisini kullanır",
+       "h": "Talep reddedilir; gemi geçer (m.4, m.2)"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Savaşan devletin kendisi de Boğazlarda **arama, el koyma** ya da başka düşmanca hareket yapamaz (**m.19/5**). Talebi kabul etmek Türkiye’nin **tarafsızlığını** da zedeler."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Montrö m.2 ve 4",
+     "b": "Barışta ve tarafsızlıkta ticaret gemisi",
+     "x": "Bayrak ve yük ne olursa olsun gündüz ve gece serbest geçiş; sağlık denetimi dışında işlem yoktur."
+    },
+    {
+     "m": "Montrö m.5",
+     "b": "Türkiye savaşırken",
+     "x": "Türkiye ile savaşan ülkeye ait olmayan ticaret gemisi, düşmana yardım etmemek şartıyla gündüz ve gösterilen yoldan geçer."
+    },
+    {
+     "m": "Montrö m.6",
+     "b": "Pek yakın savaş tehlikesi",
+     "x": "m.2 uygulanır; ancak giriş gündüz ve gösterilen yoldandır. Kılavuz ücretsiz olarak zorunlu tutulabilir."
+    }
+   ],
+   "karistirma": [
+    "m.19’daki yasak yalnız **savaş** gemileri içindir; Rus bayraklı ticaret gemisine uygulanmaz.",
+    "Gece yasağı barışta ve tarafsızlıkta yoktur; m.5 ve m.6’da vardır."
+   ],
+   "kanca": "Tüccar geçer: önce serbest, sonra gündüz.",
+   "sinav": "“Bereket gemisinin ve Rus bayraklı ticaret gemisinin geçişini Rusya’nın talebiyle birlikte değerlendiriniz.” (Okul Pratiği 2 · Soru 2)",
+   "yokla": {
+    "q": "Türkiye tarafsızken savaşan devletin ticaret gemisi gece geçebilir mi?",
+    "c": "Evet; m.4, m.2’deki serbestliği aynen sürdürür."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Derste soruldu: ticaret gemisi silah taşıyorsa?** Hocaya göre Türkiye savaşan taraf değilken bu, gemiyi arama sebebi değildir; arama diplomatik krize yol açar. Türkiye savaşan tarafsa ya da pek yakın savaş tehlikesi varsa durum değişir."
+    },
+    {
+     "t": "p",
+     "x": "**Yük ve bayrak neden önemsiz?** m.4 “sancak ve hamule ne olursa olsun” der. Tahılın savaşan devletin limanından yüklenmesi ya da Panama’nın Montrö’ye taraf olmaması sonucu değiştirmez."
+    },
+    {
+     "t": "p",
+     "x": "**2022 Tahıl Girişimi** ile karıştırma: o denetimin dayanağı Montrö değil, Türkiye, Rusya, Ukrayna ve BM’nin üzerinde anlaştığı ayrı bir belgedir."
+    },
+    {
+     "t": "p",
+     "x": "m.5’te kılavuz zorunluluğu yazmaz; Kuran yine de getirilebileceğini söyler, derste de kabul edildi. Açık hüküm m.6’dadır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-h2",
+     "ad": "Okul pratiği II · Soru 2"
+    },
+    {
+     "p": "deniz-k3b",
+     "ad": "Montrö’de ticaret gemileri"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Barışta savaş gemisi: m.10–18",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Barışta savaş gemisi önceden bildirimle, gündüz ve tonaj sınırları içinde geçer; kıyıdaş olmayan devlete Karadeniz’de ayrıca tonaj ve 21 gün sınırı vardır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kural",
+      "Karadeniz’e kıyıdaş",
+      "Kıyıdaş olmayan"
+     ],
+     "sat": [
+      [
+       "Ön bildirim (**m.13**)",
+       "**8 gün**",
+       "**15 gün**, tavsiye niteliğinde"
+      ],
+      [
+       "Aynı anda geçen kuvvet (**m.14**)",
+       "Birlikte en çok **15.000 ton**, **9 gemi**",
+       "Aynı"
+      ],
+      [
+       "Daha büyük gemi (**m.11**)",
+       "Tek tek, en çok iki torpidobot eşliğinde",
+       "**Geçemez**"
+      ],
+      [
+       "Denizaltı (**m.12**)",
+       "Üssüne katılmak ya da onarım için; gündüz, su üstünde, tek başına",
+       "**Geçemez**"
+      ],
+      [
+       "Karadeniz’de kalma (**m.18**)",
+       "Sınır yok",
+       "Toplam **30.000** (en çok 45.000) ton; en çok **21 gün**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**m.10**: hafif su üstü gemileri, küçük savaş gemileri ve yardımcı gemiler, **bayrağı ne olursa olsun** geçer; Boğazlara **gündüz** girer."
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "ad": "Karadeniz ve Boğazlar: tonajlar",
+     "sat": [
+      {
+       "b": "Boğazlardan aynı anda (m.14)",
+       "n": 15,
+       "x": "15.000 ton"
+      },
+      {
+       "b": "Kıyıdaş olmayanlar, Karadeniz’de (m.18)",
+       "n": 30,
+       "x": "30.000 ton"
+      },
+      {
+       "b": "Aynı sınırın en çoğu",
+       "n": 45,
+       "x": "45.000 ton"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Montrö m.13",
+     "b": "Ön bildirim",
+     "x": "Geçişten 8 gün önce diplomatik yoldan bildirim; kıyıdaş olmayan devletlere 15 gün önceden yapmaları tavsiye edilir."
+    },
+    {
+     "m": "Montrö m.18",
+     "b": "Karadeniz’de kalış",
+     "x": "Kıyıdaş olmayan devletlerin savaş gemileri toplam 30.000 tonu (belli koşulda 45.000) aşamaz ve 21 günden fazla kalamaz."
+    }
+   ],
+   "karistirma": [
+    "Bildirim ≠ izin: Montrö’de savaş gemisi izin istemez, haber verir.",
+    "21 gün ve 30.000 ton Rusya’ya ya da Ukrayna’ya uygulanmaz; ikisi de kıyıdaştır."
+   ],
+   "kanca": "8–15 gün, 9 gemi, 15 bin, 30 bin, 21 gün.",
+   "sinav": "“Ortada savaş olmasaydı bu gemiler geçebilir miydi?” (Okul Pratiği 2 · Soru 3)",
+   "yokla": {
+    "q": "Kıyıdaş olmayan devlete özgü iki sınır?",
+    "c": "Karadeniz’de toplam tonaj (30.000, en çok 45.000) ve en çok 21 gün (m.18)."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Tek bir kıyıdaş olmayan devlet, toplam tonajın en çok **üçte ikisini** kullanabilir (m.18).",
+      "**İnsani amaçlı** gönderme tonaj sınırının dışındadır.",
+      "**m.17**: Türkiye’nin **davetiyle** Boğazlardaki bir limanı ziyaret eden gemiye sınıf ve tonaj sınırı uygulanmaz.",
+      "Boğazlardan geçen savaş gemisi, geçiş için gereken süreden **uzun kalamaz** (m.16)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Uçaklar (m.23)**: yalnız sivil uçağa, yasak bölgeler dışında ve bildirimle geçiş tanınır. Askerî uçak sözleşmenin dışındadır; Türkiye serbesttir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-k3b",
+     "ad": "Savaş gemilerinin sınırları"
+    },
+    {
+     "p": "deniz-h2",
+     "ad": "Okul pratiği II: kıyıdaşın üstünlüğü"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "m.19: savaşan devletin savaş gemisi",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Türkiye tarafsızken savaşan devletin savaş gemisine Boğazlar kapalıdır; ayrı düştüğü bağlama limanına dönen gemi istisnadır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Bu savaş gemisi geçer mi?",
+     "adim": [
+      {
+       "s": "Türkiye savaşa taraf mı?",
+       "e": "m.20: Türkiye’nin takdiri",
+       "h": "devam"
+      },
+      {
+       "s": "Gemi savaşan bir devletin mi?",
+       "e": "devam",
+       "h": "Geçer, m.10–18 şartlarıyla (m.19/1)"
+      },
+      {
+       "s": "Ayrı düştüğü bağlama limanına mı dönüyor?",
+       "e": "Limanına dönebilir (m.19/4)",
+       "h": "devam"
+      },
+      {
+       "s": "Milletler Cemiyeti (bugün BM) çerçevesinde ortak hareket ya da Türkiye’yi bağlayan yardım andlaşması var mı?",
+       "e": "Geçer, sınırlar uygulanmaz (m.19/3)",
+       "h": "Geçemez (m.19/2)"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Gemi",
+      "Sonuç",
+      "Neden?"
+     ],
+     "sat": [
+      [
+       "Rus **fırkateyni** (Sivastopol)",
+       "**Geçer**",
+       "Savaş başlarken Akdeniz’deydi; bağlama limanına **dönüyor**"
+      ],
+      [
+       "Rus **muhribi** (Baltık)",
+       "**Geçemez**",
+       "Dönüş değil **takviye**; kıyıdaşlık yetmez"
+      ],
+      [
+       "Ukrayna **mayın avlama** gemileri",
+       "**Geçemez**",
+       "Savaş gemisidir, bayrak Ukrayna’nın; filoya **yeni katılıyor**"
+      ]
+     ]
+    },
+    {
+     "t": "fig",
+     "p": "deniz-h2",
+     "id": "h2f2",
+     "cap": "Okul Pratiği 2 · Soru 3: hangi gemi geçer?"
+    },
+    {
+     "t": "p",
+     "x": "Saldırıya uğrayan taraf olmak yasağı **kaldırmaz**: m.19 iki savaşana da **eşit** uygulanır. **Savaş olmasaydı** hepsi m.10 ve m.13’e göre geçebilirdi."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Montrö m.19",
+     "b": "Türkiye’nin tarafsız olduğu savaş",
+     "x": "Savaşmayan devletin savaş gemisi m.10–18 ile geçer (f.1). Savaşanınki geçemez (f.2). Bağlı olduğu limandan ayrılmış gemi, devleti kıyıdaş olsun olmasın o limana dönebilir (f.4). Savaşan, Boğazlarda arama ve el koyma yapamaz (f.5)."
+    }
+   ],
+   "karistirma": [
+    "Dönüş ≠ katılma: madde devlete değil **geminin kendi limanına** bakar.",
+    "Savaş başladıktan sonra geminin kaydını Karadeniz’e almak istisnayı dolanmaktır.",
+    "Gemiler hâlâ İngiliz bayrağı taşısaydı geçebilirdi: İngiltere savaşan değildir (m.19/1)."
+   ],
+   "kanca": "Dönen geçer, katılan geçemez.",
+   "sinav": "“Rus fırkateyninin, Rus muhribinin ve Ukrayna bayraklı mayın avlama gemilerinin geçiş taleplerini değerlendiriniz.” (Okul Pratiği 2 · Soru 3)",
+   "yokla": {
+    "q": "Karadeniz’e kıyıdaş Rusya’nın muhribi neden geçemez?",
+    "c": "Bağlama limanı Karadeniz’de değildir; dönmüyor, filoya katılıyor (m.19/2, 19/4)."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Fırkateynin geçiş usulü**: m.19/3, sınırları yalnız ikinci fıkradaki istisnalar için kaldırır. Dönen gemi bu yüzden önceden bildirim yapar (m.13), gündüz girer (m.10) ve gereğinden uzun kalmaz (m.16). Döndükten sonra yeni görev için çıkıp tekrar giremez."
+    },
+    {
+     "t": "p",
+     "x": "**Sivastopol tartışması**: Kırım uluslararası hukuka göre Ukrayna ülkesidir. Bir görüş burayı geçerli dönüş limanı saymaz. Hoca bu tartışmaya girmedi, limanı bağlama limanı kabul etti. Sınavda temel cevap budur; tartışmayı tek cümleyle an."
+    },
+    {
+     "t": "p",
+     "x": "**Gerçekte**: Türkiye 2022’de, Karadeniz’deki üslere kayıtlı olmayan Rus gemilerinin gönderilmemesini istedi. 2 Ocak 2024’te İngiltere’nin Ukrayna’ya verdiği mayın avlama gemilerinin savaş sürdükçe geçemeyeceği açıklandı."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-h2",
+     "ad": "Okul pratiği II · Soru 3"
+    },
+    {
+     "p": "deniz-k3b",
+     "ad": "Türkiye tarafsızken savaş gemileri"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Savaş var mı, kim karar verir?",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Montrö savaşı tanımlamaz; sözleşmeyi uygulayan Türkiye, savaşın varlığını olgulara dayanarak kendisi tespit eder.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Cevabın iskeleti",
+     "adim": [
+      {
+       "b": "Boşluk",
+       "x": "Sözleşme savaşı tanımlamaz, organ göstermez"
+      },
+      {
+       "b": "Yetki",
+       "x": "m.24: uygulayan ve gözeten Türkiye"
+      },
+      {
+       "b": "Ölçüt",
+       "x": "karşılıklı silahlı çatışma, savaşma niyeti"
+      },
+      {
+       "b": "Olay",
+       "x": "geniş harekât ve silahlı karşılık"
+      },
+      {
+       "b": "Sonuç",
+       "x": "tespit yerinde, itiraz yersiz"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Üç dayanak**: **m.24**, Boğazlar üzerindeki **egemenlik**, **tarafsız devletin** durumu nitelendirme zorunluluğu.",
+      "**Niyet** (_animus belligerendi_): savaşma niyeti varsa savaş vardır; **ilan** ya da tarafın kabulü aranmaz.",
+      "Niyet, tarafın **sözünden** değil karşılıklı çatışma **olgusundan** çıkarılır.",
+      "Bugünkü terim daha geniştir: **silahlı çatışma**."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yetki **sınırsız değildir**: Türkiye olguları **iyi niyetle** değerlendirir ve sonucu iki tarafa **eşit** uygular. Bu tespit Türkiye’yi savaşın tarafı **yapmaz**."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "m.19’daki “harb zamanı” **nesnel** şarttır, olguyla desteklenir. m.6 ve m.21 ise açıkça Türkiye’nin **kendi değerlendirmesine** bakar.",
+    "“Özel askerî operasyon” adı sonucu değiştirmez; yoksa her saldırgan yasaktan ad değiştirerek kurtulurdu."
+   ],
+   "kanca": "Ada değil, olguya bak.",
+   "sinav": "“Türkiye bir savaş bulunduğuna kendisi karar verebilir mi? Rusya’nın itirazını değerlendiriniz.” (Okul Pratiği 2 · Soru 1)",
+   "yokla": {
+    "q": "Savaş ilanı yoksa savaş nasıl anlaşılır?",
+    "c": "Karşılıklı silahlı çatışmadan ve bunun gösterdiği savaşma niyetinden."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Klasik anlayış** savaşı ilanla başlayan hukuki bir durum sayardı (1907 III. Lahey Sözleşmesi). 1949 Cenevre Sözleşmeleri’nin **ortak 2. maddesi** devletler arasındaki her silahlı çatışmayı kapsar; bir tarafın savaş hâlini tanımaması sonucu değiştirmez."
+    },
+    {
+     "t": "p",
+     "x": "**Karşı görüş**: 1936’daki “harb” ilan edilmiş savaştır; 2008 ve 2014 çatışmalarında m.19 işletilmemiştir. Baskın yaklaşım katılmaz: metin ilan aramaz, maddenin amacı savaşanların Boğazları kullanmasını önlemektir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-h2",
+     "ad": "Okul pratiği II · Soru 1"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Türkiye tehdit altında ya da savaşta: m.20–21",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Türkiye savaştaysa savaş gemilerinin geçişi tamamen onun takdirindedir; pek yakın savaş tehlikesinde de aynı yetkiyi gerekçe göstererek ve bildirerek kullanabilir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki ihtimal",
+     "sol": "Pek yakın savaş tehlikesi (m.21)",
+     "sag": "Türkiye savaşta (m.20)",
+     "sat": [
+      [
+       "Savaş gemisi",
+       "Türkiye m.20’yi uygulayabilir",
+       "Tamamen Türkiye’nin takdiri"
+      ],
+      [
+       "Dönüş hakkı",
+       "Var; tehlikeye yol açan devletin gemisine tanınmayabilir (m.21/2)",
+       "Yok; m.19 uygulanmaz"
+      ],
+      [
+       "Bildirim",
+       "Taraf devletlere ve Milletler Cemiyeti’ne (bugün BM)",
+       "Aranmaz"
+      ],
+      [
+       "Ticaret gemisi",
+       "Gündüz, gösterilen yoldan (m.6)",
+       "Düşmanınki yararlanamaz (m.5)"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**“Hissettim” demek yetmez**: karar **somut olgulara** dayanmalı ve ikna edici **gerekçe** gösterilmelidir. Hocanın örneği: sınırda asker yığılması ve karşılıklı taciz atışları.",
+      "**Bildirim usul şartıdır**: Türkiye **izin istemez**, haber verir.",
+      "Takdir **sınırsız değildir**; uluslararası hukuka uygun kullanılır (Kuran)."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Montrö m.20",
+     "b": "Türkiye savaşan taraf",
+     "x": "m.10–18 uygulanmaz; savaş gemilerinin geçişi tamamen Türk Hükûmeti’nin takdirindedir."
+    },
+    {
+     "m": "Montrö m.21",
+     "b": "Pek yakın savaş tehlikesi",
+     "x": "Türkiye kendisini böyle bir tehlike karşısında sayarsa m.20’yi uygulayabilir. Limanından ayrılmış gemi dönebilir; tehlikeye yol açan devletin gemisine bu hak tanınmayabilir. Karar taraflara bildirilir."
+    }
+   ],
+   "karistirma": [
+    "m.21’de ticaret gemisine Boğaz kapanmaz; yalnız gündüz ve gösterilen yol şartı gelir (m.6).",
+    "Türkiye savaşa girince fırkateyn m.19/4’e dayanamaz: m.19 yalnız Türkiye savaşan değilken uygulanır."
+   ],
+   "kanca": "Olgu → gerekçe → bildirim → takdir.",
+   "sinav": "“Türkiye kendisini pek yakın savaş tehlikesi altında görseydi ya da Rusya ile savaşa girseydi?” (Okul Pratiği 2 · Soru 4)",
+   "yokla": {
+    "q": "m.21’deki bildirim izin istemek midir?",
+    "c": "Hayır; usul şartıdır, Türkiye yalnız haber verir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**m.21/4**: Milletler Cemiyeti Konseyi üçte iki çoğunlukla, imzacı devletler de çoğunlukla önlemi haksız bulursa Türkiye önlemi kaldırmayı üstlenir. Cevabında önce hocanın dediğini yaz (bildirim usul şartıdır), sonra bunu ekle."
+    },
+    {
+     "t": "p",
+     "x": "**Milletler Cemiyeti artık yok**: Kuran, m.19’u anlatırken yerini Birleşmiş Milletler’in aldığını söyler. m.21’deki denetimin BM’ye geçip geçmediği tartışmalıdır; taraf devletlere bildirim her durumda sürer."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Gemi",
+      "Yakın tehlike",
+      "Rusya ile savaş"
+     ],
+     "sat": [
+      [
+       "“Bereket” (Panama)",
+       "Geçer, gündüz (m.6)",
+       "Düşmana yardım etmiyorsa gündüz geçer (m.5)"
+      ],
+      [
+       "Rus ticaret gemisi",
+       "Yalnız gündüz (m.6)",
+       "Hakkı yok (m.5)"
+      ],
+      [
+       "Rus fırkateyni",
+       "Döner; tehdit Rusya’dansa reddedilebilir (m.21/2)",
+       "Geçemez, düşman gemisi (m.20)"
+      ],
+      [
+       "Rus muhribi",
+       "Türkiye’nin takdiri",
+       "Geçemez"
+      ],
+      [
+       "Ukrayna mayın avlama gemileri",
+       "Türkiye’nin takdiri, tarafsızlık sınırıyla",
+       "Türkiye’nin takdiri (m.20)"
+      ]
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "deniz-h2",
+     "ad": "Okul pratiği II · Soru 4"
+    },
+    {
+     "p": "deniz-k3b",
+     "ad": "Türkiye savaşta ve tehdit altında"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 1",
+   "b": "b6",
+   "baslik": "Savaşın varlığına kim karar verir?",
+   "olay": "2022’de Rusya, Ukrayna’ya karşı geniş çaplı bir askerî harekâta başlar; Ukrayna silahla karşılık verir. Rusya buna “özel askerî operasyon” der. Türkiye taraf değildir. Türkiye yaşananların savaş olduğunu açıklar ve m.19’u uygulamaya başlar. Rusya, ortada savaş bulunmadığını ve Türkiye’nin buna karar veremeyeceğini ileri sürer.",
+   "sorular": [
+    {
+     "s": "Türkiye savaşın varlığına kendisi karar verebilir mi?",
+     "kural": "Montrö savaşı tanımlamaz, tespit edecek organ da göstermez. Komisyonun yetkileri Türkiye’ye geçmiştir; savaş gemisi kurallarını Türkiye uygular ve gözetir (m.24).",
+     "uygula": "m.19’u uygulayabilmek için şartının gerçekleşip gerçekleşmediğine bakmak zorunludur. Boğazlar Türk ülkesidir; tarafsız devlet de durumu kendisi nitelendirir.",
+     "sonuc": "Verebilir; olguları iyi niyetle değerlendirmesi ve sonucu iki tarafa eşit uygulaması gerekir.",
+     "dikkat": "Bu tespit Türkiye’yi savaşın tarafı yapmaz."
+    },
+    {
+     "s": "Rusya’nın itirazını değerlendir.",
+     "kural": "Nitelik, tarafın seçtiği ada değil olguya bağlıdır. İlan aranmaz; karşılıklı silahlı çatışma ve bunun gösterdiği savaşma niyeti (_animus belligerendi_) yeter.",
+     "uygula": "Geniş çaplı harekât ve silahlı karşılık vardır; bu bir sınır olayı değildir. “Operasyon” adı yasaktan kurtulma yolu olamaz.",
+     "sonuc": "İtiraz yerinde değildir.",
+     "dikkat": "Terimi de yaz: bugün “savaş” yerine daha geniş olan “silahlı çatışma” kullanılır."
+    }
+   ],
+   "akil": "Yetki m.24, ölçüt olgu ve niyet, itiraz yersiz."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 2",
+   "b": "b3",
+   "baslik": "“Bereket” ve Rus bayraklı ticaret gemisi",
+   "olay": "Rusya ile Ukrayna savaşmaktadır, Türkiye tarafsızdır. Odessa’da tahıl yükleyen Panama bayraklı ticaret gemisi “Bereket” Akdeniz’e çıkmak ister. Rusya, geminin durdurulmasını ve yükünün aranmasını talep eder. Aynı gün Rus bayraklı bir ticaret gemisi gece İstanbul Boğazı’ndan geçmek ister.",
+   "sorular": [
+    {
+     "s": "“Bereket” geçebilir mi, Rusya’nın talebi kabul edilir mi?",
+     "kural": "Türkiye tarafsızken ticaret gemisi, bayrağı ve yükü ne olursa olsun geçer (m.4). Sağlık denetimi dışında işlem yoktur (m.2, m.3). Savaşan devlet Boğazlarda arama yapamaz (m.19/5).",
+     "uygula": "Panama’nın taraf olmaması, tahılın Odessa’dan yüklenmesi önemsizdir. Rusya’nın isteği sözleşmede durdurma sebebi değildir. Talebi kabul etmek tarafsızlığı da zedeler.",
+     "sonuc": "Gemi geçer; durdurma ve arama talebi reddedilir. Rusya kendisi de arayamaz.",
+     "dikkat": "Boğazlarda somut bir suç olsaydı Türkiye kendi zabıta ve yargı yetkisini kullanabilirdi."
+    },
+    {
+     "s": "Rus bayraklı ticaret gemisi gece geçebilir mi?",
+     "kural": "m.19’daki yasak yalnız savaş gemileri içindir. m.4, m.2’deki “gündüz ve gece” serbestliğini sürdürür.",
+     "uygula": "Gemi savaşan devletin bayrağını taşısa da ticaret gemisidir. Gündüz şartı m.5 ve m.6’da vardır; Türkiye savaşta da yakın tehlikede de değildir.",
+     "sonuc": "Gece de geçer.",
+     "dikkat": "Türkiye herkese eşit uygulanan seyir güvenliği kuralı koyabilir."
+    }
+   ],
+   "akil": "Ticaret gemisi + tarafsız Türkiye = m.4: bayrak yok, yük yok, saat yok."
+  },
+  {
+   "id": "h3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "baslik": "Üç savaş gemisi talebi",
+   "olay": "Rusya ile Ukrayna savaşmaktadır, Türkiye tarafsızdır. Bağlama limanı Sivastopol olan ve savaş başladığında Akdeniz’de bulunan Rus fırkateyni limanına dönmek ister. Bağlama limanı Baltık’ta olan Rus muhribi Karadeniz’deki filoya katılmak ister. İngiltere’nin Ukrayna’ya devrettiği, Ukrayna bayraklı iki mayın avlama gemisi de Karadeniz’e geçmek ister.",
+   "sorular": [
+    {
+     "s": "Rus fırkateyni geçebilir mi?",
+     "kural": "Savaşan devletin savaş gemisine geçiş yasaktır (m.19/2). İstisna: bağlama limanından ayrı düşmüş gemi o limana dönebilir (m.19/4).",
+     "uygula": "Limanı Sivastopol’dür, savaş başlarken Akdeniz’dedir: ayrı düşmüştür ve dönmektedir.",
+     "sonuc": "Geçebilir.",
+     "dikkat": "Sivastopol tartışmasını tek cümleyle an; hoca limanı bağlama limanı kabul etti."
+    },
+    {
+     "s": "Rus muhribi geçebilir mi?",
+     "kural": "m.19/4 dönüş içindir, takviye için değildir. Madde devlete değil geminin kendi limanına bakar.",
+     "uygula": "Muhribin limanı Baltık’tadır; Karadeniz’e dönmez, filoya katılır. Rusya’nın kıyıdaş olması yetmez.",
+     "sonuc": "Geçemez.",
+     "dikkat": ""
+    },
+    {
+     "s": "Ukrayna’nın mayın avlama gemileri geçebilir mi?",
+     "kural": "Mayın avlama gemisi savaş gemisidir (Ek II). Yasak, saldırıya uğrayan tarafı da kapsar (m.19/2).",
+     "uygula": "Bayrak artık Ukrayna’nındır. Gemiler Karadeniz’deki bir limandan ayrılmamıştır, filoya yeni katılacaktır.",
+     "sonuc": "Geçemez.",
+     "dikkat": "Hâlâ İngiliz bayrağı taşısalardı m.19/1 ile geçebilirlerdi."
+    },
+    {
+     "s": "Savaş olmasaydı?",
+     "kural": "Barışta savaş gemileri bildirim, gündüz giriş ve tonaj sınırlarıyla geçer (m.10–18).",
+     "uygula": "İki devlet de Karadeniz’e kıyıdaştır; 30.000 ton ve 21 gün sınırı onlara uygulanmaz (m.18).",
+     "sonuc": "Dört gemi de geçebilirdi.",
+     "dikkat": "Bağlama limanının yeri barışta önemli değildir."
+    }
+   ],
+   "akil": "Dönen geçer, katılan geçemez; barışta hepsi geçer."
+  },
+  {
+   "id": "h4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b7",
+   "baslik": "İki varsayım: yakın tehlike ve savaş",
+   "olay": "Aynı olayda (a) Türkiye kendisini pek yakın bir savaş tehlikesi altında görür, (b) Türkiye Rusya ile savaşa girer.",
+   "sorular": [
+    {
+     "s": "a) Pek yakın savaş tehlikesinde ticaret ve savaş gemileri?",
+     "kural": "Ticaret gemisi gündüz ve gösterilen yoldan geçer (m.6). Savaş gemisinde Türkiye m.20’yi uygulayabilir (m.21/1); dönüş hakkı ve bildirim kuralı vardır (m.21/2–4).",
+     "uygula": "“Bereket” geçer; Rus ticaret gemisi gece giremez. Fırkateyn dönüş hakkına dayanabilir, ama tehdit Rusya’dan geliyorsa reddedilebilir. Muhrip ve mayın avlama gemileri Türkiye’nin takdirindedir.",
+     "sonuc": "Ticaret sürer, savaş gemisi Türkiye’nin takdirine kalır.",
+     "dikkat": "“Hissettim” yetmez: olgu ve gerekçe göster. Bildirim izin değil, usul şartıdır."
+    },
+    {
+     "s": "b) Türkiye Rusya ile savaşa girseydi?",
+     "kural": "Ticaret gemisi: düşman gemisi yararlanamaz; öbürleri düşmana yardım etmeden, gündüz geçer (m.5). Savaş gemisi: tamamen Türkiye’nin takdiri (m.20).",
+     "uygula": "Rus ticaret gemisi hakkını kaybeder. “Bereket” gündüz geçer, yükü kontrol edilebilir. Fırkateyn m.19/4’e dayanamaz. Ukrayna gemilerindeki yasak kalkar; izin Türkiye’nin takdiridir.",
+     "sonuc": "Türkiye’nin yetkisi en geniş hâlini alır.",
+     "dikkat": "m.19 yalnız Türkiye savaşan taraf değilken uygulanır."
+    }
+   ],
+   "akil": "Tehlikede gündüz ve bildirim; savaşta takdir Türkiye’nin."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b2",
+   "baslik": "Montrö’yü tek tabloda anlat",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Montrö’ye göre ticaret ve savaş gemilerinin geçişini dört zamana göre açıkla.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Zaman",
+       "Ticaret gemisi",
+       "Savaş gemisi"
+      ],
+      "sat": [
+       [
+        "Barış",
+        "Gündüz ve gece serbest (m.2)",
+        "Bildirim, gündüz, tonaj (m.10–18)"
+       ],
+       [
+        "Türkiye tarafsız",
+        "Barıştaki gibi (m.4)",
+        "Savaşana yasak, dönüş istisna (m.19)"
+       ],
+       [
+        "Türkiye savaşta",
+        "Düşmana yardım etmeyen, gündüz (m.5)",
+        "Türkiye’nin takdiri (m.20)"
+       ],
+       [
+        "Yakın tehlike",
+        "Gündüz, gösterilen yoldan (m.6)",
+        "Türkiye m.20’yi uygulayabilir, bildirir (m.21)"
+       ]
+      ]
+     },
+     "cevap": [
+      "İlke: geçiş serbestliği (m.1). Kurallar **geminin türüne** ve **zamana** göre değişir.",
+      "Karadeniz’e **kıyıdaş** devletler barışta savaş gemisi bakımından daha geniş haklıdır."
+     ]
+    }
+   ],
+   "akil": "2–4–5–6 ticaret, 10–18–19–20–21 savaş."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b1",
+   "baslik": "Montrö’nün egemenliğe etkisi",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Montrö, Türkiye’nin Boğazlar üzerindeki egemenliğini nasıl etkiler?",
+     "cevap": [
+      "Yalnız **geçiş ve ulaşım** konusunda sınırlar.",
+      "Askerden arındırılmış bölge ve Boğazlar Komisyonu kalktı; yetkiler Türkiye’ye geçti (m.24).",
+      "Zabıta ve yargı yetkisi, kirlenmeyi önleme ve trafik düzeni Türkiye’ye saklıdır; geçişin özüne dokunamaz.",
+      "Boğazlardaki limana uğrayan gemide sınırlama yoktur."
+     ],
+     "dikkat": "Transit geçiş uygulanmaz (BMDHS m.35/c)."
+    }
+   ],
+   "akil": "Yalnız geçişte sınır, gerisi Türkiye’nin."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 2 · Soru 1",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Rusya, Ukrayna’daki harekâtına “özel askerî operasyon” der; Ukrayna silahla karşılık vermektedir. Türkiye savaş bulunduğunu açıklayıp Montrö m.19’u uygular.",
+   "s": "Rusya’nın “savaş yok, Türkiye karar veremez” itirazını değerlendir.",
+   "c": [
+    {
+     "x": "İtiraz yersizdir. Montrö savaşı tanımlamaz ve organ göstermez; kuralları uygulayan ve gözeten Türkiye’dir (m.24). Nitelik, verilen ada değil karşılıklı silahlı çatışmaya ve bunun gösterdiği savaşma niyetine bağlıdır.",
+     "d": true,
+     "n": "Yetkiyi ve ölçütü ayrı ayrı gösterir."
+    },
+    {
+     "x": "İtiraz yersizdir. m.19, Türkiye’nin [[kendisini tehdit altında saymasına]] bakar; bu yüzden Türkiye hiçbir olgu göstermeden savaş bulunduğunu açıklayabilir ve kararı hiçbir devletin eleştirisine açık değildir.",
+     "d": false,
+     "n": "O ifade m.6 ve m.21’dedir. m.19’daki savaş nesnel şarttır, tespit olgulara dayanır."
+    },
+    {
+     "x": "İtiraz yerindedir. Savaş hukuki bir durumdur ve [[ancak taraflardan birinin savaş ilanıyla başlar]]. İlan yoksa m.19 işletilemez; Türkiye gemilere barış zamanı kurallarını uygulamayı sürdürmelidir.",
+     "d": false,
+     "n": "İlan aranmaz; olgulara ve savaşma niyetine bakılır."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 2 · Soru 2",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Rusya ile Ukrayna savaşmaktadır, Türkiye tarafsızdır. Panama bayraklı “Bereket” Odessa’dan tahıl yüklemiş, Akdeniz’e geçmektedir. Rusya geminin durdurulup yükünün aranmasını ister.",
+   "s": "Türkiye talebi yerine getirebilir mi?",
+   "c": [
+    {
+     "x": "Getirebilir. Yük savaşan bir devletin limanından alınmıştır ve [[tarafsız devlet savaşa giden kaynağı denetlemekle yükümlüdür]]. Yük tahıl çıkarsa gemi serbest bırakılır, silah çıkarsa gemiye el konulur.",
+     "d": false,
+     "n": "m.4 yük ayrımı yapmaz; savaşan tarafın isteği durdurma sebebi değildir."
+    },
+    {
+     "x": "Getiremez. Türkiye tarafsızken ticaret gemisi bayrağı ve yükü ne olursa olsun geçer (m.4); sağlık denetimi dışında işlem yapılmaz (m.2). Talebi kabul etmek tarafsızlığı da zedeler. Rusya da Boğazlarda arama yapamaz (m.19/5).",
+     "d": true,
+     "n": "Serbestliği, tarafsızlığı ve m.19/5’i birlikte yazar."
+    },
+    {
+     "x": "Getiremez. Ancak [[Rusya savaş gemisiyle “Bereket”i Boğazlarda kendisi durdurup arayabilir]]; çünkü savaşan devletin deniz savaşı hukukundan doğan ziyaret ve arama hakkı her yerde geçerlidir.",
+     "d": false,
+     "n": "m.19/5 savaşan devletin Boğazlarda arama ve el koymasını yasaklar."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Rusya ile Ukrayna savaşmaktadır, Türkiye tarafsızdır. Bağlama limanı Baltık’ta olan Rus muhribi, Karadeniz’deki Rus filosuna katılmak için Boğazlardan geçmek ister.",
+   "s": "Muhrip geçebilir mi?",
+   "c": [
+    {
+     "x": "Geçebilir. Rusya [[Karadeniz’e kıyıdaş olduğu için m.19’daki yasak ona uygulanmaz]]. Muhribin sekiz gün önce bildirimde bulunması ve Boğazlara gündüz girmesi yeterlidir; 21 gün sınırı da aranmaz.",
+     "d": false,
+     "n": "Kıyıdaşlık barışta önemlidir; savaşta yasağı kaldırmaz."
+    },
+    {
+     "x": "Geçemez. Rusya savaşan devlettir ve [[savaşan devletin savaş gemisi hiçbir hâlde Boğazlardan geçemez]]. Bu yüzden muhribin bağlama limanının nerede olduğuna ayrıca bakmaya gerek yoktur.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: bağlama limanına dönüş istisnası vardır (m.19/4)."
+    },
+    {
+     "x": "Geçemez. Savaşan devletin savaş gemisine geçiş yasaktır (m.19/2). Dönüş istisnası (m.19/4) geminin kendi bağlama limanı içindir. Muhrip dönmüyor, filoya katılıyor; Rusya’nın kıyıdaş olması yetmez.",
+     "d": true,
+     "n": "Yasağı yazar, istisnayı olayda eler."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "zor": 3,
+   "olay": "İngiltere iki mayın avlama gemisini Ukrayna’ya devretmiştir; gemiler Ukrayna bayrağı çekmektedir. Rusya ile Ukrayna savaşmakta, Türkiye tarafsız kalmaktadır. Gemiler Karadeniz’e geçmek ister.",
+   "s": "Türkiye geçişe izin vermeli midir?",
+   "c": [
+    {
+     "x": "Hayır. Mayın avlama gemisi savaş gemisidir ve bayrak savaşan Ukrayna’nındır; yasak saldırıya uğrayan tarafı da kapsar (m.19/2). Gemiler Karadeniz’deki bir limandan ayrılmamıştır, dönüş istisnası uygulanmaz.",
+     "d": true,
+     "n": "Gemi türü, bayrak ve dönüş basamaklarını tek tek kurar."
+    },
+    {
+     "x": "Evet. Mayın avlama savunma amaçlıdır; bu nedenle [[gemiler savaş gemisi sayılmaz ve m.4’teki ticaret gemisi serbestliğinden yararlanır]]. Yükleri ve bayrakları da bu sonucu değiştirmez.",
+     "d": false,
+     "n": "Donanmaya ait mayın avlama gemisi Ek II’ye göre küçük savaş gemisidir."
+    },
+    {
+     "x": "Evet. Ukrayna saldırıya uğrayan taraftır ve [[m.19’daki yasak yalnız saldıran devletin gemilerine yöneliktir]]. Türkiye meşru müdafaada bulunan devlete geçişi kapatırsa uluslararası hukuku ihlal eder.",
+     "d": false,
+     "n": "m.19 savaşanlar arasında ayrım yapmaz; iki tarafa da eşit uygulanır."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Türkiye ile komşu bir devlet arasında sınırda asker yığılması ve karşılıklı taciz atışları vardır. Türkiye kendisini pek yakın savaş tehlikesi altında sayarak savaş gemilerine Boğazları kapatır.",
+   "s": "Karar Montrö’ye uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur, fakat Türkiye önce [[Birleşmiş Milletler’den izin almalıdır]]. m.21’deki bildirim, önlemin yürürlüğe girmesi için onay istemek demektir; onay gelene kadar barış zamanı kuralları uygulanır.",
+     "d": false,
+     "n": "Bildirim usul şartıdır; izin istenmez, haber verilir."
+    },
+    {
+     "x": "Uygundur. Değerlendirme Türkiye’nindir (m.21) ve burada somut olgulara dayanır. Türkiye m.20’yi uygulayabilir, kararını taraflara bildirir. Limanından ayrı düşmüş gemilerin dönüş hakkını da gözetir.",
+     "d": true,
+     "n": "Takdiri, olguyu, bildirimi ve dönüş hakkını bir araya getirir."
+    },
+    {
+     "x": "Aykırıdır. Savaş gemilerine kapatma [[yalnız Türkiye’nin fiilen savaşa girdiği hâlde mümkündür]]. Savaş çıkmadıkça Türkiye savaş gemilerinden sekiz gün önce bildirim istemekle yetinmek zorundadır.",
+     "d": false,
+     "n": "m.21, pek yakın savaş tehlikesinde de m.20’nin uygulanmasına izin verir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Türkiye, Rusya ile savaşa girmiştir. Tarafsız Panama bayraklı bir ticaret gemisi gündüz Boğazlardan geçmek istemektedir; Rusya’ya yardım ettiğini gösteren bir bilgi yoktur.",
+   "s": "Gemi geçebilir mi?",
+   "c": [
+    {
+     "x": "Geçebilir. m.5’e göre Türkiye ile savaşan ülkeye ait olmayan gemi, düşmana yardım etmemek şartıyla gündüz ve gösterilen yoldan geçer. Türkiye savaş hukukuna dayanarak yükünü de kontrol edebilir.",
+     "d": true,
+     "n": "Doğru maddeyi, şartlarını ve kontrol yetkisini yazar."
+    },
+    {
+     "x": "Geçemez. Türkiye savaşa girince [[Montrö bütün gemiler bakımından askıya alınır]]; ticaret gemileri de m.20’deki takdire bağlıdır. Türkiye geminin bayrağına bakmadan geçişi reddedebilir.",
+     "d": false,
+     "n": "m.20 yalnız savaş gemileri içindir; ticaret gemisine m.5 uygulanır."
+    },
+    {
+     "x": "Geçebilir. Ticaret gemisi için [[m.2’deki gündüz ve gece serbestliği aynen sürer]]; Türkiye savaşta olsa bile gemiden yalnız sağlık denetimi isteyebilir, yükünü hiçbir gerekçeyle kontrol edemez.",
+     "d": false,
+     "n": "Bu, barış ve tarafsızlık kuralıdır. Savaşta m.5’in şartları ve yük kontrolü gelir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "zor": 3,
+   "tip": "degis",
+   "olay": "Rusya ile Ukrayna savaşmakta, Türkiye tarafsız kalmaktadır. Bağlama limanı Baltık’ta olan Rus muhribi Karadeniz’e geçmek ister.",
+   "s": "Temel olayda muhrip geçemez. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Ortada savaş yoktur.",
+     "d": true,
+     "n": "Değişir: barış zamanı kuralları uygulanır; bildirim yapar, gündüz geçer (m.10, 13)."
+    },
+    {
+     "x": "Muhribin bağlama limanı savaştan önce de Karadeniz’dedir ve gemi savaş başlarken Akdeniz’dedir.",
+     "d": true,
+     "n": "Değişir: ayrı düştüğü limana dönmektedir (m.19/4)."
+    },
+    {
+     "x": "Rusya, savaş başladıktan sonra muhribin kaydını Karadeniz’deki bir üsse alır.",
+     "d": false,
+     "n": "Aynı: gemi o limandan ayrı düşmemiştir; istisna dolanılmış olur."
+    },
+    {
+     "x": "Rusya, muhribin yalnız savunma için gideceğini bildirir.",
+     "d": false,
+     "n": "Aynı: m.19/2 amaca bakmaz."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b4",
+   "zor": 2,
+   "tip": "hata",
+   "olay": "",
+   "s": "Barış zamanında savaş gemileri için yazılan beş cümleden hangisi yanlış?",
+   "c": [
+    {
+     "x": "Geçişten 8 gün önce bildirim yapılır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Boğazlara gündüz girilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Aynı anda geçen yabancı kuvvet en çok 9 gemi ve 15.000 tondur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kıyıdaş devletlerin gemileri Karadeniz’de en çok 21 gün kalabilir.",
+     "d": true,
+     "n": "21 gün sınırı kıyıdaş olmayan devletler içindir (m.18)."
+    },
+    {
+     "x": "Kıyıdaş olmayan devletin denizaltısı geçemez.",
+     "d": false,
+     "n": ""
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "kaynak": "Okul Pratiği 1 · Soru 8 ve Okul Pratiği 2",
+   "b": "b1",
+   "zor": 2,
+   "tip": "test",
+   "olay": "Yabancı bir denizaltı, İstanbul Boğazı’ndan dalmış hâlde geçmek ister ve transit geçiş hakkına dayanır. Barış zamanıdır.",
+   "s": "Hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Geçer; transit geçişte denizaltı olağan biçimde, dalmış geçer",
+     "d": false,
+     "n": "Bu, BMDHS’nin uygulandığı boğazlar içindir."
+    },
+    {
+     "x": "Geçemez; Boğazlarda Montrö uygulanır ve denizaltı en azından su üstünde geçmek zorundadır",
+     "d": true,
+     "n": "Özel andlaşma transit geçişi dışlar (BMDHS m.35/c). Montrö m.12 denizaltıya yalnız kıyıdaş devlet için, su üstünde ve belirli amaçlarla izin verir."
+    },
+    {
+     "x": "Geçer; denizaltı ticaret gemisi gibi serbesttir",
+     "d": false,
+     "n": "Denizaltı savaş gemisidir."
+    },
+    {
+     "x": "Geçemez; barışta hiçbir savaş gemisi Boğazlardan geçemez",
+     "d": false,
+     "n": "Barışta savaş gemileri m.10–18 ile geçer."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 1",
+   "b": "b6",
+   "on": "Savaşın varlığına Türkiye kendisi karar verebilir mi?",
+   "arka": [
+    "Evet: Montrö savaşı tanımlamaz, organ göstermez.",
+    "Kuralları uygulayan ve gözeten Türkiye’dir (m.24).",
+    "Şart: olgulara dayan, iyi niyetli ol, iki tarafa eşit uygula."
+   ],
+   "hatirla": "Uygulayan tespit eder."
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 1",
+   "b": "b6",
+   "on": "Savaş ilanı yoksa savaş neye göre belirlenir?",
+   "arka": [
+    "**Karşılıklı silahlı çatışma** ve bunun gösterdiği **savaşma niyeti** (animus belligerendi).",
+    "Tarafın verdiği ad (“operasyon”) önemsiz."
+   ],
+   "hatirla": "Ada değil olguya bak."
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 1",
+   "b": "b6",
+   "on": "Türkiye’nin savaşı tespit etmesinin üç dayanağı?",
+   "arka": [
+    "m.24: Komisyonun yetkileri Türkiye’de.",
+    "Boğazlar üzerinde egemenlik.",
+    "Tarafsız devlet durumu kendisi nitelendirir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 2",
+   "b": "b3",
+   "on": "Türkiye tarafsızken savaşan devletin ticaret gemisi gece geçebilir mi?",
+   "arka": [
+    "Geçebilir (m.4, m.2).",
+    "m.19’daki yasak yalnız savaş gemileri içindir."
+   ],
+   "hatirla": "Bayrak yok, yük yok, saat yok."
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 2",
+   "b": "b3",
+   "on": "Savaşan devlet, Boğazdaki ticaret gemisinin aranmasını isterse?",
+   "arka": [
+    "Reddedilir: yalnız sağlık denetimi yapılır (m.2, m.3).",
+    "Kendisi de arayamaz (m.19/5).",
+    "Kabul etmek tarafsızlığı zedeler."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 2",
+   "b": "b3",
+   "on": "Türkiye savaşta değilken ticaret gemisi silah taşıyorsa aranır mı?",
+   "arka": [
+    "Hocaya göre hayır: yük önemsizdir (m.4).",
+    "Türkiye savaşan tarafsa ya da yakın tehlike varsa durum değişir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "on": "Savaşan devletin savaş gemisinde kural ve istisna?",
+   "arka": [
+    "Kural: geçiş yasak (m.19/2).",
+    "İstisna: ayrı düştüğü bağlama limanına dönüş (m.19/4).",
+    "Ayrıca ortak hareket ya da Türkiye’yi bağlayan yardım andlaşması."
+   ],
+   "hatirla": "Dönen geçer, katılan geçemez."
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "on": "Rus fırkateyni geçer, Rus muhribi geçemez. Fark nedir?",
+   "arka": [
+    "Fırkateyn Sivastopol’e **döner**.",
+    "Muhribin limanı Baltık’tır, filoya **katılır**.",
+    "Madde devlete değil geminin limanına bakar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "on": "Ukrayna’ya devredilen mayın avlama gemileri neden geçemez?",
+   "arka": [
+    "Savaş gemisidir (Ek II), bayrak savaşan devletindir.",
+    "Saldırıya uğrayan taraf olmak yasağı kaldırmaz.",
+    "Dönmüyor, filoya yeni katılıyor."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b5",
+   "on": "Gemiler hâlâ İngiliz bayrağı taşısaydı?",
+   "arka": [
+    "Geçebilirdi: İngiltere savaşan değildir (m.19/1).",
+    "Şartlar: bildirim, gündüz, tonaj ve 21 gün (m.10–18)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 3",
+   "b": "b4",
+   "on": "Savaş olmasaydı Rus ve Ukrayna gemileri geçer miydi?",
+   "arka": [
+    "Evet, m.10 ve m.13’e göre: 8 gün önce bildirim, gündüz giriş.",
+    "İki devlet kıyıdaş: 30.000 ton ve 21 gün uygulanmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b7",
+   "on": "Pek yakın savaş tehlikesinde Türkiye’nin yetkisi ve sınırları?",
+   "arka": [
+    "Savaş gemilerinde m.20’yi uygulayabilir (m.21).",
+    "Olgu ve gerekçe göster, bildir.",
+    "Ayrı düşmüş gemi dönebilir; tehdidi yaratan devletinki reddedilebilir (m.21/2)."
+   ],
+   "hatirla": "Hissettim yetmez."
+  },
+  {
+   "id": "k13",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b7",
+   "on": "m.21’deki bildirim ne işe yarar?",
+   "arka": [
+    "**Usul şartıdır**: izin istenmez, haber verilir.",
+    "Ek: m.21/4’teki iki çoğunluk oluşursa önlem kaldırılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b3",
+   "on": "Pek yakın savaş tehlikesinde ticaret gemisi?",
+   "arka": [
+    "Geçer: gündüz ve gösterilen yoldan (m.6).",
+    "Kılavuz zorunlu tutulabilir, ücret alınmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b3",
+   "on": "Türkiye Rusya ile savaşırsa ticaret gemileri?",
+   "arka": [
+    "Rus gemisi: serbestlikten yararlanamaz (m.5).",
+    "Öbürleri: düşmana yardım etmeden, gündüz; yük kontrol edilebilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Soru 4",
+   "b": "b7",
+   "on": "Türkiye savaşa girince fırkateyn m.19/4’e dayanabilir mi?",
+   "arka": [
+    "Hayır: m.19 yalnız Türkiye savaşan taraf değilken uygulanır.",
+    "m.20: takdir Türkiye’nin."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Sınav ipucu",
+   "b": "b2",
+   "on": "Montrö sorusunda her gemi için üç soru?",
+   "arka": [
+    "Ticaret mi, savaş gemisi mi?",
+    "Dört zamandan hangisi?",
+    "Savaş gemisiyse: savaşan mı, kıyıdaş mı, limanına mı dönüyor?"
+   ],
+   "hatirla": "Gemi – zaman – kim."
+  },
+  {
+   "id": "k18",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b1",
+   "on": "Türk Boğazları’nda neden transit geçiş uygulanmaz?",
+   "arka": [
+    "Özel andlaşma var: Montrö, 1936.",
+    "BMDHS m.35/c böyle rejimleri saklı tutar; Türkiye taraf da değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b1",
+   "on": "Montrö ile Lozan’a göre ne değişti?",
+   "arka": [
+    "Boğazlar Komisyonu kalktı, yetkiler Türkiye’ye geçti (m.24).",
+    "Askerden arındırılmış bölge kalktı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b4",
+   "on": "Montrö m.13: savaş gemisi kaç gün önce bildirir?",
+   "arka": [
+    "**8 gün**.",
+    "Kıyıdaş olmayana **15 gün** tavsiye edilir."
+   ],
+   "hatirla": "8 zorunlu, 15 tavsiye."
+  },
+  {
+   "id": "k21",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b4",
+   "on": "Kıyıdaş olmayan devletin Karadeniz’deki iki sınırı (m.18)?",
+   "arka": [
+    "Toplam 30.000 ton, en çok 45.000.",
+    "En çok 21 gün."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b4",
+   "on": "Denizaltı Boğazlardan geçebilir mi (m.12)?",
+   "arka": [
+    "Yalnız kıyıdaş devletinki: üssüne katılmak ya da onarım için.",
+    "Gündüz, su üstünde, tek başına."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "tur": "not",
+   "kaynak": "Ders notu · Montrö",
+   "b": "b2",
+   "on": "Donanmaya ait olmayan, tanıma uymayan gemi hangi rejimdedir?",
+   "arka": [
+    "Ticaret gemisi sayılır (m.7, m.8, Ek II)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
