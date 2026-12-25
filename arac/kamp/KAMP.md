@@ -99,3 +99,8 @@ Ayrıntı ve arayüz ilkeleri: MOTOR.md.
 Bir derse sonradan durak eklenirse id sona eklenir (d10, d11…), yeri `"sira"` ile verilir (ör. d5'ten sonra: `"sira":5.1`), ekrandaki numara `"no":"5b"` olur. `sira` varsa `konular` boş olabilir (kapsam sayımına girmez). Eski id'ler ve `no`'lar değişmez.
 
 Deniz d7 (Türk Boğazları ve Montrö, Okul Pratiği 2) `sira` 5.1 ile d5'ten sonra gelir. `yeni: 3` = Deniz okul pratiklerinin ders kaydıyla denetlenmiş dalgası.
+
+## Çizimler (25 Ara 2026)
+Şema tipi `cizim`: `{"t":"sema","tip":"cizim","cz":"duz-hat","ad":"…","svg":"<svg viewBox=\"0 0 340 H\" role=\"img\" aria-label=\"…\">…</svg>","adim":[{"b":"…","x":"…"}],"not":"…","pratik":{"ad":"Okul Pratiği 1 · Soru 1","x":"…","p":"deniz-h1"}}` (`adim`, `not`, `pratik` isteğe bağlı).
+SVG satır içidir ve 340 birim geniştir (telefonda ~326 px): yazı en az 13 birim, renk yalnız kamp.css'teki `.km-cz` sınıflarıyla (açık ve koyu tema). `data-k="2"` ya da `"4 5"` öğenin adımını söyler; satıra dokununca öteki adımlar soluklaşır. Hap olayında `"cz":"duz-hat"` cevaplar açılınca aynı çizimi gösterir.
+Deniz çizimleri `arac/kamp/cizim/deniz.py`'de üretilir, `python3 arac/kamp/cizim/yerlestir.py` ile d1–d7'ye yerleşir (yinelenebilir). `"dn"` alanı, nottaki kutu ya da çubuk görselin (paket/deniz-k*.fig.json) duyarlı karşılığını gösterir.

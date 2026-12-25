@@ -192,6 +192,45 @@
    "blocks": [
     {
      "t": "sema",
+     "tip": "cizim",
+     "cz": "kesit",
+     "ad": "Kıyıdan açığa: yandan kesit",
+     "svg": "<svg viewBox=\"0 0 340 282\" role=\"img\" aria-label=\"Kıyıdan açığa deniz alanlarının kesiti\"><rect class=\"z-hv\" x=\"0\" y=\"60\" width=\"134\" height=\"32\"/><text class=\"z-xm z-k\" x=\"100\" y=\"80\">hava sahası</text><path class=\"z-kr\" d=\"M0 70L22 74L30 92L38 196L340 218L340 254L0 254Z\"/><g data-k=\"1\"><path class=\"z-ic\" d=\"M30 92L66 92L66 198L38 196Z\"/><text class=\"z-xm z-b\" x=\"49\" y=\"124\">İçsu</text><g class=\"z-no\"><circle cx=\"50\" cy=\"144\" r=\"9\"/><text x=\"50\" y=\"148.3\">1</text></g></g><g data-k=\"2\"><path class=\"z-ks\" d=\"M66 92L134 92L134 203L66 198Z\"/><text class=\"z-xm z-b\" x=\"100\" y=\"124\">Karasuları</text><g class=\"z-no\"><circle cx=\"100\" cy=\"144\" r=\"9\"/><text x=\"100\" y=\"148.3\">2</text></g></g><g data-k=\"3\"><path class=\"z-bb\" d=\"M134 92L196 92L196 207.5L134 203Z\"/><text class=\"z-xm z-b\" x=\"165\" y=\"116\">Bitişik</text><text class=\"z-xm z-b\" x=\"165\" y=\"130\">bölge</text><g class=\"z-no\"><circle cx=\"165\" cy=\"148\" r=\"9\"/><text x=\"165\" y=\"152.3\">3</text></g></g><g data-k=\"4\"><path class=\"z-mb\" d=\"M196 92L282 92L282 214L196 207.5Z\"/><text class=\"z-xm z-b\" x=\"239\" y=\"116\">MEB</text><text class=\"z-xm z-b\" x=\"239\" y=\"130\">ilanla</text><g class=\"z-no\"><circle cx=\"239\" cy=\"148\" r=\"9\"/><text x=\"239\" y=\"152.3\">4</text></g></g><g data-k=\"6\"><path class=\"z-ad\" d=\"M282 92L340 92L340 218L282 214Z\"/><text class=\"z-xm z-b\" x=\"311\" y=\"116\">Açık</text><text class=\"z-xm z-b\" x=\"311\" y=\"130\">deniz</text><g class=\"z-no\"><circle cx=\"311\" cy=\"148\" r=\"9\"/><text x=\"311\" y=\"152.3\">6</text></g></g><g data-k=\"5\"><path class=\"z-yt\" d=\"M134 203L282 214L282 246L134 246Z\"/><text class=\"z-xm z-b\" x=\"200\" y=\"236\">Kıta sahanlığı</text><g class=\"z-no\"><circle cx=\"262\" cy=\"232\" r=\"9\"/><text x=\"262\" y=\"236.3\">5</text></g></g><g data-k=\"6\"><text class=\"z-xm z-b\" x=\"311\" y=\"238\">Saha</text></g><text class=\"z-xm z-b\" x=\"16\" y=\"120\">Kara</text><text class=\"z-xm z-k\" x=\"70\" y=\"238\">ülkenin yatağı</text><path class=\"z-es\" d=\"M66 12L66 198\"/><text class=\"z-xm z-w z-b\" x=\"62\" y=\"274\">esas hat</text><path class=\"z-es\" d=\"M66 262L66 254\"/><g data-k=\"2\"><path class=\"z-ol\" d=\"M66 48L134 48\"/><path class=\"z-ol\" d=\"M66 44L66 52\"/><path class=\"z-ol\" d=\"M134 44L134 52\"/><text class=\"z-xm z-k\" x=\"100\" y=\"43\">12 mil</text></g><g data-k=\"3\"><path class=\"z-ol\" d=\"M66 32L196 32\"/><path class=\"z-ol\" d=\"M66 28L66 36\"/><path class=\"z-ol\" d=\"M196 28L196 36\"/><text class=\"z-xm z-k\" x=\"131\" y=\"27\">24 mil</text></g><g data-k=\"4 5\"><path class=\"z-ol\" d=\"M66 16L282 16\"/><path class=\"z-ol\" d=\"M66 12L66 20\"/><path class=\"z-ol\" d=\"M282 12L282 20\"/><text class=\"z-xm z-k\" x=\"174\" y=\"11\">200 mil</text></g><path class=\"z-ke\" d=\"M134 48L134 203\"/><path class=\"z-ke\" d=\"M196 32L196 207\"/><path class=\"z-ke\" d=\"M282 16L282 246\"/></svg>",
+     "adim": [
+      {
+       "b": "İçsular",
+       "x": "Esas hattın kara tarafı. Tam egemenlik."
+      },
+      {
+       "b": "Karasuları",
+       "x": "En çok 12 mil. Egemenlik suya, yatağa ve hava sahasına uzanır; tek sınır zararsız geçiş."
+      },
+      {
+       "b": "Bitişik bölge",
+       "x": "24 mile kadar. Yalnız gümrük, maliye, göç, sağlık denetimi."
+      },
+      {
+       "b": "MEB",
+       "x": "İlan edilirse 12 milden 200 mile kadar: su, yatak ve toprak altındaki kaynaklar."
+      },
+      {
+       "b": "Kıta sahanlığı",
+       "x": "Yalnız yatak ve toprak altı. İlan gerekmez; dar uzantıda da 200 mil, geniş uzantıda en çok 350."
+      },
+      {
+       "b": "Açık deniz ve Saha",
+       "x": "Su serbesttir, gemi bayrak devletine bağlıdır. Yatak (Saha) insanlığın ortak mirasıdır."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · Soru 7",
+      "x": "A, MEB ilan etmedi. Bu yüzden 4 numara yok sayılır: 12 milden sonra su açık denizdir, yatak yine A’nın kıta sahanlığıdır.",
+      "p": "deniz-h1"
+     },
+     "not": "Ölçekli değildir. Bütün miller esas hattan sayılır."
+    },
+    {
+     "t": "sema",
      "tip": "olcek",
      "ad": "Esas hattan kaç mil?",
      "sat": [
@@ -349,6 +388,38 @@
     {
      "t": "ornek",
      "x": "Gemi 30. milde, devlet MEB ilan etmemiş. Bitişik bölge bitmiştir; su tabakası açık denizdir; yatakta ise kıta sahanlığı hakları sürer."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "dn": "dn001",
+     "ad": "Alanlar üç kümedir",
+     "kok": "Deniz alanları",
+     "dal": [
+      {
+       "b": "Ulusal yetki alanı",
+       "alt": [
+        "İçsular: tam egemenlik",
+        "Karasuları: egemenlik + zararsız geçiş"
+       ]
+      },
+      {
+       "b": "Fonksiyonel yetki alanı",
+       "x": "belli konularda yetki",
+       "alt": [
+        "Bitişik bölge: dört konu",
+        "Kıta sahanlığı: yatağın kaynakları",
+        "MEB: ekonomik egemen haklar"
+       ]
+      },
+      {
+       "b": "Ulusal yetki dışı",
+       "alt": [
+        "Açık deniz: serbestlik, bayrak devleti",
+        "Uluslararası deniz yatağı: insanlığın ortak mirası"
+       ]
+      }
+     ]
     }
    ],
    "notlar": [
@@ -372,6 +443,14 @@
    "onem": 3,
    "oz": "Normal esas hat en düşük cezir hattıdır; düz esas hat ancak girintili-çıkıntılı kıyıda ya da kıyı önünde ada dizisi varsa çizilir.",
    "blocks": [
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "iki-hat",
+     "ad": "Normal esas hat ve düz esas hat",
+     "svg": "<svg viewBox=\"0 0 340 222\" role=\"img\" aria-label=\"Solda kıyıyı izleyen normal esas hat, sağda adaları birleştiren düz esas hat\"><rect class=\"z-ad\" x=\"0\" y=\"24\" width=\"162\" height=\"186\" rx=\"8\"/><rect class=\"z-ad\" x=\"178\" y=\"24\" width=\"162\" height=\"186\" rx=\"8\"/><text class=\"z-xm z-b\" x=\"81\" y=\"15\">Normal</text><text class=\"z-xm z-b\" x=\"259\" y=\"15\">Düz</text><path class=\"z-ks\" d=\"M0 88L20 84L45 90L75 83L105 88L135 84L162 88L162 150L135 146L105 150L75 145L45 152L20 146L0 150Z\"/><path class=\"z-kr\" d=\"M0 150L20 146L45 152L75 145L105 150L135 146L162 150L162 210L0 210Z\"/><path class=\"z-sn\" d=\"M0 88L20 84L45 90L75 83L105 88L135 84L162 88\"/><path class=\"z-es\" d=\"M0 148L20 144L45 150L75 143L105 148L135 144L162 148\"/><text class=\"z-xm z-k\" x=\"81\" y=\"120\">karasuları</text><text class=\"z-xm z-a\" x=\"81\" y=\"76\">dış sınır</text><text class=\"z-xm z-w z-b\" x=\"81\" y=\"170\">en düşük</text><text class=\"z-xm z-w z-b\" x=\"81\" y=\"184\">cezir hattı</text><path class=\"z-ks\" d=\"M178 52L196 44L232 34L270 36L314 44L340 52L340 110L314 104L270 95L232 93L196 104L178 110Z\"/><path class=\"z-ic\" d=\"M178 110L196 104L232 93L270 95L314 104L340 110L340 152L316 132L300 160L284 126L266 166L250 130L232 172L216 126L202 168L190 128L178 150Z\"/><path class=\"z-kr\" d=\"M178 150L190 128L202 168L216 126L232 172L250 130L266 166L284 126L300 160L316 132L340 152L340 210L178 210Z\"/><ellipse class=\"z-kr\" cx=\"196\" cy=\"108\" rx=\"7\" ry=\"4.5\"/><ellipse class=\"z-kr\" cx=\"232\" cy=\"98\" rx=\"7\" ry=\"4.5\"/><ellipse class=\"z-kr\" cx=\"270\" cy=\"100\" rx=\"7\" ry=\"4.5\"/><ellipse class=\"z-kr\" cx=\"314\" cy=\"108\" rx=\"7\" ry=\"4.5\"/><path class=\"z-sn\" d=\"M178 52L196 44L232 34L270 36L314 44L340 52\"/><path class=\"z-es\" d=\"M178 110L196 104L232 93L270 95L314 104L340 110\"/><text class=\"z-xm z-k\" x=\"259\" y=\"74\">karasuları</text><text class=\"z-xm z-b\" x=\"259\" y=\"119\">içsu</text><text class=\"z-xm z-w z-b\" x=\"259\" y=\"194\">uç noktalar birleşir</text></svg>",
+     "not": "Düzgün kıyıda cezir hattı izlenir. Girintili ya da önünde ada dizisi olan kıyıda uygun noktalar düz çizgiyle birleştirilebilir; dış sınır da ona paralel kayar."
+    },
     {
      "t": "sema",
      "tip": "kars",
@@ -401,6 +480,44 @@
      "x": "Coğrafi şart seçimliktir: **derin girintili çıkıntılı kıyı** ya da kıyının hemen yakınında **ada dizisi**. Biri yeter (m.7/1)."
     },
     {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "duz-hat",
+     "ad": "Düz esas hattı adım adım çiz",
+     "svg": "<svg viewBox=\"0 0 340 290\" role=\"img\" aria-label=\"A devletinin girintili kuzey kıyısında düz esas hattın çizilmesi\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"340\" height=\"290\" rx=\"8\"/><g data-k=\"5\"><path class=\"z-ks\" d=\"M0 93.1L4 91.6L8 90.1L12 88.5L16 86.9L20 85.3L24 83.8L28 82.5L32 81.5L36 80.7L40 79.8L44 78.9L48 78.1L52 77.1L56 76.3L60 75.4L64 74.5L68 73.7L72 72.8L76 71.9L80 71.1L84 70.1L88 69.3L92 68.4L96 67.5L100 66.8L104 66.3L108 66L112 65.6L116 65.3L120 65L124 64.6L128 64.3L132 64L136 63.6L140 63.3L144 63L148 62.6L152 62.3L156 62L160 61.6L164 61.3L168 61L172 60.6L176 60.3L180 60L184 60L188 60.3L192 60.8L196 61.4L200 61.9L204 62.5L208 63.1L212 63.6L216 64.2L220 64.8L224 65.3L228 65.9L232 66.5L236 67L240 67.7L244 68.2L248 68.8L252 69.4L256 69.9L260 70.5L264 71.1L268 72L272 73L276 74L280 75L284 76L288 77L292 78L296 79L300 80L304 81L308 82L312 83L316 84L320 85L324 86L328 87.1L332 88.5L336 90.2L340 92L340 164L308 150L252 136L182 126L110 132L46 146L0 164Z\"/></g><g data-k=\"4 6\"><path class=\"z-ic\" d=\"M0 164L46 146L110 132L182 126L252 136L308 150L340 164L340 210L322 192L300 236L272 184L246 244L222 188L196 250L168 178L140 240L118 186L88 252L62 182L40 246L22 188L0 214Z\"/></g><path class=\"z-kr\" d=\"M0 214L22 188L40 246L62 182L88 252L118 186L140 240L168 178L196 250L222 188L246 244L272 184L300 236L322 192L340 210L340 290L0 290Z\"/><g data-k=\"1\"><path class=\"z-kc\" d=\"M0 214L22 188L40 246L62 182L88 252L118 186L140 240L168 178L196 250L222 188L246 244L272 184L300 236L322 192L340 210\"/><g class=\"z-no\"><circle cx=\"170\" cy=\"214\" r=\"9\"/><text x=\"170\" y=\"218.3\">1</text></g></g><ellipse class=\"z-kr\" cx=\"46\" cy=\"151\" rx=\"12\" ry=\"6\"/><ellipse class=\"z-kr\" cx=\"110\" cy=\"137\" rx=\"13\" ry=\"6\"/><ellipse class=\"z-kr\" cx=\"182\" cy=\"131\" rx=\"14\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"252\" cy=\"141\" rx=\"12\" ry=\"6\"/><ellipse class=\"z-kr\" cx=\"308\" cy=\"155\" rx=\"11\" ry=\"5\"/><ellipse class=\"z-kr\" cx=\"78\" cy=\"160\" rx=\"7\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"146\" cy=\"152\" rx=\"8\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"222\" cy=\"158\" rx=\"7\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"284\" cy=\"168\" rx=\"7\" ry=\"4\"/><g data-k=\"5\"><path class=\"z-sn\" d=\"M0 93.1L4 91.6L8 90.1L12 88.5L16 86.9L20 85.3L24 83.8L28 82.5L32 81.5L36 80.7L40 79.8L44 78.9L48 78.1L52 77.1L56 76.3L60 75.4L64 74.5L68 73.7L72 72.8L76 71.9L80 71.1L84 70.1L88 69.3L92 68.4L96 67.5L100 66.8L104 66.3L108 66L112 65.6L116 65.3L120 65L124 64.6L128 64.3L132 64L136 63.6L140 63.3L144 63L148 62.6L152 62.3L156 62L160 61.6L164 61.3L168 61L172 60.6L176 60.3L180 60L184 60L188 60.3L192 60.8L196 61.4L200 61.9L204 62.5L208 63.1L212 63.6L216 64.2L220 64.8L224 65.3L228 65.9L232 66.5L236 67L240 67.7L244 68.2L248 68.8L252 69.4L256 69.9L260 70.5L264 71.1L268 72L272 73L276 74L280 75L284 76L288 77L292 78L296 79L300 80L304 81L308 82L312 83L316 84L320 85L324 86L328 87.1L332 88.5L336 90.2L340 92\"/><path class=\"z-ol\" d=\"M216 64L216 131\"/><text class=\"z-xs z-k\" x=\"222\" y=\"102\">12 mil</text><g class=\"z-no\"><circle cx=\"300\" cy=\"60\" r=\"9\"/><text x=\"300\" y=\"64.3\">5</text></g><text class=\"z-xm z-a\" x=\"120\" y=\"48\">karasularının dış sınırı</text></g><g data-k=\"3\"><path class=\"z-es\" d=\"M0 164L46 146L110 132L182 126L252 136L308 150L340 164\"/><g class=\"z-no\"><circle cx=\"80\" cy=\"122\" r=\"9\"/><text x=\"80\" y=\"126.3\">3</text></g></g><g data-k=\"2\"><circle class=\"z-pt\" cx=\"46\" cy=\"146\" r=\"4\"/><circle class=\"z-pt\" cx=\"110\" cy=\"132\" r=\"4\"/><circle class=\"z-pt\" cx=\"182\" cy=\"126\" r=\"4\"/><circle class=\"z-pt\" cx=\"252\" cy=\"136\" r=\"4\"/><circle class=\"z-pt\" cx=\"308\" cy=\"150\" r=\"4\"/><g class=\"z-no\"><circle cx=\"110\" cy=\"112\" r=\"9\"/><text x=\"110\" y=\"116.3\">2</text></g></g><g data-k=\"4\"><text class=\"z-xm z-b\" x=\"198\" y=\"178\">içsu</text><g class=\"z-no\"><circle cx=\"228\" cy=\"174\" r=\"9\"/><text x=\"228\" y=\"178.3\">4</text></g></g><g data-k=\"6\"><path class=\"z-gr\" d=\"M109 166L122 166L128 170L122 174L109 174Z\"/><path class=\"z-kd\" d=\"M127 170L140 176\"/><g class=\"z-no\"><circle cx=\"98\" cy=\"168\" r=\"9\"/><text x=\"98\" y=\"172.3\">6</text></g></g><text class=\"z-xm z-b\" x=\"170\" y=\"280\">A’nın kuzey kıyısı</text></svg>",
+     "adim": [
+      {
+       "b": "Kıyıya bak",
+       "x": "Derin girintili kıyı **ya da** hemen önünde ada dizisi. Biri yeter (m.7/1); burada ikisi de var."
+      },
+      {
+       "b": "Noktaları seç",
+       "x": "En dıştaki adaların uçları. Yalnız cezirde görünen kayalık, üstünde fener gibi tesis yoksa nokta olmaz (m.7/4)."
+      },
+      {
+       "b": "Düz çizgiyle birleştir",
+       "x": "Kıyının genel yönünden belirgin sapma (m.7/3)."
+      },
+      {
+       "b": "İçerisi içsu",
+       "x": "Hattın kara tarafındaki sular içsudur (m.8/1)."
+      },
+      {
+       "b": "Dışa doğru ölç",
+       "x": "Karasularının 12 mili artık düz hattan başlar."
+      },
+      {
+       "b": "B’nin balıkçısı",
+       "x": "Bu su yeni içsu olduğu için **geçebilir** (m.8/2), ama **avlanamaz** (m.19/2-i)."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · Soru 1",
+      "x": "A’nın hattı uygundur, B’nin protestosu yersizdir. Sınavda bu altı adımı çizip yanına maddeleri yaz.",
+      "p": "deniz-h1"
+     }
+    },
+    {
      "t": "ul",
      "items": [
       "Kıyının **genel yönünden belirgin sapma** olmamalı; içerideki sular karaya yeterince bağlı olmalı (m.7/3).",
@@ -417,6 +534,13 @@
     {
      "t": "p",
      "x": "Düz çizgi çizilen öbür yerler: körfez ağzı, liman tesisleri, mercan resifleri (m.6), **nehir ağzı** (1958 m.13; BMDHS m.9: iki yakanın en düşük cezir noktaları arası), takımadalar."
+    },
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "duz-olur",
+     "ad": "Düz hat nerede çizilir, nerede çizilmez?",
+     "svg": "<svg viewBox=\"0 0 340 313\" role=\"img\" aria-label=\"Dört küçük örnek: girintili kıyı ve ada dizisi uygun; genel yönden sapma ve fenersiz cezir kayalığı uygun değil\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"164\" height=\"118\" rx=\"8\"/><path class=\"z-ic\" d=\"M24 52L24 52L52 50L92 50L130 52L164 54L164 100L24 100Z\"/><path class=\"z-kr\" d=\"M0 54L24 52L36 92L52 50L72 96L92 50L110 90L130 52L146 86L164 54L164 118L0 118Z\"/><path class=\"z-es\" d=\"M0 54L24 51L52 49L92 49L130 51L164 54\"/><path class=\"z-tk\" d=\"M140 20L144 25L153 14\"/><text class=\"z-xm z-k\" x=\"82\" y=\"134\">Derin girintili kıyı</text><text class=\"z-xm z-k\" x=\"82\" y=\"148\">(m.7/1)</text><rect class=\"z-ad\" x=\"176\" y=\"0\" width=\"164\" height=\"118\" rx=\"8\"/><path class=\"z-ic\" d=\"M176 58L204 44L240 38L280 40L316 46L340 58L340 90L176 90Z\"/><path class=\"z-kr\" d=\"M176 86L230 82L290 87L340 83L340 118L176 118Z\"/><ellipse class=\"z-kr\" cx=\"204\" cy=\"49\" rx=\"9\" ry=\"5\"/><ellipse class=\"z-kr\" cx=\"240\" cy=\"43\" rx=\"9\" ry=\"5\"/><ellipse class=\"z-kr\" cx=\"280\" cy=\"45\" rx=\"9\" ry=\"5\"/><ellipse class=\"z-kr\" cx=\"316\" cy=\"51\" rx=\"9\" ry=\"5\"/><path class=\"z-es\" d=\"M176 58L204 44L240 38L280 40L316 46L340 58\"/><path class=\"z-tk\" d=\"M316 18L320 23L329 12\"/><text class=\"z-xm z-k\" x=\"258\" y=\"134\">Kıyı önünde ada dizisi</text><text class=\"z-xm z-k\" x=\"258\" y=\"148\">(m.7/1)</text><rect class=\"z-ad\" x=\"0\" y=\"158\" width=\"164\" height=\"118\" rx=\"8\"/><path class=\"z-kr\" d=\"M0 244L60 240L110 245L164 241L164 276L0 276Z\"/><ellipse class=\"z-kr\" cx=\"112\" cy=\"186\" rx=\"10\" ry=\"5\"/><path class=\"z-kd\" d=\"M10 243L112 180L158 241\"/><path class=\"z-cr\" d=\"M138 170L150 182\"/><path class=\"z-cr\" d=\"M138 182L150 170\"/><text class=\"z-xm z-k\" x=\"82\" y=\"292\">Kıyının genel yönünden</text><text class=\"z-xm z-k\" x=\"82\" y=\"306\">sapıyor (m.7/3)</text><rect class=\"z-ad\" x=\"176\" y=\"158\" width=\"164\" height=\"118\" rx=\"8\"/><path class=\"z-kr\" d=\"M176 244L240 240L290 245L340 241L340 276L176 276Z\"/><ellipse class=\"z-cz\" cx=\"222\" cy=\"204\" rx=\"9\" ry=\"5\"/><path class=\"z-kd\" d=\"M184 243L222 199L250 240\"/><path class=\"z-cr\" d=\"M194 176L206 188\"/><path class=\"z-cr\" d=\"M194 188L206 176\"/><ellipse class=\"z-cz\" cx=\"296\" cy=\"204\" rx=\"9\" ry=\"5\"/><path class=\"z-fn\" d=\"M293 200L299 200L298 184L294 184Z\"/><circle class=\"z-pt\" cx=\"296\" cy=\"182\" r=\"3\"/><path class=\"z-es\" d=\"M262 242L296 199L332 241\"/><path class=\"z-tk\" d=\"M316 180L320 185L329 174\"/><text class=\"z-xm z-k\" x=\"258\" y=\"292\">Cezirde görünen kayalık</text><text class=\"z-xm z-k\" x=\"258\" y=\"306\">(fener varsa olur, m.7/4)</text></svg>"
     },
     {
      "t": "sema",
@@ -520,6 +644,40 @@
    "onem": 3,
    "oz": "Takımada esas hattını yalnız tamamı adalardan oluşan devlet çizebilir; içerideki sular içsu değil takımada suyudur.",
    "blocks": [
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "takimada",
+     "ad": "Takımada hattı: C çizer, A çizemez",
+     "svg": "<svg viewBox=\"0 0 340 334\" role=\"img\" aria-label=\"Üstte tamamı adalardan oluşan C devletinin takımada hattı, altta anakarası olan A devleti\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"340\" height=\"150\" rx=\"8\"/><g data-k=\"3\"><path class=\"z-ic\" d=\"M60 40L112 24L178 20L238 30L284 58L270 100L206 116L140 118L76 100L48 70Z\"/></g><ellipse class=\"z-kr\" cx=\"68\" cy=\"44\" rx=\"12\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"114\" cy=\"31\" rx=\"14\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"178\" cy=\"28\" rx=\"17\" ry=\"8\"/><ellipse class=\"z-kr\" cx=\"236\" cy=\"37\" rx=\"14\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"276\" cy=\"58\" rx=\"12\" ry=\"9\"/><ellipse class=\"z-kr\" cx=\"262\" cy=\"96\" rx=\"13\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"204\" cy=\"109\" rx=\"15\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"140\" cy=\"111\" rx=\"16\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"84\" cy=\"95\" rx=\"13\" ry=\"7\"/><ellipse class=\"z-kr\" cx=\"58\" cy=\"70\" rx=\"11\" ry=\"8\"/><ellipse class=\"z-kr\" cx=\"130\" cy=\"62\" rx=\"9\" ry=\"5\"/><ellipse class=\"z-kr\" cx=\"210\" cy=\"58\" rx=\"10\" ry=\"5\"/><ellipse class=\"z-kr\" cx=\"222\" cy=\"86\" rx=\"8\" ry=\"4\"/><g data-k=\"1 2\"><path class=\"z-es\" d=\"M60 40L112 24L178 20L238 30L284 58L270 100L206 116L140 118L76 100L48 70L60 40\"/></g><g data-k=\"1\"><circle class=\"z-pt\" cx=\"60\" cy=\"40\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"112\" cy=\"24\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"178\" cy=\"20\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"238\" cy=\"30\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"284\" cy=\"58\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"270\" cy=\"100\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"206\" cy=\"116\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"140\" cy=\"118\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"76\" cy=\"100\" r=\"3.4\"/><circle class=\"z-pt\" cx=\"48\" cy=\"70\" r=\"3.4\"/><g class=\"z-no\"><circle cx=\"24\" cy=\"24\" r=\"9\"/><text x=\"24\" y=\"28.3\">1</text></g><text class=\"z-xs z-b\" x=\"38\" y=\"140\">C devleti</text></g><g data-k=\"2\"><text class=\"z-xm z-w z-b\" x=\"314\" y=\"26\">en çok</text><text class=\"z-xm z-w z-b\" x=\"314\" y=\"40\">100 mil</text><g class=\"z-no\"><circle cx=\"318\" cy=\"56\" r=\"9\"/><text x=\"318\" y=\"60.3\">2</text></g></g><g data-k=\"3\"><text class=\"z-xm z-b\" x=\"156\" y=\"84\">takımada suyu</text><g class=\"z-no\"><circle cx=\"90\" cy=\"80\" r=\"9\"/><text x=\"90\" y=\"84.3\">3</text></g></g><rect class=\"z-ad\" x=\"0\" y=\"164\" width=\"340\" height=\"166\" rx=\"8\"/><path class=\"z-kr\" d=\"M0 164L340 164L340 208L260 216L170 206L80 217L0 208Z\"/><text class=\"z-xm z-b\" x=\"170\" y=\"190\">A: anakara</text><g data-k=\"5\"><circle class=\"z-ks\" cx=\"92\" cy=\"266\" r=\"38\"/><circle class=\"z-ks\" cx=\"172\" cy=\"272\" r=\"38\"/><circle class=\"z-ks\" cx=\"250\" cy=\"264\" r=\"38\"/></g><ellipse class=\"z-kr\" cx=\"92\" cy=\"266\" rx=\"18\" ry=\"10\"/><ellipse class=\"z-kr\" cx=\"172\" cy=\"272\" rx=\"19\" ry=\"10\"/><ellipse class=\"z-kr\" cx=\"250\" cy=\"264\" rx=\"18\" ry=\"10\"/><g data-k=\"4\"><path class=\"z-kd\" d=\"M72 262L92 254L172 260L250 252L270 262L254 278L172 284L90 278L72 262\"/><path class=\"z-cr\" d=\"M298 242L314 258\"/><path class=\"z-cr\" d=\"M298 258L314 242\"/><g class=\"z-no\"><circle cx=\"306\" cy=\"276\" r=\"9\"/><text x=\"306\" y=\"280.3\">4</text></g></g><g data-k=\"5\"><g class=\"z-no\"><circle cx=\"24\" cy=\"318\" r=\"9\"/><text x=\"24\" y=\"322.3\">5</text></g><text class=\"z-xs z-k\" x=\"38\" y=\"322\">her adanın kendi karasuları</text></g></svg>",
+     "adim": [
+      {
+       "b": "C: tamamı ada",
+       "x": "En dış adaların en dış noktalarını birleştirebilir (m.46–47)."
+      },
+      {
+       "b": "Sayılar",
+       "x": "Hat en çok 100 mil (hatların %3’ü 125’e kadar). Su/kara oranı 1:1 ile 9:1 arası."
+      },
+      {
+       "b": "İçerideki su",
+       "x": "İçsu değil, **takımada suyu** (m.49). Zararsız geçiş ve takımada yolundan geçiş var."
+      },
+      {
+       "b": "A: anakarası var",
+       "x": "Takımada devleti “tamamıyla” adalardan oluşur (m.46/a). A bu hattı yalnız güneydeki adaları için de çizemez."
+      },
+      {
+       "b": "A’nın adaları ne olur?",
+       "x": "Her adanın kendi karasuları vardır (m.121). Şartları varsa düz esas hat kuralına bakılır (m.7)."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · Soru 2",
+      "x": "A çizemez, C çizebilir. Yunanistan örneği de A gibidir: anakarası vardır.",
+      "p": "deniz-h1"
+     }
+    },
     {
      "t": "sema",
      "tip": "kars",
@@ -666,6 +824,14 @@
    "blocks": [
     {
      "t": "sema",
+     "tip": "cizim",
+     "cz": "korfez",
+     "ad": "Körfez testi: önce yarım daire, sonra 24 mil",
+     "svg": "<svg viewBox=\"0 0 340 324\" role=\"img\" aria-label=\"Dört örnek: körfez sayılan girinti, sayılmayan girinti, ağzı 24 milden geniş körfez, nehir ağzı\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"164\" height=\"124\" rx=\"8\"/><rect class=\"z-ic\" x=\"38\" y=\"32\" width=\"88\" height=\"80\"/><path class=\"z-kr\" d=\"M0 32L38 32C39.8 130.4 124.2 130.4 126 32L164 32V124H0Z\"/><path class=\"z-es\" d=\"M38 32L126 32\"/><path class=\"z-kd\" d=\"M38 32A44 44 0 0 0 126 32\"/><text class=\"z-xm z-w z-b\" x=\"76\" y=\"25\">ağız en çok 24 mil</text><text class=\"z-xm z-b\" x=\"82\" y=\"62\">içsu</text><path class=\"z-tk\" d=\"M142 16L146 21L155 10\"/><text class=\"z-xm z-k\" x=\"82\" y=\"140\">Alan yarım daireden</text><text class=\"z-xm z-k\" x=\"82\" y=\"154\">küçük değil: körfez</text><rect class=\"z-ad\" x=\"176\" y=\"0\" width=\"164\" height=\"124\" rx=\"8\"/><path class=\"z-kr\" d=\"M176 32L214 32C215.8 55.9 300.2 55.9 302 32L340 32V124H176Z\"/><path class=\"z-kd\" d=\"M214 32A44 44 0 0 0 302 32\"/><path class=\"z-ke\" d=\"M214 32L302 32\"/><path class=\"z-cr\" d=\"M318 10L330 22\"/><path class=\"z-cr\" d=\"M318 22L330 10\"/><text class=\"z-xm z-k\" x=\"258\" y=\"25\">ağız = çap</text><text class=\"z-xm z-r\" x=\"258\" y=\"100\">yarım daire</text><text class=\"z-xm z-k\" x=\"258\" y=\"140\">Alan yarım daireden</text><text class=\"z-xm z-k\" x=\"258\" y=\"154\">küçük: yalnız girinti</text><rect class=\"z-ad\" x=\"0\" y=\"164\" width=\"164\" height=\"124\" rx=\"8\"/><path class=\"z-kr\" d=\"M0 188L17 188L30 222L134 222L147 188L164 188L164 288L0 288Z\"/><path class=\"z-ad\" d=\"M17 188L30 222H134L147 188Z\"/><path class=\"z-ic\" d=\"M30 222H134C126 262 104 276 82 276C60 276 38 262 30 222Z\"/><path class=\"z-ke\" d=\"M17 188L147 188\"/><text class=\"z-xm z-k\" x=\"82\" y=\"181\">ağız 30 mil</text><path class=\"z-es\" d=\"M30 222L134 222\"/><text class=\"z-xm z-w z-b\" x=\"82\" y=\"215\">24 millik hat</text><text class=\"z-xm z-b\" x=\"82\" y=\"250\">içsu</text><text class=\"z-xm z-k\" x=\"82\" y=\"304\">Hat içeri çekilir:</text><text class=\"z-xm z-k\" x=\"82\" y=\"318\">en çok suyu kapatır</text><rect class=\"z-ad\" x=\"176\" y=\"164\" width=\"164\" height=\"124\" rx=\"8\"/><path class=\"z-kr\" d=\"M176 200L228 200L236 232L228 288L176 288Z\"/><path class=\"z-kr\" d=\"M340 200L286 200L278 232L286 288L340 288Z\"/><path class=\"z-ic\" d=\"M228 200L286 200L278 232L286 288L228 288L236 232Z\"/><path class=\"z-es\" d=\"M228 200L286 200\"/><text class=\"z-xm z-w z-b\" x=\"257\" y=\"192\">düz hat</text><text class=\"z-xm z-b\" x=\"257\" y=\"252\">nehir</text><text class=\"z-xm z-k\" x=\"258\" y=\"304\">Denize dökülen nehir:</text><text class=\"z-xm z-k\" x=\"258\" y=\"318\">iki yaka arası (m.9)</text></svg>",
+     "not": "Kural kıyısı tek devlete ait girintiler içindir (m.10). Tarihi körfezde ağız genişliğine bakılmaz."
+    },
+    {
+     "t": "sema",
      "tip": "karar",
      "ad": "Bu girinti içsu mu?",
      "adim": [
@@ -777,6 +943,47 @@
       "**Fonseca** (Nikaragua, Honduras, El Salvador; ağız 19 mil): Orta Amerika Adalet Divanı 1916’da tarihi körfez özelliği taşıdığını ve her kıyıdaşın hakkı bulunduğunu söyledi; ABD–Nikaragua andlaşmasına itirazı haklı buldu.",
       "**Akaba** (Mısır, Ürdün, İsrail, Suudi Arabistan): bölüşüm andlaşması yok, tarihi körfez iddiası da yok; normal kıyı kuralı uygulanmalı."
      ]
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": [
+      "dn021",
+      "dn011"
+     ],
+     "ad": "Körfez ağzı için kaç mil denildi?",
+     "sat": [
+      {
+       "b": "3 mil dönemi (iki katı)",
+       "n": 6,
+       "x": "6"
+      },
+      {
+       "b": "19. yüzyıl önerisi",
+       "n": 10,
+       "x": "10"
+      },
+      {
+       "b": "Komisyon 1955",
+       "n": 25,
+       "x": "25"
+      },
+      {
+       "b": "Komisyon 1956",
+       "n": 15,
+       "x": "15"
+      },
+      {
+       "b": "1958 ve 1982",
+       "n": 24,
+       "x": "24"
+      },
+      {
+       "b": "Libya’nın Sirte iddiası",
+       "n": 200,
+       "x": "~200"
+      }
+     ]
     }
    ],
    "notlar": [
@@ -801,6 +1008,36 @@
    "oz": "İçsular limanları, nehir ağızlarını ve tek devletle çevrili denizleri de kapsar; Kuran’a göre Marmara Türk iç denizidir.",
    "blocks": [
     {
+     "t": "sema",
+     "tip": "agac",
+     "dn": "dn009",
+     "ad": "İçsulara neler girer?",
+     "kok": "İçsular",
+     "dal": [
+      {
+       "b": "Esas hattın gerisi",
+       "x": "sınırı esas hat belirler",
+       "alt": [
+        "Normal esas hat",
+        "Düz esas hat"
+       ]
+      },
+      {
+       "b": "Körfezler",
+       "alt": [
+        "m.10 şartlarını taşıyan",
+        "Tarihi körfez"
+       ]
+      },
+      {
+       "b": "Limanlar"
+      },
+      {
+       "b": "Kapalı ve iç denizler"
+      }
+     ]
+    },
+    {
      "t": "tablo",
      "bas": [
       "Alan",
@@ -820,6 +1057,36 @@
        "Açık denize, genişliği karasularının **iki katını aşmayan** boğazla bağlı deniz (Azak). Karadeniz **1774** Küçük Kaynarca’ya kadar Osmanlı iç deniziydi"
       ]
      ]
+    },
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "liman",
+     "ad": "Liman: içsu nerede biter?",
+     "svg": "<svg viewBox=\"0 0 340 236\" role=\"img\" aria-label=\"Kıyıda mendirekleriyle bir liman, açıkta demir yeri ve yapay ada\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"340\" height=\"236\" rx=\"8\"/><path class=\"z-ks\" d=\"M0 114L4 114L8 114L12 114L16 114L20 114L24 114L28 114L32 114L36 114L40 107.1L44 100.7L48 95.5L52 91.2L56 87.5L60 84.3L64 81.5L68 79.1L72 77L76 75.3L80 73.8L84 72.6L88 71.3L92 70.2L96 68.9L100 67.7L104 66.5L108 65.3L112 64.1L116 62.9L120 61.7L124 60.5L128 59.3L132 58.1L136 56.9L140 55.7L144 54.5L148 53.3L152 52.1L156 50.9L160 49.7L164 48.5L168 47.3L172 46.1L176 44.9L180 43.7L184 42.4L188 41.2L192 40.1L196 38.8L200 37.8L204 37L208 36.4L212 36.1L216 36L220 36.1L224 36L228 36L232 36L236 36L240 36.1L244 36L248 36.1L252 36.4L256 37L260 37.8L264 38.8L268 40.1L272 41.7L276 43.5L280 45.6L284 48.1L288 51L292 54.3L296 58.2L300 62.7L304 68.2L308 75L312 84.3L316 108L320 114L324 114L328 114L332 114L336 114L340 114L340 186L0 186Z\"/><path class=\"z-ic\" d=\"M110 142L216 108L216 120L230 120L230 186L110 186Z\"/><rect class=\"z-kr\" x=\"0\" y=\"186\" width=\"340\" height=\"50\"/><rect class=\"z-ms\" x=\"96\" y=\"142\" width=\"14\" height=\"44\"/><path class=\"z-ms\" d=\"M230 186L244 186L244 108L216 108L216 120L230 120Z\"/><g data-k=\"1\"><path class=\"z-es\" d=\"M0 185L96 185L96 142L110 142L216 108L244 108L244 185L340 185\"/><g class=\"z-no\"><circle cx=\"152\" cy=\"114\" r=\"9\"/><text x=\"152\" y=\"118.3\">1</text></g></g><g data-k=\"2\"><path class=\"z-gm\" d=\"M187 168L200 168L206 172L200 176L187 176Z\"/><text class=\"z-xm z-b\" x=\"168\" y=\"156\">liman içi: içsu</text><g class=\"z-no\"><circle cx=\"140\" cy=\"172\" r=\"9\"/><text x=\"140\" y=\"176.3\">2</text></g></g><g data-k=\"3\"><rect class=\"z-dk\" x=\"56\" y=\"78\" width=\"52\" height=\"34\" rx=\"4\"/><text class=\"z-xm z-k\" x=\"82\" y=\"92\">demir</text><text class=\"z-xm z-k\" x=\"82\" y=\"106\">yeri</text><g class=\"z-no\"><circle cx=\"44\" cy=\"96\" r=\"9\"/><text x=\"44\" y=\"100.3\">3</text></g></g><g data-k=\"4\"><rect class=\"z-ms\" x=\"304\" y=\"12\" width=\"26\" height=\"15\"/><text class=\"z-xm z-k\" x=\"310\" y=\"42\">yapay ada</text><g class=\"z-no\"><circle cx=\"290\" cy=\"20\" r=\"9\"/><text x=\"290\" y=\"24.3\">4</text></g></g><path class=\"z-sn\" d=\"M0 114L4 114L8 114L12 114L16 114L20 114L24 114L28 114L32 114L36 114L40 107.1L44 100.7L48 95.5L52 91.2L56 87.5L60 84.3L64 81.5L68 79.1L72 77L76 75.3L80 73.8L84 72.6L88 71.3L92 70.2L96 68.9L100 67.7L104 66.5L108 65.3L112 64.1L116 62.9L120 61.7L124 60.5L128 59.3L132 58.1L136 56.9L140 55.7L144 54.5L148 53.3L152 52.1L156 50.9L160 49.7L164 48.5L168 47.3L172 46.1L176 44.9L180 43.7L184 42.4L188 41.2L192 40.1L196 38.8L200 37.8L204 37L208 36.4L212 36.1L216 36L220 36.1L224 36L228 36L232 36L236 36L240 36.1L244 36L248 36.1L252 36.4L256 37L260 37.8L264 38.8L268 40.1L272 41.7L276 43.5L280 45.6L284 48.1L288 51L292 54.3L296 58.2L300 62.7L304 68.2L308 75L312 84.3L316 108L320 114L324 114L328 114L332 114L336 114L340 114\"/><text class=\"z-xm z-b\" x=\"170\" y=\"214\">A’nın Liman kenti</text><text class=\"z-xs z-k\" x=\"22\" y=\"170\">karasuları</text></svg>",
+     "adim": [
+      {
+       "b": "Esas hat",
+       "x": "En dıştaki sürekli liman tesisi kıyıdan sayılır; hat oradan geçer (m.11)."
+      },
+      {
+       "b": "Liman içi",
+       "x": "İçsudur. “Deniz Yıldızı” burada yük boşaltırken kavga çıkarsa A’nın ceza yetkisi tamdır, m.27 aranmaz."
+      },
+      {
+       "b": "Demir yeri",
+       "x": "İçsu değil, karasuyudur (m.12)."
+      },
+      {
+       "b": "Yapay ada, açık deniz tesisi",
+       "x": "Liman tesisi sayılmaz; esas hattı ileri itmez."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · Soru 3",
+      "x": "Gemi 2 numaradadır: içsuda. Önce bunu yaz, sonra kaptanın “iç mesele” itirazını cevapla.",
+      "p": "deniz-h1"
+     }
     },
     {
      "t": "p",
@@ -1026,6 +1293,24 @@
      ]
     },
     {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": "dn012",
+     "ad": "Yabancı savaş gemisi içsuya kaç gün önceden izin ister?",
+     "sat": [
+      {
+       "b": "Savaş gemisi (m.13)",
+       "n": 15,
+       "x": "15 gün"
+      },
+      {
+       "b": "Nükleer savaş gemisi (m.22)",
+       "n": 30,
+       "x": "30 gün"
+      }
+     ]
+    },
+    {
      "t": "ul",
      "items": [
       "**270 s.** Denizde Zapt ve Müsadere Kanunu (1940).",
@@ -1139,7 +1424,8 @@
      "dikkat": "Yalnız “içsudur, balıkçılık A’nındır” yazma: hoca bu gerekçeyi **yanlış cevap** sayar. Engellenen şey zararsız geçişe giren bir faaliyet olsaydı protesto haklı olabilirdi. Ek bilgi: m.7/5 yalnız çizen devletin çıkarını gözetir, m.51/1 yalnız takımada suları içindir; 2016 Güney Çin Denizi kararı ispat ister."
     }
    ],
-   "akil": "Hat uygun → içsu → m.8/2 geçiş sürer → m.19/2-i balık zararlı → protesto yersiz."
+   "akil": "Hat uygun → içsu → m.8/2 geçiş sürer → m.19/2-i balık zararlı → protesto yersiz.",
+   "cz": "duz-hat"
   },
   {
    "id": "h2",
@@ -1171,7 +1457,8 @@
      "dikkat": "Savaş gemisi için izin tartışmasını an: baskın görüş izin aramaz; uymayan gemiden terk istenir (m.30)."
     }
    ],
-   "akil": "Anakara varsa takımada yok; C’de iki geçiş: 52 askıya alınır, 53 alınmaz."
+   "akil": "Anakara varsa takımada yok; C’de iki geçiş: 52 askıya alınır, 53 alınmaz.",
+   "cz": "takimada"
   },
   {
    "id": "h3",

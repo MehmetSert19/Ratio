@@ -255,8 +255,16 @@ function sema(m, bi) {
     return `<li><span class="km-sn">${i + 1}</span><div class="km-kq"><b>${mt(a.s)}</b><div class="km-kds">${dal('Evet', a.e, 'e')}${dal('Hayır', a.h, 'h')}</div></div></li>`; }).join('')}</ol>`;
   else if (m.tip === 'harita') h = `<div class="km-harita"><p class="km-kok">${mt(m.merkez)}</p><ul>${m.kol.map(k => `<li><b>${mt(k.b)}</b>${x(k.x)}</li>`).join('')}</ul></div>`;
   else if (m.tip === 'olcek') { const mx = Math.max(100 * (m.sat.every(s => /%/.test(s.x || '')) ? 1 : 0), ...m.sat.map(s => +s.n || 0)) || 1; h = `<ul class="km-olcek">${m.sat.map(s => `<li><span>${mt(s.b)}</span><span class="km-cubuk"><i style="width:${Math.max(1, (+s.n || 0) / mx * 100).toFixed(1)}%"></i></span><span class="tnum">${mt(s.x || s.n)}</span></li>`).join('')}</ul>`; }
+  else if (m.tip === 'cizim') h = cizim(m);
   return A + h + '</figure>';
 }
+/* çizim: satır içi SVG. adim[i] ↔ svg içindeki data-k="i+1" kümeleri; adıma dokununca ötekiler soluklaşır */
+function cizim(m) {
+  const L = arr(m.adim);
+  return `<div class="km-czk${L.length ? ' adimli' : ''}"><div class="km-cz">${m.svg}</div>${L.length ? `<div><p class="km-czi">Bir satıra dokun, çizimde yalnız o kalsın.</p><ol class="km-cza">${L.map((a, i) => `<li><button data-act="km-cz" data-i="${i + 1}" aria-pressed="false"><span class="km-czn">${i + 1}</span><span class="km-sg"><b>${mt(a.b)}</b><span class="km-sx">${mt(a.x)}</span></span></button></li>`).join('')}</ol></div>` : ''}</div>`
+    + (m.not ? `<p class="km-czy">${mt(m.not)}</p>` : '') + (m.pratik ? `<div class="km-czp"><a href="#konu-${esc(m.pratik.p)}">${mt(m.pratik.ad)}</a><p>${mt(m.pratik.x)}</p></div>` : '');
+}
+const cizimBul = (d, id) => { for (const o of (P[d] || {}).duraklar || []) for (const b of o.tekrar) for (const x of b.blocks.concat(arr(b.ayrinti))) if (x.cz === id) return x; return null; };
 function blok(b, i) {
   const bi = `data-bi="${i}"`;
   if (b.t === 'p') return `<p class="km-p" ${bi}>${mt(b.x)}</p>`;
@@ -318,7 +326,7 @@ function hapV(key, h, st) {
   const hepsi = n >= S2.length;
   const g = `<article class="km-hap${h.olay ? ' iki' : ''}"><div class="km-sol">${rozet(h)}<h2>${mt(h.baslik)}</h2>${olayV(h.olay)}</div>
     <div class="km-sag">${S2.map((s, i) => `<section class="km-hs${i < n ? ' acik' : ''}"><p class="km-hq">${S2.length > 1 ? `<span class="km-sn">${i + 1}</span>` : ''}<span>${mt(s.s)}</span></p>${i < n ? cv(s) + (s.dikkat ? `<p class="km-dik"><b>Dikkat</b> ${mt(s.dikkat)}</p>` : '') : i === n ? '<p class="km-kur">Önce cevabı kafanda kur: hangi kural, hangi şart, ne sonuç?</p>' : ''}</section>`).join('')}
-    ${hepsi && h.akil ? `<p class="km-akil"><span class="km-et">Akılda tut</span>${mt(h.akil)}</p>` : ''}${st.v ? `<p class="km-ys ${st.ok ? 'ok' : 'no'}">${ik(st.ok ? 'tik' : 'defter')}${st.ok ? 'Bildin.' : 'Yanlış defterine yazıldı; tekrar gelecek.'}</p>` : ''}</div></article>`;
+    ${hepsi && h.akil ? `<p class="km-akil"><span class="km-et">Akılda tut</span>${mt(h.akil)}</p>` : ''}${hepsi && h.cz ? (z => z ? sema(z) : '')(cizimBul(key.split('/')[0], h.cz)) : ''}${st.v ? `<p class="km-ys ${st.ok ? 'ok' : 'no'}">${ik(st.ok ? 'tik' : 'defter')}${st.ok ? 'Bildin.' : 'Yanlış defterine yazıldı; tekrar gelecek.'}</p>` : ''}</div></article>`;
   return { g, b: !hepsi ? `<button class="btn pri" data-act="km-goster" data-k="${key}">${S2.length > 1 ? `${n + 1}. cevabı göster` : 'Cevabı göster'}</button>` : st.v ? '' : `<button class="btn km-no" data-act="km-bil" data-k="${key}" data-v="0">Tekrar bak</button><button class="btn km-ok" data-act="km-bil" data-k="${key}" data-v="1">Bildim</button>` };
 }
 const hatali = (s, ac) => ac ? mt(s).replace(/\[\[(.+?)\]\]/g, '<span class="km-hata">$1</span>') : mt(s.replace(/\[\[|\]\]/g, ''));
@@ -560,7 +568,7 @@ function aIsinma(e, p, o, k, u) {
     <div class="km-ikili">${bol.length ? `<section><h3>Tekrarda dikkat et</h3><ul>${bol.map(b => `<li>${ik('goz')}<span>${mt(b.ad)}</span></li>`).join('')}</ul></section>` : ''}${iyi.length ? `<section class="ok"><h3>Bildiklerin</h3><ul>${iyi.map(b => `<li>${ik('tik')}<span>${mt(b.ad)}</span></li>`).join('')}</ul></section>` : ''}</div>`,
     b: '<button class="btn" data-act="km-w-bastan">Yeniden</button><button class="btn pri" data-act="km-adim" data-i="1">Hızlı tekrara geç</button>' };
 }
-const kelime = o => JSON.stringify(o).split(/\s+/).length;
+const kelime = o => JSON.stringify(o, (k, v) => k === 'svg' ? undefined : v).split(/\s+/).length;
 /* bölümün altındaki açılır ayrıntı: ayrıntılı notlardan gelenler ve asıl notun bağlantısı */
 function ayrintiV(b) {
   const A = arr(b.ayrinti), N = arr(b.notlar); if (!A.length && !N.length) return '';
@@ -793,7 +801,7 @@ const SES = { ac: false, dur: false, L: [], bi: 0, ci: 0, el: null, n: 0 };
 const HIZ = [1, 1.2, 1.4, .85];
 const okun = s => plain(s).replace(/\bT?MK\b/g, 'Medeni Kanun').replace(/\bT?BK\b/g, 'Borçlar Kanunu').replace(/\bTCK\b/g, 'Türk Ceza Kanunu').replace(/\bAY\b/g, 'Anayasa').replace(/\bm\.\s?(?=\d)/g, 'madde ').replace(/\bs\. K\./g, 'sayılı Kanun')
   .replace(/(\d+)\/(I{1,3}|IV|VI{0,3}|V)\b/g, (_, a, r) => `${a}, fıkra ${['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'].indexOf(r) + 1}`).replace(/≠/g, 'ile aynı değil:').replace(/→/g, ', ').replace(/_/g, ' ');
-const semaMetin = m => [m.ad].concat(m.tip === 'kars' ? m.sat.map(r => `${r[0]}: ${m.sol}, ${r[1]}; ${m.sag}, ${r[2]}`) : m.tip === 'karar' ? m.adim.map(a => `${a.s} Evetse: ${a.e}. Hayırsa: ${a.h}`) : m.tip === 'agac' ? m.dal.map(d => [d.b, d.x].concat(arr(d.alt)).filter(Boolean).join(', ')) : arr(m.adim || m.nokta || m.kol || m.sat).map(a => [a.z, a.b, a.x].filter(Boolean).join(', ')));
+const semaMetin = m => [m.ad].concat(m.tip === 'kars' ? m.sat.map(r => `${r[0]}: ${m.sol}, ${r[1]}; ${m.sag}, ${r[2]}`) : m.tip === 'karar' ? m.adim.map(a => `${a.s} Evetse: ${a.e}. Hayırsa: ${a.h}`) : m.tip === 'agac' ? m.dal.map(d => [d.b, d.x].concat(arr(d.alt)).filter(Boolean).join(', ')) : arr(m.adim || m.nokta || m.kol || m.sat).map(a => [a.z, a.b, a.x].filter(Boolean).join(', ')), m.not || [], m.pratik ? m.pratik.ad + '. ' + m.pratik.x : []);
 function bolumMetin(b) {
   const L = [b.ad, b.oz];
   const bl = X => X.forEach(x => { if (x.t === 'p' || x.t === 'ornek') L.push(x.x); else if (x.items) L.push(...x.items); else if (x.t === 'tablo') x.sat.forEach(r => L.push(r.map((c, i) => i ? x.bas[i] + ': ' + c : c).join(', '))); else if (x.t === 'sema') L.push(...semaMetin(x)); });
@@ -891,6 +899,11 @@ Object.assign(ACT, {
   'km-perde-ac': el => { const L = [...document.querySelectorAll('.km-metin strong')], ac = L.some(s => !s.classList.contains('ac')); L.forEach(s => s.classList.toggle('ac', ac)); el.textContent = ac ? 'Hepsini kapat' : 'Hepsini aç'; },
   'km-onemli': () => { const u = uD(); u.on = u.on ? 0 : 1; if (SES.ac) sesKapat(); ciz(); },
   'km-madde': el => { const k = el.closest('.km-kanun'), i = +el.dataset.i, ac = el.getAttribute('aria-expanded') !== 'true'; k.querySelectorAll('[data-act="km-madde"]').forEach((b, j) => b.setAttribute('aria-expanded', ac && j === i)); k.querySelectorAll('.km-mx').forEach((x, j) => { x.hidden = !(ac && j === i); }); },
+  'km-cz': el => {
+    const ac = el.getAttribute('aria-pressed') !== 'true', f = el.closest('.km-sema'), n = el.dataset.i;
+    f.querySelectorAll('[data-act="km-cz"]').forEach(b => b.setAttribute('aria-pressed', ac && b === el));
+    f.querySelectorAll('.km-cz [data-k]').forEach(g => g.classList.toggle('soluk', ac && !g.dataset.k.split(' ').includes(n)));
+  },
   'km-fig': el => K.figZoom(el.dataset.i, el, el.dataset.p, el.dataset.cap),
   'km-dinle': () => SES.ac ? sesKapat() : sesBasla(),
   'km-ses': el => { const v = el.dataset.v; if (v === 'kapat') return sesKapat(); if (v === 'dur') { SES.dur = !SES.dur; if (SES.dur) { SES.n++; speechSynthesis.cancel(); } else sesOku(); } else if (v === 'hiz') { U.hiz = HIZ[(HIZ.indexOf(U.hiz || 1) + 1) % HIZ.length]; uiYaz(); if (!SES.dur) sesOku(); } else { SES.bi = Math.max(0, Math.min(SES.L.length - 1, SES.bi + (v === 'ileri' ? 1 : -1))); SES.ci = 0; SES.dur = false; sesOku(true); } sesCiz(); },

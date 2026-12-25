@@ -199,6 +199,29 @@
    "blocks": [
     {
      "t": "sema",
+     "tip": "cizim",
+     "cz": "bitisik",
+     "ad": "Önleme mi, cezalandırma mı?",
+     "svg": "<svg viewBox=\"0 0 340 224\" role=\"img\" aria-label=\"Bitişik bölgede kıyıya gelen gemide önleme, kıyıdan kaçan gemide cezalandırma\"><rect class=\"z-ad\" x=\"0\" y=\"24\" width=\"340\" height=\"176\" rx=\"8\"/><rect class=\"z-kr\" x=\"0\" y=\"24\" width=\"50\" height=\"176\"/><rect class=\"z-ks\" x=\"50\" y=\"24\" width=\"100\" height=\"176\"/><rect class=\"z-bb\" x=\"150\" y=\"24\" width=\"100\" height=\"176\"/><path class=\"z-es\" d=\"M50 24L50 200\"/><path class=\"z-sn\" d=\"M150 24L150 200\"/><path class=\"z-ke\" d=\"M250 24L250 200\"/><text class=\"z-xm z-b\" x=\"25\" y=\"116\">A</text><text class=\"z-xm z-b\" x=\"100\" y=\"42\">karasuları</text><text class=\"z-xm z-b\" x=\"200\" y=\"42\">bitişik bölge</text><text class=\"z-xm z-b\" x=\"296\" y=\"42\">açık deniz</text><text class=\"z-xm z-k\" x=\"50\" y=\"16\">0</text><text class=\"z-xm z-k\" x=\"150\" y=\"16\">12 mil</text><text class=\"z-xm z-k\" x=\"250\" y=\"16\">24 mil</text><g data-k=\"1\"><path class=\"z-yl\" d=\"M330 86L164 86\"/><path class=\"z-ylu\" d=\"M158 86L165.2 89.5L165.2 82.5Z\"/><path class=\"z-gm\" d=\"M226 90L213 90L207 86L213 82L226 82Z\"/><g class=\"z-no\"><circle cx=\"217\" cy=\"66\" r=\"9\"/><text x=\"217\" y=\"70.3\">1</text></g><text class=\"z-xm z-a z-b\" x=\"200\" y=\"106\">geliyor: önle</text></g><g data-k=\"2\"><path class=\"z-yr\" d=\"M74 156L236 156\"/><path class=\"z-yru\" d=\"M242 156L234.8 152.5L234.8 159.5Z\"/><path class=\"z-gr\" d=\"M187 152L200 152L206 156L200 160L187 160Z\"/><path class=\"z-cr\" d=\"M63 151L73 161\"/><path class=\"z-cr\" d=\"M63 161L73 151\"/><text class=\"z-xm z-r\" x=\"100\" y=\"142\">ihlal burada</text><g class=\"z-no\"><circle cx=\"196\" cy=\"136\" r=\"9\"/><text x=\"196\" y=\"140.3\">2</text></g><text class=\"z-xm z-r z-b\" x=\"200\" y=\"178\">kaçıyor:</text><text class=\"z-xm z-r z-b\" x=\"200\" y=\"192\">cezalandır</text></g></svg>",
+     "adim": [
+      {
+       "b": "Önleme (m.33/1-a)",
+       "x": "İhlal henüz olmadı. Durdur, ara, geri çevir; baskın görüşe göre tutuklama yok."
+      },
+      {
+       "b": "Cezalandırma (m.33/1-b)",
+       "x": "İhlal ülkede, içsuda ya da karasularında işlendi, gemi kaçıyor. Yakala ve ceza ver."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · Soru 7-a",
+      "x": "“Mavi Martı” 20. milde, kaçak sigarayla kıyıya ilerliyor: 1 numara. A durdurup denetler; ihlal henüz karasularında işlenmedi.",
+      "p": "deniz-h1"
+     },
+     "not": "Yalnız dört konu: gümrük, maliye, göç, sağlık."
+    },
+    {
+     "t": "sema",
      "tip": "kars",
      "ad": "İki yetki (m.33/1)",
      "sol": "Önleme (a)",
@@ -340,6 +363,39 @@
      ]
     },
     {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": "dn059",
+     "ad": "Bitişik bölge kaç mil oldu?",
+     "sat": [
+      {
+       "b": "Türkiye 1926, gümrük",
+       "n": 4,
+       "x": "4 mil"
+      },
+      {
+       "b": "Osmanlı 1914, güvenlik",
+       "n": 6,
+       "x": "6 mil"
+      },
+      {
+       "b": "ABD 1799",
+       "n": 12,
+       "x": "12 mil"
+      },
+      {
+       "b": "1958 m.24, en çok",
+       "n": 12,
+       "x": "12 mil"
+      },
+      {
+       "b": "1982 m.33, en çok",
+       "n": 24,
+       "x": "24 mil"
+      }
+     ]
+    },
+    {
      "t": "ul",
      "items": [
       "Tarihçe: İngiltere’nin **1736**’dan sonraki _Hovering Acts_ kanunları; ABD 1799 kanunu (12 mil); içki kaçakçılığına karşı _Liquor Treaties_.",
@@ -436,6 +492,46 @@
     {
      "t": "p",
      "x": "**Türkiye**: 2 Mayıs 1949 tarihli **5383 sayılı** Gümrük Kanunu gümrük sınırını siyasi sınırla birleştirince 1926 bölgesi ortadan kalktı."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "dn": "dn060",
+     "ad": "Bitişik bölge tek bakışta",
+     "kok": "Bitişik bölge",
+     "dal": [
+      {
+       "b": "Gelişim",
+       "alt": [
+        "Hovering Acts (1736–1876)",
+        "ABD 1799 Kanunu, 1804 kararı",
+        "1958 m.24, 1982 m.33"
+       ]
+      },
+      {
+       "b": "Rejim",
+       "x": "statüsü açık deniz",
+       "alt": [
+        "Gümrük, maliye, sağlık, göç",
+        "Önleme ve cezalandırma"
+       ]
+      },
+      {
+       "b": "Arkeolojik bölge",
+       "x": "m.303/2",
+       "alt": [
+        "Deniz dibindeki nesneler"
+       ]
+      },
+      {
+       "b": "Türkiye",
+       "alt": [
+        "1926: 4 mil gümrük",
+        "1964: 476 s. K., balıkçılık",
+        "Bugün bitişik bölge yok"
+       ]
+      }
+     ]
     }
    ],
    "notlar": [
@@ -479,6 +575,28 @@
        "Hakkaniyete uygun çözüm için anlaşma (**m.83**)"
       ]
      ]
+    },
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "ks-sinir",
+     "ad": "Kıta sahanlığı nereye kadar?",
+     "svg": "<svg viewBox=\"0 0 340 330\" role=\"img\" aria-label=\"Üstte dar uzantı: 200 mil; altta geniş uzantı: 350 mil ya da 2500 metre derinlikten 100 mil\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"340\" height=\"144\" rx=\"8\"/><path class=\"z-kr\" d=\"M0 34H36L40 52C66 54 74 58 82 70C96 92 104 112 130 118L340 124V144H0Z\"/><path class=\"z-yt\" d=\"M45.6 52C66 54 74 58 82 70C96 92 104 112 130 118L196.0 120.6V136H45.6Z\"/><text class=\"z-xs z-b\" x=\"6\" y=\"16\">Dar uzantı</text><g data-k=\"1\"><path class=\"z-sn\" d=\"M196 26L196 136\"/><text class=\"z-xm z-a z-b\" x=\"196\" y=\"20\">en az 200 mil</text><g class=\"z-no\"><circle cx=\"228\" cy=\"66\" r=\"9\"/><text x=\"228\" y=\"70.3\">1</text></g></g><text class=\"z-xs z-k\" x=\"122\" y=\"74\">uzantı</text><text class=\"z-xs z-k\" x=\"122\" y=\"88\">biter</text><path class=\"z-ol\" d=\"M128 92L112 108\"/><rect class=\"z-ad\" x=\"0\" y=\"158\" width=\"340\" height=\"172\" rx=\"8\"/><path class=\"z-kr\" d=\"M0 192H36L40 208L160 218C194 224 214 252 236 268C262 284 290 291 316 292L340 293V330H0Z\"/><path class=\"z-yt\" d=\"M45.6 208.5L160 218C194 224 214 252 236 268C262 284 290 291 316 292V320H45.6Z\"/><text class=\"z-xs z-b\" x=\"6\" y=\"174\">Geniş uzantı</text><path class=\"z-ke\" d=\"M196 184L196 320\"/><text class=\"z-xm z-k\" x=\"196\" y=\"180\">200</text><g data-k=\"2\"><path class=\"z-cr2\" d=\"M316 184L316 320\"/><text class=\"z-xe z-r z-b\" x=\"336\" y=\"180\">en çok 350 mil</text><g class=\"z-no\"><circle cx=\"316\" cy=\"210\" r=\"9\"/><text x=\"316\" y=\"214.3\">2</text></g></g><g data-k=\"3\"><path class=\"z-ke\" d=\"M0 256L340 256\"/><text class=\"z-xs z-k\" x=\"6\" y=\"251\">2500 m</text><path class=\"z-ol\" d=\"M221 256L221 312\"/><circle class=\"z-pt\" cx=\"221\" cy=\"256\" r=\"4\"/><path class=\"z-yy\" d=\"M221 308L295 308\"/><path class=\"z-yyu\" d=\"M301 308L293.8 304.5L293.8 311.5Z\"/><text class=\"z-xe z-g z-b\" x=\"214\" y=\"304\">+100 mil</text><g class=\"z-no\"><circle cx=\"246\" cy=\"240\" r=\"9\"/><text x=\"246\" y=\"244.3\">3</text></g></g></svg>",
+     "adim": [
+      {
+       "b": "Her durumda 200 mil",
+       "x": "Doğal uzantı daha kısa olsa bile (m.76). İlan gerekmez."
+      },
+      {
+       "b": "Uzantı genişse 350 mil",
+       "x": "Esas hattan en çok 350 mil"
+      },
+      {
+       "b": "ya da 2500 m + 100 mil",
+       "x": "2500 metre derinlik hattından en çok 100 mil."
+      }
+     ],
+     "not": "1958 ölçütü başkaydı: 200 **metre** derinlik ya da işletilebilirlik. Metre ile mili karıştırma."
     },
     {
      "t": "ul",
@@ -587,6 +705,14 @@
    "oz": "Sınır anlaşmayla, hakça ilkelere göre ve bütün ilgili durumlar gözetilerek çizilir; eşit uzaklık örf-adet kuralı değildir.",
    "blocks": [
     {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "ada-etki",
+     "ad": "Ters taraftaki ada sınırı ne kadar kaydırır?",
+     "svg": "<svg viewBox=\"0 0 340 424\" role=\"img\" aria-label=\"A devletinin B kıyısına yakın adası: tam etki, kısmi etki ve etkisiz\"><rect class=\"z-bb\" x=\"0\" y=\"0\" width=\"340\" height=\"132\" rx=\"8\"/><rect class=\"z-kr\" x=\"0\" y=\"0\" width=\"340\" height=\"22\"/><rect class=\"z-kr2\" x=\"0\" y=\"110\" width=\"340\" height=\"22\"/><text class=\"z-xm z-b\" x=\"18\" y=\"15\">A</text><text class=\"z-xm z-b\" x=\"18\" y=\"125\">B</text><path class=\"z-ke\" d=\"M0 66L340 66\"/><path class=\"z-kdc\" d=\"M0 66H124C156 66 164 103 200 103C236 103 244 66 276 66H340\"/><ellipse class=\"z-kr\" cx=\"200\" cy=\"92\" rx=\"9\" ry=\"5\"/><text class=\"z-xm z-k\" x=\"200\" y=\"81\">A’nın adası</text><text class=\"z-xm z-b\" x=\"176\" y=\"15\">Tam etki</text><text class=\"z-xm z-k\" x=\"176\" y=\"125\">B’nin önü kapanır</text><rect class=\"z-bb\" x=\"0\" y=\"146\" width=\"340\" height=\"132\" rx=\"8\"/><rect class=\"z-kr\" x=\"0\" y=\"146\" width=\"340\" height=\"22\"/><rect class=\"z-kr2\" x=\"0\" y=\"256\" width=\"340\" height=\"22\"/><text class=\"z-xm z-b\" x=\"18\" y=\"161\">A</text><text class=\"z-xm z-b\" x=\"18\" y=\"271\">B</text><path class=\"z-ke\" d=\"M0 212L340 212\"/><circle class=\"z-ks\" cx=\"200\" cy=\"238\" r=\"14\"/><circle class=\"z-snd\" cx=\"200\" cy=\"238\" r=\"14\"/><path class=\"z-sn\" d=\"M0 212H124C156 212 164 221 200 221C236 221 244 212 276 212H340\"/><ellipse class=\"z-kr\" cx=\"200\" cy=\"238\" rx=\"9\" ry=\"5\"/><text class=\"z-xs z-k\" x=\"222\" y=\"238\">A’nın adası</text><text class=\"z-xm z-b\" x=\"176\" y=\"161\">Kısmi etki</text><text class=\"z-xm z-k\" x=\"176\" y=\"271\">Kerkennah: Tunus–Libya, 1982</text><rect class=\"z-bb\" x=\"0\" y=\"292\" width=\"340\" height=\"132\" rx=\"8\"/><rect class=\"z-kr\" x=\"0\" y=\"292\" width=\"340\" height=\"22\"/><rect class=\"z-kr2\" x=\"0\" y=\"402\" width=\"340\" height=\"22\"/><text class=\"z-xm z-b\" x=\"18\" y=\"307\">A</text><text class=\"z-xm z-b\" x=\"18\" y=\"417\">B</text><path class=\"z-ke\" d=\"M0 358L340 358\"/><circle class=\"z-ks\" cx=\"200\" cy=\"384\" r=\"16\"/><circle class=\"z-snd\" cx=\"200\" cy=\"384\" r=\"16\"/><path class=\"z-yys\" d=\"M0 358H124C156 358 164 358 200 358C236 358 244 358 276 358H340\"/><ellipse class=\"z-kr\" cx=\"200\" cy=\"384\" rx=\"9\" ry=\"5\"/><text class=\"z-xs z-k\" x=\"222\" y=\"384\">A’nın adası</text><text class=\"z-xm z-b\" x=\"176\" y=\"307\">Orta hat yerinde, adaya yalnız kuşak</text><text class=\"z-xm z-k\" x=\"176\" y=\"417\">Yılan Adası: 12 mil (Romanya–Ukrayna, 2009)</text></svg>",
+     "not": "Kesikli çizgi anakaralar arasındaki orta hattır. Yunan tezi Ege’de birinciyi, Türk tezi hakkaniyetle ikinci ve üçüncüyü savunur."
+    },
+    {
      "t": "p",
      "x": "**Kuzey Denizi** davaları (UAD, 20 Şubat **1969**; Almanya–Hollanda, Almanya–Danimarka): **eşit uzaklık** örf ve adet kuralı **değildir**. Sınır **anlaşmayla**, **hakça ilkelere** göre, bütün **ilgili durumlar** gözetilerek ve öbürünün **doğal uzantısına** girmeden çizilir."
     },
@@ -641,6 +767,26 @@
        "m.83; içtihat",
        "UAD Statüsü m.38/2"
       ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "dn": "dn063",
+     "ad": "UAD 2009: üç aşamalı yöntem",
+     "adim": [
+      {
+       "b": "Geçici orta hat",
+       "x": "Önce geçici hat çizilir"
+      },
+      {
+       "b": "İlgili durumlar",
+       "x": "Gerekirse hat düzeltilir"
+      },
+      {
+       "b": "Orantılılık",
+       "x": "Kıyı uzunluğu ile deniz alanı oranı denetlenir"
+      }
      ]
     }
    ],
@@ -841,6 +987,24 @@
    "oz": "MEB esas hattan 200 mile kadar uzanır; su tabakası, yatak ve toprak altındaki kaynaklarda egemen hak verir ve ilanla doğar.",
    "blocks": [
     {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "katman",
+     "ad": "MEB ile kıta sahanlığı: hangi katman?",
+     "svg": "<svg viewBox=\"0 0 340 216\" role=\"img\" aria-label=\"Su tabakası MEB, yatak ve toprak altı kıta sahanlığı\"><rect class=\"z-kr\" x=\"0\" y=\"40\" width=\"40\" height=\"160\"/><text class=\"z-xm z-b\" x=\"20\" y=\"110\">Kara</text><rect class=\"z-mb\" x=\"40\" y=\"52\" width=\"160\" height=\"80\"/><rect class=\"z-ad\" x=\"200\" y=\"52\" width=\"140\" height=\"80\"/><rect class=\"z-yt\" x=\"40\" y=\"132\" width=\"240\" height=\"68\"/><rect class=\"z-kr\" x=\"280\" y=\"132\" width=\"60\" height=\"68\"/><path class=\"z-sn\" d=\"M40 52L340 52\"/><g data-k=\"1\"><text class=\"z-xm z-b\" x=\"120\" y=\"84\">MEB: su + yatak</text><text class=\"z-xm z-k\" x=\"120\" y=\"100\">balık, rüzgâr, akıntı</text><g class=\"z-no\"><circle cx=\"120\" cy=\"116\" r=\"9\"/><text x=\"120\" y=\"120.3\">1</text></g></g><text class=\"z-xm z-b\" x=\"270\" y=\"90\">açık deniz</text><text class=\"z-xm z-k\" x=\"270\" y=\"106\">(balık serbest)</text><g data-k=\"2\"><text class=\"z-xm z-b\" x=\"150\" y=\"160\">Kıta sahanlığı: yatak</text><text class=\"z-xm z-k\" x=\"150\" y=\"176\">midye, petrol, maden</text><g class=\"z-no\"><circle cx=\"150\" cy=\"190\" r=\"9\"/><text x=\"150\" y=\"194.3\">2</text></g></g><text class=\"z-xm z-b\" x=\"310\" y=\"170\">Saha</text><path class=\"z-ol\" d=\"M40 34L200 34\"/><path class=\"z-ol\" d=\"M40 30L40 38\"/><path class=\"z-ol\" d=\"M200 30L200 38\"/><text class=\"z-xm z-k\" x=\"120\" y=\"29\">200 mil</text><path class=\"z-ol\" d=\"M40 16L280 16\"/><path class=\"z-ol\" d=\"M40 12L40 20\"/><path class=\"z-ol\" d=\"M280 12L280 20\"/><text class=\"z-xm z-k\" x=\"160\" y=\"11\">en çok 350 mil</text></svg>",
+     "adim": [
+      {
+       "b": "MEB",
+       "x": "Su tabakası, yatak, toprak altı. **İlanla** doğar, en çok 200 mil. Yataktaki haklar kıta sahanlığı kurallarına göre kullanılır (m.56/3)."
+      },
+      {
+       "b": "Kıta sahanlığı",
+       "x": "Yalnız yatak ve toprak altı. **Kendiliğinden** vardır, 200 mili aşabilir."
+      }
+     ],
+     "not": "Ölçekli değildir. Ölçü esas hattandır; iki alan da karasularının bittiği yerden başlar."
+    },
+    {
      "t": "tablo",
      "bas": [
       "Kim?",
@@ -859,6 +1023,31 @@
        "**Öbür devletler** (m.58)",
        "**Seyrüsefer**, **uçuş**, denizaltı **kablo ve boru** döşeme"
       ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "harita",
+     "dn": "dn066",
+     "ad": "MEB tek bakışta",
+     "merkez": "Münhasır ekonomik bölge",
+     "kol": [
+      {
+       "b": "Kavram",
+       "x": "m.55; kökü miras denizi ve balıkçılık bölgesi"
+      },
+      {
+       "b": "Rejim",
+       "x": "Ekonomik haklar (m.56), idari ve yargı yetkileri; öbür devletler (m.58, 69, 70)"
+      },
+      {
+       "b": "Sınırlandırma",
+       "x": "m.74; kıta sahanlığıyla (m.83) aynı kural"
+      },
+      {
+       "b": "Türkiye",
+       "x": "Karadeniz 1986; Doğu Akdeniz uyuşmazlığı; Libya 2019"
+      }
      ]
     },
     {
@@ -950,6 +1139,54 @@
     {
      "t": "p",
      "x": "**Karadeniz**: 5.12.1986 tarihli ve **86/11264** sayılı Kararname. Türkiye–SSCB 1978 kıta sahanlığı sınırı mektuplarla MEB’e uzatıldı; Rusya, Ukrayna ve Gürcistan için de geçerlidir. Bulgaristan ile 4.12.1997’de MEB yan sınırı andlaşması yapıldı."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "dn": "dn068",
+     "ad": "MEB’deki doğal kaynaklar",
+     "kok": "Kaynak",
+     "dal": [
+      {
+       "b": "Canlı",
+       "alt": [
+        "Yüzenler: balık, balina, yunus",
+        "Dipte sabit yaşayanlar",
+        "Bitkisel canlılar"
+       ]
+      },
+      {
+       "b": "Cansız",
+       "alt": [
+        "Suda asılı maden zerreleri",
+        "Çökeltideki maden yumruları",
+        "Maden yatakları, hidrokarbon"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": "dn069",
+     "ad": "Bilimsel araştırma: 6–4–6",
+     "sat": [
+      {
+       "b": "Önceden başvuru",
+       "n": 6,
+       "x": "6 ay"
+      },
+      {
+       "b": "Kıyı devletinin itirazı",
+       "n": 4,
+       "x": "4 ay"
+      },
+      {
+       "b": "Zımni rıza için bekleme",
+       "n": 6,
+       "x": "6 ay"
+      }
+     ]
     }
    ],
    "notlar": [
@@ -971,6 +1208,32 @@
    "onem": 3,
    "oz": "Kıyıdan 20 mil açıkta bitişik bölge, kıta sahanlığı ve açık deniz üst üste gelebilir; hangisinin uygulanacağını geminin ne yaptığı belirler.",
    "blocks": [
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "mavi-marti",
+     "ad": "Mavi Martı 20. milde: ne yapıyor?",
+     "svg": "<svg viewBox=\"0 0 340 274\" role=\"img\" aria-label=\"20 mil açıktaki teknenin üç ihtimali: kaçakçılık, midye, balık\"><path class=\"z-kr\" d=\"M0 58H34L42 84V210H0Z\"/><path class=\"z-ks\" d=\"M42 84L150 84L150 214L42 208Z\"/><path class=\"z-bb\" d=\"M150 84L262 84L262 220L150 214Z\"/><path class=\"z-ad\" d=\"M262 84L340 84L340 224L262 220Z\"/><path class=\"z-kr\" d=\"M0 208L42 208L150 214L150 274L0 274Z\"/><path class=\"z-yt\" d=\"M150 214L340 224L340 274L150 274Z\"/><path class=\"z-es\" d=\"M42 36L42 208\"/><path class=\"z-sn\" d=\"M150 36L150 214\"/><path class=\"z-ke\" d=\"M262 36L262 220\"/><text class=\"z-xm z-k\" x=\"42\" y=\"30\">0</text><text class=\"z-xm z-k\" x=\"150\" y=\"30\">12</text><text class=\"z-xm z-k\" x=\"262\" y=\"30\">24 mil</text><text class=\"z-xm z-r z-b\" x=\"225\" y=\"30\">20</text><path class=\"z-cr2\" d=\"M225 36L225 62\"/><text class=\"z-xm z-k\" x=\"96\" y=\"104\">karasuları</text><text class=\"z-xm z-b\" x=\"20\" y=\"50\">A</text><text class=\"z-xm z-k\" x=\"302\" y=\"104\">açık deniz</text><text class=\"z-xm z-k\" x=\"216\" y=\"122\">bitişik bölge</text><path class=\"z-gm\" d=\"M205 74H245L238 88H212Z\"/><path class=\"z-ol\" d=\"M225 74L225 62\"/><g data-k=\"1\"><path class=\"z-yr\" d=\"M204 78L166 78\"/><path class=\"z-yru\" d=\"M160 78L167.2 81.5L167.2 74.5Z\"/><text class=\"z-xm z-r z-b\" x=\"180\" y=\"66\">sigara</text><g class=\"z-no z-na\"><circle cx=\"166\" cy=\"100\" r=\"9\"/><text x=\"166\" y=\"104.3\">1</text></g></g><g data-k=\"3\"><path class=\"z-bl\" d=\"M196 150c10-10 26-10 34 0c-8 10-24 10-34 0zM230 150l9-7v14z\"/><text class=\"z-xm z-b\" x=\"214\" y=\"178\">balık</text><g class=\"z-no z-nb\"><circle cx=\"178\" cy=\"150\" r=\"9\"/><text x=\"178\" y=\"154.3\">3</text></g></g><g data-k=\"2\"><path class=\"z-my\" d=\"M196 218a7 6 0 0 1 14 0z\"/><path class=\"z-my\" d=\"M214 219a7 6 0 0 1 14 0z\"/><path class=\"z-my\" d=\"M232 220a7 6 0 0 1 14 0z\"/><text class=\"z-xm z-b\" x=\"250\" y=\"246\">midye: kıta sahanlığı</text><g class=\"z-no z-na\"><circle cx=\"168\" cy=\"242\" r=\"9\"/><text x=\"168\" y=\"246.3\">2</text></g></g></svg>",
+     "adim": [
+      {
+       "b": "a) Kaçak sigara, kıyıya ilerliyor",
+       "x": "Gümrük konusu, 12–24 mil arası: bitişik bölge denetimi. **Müdahale uygun** (m.33)."
+      },
+      {
+       "b": "b) Tabandan midye",
+       "x": "Yerleşik tür: kıta sahanlığı. İlan gerekmez. **Müdahale uygun** (m.77/4)."
+      },
+      {
+       "b": "c) Balık",
+       "x": "Su tabakası. A, MEB ilan etmedi: açık deniz. **Müdahale aykırı** (m.87, 92). MEB olsaydı uygundu (m.56, 73)."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · Soru 7",
+      "x": "Aynı nokta, üç cevap. Sırayla yaz: mesafe, bölge, konu.",
+      "p": "deniz-h1"
+     }
+    },
     {
      "t": "p",
      "x": "“Tabii ki müdahale eder” demek yetmez. Sırayla yaz: **mesafe** (20 mil) → **bölge** (12 ile 24 arası) → **konu** (gümrük mü, yatak mı, balık mı)."
@@ -1033,6 +1296,53 @@
     {
      "t": "p",
      "x": "**Ada rejimi:** insan yaşamına ya da kendi ekonomik yaşamına elverişsiz **kayalıkların** MEB’i ve kıta sahanlığı olmaz (**m.121/3**)."
+    },
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "p1-harita",
+     "ad": "Pratik 1’in haritası: sekiz soru, tek deniz",
+     "svg": "<svg viewBox=\"0 0 340 440\" role=\"img\" aria-label=\"Okul Pratiği 1 olayının temsili haritası\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"340\" height=\"440\" rx=\"8\"/><path class=\"z-s24\" d=\"M34 90L56 74L86 68L120 66L152 68L184 76L212 100L214 128L216 156L216 212L220 250L232 268L150 268L112 262L70 266L44 250L36 200L42 160L36 120Z\"/><circle class=\"z-bb\" cx=\"48\" cy=\"338\" r=\"80\"/><circle class=\"z-bb\" cx=\"94\" cy=\"366\" r=\"80\"/><circle class=\"z-bb\" cx=\"46\" cy=\"394\" r=\"80\"/><path class=\"z-s12k\" d=\"M34 90L56 74L86 68L120 66L152 68L184 76L212 100L214 128L216 156L216 212L220 250L232 268L150 268L112 262L70 266L44 250L36 200L42 160L36 120Z\"/><circle class=\"z-snd\" cx=\"48\" cy=\"338\" r=\"41\"/><circle class=\"z-snd\" cx=\"94\" cy=\"366\" r=\"41\"/><circle class=\"z-snd\" cx=\"46\" cy=\"394\" r=\"41\"/><path class=\"z-s12\" d=\"M34 90L56 74L86 68L120 66L152 68L184 76L212 100L214 128L216 156L216 212L220 250L232 268L150 268L112 262L70 266L44 250L36 200L42 160L36 120Z\"/><circle class=\"z-ks\" cx=\"48\" cy=\"338\" r=\"40\"/><circle class=\"z-ks\" cx=\"94\" cy=\"366\" r=\"40\"/><circle class=\"z-ks\" cx=\"46\" cy=\"394\" r=\"40\"/><rect class=\"z-ks\" x=\"256\" y=\"240\" width=\"84\" height=\"60\"/><rect class=\"z-bb2\" x=\"150\" y=\"300\" width=\"190\" height=\"30\"/><rect class=\"z-ic\" x=\"196\" y=\"100\" width=\"19\" height=\"160\"/><g data-k=\"1\"><path class=\"z-ic\" d=\"M34 90L56 74L86 68L120 66L152 68L184 76L212 100L206 104L190 118L174 96L156 124L142 94L124 122L110 94L92 126L78 94L62 124L52 96L40 118Z\"/></g><path class=\"z-kr\" d=\"M40 118L52 96L62 124L78 94L92 126L110 94L124 122L142 94L156 124L174 96L190 118L206 104L214 128L208 134L208 150L216 156L216 186L200 192L200 206L218 212L220 250L232 268L150 268L112 262L70 266L44 250L36 200L42 160Z\"/><rect class=\"z-kr2\" x=\"150\" y=\"330\" width=\"190\" height=\"110\"/><ellipse class=\"z-kr\" cx=\"56\" cy=\"78\" rx=\"7\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"86\" cy=\"72\" rx=\"7\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"120\" cy=\"70\" rx=\"7\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"152\" cy=\"72\" rx=\"7\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"184\" cy=\"80\" rx=\"7\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"48\" cy=\"338\" rx=\"13\" ry=\"8\"/><ellipse class=\"z-kr\" cx=\"94\" cy=\"366\" rx=\"13\" ry=\"8\"/><ellipse class=\"z-kr\" cx=\"46\" cy=\"394\" rx=\"13\" ry=\"8\"/><text class=\"z-xm z-b\" x=\"120\" y=\"200\">A devleti</text><text class=\"z-xm z-b\" x=\"262\" y=\"392\">B devleti</text><path class=\"z-es\" d=\"M212 100L214 128L214 156L216 186L216 212L220 250L232 268\"/><text class=\"z-xs z-a z-b\" x=\"250\" y=\"262\">12 mil</text><text class=\"z-xs z-k\" x=\"296\" y=\"236\">24 mil</text><g data-k=\"1\"><path class=\"z-es\" d=\"M34 90L56 74L86 68L120 66L152 68L184 76L212 100\"/><g class=\"z-no\"><circle cx=\"120\" cy=\"46\" r=\"9\"/><text x=\"120\" y=\"50.3\">1</text></g><path class=\"z-gr\" d=\"M97.7 79.2L106.8 79.2L111 82L106.8 84.8L97.7 84.8Z\"/></g><g data-k=\"2\"><path class=\"z-kd\" d=\"M34 334L48 327L106 356L110 368L52 404L32 398L34 334\"/><g class=\"z-no\"><circle cx=\"128\" cy=\"392\" r=\"9\"/><text x=\"128\" y=\"396.3\">2</text></g><rect class=\"z-ad\" x=\"258\" y=\"6\" width=\"76\" height=\"52\" rx=\"6\"/><path class=\"z-ic\" d=\"M270 18L296 11L324 18L326 38L296 50L270 42Z\"/><path class=\"z-es\" d=\"M270 18L296 11L324 18L326 38L296 50L270 42L270 18\"/><ellipse class=\"z-kr\" cx=\"275\" cy=\"20\" rx=\"6\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"296\" cy=\"15\" rx=\"6\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"320\" cy=\"21\" rx=\"6\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"321\" cy=\"37\" rx=\"6\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"296\" cy=\"46\" rx=\"6\" ry=\"4\"/><ellipse class=\"z-kr\" cx=\"275\" cy=\"39\" rx=\"6\" ry=\"4\"/><text class=\"z-xm z-b\" x=\"297\" y=\"35\">C</text></g><g data-k=\"3\"><path class=\"z-gm\" d=\"M192.8 138.8L203.2 138.8L208 142L203.2 145.2L192.8 145.2Z\"/><g class=\"z-no\"><circle cx=\"182\" cy=\"142\" r=\"9\"/><text x=\"182\" y=\"146.3\">3</text></g></g><g data-k=\"4\"><path class=\"z-yl\" d=\"M238 112L239.8 170\"/><path class=\"z-ylu\" d=\"M240 176L243.3 168.7L236.3 168.9Z\"/><g class=\"z-no\"><circle cx=\"238\" cy=\"98\" r=\"9\"/><text x=\"238\" y=\"102.3\">4</text></g></g><g data-k=\"5\"><path class=\"z-gy\" d=\"M214.3 201.8L205.2 201.8L201 199L205.2 196.2L214.3 196.2Z\"/><g class=\"z-no\"><circle cx=\"184\" cy=\"199\" r=\"9\"/><text x=\"184\" y=\"203.3\">5</text></g></g><g data-k=\"6\"><path class=\"z-gr\" d=\"M230.8 202.8L241.2 202.8L246 206L241.2 209.2L230.8 209.2Z\"/><g class=\"z-no\"><circle cx=\"238\" cy=\"226\" r=\"9\"/><text x=\"238\" y=\"230.3\">6</text></g></g><g data-k=\"7\"><path class=\"z-gm\" d=\"M291.1 161.6L279.4 161.6L274 158L279.4 154.4L291.1 154.4Z\"/><g class=\"z-no\"><circle cx=\"283\" cy=\"138\" r=\"9\"/><text x=\"283\" y=\"142.3\">7</text></g></g><g data-k=\"8\"><path class=\"z-yk\" d=\"M152 285L328 285\"/><path class=\"z-yku\" d=\"M334 285L326.8 281.5L326.8 288.5Z\"/><ellipse class=\"z-gm\" cx=\"196\" cy=\"285\" rx=\"11\" ry=\"4\"/><path class=\"z-ol\" d=\"M320 270L320 328\"/><text class=\"z-xe z-k\" x=\"314\" y=\"320\">18 mil</text><text class=\"z-xm z-b\" x=\"222\" y=\"320\">İnce Boğaz</text><g class=\"z-no\"><circle cx=\"170\" cy=\"315\" r=\"9\"/><text x=\"170\" y=\"319.3\">8</text></g></g></svg>",
+     "adim": [
+      {
+       "b": "Düz esas hat",
+       "x": "Uygun (m.7). İçerisi yeni içsu: B geçer ama avlanamaz (m.8/2, 19/2-i)."
+      },
+      {
+       "b": "Takımada hattı",
+       "x": "A çizemez, anakarası var; C çizebilir (m.46–47)."
+      },
+      {
+       "b": "Limanda kavga",
+       "x": "İçsu: A’nın ceza yetkisi tam."
+      },
+      {
+       "b": "Geçerken kavga",
+       "x": "m.27/1: dört istisna yoksa müdahale yok. Limandan çıktıysa yetki geniş (m.27/2)."
+      },
+      {
+       "b": "Fırtınada koya sığınma",
+       "x": "Para cezası aykırı: mücbir sebep (m.18/2), örf ve adet."
+      },
+      {
+       "b": "Balıkçı teknesi",
+       "x": "Zararlı geçiş; önlem uygun (m.19/2-i, 25/1)."
+      },
+      {
+       "b": "Mavi Martı, 20. mil",
+       "x": "Sigara: uygun. Midye: uygun. Balık: aykırı."
+      },
+      {
+       "b": "İnce Boğaz",
+       "x": "Transit geçiş: dalmış geçilir, kapatılamaz (m.38, 39, 44)."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · bütün sorular",
+      "x": "Önce geminin yerini parmağınla bul, sonra cevabı söyle; açıklamaya en son bak.",
+      "p": "deniz-h1"
+     },
+     "not": "Harita temsilidir; olayda verilmeyen yerler (doğu kıyısı gibi) kolay görülsün diye seçildi."
     }
    ],
    "kanun": [
@@ -1103,6 +1413,30 @@
     {
      "t": "p",
      "x": "Yüzen balık, balina ve yunus su tabakasının; dipte **sabit** yaşayanlar yatağın kaynağıdır."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "dn": "dn070",
+     "ad": "MEB nasıl sınırlandırılır? (m.74)",
+     "adim": [
+      {
+       "b": "Anlaşma",
+       "x": "Hakkaniyete uygun; yürürlükte anlaşma varsa o uygulanır"
+      },
+      {
+       "b": "Geçici düzenleme",
+       "x": "Anlaşma beklenirken pratik çözüm"
+      },
+      {
+       "b": "Makul sürede anlaşma yoksa",
+       "x": "XV. Kısım: bağlayıcı yargı"
+      },
+      {
+       "b": "m.298 beyanı varsa",
+       "x": "Ek V uzlaştırması; rapordan sonra görüşme"
+      }
+     ]
     }
    ],
    "notlar": [
@@ -1136,6 +1470,29 @@
     },
     {
      "t": "sema",
+     "tip": "olcek",
+     "dn": "dn073",
+     "ad": "Yalnız ortay hat çizilseydi (145.000 km²)",
+     "sat": [
+      {
+       "b": "Yunanistan",
+       "n": 71,
+       "x": "71.000 km²"
+      },
+      {
+       "b": "Türkiye",
+       "n": 41,
+       "x": "41.000 km²"
+      },
+      {
+       "b": "GKRY",
+       "n": 33,
+       "x": "33.000 km²"
+      }
+     ]
+    },
+    {
+     "t": "sema",
      "tip": "kars",
      "ad": "Tezler",
      "sol": "Yunanistan ve GKRY",
@@ -1156,6 +1513,24 @@
        "GKRY bütün adayı temsil eder",
        "KKTC’nin de hakkı var; GKRY andlaşmaları tanınmaz"
       ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": "dn074",
+     "ad": "Oysa batıya bakan kıyı",
+     "sat": [
+      {
+       "b": "Türkiye",
+       "n": 294,
+       "x": "294 mil"
+      },
+      {
+       "b": "GKRY",
+       "n": 28,
+       "x": "28 mil"
+      }
      ]
     },
     {
@@ -1247,6 +1622,66 @@
     {
      "t": "p",
      "x": "**Libya muhtırası** Girit’in güneydoğusunda **18,6 millik** sınır çizer; 11 Aralık 2019’da BM’ye bildirildi. Yunan tezinin dayandığı Sevilla Haritası’nı boşa çıkarır. Mısır “hükümetin yetkisi yok” dedi; cevap, BM’nin tanıdığı meşru hükümetin o olduğudur. Yazar ayrıca bir MEB kanunu çıkarılmasını önerir."
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": "dn072",
+     "ad": "GKRY’nin ruhsat alanları",
+     "sat": [
+      {
+       "b": "13 sahanın toplamı",
+       "n": 70,
+       "x": "70.000 km²"
+      },
+      {
+       "b": "İhaleye açılan",
+       "n": 55,
+       "x": "55.000 km²"
+      },
+      {
+       "b": "KKTC’nin de hakkı olan",
+       "n": 48,
+       "x": "48.000 km²"
+      },
+      {
+       "b": "Türkiye’nin alanına giren",
+       "n": 7,
+       "x": "7.000 km²"
+      }
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "dn": "dn075",
+     "ad": "Libya muhtırasının etkileri",
+     "kok": "Türkiye–Libya, 2019",
+     "dal": [
+      {
+       "b": "Hukuki",
+       "alt": [
+        "İkinci sınırlandırma andlaşması",
+        "Hakkaniyet ve coğrafya ölçütü",
+        "BM bildirimi haritaya döküldü"
+       ]
+      },
+      {
+       "b": "Yunan tezine karşı",
+       "alt": [
+        "Sevilla Haritası boşa çıktı",
+        "Girit–Meis hattı devre dışı"
+       ]
+      },
+      {
+       "b": "Jeopolitik",
+       "alt": [
+        "Antalya Körfezi’ne hapsolma önlendi",
+        "Batı Akdeniz’e uzanma",
+        "Öbür kıyıdaşlara işbirliği mesajı"
+       ]
+      }
+     ]
     }
    ],
    "notlar": [
@@ -1288,7 +1723,8 @@
      "dikkat": "MEB ilan edilseydi durdurma uygun olurdu (m.56/1-a, 73/1); (b)’de sonuç aynı kalırdı (m.68)."
     }
    ],
-   "akil": "Sigara 33 uygun · midye 77 uygun · balık 87 aykırı."
+   "akil": "Sigara 33 uygun · midye 77 uygun · balık 87 aykırı.",
+   "cz": "mavi-marti"
   },
   {
    "id": "h2",

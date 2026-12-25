@@ -164,6 +164,37 @@
    "oz": "Liman içsudur; kıyı devletinin ceza yetkisi ilke olarak mutlaktır, ama geminin iç düzeninde kalan olaylara karışmayabilir.",
    "blocks": [
     {
+     "t": "sema",
+     "tip": "agac",
+     "dn": "dn013",
+     "ad": "Limandaki yabancı ticaret gemisi üzerinde",
+     "kok": "Kıyı devletinin yetkileri",
+     "dal": [
+      {
+       "b": "İdari",
+       "alt": [
+        "Liman ve seyir güvenliği kuralları",
+        "Seferden men"
+       ]
+      },
+      {
+       "b": "Hukuki",
+       "alt": [
+        "Gemideki kişi ve mal uyuşmazlıkları",
+        "Gemiyle ilgili uyuşmazlık, ihtiyati haciz"
+       ]
+      },
+      {
+       "b": "Cezai",
+       "x": "Pratik 1, Soru 3",
+       "alt": [
+        "Ölçü: kamu düzeni",
+        "Sığınma"
+       ]
+      }
+     ]
+    },
+    {
      "t": "p",
      "x": "Liman içsu olduğundan **m.27 uygulanmaz**; o madde karasularından **geçen** gemi içindir. Gemi geçişte değildir ve yabancı ticaret gemisinin **bağışıklığı yoktur**."
     },
@@ -314,6 +345,24 @@
      "items": [
       "**Türkiye**: içsularda yetki **tam**. Feragat yalnız **ikili anlaşmalarla**: içsular için **6**, karasuları için **16** devletle."
      ]
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": "dn017",
+     "ad": "Türkiye kaç devletle cezai yetkiden feragat etti?",
+     "sat": [
+      {
+       "b": "İçsularda",
+       "n": 6,
+       "x": "6 devlet"
+      },
+      {
+       "b": "Karasularında",
+       "n": 16,
+       "x": "16 devlet"
+      }
+     ]
     }
    ],
    "kanun": [],
@@ -374,6 +423,36 @@
    "onem": 3,
    "oz": "Batma tehlikesindeki gemi mücbir sebeple durabilir (m.18/2) ve örf ve adet hukukuna göre kıyıya sığınabilir; bu zorunlu giriş yüzünden ona giriş, gümrük ve ceza yaptırımı uygulanmaz.",
    "blocks": [
+    {
+     "t": "sema",
+     "tip": "cizim",
+     "cz": "koy",
+     "ad": "Fırtınadaki tekne: hangi suda hangi dayanak?",
+     "svg": "<svg viewBox=\"0 0 340 232\" role=\"img\" aria-label=\"Fırtınadan kaçan teknenin karasularından geçip koya girmesi\"><rect class=\"z-ad\" x=\"0\" y=\"0\" width=\"340\" height=\"232\" rx=\"8\"/><rect class=\"z-ks\" x=\"0\" y=\"54\" width=\"340\" height=\"90\"/><path class=\"z-ic\" d=\"M124 144H216V206H124Z\"/><path class=\"z-kr\" d=\"M0 144H130C126 190 142 204 170 204C198 204 214 190 210 144H340V232H0Z\"/><path class=\"z-sn\" d=\"M0 54L340 54\"/><path class=\"z-es\" d=\"M0 144L130 144L210 144L340 144\"/><path class=\"z-dl\" d=\"M22 24q8-8 16 0t16 0t16 0M30 38q8-8 16 0t16 0\"/><text class=\"z-xm z-k\" x=\"300\" y=\"30\">açık deniz</text><text class=\"z-xm z-k\" x=\"296\" y=\"76\">karasuları</text><text class=\"z-xm z-w z-b\" x=\"270\" y=\"162\">esas hat</text><path class=\"z-yy\" d=\"M60 40L120 84L168 112L169.8 160\"/><path class=\"z-yyu\" d=\"M170 166L173.2 158.7L166.3 158.9Z\"/><g data-k=\"1\"><path class=\"z-gy\" d=\"M107.1 69.5L117.6 77.1L120.1 83.9L112.9 83.6L102.4 75.9Z\"/><g class=\"z-no\"><circle cx=\"92\" cy=\"96\" r=\"9\"/><text x=\"92\" y=\"100.3\">1</text></g></g><g data-k=\"2\"><path class=\"z-gy\" d=\"M174 171L174 184L170 190L166 184L166 171Z\"/><g class=\"z-no\"><circle cx=\"146\" cy=\"170\" r=\"9\"/><text x=\"146\" y=\"174.3\">2</text></g><text class=\"z-xm z-b\" x=\"192\" y=\"162\">koy</text></g><g data-k=\"3\"><g class=\"z-no\"><circle cx=\"300\" cy=\"200\" r=\"9\"/><text x=\"300\" y=\"204.3\">3</text></g><text class=\"z-xe z-r z-b\" x=\"292\" y=\"204\">para cezası</text><path class=\"z-cr\" d=\"M222 200L292 200\"/></g><g data-k=\"4\"><g class=\"z-no\"><circle cx=\"24\" cy=\"200\" r=\"9\"/><text x=\"24\" y=\"204.3\">4</text></g><text class=\"z-xs z-k\" x=\"38\" y=\"204\">kaçak mal</text></g></svg>",
+     "adim": [
+      {
+       "b": "Karasularında",
+       "x": "Tehlike ve mücbir sebep, durmayı haklı kılar (m.18/2). Önce bunu yaz."
+      },
+      {
+       "b": "Koyda",
+       "x": "Koy içsudur. Tehlikedeki geminin sığınması örf ve adet kuralıdır (Rebecca / Hoff, 1929)."
+      },
+      {
+       "b": "Ceza",
+       "x": "Sırf bu zorunlu giriş yüzünden giriş ya da gümrük cezası verilemez."
+      },
+      {
+       "b": "Ayrı suç",
+       "x": "Kaçak mal indirmek ya da kirletmek muafiyetin dışındadır. Verilen hizmetin ücreti istenebilir."
+      }
+     ],
+     "pratik": {
+      "ad": "Okul Pratiği 1 · Soru 5",
+      "x": "A’nın verdiği para cezası hukuka aykırıdır.",
+      "p": "deniz-h1"
+     }
+    },
     {
      "t": "sema",
      "tip": "karar",
@@ -679,6 +758,30 @@
        "h": "Teminat gerekir (10.000 ÖÇH)"
       }
      ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "dn": "dn015",
+     "ad": "İhtiyati haciz kararından sonra",
+     "adim": [
+      {
+       "b": "Karar",
+       "x": "3 iş günü içinde infaz istenir"
+      },
+      {
+       "b": "İcra dairesi",
+       "x": "Gemi seferden men edilir, yediemine bırakılır"
+      },
+      {
+       "b": "Bildirim",
+       "x": "Sahil güvenlik, liman, gümrük; ilk iş günü sicil ya da konsolosluk"
+      },
+      {
+       "b": "Serbest bırakma",
+       "x": "Değeri depo edilir (m.1370) ya da haciz kaldırılır (m.1371)"
+      }
+     ]
     }
    ],
    "kanun": [
@@ -728,6 +831,51 @@
     {
      "t": "p",
      "x": "Haciz ve cebrî satışta geminin **bulunduğu ülkenin** hukuku uygulanır, bayrağınki değil (m.1350). Serbest bırakma teminatı vermek borcu kabul etmek değildir (m.1373)."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "dn": "dn014",
+     "ad": "Eski TTK’da haczin üç şartı (karşılaştırma için)",
+     "kok": "Eski TTK",
+     "dal": [
+      {
+       "b": "Rehinle temin edilmemiş alacak",
+       "alt": [
+        "İstisna: kanuni rehinli gemi alacaklısı"
+       ]
+      },
+      {
+       "b": "Muaccel alacak",
+       "alt": [
+        "İstisna: borçlunun belli yerleşim yeri yok"
+       ]
+      },
+      {
+       "b": "Gemi yola hazır olmamalı",
+       "alt": [
+        "İstisna: yabancı sicilli gemi"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "olcek",
+     "dn": "dn016",
+     "ad": "%15 teminat neden eleştirildi?",
+     "sat": [
+      {
+       "b": "10.000 TL alacakta",
+       "n": 1500,
+       "x": "1.500 TL"
+      },
+      {
+       "b": "1.000.000 TL alacakta",
+       "n": 150000,
+       "x": "150.000 TL"
+      }
+     ]
     }
    ],
    "notlar": [
@@ -823,7 +971,8 @@
      "dikkat": ""
     }
    ],
-   "akil": "Liman = içsu; huzur bozuldu + ağır suç → A."
+   "akil": "Liman = içsu; huzur bozuldu + ağır suç → A.",
+   "cz": "liman"
   },
   {
    "id": "h2",
@@ -841,7 +990,8 @@
      "dikkat": "Önce m.18/2’yi yaz; “insanlık gereği” yetmez. Muafiyetin sınırını ekle: gerçek tehlike, gerekli süre, başka suç yok; hizmet ücreti istenebilir. Zarar verseydi denkleştirme istenebilirdi."
     }
    ],
-   "akil": "Mücbir sebep (18/2) + örf ve adet → izin yok, beyan yok, ceza yok."
+   "akil": "Mücbir sebep (18/2) + örf ve adet → izin yok, beyan yok, ceza yok.",
+   "cz": "koy"
   },
   {
    "id": "h3",
