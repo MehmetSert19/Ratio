@@ -3,6 +3,7 @@
 Kullanım: python3 arac/kamp/derle.py [--kuru] [ders ...]   (--kuru: yalnız doğrula)
 Kurallar: arac/kamp/KAMP.md. Hata varsa o dersin paketi yazılmaz, çıkış kodu 1."""
 import json, sys, os, re, glob, collections
+import xml.etree.ElementTree as ET
 KOK = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 BURA = os.path.join(KOK, 'arac', 'kamp')
 SINAV = [('medeni', '2027-01-04T09:00', 38), ('maliye', '2027-01-04T13:00', 26), ('borclar', '2027-01-05T11:00', 36), ('umumi', '2027-01-06T18:30', 22),
@@ -31,7 +32,7 @@ class D:
             if re.search(r'</?[a-zA-Z][^>]*>', v): s.hata(y, f'HTML var: {v[:60]}')
             if '\ufffd' in v or 'ﬁ' in v or 'ﬂ' in v: s.hata(y, f'bozuk karakter: {v[:60]}')
         elif isinstance(v, list): [s.metin(y, x) for x in v]
-        elif isinstance(v, dict): [s.metin(y, x) for x in v.values()]
+        elif isinstance(v, dict): [s.metin(y, x) for k, x in v.items() if k != 'svg']   # svg'yi sema() denetler
 
 def sema(d, y, m):
     t = m.get('tip'); d.dolu(y, m, 'tip', 'ad')
@@ -48,6 +49,18 @@ def sema(d, y, m):
         d.dolu(y, m, 'sol', 'sag')
         S = m.get('sat') or []
         if not 2 <= len(S) <= 8 or any(len(r) != 3 for r in S): d.hata(y, 'şema kars: 3–7 satır, her satır [ölçüt, sol, sağ]')
+    elif t == 'cizim':                                       # satır içi SVG; bkz. arac/kamp/cizim
+        d.dolu(y, m, 'cz', 'svg'); s = m.get('svg') or ''; n = len(m.get('adim') or [])
+        if not re.match(r'<svg viewBox="0 0 340 \d+" role="img" aria-label="[^"]+">', s) or not s.endswith('</svg>'): d.hata(y, 'cizim: svg başlığı')
+        try: ET.fromstring(s)
+        except ET.ParseError as e: d.hata(y, f'cizim: svg bozuk ({e})')
+        if re.search(r'<(script|foreignObject|image|style|a|use)\b|\son\w+=|href|url\(', s): d.hata(y, 'cizim: izinsiz öğe')
+        k = {int(x) for z in re.findall(r'data-k="([^"]+)"', s) for x in z.split()}
+        if k != set(range(1, n + 1)): d.hata(y, f'cizim: data-k {sorted(k)} ile {n} adım uyuşmuyor')
+        for a in m.get('adim') or []: d.dolu(y, a, 'b', 'x')
+        if m.get('pratik'):
+            d.dolu(y, m['pratik'], 'p', 'ad', 'x')
+            if not os.path.exists(os.path.join(KOK, 'paket', f"{m['pratik'].get('p')}.json")): d.hata(y, 'cizim: pratik paketi yok')
     else: d.hata(y, f'bilinmeyen şema tipi {t}')
 
 def durak(d, o, konular, sayac):
@@ -131,6 +144,7 @@ def durak(d, o, konular, sayac):
         y = f"{y0}.{h.get('id')}"; kim(y, h.get('id')); d.dolu(y, h, 'tur', 'kaynak', 'b', 'baslik', 'sorular')
         if h.get('tur') not in TUR: d.hata(y, 'tur')
         if h.get('b') not in bl: d.hata(y, 'b bölümü yok')
+        if h.get('cz') and h['cz'] not in sayac['cz']: d.hata(y, f"cz: çizim yok {h['cz']}")
         for s in h.get('sorular') or []:
             d.dolu(y, s, 's')
             if s.get('cevap'): continue
@@ -217,6 +231,7 @@ def ders(d, yaz, kesin):
             dd, _, bb = (q.get('dk') or '').partition('/')
             if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {q.get('dk')}")
     kon, say = collections.Counter(), collections.Counter()
+    say['cz'] = {x['cz'] for o in DR for b in o.get('tekrar') or [] for x in (b.get('blocks') or []) + (b.get('ayrinti') or []) if x.get('cz')}
     dz = [durak(d, o, kon, say) for o in DR]
     top = dict((s[0], s[2]) for s in SINAV).get(d.ders) or G.get('konuSayisi')
     if top:
