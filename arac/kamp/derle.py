@@ -6,7 +6,7 @@ import json, sys, os, re, glob, collections
 import xml.etree.ElementTree as ET
 KOK = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 BURA = os.path.join(KOK, 'arac', 'kamp')
-SINAV = [('medeni', '2027-01-04T09:00', 38), ('maliye', '2027-01-04T13:00', 26), ('borclar', '2027-01-05T11:00', 36), ('umumi', '2027-01-06T18:30', 22),
+SINAV = [('medeni', '2027-01-04T09:00', 38), ('maliye', '2027-01-04T13:00', 26), ('borclar', '2027-01-05T11:00', 36), ('umumi', '2027-01-06T18:30', 50),
          ('idare', '2027-01-08T09:00', 18), ('roma', '2027-01-08T15:00', 21), ('ceza', '2027-01-11T17:00', 23), ('genel-kamu', '2027-01-12T17:00', 13),
          ('anayasa', '2027-01-13T13:00', 25), ('deniz', '2027-01-13T15:00', 17), ('hukuk-felsefesi', '2027-01-15T09:00', 27), ('thl', '2027-01-15T15:00', 34)]
 AD = {'medeni': 'Medeni Hukuk', 'maliye': 'Maliye', 'borclar': 'Borçlar Hukuku Genel Hükümler', 'umumi': 'Devletler Umumi Hukuku', 'idare': 'İdare Hukuku', 'roma': 'Roma Hukuku',
