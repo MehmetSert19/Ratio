@@ -68,7 +68,7 @@ ekle('duz-hat', 'Düz esas hattı adım adım çiz', svg(290, 'A devletinin giri
     t(170, 280, 'A’nın kuzey kıyısı', 'b')),
     [('Kıyıya bak', 'Derin girintili kıyı **ya da** hemen önünde ada dizisi. Biri yeter (m.7/1); burada ikisi de var.'),
      ('Noktaları seç', 'En dıştaki adaların uçları. Yalnız cezirde görünen kayalık, üstünde fener gibi tesis yoksa nokta olmaz (m.7/4).'),
-     ('Düz çizgiyle birleştir', 'Kıyının genel yönünden belirgin sapma (m.7/3).'),
+     ('Düz çizgiyle birleştir', 'Hat, kıyının genel yönünden belirgin biçimde **sapmamalı** (m.7/3).'),
      ('İçerisi içsu', 'Hattın kara tarafındaki sular içsudur (m.8/1).'),
      ('Dışa doğru ölç', 'Karasularının 12 mili artık düz hattan başlar.'),
      ('B’nin balıkçısı', 'Bu su yeni içsu olduğu için **geçebilir** (m.8/2), ama **avlanamaz** (m.19/2-i).')],
