@@ -4,24 +4,32 @@ python3 arac/kamp/cikmis.py <ders> <dosya.txt> [--kuru]   Aynı id yeniden veril
 import json, os, re, sys
 B = os.path.dirname(os.path.abspath(__file__)); A = [a for a in sys.argv[1:] if not a.startswith('--')]; ders, dosya = A[:2]
 F = os.path.join(B, ders, 'cikmis.json'); G = json.load(open(F, encoding='utf-8')) if os.path.exists(F) else None
+def gorus(v):                                     # "Uygun :: gerekçe | Aykırı :: gerekçe | Ağır basan :: sonuç"
+    L = [[z.strip() for z in p.split(' :: ')] for p in v.split(' | ')]
+    return [{'b': p[0], 'x': p[1]} for p in L] if len(L) == 3 and all(len(p) == 2 and len(p[0].split()) <= 6 and len(p[1].split()) <= 35 for p in L) else None
 BL, DU = {}, []
 for f in os.listdir(os.path.join(B, ders)):
     if re.fullmatch(r'd\d+\.json', f): o = json.load(open(os.path.join(B, ders, f), encoding='utf-8')); BL[o['id']] = {b['id'] for b in o['tekrar']}; DU.append(o)
 if '--hap' in sys.argv:                          # dosya: "@id" + "hap: …" satırları; öteki alanlara dokunmaz
     M, k, hata = {x['id']: x for x in G['kartlar']}, None, []
-    H = {}
+    H, EK = {}, {}
     for s in open(dosya, encoding='utf-8'):
         s = s.strip()
         if s.startswith('@'): k = s[1:].strip(); H[k] = []; k in M or hata.append(f'{k}: kart yok')
         elif s.startswith('hap: ') and k: H[k].append(s[5:])
+        elif s.startswith('ne: ') and k: EK.setdefault(k, {})['ne'] = s[4:]; len(s.split()) > 46 and hata.append(f'{k}: ne {len(s.split()) - 1} kelime (≤45)')
+        elif s.startswith('gorus: ') and k: g = gorus(s[7:]); EK.setdefault(k, {})['gorus'] = g; g or hata.append(f'{k}: gorus "Ad :: gerekçe | Ad :: gerekçe | Ağır basan :: sonuç" (gerekçe ≤35 kelime)')
         elif s: hata.append('tanınmayan: ' + s[:60])
     for k, L in H.items():
-        if not 2 <= len(L) <= 5: hata.append(f'{k}: {len(L)} hap satırı')
+        if L and not 2 <= len(L) <= 5: hata.append(f'{k}: {len(L)} hap satırı')
+        if '—' in str(EK.get(k)): hata.append(f'{k}: uzun tire')
         hata += [f'{k}: {len(a.split())} kelime: {a[:50]}' for a in L if len(a.split()) > 20 or '—' in a]
     if hata: print('\n'.join(hata)); sys.exit(1)
-    for k, L in H.items(): M[k]['hap'] = L
+    for k, L in H.items():
+        if L: M[k]['hap'] = L
+        M[k].update(EK.get(k, {}))
     if '--kuru' not in sys.argv: json.dump(G, open(F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    print(f"{ders}: {len(H)} karta hap; hapsız kalan: {[x for x in M if not M[x].get('hap')]}"); sys.exit()
+    print(f"{ders}: {len(H)} kart işlendi; ne {sum('ne' in x for x in M.values())}, gorus {sum('gorus' in x for x in M.values())}; hapsız {[x for x in M if not M[x].get('hap')]}; olaylı ama ne'siz {[x for x in M if M[x].get('olay') and not M[x].get('ne')]}"); sys.exit()
 DU.sort(key=lambda o: o.get('sira') or int(o['id'][1:]))
 if G is None:                                     # Anayasa dışındaki dersler: konular = kampın durakları (ek duraklar girmez)
     G = {'v': 1, 'ad': 'Pratikler', 'kartlar': []}
@@ -43,13 +51,14 @@ for no, s in enumerate(open(dosya, encoding='utf-8'), 1):
         if 'a' in m[1]: k['as'] = 1
         L.append(k); continue
     if k is None: h('kart dışında satır'); continue
-    m = re.match(r'(kaynak|tur|puan|kac|olay|s|hap|bilgi|eksik|guncel|kelime): (.+)', s)
+    m = re.match(r'(kaynak|tur|puan|kac|olay|ne|gorus|s|hap|bilgi|eksik|guncel|kelime): (.+)', s)
     if m:
         a, v = m[1], m[2].strip(); s0 = None
         if a in ('puan', 'kac'): k[a] = int(v) if v.isdigit() else h('sayı değil')
         elif a == 'tur': k[a] = v if v in ('okul', 'kitap', 'cikmis', 'not') else h('tur: okul/kitap/cikmis/not')
         elif a in ('hap', 'bilgi', 'eksik'): k.setdefault(a, []).append(v)
         elif a == 'kelime': k[a] = [x.strip() for x in v.split('·')]
+        elif a == 'gorus': k[a] = gorus(v) or h('gorus biçimi')
         elif a == 's': k['s'] = (k['s'] + '\n' + v).strip()
         else: k[a] = v
     elif re.match(r'\+\*? ', s):                       # + Başlık :: açıklama   (+* = anahtarda kalın: öncelikle aranan)
