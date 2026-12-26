@@ -244,6 +244,20 @@ async function gercek(b, url, w) {
         await pg.locator('[data-act="km-i-kaydet"][data-v]').click(); ok(await pg.locator('[data-act="km-i-ac"]').count() === 1, `${w} ${d} iskelet sıradaki`); await pg.locator('[data-act="km-y-cik"]').click(); ok(await pg.evaluate(d => Object.keys(window.RATIO_KAMP_T.R().o).filter(k => k.startsWith(d + '/~isk/')).length, d) === 1 && await pg.locator('.km-klasik').count() === 1, `${w} ${d} iskelet kaydı`);
         await pg.locator('[data-act="km-k-sinav"]').click(); ok(await pg.locator('.km-nokta button').count() === 5, `${w} ${d} klasik sınav 5 soru`); ok(await pg.evaluate(d => { const u = window.RATIO_KAMP_T.U().d[d + '/klasik']; const L = window.RATIO_KAMP_T.P[d].klasik, D = i => L.find(q => q.id === i).dk.split('/')[0]; return new Set(u.q.map(D)).size === Math.min(5, new Set(L.map(q => D(q.id))).size); }, d), `${w} ${d} klasik sınav ayrı duraklar`); await foto('4'); await pg.locator('[data-act="km-y-oku"]').click(); await denet(pg, `${w} ${d} klasik sınav cevap`); for (let i = 0; i < 4; i++) await pg.locator('.km-bar .btn.pri').click(); await pg.locator('[data-act="km-y-kaydet"]').click(); ok(await say2() === L2.length + 1, `${w} ${d} klasik sınav kaydı`); await foto('5');
       }
+      if (await pg.evaluate(d => !!window.RATIO_KAMP_T.P[d].cikmis, d)) {   // çıkmışlar destesi
+        const foto = ad => pg.screenshot({ path: path.join(OUT, `kamp-g-${w}-${d}-cikmis-${ad}.png`), fullPage: true }), kay = id => pg.evaluate(([d, id]) => window.RATIO_KAMP_T.R().o[`${d}/cikmis/${id}`], [d, id]);
+        await pg.evaluate(d => { location.hash = '#kamp-' + d; }, d); await pg.waitForTimeout(200); await foto('0'); await pg.locator('.km-sek a').nth(1).click(); await pg.waitForTimeout(250); await denet(pg, `${w} ${d} çıkmış liste`); await foto('1');
+        const L3 = await pg.evaluate(d => window.RATIO_KAMP_T.P[d].cikmis.kartlar.map(k => [k.id, k.adim.length]), d); ok(await pg.locator('.km-cko .km-ylist li').count() === L3.length, `${w} ${d} çıkmış satır sayısı`);
+        await pg.locator('[data-act="km-c-tur"][data-v="yeni"]').click();
+        for (const [i, [id, n]] of L3.entries()) {
+          await denet(pg, `${w} ${d} çıkmış ${id} ön`); if (!i) await foto('2');
+          if (!i) { await pg.locator('[data-act="km-c-adim"]').click(); await pg.locator('[data-act="km-c-adim"]').click(); ok(await pg.locator('.km-cad li').count() === 2, `${id} adım adım`); await denet(pg, `${w} ${d} çıkmış adım`); await foto('3'); }
+          await pg.locator('[data-act="km-c-cevir"]').click(); ok(await pg.locator('.km-cad li').count() === n, `${id} adım sayısı`); await denet(pg, `${w} ${d} çıkmış ${id} arka`); if (i < 2 || /a1$/.test(id)) await foto(id);
+          if (i === 1) await pg.locator('[data-act="km-c-is"]').first().click(); else await pg.locator('[data-act="km-c-hep"]').click();
+          await pg.locator('[data-act="km-c-git"][data-v="1"]').click(); const r = await kay(id); ok(i === 1 ? r.p < 100 && r.e.split(',').length === n - 1 : r.p === 100 && r.e === '', `${id} çıkmış kaydı`); say++;
+        }
+        await denet(pg, `${w} ${d} çıkmış sonuç`); await foto('4'); await pg.locator('.km-bar [data-act="km-c-cik"]').click(); await pg.locator('[data-act="km-c-tur"][data-v="eksik"]').click(); await pg.locator('[data-act="km-c-cevir"]').click(); ok(await pg.locator('.km-ce .warn').count() === L3[1][1] - 1, `${w} ${d} atlanan işaretleri`); await pg.locator('.back').click(); ok(await pg.locator('.km-cko').count() > 0, `${w} ${d} çıkmış çıkış`);
+      }
       {   // yeni dene türleri: doğru çözülünce "doğru", yanlışta deftere
         const T3 = await pg.evaluate(d => { const o = []; for (const tip of ['hata', 'degis', 'test']) for (const y of [1, 0]) { const L = []; window.RATIO_KAMP_T.P[d].duraklar.forEach(z => z.dene.forEach((t, i) => { if (t.tip === tip) L.push({ dk: z.id, i, id: t.id, tip, y, d: t.c.map(c => !!c.d) }); })); if (L[y]) o.push(L[y]); } return o; }, d);
         for (const x of T3) {

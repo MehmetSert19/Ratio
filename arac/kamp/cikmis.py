@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Çıkmışlar destesi: düz metin → <ders>/cikmis.json   (biçim: CIKMIS.md)
+python3 arac/kamp/cikmis.py <ders> <dosya.txt> [--kuru]   Aynı id yeniden verilirse kart yenilenir; hata varsa hiçbir şey yazılmaz."""
+import json, os, re, sys
+B = os.path.dirname(os.path.abspath(__file__)); A = [a for a in sys.argv[1:] if not a.startswith('--')]; ders, dosya = A[:2]
+F = os.path.join(B, ders, 'cikmis.json'); G = json.load(open(F, encoding='utf-8'))
+BL = {}
+for f in os.listdir(os.path.join(B, ders)):
+    if re.fullmatch(r'd\d+\.json', f): o = json.load(open(os.path.join(B, ders, f), encoding='utf-8')); BL[o['id']] = {b['id'] for b in o['tekrar']}
+KON = {k['id'] for k in G['konular']}; hata, L, k, s0 = [], [], None, None
+SEMA = {'akis', 'karar', 'agac', 'kars', 'zaman'}
+for no, s in enumerate(open(dosya, encoding='utf-8'), 1):
+    s = s.strip()
+    def h(m): hata.append(f'satır {no}: {m} · {s[:80]}')
+    if not s or s.startswith('%'): continue
+    if s.startswith('@kart'):
+        m = re.fullmatch(r'@kart (c(\d)(?:\d\d|a\d)) (d\d+)/(b\d+) :: (.+)', s); s0 = None
+        if not m: h('kart başlığı'); k = None; continue
+        if 'c' + m[2] not in KON: h('konu yok')
+        if m[4] not in BL.get(m[3], ()): h('durak/bölüm yok')
+        k = {'id': m[1], 'ko': 'c' + m[2], 'dk': f'{m[3]}/{m[4]}', 'ad': m[5], 'kaynak': '', 's': '', 'adim': []}
+        if 'a' in m[1]: k['as'] = 1
+        L.append(k); continue
+    if k is None: h('kart dışında satır'); continue
+    m = re.match(r'(kaynak|puan|kac|olay|s|bilgi|eksik|guncel|kelime): (.+)', s)
+    if m:
+        a, v = m[1], m[2].strip(); s0 = None
+        if a in ('puan', 'kac'): k[a] = int(v) if v.isdigit() else h('sayı değil')
+        elif a in ('bilgi', 'eksik'): k.setdefault(a, []).append(v)
+        elif a == 'kelime': k[a] = [x.strip() for x in v.split('·')]
+        elif a == 's': k['s'] = (k['s'] + '\n' + v).strip()
+        else: k[a] = v
+    elif re.match(r'\+\*? ', s):                       # + Başlık :: açıklama   (+* = anahtarda kalın: öncelikle aranan)
+        s0 = None; m = re.match(r'\+(\*)? (.+?) :: (.+)', s)
+        if not m: h('adım: "+ Başlık :: açıklama"'); continue
+        k['adim'].append({'b': m[2], 'x': m[3], **({'o': 1} if m[1] else {})})
+    elif s.startswith('sema '):
+        m = re.fullmatch(r'sema (\w+) :: (.+)', s)
+        if not m or m[1] not in SEMA: h('şema türü'); continue
+        s0 = {'t': 'sema', 'tip': m[1], 'ad': m[2]}; k.setdefault('gor', []).append(s0)
+        s0.update({'akis': {'adim': []}, 'karar': {'adim': []}, 'agac': {'kok': '', 'dal': []}, 'kars': {'sol': '', 'sag': '', 'sat': []}, 'zaman': {'nokta': []}}[m[1]])
+    elif s.startswith('tablo'):
+        s0 = {'t': 'tablo', 'bas': None, 'sat': []}; k.setdefault('gor', []).append(s0)
+    elif s.startswith('| ') and s0:
+        r = [c.strip() for c in s.strip('|').split('|')]; t = s0.get('tip')
+        if s0['t'] == 'tablo':
+            if s0['bas'] is None: s0['bas'] = r
+            elif len(r) != len(s0['bas']): h('sütun sayısı')
+            else: s0['sat'].append(r)
+        elif t == 'akis': s0['adim'].append({'b': r[0], 'x': r[1] if len(r) > 1 else ''})
+        elif t == 'karar': s0['adim'].append({'s': r[0], 'e': r[1], 'h': r[2]}) if len(r) == 3 else h('karar: | soru | evet | hayır')
+        elif t == 'zaman': s0['nokta'].append({'z': r[0], 'b': r[1], 'x': r[2] if len(r) > 2 else ''}) if len(r) > 1 else h('zaman: | ne zaman | ne | açıklama')
+        elif t == 'agac':
+            if not s0['kok']: s0['kok'] = r[0]
+            else: s0['dal'].append({'b': r[0], 'x': r[1] if len(r) > 1 else ''})
+        elif t == 'kars':
+            if not s0['sol']: s0['sol'], s0['sag'] = r if len(r) == 2 else (h('kars ilk satır: | sol | sağ'), '')
+            elif len(r) == 3: s0['sat'].append(r)
+            else: h('kars: | ölçüt | sol | sağ')
+    else: h('tanınmayan satır')
+for k in L:
+    y = k['id']; n = len(k['adim'])
+    for a in ('kaynak', 's'):
+        if not k[a]: hata.append(f'{y}: {a} yok')
+    if not 3 <= n <= 16: hata.append(f'{y}: {n} adım (3–16)')
+    for a in k['adim']:
+        if len(a['b'].split()) > 9: hata.append(f"{y}: adım başlığı uzun: {a['b'][:60]}")
+        if len(a['x'].split()) > 45: hata.append(f"{y}: adım açıklaması {len(a['x'].split())} kelime (≤45): {a['b'][:40]}")
+    if len(k['ad'].split()) > 8: hata.append(f'{y}: kart adı uzun')
+    if not k.get('gor'): hata.append(f'{y}: şema ya da tablo yok')
+    if not k.get('eksik'): hata.append(f'{y}: eksik yok')
+    if any(c in json.dumps(k, ensure_ascii=False) for c in '—'): hata.append(f'{y}: uzun tire var')
+if len({k['id'] for k in L}) != len(L): hata.append('id tekrarı')
+if hata: print('\n'.join(hata)); print('HİÇBİR ŞEY YAZILMADI'); sys.exit(1)
+M = {k['id']: k for k in G['kartlar']}; M.update({k['id']: k for k in L})
+G['kartlar'] = sorted(M.values(), key=lambda k: (k['ko'], bool(k.get('as')), k['id']))
+if '--kuru' not in sys.argv: json.dump(G, open(F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+print(f"{ders}: {len(L)} kart işlendi, destede {len(G['kartlar'])} (aşama {sum('as' in k for k in G['kartlar'])})")

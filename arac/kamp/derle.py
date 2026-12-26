@@ -230,6 +230,15 @@ def ders(d, yaz, kesin):
             if not isinstance(q.get('a'), int) or not 0 <= q['a'] < len(q.get('o') or []): d.hata(y, 'a geçersiz')
             dd, _, bb = (q.get('dk') or '').partition('/')
             if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {q.get('dk')}")
+    cf = os.path.join(kls, 'cikmis.json'); CK = json.load(open(cf, encoding='utf-8')) if os.path.exists(cf) else None
+    if CK:                                                # çıkmışlar destesi: biçimi cikmis.py denetler; burada bağlar ve kimlikler
+        d.metin('cikmis', CK); gor = set()
+        for k in CK['kartlar']:
+            y = f"cikmis {k.get('id')}"; d.dolu(y, k, 'id', 'ko', 'dk', 'ad', 'kaynak', 's', 'adim', 'gor', 'eksik'); dd, _, bb = k['dk'].partition('/')
+            if k['id'] in gor or k['ko'] not in {x['id'] for x in CK['konular']}: d.hata(y, 'id tekrar ya da konu yok')
+            gor.add(k['id'])
+            if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {k['dk']}")
+        if not CK['kartlar']: CK = None
     kon, say = collections.Counter(), collections.Counter()
     say['cz'] = {x['cz'] for o in DR for b in o.get('tekrar') or [] for x in (b.get('blocks') or []) + (b.get('ayrinti') or []) if x.get('cz')}
     dz = [durak(d, o, kon, say) for o in DR]
@@ -244,7 +253,7 @@ def ders(d, yaz, kesin):
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
     if yarim: return dz
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {'konular': CK['konular'], 'kartlar': CK['kartlar']}} if CK else {}), 'duraklar': DR}
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return dz
@@ -261,7 +270,7 @@ if __name__ == '__main__':
             e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
-                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
+                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': len(P['cikmis']['kartlar'])} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
             dizin['dersler'].append(e)
         pr = os.path.join(BURA, 'program.json')
         if os.path.exists(pr): dizin['program'] = json.load(open(pr, encoding='utf-8'))['gunler']   # gün → [ders, dk, tür]
