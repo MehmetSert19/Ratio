@@ -1,0 +1,2013 @@
+{
+ "id": "d11",
+ "no": "9b",
+ "sira": 9.5,
+ "ad": "Kişisel varlıklar: vücut, özel hayat, resim, şeref",
+ "alt": "Bir saldırıda hangi kişisel varlığın zedelendiğini bulacak, uygunluk sebebini sınırıyla denetleyecek ve davayı, mahkemeyi, süreyi doğru yazacaksın.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [],
+ "isinma": {
+  "kanca": {
+   "b": "“Bu aramızda kalsın”",
+   "x": "Bir gazeteci seninle gemi maketi koleksiyonun için röportaj yapıyor. Sohbet koyulaşıyor, evliliğindeki sorunları da anlatıyorsun: “Bunları yazma ama.” Hafta sonu gazetede koleksiyonun çıkıyor. Altında bir duyuru: “Gelecek hafta: terk edilen adamın hikâyesi.” Henüz hiçbir şey yayımlanmadı. Yine de bir şey yapabilir misin?",
+   "c": "Evet: rızan yalnız koleksiyon içindi; ciddi tehlike olduğu için bugün önleme davası açarsın (TMK 24, 25/I)."
+  },
+  "resim": {
+   "tip": "harita",
+   "ad": "Kişilik hakkının dalları",
+   "merkez": "Tek genel kişilik hakkı",
+   "kol": [
+    {
+     "b": "Hayat ve vücut",
+     "x": "Tıbbi müdahale, organ"
+    },
+    {
+     "b": "Şeref",
+     "x": "Haber ve eleştiri"
+    },
+    {
+     "b": "Hayat alanı",
+     "x": "Özel hayat, sır"
+    },
+    {
+     "b": "Resim ve ses",
+     "x": "FSEK 86, rızanın kapsamı"
+    },
+    {
+     "b": "Meslek ve ticaret",
+     "x": "Rekabet, boykot"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Hastaneye yatarken imzaladığın genel form, sonradan gereken ameliyata da rıza sayılır.",
+    "d": false,
+    "x": "Rıza somut olmalı; genel rıza geçersizdir.",
+    "b": "b2"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Ev arkadaşın günlüğünü gizlice okudu, kimseye anlatmadı. Ne dersin?",
+    "o": [
+     "Saldırı yok, açıklamadı",
+     "Saldırı var, öğrenmek yeter",
+     "Yalnız ayıp sayılır",
+     "Zarar varsa saldırı olur"
+    ],
+    "a": 1,
+    "x": "Gizlilik alanında hukuka aykırı öğrenmek de ihlaldir.",
+    "b": "b5"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Durumu hukuka uygunluk sebebiyle eşleştir",
+    "c": [
+     [
+      "Ünlüyle röportaj",
+      "Rıza"
+     ],
+     [
+      "Şoktaki hastaya tedavi",
+      "Üstün özel yarar"
+     ],
+     [
+      "Yolsuzluk haberi",
+      "Üstün kamu yararı"
+     ],
+     [
+      "Kolluğun kanuna uygun araması",
+      "Kanunun verdiği yetki"
+     ]
+    ],
+    "x": "TMK 24/II dört sebep sayar; iddia eden ispatlar.",
+    "b": "b6"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Gazeteci haberin doğru olduğuna haklı olarak inandıysa yanlış haber hukuka uygun olur.",
+    "d": false,
+    "x": "Aykırılık sürer; kusur olmadığı için yalnız tazminat istenemez.",
+    "b": "b4"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Böbreğini vermeye söz verip vazgeçen kişiden ____.",
+    "a": "ne ifa ne tazminat istenir",
+    "o": [
+     "yalnız manevi tazminat istenir",
+     "ne ifa ne tazminat istenir",
+     "yalnız ifa istenir"
+    ],
+    "x": "TMK 23/III: ne ifa ne tazminat.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "fazla",
+    "s": "Hangisi dinamik kişiliğe girer?",
+    "o": [
+     "Vücut bütünlüğü",
+     "Resim",
+     "Ticari itibar",
+     "Özel hayat"
+    ],
+    "a": 2,
+    "x": "Meslek, sanat ve ticaretteki yer yetenekle kazanılır; ötekiler statik kişiliktir.",
+    "b": "b6"
+   },
+   {
+    "id": "w7",
+    "t": "sira",
+    "s": "Kişilik davasında hâkimin inceleme sırası",
+    "o": [
+     "Varlık hukuken korunuyor mu?",
+     "Uygunluk sebebi var mı?",
+     "Saldırı hangi aşamada?",
+     "Hangi dava açılır?"
+    ],
+    "x": "Önce varlık, sonra aykırılık, en son dava.",
+    "b": "b1"
+   },
+   {
+    "id": "w8",
+    "t": "sec",
+    "s": "Gazetedeki habere cevap metnini en geç ne zaman göndermelisin?",
+    "o": [
+     "15 gün içinde",
+     "1 ay içinde",
+     "2 ay içinde",
+     "1 yıl içinde"
+    ],
+    "a": 2,
+    "x": "Yayından itibaren 2 ay (Basın K. 14).",
+    "b": "b7"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Anayasa yalnız devleti bağlar; komşunla arandaki davada işe yaramaz.",
+    "d": false,
+    "x": "AY 11/I kişileri de bağlar: yatay etki.",
+    "b": "b1"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Kişilik hakkının nitelikleri ve Anayasa",
+   "k": [
+    28
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Tek bir genel kişilik hakkı vardır; ad, resim, sır, şeref onun görünümleridir ve Anayasa bu hakkı özel kişiler arasında da etkiler.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Tanım**: kişinin toplumdaki **saygınlığını** ve kişiliğini **serbestçe geliştirmesini** sağlayan varlıkların **tümü** üzerindeki haktır. Kanun saymaz, içeriği **hâkim** doldurur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Nitelik",
+      "Olayda ne işe yarar?"
+     ],
+     "sat": [
+      [
+       "**Şahısvarlığı**",
+       "Para ile ölçülmez; ama tedavi gideri, ücret kaybı gibi malvarlığı etkisi doğabilir"
+      ],
+      [
+       "**Mutlak**",
+       "Herkese karşı ileri sürülür"
+      ],
+      [
+       "**İnhisari** (tekelci)",
+       "Hâkimiyet yetkisi yalnız sahibinindir"
+      ],
+      [
+       "**Kişiye sıkı bağlı**",
+       "Devredilemez, vazgeçilemez (TMK 23)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Yatay etki** (AY 11/I): Anayasa yalnız devleti değil **kişileri de** bağlar. “Anayasa yalnız devlet ile kişi arasında uygulanır” diyen klasik görüş reddedilmiştir."
+    },
+    {
+     "t": "p",
+     "x": "Hâkim üç soruyla ilerler: varlık **korunuyor mu**, saldırı **hukuka aykırı mı**, hangi **dava** açılır?"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 11/I",
+     "b": "Anayasanın bağlayıcılığı",
+     "x": "Anayasa hükümleri yasama, yürütme, yargı ve idare yanında diğer kuruluş ve kişileri de bağlar."
+    },
+    {
+     "m": "AY 17/I",
+     "b": "Yaşama ve gelişme hakkı",
+     "x": "Herkes yaşama, maddi ve manevi varlığını koruma ve geliştirme hakkına sahiptir."
+    }
+   ],
+   "karistirma": [
+    "Ad, resim gibi varlıkların ayrıca düzenlenmesi **birden çok** kişilik hakkı olduğunu göstermez; hak tektir.",
+    "Devredilemez olan hakkın kendisidir; bazı varlıkların **kullanılmasından** istisnaen vazgeçilebilir (reklam için resmini kullandırmak gibi)."
+   ],
+   "kanca": "Tek ağaç, çok dal.",
+   "sinav": "Klasik: “Kişilik hakkının niteliklerini açıklayınız.”",
+   "yokla": {
+    "q": "Resim ayrıca FSEK 86’da düzenlendi diye ayrı bir kişilik hakkı mı doğar?",
+    "c": "Hayır. Tek genel kişilik hakkı vardır; resim onun görünümüdür."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İki düzenleme yolu vardı: varlıkları tek tek **saymak** ya da **çerçeve hüküm** koymak. Türk ve İsviçre hukuku ikincisini seçti; çünkü içerik zamana ve yere göre değişir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Yatay etki",
+      "Doğrudan uygulama",
+      "Dolaylı uygulama"
+     ],
+     "sat": [
+      [
+       "Özü",
+       "Anayasa hakkı doğrudan özel hukuk hakkıdır",
+       "Anayasa genel hükümlerin **yorumunda** kullanılır"
+      ],
+      [
+       "Sınır",
+       "Yok",
+       "**Anayasaya uygun yorumdan** ileri gidemez"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Kişilik haklarının temeli Anayasadaki temel hak ve özgürlüklerdir.",
+      "**Hukuka aykırılık** ve **kamu düzeni** kavramları da Anayasaya göre yorumlanır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Teknik gelişme (ses ve görüntü kaydı, bilgi bankaları) kişiyi en çok **özel hayatı ve sırları** yönünden saldırıya açık bırakır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-k5",
+     "ad": "Kişilik Hakkı ve Kişisel Varlıklar"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Hayat, vücut ve tıbbi müdahale",
+   "k": [
+    28
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Vücuda her müdahale kural olarak aykırıdır; tıbbi müdahaleyi geçerli rıza ile tıp kurallarına uygunluk birlikte hukuka uygun yapar.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Bu alan **kamu düzenini** ilgilendirir. Rıza ancak **hukuka ve ahlâka uygunsa** aykırılığı kaldırır. Aykırı rıza yalnız **tazminatta indirim** sebebidir (TBK 52)."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Hekimin müdahalesi hukuka uygun mu?",
+     "adim": [
+      {
+       "s": "Hasta geçerli rıza verdi mi?",
+       "e": "devam",
+       "h": "Acil hâl ya da farazî irade yoksa aykırı"
+      },
+      {
+       "s": "Rıza somut, serbest ve aydınlatılmış mı?",
+       "e": "devam",
+       "h": "Rıza geçersiz: aykırı"
+      },
+      {
+       "s": "Tıp kurallarına uyuldu mu?",
+       "e": "Hukuka uygun",
+       "h": "Hekim ve kurum sorumlu"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Rızanın şartı",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "**Somut**",
+       "Belirli müdahale için; hastaneye yatmak ameliyata rıza değildir. **Genel rıza geçersizdir**"
+      ],
+      [
+       "**Serbest**",
+       "Hata, hile, korkutma, baskı yok"
+      ],
+      [
+       "**Aydınlatılmış**",
+       "Teşhis, yöntem, riskler, seçenekler ve reddetmenin sonucu anlatılmış"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Rıza **önce** ya da en geç **sırasında** verilir; müdahale sırasında bile **geri alınır**.",
+      "**Acil hâl** (HHY 24): hayati tehlike ve bilinç kapalı ya da organ kaybı tehlikesi varsa rıza aranmaz.",
+      "Rızasız ama uygun: kanuna uygun **aşı** yükümü, kurallarına uygun **spor** yaralanması."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Para karşılığı, sonucu bilinmeyen ve sağlığı tehlikeye atan **deneysel tedavi** sözleşmesi TMK 23’e aykırıdır, **kesin hükümsüzdür**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 17/II",
+     "b": "Vücut dokunulmazlığı",
+     "x": "Tıbbi zorunluluk ve kanunda yazılı hâller dışında vücuda dokunulamaz; kişi rızası olmadan bilimsel deneye tabi tutulamaz."
+    },
+    {
+     "m": "HHY 25",
+     "b": "Tedaviyi reddetme",
+     "x": "Kanuni zorunluluk dışında hasta tedaviyi reddedebilir ya da durdurabilir; sonuçları anlatılır ve yazılı belge alınır."
+    }
+   ],
+   "karistirma": [
+    "**Rıza** aykırılığı kaldırır, **meslek hatasını** örtmez: kusurlu hekim, yardımcısı ve kurum sorumlu kalır.",
+    "**Genel anestezide** farazî iradeyle devam edilir; **lokal anestezide** hastaya sorulur."
+   ],
+   "kanca": "Somut, serbest, aydınlatılmış.",
+   "sinav": "Klasik: “Tıbbi müdahale hangi şartlarla hukuka uygundur?”",
+   "yokla": {
+    "q": "Kangrenli kolun kesilmesine rıza ile sebepsiz kesilmeye rıza neden farklı?",
+    "c": "Birincisi kişiliği korur, geçerlidir. İkincisi ahlâka ve kamu düzenine aykırıdır; yalnız indirim sebebidir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Aydınlatma borcu** tedavi sözleşmesinde vekâlete (TBK 502), kamu hastanesinde kamu hukukuna dayanır. Bilgi hastanın **kendisine**, **sözlü** ve sade verilir; acil hâl dışında **makul süre** tanınır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Aydınlatma gerekmeyen hâller: hastanın **vazgeçmesi**, bilgiye **zaten sahip** olması (hasta hekimse), tehlikenin **çok düşük** olması.",
+      "Hayati tehlikede kural olarak **tam ve etraflı** açıklama gerekir.",
+      "Hasta soruları **doğru** cevaplamalıdır; yanlış cevap hekimin sorumluluğunu hafifletir ya da kaldırır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kim rıza verir?** Rıza kişiye sıkı bağlıdır, bu yüzden not ayırt etme gücü olan küçüğün kendisini esas alır. Hasta Hakları Yönetmeliği ise küçük ve kısıtlıda **yasal temsilcinin** rızasını arar, hastanın dinlenmesini ister."
+    },
+    {
+     "t": "p",
+     "x": "**Tedaviyi reddeden hasta ölecekse?** Bir görüş rızasız müdahaleyi hiç kabul etmez; Bayraktar yakın hayati tehlikede hekimin müdahale edeceğini savunur. HHY 25 hastaya ret hakkı tanır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Tıbbi deney**: Sağlık Bakanlığı izni ve deneğin **yazılı** rızası gerekir; rıza her zaman geri alınır.",
+      "Küçükler ve ayırt etme gücü olmayanlar üzerinde **sırf bilimsel** deney temsilcinin rızasıyla bile yapılamaz.",
+      "**Deneme safhasındaki yöntem**: klasik yöntem fayda vermeyecek, hayvanda denenmiş ve daha kötü sonuç vermeyeceği muhtemel olmalı."
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "(A) apandisit ameliyatına rıza verdi. Genel anestezi altında, önceden görülemeyen bir sebeple ameliyat genişletildi. Hekim (A)'nın farazî iradesine dayanabilir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-k5",
+     "ad": "Kişilik Hakkı ve Kişisel Varlıklar"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Organ nakli, üreme, cinsiyet",
+   "k": [
+    28
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Yaşayan verici 18 yaşında, ayırt etme gücüne sahip ve yazılı rızalı olmalıdır; ölüden nakilde önce ölenin iradesine, sonra yakınlara bakılır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Yaşayan vericiden nakil: sırayla denetle",
+     "adim": [
+      {
+       "b": "Organ",
+       "x": "Hayati değil, görevleri engellemiyor (ONK 8)"
+      },
+      {
+       "b": "Verici",
+       "x": "18 yaş ve ayırt etme gücü (ONK 5)"
+      },
+      {
+       "b": "Rıza",
+       "x": "Yazılı (TMK 23/III)"
+      },
+      {
+       "b": "Eş",
+       "x": "Evliyse haberi tutanağa geçer (ONK 7)"
+      },
+      {
+       "b": "Bedel yok",
+       "x": "Organ satılamaz (ONK 3)"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Verici alıcının **4. dereceye kadar** hısımı ya da en az **2 yıldır** birlikte yaşadığı eşi değilse **Etik Komisyon** onayı gerekir."
+    },
+    {
+     "t": "p",
+     "x": "**Vazgeçme**: rıza nakle kadar geri alınır. Vericiden **ne ifa ne tazminat** istenir (TMK 23/III). Yazar, alıcının yol ve ilaç gibi **masraflarının** hakkaniyete uygun kısmını istemesine olanak tanınmasını önerir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölenin sağlığındaki tutumu",
+      "Sonuç (ONK 14)"
+     ],
+     "sat": [
+      [
+       "**Rıza verdi** (vasiyetname ya da iki tanık)",
+       "Alınabilir"
+      ],
+      [
+       "**Hiç açıklamadı**",
+       "Eş, ergin çocuk, ana, baba, kardeşlerden **birinin** rızası; yoksa yakınının"
+      ],
+      [
+       "**İstemedi**",
+       "Yakınlar istese de alınamaz (kornea gibi doku hariç)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ölümü **iki hekim**, **oybirliğiyle** saptar; alıcının hekimi kurulda bulunamaz."
+    },
+    {
+     "t": "p",
+     "x": "**Gebeliğin sona erdirilmesi**: ilk **10 hafta** kadının rızasıyla (evliyse eşin de rızası). Sonrası yalnız **sağlık** sebebiyle."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 23/III",
+     "b": "Rıza ve vazgeçme",
+     "x": "Biyolojik madde alınması yazılı rızayla mümkündür; borç altına girenden ifa, maddi ya da manevi tazminat istenemez."
+    },
+    {
+     "m": "ONK 14",
+     "b": "Ölüden nakil",
+     "x": "Ölenin sağlığındaki iradesi önce gelir; açıklaması yoksa yakınlardan birinin rızası aranır."
+    }
+   ],
+   "karistirma": [
+    "Organda **erginlik** değil **18 yaş** aranır; evlenmeyle ergin olan 17 yaşındaki veremez.",
+    "ONK 6 iki tanık önünde **sözlü** beyana da izin veriyordu; TMK 23/III’ten sonra yazara göre sözlü rıza **yetmez**."
+   ],
+   "kanca": "Önce ölenin sözü, sonra yakının.",
+   "sinav": "",
+   "yokla": {
+    "q": "Ölen sağken “organlarıma dokunulmasın” demişti; eşi rıza veriyor. Organ alınır mı?",
+    "c": "Hayır. Ölenin karşı iradesi yakınların rızasından üstündür."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Izdırar hâli** (ONK 14/IV): kaza ya da afette ağır yaralanıp ölen, yakını bulunmayan kişiden, tıbbi zorunluluk ve ivedilik varsa **rızasız** organ alınabilir; ölümün bu organlara bağlı olmadığı raporla belgelenir."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Yenilenen dokular ve **böbrek** gibi çift organlardan biri verilebilir; **kalp** verilemez.",
+      "Ayırt etme gücü olan 18 yaşını doldurmuş **kısıtlı** da verebilir; yazar yasal temsilcinin onayını daha uygun bulur.",
+      "Vasiyetnameyle organ bağışında **15 yaş** yeter (TMK 502).",
+      "Sahipsiz ya da vasiyet edilmiş ceset **6 aya kadar** saklanıp yükseköğretim kurumuna verilebilir."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Gebeliğin sona erdirilmesinde kadın",
+      "Gereken rıza"
+     ],
+     "sat": [
+      [
+       "Evli",
+       "Kendisi ve eşi"
+      ],
+      [
+       "Velâyet altında",
+       "Kendisi ve veli"
+      ],
+      [
+       "Vesayet altında",
+       "Kendisi, vasi ve sulh mahkemesi"
+      ],
+      [
+       "Ayırt etme gücü yok",
+       "Kendi rızası aranmaz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sterilizasyon**: tıbbi sakınca yoksa ergin kişinin, evliyse eşinin de rızası gerekir. **Yapay döllenme** yalnız **evli** kişilere uygulanır; donör sperm, başka kadının yumurtası ve kiralık annelik yoktur."
+    },
+    {
+     "t": "p",
+     "x": "**Cinsiyet değişikliği** (TMK 40) sırası: kişi **bizzat** başvurur, mahkeme rapora dayanarak **izin** verir, ameliyat yapılır, yeni raporla **sicil** düzeltilir. Üreme yeteneğinden yoksunluk şartı AYM’nin 29.11.2017 kararıyla iptal edildi."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-k5",
+     "ad": "Kişilik Hakkı ve Kişisel Varlıklar"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Şeref, haber ve eleştiri",
+   "k": [
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Haberde olay gerçek ve tam, eleştiride dayanak gerçek ve dil ölçülü olmalıdır; basına ayrıcalık tanınmaz.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Şeref ve haysiyet**: kişiye toplumun verdiği **değerdir**. İnsan olmaktan gelen **çekirdek şeref** değişmez; toplumdaki yerden gelen kısım çevreye ve zamana göre değişir. Ölçü **objektiftir**, aşırı hassaslık esas alınmaz. Meslekî şeref ve tüzel kişinin şerefi de korunur."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Haber mi, eleştiri mi?",
+     "sol": "Haber (olay bildirme)",
+     "sag": "Eleştiri",
+     "sat": [
+      [
+       "Temel şart",
+       "Olay gerçek ve tam",
+       "Gerçek olaya dayanır"
+      ],
+      [
+       "Dil",
+       "Amaca uygun, orantılı",
+       "Gereksiz haysiyet kırıcı değil"
+      ],
+      [
+       "Ölçü",
+       "Yayın anındaki durum",
+       "Orta seviyeli okuyucu, yazının tümü"
+      ],
+      [
+       "Hata olursa",
+       "İyiniyet aykırılığı kaldırmaz",
+       "Saldırı aracına dönerse aykırı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yargıtay ölçütleri: **gerçeklik**, **üstün yarar**, **toplumsal ilgi**, **güncellik**; ayrıca **araç ile amaç arasında orantı**."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Eksik ya da çarpıtılmış** haber gerçek sayılmaz.",
+      "İyiniyetli gazeteci: yayın **aykırı** kalır, kusur olmadığı için **tazminat** ödenmez.",
+      "**Kamuya mal olmuş** kişi o alanda sert eleştiriye **katlanır**; hakarete katlanmaz.",
+      "Cinsel suç haberinde toplumu ilgilendiren olaydır: **ad ve resim** verilmez."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 28",
+     "b": "Basın özgürlüğü",
+     "x": "Basın hürdür, sansür edilemez; bu özgürlük devlete karşıdır ve kişiliğe saldırıyı haklı kılmaz."
+    },
+    {
+     "m": "TMK 24, 25 · TBK 58",
+     "b": "Basına da uygulanır",
+     "x": "Basın yoluyla yapılan saldırı genel hükümlere tabidir; özel bir imtiyaz yoktur."
+    }
+   ],
+   "karistirma": [
+    "Basının **iyiniyeti** durdurma davasını engellemez, yalnız **tazminatı** etkiler.",
+    "**Eser eleştirisinde** sahibinin kişiliğine de değinilebilir; ama eserle **fikrî bağ** olmalı ve dil tahkir edici olmamalı."
+   ],
+   "kanca": "Haber gerçeğe, eleştiri ölçüye bakar.",
+   "sinav": "Olayda: “Gazete haberin doğru olduğunu sandığını söylüyor. Değerlendir.”",
+   "yokla": {
+    "q": "Gazeteci yanlış haberin doğru olduğuna haklı olarak inanıyordu. Hangi dava düşer?",
+    "c": "Tazminat. Haber yine hukuka aykırıdır; koruyucu davalar açılabilir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Şeref, hayat ve vücuttan farklı olarak **sınırsız korunmaz**: birlikte yaşamak baştan bir sınır getirir. Buna **sosyal uygunluk** denir."
+    },
+    {
+     "t": "p",
+     "x": "**İç şeref** kişinin kendine saygısı, **dış şeref** başkalarının onun hakkındaki yargısıdır. Bazıları yalnız dış şerefin korunacağını söyler; Merz’e göre ayrımın **pratik önemi yoktur**, iç şeref de korunur."
+    },
+    {
+     "t": "p",
+     "x": "Kişide **çevresinin beklediği niteliklerden bazılarının eksik olduğu** izlenimini uyandıran söz, yazı ya da resim şerefe saldırıdır."
+    },
+    {
+     "t": "p",
+     "x": "Basının görevi kamuyu ilgilendiren konuda bilgi vermektir; ünlünün sevgilisi gibi **gereksiz merak** haberleri bu görevin dışındadır. Yine de olay kamuya açık yerde geçmişse ya da kişi rıza vermişse aykırılık doğmaz."
+    },
+    {
+     "t": "p",
+     "x": "Çatışan çıkarlar için baştan ölçü yoktur; hâkim **karşılıklı tartar**."
+    },
+    {
+     "t": "ornek",
+     "x": "Gazete, belediye başkanı hakkında açılan davayı yazar ama aynı gün verilen beraat kararını yazmaz. Yazılan cümleler doğru olsa da haber eksiktir, gerçeğe uygun sayılmaz."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-k5",
+     "ad": "Kişilik Hakkı ve Kişisel Varlıklar"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Özel hayat, sır, resim ve ses",
+   "k": [
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Özel ve gizli alana girmek, hatta yalnız öğrenmek kural olarak aykırıdır; resim ve sır, rızanın kapsamı kadar açılır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Hayat alanını kim belirler? **Sırrı** ilgilinin **iradesi** belirler: neyin sır olduğunu ve **kime karşı** sır olduğunu o seçer. İradesi bilinmiyorsa **dürüst ve mantıklı insan** ölçü alınır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Alan",
+      "Tipik saldırı"
+     ],
+     "sat": [
+      [
+       "**Özel hayat**",
+       "Sürekli telefonla rahatsız etme, gizli dinleme, gizli çekim, özel hayatı romana konu yapma"
+      ],
+      [
+       "**Gizlilik alanı**",
+       "Mektup, e-posta ve mesaj okuma, telefon dinleme, meslek sırrını açıklama"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Öğrenmek de ihlaldir**: hatıra defterini çalan kişi kimseye anlatmasa da saldırmıştır. **Kamuya mal olmuş** kişide açıklama, kamu yararı ya da onun **makamı** ile ilgiliyse uygundur; ölçü **yakışık almaktır**."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Resim rızasız yayımlanabilir mi?",
+     "kok": "Resim",
+     "dal": [
+      {
+       "b": "Rıza var",
+       "x": "Kapsamı kadar"
+      },
+      {
+       "b": "Kamuya mal olmuş kişi, tören",
+       "x": "Toplumdaki yeriyle ilgiliyse (FSEK 86)"
+      },
+      {
+       "b": "Haber",
+       "x": "Olayı yansıttığı sürece"
+      },
+      {
+       "b": "Kişi ayrıntı ya da dekor",
+       "x": "Asıl konu manzaraysa"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Rızanın kapsamı**: yayımlanmaması koşuluyla anlatılan özel hayat yayımlanamaz. Yayın duyurulduysa **önleme davası** açılır. Ayırt etme gücünü yitiren kişi adına davayı **yasal temsilci** açar; çünkü koruyucu dava hakkı **nisbi** kişiye sıkı bağlı haktır."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "AY 20–22",
+     "b": "Özel hayat, konut, haberleşme",
+     "x": "Özel hayatın gizliliği, konut dokunulmazlığı ve haberleşme hürriyeti korunur."
+    },
+    {
+     "m": "FSEK 86",
+     "b": "Resim ve portre",
+     "x": "Resim, gösterilen kişinin rızası olmadan yayımlanamaz; ölümünden sonra 10 yıl mirasçıların rızası aranır. İstisna: kamuya mal olmuş kişi, tören, haber."
+    }
+   ],
+   "karistirma": [
+    "Maçta seyirciyi **haberde** göstermek uygundur; aynı kareyi **olay dışında** kullanmak aykırıdır.",
+    "FSEK 86 fotoğrafın **eser** niteliğini değil, resmi çekilenin **kişilik hakkını** korur."
+   ],
+   "kanca": "Kapı aralıksa salona girilmez.",
+   "sinav": "Kitap, Olay 21: “İkinci bölümün yayımını nasıl engeller?”",
+   "yokla": {
+    "q": "Eski sevgilinin hesap defterini gizlice okuyup kimseye söylemeyen kişi saldırmış mıdır?",
+    "c": "Evet. Gizlilik alanındaki belgeyi hukuka aykırı öğrenmek yeter."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Mektuplar** eser olmasa da korunur; sahibinin ölümünden sonra **10 yıl** geçmedikçe mirasçıların izni olmadan yayımlanamaz (FSEK 85). Tarihe mal olmuş kişide tarihî gerçek ile kişilik hakkı tartılır."
+    },
+    {
+     "t": "p",
+     "x": "**Kamuya açık alan**: kişi toplum içinde yaşadığı ya da kendisinin açıkladığı olayın bilinmesine katlanır. Ama olay **şerefi zedeleyecek biçimde** yeniden hatırlatılırsa şerefe saldırı olur."
+    },
+    {
+     "t": "p",
+     "x": "**Bilgi bankaları**: kredi, sigorta, kira için ödeme gücü bilgisi toplanabilir. Bilginin **amaç dışı** kullanılması aykırıdır; sırf depolama bile ihlal tehlikesidir. İlgili kişi bilgiyi **inceleyip düzelttirebilmelidir**."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Açıklama **gereğinden fazla** ya da **gerekenden çok kişiye** yapılırsa uygunluk kalkar.",
+      "Yarar ad vermeden sağlanabiliyorsa **adın açıklanması** haksızdır.",
+      "Sırf resim hakkının ihlali: yasağa rağmen çekme, daha geniş çevreye yayma, başkasının resmi diye sunma.",
+      "**Sanat amacı** taşıyan portre uygundur; kişi açıkça yasakladıysa aykırıdır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kişiye sıkı bağlı haklar ikiye ayrılır: **mutlak** olanlar temsilciyle kullanılamaz, **nisbi** olanlar kullanılabilir. Temsilci davayı açamasaydı tam ehliyetsiz **korumasız** kalırdı."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-k5",
+     "ad": "Kişilik Hakkı ve Kişisel Varlıklar"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Hukuka uygunluk sebepleri ve iktisadi varlıklar",
+   "k": [
+    30,
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Dört uygunluk sebebini iddia eden ispatlar; meslek ve ticaretteki yer de kişiliktir, ama kurallı rekabete katlanılır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Sebep (TMK 24/II)",
+      "Örnek",
+      "Sınır"
+     ],
+     "sat": [
+      [
+       "**Rıza**",
+       "Röportaj, tedavi",
+       "Hukuka ve ahlâka uygun; kapsamı aşılmaz"
+      ],
+      [
+       "**Üstün özel yarar**",
+       "Şoktaki hastaya tedavi, haklı savunma, şikâyet hakkı",
+       "**Kişilik değeriyle** ilgili olmalı (yazar)"
+      ],
+      [
+       "**Üstün kamu yararı**",
+       "Basın haberi",
+       "Orantı"
+      ],
+      [
+       "**Kanunun verdiği yetki**",
+       "Kolluğun kanuna uygun araması",
+       "Maddi ve şekli şartlara **tam** uyulmalı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Yarar kimin olabilir?** Saldırıya uğrayanın, failin ya da **üçüncü kişinin**. Mülkiyet ya da alacak çıkarı kişilik hakkından üstün değildir: bahçeye giren komşu dövülemez."
+    },
+    {
+     "t": "p",
+     "x": "**Hak arama** (AY 36): şikâyet kural olarak uygundur. İleri sürülen olguların **tümü yanlışsa** aykırıdır, **manevi tazminat** gerektirir."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki yüzlü kişilik",
+     "sol": "Statik",
+     "sag": "Dinamik",
+     "sat": [
+      [
+       "İçerik",
+       "Vücut, şeref, özel alan, resim",
+       "Meslek, sanat, ticaret"
+      ],
+      [
+       "Kaynağı",
+       "İnsan olmak",
+       "Yetenek ve emek"
+      ],
+      [
+       "Dayanak",
+       "AY 17",
+       "AY 17 ve 48"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Dinamik kişiliğe saldırı**: kara liste, “ödeme gücü yok” söylentisi, meslek sırrını çalma. **Boykot** kural olarak aykırıdır; boykotçu **üstün ve korunmaya değer** yararını ispatlarsa aykırılık kalkar."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 24/II",
+     "b": "Dört uygunluk sebebi",
+     "x": "Rıza, daha üstün özel ya da kamusal yarar veya kanunun verdiği yetki yoksa her saldırı hukuka aykırıdır."
+    },
+    {
+     "m": "AY 48/I",
+     "b": "Çalışma ve sözleşme hürriyeti",
+     "x": "Herkes dilediği alanda çalışma ve sözleşme hürriyetine sahiptir."
+    }
+   ],
+   "karistirma": [
+    "**Rakibin** malını kötülemek haksız rekabettir; **gazetenin** halkı bir tacire karşı boykota çağırması kural olarak kişilik ihlalidir.",
+    "**Haktan** vazgeçmek serbest, **hak ehliyetinden** vazgeçmek yasaktır."
+   ],
+   "kanca": "Rıza, iki yarar, bir yetki.",
+   "sinav": "Olayda uygunluk sebebini **ad vererek** yaz ve sınırını denetle.",
+   "yokla": {
+    "q": "Şikâyet eden kişi iddiasının bir kısmını ispatlayamadı. Hemen tazminat öder mi?",
+    "c": "Hayır. Hak arama kural olarak uygundur; Yargıtay olguların tümünün yanlış olmasını arar."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**TMK 24/II’deki rıza çok mu geniş?** Bazı yazarlar sınırsız rızayı TMK 23’e aykırı bulur. Yazara göre madde **TMK 23 ile birlikte** okunur; hukuka ve ahlâka uygunluk zaten önşarttır, eleştiriye pek yer kalmaz."
+    },
+    {
+     "t": "p",
+     "x": "**Üstün özel yarar tartışması**: bazıları bunu kötüye kullanmaya açık bulur. Yazar, karşılaştırmanın **eşdeğer kişilik değerleri** arasında yapılması gerektiğini söyler."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Ek uygunluk sebepleri: **haklı savunma** (TBK 64) ve **zorunluluk hâli**.",
+      "TMK 23 yalnız ehliyet ve özgürlüklerden söz eder; öteki varlıklara aykırı sözleşme **TBK 27** ile kesin hükümsüzdür.",
+      "İşçinin **rekabet yasağı** iktisadi geleceğini hakkaniyete aykırı biçimde tehlikeye sokamaz (TBK 445)."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Tacirin katlanacağı müdahale",
+      "Sınır"
+     ],
+     "sat": [
+      [
+       "Kuralına uygun **kıyasıya rekabet**",
+       "Kural dışına çıkmak"
+      ],
+      [
+       "**Eleştiri**",
+       "Meslek sırrını açıklamak, iktisadi varlığı yok etmeye yönelmek"
+      ],
+      [
+       "Bankanın kredi öncesi bilgi toplaması",
+       "İlgisiz kişilere açıklamak"
+      ],
+      [
+       "Gıdada zararlı madde açıklaması",
+       "İddia gerçek değilse saldırıdır"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Boykot içtihadının gelişimi** (İsviçre): önce sözleşme özgürlüğüne aykırı sayıldı, sonra yok etme tehlikesi ya da hukuka aykırı araç arandı, **1960**'tan beri kişiliğe saldırı sayılır ve üstün yararı **boykotçu ispatlar**."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-k6",
+     "ad": "Kişiliğin Korunması"
+    },
+    {
+     "p": "medeni-k5",
+     "ad": "Kişilik Hakkı ve Kişisel Varlıklar"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Davaların ayrıntısı, yetki, cevap hakkı",
+   "k": [
+    30
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Davayı aşama seçer; mahkemeyi TMK 25/V genişletir; basında ayrıca iki aylık cevap ve düzeltme hakkı vardır.",
+   "blocks": [
+    {
+     "t": "ul",
+     "items": [
+      "**Önleme**: tehlike **ciddi** olmalı. Hâkim **belirli** davranışı yasaklar; “bir daha saldırma” gibi genel yasak konamaz.",
+      "**Durdurma**: saldırı sürdükçe **zamanaşımına uğramaz**.",
+      "**Tespit**: saldırı bitmiş, **etkisi** sürüyor.",
+      "Davalar **birleşir**: birinci cilt satılıyorsa durdurma, ikinci cilt basılacaksa önleme."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kararın yayımı",
+      "TMK 25/II",
+      "TBK 58/II"
+     ],
+     "sat": [
+      [
+       "Talep",
+       "**Gerekir**",
+       "Gerekmez, hâkim **re’sen**"
+      ],
+      [
+       "Yol",
+       "Her uygun yol",
+       "Basın yoluyla"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Maddi tazminat**: kusur ve zarar. Haksız fiilde **2 yıl** (TBK 72), sözleşmede **10 yıl** (TBK 146); borca aykırılıkta kusur **karinedir**."
+    },
+    {
+     "t": "p",
+     "x": "**Manevi tazminat**: davacı yalnız **para** ister. 100.000 TL istenmişse hâkim “50.000 TL ve kınama” diyebilir, “100.000 TL ve kınama” diyemez: **talep aşılmaz**."
+    },
+    {
+     "t": "p",
+     "x": "**Yetki**: davacının ya da davalının yerleşim yeri (25/V). **Kesin değildir**; haksız fiilin işlendiği yerde de açılır."
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Cevap ve düzeltme (Basın K. 14)",
+     "nokta": [
+      {
+       "z": "2 ay",
+       "b": "Başvuru",
+       "x": "Yayından itibaren, yazı işleri müdürlüğüne"
+      },
+      {
+       "z": "3 gün",
+       "b": "Yayım",
+       "x": "Müdür inceler, ilk nüshada basar"
+      },
+      {
+       "z": "15 gün",
+       "b": "Sulh ceza",
+       "x": "Basılmazsa; hâkim 2 günde inceler"
+      },
+      {
+       "z": "3 gün",
+       "b": "İtiraz",
+       "x": "Asliye ceza; 6 günde kesin karar"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 25/II",
+     "b": "Kararın bildirilmesi",
+     "x": "Davacı, düzeltmenin ya da kararın üçüncü kişilere bildirilmesini veya yayımlanmasını da isteyebilir."
+    },
+    {
+     "m": "TMK 25/V",
+     "b": "Yetki",
+     "x": "Davacı, kendi yerleşim yeri ya da davalının yerleşim yeri mahkemesinde dava açabilir."
+    },
+    {
+     "m": "AY 32 · Basın K. 14",
+     "b": "Cevap ve düzeltme hakkı",
+     "x": "Şerefe dokunan ya da gerçeğe aykırı yayında ilgili kişi cevabını aynı yayın organında yayımlatır."
+    }
+   ],
+   "karistirma": [
+    "Cevap hakkı **tazminat türü değildir**; **durdurma davasının özel hâlidir**.",
+    "Ölenin nişanlısı mirasçı değilse TMK 25/IV’ten yararlanamaz; ama kendi acısı için **TBK 56**’ya dayanır."
+   ],
+   "kanca": "İki ay, üç gün, on beş gün, üç gün.",
+   "sinav": "“Hangi mahkemede?” sorusunda iki yerleşim yerini de yaz.",
+   "yokla": {
+    "q": "Hâkim, davacı istemeden kararı TMK 25/II’ye göre yayımlatabilir mi?",
+    "c": "Hayır, talep gerekir. TBK 58’e göre manevi tazminat olarak re’sen karar verebilir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Oğuzman’ın ölçütü**: olgu **failin elinde** oldukça durdurma, elinden çıkıp etkisini sürdürüyorsa tespit davası açılır."
+    },
+    {
+     "t": "p",
+     "x": "Kanundaki dava sayımı **sınırlı değildir**; şartları varsa **sebepsiz zenginleşme** davası da açılır. TMK 25/II’deki “düzeltme” sözcüğü yazara göre İsviçre metninden kalan bir **çeviri hatasıdır**."
+    },
+    {
+     "t": "p",
+     "x": "**Maddi tazminat ile kazancın devri birlikte istenebilir mi?** Arpacı üst üste yığılma görür. Yazara göre sınır açıktır: biri mağdurun **kaybını**, öteki onun elde etmeyeceği **kazancı** karşılar."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Manevi tazminat miktarı **adalete uygun** olur; zenginleştirmez, **sembolik** de olabilir.",
+      "Tarafların sıfat ve makamı ölçütü eski kanundaydı; **TBK 58**’e alınmadı.",
+      "Kusur: baskın görüş kusur arar, kusursuz sorumluluk hâlleri saklıdır; Hatemi kusur karinesi, Öztan kusursuz sorumluluk der."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Basın davasında yer**: Yargıtay yayının **satıldığı her yeri** fiilin işlendiği yer sayar. Sözleşmede **ifa yeri** de yetkilidir (HMK 10)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Cevap metni **aynı yerde ve aynı büyüklükte** ya da eşdeğer yerde, değiştirilmeden yayımlanır.",
+      "Kişi hakkını kullanmadan ölürse mirasçılardan **yalnız biri** kullanır.",
+      "**Televizyonda** başvuru süresi **7 gündür**."
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "medeni-k6",
+     "ad": "Kişiliğin Korunması"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "kaynak": "Pratik Hap Kitabı · Olay 20 · S1",
+   "b": "b2",
+   "tur": "kitap",
+   "baslik": "Para karşılığı deneysel tedavi",
+   "olay": "Alternatif tedavi yöntemleri geliştiren (A), yöntemini uygulamak için (B) ile anlaşır ve sonuçların bilinmediğini açıklar. Maddi sıkıntıdaki (B), yüksek ücret karşılığı kabul eder. Tedavi yüzünden sağlığı önemli derecede bozulur; devam etmeyeceğini bildirir. (A), sözleşme gereği devam zorunluluğu olduğunu ileri sürer.",
+   "sorular": [
+    {
+     "s": "(A) ile (B) arasındaki sözleşme geçerli midir?",
+     "dikkat": "Tehlike (B)'nin kendi sözleşmesinden gelir: TMK 24 değil TMK 23. Gazetedeki fotoğraf sorusu (S2) bir önceki durakta.",
+     "kural": "Kişi özgürlüklerinden vazgeçemez, onları hukuka ya da ahlâka aykırı sınırlayamaz (TMK 23). Hayat, sağlık ve vücut bütünlüğü kişilik hakkının kapsamındadır; hüküm emredicidir.",
+     "uygula": "(B), sonucu bilinmeyen ve sağlığını tehlikeye atan bir uygulamayı ücret karşılığı kabul etmiştir. Kişinin böyle bir uygulamayı kabul etmesi mümkün değildir; önceden uyarılmış olması sonucu değiştirmez.",
+     "sonuc": "Sözleşme kesin hükümsüzdür; (A) uygulamaya devam edemez."
+    }
+   ],
+   "akil": "Bedenini kiraya veremezsin."
+  },
+  {
+   "id": "h2",
+   "kaynak": "Pratik Hap Kitabı · Olay 21 · S1–S2",
+   "b": "b5",
+   "tur": "kitap",
+   "baslik": "Yayımlanmamak koşuluyla anlatılan hayat",
+   "olay": "Devlet memuru (A), gemi maketi koleksiyonunu tanıtmak isteyen (B) Gazetesi'ne röportaj verir. Yayımlanmaması koşuluyla eşiyle sorunlarını ve eski eşinin onu terk etmesine ilişkin duygularını anlatır; röportaj sonunda bunu yineler, muhabir (C) de yalnız koleksiyonun tanıtılacağını söyler. (C) yine de iki bölümlük yazı hazırlar. Tanıtım bölümü 04.12.2005'te yayımlanır; (A)'nın hayat hikâyesinin gelecek hafta çıkacağı duyurulur.",
+   "sorular": [
+    {
+     "s": "(A), ikinci bölümün yayımını engellemek için hangi yola başvurur?",
+     "dikkat": "“Rıza vardı” deyip geçme; neye rıza verdiğini yaz.",
+     "kural": "Özel ve gizli hayat korunur; rızanın kapsam ve amacını aşan yayın aykırıdır (TMK 24). Ciddi saldırı tehlikesinde önleme davası açılır (TMK 25/I); kusur, zarar ve süre aranmaz.",
+     "uygula": "(A) bu olayları yalnız (C)'ye ve yayımlanmaması koşuluyla açmıştır. Yayın rızasının dışındadır. İkinci bölüm çıkmamış ama duyurulmuştur: tehlike ciddidir.",
+     "sonuc": "Önleme davası açmalıdır. Saldırı gerçekleşmediği için zarar yoktur; bu aşamada tazminat istenemez."
+    },
+    {
+     "s": "(A) yayından önce sürekli olarak ayırt etme gücünü yitirirse yasal temsilcisi bu davayı açabilir mi?",
+     "dikkat": "",
+     "kural": "Tam ehliyetsizin dava ehliyeti yoktur. Kişiye sıkı bağlı haklardan mutlak olanlar temsille kullanılamaz, nisbi olanlar kullanılabilir. Koruyucu dava hakkı nisbidir.",
+     "uygula": "(A) davayı kendisi açamaz. Temsilci de açamasaydı kanunun koruması (A) için işlemez olurdu.",
+     "sonuc": "Yasal temsilci önleme davasını açabilir."
+    }
+   ],
+   "akil": "Rızanın sınırı bitince saldırı başlar; duyuru varsa bekleme, önle."
+  },
+  {
+   "id": "h3",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b2",
+   "tur": "not",
+   "baslik": "Aynı ameliyat, iki anestezi",
+   "olay": "(H) hastaneye yatarken “gerekli bütün müdahalelere rızam vardır” yazılı formu imzalar. Hekim (D), apandisit ameliyatını anlatır ve (H) buna ayrıca rıza verir. Ameliyat sırasında önceden görülemeyen bir sebeple müdahalenin genişletilmesi gerekir.",
+   "sorular": [
+    {
+     "s": "(D) hangi hâlde hastaya sormadan devam edebilir?",
+     "dikkat": "Farazî irade, hastaya sorulabilirken kullanılamaz.",
+     "tablo": {
+      "bas": [
+       "Durum",
+       "(D) ne yapar?",
+       "Dayanak"
+      ],
+      "sat": [
+       [
+        "Genel anestezi, (H) uyuyor",
+        "Devam eder",
+        "Farazî (mefruz) irade"
+       ],
+       [
+        "Lokal anestezi, (H) uyanık",
+        "Önce rızasını alır",
+        "Rıza sorulabiliyor"
+       ],
+       [
+        "Bilinç kapalı, hayati tehlike var",
+        "Rıza aranmaz, kayda geçirir",
+        "Acil hâl (HHY 24)"
+       ]
+      ]
+     },
+     "cevap": [
+      "Yatış formundaki **genel rıza geçersizdir**: rıza **somut** olmalıdır.",
+      "Genişletme hukuka uygun olsa da (D) tıp kurallarına aykırı davranırsa **sorumlu** olur."
+     ]
+    }
+   ],
+   "akil": "Hasta uyanıksa sor, uyuyorsa onun yerine düşün."
+  },
+  {
+   "id": "h4",
+   "kaynak": "Ders notu · Organ nakli",
+   "b": "b3",
+   "tur": "not",
+   "baslik": "Böbrek sözü ve vazgeçme",
+   "olay": "30 yaşındaki evli (V), böbreğini kuzeni (K)'ye vermeyi yazılı olarak kabul eder. (K) ameliyat için şehir değiştirir, ilaç alır, hekime avans öder. (V) nakilden bir gün önce vazgeçer. (K), sözünü tutmasını, olmazsa maddi ve manevi tazminat ister.",
+   "sorular": [
+    {
+     "s": "(K)'nin istemleri yerinde midir?",
+     "dikkat": "",
+     "kural": "Yazılı rızayla biyolojik madde verme borcu altına girenden ifa, maddi ya da manevi tazminat istenemez (TMK 23/III). Rıza nakle kadar geri alınabilir.",
+     "uygula": "(V) rızasını nakilden önce geri almıştır. Böbreğini vermeye zorlanamaz; tazminat da onu dolaylı olarak zorlardı.",
+     "sonuc": "İstemler yerinde değildir. Yazara göre (K), rızaya güvenerek yaptığı masrafların hakkaniyete uygun kısmını isteyebilmelidir; bu bir öneridir."
+    },
+    {
+     "s": "(V) 17 yaşında olup evlenerek ergin olsaydı nakil yapılabilir miydi?",
+     "dikkat": "",
+     "kural": "Vericinin 18 yaşını doldurmuş ve ayırt etme gücüne sahip olması gerekir (ONK 5).",
+     "uygula": "Kanun erginliği değil, açıkça 18 yaşı arar. Evlenme erginlik sağlar ama yaşı değiştirmez.",
+     "sonuc": "Yapılamazdı."
+    }
+   ],
+   "akil": "Organ için ergin değil, on sekiz."
+  },
+  {
+   "id": "h5",
+   "kaynak": "Ders notu · Şeref ve basın",
+   "b": "b4",
+   "tur": "not",
+   "baslik": "Yanlış haber, dürüst gazeteci",
+   "olay": "(G) Gazetesi, müteahhit (M)'nin ihalede rüşvet verdiğini yazar. Muhabir belgeyi resmî kaynaktan almış, sahte olduğunu bilememiştir. Haber internet sitesinde durmaktadır. Aynı gün bir köşe yazarı, (M)'nin gerçekten geciktirdiği bir proje için “işini bilmiyor, kenti mağdur etti” yazar.",
+   "sorular": [
+    {
+     "s": "Haber ve köşe yazısı hukuka aykırı mı?",
+     "dikkat": "",
+     "kural": "Haberde olay gerçek olmalıdır; iyiniyet aykırılığı kaldırmaz. Eleştiri gerçek olaya dayanır ve gereksiz haysiyet kırıcı olmazsa uygundur.",
+     "uygula": "Rüşvet iddiası gerçek dışıdır. Muhabir gerçeği bilemeyecek durumda olsa da haber aykırıdır. Köşe yazısı ise gerçek bir gecikmeye dayanır, dili sert ama tahkir edici değildir.",
+     "sonuc": "Haber hukuka aykırı, eleştiri uygundur."
+    },
+    {
+     "s": "(M) haber için ne isteyebilir?",
+     "dikkat": "“İyiniyetliydi, o hâlde uygun” cümlesi en sık yapılan hatadır.",
+     "kural": "Koruyucu davalarda kusur aranmaz (TMK 25/I). Tazminat kural olarak kusur ister (TBK 49, 58).",
+     "uygula": "Haber hâlâ sitededir, saldırı sürmektedir. Muhabirin kusuru yoktur.",
+     "sonuc": "Durdurma davası açar, kararın yayımını ve ayrıca cevap ve düzeltme isteyebilir. Kusur yoksa tazminat alamaz."
+    }
+   ],
+   "akil": "İyiniyet cüzdanı korur, haberi korumaz."
+  },
+  {
+   "id": "h6",
+   "kaynak": "Ders notu · Hayat alanı",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Bakanın üç haberi",
+   "olay": "Gazete aynı hafta Bakan (B) hakkında üç şey yayımlar: görevdeyken kamu parasıyla yaptığı özel harcama; hatıra defterinden, eşiyle sorunlarını anlatan sayfa; resmî törendeki fotoğrafı.",
+   "sorular": [
+    {
+     "s": "Hangisi hukuka uygundur?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Yayın",
+       "Alan",
+       "Sonuç"
+      ],
+      "sat": [
+       [
+        "Kamu parasıyla harcama",
+        "Makamıyla ilgili",
+        "Uygun: üstün kamu yararı"
+       ],
+       [
+        "Hatıra defteri sayfası",
+        "Gizlilik alanı",
+        "Aykırı: kamu yararı yok"
+       ],
+       [
+        "Törendeki fotoğraf",
+        "Kamuya açık",
+        "Uygun: FSEK 86 istisnası"
+       ]
+      ]
+     },
+     "cevap": [
+      "Kamuya mal olmak **her müdahaleyi** haklı göstermez. Açıklama kamu yararına, üçüncü kişinin üstün yararına ya da kişinin **makamına** bağlanmalıdır.",
+      "Defterin ele geçirilip **okunması** da başlı başına ihlaldir.",
+      "Uygun olan haber bile **gereğinden fazla** ayrıntı verirse aykırı hâle gelir."
+     ]
+    }
+   ],
+   "akil": "Makam aydınlatılır, yatak odası değil."
+  },
+  {
+   "id": "h7",
+   "kaynak": "Ders notu · Hukuka uygunluk sebepleri",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Şikâyet ve tokat",
+   "olay": "(A), komşusu (K)'nin bahçesine izinsiz girdiğini görür ve onu döver. (K) savcılığa şikâyet eder: dövüldüğü doğrudur, para çalındığı iddiası ise ispatlanamaz. (A), “malımı korudum” der; ayrıca şikâyet yüzünden (K)'den manevi tazminat ister.",
+   "sorular": [
+    {
+     "s": "(A)'nın dövmesi üstün özel yararla haklı olur mu?",
+     "dikkat": "",
+     "kural": "Üstün özel yarar uygunluk sebebidir (TMK 24/II). Yazara göre yarar kişilik hakkıyla ilgili olmalı, karşılaştırma eşdeğer kişilik değerleri arasında yapılmalıdır.",
+     "uygula": "(A)'nın öne sürdüğü yarar mülkiyettir. Bu, (K)'nin vücut bütünlüğünden üstün değildir.",
+     "sonuc": "Haklı olmaz; saldırı hukuka aykırıdır."
+    },
+    {
+     "s": "(K)'nin şikâyeti hukuka aykırı mı?",
+     "dikkat": "",
+     "kural": "Hak arama hürriyeti kural olarak uygunluk sağlar. Yargıtay'a göre olguların tümü yanlışsa şikâyet aykırıdır.",
+     "uygula": "Dövülme iddiası doğrudur; olguların tümü yanlış değildir.",
+     "sonuc": "Aykırı değildir; (A)'nın istemi reddedilir."
+    }
+   ],
+   "akil": "Hiçbir çit bir kol kadar değerli değildir."
+  },
+  {
+   "id": "h8",
+   "kaynak": "Ders notu · İktisadi varlıklar",
+   "b": "b6",
+   "tur": "not",
+   "baslik": "Bu dükkândan almayın",
+   "olay": "(R), rakibi (T)'nin peynirlerinin bozuk olduğunu asılsız biçimde yayar. Yerel gazete, hiçbir gerekçe göstermeden halkı (T)'den alışveriş yapmamaya çağırır. Tüketici derneği ise laboratuvar raporuna dayanarak (T)'nin bir ürününde zararlı madde bulunduğunu açıklar; rapor doğrudur.",
+   "sorular": [
+    {
+     "s": "Üç davranışı nitelendir.",
+     "dikkat": "Derneğin iddiası gerçek olmasaydı o da saldırı olurdu.",
+     "tablo": {
+      "bas": [
+       "Kim?",
+       "Nitelik",
+       "Neden?"
+      ],
+      "sat": [
+       [
+        "Rakip (R)",
+        "Haksız rekabet",
+        "Rakibin malını kötüleme"
+       ],
+       [
+        "Gazete",
+        "Kişilik hakkına aykırı boykot",
+        "Üstün yararı ispatlanmamış"
+       ],
+       [
+        "Dernek",
+        "Hukuka uygun",
+        "Tüketicinin üstün yararı, iddia gerçek"
+       ]
+      ]
+     },
+     "cevap": [
+      "Boykot **organize** biçimde belirli kişiyle iktisadi ilişkiye girmemektir; kural olarak aykırıdır.",
+      "Boykotçu **üstün ve korunmaya değer** yararını **ispatlarsa** aykırılık kalkar."
+     ]
+    }
+   ],
+   "akil": "Rakip kötülerse rekabet, basın çağırırsa kişilik."
+  },
+  {
+   "id": "h9",
+   "kaynak": "Ders notu · Manevi tazminat",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Hâkimin elindeki seçenekler",
+   "olay": "(A), gazeteye karşı 100.000 TL manevi tazminat davası açar. Dava sürerken ölür. (A)'nın mirasçısı annesi (M)'dir; nişanlısı (N) mirasçı değildir. (A) saldırıdan kaynaklanan bir kalp rahatsızlığından ölmüştür.",
+   "sorular": [
+    {
+     "s": "Hâkim “100.000 TL ve kınama” kararı verebilir mi?",
+     "dikkat": "",
+     "kural": "Hâkim para yerine ya da parayla birlikte başka bir giderim seçebilir (TBK 58/II), ama talebi aşamaz.",
+     "uygula": "Talep 100.000 TL'dir. Tamamı verildikten sonra eklenen kınama talepten fazladır.",
+     "sonuc": "Veremez. “50.000 TL ve kınama” diyebilir."
+    },
+    {
+     "s": "Davayı kim sürdürür, (N) bir şey isteyebilir mi?",
+     "dikkat": "",
+     "kural": "Manevi tazminat istemi ileri sürülmüşse mirasçılara geçer (TMK 25/IV). Ölenin yakınları kendi acıları için TBK 56'ya dayanır; mirasçılık şart değildir.",
+     "uygula": "(A) dava açarak istemini ileri sürmüştür. (N) mirasçı değildir ama ölüm yüzünden kendisi acı duymuştur.",
+     "sonuc": "Davayı (M) sürdürür. (N), (A)'nın hakkını isteyemez; kendi manevi tazminatını TBK 56'ya göre ister."
+    }
+   ],
+   "akil": "Miras annenin, acı nişanlının."
+  },
+  {
+   "id": "h10",
+   "kaynak": "Ders notu · Cevap ve düzeltme",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Takvimle cevap hakkı",
+   "olay": "Ankara'da oturan (A) hakkında, merkezi İstanbul'da olan günlük gazetede 05.03.2027'de gerçeğe aykırı bir haber çıkar. (A) cevap metnini 28.04.2027'de yazı işleri müdürlüğüne verir. Müdür metni yayımlamaz.",
+   "sorular": [
+    {
+     "s": "(A) süresinde midir, şimdi ne yapar?",
+     "dikkat": "",
+     "kural": "Cevap yayından itibaren 2 ay içinde yazı işleri müdürlüğüne verilir. Yayımlanmazsa 15 gün içinde sulh ceza hâkimine gidilir (Basın K. 14).",
+     "uygula": "Süre 05.05.2027'de dolar; 28.04.2027 süresindedir. Müdür 3 gün içinde inceleyip uygun metni ilk nüshada basmalıydı.",
+     "sonuc": "Süresindedir. 15 gün içinde sulh cezaya başvurur; o karara karşı 3 gün içinde asliye cezaya itiraz edilir."
+    },
+    {
+     "s": "(A) ayrıca kişilik davası açarsa hangi mahkemeleri seçebilir?",
+     "dikkat": "Cevap hakkı tazminat değildir, durdurma davasının özel hâlidir; ikisi birlikte kullanılabilir.",
+     "kural": "Davacının ya da davalının yerleşim yeri (TMK 25/V). Bu yetki kesin değildir; haksız fiil yerinde de dava açılır.",
+     "uygula": "Davacı Ankara'da, davalı İstanbul'dadır. Basında yayının satıldığı her yer fiil yeri sayılır (Yargıtay).",
+     "sonuc": "Ankara, İstanbul ya da gazetenin satıldığı başka bir yerde açabilir."
+    }
+   ],
+   "akil": "Cevap iki ayda, dava iki şehirde."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Hekim (D), hasta (H)'ye ameliyatı anlatırken ciddi felç riskini söylemez. (H) formu imzalar. Ameliyat tıp kurallarına tam uygun yapılır ama (H) felç kalır.",
+   "s": "Müdahale hukuka uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. (H) ameliyata yazılı olarak rıza vermiş, (D) de tıp kurallarına uymuştur. [[Riskin söylenmemesi yalnız meslek ahlâkını ilgilendirir]]; hekim gerekli özeni gösterdiği için sorumluluk doğmaz.",
+     "d": false,
+     "n": "Aydınlatma rızanın geçerlik şartıdır; yalnız ahlâkî borç değildir."
+    },
+    {
+     "x": "Uygun değildir. Rızanın geçerli olması için hasta riskler ve seçenekler konusunda aydınlatılmalıdır. Ciddi risk söylenmediğinden rıza geçersizdir. Tıp kurallarına uyulması tek başına yetmez.",
+     "d": true,
+     "n": "Aydınlatılmış rızayı ve iki şartın birlikte arandığını yazdı."
+    },
+    {
+     "x": "Uygun değildir. Ameliyat (H)'ye zarar vermiştir ve [[zararla sonuçlanan her tıbbi müdahale hukuka aykırıdır]]. Rızanın nasıl alındığı bu yüzden önemsizdir; hekim sonuçtan her hâlde sorumlu tutulur.",
+     "d": false,
+     "n": "Aykırılığı zarar değil, geçerli rızanın yokluğu doğurur."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(H)'nin kolu kangren olmuştur. Hekim (D) durumu ve seçenekleri anlatır; ergin ve ayırt etme gücüne sahip (H) kolunun kesilmesine rıza verir.",
+   "s": "Temel olayda müdahale hukuka uygundur. Şu değişikliklerde hukuka uygunluk değişir mi?",
+   "c": [
+    {
+     "x": "Kol sağlıklıdır; (H) hiçbir sebep göstermeden kesilmesini istemiştir.",
+     "d": true,
+     "n": "Değişir: bu rıza ahlâka ve kamu düzenine aykırıdır. Aykırılığı kaldırmaz, yalnız indirim sebebi olabilir (TBK 52)."
+    },
+    {
+     "x": "(H), ameliyat başlamadan rızasını geri almış, (D) yine de kesmiştir.",
+     "d": true,
+     "n": "Değişir: rıza müdahale sırasında bile geri alınabilir; sonrası rızasızdır."
+    },
+    {
+     "x": "(H), sonradan pişman olduğunu söylemiştir.",
+     "d": false,
+     "n": "Aynı: rıza müdahale anında geçerliydi; sonraki pişmanlık geriye etkili değildir."
+    },
+    {
+     "x": "Ameliyat (H)'nin ailesine önceden haber verilmeden yapılmıştır.",
+     "d": false,
+     "n": "Aynı: rızayı da bilgiyi de hastanın kendisi alır; aileye haber şart değildir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · Organ nakli",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "Yaşayan kişiden organ nakliyle ilgili aşağıdakilerden hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "III yanlış: TMK 23/III'e göre maddi de manevi de tazminat istenemez."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Verici 18 yaşını doldurmuş ve ayırt etme gücüne sahip olmalıdır.",
+    "Evli vericinin eşine haber verildiği tutanağa geçirilir.",
+    "Verici vazgeçerse yalnız manevi tazminat öder."
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Cesetten nakil",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(Ö), sağlığında iki tanık önünde “ölünce organlarıma dokunulmasın” demiştir. Kazada beyin ölümü gerçekleşir. Eşi (E), kalbinin nakline yazılı rıza verir.",
+   "s": "Kalp alınabilir mi?",
+   "c": [
+    {
+     "x": "Alınabilir. Ölümle kişilik sona erdiği için (Ö)'nün açıklaması hükmünü yitirir. [[Karar artık yalnız en yakın kişi olan eşe aittir]]; (E) de rızasını yazılı olarak vermiştir.",
+     "d": false,
+     "n": "Ölenin sağlığındaki iradesi önce gelir; yakının rızası ancak açıklama yoksa aranır."
+    },
+    {
+     "x": "Alınamaz. Eşin rızası tek başına yetmez; [[ergin çocukların ve kardeşlerin de ayrı ayrı rıza vermesi gerekir]]. Hepsi razı olursa (Ö)'nün sözü önemini yitirir.",
+     "d": false,
+     "n": "Sayılan yakınlardan birinin rızası yeter; burada engel yakınlar değil ölenin iradesidir."
+    },
+    {
+     "x": "Alınamaz. Ölenin açık karşı iradesi yakınların rızasından önce gelir (ONK 14). Yakınlara yalnız ölen hiçbir açıklama yapmamışsa sorulur. Kornea gibi dokular ayrıktır.",
+     "d": true,
+     "n": "Sırayı ve istisnayı doğru kurdu."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · Şeref ve basın",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Gazete, dernek başkanı (A) hakkında zimmet davası açıldığını yazar. Dava gerçekten açılmıştır. Gazete, haberden önce (A)'nın beraat ettiğini öğrenmiş ama bunu yazmamıştır.",
+   "s": "Haber hukuka uygun mudur?",
+   "c": [
+    {
+     "x": "Uygun değildir. Haberde olay tümüyle gerçek olmalıdır. Davanın açıldığı doğru olsa da beraatin gizlenmesi haberi eksiltir ve ağırlığını kaydırır. Eksik haber gerçeğe uygun sayılmaz.",
+     "d": true,
+     "n": "Eksik haberin gerçeklik şartını bozduğunu gösterdi."
+    },
+    {
+     "x": "Uygundur. Yazılan her cümle doğrudur; [[gazete bildiği her şeyi yazmak zorunda değildir]]. Dava kamuyu ilgilendirdiğinden kamu yararı vardır. (A) isterse beraatini cevap hakkıyla duyurabilir.",
+     "d": false,
+     "n": "Ağırlığı değiştiren eksiklik doğruluğu zedeler; cevap hakkı haberi uygun yapmaz."
+    },
+    {
+     "x": "Uygun değildir. Yargılanan kişilerin [[adı ve davası hiçbir hâlde haber yapılamaz]], çünkü dava özel hayatın gizli alanındadır. Gazete ancak (A)'nın yazılı rızasıyla böyle bir haber yayımlayabilir.",
+     "d": false,
+     "n": "Ceza davası haberi kural olarak yapılabilir; sorun haberin eksik olmasıdır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · Hayat alanı",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Hayat alanlarını özetleyen öğrencinin hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Bir olayın sır olup olmadığını önce ilgilinin iradesi belirler.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kredi için toplanan bilginin başka amaçla kullanılması hukuka aykırıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kamuya mal olmuş kişinin özel hayatı herkese açıktır, rızası aranmaz.",
+     "d": true,
+     "n": "Kamuya mal olmak her müdahaleyi haklı kılmaz; kamu yararı, üçüncü kişinin üstün yararı ya da makamıyla bağ gerekir."
+    },
+    {
+     "x": "Gizli mektubu izinsiz okumak, içeriği açıklanmasa da ihlaldir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t7",
+   "kaynak": "Ders notu · Resim hakkı",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Gazete, derbi haberinde tribündeki kalabalığın fotoğrafını yayımlar. Seyirci (A) da karede görünmektedir. (A)'ya sorulmamıştır.",
+   "s": "Temel olayda yayın hukuka uygundur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Aynı kareden (A)'nın yüzü kesilip bir bahis şirketinin reklamında kullanılmıştır.",
+     "d": true,
+     "n": "Değişir: kullanım haber amacını aşar, (A) artık ayrıntı değildir. Rıza gerekir (FSEK 86)."
+    },
+    {
+     "x": "Fotoğraf aylar sonra “sağlıksız yaşayanlar” yazısında, (A) öne çıkarılarak kullanılmıştır.",
+     "d": true,
+     "n": "Değişir: resim olayı yansıtma dışında kullanılmıştır; şerefe de dokunur."
+    },
+    {
+     "x": "(A), yayından önce kendisinden izin istenmediğini söylemiştir.",
+     "d": false,
+     "n": "Aynı: olayı yansıtan kalabalık resminde ayrıntı olan kişinin rızası aranmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t8",
+   "kaynak": "Ders notu · Hukuka uygunluk sebepleri",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Banka, kredi isteyen tacir (T)'nin ödeme gücü hakkında bilgi toplar. Banka çalışanı bu bilgiyi (T)'nin rakiplerine de verir. (T) dava açınca banka “kredi vermeden önce araştırma hakkımız var” der.",
+   "s": "Savunma yerinde midir?",
+   "c": [
+    {
+     "x": "Yerindedir. Kredi öncesi bilgi toplamak bankanın üstün özel yararıdır. [[Bilgi hukuka uygun toplandıysa paylaşılması da hukuka uygundur]]; tacir iktisadi hayatta bu tür müdahalelere katlanmak zorundadır.",
+     "d": false,
+     "n": "Toplama uygun olsa da amaç dışı kullanma ve ilgisizlere açıklama saldırıdır."
+    },
+    {
+     "x": "Yerinde değildir. [[Tacirin ödeme gücünü araştırmak başlı başına kişilik hakkına saldırıdır]]; banka (T)'nin yazılı rızası olmadan hiçbir bilgi toplayamaz. Paylaşma bu saldırıyı yalnız ağırlaştırmıştır.",
+     "d": false,
+     "n": "Kredi öncesi bilgi toplama katlanılması gereken olağan müdahaledir."
+    },
+    {
+     "x": "Kısmen yerindedir. Kredi öncesi bilgi toplamak olağan müdahaledir, (T) buna katlanır. Bilgiyi rakiplere vermek ise amacı aşar ve ticari itibara saldırıdır; hiçbir uygunluk sebebi bunu kapsamaz.",
+     "d": true,
+     "n": "İki davranışı ayırdı ve sebebin sınırını gösterdi."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "kaynak": "Ders notu · TMK 25 davaları",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Gerçek dışı iddialar içeren kitabın birinci cildi satıştadır, ikinci cildi matbaadadır. Yazar (Y), iddiaların doğru olduğuna inanmaktadır.",
+   "s": "(A) kitabı durdurmak için ne yapmalı?",
+   "c": [
+    {
+     "x": "Yalnız durdurma davası açar. Birinci cildin satışı durdurulunca [[aynı kitabın devamı olan ikinci cilt de kendiliğinden yasaklanmış olur]]. (Y)'nin inancı önemsizdir, çünkü bu davada kusur aranmaz.",
+     "d": false,
+     "n": "Birinci cilde ilişkin karar ikinci cildin tehlikesini kaldırmaz; önleme ayrıca istenir."
+    },
+    {
+     "x": "Birinci cilt için durdurma, ikinci cilt için önleme davası açar; ikisini birlikte isteyebilir. Bu davalarda kusur ve zarar aranmadığından (Y)'nin inancı sonucu değiştirmez. Kararın yayımını da talep edebilir.",
+     "d": true,
+     "n": "Her cildi kendi aşamasına bağladı."
+    },
+    {
+     "x": "Birinci cilt için tespit, ikinci cilt için önleme davası açar. Kitap basıldığı için [[birinci cilde ilişkin saldırı sona ermiştir]]. (Y) iddialara inandığından kararın yayımı istenemez.",
+     "d": false,
+     "n": "Satış sürdükçe saldırı sürer: durdurma. Yayım talebi kusura bağlı değildir."
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "kaynak": "Ders notu · Manevi tazminat ve yayım",
+   "b": "b7",
+   "zor": 3,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi yanlıştır?",
+   "c": [
+    {
+     "x": "TMK 25/II'ye göre kararın yayımı davacının talebine bağlıdır.",
+     "d": false,
+     "n": "Doğru: hâkim bu yola re'sen gidemez."
+    },
+    {
+     "x": "Davacı manevi tazminat olarak yalnız para isteyebilir.",
+     "d": false,
+     "n": "Doğru: başka giderimi hâkim seçer (TBK 58)."
+    },
+    {
+     "x": "Hâkim, istenen paranın bir kısmı yerine kınamaya karar verebilir.",
+     "d": false,
+     "n": "Doğru: talebi aşmadıkça tür seçer."
+    },
+    {
+     "x": "TMK 25/V'teki yetki kesindir, fiilin işlendiği yerde dava açılamaz.",
+     "d": true,
+     "n": "Yanlış ifade budur. Yetki kesin değildir; davacı haksız fiil yerinde de dava açabilir."
+    },
+    {
+     "x": "Durdurma istemi, saldırı sürdükçe zamanaşımına uğramaz.",
+     "d": false,
+     "n": "Doğru: süren saldırıda süre işlemez."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t11",
+   "kaynak": "Ders notu · Cevap ve düzeltme",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Cevap ve düzeltme hakkını anlatan öğrencinin hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Başvuru yayından itibaren iki ay içinde yazı işleri müdürlüğüne yapılır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Cevap hakkı, zarar görene ödenen manevi tazminatın bir türüdür.",
+     "d": true,
+     "n": "Tazminat türü değildir; durdurma davasının özel hâlidir."
+    },
+    {
+     "x": "Metin yayımlanmazsa on beş gün içinde sulh cezaya başvurulur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kişi hakkını kullanmadan ölürse mirasçılardan yalnız biri kullanabilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "kaynak": "Pratik Hap Kitabı · Olay 21 · S2",
+   "b": "b5",
+   "tur": "kitap",
+   "on": "Kişi ayırt etme gücünü yitirdi. Yasal temsilci onun adına önleme davası açabilir mi?",
+   "arka": [
+    "**Evet.** Koruyucu dava hakkı **nisbi** kişiye sıkı bağlı haktır.",
+    "Açamasaydı tam ehliyetsiz korumasız kalırdı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "kaynak": "Pratik Hap Kitabı · Olay 20–21",
+   "b": "b5",
+   "tur": "kitap",
+   "on": "Rıza varken yayın ne zaman yine de hukuka aykırıdır?",
+   "arka": [
+    "Rızanın **kapsamı ya da amacı** aşılınca (TMK 24).",
+    "Yayımlanmamak koşuluyla anlatılan özel hayat yayımlanamaz."
+   ],
+   "hatirla": "Rıza bir kapıdır, duvar değil."
+  },
+  {
+   "id": "k3",
+   "kaynak": "Ders notu · Kişilik hakkı",
+   "b": "b1",
+   "tur": "not",
+   "on": "Kişilik hakkının dört temel niteliği?",
+   "arka": [
+    "**Şahısvarlığı** hakkı",
+    "**Mutlak**",
+    "**İnhisari** (tekelci)",
+    "**Kişiye sıkı bağlı**: devredilemez, vazgeçilemez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "kaynak": "Ders notu · Kişilik hakkı",
+   "b": "b1",
+   "tur": "not",
+   "on": "Anayasanın yatay etkisi nedir, dayanağı hangi madde?",
+   "arka": [
+    "Anayasanın **kişiler arasındaki** ilişkilere de etki etmesi.",
+    "Dayanak: **AY 11/I**."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "kaynak": "Ders notu · Kişilik hakkı",
+   "b": "b1",
+   "tur": "not",
+   "on": "Kanun kişisel varlıkları neden tek tek saymaz?",
+   "arka": [
+    "İçerik **zamana ve yere göre** değişir.",
+    "**Çerçeve hüküm** koyar (TMK 24, TBK 58), içini **hâkim** doldurur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b2",
+   "tur": "not",
+   "on": "Tıbbi müdahalenin iki uygunluk şartı?",
+   "arka": [
+    "**Geçerli rıza**: somut, serbest, aydınlatılmış",
+    "**Tıp kurallarına** uygunluk"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b2",
+   "tur": "not",
+   "on": "Hekim hangi hâllerde rıza almadan müdahale edebilir?",
+   "arka": [
+    "**Acil hâl**: hayati tehlike ve bilinç kapalı, ya da organ kaybı tehlikesi",
+    "**Farazî irade**: rıza sorulamıyor, hasta sorulsa verirdi",
+    "Kanunun öngördüğü **genel sağlık** müdahalesi (aşı)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b2",
+   "tur": "not",
+   "on": "Hukuka ya da ahlâka aykırı rızanın bir etkisi var mı?",
+   "arka": [
+    "Aykırılığı **kaldırmaz**.",
+    "Yalnız **tazminatta indirim** sebebi olur (TBK 52)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "kaynak": "Ders notu · Tıbbi müdahale",
+   "b": "b2",
+   "tur": "not",
+   "on": "Küçük üzerinde bilimsel deney yapılabilir mi?",
+   "arka": [
+    "**Sırf bilimsel** amaçla yapılamaz; temsilcinin rızası da yetmez.",
+    "Kendi **sağlığına** yarayacaksa temsilcinin rızasıyla olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "kaynak": "Ders notu · Organ nakli",
+   "b": "b3",
+   "tur": "not",
+   "on": "Ölen sağlığında hiçbir şey dememiş. Organ için kimin rızası aranır?",
+   "arka": [
+    "Eş, ergin çocuk, ana, baba, kardeşlerden **birinin**.",
+    "Bunlar yoksa herhangi bir **yakının**."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "kaynak": "Ders notu · Organ nakli",
+   "b": "b3",
+   "tur": "not",
+   "on": "Organ vericisinde Etik Komisyon onayı ne zaman gerekir?",
+   "arka": [
+    "Verici, alıcının **4. dereceye kadar** hısımı ya da en az **2 yıldır** birlikte yaşadığı eşi **değilse**."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "kaynak": "Ders notu · Üreme",
+   "b": "b3",
+   "tur": "not",
+   "on": "Gebelik ilk 10 haftada kimin rızasıyla sona erdirilir?",
+   "arka": [
+    "**Kadının**; evliyse **eşinin** de.",
+    "10 haftadan sonra yalnız **sağlık** sebebiyle."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "kaynak": "Ders notu · Şeref ve basın",
+   "b": "b4",
+   "tur": "not",
+   "on": "Haber ile eleştiride ilk bakılacak şey nedir?",
+   "arka": [
+    "**Haber**: olay gerçek ve tam mı?",
+    "**Eleştiri**: gerçek olaya dayanıyor mu, gereksiz haysiyet kırıcı mı?"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "kaynak": "Ders notu · Şeref ve basın",
+   "b": "b4",
+   "tur": "not",
+   "on": "Gazetecinin iyiniyeti neyi değiştirir?",
+   "arka": [
+    "Aykırılığı **kaldırmaz**, durdurma istenir.",
+    "Kusur yoksa **tazminat** ödenmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "kaynak": "Ders notu · Şeref ve basın",
+   "b": "b4",
+   "tur": "not",
+   "on": "Cinsel suç haberi nasıl verilir?",
+   "arka": [
+    "Toplumu **olay** ilgilendirir, kişi değil.",
+    "**Ad ve resim** verilmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "kaynak": "Ders notu · Hayat alanı",
+   "b": "b5",
+   "tur": "not",
+   "on": "Bir bilginin sır olduğunu ne belirler?",
+   "arka": [
+    "İlgilinin **iradesi**: ne sırdır, **kime karşı** sırdır.",
+    "Bilinmiyorsa **dürüst ve mantıklı insan** ölçüsü."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "kaynak": "Ders notu · Resim hakkı",
+   "b": "b5",
+   "tur": "not",
+   "on": "Resim hangi dört hâlde rızasız yayımlanabilir?",
+   "arka": [
+    "**Kamuya mal olmuş** kişi (toplumdaki yeriyle ilgiliyse)",
+    "**Resmî tören, toplantı**",
+    "**Haber**",
+    "Kişi manzaranın **ayrıntısıysa**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "kaynak": "Ders notu · Resim hakkı",
+   "b": "b5",
+   "tur": "not",
+   "on": "Ölen kişinin resmi izinsiz yayımlanabilir mi?",
+   "arka": [
+    "Ölümden itibaren **10 yıl** geçmedikçe mirasçıların rızası gerekir (FSEK 86)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "kaynak": "Ders notu · Hukuka uygunluk sebepleri",
+   "b": "b6",
+   "tur": "not",
+   "on": "Şikâyet hakkı ne zaman kişilik hakkına saldırıya dönüşür?",
+   "arka": [
+    "İleri sürülen olguların **tümü yanlışsa** (Yargıtay).",
+    "O zaman **manevi tazminat** gerekir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "kaynak": "Ders notu · Hukuka uygunluk sebepleri",
+   "b": "b6",
+   "tur": "not",
+   "on": "Uygunluk sebebini kim ispat eder?",
+   "arka": [
+    "Onu **iddia eden**, yani kural olarak saldıran."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "kaynak": "Ders notu · İktisadi varlıklar",
+   "b": "b6",
+   "tur": "not",
+   "on": "Boykot nedir, ne zaman hukuka uygun olur?",
+   "arka": [
+    "Belirli kişiyle **organize** biçimde iktisadi ilişkiye girmemek; kural olarak **aykırı**.",
+    "Boykotçu **üstün yararını ispatlarsa** uygun olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "kaynak": "Ders notu · TMK 25 davaları",
+   "b": "b7",
+   "tur": "not",
+   "on": "Kişilik davası hangi mahkemede açılır?",
+   "arka": [
+    "**Davacının** ya da **davalının** yerleşim yeri (TMK 25/V).",
+    "Kesin değil: **haksız fiil yeri** de olur; basında yayının satıldığı her yer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "kaynak": "Ders notu · TMK 25 davaları",
+   "b": "b7",
+   "tur": "not",
+   "on": "Kararın yayımı: TMK 25/II ile TBK 58/II farkı?",
+   "arka": [
+    "**25/II**: talep gerekir, her uygun yolla yayım.",
+    "**58/II**: manevi tazminat türüdür, hâkim re'sen verir, basın yoluyla."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "kaynak": "Ders notu · Cevap ve düzeltme",
+   "b": "b7",
+   "tur": "not",
+   "on": "Cevap ve düzeltme hakkının süreleri?",
+   "arka": [
+    "Başvuru: **2 ay**",
+    "Müdürün incelemesi: **3 gün**",
+    "Sulh ceza: **15 gün**",
+    "Asliye cezaya itiraz: **3 gün**"
+   ],
+   "hatirla": ""
+  }
+ ]
+}
