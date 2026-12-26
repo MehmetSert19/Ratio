@@ -852,7 +852,7 @@ function vCikmis(e, p) {
   const satir = x => { const r = cikR(d, x.id), n = x.adim.length; return `<li><button data-act="km-c-ac" data-v="${x.id}"><span><b>${mt(x.ad)}</b><span>${x.as || !x.tur || x.kac > 1 ? cikEt(x) : esc(x.kaynak)}${x.puan ? ` · ${x.puan} puan` : ''} · ${n} adım</span></span>${r ? r.p === 100 ? `<span class="km-ct" aria-label="Tam puan">${ik('tik')}</span>` : `<span class="tnum km-do no">${n - cikEk(d, x.id).length}/${n}</span>` : IC('ileri')}</button></li>`; };
   const sec = (v, a, n) => n ? `<button class="btn" data-act="km-c-tur" data-v="${v}">${a} <span class="tnum">${n}</span></button>` : '';
   return `<section class="km col km-cikmis">${geri('#kamp', 'Vize Kampı')}<h1 class="title">${esc(p.ad)}</h1>${cikSekme(e, p, 1)}
-    <p class="lead">${esc(C.alt || 'Olaylar ve sınav soruları, ilk konudan son konuya.')} Önce cevabı say, sonra çevir ve söylemediğin adımları gör.</p>
+    <p class="lead">${esc(C.alt || 'Olaylar ve sınav soruları, ilk konudan son konuya.')} Önce cevabı say. “Hap cevap” soruyu bir bakışta özetler, “Kartı çevir” bütün adımları sırayla açar.</p>
     <p class="km-cil"><span class="pbar" aria-hidden="true"><i style="width:${yuzde(tam / C.kartlar.length)}%"></i></span><span class="tnum">${tam}/${C.kartlar.length} kart tam puan</span></p>
     <div class="km-klb">${yn ? `<button class="btn pri" data-act="km-c-tur" data-v="yeni">${yn === C.kartlar.length ? 'Baştan başla' : 'Kaldığın yerden sürdür'}</button>` : ''}${ek ? `<button class="btn${yn ? '' : ' pri'}" data-act="km-c-tur" data-v="eksik">Eksik kaldıklarım <span class="tnum">${ek}</span></button>` : ''}${sec('cok', 'En çok çıkanlar', N('cok'))}${sec('asama', 'Aşama kartları', N('asama'))}</div>
     ${C.konular.map((k, i) => { const L = C.kartlar.filter(x => x.ko === k.id); return L.length ? `<section class="km-cko"><header><h2>${i + 1}. ${esc(k.ad)}</h2><button class="btn sm" data-act="km-c-tur" data-v="${k.id}" aria-label="${esc(k.ad)}: konuyu çalış">Konuyu çalış</button></header><ul class="km-ylist">${L.map(satir).join('')}</ul></section>` : ''; }).join('')}</section>`;
@@ -863,23 +863,26 @@ function vCikKart(e, p, u) {
     const S2 = Object.values(u.son || {}), t = say(v => v === 100, S2), ek = cikDeste(e, p, 'eksik').length;
     return `<section class="km col">${g0}<div class="km-sonuc"><p class="km-buyuk tnum">${t}<span>/${S2.length}</span></p><h2>kart tam puan</h2><p class="muted">${S2.length > t ? 'Ötekilerde söylemediğin adımlar işaretlendi. “Eksik kaldıklarım” onları yeniden getirir.' : 'Hiçbir adımı atlamadın.'}</p></div>${bar(`${ek ? '<button class="btn" data-act="km-c-tur" data-v="eksik">Eksikleri çalış</button>' : ''}<button class="btn pri" data-act="km-c-cik">Listeye dön</button>`)}</section>`;
   }
-  const n = x.adim.length, ko = C.konular.find(k => k.id === x.ko), I = u.c || {}, v = x.adim.filter((_, i) => I[i]).length, ek = cikEk(d, x.id), ac = u.n ? n : u.ac || 0;
+  const n = x.adim.length, ko = C.konular.find(k => k.id === x.ko), I = u.c || {}, v = x.adim.filter((_, i) => I[i]).length, ek = cikEk(d, x.id);
   const ust = `<div class="km-ilr"><span class="tnum">${u.i + 1}/${u.q.length}</span><span class="pbar" aria-hidden="true"><i style="width:${u.i / u.q.length * 100}%"></i></span><span class="pill">${esc(ko.ad)}</span></div>`;
   const kun = `<p class="km-roz"><span class="pill accent">${cikEt(x)}</span><span>${esc(x.kaynak.replace(/^Aşama kartı · /, ''))}${x.puan ? ` · ${x.puan} puan` : ''}</span></p>`;
   const soru = x.s.split('\n').map(z => `<p class="km-csoru">${mt(z)}</p>`).join('');
   const gec = `<button class="btn km-cg" data-act="km-c-git" data-v="-1" aria-label="Önceki kart"${u.i ? '' : ' disabled'}>${ik('geri')}</button>`;
-  if (!ac) return `<section class="km col km-ck">${g0}${ust}<article class="ck-kart km-cy" data-yuz="on">${kun}${olayV(x.olay)}${soru}<p class="km-cn"><b class="tnum">${n} adım</b> var. Hepsini sırayla say, sonra çevir.</p></article>${bar(`${gec}<button class="btn" data-act="km-c-adim">Adım adım</button><button class="btn pri" data-act="km-c-cevir">Kartı çevir</button>`)}</section>`;
-  const adim = x.adim.slice(0, ac).map((a, i) => `<li${a.o ? ' class="on"' : ''}><button role="checkbox" aria-checked="${!!I[i]}" data-act="km-c-is" data-v="${i}"><span class="km-kutu tnum">${I[i] ? ik('tik') : i + 1}</span><span><b>${mt(a.b.replace(new RegExp(`^${i + 1}[).] `), ''))}</b><span class="km-cx">${mt(a.x)}</span>${ek.includes(i) ? '<span class="km-ce"><span class="pill warn">Geçen sefer atladın</span></span>' : ''}</span></button></li>`).join('');
+  if (!u.n) return `<section class="km col km-ck">${g0}${ust}<article class="ck-kart km-cy" data-yuz="on">${kun}${olayV(x.olay)}${soru}<p class="km-cn"><b class="tnum">${n} adım</b> bekleniyor. Önce kendin say, sonra aç.</p></article>${bar(`${gec}<button class="btn" data-act="km-c-yuz" data-v="hap">Hap cevap</button><button class="btn pri" data-act="km-c-yuz" data-v="tam">Kartı çevir</button>`)}</section>`;
+  const adim = x.adim.map((a, i) => `<li${a.o ? ' class="on"' : ''}><button role="checkbox" aria-checked="${!!I[i]}" data-act="km-c-is" data-v="${i}"><span class="km-kutu tnum">${I[i] ? ik('tik') : i + 1}</span><span><b>${mt(a.b.replace(new RegExp(`^${i + 1}[).] `), ''))}</b><span class="km-cx">${mt(a.x)}</span>${ek.includes(i) ? '<span class="km-ce"><span class="pill warn">Geçen sefer atladın</span></span>' : ''}</span></button></li>`).join('');
   const kutu = (c, a, L) => L.length ? `<div class="${c}"><span class="km-et">${a}</span>${L.length > 1 ? `<ul>${L.map(z => `<li>${mt(z)}</li>`).join('')}</ul>` : `<p>${mt(L[0])}</p>`}</div>` : '';
-  const arka = `<article class="ck-kart km-cy" data-yuz="arka">${kun}<details class="km-cs"><summary>${mt(x.ad)}${ik('asagi')}</summary>${olayV(x.olay)}${soru}</details>
+  const sek = `<div class="seg km-cyz" role="radiogroup" aria-label="Arka yüz">${[['hap', 'Hap cevap'], ['tam', 'Bütün adımlar']].map(([v, a]) => `<button role="radio" aria-checked="${(u.n === 'hap') === (v === 'hap')}" data-act="km-c-yuz" data-v="${v}">${a}</button>`).join('')}</div>`;
+  const gor = `<div class="km-cgor">${arr(x.gor).map(blok).join('')}</div>`, eks = kutu('km-kr1', 'Puan kırdıran eksik', arr(x.eksik));
+  if (u.n === 'hap') return `<section class="km col km-ck">${g0}${ust}<article class="ck-kart km-cy" data-yuz="hap">${kun}<details class="km-cs"><summary>${mt(x.ad)}${ik('asagi')}</summary>${olayV(x.olay)}${soru}</details>${sek}
+    <ul class="km-chp">${(arr(x.hap).length ? x.hap : x.adim.filter(a => a.o).map(a => a.b)).map(z => { const m = /^([a-zı]|i{1,3}|iv)\) (.+)$/.exec(z); return `<li${m ? ` data-n="${m[1]})"` : ''}>${mt(m ? m[2] : z)}</li>`; }).join('')}</ul>${gor}${eks}</article>${bar(`${gec}<button class="btn" data-act="km-c-gec">Sonraki kart</button><button class="btn pri" data-act="km-c-yuz" data-v="tam">Bütün adımlar</button>`)}</section>`;
+  const arka = `<article class="ck-kart km-cy" data-yuz="arka">${kun}<details class="km-cs"><summary>${mt(x.ad)}${ik('asagi')}</summary>${olayV(x.olay)}${soru}</details>${sek}
     <p class="km-ch"><b>Tam puan listesi</b><span class="tnum">${v}/${n}</span></p><p class="muted small">Söylediğin adıma dokun. Boş kalan, kâğıtta puan kaybın olur.${x.adim.some(a => a.o) ? ` <span class="km-clj">Renkli numara: ${x.as ? 'en önemli basamak' : 'yanıt anahtarının öncelikle aradığı bilgi'}.</span>` : ''}</p>
-    <ol class="km-cad">${adim}</ol>${ac < n ? `<p class="km-cn"><b class="tnum">${ac + 1}. adım neydi?</b> Söyle, sonra aç.</p>` : `
-    ${kutu('km-kr1', 'Puan kırdıran eksik', arr(x.eksik))}
-    <div class="km-cgor">${arr(x.gor).map(blok).join('')}</div>
+    <ol class="km-cad">${adim}</ol>
+    ${eks}${gor}
     ${kutu('km-si1', 'Güncel hâli', x.guncel ? [x.guncel] : [])}${kutu('km-ka1', 'Akılda tut', arr(x.bilgi))}
     ${arr(x.kelime).length ? `<div class="km-ckl"><span class="km-et">Kâğıdında geçmeli</span><p>${x.kelime.map(z => `<span class="pill">${mt(z)}</span>`).join('')}</p></div>` : ''}
-    <button class="km-link km-cbag" data-act="km-bolum" data-k="${d}/${x.dk}">Konunun anlatımını aç</button>`}</article>`;
-  return `<section class="km col km-ck">${g0}${ust}${arka}${bar(ac < n ? `${gec}<button class="btn" data-act="km-c-cevir">Hepsini aç</button><button class="btn pri" data-act="km-c-adim">Sonraki adım</button>` : `${gec}${v < n ? `<button class="btn" data-act="km-c-hep">Hepsi tamam</button>` : ''}<button class="btn pri" data-act="km-c-git" data-v="1">Kaydet · ${v}/${n}</button>`)}</section>`;
+    <button class="km-link km-cbag" data-act="km-bolum" data-k="${d}/${x.dk}">Konunun anlatımını aç</button></article>`;
+  return `<section class="km col km-ck">${g0}${ust}${arka}${bar(`${gec}${v < n ? `<button class="btn" data-act="km-c-hep">Hepsi tamam</button>` : ''}<button class="btn pri" data-act="km-c-git" data-v="1">Kaydet · ${v}/${n}</button>`)}</section>`;
 }
 /* İskelet antrenmanı: 5 dakikada yalnız cevabın başlıkları; kayıt "<ders>/~isk/<id>" (p: tutan başlık yüzdesi) */
 const iskKey = (d, id) => `${d}/~isk/${id}`;
@@ -1097,17 +1100,17 @@ Object.assign(ACT, {
     if (!a.length) return toast('Bu listede çalışılacak terim kalmadı.'); Object.assign(ui('~lugat'), { q: a.slice(0, v === 'bak' ? 20 : 10), i: 0, n: 0, d: 0 }); ciz(true);
   },
   'km-l-not': el => { const u = ui('~lugat'), id = u.q[u.i].replace('!', ''), ok = el.dataset.v === '1', b = ok ? (lgR(id).b || 0) + 1 : 0; yaz(lgKey(id), Object.assign({ b, n: lgR(id).n || 1 }, b >= 2 ? { o: 1 } : {})); u.d = (u.d || 0) + (ok ? 1 : 0); u.i++; u.n = 0; ciz(true); },
-  'km-c-ac': el => { const L = P[Y.ders].cikmis.kartlar, x = L.find(z => z.id === el.dataset.v), q = L.filter(z => z.ko === x.ko).map(z => z.id); Object.assign(uD(), { q, i: q.indexOf(x.id), n: 0, ac: 0, c: {}, son: {} }); ciz(true); },
-  'km-c-tur': el => { const q = cikDeste(dersE(Y.ders), P[Y.ders], el.dataset.v); if (!q.length) return; Object.assign(uD(), { q, i: 0, n: 0, ac: 0, c: {}, son: {} }); ciz(true); },
+  'km-c-ac': el => { const L = P[Y.ders].cikmis.kartlar, x = L.find(z => z.id === el.dataset.v), q = L.filter(z => z.ko === x.ko).map(z => z.id); Object.assign(uD(), { q, i: q.indexOf(x.id), n: 0, c: {}, son: {} }); ciz(true); },
+  'km-c-tur': el => { const q = cikDeste(dersE(Y.ders), P[Y.ders], el.dataset.v); if (!q.length) return; Object.assign(uD(), { q, i: 0, n: 0, c: {}, son: {} }); ciz(true); },
   'km-c-cik': () => { uD().q = null; ciz(true); },
-  'km-c-cevir': () => { const u = uD(), ilk = !u.ac; u.n = 1; ciz(ilk); },
-  'km-c-adim': () => { const u = uD(); u.ac = (u.ac || 0) + 1; ciz(u.ac === 1); const a = document.querySelector('.km-cad li:last-child'), b = document.querySelector('.km-bar'); if (a && b && u.ac > 1) { const f = a.getBoundingClientRect().bottom + 70 - b.getBoundingClientRect().top; if (f > 0) window.scrollBy({ top: f }); } },
+  'km-c-yuz': el => { const u = uD(); if (u.n === el.dataset.v) return; u.n = el.dataset.v; ciz(true); },
+  'km-c-gec': () => { const u = uD(); Object.assign(u, { i: u.i + 1, n: 0, c: {} }); ciz(true); },
   'km-c-is': el => { const u = uD(); u.c = Object.assign({}, u.c, { [el.dataset.v]: !(u.c || {})[el.dataset.v] }); ciz(); },
   'km-c-hep': () => { const u = uD(), x = P[Y.ders].cikmis.kartlar.find(z => z.id === u.q[u.i]); u.c = Object.fromEntries(x.adim.map((_, i) => [i, true])); ciz(); },
   'km-c-git': el => {
     const u = uD(), v = +el.dataset.v, x = P[Y.ders].cikmis.kartlar.find(z => z.id === u.q[u.i]);
     if (v > 0 && x) { const ek = x.adim.map((_, i) => i).filter(i => !(u.c || {})[i]), p = ek.length ? Math.min(99, yuzde(1 - ek.length / x.adim.length)) : 100; yaz(cikKey(Y.ders, x.id), { p, e: ek.join(',') }); u.son = Object.assign({}, u.son, { [x.id]: p }); }
-    Object.assign(u, { i: Math.max(0, u.i + v), n: 0, ac: 0, c: {} }); ciz(true);
+    Object.assign(u, { i: Math.max(0, u.i + v), n: 0, c: {} }); ciz(true);
   },
   'km-k-sor': el => { const u = ui(Y.ders + '/klasik'); Object.assign(u, { y: 'tek', q: [el.dataset.v], i: 0, o: {}, isk: {}, oku: 0, bit: Date.now() + 15 * 6e4 }); if (Y.alt === 'klasik') ciz(true); else { uiYaz(); location.hash = `#kamp-${Y.ders}-klasik`; } },
   'km-k-sinav': () => { const u = ui(Y.ders + '/klasik'); Object.assign(u, { y: 'sinav', q: klkSinav(P[Y.ders], Y.ders), i: 0, o: {}, isk: {}, oku: 0, bit: Date.now() + 75 * 6e4 }); ciz(true); },

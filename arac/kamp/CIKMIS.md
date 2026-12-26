@@ -10,6 +10,7 @@ Kullanıcı gerçek çıkmış soruları kart olarak çalışacak. Ön yüz: sor
 - Soru metni `s:` aynen (uzun alıntı/olay `olay:`; olay 90 kelimeyi aşıyorsa sonucu etkileyen her ayrıntıyı koruyarak kısalt). Cevapları **kendi kısa cümlelerinle** yaz, anahtarı kopyalama. Türkçe harfler tam, düz ve kısa cümle, "sen" dili, uzun tire yok. `**kalın**` yalnız ezberlenecek söz.
 - Adım başlığı ≤ 6 kelime ve tek başına hatırlatıcı olsun ("Teklif: üçte bir, 200 üye"), "Giriş", "Tanım" gibi boş başlık yok. Açıklama ≤ 30 kelime (en çok 45), sınav kâğıdına yazılacak cümle. 5–12 adım ideal.
 - Her kartta en az bir şema ya da tablo; adımları aynen tekrarlamasın, ilişkiyi göstersin (süreç → akis/zaman, karşılaştırma → kars/tablo, "hangisi" → karar, tür → agac). 4–7 satır.
+- `hap:` **2–5 satır, zorunlu.** “Hap cevap” yüzü: öğrenci tek bakışta soruyu kavrasın. Her satır ≤ 20 kelime, tam sonuç söyler, sorunun bütün şıklarını sırayla karşılar (a, b, c varsa satır başına yaz), kilit sözcük/madde/sayı **kalın**. İlk satır doğrudan cevap ya da teşhis. Adımlarda olmayan bilgi girmez; giriş cümlesi yok. Şema bu yüzde haptan hemen sonra gelir.
 - `eksik:` 1–3 satır: öğrencinin en çok atladığı, puan kırdıran şey (somut). `bilgi:` 0–2 satır: akılda tutma ya da örnek. `kelime:` kâğıtta mutlaka geçecek 4–8 sözcük, ` · ` ile.
 - Kart adı ≤ 6 kelime. `kac:` sorunun ailesinin kaç ayrı sınavda çıktığı (haritadan; aşağıda verilen ek yıllar dâhil). `dk:` en ilgili kamp bölümü.
 
@@ -26,6 +27,8 @@ s: Soru metni
 sema akis :: Değişikliğin yolu
 | Teklif | 200 üye, yazılı
 | İki görüşme | gizli oy
+hap: **1/3 teklif → iki görüşme → gizli oyla 3/5** kabul.
+hap: 3/5–2/3 arası **zorunlu**, 2/3 ve üstü **isteğe bağlı** halkoylaması.
 eksik: Gizli oyu yazmayı unutma.
 guncel: …
 bilgi: …

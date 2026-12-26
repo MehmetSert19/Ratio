@@ -251,12 +251,12 @@ async function gercek(b, url, w) {
         await pg.locator('[data-act="km-c-tur"][data-v="yeni"]').click();
         for (const [i, [id, n]] of L3.entries()) {
           await denet(pg, `${w} ${d} çıkmış ${id} ön`); if (!i) await foto('2');
-          if (!i) { await pg.locator('[data-act="km-c-adim"]').click(); await pg.locator('[data-act="km-c-adim"]').click(); ok(await pg.locator('.km-cad li').count() === 2, `${id} adım adım`); await denet(pg, `${w} ${d} çıkmış adım`); await foto('3'); }
-          await pg.locator('[data-act="km-c-cevir"]').click(); ok(await pg.locator('.km-cad li').count() === n, `${id} adım sayısı`); await denet(pg, `${w} ${d} çıkmış ${id} arka`); if (i < 2 || /a1$/.test(id)) await foto(id);
+          await pg.locator('.km-bar [data-act="km-c-yuz"][data-v="hap"]').click(); ok(await pg.locator('.km-chp li').count() >= 2 && await pg.locator('.km-cgor > *').count() >= 1, `${id} hap cevap ve şema`); await denet(pg, `${w} ${d} çıkmış ${id} hap`); if (i < 3 || /a1$/.test(id)) await foto('hap-' + id);
+          await pg.locator('.km-bar [data-act="km-c-yuz"][data-v="tam"]').click(); ok(await pg.locator('.km-cad li').count() === n, `${id} adım sayısı`); await denet(pg, `${w} ${d} çıkmış ${id} arka`); if (i < 2 || /a1$/.test(id)) await foto(id);
           if (i === 1) await pg.locator('[data-act="km-c-is"]').first().click(); else await pg.locator('[data-act="km-c-hep"]').click();
           await pg.locator('[data-act="km-c-git"][data-v="1"]').click(); const r = await kay(id); ok(i === 1 ? r.p < 100 && r.e.split(',').length === n - 1 : r.p === 100 && r.e === '', `${id} çıkmış kaydı`); say++;
         }
-        await denet(pg, `${w} ${d} çıkmış sonuç`); await foto('4'); await pg.locator('.km-bar [data-act="km-c-cik"]').click(); await pg.locator('[data-act="km-c-tur"][data-v="eksik"]').click(); await pg.locator('[data-act="km-c-cevir"]').click(); ok(await pg.locator('.km-ce .warn').count() === L3[1][1] - 1, `${w} ${d} atlanan işaretleri`); await pg.locator('.back').click(); ok(await pg.locator('.km-cko').count() > 0, `${w} ${d} çıkmış çıkış`);
+        await denet(pg, `${w} ${d} çıkmış sonuç`); await foto('4'); await pg.locator('.km-bar [data-act="km-c-cik"]').click(); await pg.locator('[data-act="km-c-tur"][data-v="eksik"]').click(); await pg.locator('.km-bar [data-act="km-c-yuz"][data-v="tam"]').click(); ok(await pg.locator('.km-ce .warn').count() === L3[1][1] - 1, `${w} ${d} atlanan işaretleri`); await pg.locator('.back').click(); ok(await pg.locator('.km-cko').count() > 0, `${w} ${d} çıkmış çıkış`);
       }
       if (await pg.evaluate(() => !!window.RATIO_KAMP_T.LG())) {   // lügat: altı çizili terim, pencere, sayfa, kart
         const foto = ad => pg.screenshot({ path: path.join(OUT, `kamp-g-${w}-${d}-lugat-${ad}.png`) }), kayL = () => pg.evaluate(() => Object.keys(window.RATIO_KAMP_T.R().o).filter(k => k.startsWith('~lg/')).length);

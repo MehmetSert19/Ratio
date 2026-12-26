@@ -7,6 +7,21 @@ F = os.path.join(B, ders, 'cikmis.json'); G = json.load(open(F, encoding='utf-8'
 BL, DU = {}, []
 for f in os.listdir(os.path.join(B, ders)):
     if re.fullmatch(r'd\d+\.json', f): o = json.load(open(os.path.join(B, ders, f), encoding='utf-8')); BL[o['id']] = {b['id'] for b in o['tekrar']}; DU.append(o)
+if '--hap' in sys.argv:                          # dosya: "@id" + "hap: …" satırları; öteki alanlara dokunmaz
+    M, k, hata = {x['id']: x for x in G['kartlar']}, None, []
+    H = {}
+    for s in open(dosya, encoding='utf-8'):
+        s = s.strip()
+        if s.startswith('@'): k = s[1:].strip(); H[k] = []; k in M or hata.append(f'{k}: kart yok')
+        elif s.startswith('hap: ') and k: H[k].append(s[5:])
+        elif s: hata.append('tanınmayan: ' + s[:60])
+    for k, L in H.items():
+        if not 2 <= len(L) <= 5: hata.append(f'{k}: {len(L)} hap satırı')
+        hata += [f'{k}: {len(a.split())} kelime: {a[:50]}' for a in L if len(a.split()) > 20 or '—' in a]
+    if hata: print('\n'.join(hata)); sys.exit(1)
+    for k, L in H.items(): M[k]['hap'] = L
+    if '--kuru' not in sys.argv: json.dump(G, open(F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f"{ders}: {len(H)} karta hap; hapsız kalan: {[x for x in M if not M[x].get('hap')]}"); sys.exit()
 DU.sort(key=lambda o: o.get('sira') or int(o['id'][1:]))
 if G is None:                                     # Anayasa dışındaki dersler: konular = kampın durakları (ek duraklar girmez)
     G = {'v': 1, 'ad': 'Pratikler', 'kartlar': []}
@@ -28,12 +43,12 @@ for no, s in enumerate(open(dosya, encoding='utf-8'), 1):
         if 'a' in m[1]: k['as'] = 1
         L.append(k); continue
     if k is None: h('kart dışında satır'); continue
-    m = re.match(r'(kaynak|tur|puan|kac|olay|s|bilgi|eksik|guncel|kelime): (.+)', s)
+    m = re.match(r'(kaynak|tur|puan|kac|olay|s|hap|bilgi|eksik|guncel|kelime): (.+)', s)
     if m:
         a, v = m[1], m[2].strip(); s0 = None
         if a in ('puan', 'kac'): k[a] = int(v) if v.isdigit() else h('sayı değil')
         elif a == 'tur': k[a] = v if v in ('okul', 'kitap', 'cikmis', 'not') else h('tur: okul/kitap/cikmis/not')
-        elif a in ('bilgi', 'eksik'): k.setdefault(a, []).append(v)
+        elif a in ('hap', 'bilgi', 'eksik'): k.setdefault(a, []).append(v)
         elif a == 'kelime': k[a] = [x.strip() for x in v.split('·')]
         elif a == 's': k['s'] = (k['s'] + '\n' + v).strip()
         else: k[a] = v
@@ -77,6 +92,9 @@ for k in L:
     if len(k['ad'].split()) > 8: hata.append(f'{y}: kart adı uzun')
     if not k.get('gor'): hata.append(f'{y}: şema ya da tablo yok')
     if not k.get('eksik'): hata.append(f'{y}: eksik yok')
+    if not 2 <= len(k.get('hap', [])) <= 5: hata.append(f"{y}: hap {len(k.get('hap', []))} satır (2–5)")
+    for a in k.get('hap', []):
+        if len(a.split()) > 20: hata.append(f'{y}: hap satırı {len(a.split())} kelime (≤20): {a[:50]}')
     if any(c in json.dumps(k, ensure_ascii=False) for c in '—'): hata.append(f'{y}: uzun tire var')
 if len({k['id'] for k in L}) != len(L): hata.append('id tekrarı')
 if hata: print('\n'.join(hata)); print('HİÇBİR ŞEY YAZILMADI'); sys.exit(1)
