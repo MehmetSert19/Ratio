@@ -279,7 +279,7 @@ function lgIsle(kok) {
   for (const n of ns) {
     const t = lgK(n.nodeValue); if (t.length !== n.nodeValue.length) continue;
     const yer = n.parentElement.closest('.km-b,.km-cy,.km-dene,.km-hap,article,section') || kok, gor = D2.get(yer) || D2.set(yer, new Set()).get(yer), H = [];
-    for (const re of lgRe) { re.lastIndex = 0; let m; while ((m = re.exec(t))) { const id = LG.m[m[1].replace(/\s+/g, ' ')]; if (id && !gor.has(id) && !lgR(id).o && !H.some(h => m.index < h[1] && m.index + m[0].length > h[0])) { gor.add(id); H.push([m.index, m.index + m[0].length, id]); } } }
+    for (const re of lgRe) { re.lastIndex = 0; let m; while ((m = re.exec(t))) { const id = LG.m[m[1].replace(/\s+/g, ' ')]; if (id && !gor.has(id) && !(LG.id[id].yal && Y.ders && !LG.id[id].d.includes(Y.ders)) && !lgR(id).o && !H.some(h => m.index < h[1] && m.index + m[0].length > h[0])) { gor.add(id); H.push([m.index, m.index + m[0].length, id]); } } }
     if (!H.length) continue;
     H.sort((a, b) => a[0] - b[0]); const f = document.createDocumentFragment(), x = n.nodeValue; let i = 0;
     for (const [a, b, id] of H) { if (a > i) f.append(x.slice(i, a)); const s = document.createElement('span'); s.className = 'km-lg'; s.dataset.lg = id; s.setAttribute('role', 'button'); s.tabIndex = 0; s.textContent = x.slice(a, b); f.append(s); i = b; }
