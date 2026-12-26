@@ -1370,5 +1370,633 @@
     }
    ]
   }
+ ],
+ "kaliplar": [
+  {
+   "id": "k1",
+   "ad": "Olay: hakkı nitelendir, kullanılabilir mi?",
+   "or": "(B)’nin sahip olduğu hakkı nitelendiriniz. Bu hakkın devri ya da ileri sürülmesi mümkün müdür?",
+   "isk": [
+    "Hakkın adını ve maddesini yaz",
+    "Kimin lehine, kime karşı: kişi mi taşınmaz mı, mutlak mı nisbi mi",
+    "Devir, miras ya da kullanma kuralını yaz",
+    "TMK 2 sınırını kontrol et",
+    "İddia sahibine cevap ver: yerinde ya da değil"
+   ]
+  },
+  {
+   "id": "k2",
+   "ad": "Olay: malik olmayandan kazanan korunur mu?",
+   "or": "(N), eşyanın mülkiyetini kazanmış mıdır? (A) eşyayı geri isteyebilir mi?",
+   "isk": [
+    "Eşya ne: sıradan taşınır, para ya da hamiline senet, taşınmaz",
+    "Malikin elinden rızayla mı, rıza dışı mı çıktı?",
+    "Edinen iyiniyetli mi (TMK 3)?",
+    "Maddeyi seç: 988, 989, 990, 1023",
+    "Süreyi ve bedel şartını yaz, sonra kalan talepleri say"
+   ]
+  },
+  {
+   "id": "k3",
+   "ad": "Olay: kişinin ehliyeti işlemi ve zararı nasıl etkiler?",
+   "or": "Taraflar arasındaki işlem geçerli midir? (A) verdiği zarardan sorumlu mudur?",
+   "isk": [
+    "İşlem anında ayırt etme gücü var mı?",
+    "Kişiyi ehliyet grubuna koy",
+    "İşlemin yaptırımını yaz: geçerli, askıda, kesin hükümsüz",
+    "Karşı tarafın iyiniyetini tartış",
+    "Haksız fiili ayrı başlıkta çöz"
+   ]
+  },
+  {
+   "id": "k4",
+   "ad": "Olay: tarihleri sıraya koy, süreyi hesapla",
+   "or": "Başvuru süresinde midir? Karar hangi tarihten itibaren hüküm doğurur?",
+   "isk": [
+    "Tarihleri alt alta yaz",
+    "Sürenin başladığı anı belirle",
+    "Süreyi ve niteliğini maddeyle yaz",
+    "Son günü hesapla, olayla karşılaştır",
+    "Varsayımda tarih değişirse yeniden hesapla"
+   ]
+  },
+  {
+   "id": "k5",
+   "ad": "Kişilik hakkı: saldırı, uygunluk sebebi, dava",
+   "or": "(A)’nın başvurabileceği hukuki imkânlar var mıdır? Açıklayınız.",
+   "isk": [
+    "Koruma kişinin kendisine karşı mı (23), başkasına karşı mı (24)?",
+    "Hangi kişilik değeri zedelendi?",
+    "Hukuka uygunluk sebebi var mı?",
+    "Saldırının aşamasına göre davayı seç (25)",
+    "Kusur ve zarar şartını, tartışmayı ekle"
+   ]
+  },
+  {
+   "id": "k6",
+   "ad": "Klasik: kavramları ayır ve karşılaştır",
+   "or": "Kavramları açıklayınız, aralarındaki farkları örnekle gösteriniz.",
+   "isk": [
+    "Her kavramı tek cümleyle tanımla",
+    "Ayırt edici ölçütü söyle",
+    "Farkları aynı ölçütle sırala",
+    "Her birine bir örnek ve madde ver",
+    "Görüş ayrılığı varsa iki görüşü de yaz"
+   ]
+  }
+ ],
+ "klasik": [
+  {
+   "id": "m1",
+   "dk": "d3/b4",
+   "k": "k1",
+   "olay": "(A), bir taşınmazında (B) lehine intifa hakkı, diğer taşınmazında (D) lehine her ay belirli miktarda su kullanma yetkisi veren aynî hak kurar. (B) hakkını (E)’ye devretmeyi düşünür; (D) hakkını (F)’ye devretmiştir, (A) ise devredilemeyeceğini söyler. (L), kredi borcu için taşınmazında (K) Bankası lehine ipotek kurar; banka satışa engel olabileceğini, borç ödenmezse malik olacağını düşünür. (P), ana yola ulaşmak için (R)’nin taşınmazında bir hak kurdurur; hak tapuda (P) lehine tescil edilir. (P) sonra taşınmazını (S)’ye satar.",
+   "s": "(B), (D), (K) ve (P)’nin haklarını nitelendiriniz. Devir düşüncelerini, bankanın iki iddiasını ve (S)’nin hakkı kullanıp kullanamayacağını değerlendiriniz.",
+   "cevap": [
+    {
+     "b": "(B)’nin hakkı: intifa, hak değil kullanım devredilir",
+     "x": "(B)’nin hakkı kişi lehine kurulan intifa hakkıdır (TMK 794, 795/1). Kişiye bağlıdır ve hak sahibinin ölümüyle biter; bu yüzden hakkın kendisi (E)’ye devredilemez. Sözleşmede aksine hüküm olmadığından yalnız kullanılması devredilebilir (TMK 806/1). (A), haklarını doğrudan (E)’ye karşı da ileri sürebilir (806/2)."
+    },
+    {
+     "b": "(D)’nin hakkı: kaynak hakkı, (F)’ye devir geçerli",
+     "x": "Hak, başkasının arazisindeki kaynaktan su alma yetkisi veren kaynak hakkıdır (TMK 837/1). Aksi kararlaştırılmadıkça devredilir ve mirasçılara geçer (837/2). (A)’nın itirazı yerinde değildir. Su bir kaynaktan alınmıyorsa hak TMK 838’e girer; o zaman kural devredilemezliktir."
+    },
+    {
+     "b": "(K)’nin hakkı: ipotek, ne satış engeli ne mülkiyet",
+     "x": "İpotek alacağa bağlı bir değer güvencesidir. (L) taşınmazı satabilir; devir güvenceyi etkilemez (TMK 888/1). Borç ödenmezse banka taşınmazı paraya çevirtip alacağını satış bedelinden alır (873/1). Mülkiyetin alacaklıya geçeceği kaydı geçersizdir (873/2). Bankanın iki iddiası da yerinde değildir."
+    },
+    {
+     "b": "(P)’nin hakkı: kişi lehine geçit, (S) kullanamaz",
+     "x": "Hak (P) lehine tescil edildiğinden kişi lehine geçit irtifakıdır (TMK 838/1). Aksi kararlaştırılmadıkça devredilemez (838/2) ve satışla (S)’ye geçmez. Hak (P)’nin taşınmazı lehine tescil edilseydi her malik yararlanır (TMK 779), (S) de kullanırdı."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "İntifayı nitelendirdi, hakkın devri ile kullanımın devrini ayırdı (806)",
+     "p": 5
+    },
+    {
+     "x": "Kaynak hakkını ve devredilebilirliğini yazdı (837)",
+     "p": 5
+    },
+    {
+     "x": "İpoteğin değer güvencesi olduğunu ve 873/2 yasağını yazdı",
+     "p": 5
+    },
+    {
+     "x": "Kişi lehine geçit ile taşınmaz lehine irtifakı ayırıp (S)’ye uyguladı",
+     "p": 5
+    }
+   ],
+   "kaynak": "Okul Pratiği 1 · Olay 1 (04.11.2026)"
+  },
+  {
+   "id": "m2",
+   "dk": "d5/b5",
+   "k": "k2",
+   "olay": "(A), (B)’ye ait bir daireyi sahte bir vekâletname ile (D)’ye satar ve daire tapuda (D) adına tescil edilir. Daireyi bir süre kullanan (D) ölür; daire tek mirasçısı olan oğlu (Ü)’ye kalır. (Ü) daireyi, durumu bilmeyen ve bilmesi gerekmeyen (C)’ye satar ve tapuda (C) adına tescil yapılır.",
+   "s": "(D), (Ü) ve (C) dairenin mülkiyetini kazanmış mıdır? (B)’nin başvurabileceği yolları açıklayınız. Olayda (Ü) daireyi henüz satmamış olsaydı cevabınız değişir miydi?",
+   "cevap": [
+    {
+     "b": "(D) malik olmadı: yanlış olan kayıt değil, vekâletnameydi",
+     "x": "TMK 1023, tapudaki yolsuz tescile iyiniyetle dayanan üçüncü kişiyi korur. (D) işlem yaparken tapu kaydı doğruydu; malik olarak (B) görünüyordu. (D) kayda değil, sahte vekâletnameye güvenmiştir. Bu güven korunmaz. Geçerli hukuki sebep bulunmadığından (D) adına yapılan tescil yolsuzdur (TMK 1024)."
+    },
+    {
+     "b": "(Ü) malik olmadı: mirasçı külli haleftir",
+     "x": "(Ü), daireyi miras yoluyla, yani külli halef olarak almıştır. Mirasbırakanı ne kazandıysa ona o geçer. (D) malik olmadığından (Ü) de malik değildir. (Ü)’nün iyiniyetli olması TMK 1023 korumasını sağlamaz; çünkü üçüncü kişi sayılmaz."
+    },
+    {
+     "b": "(C) malik oldu: artık yolsuz kayda güveniyor",
+     "x": "(C) işlem yaparken tapuda (Ü) malik görünüyordu ve bu kayıt yolsuzdu. (C) kayda iyiniyetle dayanarak mülkiyet kazanan üçüncü kişidir (TMK 1023). Tescille derhal malik olur; on yıl beklenmez."
+    },
+    {
+     "b": "(B)’nin yolları: taşınmazı alamaz, zararını ister",
+     "x": "(B), (C)’ye karşı tapu sicilinin düzeltilmesini isteyemez. Zararını sorumlulardan tazminat olarak ister."
+    },
+    {
+     "b": "Varsayım: (Ü) satmamış olsaydı",
+     "x": "Cevap değişir. Tescil hâlâ yolsuz olduğundan (B), (Ü)’ye karşı tapu sicilinin düzeltilmesi davası açar (TMK 1025/1). Bu yol, iyiniyetli bir üçüncü kişi malik olana kadar açıktır."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "(D)’nin kayda değil sahte belgeye güvendiğini yazdı, tescili yolsuz saydı",
+     "p": 6
+    },
+    {
+     "x": "(Ü)’nün külli halef olduğunu ve korunmadığını yazdı",
+     "p": 4
+    },
+    {
+     "x": "(C)’nin TMK 1023 ile derhal kazandığını gerekçelendirdi",
+     "p": 5
+    },
+    {
+     "x": "Satıştan önce 1025 davası, sonra tazminat ayrımını kurdu",
+     "p": 5
+    }
+   ],
+   "kaynak": "Çıkmış vize (test) S6 olayından yazılıya çevrildi · Ders notu · Taşınmazda iyiniyet"
+  },
+  {
+   "id": "m3",
+   "dk": "d5/b3",
+   "k": "k2",
+   "olay": "(A), drone’unu bir hafta için arkadaşı (E)’ye ödünç verir. (E), (F)’ye olan 20.000 TL borcunun güvencesi olarak drone’u, (E)’ye ait olduğuna inanan (F)’ye rehin verip teslim eder. 10.01.2021’de (H), (A)’nın stüdyosundan bir objektif, 15.000 TL nakit ve hamiline yazılı bir çek çalar. Objektifi ikinci el fotoğraf ekipmanı alıp satan (M)’ye satar; (M) bir hafta sonra dükkânında 30.000 TL’ye (N)’ye satar. (H), nakitle (P)’nin mağazasından telefon alır; paralar kasadaki paralara karışır. Çeki borcuna karşılık (R)’ye verir. (N), (P) ve (R) çalıntıyı bilmemekte, bilmeleri de gerekmemektedir.",
+   "s": "(a) (A) drone’u hangi koşulla geri alabilir? (b) (A)’nın 01.12.2025’te (N)’den objektifi istemesi nasıl sonuçlanır? (M) malik olmuş mudur? (c) (A), parayı (P)’den ve çeki (R)’den isteyebilir mi?",
+   "cevap": [
+    {
+     "b": "(a) Drone: rızayla çıktı, (F)’nin rehni geçerli",
+     "x": "Drone (A)’nın rızasıyla (E)’ye bırakılmıştır; (E) emin sıfatıyla zilyettir. İyiniyetli (F), tasarruf yetkisi olmayan (E)’den teslimle geçerli rehin hakkı kazanır (TMK 939/2, 988). (A), drone’u ancak 20.000 TL borcu ve fer’ilerini ödeyerek kurtarır. Ödeyince (F)’nin (E)’ye karşı alacağına halef olur (TBK 127/1-1)."
+    },
+    {
+     "b": "(b) Objektif: çalındı, (N)’den bedel ödenerek alınır",
+     "x": "Objektif rıza dışı çıkmıştır; dava süresi beş yıldır (TMK 989/1) ve 01.12.2025’te dolmamıştır. Ancak (N), onu benzeri eşya satan (M)’nin dükkânından iyiniyetle almıştır. Bu yüzden (A), objektifi yalnız 30.000 TL’yi ödeyerek geri alabilir (TMK 989/2). Ödediği bedeli (M) ve (H)’den ister. (M) hırsızdan aldığı için malik olmamıştır."
+    },
+    {
+     "b": "(c) Para ve çek: çalıntı olsa da geri istenmez",
+     "x": "Para ve hamiline yazılı senetler, zilyedin elinden rıza dışı çıksa bile iyiniyetli edinenden istenemez (TMK 990; çek için TTK 792). (P) ve (R) iyiniyetlidir; para ayrıca kasadaki paralara karışmıştır. İki istem de reddedilir."
+    },
+    {
+     "b": "Sonuç: (A)’nın elinde kalan yol (H)’dir",
+     "x": "(A), para ve çek için yalnız (H)’ye karşı tazminat ve sebepsiz zenginleşme isteminde bulunabilir. Ayrımın temeli rızadır: rızayla bırakılan eşyada riski malik taşır, çalınan eşyada kural olarak beş yıl korunur; para ve hamiline senet bu korumanın dışındadır."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "Emin sıfatıyla zilyeti, 988 ve 939/2’yi, borcu ödeme koşulunu yazdı",
+     "p": 6
+    },
+    {
+     "x": "989/1 süresini hesapladı ve 989/2 bedel şartını (N)’ye uyguladı",
+     "p": 6
+    },
+    {
+     "x": "(M)’nin malik olmadığını gerekçesiyle yazdı",
+     "p": 3
+    },
+    {
+     "x": "990’ı para ve çeke uyguladı, (H)’ye karşı istemleri saydı",
+     "p": 5
+    }
+   ],
+   "kaynak": "Okul Pratiği 3 · Olay 6, Soru 2, 4 ve 5 (02.12.2026)"
+  },
+  {
+   "id": "m4",
+   "dk": "d6/b2",
+   "k": "k1",
+   "olay": "(A) ve (B), 2017’de bir bilgisayarın satışında anlaşır. (A) bilgisayarın mülkiyetini devreder; (B) ekonomik sorunları yüzünden bedeli ödemez. (A), (B)’ye meraklanmamasını, borcunu istemeyeceğini söyler ve uzun süre istemez. (B) bu beyana güvenerek iş organizasyonunu kurar. Uzun zaman sonra (A) bedeli ister. (B), beyana güvendiğini ve aradan uzun süre geçtiğini söyler.",
+   "s": "Alacağın talep edilmesinin mümkün olup olmadığını değerlendiriniz.",
+   "cevap": [
+    {
+     "b": "(A)’nın bedel alacağı doğmuştur",
+     "x": "Taraflar arasında geçerli bir satış vardır. (A) kendi borcunu yerine getirmiş, mülkiyeti devretmiştir. (B)’nin bedel ödeme borcu bu nedenle doğmuş ve ödenmemiştir. Alacak kural olarak istenebilir; önce onu sona erdiren bir sebep aranır."
+    },
+    {
+     "b": "“İstemeyeceğim” beyanı ibra mı?",
+     "x": "İbra şekle bağlı değildir (TBK 132); ancak alacaktan vazgeçme iradesi açık olmalıdır. Beyan kesin bir vazgeçme olarak yorumlanır ve (B) de kabul etmiş sayılırsa ibra kurulmuş, alacak sona ermiştir. Beyan yalnız “şimdilik istemem” anlamındaysa ibra yoktur ve alacak sürer."
+    },
+    {
+     "b": "Zamanaşımı tek başına engel değil",
+     "x": "Alacak, muacceliyetten başlayarak on yılda zamanaşımına uğrar (TBK 146). 2017’deki satıştan doğan alacak için bu süre dolmamıştır. Yani (B) yalnız geçen süreye dayanarak zamanaşımı savunması yapamaz."
+    },
+    {
+     "b": "Talep hakkın kötüye kullanılmasıdır",
+     "x": "Herkes haklarını dürüstlük kuralına uygun kullanır; hakkın açıkça kötüye kullanılması korunmaz (TMK 2). (A) açık beyanıyla (B)’de güven yaratmıştır. (B) bu güvenle işini düzenlemiştir. Üzerinden uzun süre geçmiştir. Bu üç olgu birlikte, talebi çelişkili davranış ve hakkın geç kullanılması yapar. Yalnız uzun süre susmak yetmezdi."
+    },
+    {
+     "b": "Sonuç: alacak istenemez",
+     "x": "Beyan ibra sayılırsa alacak zaten sona ermiştir. Sayılmazsa da talep TMK 2/2 gereği reddedilir. Hâkim bunu re’sen gözetir."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "Alacağın doğduğunu, (A)’nın edimini ifa ettiğini yazdı",
+     "p": 4
+    },
+    {
+     "x": "İbra ihtimalini TBK 132 ile tartıştı",
+     "p": 4
+    },
+    {
+     "x": "On yıllık zamanaşımının dolmadığını yazdı (TBK 146)",
+     "p": 4
+    },
+    {
+     "x": "Güven, güvene dayalı davranış ve süreyi TMK 2/2’ye bağlayıp talebi reddetti",
+     "p": 8
+    }
+   ],
+   "kaynak": "Okul Pratiği 2 · Olay 5 (25.11.2026)"
+  },
+  {
+   "id": "m5",
+   "dk": "d7/b5",
+   "k": "k4",
+   "olay": "(A) ile (E), 10.03.2023’teki uçak kazasında ölür. Ortak çocukları (B) ve (K)’dır; (E)’nin ilk evliliğinden oğlu (Z) vardır. (B), 15.08.2024’te teknesiyle denize açılır, fırtınadan sonra bir daha haber alınamaz. Mahkeme 20.04.2026’da (B)’nin gaipliğine karar verir. (B)’nin eşi (G) evliliğin feshini istememiştir; çocukları yoktur. (K), hakkında gaiplik kararı bulunan (B)’nin (A) ile (E)’ye mirasçı olamayacağını ve (B)’nin mallarının güvencesiz teslim edilmesi gerektiğini söyler.",
+   "s": "(a) (K)’nın iki iddiasını değerlendiriniz. (b) Kaza 10.03.2025’te olsaydı cevabınız değişir miydi? (c) (B), 01.11.2026’da sağ olarak ortaya çıkarsa ne olur?",
+   "cevap": [
+    {
+     "b": "(a) Birinci iddia: (B) mirasçı olmuştur",
+     "x": "Mirasçı olmak için miras açıldığında sağ olmak gerekir (TMK 580). Gaiplik kararının etkisi karar gününden değil, ölüm tehlikesinin gerçekleştiği 15.08.2024’ten başlar (TMK 35/2). (A) ile (E) 10.03.2023’te öldüğünde (B) sağdı ve mirasçı oldu. (B)’nin payı, kendi mirasçılarına geçer: (G) 1/2, (K) 3/8, (Z) 1/8. İddia yerinde değildir."
+    },
+    {
+     "b": "(a) İkinci iddia: güvence şarttır",
+     "x": "Gaibin mirasçıları, malları ileride geri verme ihtimaline karşı güvence göstermeden teslim alamaz (TMK 584). Ölüm tehlikesi içinde kaybolmada güvence, malların tesliminden başlayarak beş yıl sürer. Bu iddia da yerinde değildir."
+    },
+    {
+     "b": "(b) Kaza 10.03.2025’te olsaydı",
+     "x": "Cevap birinci iddia için değişir. (B), 15.08.2024’ten itibaren ölmüş sayılacağından kazadan önce ölmüş olurdu. (A) ile (E)’ye mirasçı olamazdı (TMK 35/2, 586). (K) bu noktada haklı çıkardı. Güvence ise yine gerekirdi."
+    },
+    {
+     "b": "(c) (B) sağ dönerse",
+     "x": "(B)’nin kişiliği hiç sona ermemiştir. Gaiplik kararı kaldırılır, kayıt düzeltilir. Terekeyi alanlar malları zilyetlik hükümlerine göre geri verir (TMK 585). Güvence süresi dolmadığı için güvence hâlâ ayaktadır. Fesih kararı bulunmadığından (B) ile (G)’nin evliliği sürmektedir (TMK 131)."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "Etkiyi 15.08.2024’e bağladı ve (B)’yi mirasçı saydı",
+     "p": 6
+    },
+    {
+     "x": "584’teki güvenceyi ve beş yıllık süreyi yazdı",
+     "p": 4
+    },
+    {
+     "x": "Varsayımda tarih sırasını değiştirip sonucu düzeltti",
+     "p": 5
+    },
+    {
+     "x": "Dönüşte mal iadesini (585) ve evliliğin sürdüğünü yazdı",
+     "p": 5
+    }
+   ],
+   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 5 ve 6 (16.12.2026)"
+  },
+  {
+   "id": "m6",
+   "dk": "d8/b4",
+   "k": "k3",
+   "olay": "17 yaşındaki (A), bilinçli olarak yüksek dozda ilaç alır. İlacın etkisiyle ayırt etme gücünden yoksunken (B) ile bir satış sözleşmesi yapar; (B) durumu bilmez. (A) aynı hâldeyken (C)’ye saldırıp zarar verir. Başka bir olayda (M), ayırt etme gücünü kaldıran akıl hastalığı nedeniyle kısıtlanır; karar 27.06.2014’te kesinleşir, 07.07.2014’te ilan edilir. (M), 01.07.2014’te durumu bilmeyen (D) ile sözleşme yapar. (D) de bir taşınırını 17 yaşındaki, ayırt etme gücü olan (E)’ye bağışlar.",
+   "s": "(a) (A) ile (B) arasındaki satış geçerli midir, (A) (C)’nin zararından sorumlu mudur? (b) (M) ile (D) arasındaki sözleşme geçerli midir? (c) (E) bağışı tek başına kabul edebilir mi?",
+   "cevap": [
+    {
+     "b": "(A) ile (B) satışı: kesin hükümsüz",
+     "x": "(A) 17 yaşında olduğundan normalde sınırlı ehliyetsizdir. Ancak satış anında ayırt etme gücü yoktur; o an tam ehliyetsizdir. İşlemi kesin hükümsüzdür (TMK 15). Gücün kendi kusuruyla kaybedilmesi işlemi kurtarmaz. (B)’nin iyiniyeti de korunmaz."
+    },
+    {
+     "b": "(A)’nın (C)’ye verdiği zarar: sorumlu",
+     "x": "Tam ehliyetsiz kural olarak haksız fiilinden sorumlu değildir. Fakat ayırt etme gücünü geçici olarak ve kendi kusuruyla kaybeden, bu sırada verdiği zararı giderir (TBK 59). (A) ilacı bilerek almıştır; sorumludur."
+    },
+    {
+     "b": "(M) ile (D) sözleşmesi: ilandan önce de hükümsüz",
+     "x": "Kısıtlama, iyiniyetli üçüncü kişiye kural olarak ilandan sonra ileri sürülür (TMK 410/2). Sözleşme ilandan önce yapılmıştır. Ancak (M) ayırt etme gücünden yoksundur ve zaten tam ehliyetsizdir; karar bunu yalnız tespit eder. Bu hâlde iyiniyet korunmaz (410/3). Sözleşme kesin hükümsüzdür. (M) savurganlıktan kısıtlansaydı (D) korunurdu."
+    },
+    {
+     "b": "(E)’nin bağışı: tek başına kabul eder",
+     "x": "(E) sınırlı ehliyetsizdir. Karşılıksız kazanmada yasal temsilcinin rızası aranmaz (TMK 16/1). (E) bağışı tek başına kabul eder. Yasal temsilci kabulü yasaklayabilir ya da geri verilmesini isteyebilir (TBK 287)."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "(A)’yı işlem anında tam ehliyetsiz sayıp kesin hükümsüzlüğü yazdı",
+     "p": 5
+    },
+    {
+     "x": "İşlem ile haksız fiili ayırdı, TBK 59’u uyguladı",
+     "p": 5
+    },
+    {
+     "x": "410/2 kuralını ve 410/3 istisnasını (M)’ye uyguladı",
+     "p": 6
+    },
+    {
+     "x": "(E)’nin tek başına kabulünü ve temsilcinin yasaklama hakkını yazdı",
+     "p": 4
+    }
+   ],
+   "kaynak": "Pratik kitabı · Olay 18 ve 19 (hap kitap)"
+  },
+  {
+   "id": "m7",
+   "dk": "d9/b2",
+   "k": "k5",
+   "olay": "Millî yüzücü (A), (M) Menajerlik ile sözleşme imzalar: yirmi yıl yalnız (M) tarafından temsil edilecek, sözleşmeyi hiçbir sebeple bitiremeyecek, (M) ise dilediği zaman feshedebilecektir. (A) bu sürede evlenmeyecek ve izinsiz sosyal medya paylaşımı yapmayacaktır. (M), (A)’nın özgür iradesiyle imzaladığını söyler. (G) Gazetesi, federasyonun (A) hakkında gerçekten açtığı doping soruşturmasını ertesi gün, sürdüğünü belirterek haber yapar. İkinci haberde muhabir (H)’nin klinik çalışanından aldığı kayıtlara dayanarak (A)’nın psikolojik destek aldığını, gizlice çekilmiş fotoğrafıyla yayımlar ve seans notlarını gelecek hafta yayımlayacağını duyurur. Haberler sitede erişime açıktır.",
+   "s": "(a) (M)’nin sözleşmeye uyulmasını istemesi yerinde midir? (b) (G)’nin iki haberini ve (A)’nın başvurabileceği yolları değerlendiriniz. (c) (A), manevi tazminat davası için avukata vekâlet verip dava açılmadan ölürse tek mirasçısı (N) davayı açabilir mi?",
+   "cevap": [
+    {
+     "b": "(a) (M) ile sözleşme: aşırı bağlanma, hükümsüz",
+     "x": "Kimse özgürlüklerini hukuka ya da ahlâka aykırı sınırlayamaz (TMK 23/2). Yirmi yıllık, yalnız (A) için feshedilemez bağlılık, evlenmeme ve mutlak sosyal medya yasağı aşırı bağlanmadır. Bu kayıtlar TBK 27 uyarınca hükümsüzdür. “Özgür iradeyle imzaladı” savunması emredici sınırı aşamaz. (M)’nin istemi yerinde değildir."
+    },
+    {
+     "b": "(b) Doping haberi: hukuka uygun",
+     "x": "Haber gerçek ve günceldir, kamu yararı taşır, anlatımı ölçülüdür. Basın bu sınırlar içinde kaldığından yayım anında hukuka uygundur (TMK 24/2). (A), soruşturmanın sonucunu içeren cevap ve düzeltme isteyebilir."
+    },
+    {
+     "b": "(b) Sağlık haberi ve gizli fotoğraf: aykırı",
+     "x": "Sağlık bilgisi gizlilik alanına girer; rıza ya da üstün yarar yoktur. Saldırı hukuka aykırıdır (TMK 24). (A), seans notları için önleme ve ihtiyati tedbir, süren yayın için durdurma, ayrıca kararın yayımını isteyebilir (TMK 25/1–2). Bu davalarda kusur aranmaz. (H) ile (G)’den müteselsilen manevi tazminat ister (TBK 58)."
+    },
+    {
+     "b": "(c) (N) davayı açabilir",
+     "x": "Manevi tazminat istemi, mirasbırakan ileri sürmedikçe mirasçılara geçmez (TMK 25/4). Baskın görüşe göre dava açmak şart değildir; avukata vekâlet yeterlidir. Dar görüş aksi yöndedir. (A) iradesini hiç açıklamasaydı istem (N)’ye geçmezdi."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "TMK 23/2 ve TBK 27 ile sözleşmeyi hükümsüz saydı, rıza savunmasını karşıladı",
+     "p": 6
+    },
+    {
+     "x": "İlk haberi basının sınırlarıyla hukuka uygun buldu",
+     "p": 4
+    },
+    {
+     "x": "İkinci haberi gizlilik alanına koydu, davaları aşamaya göre seçti",
+     "p": 6
+    },
+    {
+     "x": "25/4’ü ve iki görüşü yazıp (N)’ye uyguladı",
+     "p": 4
+    }
+   ],
+   "kaynak": "Okul Pratiği 4 · Olay 7, Soru 1, 3 ve 4 (09.12.2026)"
+  },
+  {
+   "id": "m8",
+   "dk": "d10/b4",
+   "k": "k4",
+   "olay": "(A) Derneği, (B)’yi genel kurul kararıyla çıkarır; tüzükte çıkarma sebebi yoktur. Toplantıya katılmayan (B) kararı 21.12.2009’da öğrenir, 27.01.2010’da iptal davası açar. Yönetim kurulu, üyeleri bilgilendirdiği haftalık açıklamada (C)’nin sahte kimlikle oy kullandığını gerçeğe aykırı olarak ileri sürer. (D) Derneği’ne ise uygunluk 01.09.2008’de bildirilmiş, bir yıl geçmesine rağmen ilk genel kurul yapılmamıştır; üye (F) fesih kararı aldırmak ister.",
+   "s": "(a) (B)’nin davası nasıl sonuçlanır? (b) (C), manevi tazminat davasını kime karşı açar? (c) (F)’nin fesih kararı aldırması gerekir mi?",
+   "cevap": [
+    {
+     "b": "(B)’nin iptal davası: süre geçmiş, dava reddedilir",
+     "x": "Kanuna ya da tüzüğe aykırı genel kurul kararına karşı, toplantıya katılmayan üye öğrenmeden başlayarak bir ay, her hâlde karardan başlayarak üç ay içinde dava açar (TMK 83). (B) kararı 21.12.2009’da öğrenmiştir; süre 21.01.2010’da dolmuştur. Dava 27.01.2010’da, altı gün geç açılmıştır. Süre hak düşürücüdür, hâkim re’sen gözetir."
+    },
+    {
+     "b": "Dava süresinde açılsaydı: haklı sebep denetlenirdi",
+     "x": "Tüzük çıkarma sebebi göstermediğinden (B) ancak haklı sebeple çıkarılabilirdi (TMK 67/3). (B), haklı sebep bulunmadığını ileri sürebilirdi. Süre geçtiği için bu incelemeye girilmez."
+    },
+    {
+     "b": "(C)’nin davası: derneğe ve yönetim kurulu üyelerine",
+     "x": "Organ, hukuki işlemleri ve öteki bütün fiilleriyle tüzel kişiyi borç altına sokar; kusurlu organ ayrıca kişisel olarak sorumludur (TMK 50). Açıklama, üyeleri bilgilendirme görevi sırasında yapılmıştır. Gerçeğe aykırı suçlama (C)’nin şerefine saldırıdır. (C), hem derneğe hem yönetim kurulu üyelerine dava açar; bunlar müteselsilen sorumludur."
+    },
+    {
+     "b": "(D) Derneği: kendiliğinden sona ermiş, tespit yeter",
+     "x": "İlk genel kurul, bildirimden başlayarak altı ay içinde yapılmazsa dernek kendiliğinden sona erer (TMK 62, 87). Süre 01.03.2009’da dolmuştur. Fesih bir karardır; burada karar gerekmez. (F), sulh mahkemesinden sona ermenin tespitini ister."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "83’teki bir aylık süreyi hesapladı, hak düşürücü olduğunu yazdı",
+     "p": 7
+    },
+    {
+     "x": "67/3’teki haklı sebep şartını yazdı",
+     "p": 3
+    },
+    {
+     "x": "TMK 50 ile derneği ve organ üyelerini birlikte sorumlu tuttu",
+     "p": 5
+    },
+    {
+     "x": "Altı aylık süreyi hesapladı, fesih ile tespiti ayırdı",
+     "p": 5
+    }
+   ],
+   "kaynak": "Pratik kitabı · Olay 24 ve 25 (hap kitap)"
+  },
+  {
+   "id": "m9",
+   "dk": "d1/b4",
+   "k": "k6",
+   "s": "Hukukun kaynakları kavramının anlamlarını belirtiniz. TMK 1’e göre hâkimin bir uyuşmazlığı çözerken izleyeceği sırayı, doktrin ve yargı kararlarının yerini açıklayınız.",
+   "cevap": [
+    {
+     "b": "Kaynak kavramının üç anlamı",
+     "x": "Yaratıcı kaynak kuralı meydana getiren güçtür, örneğin TBMM. Yürürlük kaynağı kuralın yürürlüğe girerken büründüğü şekildir, örneğin kanun. Bilgi kaynağı hukuku tanımamızı sağlar, örneğin bir ders kitabı. Her yürürlük kaynağı aynı zamanda bilgi kaynağıdır; tersi doğru değildir."
+    },
+    {
+     "b": "Birinci basamak: kanun",
+     "x": "Kanun, sözüyle ve özüyle değindiği bütün konularda uygulanır (TMK 1/1). Hâkim önce yazılı kuralı arar ve onu yorumlar. Yorumla çözülen bir uyuşmazlıkta alt basamağa inilemez."
+    },
+    {
+     "b": "İkinci basamak: örf ve âdet hukuku",
+     "x": "Kanunda uygulanabilir hüküm yoksa hâkim örf ve âdet hukukuna bakar (TMK 1/2). Bunun için sürekli uygulama ve uymanın zorunlu olduğu inancı birlikte bulunmalıdır. Böyle bir kural varsa hâkim kendi kuralını koyamaz."
+    },
+    {
+     "b": "Üçüncü basamak: hâkimin hukuk yaratması",
+     "x": "Örf ve âdet hukuku da susuyorsa hâkim, kanun koyucu olsaydı koyacağı kurala göre karar verir (TMK 1/2). Davaya bakmaktan kaçınamaz (AY 36/2). Koyduğu kural genel ve soyut olmalı, ama yalnız önündeki davada uygulanmalıdır."
+    },
+    {
+     "b": "Doktrin ve yargı kararları: basamak değil, yardımcı",
+     "x": "Hâkim karar verirken bilimsel görüşlerden ve yargı kararlarından yararlanır (TMK 1/3). Bunlar dördüncü basamak değildir; her basamakta yardımcıdır. İstisna olarak boşluk dolduran içtihadı birleştirme kararı bağlayıcıdır. Sıranın amacı hukuk güvenliğidir: herkes hangi kurala bakılacağını önceden bilir."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "Yaratıcı, yürürlük ve bilgi kaynağını ayırdı",
+     "p": 4
+    },
+    {
+     "x": "Kanun, örf ve âdet hukuku, hâkimin kuralı sırasını TMK 1 ile yazdı",
+     "p": 8
+    },
+    {
+     "x": "Örf ve âdet hukukunun iki unsurunu yazdı",
+     "p": 4
+    },
+    {
+     "x": "Doktrin ve içtihadı basamak değil yardımcı saydı",
+     "p": 4
+    }
+   ],
+   "kaynak": "Ders notu · Kaynak kavramı ve TMK 1 sırası"
+  },
+  {
+   "id": "m10",
+   "dk": "d2/b4",
+   "k": "k6",
+   "s": "Kanun boşluğu ile hukuk boşluğunu ayırınız. Boşluk türlerini örnekleriyle açıklayınız; bilinçli susma ve hukuk dışı alanın boşluktan farkını belirtiniz.",
+   "cevap": [
+    {
+     "b": "Kanun boşluğu ile hukuk boşluğu",
+     "x": "Kanun boşluğu, düzenlenmesi gereken bir konuda yazılı hukukta uygulanabilir hüküm bulunmamasıdır. Örf ve âdet hukukunda da kural yoksa hukuk boşluğu vardır. Hâkim ancak o zaman kendi kuralını koyar (TMK 1/2). Örf ve âdet kuralı varsa kanun boşluğu onunla dolar."
+    },
+    {
+     "b": "Gerçek (açık) boşluk",
+     "x": "Konuyla ilgili hiçbir hüküm yoktur. Örnek: terekenin cenaze masrafını karşılamaması. Hâkim nafaka yükümlülüğünden kıyasla yararlanabilir."
+    },
+    {
+     "b": "Gerçek olmayan (örtülü) boşluk",
+     "x": "Hüküm vardır; ama sözü olduğu gibi uygulanırsa kanunun ruhuna, aynı değerdeki başka bir hükme ya da dürüstlük kuralına ters düşer. “Kanun koyucunun bilerek bıraktığı boşluk” bu değildir; sınavdaki tipik yanlış budur."
+    },
+    {
+     "b": "Kural içi boşluk ve takdir yetkisi",
+     "x": "Kanun koyucu bilerek hâkime ya da âdete yer bırakmıştır. Örnek: dernekten çıkarmada “haklı sebep” (TMK 67/3). Hâkim burada kural koymaz; hukuka ve hakkaniyete göre karar verir (TMK 4)."
+    },
+    {
+     "b": "Boşluk sayılmayanlar: bilinçli susma ve hukuk dışı alan",
+     "x": "Bilinçli susmada kanun susarak cevap verir. Evlenmesi yasak hısımlar TMK 129’da sınırlı sayılmıştır; süt kardeşler sayılmadığından evlenebilir. Hüküm zıt anlamıyla uygulanır. Hukuk dışı alan ise hukukun düzenlemeyi gerekli görmediği alandır; arkadaşlık daveti gibi. İkisinde de hâkim boşluk dolduramaz."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "Kanun ve hukuk boşluğunu örf ve âdet basamağıyla ayırdı",
+     "p": 5
+    },
+    {
+     "x": "Gerçek ve gerçek olmayan boşluğu doğru tanımladı",
+     "p": 6
+    },
+    {
+     "x": "Kural içi boşluğu TMK 4’e bağladı",
+     "p": 4
+    },
+    {
+     "x": "Bilinçli susma ile hukuk dışı alanı boşluktan ayırıp örnek verdi",
+     "p": 5
+    }
+   ],
+   "kaynak": "Ders notu · Kanun boşluğu ve türleri (çıkmış testte S2)"
+  },
+  {
+   "id": "m11",
+   "dk": "d4/b4",
+   "k": "k6",
+   "s": "Yokluk, kesin hükümsüzlük, iptal edilebilirlik ve askıda hükümsüzlüğü; sebebi, kimin ileri sürebileceği ve sonradan düzelip düzelmeyeceği bakımından karşılaştırınız. Her birine örnek veriniz.",
+   "cevap": [
+    {
+     "b": "Yokluk: kurucu unsur eksik",
+     "x": "İşlem hiç doğmamıştır. Örnek: evlendirme memuru önünde yapılmayan evlenme. Herkes, her zaman ileri sürer; hâkim re’sen gözetir. Onayla düzelmez. Hakkın kötüye kullanılması yasağı (TMK 2) da yokluğu gideremez."
+    },
+    {
+     "b": "Kesin hükümsüzlük: geçerlilik şartı eksik",
+     "x": "İşlem vardır, ama baştan sonuç doğurmaz. Sebepleri ayırt etme gücünün yokluğu (TMK 15), şekle aykırılık (TBK 12), emredici hükme ya da ahlâka aykırı veya imkânsız konudur (TBK 27). Yine herkes ileri sürer, hâkim re’sen gözetir, onay düzeltmez. Yokluktan farkı, TMK 2’nin istisnaen işlemi ayakta tutabilmesidir."
+    },
+    {
+     "b": "İptal edilebilirlik: irade sakat",
+     "x": "Yanılma, aldatma ya da korkutmada seçim korunan tarafa bırakılır. Başkası ileri süremez. Bu taraf, yanılma ya da aldatmayı öğrenmesinden, korkunun kalkmasından başlayarak bir yıl içinde bağlı olmadığını bildirmezse sözleşmeyi onamış sayılır (TBK 39). Örnek: ölümle tehdit edilip evini satan kişi. Fiili zorla attırılan imzada ise beyan yoktur; sonuç yokluktur."
+    },
+    {
+     "b": "Askıda hükümsüzlük: tamamlayıcı unsur bekleniyor",
+     "x": "İşlem kuruludur, ama eksik rızayı bekler. Örnek: ayırt etme gücü olan küçüğün velisinden izinsiz aldığı motosiklet (TMK 16). Onay gelirse işlem baştan geçerli olur; reddedilirse baştan hükümsüzdür."
+    },
+    {
+     "b": "Ortak ölçüt: korunan menfaat",
+     "x": "Kamu düzeni zedelenmişse hükümsüzlüğü herkes ileri sürer. Yalnız bir tarafın iradesi ya da menfaati zedelenmişse karar o tarafa ya da temsilcisine bırakılır."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "Yokluğu kurucu unsura bağladı",
+     "p": 4
+    },
+    {
+     "x": "Kesin hükümsüzlüğün sebeplerini ve re’sen gözetilmesini yazdı",
+     "p": 5
+    },
+    {
+     "x": "İptalde hak sahibini ve TBK 39 süresini yazdı",
+     "p": 5
+    },
+    {
+     "x": "Askıda işlemi ve onayın geçmişe etkisini yazdı",
+     "p": 4
+    },
+    {
+     "x": "Her türe doğru örnek verdi",
+     "p": 2
+    }
+   ],
+   "kaynak": "Ders notu · Hukuki işlemin üç kademesi ve hükümsüzlük türleri"
+  },
+  {
+   "id": "m12",
+   "dk": "d9/b3",
+   "k": "k5",
+   "s": "Kişilik hakkına saldırıda açılabilecek davaları, saldırının aşaması ile kusur ve zarar şartları bakımından karşılaştırınız. Tartışmalı noktaları belirtiniz.",
+   "cevap": [
+    {
+     "b": "Koruyucu davalar: önleme, durdurma, tespit",
+     "x": "Davayı saldırının aşaması belirler (TMK 25/1). Saldırı tehlikesi varsa önleme, saldırı sürüyorsa durdurma, bitmiş ama etkisi sürüyorsa tespit davası açılır. Üçünde de hukuka aykırılık yeterlidir; kusur ve zarar aranmaz. Davacı isterse kararın yayımına ya da bildirilmesine karar verilir (25/2)."
+    },
+    {
+     "b": "Maddi ve manevi tazminat",
+     "x": "Maddi tazminatta zarar, illiyet bağı ve kusur aranır (TBK 49). Manevi tazminatta manevi zarar ve illiyet bağı aranır (TBK 58). Kusur tartışmalıdır: hâkim görüş kusursuz sorumluluk hâlleri dışında kusur arar; karşı görüş, TBK 58 kusurdan söz etmediği için aramaz."
+    },
+    {
+     "b": "Kazancın devri",
+     "x": "Dayanağı vekâletsiz iş görmedir (TMK 25/3, TBK 530). Zarar aranmaz; kazancın saldırı sayesinde elde edilmesi gerekir. Örnek: reklamda yer almak istemeyen kişinin fotoğrafıyla kazanç sağlanması. Bir görüşe göre kusur aranmaz; Antalya’ya göre saldıran kötüniyetli olmalıdır."
+    },
+    {
+     "b": "Devir ve mirasa geçme",
+     "x": "Koruyucu davalar kural olarak devredilemez ve mirasa geçmez. Manevi tazminat istemi karşı tarafça kabul edilmedikçe devredilemez, mirasbırakan ileri sürmedikçe mirasçılara geçmez (25/4). Maddi tazminat ve kazancın devri istemleri devredilir ve mirasa geçer."
+    },
+    {
+     "b": "Ayırt etme gücü olan küçük",
+     "x": "Koruyucu davaları ve manevi tazminat davasını tek başına açar (TMK 16/1). Maddi tazminat ve kazancın devrinde görüşler ayrılır: bir görüşe göre kendisi açar, diğerine göre yasal temsilcinin izni gerekir."
+    }
+   ],
+   "olcut": [
+    {
+     "x": "Üç koruyucu davayı aşamaya göre ayırdı, kusur ve zarar aranmadığını yazdı",
+     "p": 6
+    },
+    {
+     "x": "Maddi ve manevi tazminatın şartlarını yazdı",
+     "p": 5
+    },
+    {
+     "x": "Kazancın devrini TBK 530’a dayandırdı, zarar aranmadığını yazdı",
+     "p": 4
+    },
+    {
+     "x": "Kusur, mirasa geçme ya da küçük konusundaki tartışmaları iki görüşle verdi",
+     "p": 5
+    }
+   ],
+   "kaynak": "Ders tablosu Ek B · Kişilik hakkına saldırı davaları"
+  }
  ]
 }
