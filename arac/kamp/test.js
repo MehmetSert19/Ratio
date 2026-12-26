@@ -188,6 +188,20 @@ async function hesap(b, url) {
     }, gercek);
     if (process.argv.includes('--program')) console.log(s2.sira.join('\n'), s2.son);
     ok(!s2.bos.length, 'program boş gün ' + s2.bos); ok(!s2.eks.length, 'programda bitmeyen ders ' + s2.eks); ok(Object.keys(s2.son).every(d => s2.son[d] < s2.sinav[d]), 'durak sınav gününe kaldı ' + JSON.stringify(s2.son));
+    /* yetişme planı: 28 Aralık'ta hiç başlamamış biri; her durağın en az hızlı tekrarı ve hapı sınavdan önce planlanır */
+    const s3 = await pg.evaluate(D2 => {
+      const T = window.RATIO_KAMP_T, D = T.D(), R = T.R(), U = T.U(), N = Date.now, bos = [], sira = []; Object.assign(D, D2); R.o = {}; U.oto = 0; U.hz = 0; let ger = null, hizli = 0;
+      for (const g of Object.keys(D2.program).sort()) {
+        if (g < '2026-12-28') continue; const t0 = new Date(g + 'T07:00').getTime(); Date.now = () => t0; if (!ger) { ger = T.geride(); U.hz = 1; } const pl = T.plan();
+        sira.push(g.slice(5) + ' ' + pl.G.map(x => (x.d || '') + '·' + x.tip + (x.k ? x.k.no + (x.k.hz ? 'h' : '') : '')).join(' '));
+        pl.G.forEach(x => { if (!x.k) return; for (const i of x.k.hz ? [2, 3] : [1, 2, 3, 4, 5]) R.o[`${x.d}/${x.k.id}/~${i}`] = { t: t0 + 36e5, d: 1 }; if (x.k.hz) hizli++; });
+        const p2 = T.plan(); if (p2.G.length !== pl.G.length || p2.G.some(x => x.k && !x.ok)) bos.push(g);
+      }
+      Date.now = N; U.hz = 0; const eks = D2.dersler.filter(e => e.hazir).flatMap(e => e.duraklar.filter(k => !R.o[`${e.id}/${k.id}/~3`]).map(k => e.id + '/' + k.id)); R.o = {};
+      return { ger, hizli, bos, eks, sira };
+    }, gercek);
+    if (process.argv.includes('--program')) console.log(s3.sira.join('\n'), s3.ger, s3.hizli);
+    ok(!s3.bos.length && !s3.eks.length && s3.ger.length > 0 && s3.hizli > 0, 'yetişme planı ' + JSON.stringify({ ger: s3.ger, hizli: s3.hizli, bos: s3.bos, eks: s3.eks }));
   }
   await ctx.close();
 }
@@ -225,6 +239,8 @@ async function gercek(b, url, w) {
         await pg.locator(`[data-act="km-k-sor"][data-v="${L2[1]}"]`).last().click(); await pg.locator('[data-act="km-y-cik"]').click(); ok(await pg.locator('.km-klasik').count() === 1 && await say2() === 0, `${w} ${d} klasik kayıtsız çıkış`);
         for (const id of L2) { await pg.locator(`[data-act="km-k-sor"][data-v="${id}"]`).last().click(); if (id === L2[0]) await foto('2'); await pg.locator('[data-act="km-k-isk"]').click(); await denet(pg, `${w} ${d} klasik ${id}`); ok(await pg.locator('.km-isk li').count() >= 3, `${id} iskelet`); await pg.locator('[data-act="km-y-oku"]').click(); await denet(pg, `${w} ${d} klasik ${id} cevap`); for (const b of await pg.locator('[data-act="km-y-olcut"]').all()) await b.click(); if (id === L2[0]) await foto('3'); ok(/20\/20/.test(await pg.locator('.km-kh1').innerText()), `${id} puan`); await pg.locator('[data-act="km-y-kaydet"]').click(); say++; }
         ok(await say2() === L2.length, `${w} ${d} klasik kayıt ${await say2()}/${L2.length}`);
+        await pg.locator('[data-act="km-i-sor"]').click(); await denet(pg, `${w} ${d} iskelet`); await foto('i1'); await pg.locator('[data-act="km-i-ac"]').click(); await pg.locator('[data-act="km-i-is"]').first().click(); await denet(pg, `${w} ${d} iskelet karşılaştır`); await foto('i2');
+        await pg.locator('[data-act="km-i-kaydet"][data-v]').click(); ok(await pg.locator('[data-act="km-i-ac"]').count() === 1, `${w} ${d} iskelet sıradaki`); await pg.locator('[data-act="km-y-cik"]').click(); ok(await pg.evaluate(d => Object.keys(window.RATIO_KAMP_T.R().o).filter(k => k.startsWith(d + '/~isk/')).length, d) === 1 && await pg.locator('.km-klasik').count() === 1, `${w} ${d} iskelet kaydı`);
         await pg.locator('[data-act="km-k-sinav"]').click(); ok(await pg.locator('.km-nokta button').count() === 5, `${w} ${d} klasik sınav 5 soru`); ok(await pg.evaluate(d => { const u = window.RATIO_KAMP_T.U().d[d + '/klasik']; return new Set(u.q.map(x => x.slice(0, 2))).size === 5; }, d), `${w} ${d} klasik sınav ayrı duraklar`); await foto('4'); await pg.locator('[data-act="km-y-oku"]').click(); await denet(pg, `${w} ${d} klasik sınav cevap`); for (let i = 0; i < 4; i++) await pg.locator('.km-bar .btn.pri').click(); await pg.locator('[data-act="km-y-kaydet"]').click(); ok(await say2() === L2.length + 1, `${w} ${d} klasik sınav kaydı`); await foto('5');
       }
       {   // yeni dene türleri: doğru çözülünce "doğru", yanlışta deftere

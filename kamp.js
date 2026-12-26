@@ -156,15 +156,27 @@ const vadeliler = d => Object.keys(R.o).filter(k => R.o[k].v && !ekMi(k) && !/~a
 const gunKey = t => { const d = new Date(t), p = x => String(x).padStart(2, '0'); return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`; };
 const programGun = t => (D.program || {})[gunKey(t)];
 const klkBugun = (d, yap) => Object.keys(R.o).some(k => k.startsWith(d + '/klasik/') && yap(k));
+const iskBugun = (d, yap) => Object.keys(R.o).filter(k => k.startsWith(d + '/~isk/') && yap(k)).length;
 const programVar = () => !U.oto && !!programGun(Date.now());
+/* sınava kadar programda bu derse ayrılmış çalışma ve tekrar süresi (dk) */
+function kapasite(d) { const bugun = gunKey(Date.now()); let n = 0; for (const g in D.program || {}) if (g >= bugun) D.program[g].forEach(b => { if (b[0] === d && (b[2] === 'c' || b[2] === 't')) n += b[1]; }); return n; }
+/* kalan durakları programındaki süreye sığmayan dersler (plan en çok 1,6 kat sıkıştırır) */
+const geride = () => programVar() ? D.dersler.filter(e => e.hazir && !gecti(e) && gunFark(T(e)) > 0 && e.duraklar.reduce((s, k) => s + (durakN(e.id, k.id) === 5 ? 0 : k.dk), 0) > 1.6 * kapasite(e.id)) : [];
+/* yetişme planı: önce ağırlığı yüksek duraklar tam, sığmayanlar yalnız hızlı tekrar + hap (HZ dk); o ikisi önceden bittiyse durak düşer */
+const HZ = 20, hzT = (d, k) => adimBitti(d, k, 2) && adimBitti(d, k, 3) ? Math.max(R.o[`${d}/${k}/~2`].t, R.o[`${d}/${k}/~3`].t) : 0;
+function yetisme(d, L, kap, bas) {
+  const S = L.map((k, i) => [k, i]).sort((a, b) => b[0].agirlik - a[0].agirlik || a[1] - b[1]).map(x => x[0]); let kal = kap;
+  return S.map((k, i) => { const art = HZ * (S.length - i - 1); if (kal - k.dk >= art) { kal -= k.dk; return k; } const t = hzT(d, k.id); if (t && t < bas) return null; kal -= HZ; return Object.assign({}, k, { hz: 1, dk: HZ }); }).filter(Boolean);
+}
 function programPlan() {
-  const bas = gunBas(Date.now()), bugun = gunKey(Date.now()), G = [], Q = {}, tek = {};
+  const bas = gunBas(Date.now()), G = [], Q = {}, tek = {};
   const yap = k => ((R.o[k] || {}).t || 0) >= bas, ilk = (k, g) => { if (tek[k]) return false; tek[k] = 1; G.push(g); return true; };
   const v = vadeliler(); if (v.length) G.push({ tip: 'kart', n: v.length, dk: Math.max(2, Math.round(v.length * .6)) });
   const hazirla = e => {   // dersin gün başındaki kuyruğu ve sınava kadarki temposu
     if (Q[e.id]) return Q[e.id];
     const L = e.duraklar.filter(k => { const t = durakBitT(e.id, k.id); return !t || t >= bas; });
-    let kap = 0; for (const g in D.program) if (g >= bugun) D.program[g].forEach(b => { if (b[0] === e.id && (b[2] === 'c' || b[2] === 't')) kap += b[1]; });
+    const kap = kapasite(e.id);
+    if (U.hz && L.reduce((s, k) => s + k.dk, 0) > kap) { const H = yetisme(e.id, L, kap, bas); return (Q[e.id] = { L: H, hiz: Math.min(1.6, Math.max(1, H.reduce((s, k) => s + k.dk, 0) / Math.max(45, kap))) }); }
     return (Q[e.id] = { L, hiz: Math.min(1.6, Math.max(1, L.reduce((s, k) => s + k.dk, 0) / Math.max(45, kap))) });
   };
   const son = e => {   // duraklar bittiyse sınava dönük iş: deneme, test, yanlışlar, sınav sabahı
@@ -177,7 +189,7 @@ function programPlan() {
   };
   /* tekrar bloğunda kalan süre: tekrar günü önce kapat–anlat, son tekrar günü önce karışık prova; dolu günde blok başına bir tane */
   const bl = programGun(Date.now()), ek = (d, tur, kal) => {
-    const L = [['anlat', 10, () => say(k => k.startsWith(d + '/') && /~a$/.test(k) && yap(k), Object.keys(R.o)) >= 3], (dersE(d) || {}).klasik ? ['klasik', 15, () => klkBugun(d, yap)] : ['prova', 20, () => yap(d + '/prova/~')]]; if (tur === 's') L.reverse();
+    const L = (dersE(d) || {}).klasik ? [['iskelet', 10, () => iskBugun(d, yap) >= 2], ['anlat', 10, () => say(k => k.startsWith(d + '/') && /~a$/.test(k) && yap(k), Object.keys(R.o)) >= 3], ['klasik', 15, () => klkBugun(d, yap)]] : [['anlat', 10, () => say(k => k.startsWith(d + '/') && /~a$/.test(k) && yap(k), Object.keys(R.o)) >= 3], ['prova', 20, () => yap(d + '/prova/~')]]; if (tur === 's') L.reverse();
     for (const [tip, dk, ok] of L) if (kal >= dk && ilk(d + tip, { tip, d, dk, ok: ok() })) { kal -= dk; if (bl.length > 3) break; }
   };
   for (const [d, dk, tur] of bl) {
@@ -188,7 +200,7 @@ function programPlan() {
     const n0 = G.length, bitir = () => { if (tur === 't' || tur === 's') ek(d, tur, dk - G.slice(n0).reduce((t, g) => t + g.dk, 0)); };
     if (!q.L.length) { son(e); bitir(); continue; }
     const hedef = tur === 'k' ? 1 : dk * q.hiz;
-    for (let t = 0; q.L.length && t < hedef - 20 || !t;) { const k = q.L.shift(); if (!k) break; t += k.dk; G.push({ tip: 'durak', d, k, dk: k.dk, ok: durakN(d, k.id) === 5 }); }
+    for (let t = 0; q.L.length && t < hedef - 20 || !t;) { const k = q.L.shift(); if (!k) break; t += k.dk; G.push({ tip: 'durak', d, k, dk: k.dk, ok: k.hz ? !!hzT(d, k.id) : durakN(d, k.id) === 5 }); }
     bitir();
   }
   const y = programGun(bas + GUN * 1.5);
@@ -236,7 +248,9 @@ function gorevAd(g) {
   if (g.tip === 'prova') return { a: a + ': karışık prova', x: '20 dakika, bütün duraklardan', href: `#kamp-${g.d}-prova` };
   if (g.tip === 'bekle') return { a, x: 'Kampı hazırlanıyor; şimdilik Dersler’deki konulardan çalış', href: `#ders-${g.d}` };
   if (g.tip === 'klasik') return { a: a + ': klasik soru', x: 'İskeletini kur, yaz, ölçütle puanla', href: `#kamp-${g.d}-klasik` };
+  if (g.tip === 'iskelet') return { a: a + ': iskelet antrenmanı', x: 'İki soru, beşer dakika: yalnız cevabın başlıkları', act: `data-act="km-i-sor" data-d="${g.d}"` };
   if (g.tip === 'yazili') return { a: a + ': yazılı deneme', x: 'Süreli, ölçütle puanlanır', href: `#kamp-${g.d}-yazili` };
+  if (g.k.hz) return { a: `${a} ${g.k.no}. durak · hızlı`, x: 'Yalnız hızlı tekrar ve hap: ' + g.k.ad, act: `data-act="km-hizli" data-k="${g.d}/${g.k.id}"` };
   const n = durakN(g.d, g.k.id), u = U.d[g.d + '/' + g.k.id];
   return { a: `${a} ${g.k.no}. durak`, x: g.k.ad, href: `#kamp-${g.d}-${g.k.id}`, sur: n > 0 && n < 5 || !!(u && u.wi) };
 }
@@ -504,7 +518,7 @@ function gorunum() {
 
 function vAna() {
   const gel = D.dersler.filter(e => !gecti(e)), gec = D.dersler.filter(gecti), ilk = gel[0];
-  const pl = plan(), kalan = pl.G.filter(g => !g.ok), dk = kalan.reduce((s, g) => s + g.dk, 0), nx = kalan[0], na = nx && gorevAd(nx), nd = defterKeys().length;
+  const pl = plan(), kalan = pl.G.filter(g => !g.ok), dk = kalan.reduce((s, g) => s + g.dk, 0), nx = kalan[0], na = nx && gorevAd(nx), nd = defterKeys().length, gd = geride();
   const ayni = ilk ? gel.filter(e => gunFark(T(e)) === gunFark(T(ilk))) : [];
   const satir = e => {
     const n = e.hazir ? e.duraklar.length : 0, b = e.hazir ? say(k => durakN(e.id, k.id) === 5, e.duraklar) : 0, ad = e.hazir ? e.duraklar.reduce((s, k) => s + durakN(e.id, k.id), 0) / (n * 5) : 0, bs = e.hazir ? basari(e.id) : null, g = gunFark(T(e));
@@ -519,6 +533,7 @@ function vAna() {
       ${nx ? (na.href ? `<a class="btn pri km-gen" href="${na.href}">${na.sur ? 'Devam et' : 'Başla'}</a>` : `<button class="btn pri km-gen" ${na.act}>Başla</button>`) : '<p class="km-bitti">Bugünün planı bitti. Dinlenmek de çalışmanın parçası.</p>'}
       ${pl.program && pl.yarin.length ? `<p class="small muted km-yarin">Yarın: ${pl.yarin.map(esc).join(', ')}</p>` : ''}
       ${programGun(Date.now()) ? `<button class="km-link small" data-act="km-oto">${U.oto ? 'Çalışma programıma göre sırala' : 'Yalnız sınav tarihine göre sırala'}</button>` : ''}
+      ${gd.length || U.hz && programVar() ? `<div class="km-hz"><p>${U.hz ? '<b>Yetişme planı açık.</b> Süreye sığmayan derslerde önemli duraklar tam, ötekiler yalnız hızlı tekrar ve hap.' : `<b>${gd.map(e => esc(kisa(e.id))).join(', ')}:</b> kalan duraklar programındaki süreye sığmıyor.`}</p><button class="btn sm" data-act="km-hz">${U.hz ? 'Normal plana dön' : 'Yetişme planına geç'}</button></div>` : ''}
       ${pl.tempo > 4 ? `<p class="small muted">Bütün duraklara yetişmek için günde ${Math.ceil(pl.tempo)} durak gerekiyor. Önce ağırlığı yüksek (üç noktalı) durakları bitir.</p>` : ''}</section>` : ''}
     <div class="km-hiz"><button data-act="km-bes">${ik('simsek')}<span><b>5 dakikam var</b><span>8 soruluk karışık tur</span></span></button><a href="#kamp-defter">${ik('defter')}<span><b>Yanlış defterim</b><span class="tnum">${nd ? nd + ' soru' : 'boş'}</span></span></a></div>
     </div><section class="km-dersler" aria-label="Dersler"><h2>Sınav sırasıyla dersler</h2><ul>${gel.concat(gec).map(satir).join('')}</ul>${K.offSatir()}</section></div></section>`;
@@ -720,13 +735,27 @@ function klkSinav(p, d) {
 const klkSatir = (d, q) => { const v = klkPuan(d, q.id); return `<li><button data-act="km-k-sor" data-v="${q.id}"><span><b>${mt(q.s)}</b>${q.g ? `<span>${esc(q.kaynak)}</span>` : ''}</span>${v ? `<span class="tnum km-do ${klkP(d, q.id) >= 70 ? 'ok' : 'no'}">${v}</span>` : IC('ileri')}</button></li>`; };
 const klkDurak = (e, p, o) => { const L = arr(p.klasik).filter(q => q.dk.startsWith(o.id + '/')); return L.length ? `<section class="km-klk"><h2>Bu durağın klasik soruları</h2><p class="muted small">Sınav böyle soruyor. Birini seç, iskeletini kur, yaz.</p><ul class="km-ylist">${L.map(q => klkSatir(e.id, q)).join('')}</ul></section>` : ''; };
 function vKlasik(e, p, g0) {
-  const L = arr(p.klasik), n = say(q => klkP(e.id, q.id) != null, L), s = klkSira(p, e.id)[0], son = klkP(e.id, '~');
+  const L = arr(p.klasik), n = say(q => klkP(e.id, q.id) != null, L), s = klkSira(p, e.id)[0], son = klkP(e.id, '~'), ni = say(q => !!R.o[iskKey(e.id, q.id)], L);
   if (!L.length) return `<section class="km col">${g0}<h1 class="title">Klasik sorular</h1><p class="lead">Bu derste klasik soru bankası yok.</p></section>`;
   return `<section class="km col km-klasik">${g0}<h1 class="title">Klasik sorular</h1><p class="lead">Önce iskeletini kur, sonra gerçekten yaz. Ardından tam cevapla karşılaştırıp puanını ver.</p>
     <p class="muted small tnum">${n}/${L.length} soru yazıldı${son != null ? ` · son sınavın ${son} puan` : ''}</p>
     <div class="km-klb"><button class="btn pri" data-act="km-k-sor" data-v="${s.id}">Sıradaki soru · 15 dk</button><button class="btn" data-act="km-k-sinav">Sınav gibi: 5 soru · 75 dk</button></div>
+    <button class="km-iskb" data-act="km-i-sor" data-d="${e.id}"><span><b>İskelet antrenmanı · 5 dk</b><span>Tam yazmadan, yalnız cevabın başlıklarını kur. ${ni ? ni + '/' + L.length + ' soru yapıldı' : 'Olay sorularıyla başlar'}</span></span>${IC('ileri')}</button>
     ${arr(p.kaliplar).length ? `<details class="km-str"><summary>${arr(p.kaliplar).length} soru kalıbı ve iskeleti${ik('asagi')}</summary><div class="km-klp">${p.kaliplar.map(x => `<div><h3>${esc(x.ad)}</h3><p class="muted small">Sınavda: ${esc(x.or)}</p><ol>${x.isk.map(z => `<li>${mt(z)}</li>`).join('')}</ol></div>`).join('')}</div></details>` : ''}
     ${p.duraklar.map(o => { const M = L.filter(q => q.dk.startsWith(o.id + '/')); return M.length ? `<h2 class="km-ah">${o.no}. ${mt(o.ad)}</h2><ul class="km-ylist">${M.map(q => klkSatir(e.id, q)).join('')}</ul>` : ''; }).join('')}</section>`;
+}
+/* İskelet antrenmanı: 5 dakikada yalnız cevabın başlıkları; kayıt "<ders>/~isk/<id>" (p: tutan başlık yüzdesi) */
+const iskKey = (d, id) => `${d}/~isk/${id}`;
+function iskSira(p, d) {   // olaylı ve hiç yapılmamış önce, sonra zayıf ve eski
+  return p.klasik.map((q, i) => { const r = R.o[iskKey(d, q.id)]; return { q, v: r ? 1 : 0, o: q.olay ? 0 : 1, b: durakN(d, q.dk.split('/')[0]) ? 0 : 1, p: r ? r.p : 0, t: r ? r.t : 0, i }; })
+    .sort((a, b) => a.v - b.v || (a.v ? (a.p >= 70) - (b.p >= 70) || a.t - b.t : a.b - b.b || a.o - b.o || a.i - b.i)).map(x => x.q);
+}
+function vIskelet(e, p, u) {
+  const q = p.klasik.find(z => z.id === u.iq) || iskSira(p, e.id)[0], C = u.ic || {}, n = q.cevap.length, v = q.cevap.filter((_, i) => C[i]).length, klp = arr(p.kaliplar).find(z => z.id === q.k);
+  const g = `<a class="back" href="#kamp-${e.id}-klasik" data-act="km-y-cik">${IC('geri')}Klasik sorular</a>`, soru = `<div class="km-sol"><p class="km-roz"><span>${esc(q.kaynak)}</span></p>${olayV(q.olay)}<p class="km-dq">${mt(q.s)}</p></div>`;
+  if (!u.iac) return `<section class="km km-yaz">${g}<header class="km-kh1 km-sh"><h1>İskelet antrenmanı</h1>${sureV(u)}</header><div class="km-dene">${soru}<div class="km-sag"><div class="km-kagitlik"><p><b>Yalnız başlıkları yaz.</b> ${q.olay ? 'Kişileri ayır; her biri için sorun, madde ve sonucu birkaç sözcükle kur.' : 'Cevabı hangi sırayla kuracağını ve her başlıktaki anahtar sözcüğü yaz.'}</p><p class="muted small">${n} başlık bekleniyor${klp ? `. Soru kalıbı: ${esc(klp.ad)}` : ''}</p></div></div></div>${bar('<button class="btn pri" data-act="km-i-ac">İskeleti karşılaştır</button>')}</section>`;
+  return `<section class="km km-yaz">${g}<header class="km-kh1 km-sh"><h1>İskeletini karşılaştır</h1><span class="km-sure tnum">${v}/${n}</span></header><div class="km-dene">${soru}<div class="km-sag"><div class="km-olcut km-ikl"><p class="km-et">Senin iskeletinde olanları işaretle</p>${q.cevap.map((z, i) => `<button role="checkbox" aria-checked="${!!C[i]}" data-act="km-i-is" data-v="${i}"><span class="km-kutu">${ik('tik')}</span><span><b>${mt(z.b)}</b><span class="km-ix">${mt(z.x)}</span></span></button>`).join('')}</div>
+    <p class="km-ys"><button class="km-link" data-act="km-k-sor" data-v="${q.id}">Şimdi tam cevabını yaz</button></p></div></div>${bar('<button class="btn" data-act="km-i-kaydet">Kaydet ve bitir</button><button class="btn pri" data-act="km-i-kaydet" data-v="1">Kaydet, sıradaki</button>')}</section>`;
 }
 /* ekrandaki deneme: yazılı deneme (genel.deneme) ya da bankadan kurulan klasik */
 function yzKur(p, u) {
@@ -737,6 +766,7 @@ function yzKur(p, u) {
 }
 function vYazili(e, p) {
   const kl = Y.alt === 'klasik', L = arr(p.deneme), k = e.id + '/' + Y.alt, u = ui(k), x = yzKur(p, u), g0 = geri('#kamp-' + e.id, p.kisa);
+  if (kl && u.y === 'isk' && arr(p.klasik).length) return vIskelet(e, p, u);
   if (!x && kl) return vKlasik(e, p, g0);
   if (!x) return `<section class="km col">${g0}<h1 class="title">Yazılı deneme</h1><p class="lead">Süre tut, cevabı gerçekten yaz. Sonra örnek cevapla karşılaştırıp ölçütleri işaretle; puanın çıkar.</p><ul class="km-ylist km-bosluk">${L.map(z => { const r = R.o[k + '/' + z.id]; return `<li><button data-act="km-y-basla" data-v="${z.id}"><span><b>${esc(z.ad)}</b><span>${z.sorular.length} soru · ${z.sure} dk${r ? ` · son puanın ${r.p}` : ''}</span></span><span class="btn sm pri">${r ? 'Yeniden' : 'Başla'}</span></button></li>`; }).join('') || '<li class="muted">Bu derste yazılı deneme yok.</li>'}</ul></section>`;
   const g1 = kl && x.sorular.length < 2 ? `<a class="back" href="#kamp-${e.id}-klasik" data-act="km-y-cik">${IC('geri')}Klasik sorular</a>` : g0;
@@ -862,6 +892,8 @@ function yerinde(key) { const el = document.querySelector(`.km-metin [data-oge="
 Object.assign(ACT, {
   'km-yeniden': () => { dHata = false; for (const k in pHata) delete pHata[k]; render(); },
   'km-ayr': el => { U.ay = U.ay ? 0 : 1; uiYaz(); el.setAttribute('aria-pressed', !!U.ay); document.querySelectorAll('.km-ay').forEach(d => { d.open = !!U.ay; }); },
+  'km-hz': () => { U.hz = U.hz ? 0 : 1; uiYaz(); render(); },
+  'km-hizli': el => { const k = el.dataset.k, [d, dk] = k.split('/'); ui(k).a = adimBitti(d, dk, 2) && !adimBitti(d, dk, 3) ? 2 : 1; uiYaz(); location.hash = `#kamp-${d}-${dk}`; },
   'km-oto': () => { U.oto = U.oto ? 0 : 1; uiYaz(); render(); },
   'km-vade': () => turBasla('Vadesi gelen kartlar', '#kamp', vadeliler().slice(0, 40)),
   'km-bes': () => besTur(),
@@ -910,6 +942,14 @@ Object.assign(ACT, {
   'km-yazdir': () => window.print(),
   'km-sabah-ok': () => { yaz(Y.ders + '/sabah/~', { d: 1 }); toast('Kaydedildi. Başarılar.'); location.hash = '#kamp-' + Y.ders; },
   'km-y-basla': el => { const x = P[Y.ders].deneme.find(z => z.id === el.dataset.v), u = ui(Y.ders + '/yazili'); Object.assign(u, { y: x.id, i: 0, o: {}, oku: 0, bit: Date.now() + x.sure * 6e4 }); ciz(true); },
+  'km-i-sor': el => { const d = el.dataset.d || Y.ders, u = ui(d + '/klasik'); Object.assign(u, { y: 'isk', iq: el.dataset.v || '', ic: {}, iac: 0, bit: Date.now() + 5 * 6e4 }); if (P[d] && arr(P[d].klasik).length) u.iq = u.iq || iskSira(P[d], d)[0].id; if (Y.ders === d && Y.alt === 'klasik') ciz(true); else { uiYaz(); location.hash = `#kamp-${d}-klasik`; } },
+  'km-i-ac': () => { const u = uD(); if (!u.iq) u.iq = iskSira(P[Y.ders], Y.ders)[0].id; u.iac = 1; ciz(true); },
+  'km-i-is': el => { const u = uD(); u.ic = Object.assign({}, u.ic, { [el.dataset.v]: !(u.ic || {})[el.dataset.v] }); ciz(); },
+  'km-i-kaydet': el => {
+    const u = uD(), q = P[Y.ders].klasik.find(z => z.id === u.iq), n = q.cevap.filter((_, i) => (u.ic || {})[i]).length; yaz(iskKey(Y.ders, q.id), { p: yuzde(n / q.cevap.length) });
+    if (el.dataset.v) Object.assign(u, { iq: (iskSira(P[Y.ders], Y.ders).find(z => z.id !== q.id) || q).id, ic: {}, iac: 0, bit: Date.now() + 5 * 6e4 }); else u.y = null;
+    toast(`${n}/${q.cevap.length} başlık tuttu.`); ciz(true);
+  },
   'km-k-sor': el => { const u = ui(Y.ders + '/klasik'); Object.assign(u, { y: 'tek', q: [el.dataset.v], i: 0, o: {}, isk: {}, oku: 0, bit: Date.now() + 15 * 6e4 }); if (Y.alt === 'klasik') ciz(true); else { uiYaz(); location.hash = `#kamp-${Y.ders}-klasik`; } },
   'km-k-sinav': () => { const u = ui(Y.ders + '/klasik'); Object.assign(u, { y: 'sinav', q: klkSinav(P[Y.ders], Y.ders), i: 0, o: {}, isk: {}, oku: 0, bit: Date.now() + 75 * 6e4 }); ciz(true); },
   'km-y-cik': () => { uD().y = null; ciz(true); },
@@ -983,7 +1023,7 @@ function navIsaret() {
 }
 
 /* ================= DIŞARIYA ================= */
-window.RATIO_KAMP_T = { R: () => R, U: () => U, D: () => D, plan: () => plan(), kartNot, yaz, aralik, vadeli, birlestir, temiz, P, bul, kavramlar, maddeler, maddeSoru, provaSec, zayiflar };   // testler için (arac/kamp/test.js)
+window.RATIO_KAMP_T = { R: () => R, U: () => U, D: () => D, plan: () => plan(), geride: () => geride().map(e => e.id), kartNot, yaz, aralik, vadeli, birlestir, temiz, P, bul, kavramlar, maddeler, maddeSoru, provaSec, zayiflar };   // testler için (arac/kamp/test.js)
 return {
   gorunum, bugunKart,
   sonra() {
