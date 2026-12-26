@@ -253,7 +253,7 @@ def ders(d, yaz, kesin):
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
     if yarim: return dz
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {'konular': CK['konular'], 'kartlar': CK['kartlar']}} if CK else {}), 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), 'duraklar': DR}
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return dz
@@ -264,13 +264,16 @@ if __name__ == '__main__':
     kotu = False
     for x in (A or hep):
         r = ders(D(x), not kuru and x != 'ornek', not kuru); kotu |= r is None
+    lf = os.path.join(BURA, 'lugat.json')
+    if not kuru and os.path.exists(lf):                # hukuk lügati
+        L = json.load(open(lf, encoding='utf-8')); json.dump({'v': 1, 't': [{k: v for k, v in t.items() if k != 'g' and v not in ([], None)} for t in L['t']]}, open(os.path.join(KOK, 'paket', 'lugat.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     if not kuru:
         dizin = {'v': 1, 'dersler': []}
         for k, t, _ in SINAV:
             e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
-                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': len(P['cikmis']['kartlar'])} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
+                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': len(P['cikmis']['kartlar']), 'cikAd': P['cikmis'].get('ad') or 'Çıkmışlar'} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
             dizin['dersler'].append(e)
         pr = os.path.join(BURA, 'program.json')
         if os.path.exists(pr): dizin['program'] = json.load(open(pr, encoding='utf-8'))['gunler']   # gün → [ders, dk, tür]

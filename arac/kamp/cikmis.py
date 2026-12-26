@@ -3,10 +3,14 @@
 python3 arac/kamp/cikmis.py <ders> <dosya.txt> [--kuru]   Aynı id yeniden verilirse kart yenilenir; hata varsa hiçbir şey yazılmaz."""
 import json, os, re, sys
 B = os.path.dirname(os.path.abspath(__file__)); A = [a for a in sys.argv[1:] if not a.startswith('--')]; ders, dosya = A[:2]
-F = os.path.join(B, ders, 'cikmis.json'); G = json.load(open(F, encoding='utf-8'))
-BL = {}
+F = os.path.join(B, ders, 'cikmis.json'); G = json.load(open(F, encoding='utf-8')) if os.path.exists(F) else None
+BL, DU = {}, []
 for f in os.listdir(os.path.join(B, ders)):
-    if re.fullmatch(r'd\d+\.json', f): o = json.load(open(os.path.join(B, ders, f), encoding='utf-8')); BL[o['id']] = {b['id'] for b in o['tekrar']}
+    if re.fullmatch(r'd\d+\.json', f): o = json.load(open(os.path.join(B, ders, f), encoding='utf-8')); BL[o['id']] = {b['id'] for b in o['tekrar']}; DU.append(o)
+DU.sort(key=lambda o: o.get('sira') or int(o['id'][1:]))
+if G is None:                                     # Anayasa dışındaki dersler: konular = kampın durakları (ek duraklar girmez)
+    G = {'v': 1, 'ad': 'Pratikler', 'kartlar': []}
+if ders != 'anayasa': G['konular'] = [{'id': o['id'], 'ad': o['ad'], 'alt': o.get('alt', '')} for o in DU if not o.get('ek')]
 KON = {k['id'] for k in G['konular']}; hata, L, k, s0 = [], [], None, None
 SEMA = {'akis', 'karar', 'agac', 'kars', 'zaman'}
 for no, s in enumerate(open(dosya, encoding='utf-8'), 1):
@@ -14,18 +18,21 @@ for no, s in enumerate(open(dosya, encoding='utf-8'), 1):
     def h(m): hata.append(f'satır {no}: {m} · {s[:80]}')
     if not s or s.startswith('%'): continue
     if s.startswith('@kart'):
-        m = re.fullmatch(r'@kart (c(\d)(?:\d\d|a\d)) (d\d+)/(b\d+) :: (.+)', s); s0 = None
-        if not m: h('kart başlığı'); k = None; continue
-        if 'c' + m[2] not in KON: h('konu yok')
+        m = re.fullmatch(r'@kart (c(\d)(?:\d\d|a\d)|p\d+_a?\d+) (d\d+)/(b\d+) :: (.+)', s); s0 = None
+        if not m or bool(m[2]) != (ders == 'anayasa'): h('kart başlığı'); k = None; continue
+        ko = 'c' + m[2] if m[2] else m[3]
+        if ko not in KON: h('konu yok ya da kapsam dışı')
+        if not m[2] and m[1].split('_')[0] != 'p' + m[3][1:]: h('kimlik durakla başlamalı: p3_01 ↔ d3')
         if m[4] not in BL.get(m[3], ()): h('durak/bölüm yok')
-        k = {'id': m[1], 'ko': 'c' + m[2], 'dk': f'{m[3]}/{m[4]}', 'ad': m[5], 'kaynak': '', 's': '', 'adim': []}
+        k = {'id': m[1], 'ko': ko, 'dk': f'{m[3]}/{m[4]}', 'ad': m[5], 'kaynak': '', 's': '', 'adim': []}
         if 'a' in m[1]: k['as'] = 1
         L.append(k); continue
     if k is None: h('kart dışında satır'); continue
-    m = re.match(r'(kaynak|puan|kac|olay|s|bilgi|eksik|guncel|kelime): (.+)', s)
+    m = re.match(r'(kaynak|tur|puan|kac|olay|s|bilgi|eksik|guncel|kelime): (.+)', s)
     if m:
         a, v = m[1], m[2].strip(); s0 = None
         if a in ('puan', 'kac'): k[a] = int(v) if v.isdigit() else h('sayı değil')
+        elif a == 'tur': k[a] = v if v in ('okul', 'kitap', 'cikmis', 'not') else h('tur: okul/kitap/cikmis/not')
         elif a in ('bilgi', 'eksik'): k.setdefault(a, []).append(v)
         elif a == 'kelime': k[a] = [x.strip() for x in v.split('·')]
         elif a == 's': k['s'] = (k['s'] + '\n' + v).strip()
@@ -62,6 +69,7 @@ for k in L:
     y = k['id']; n = len(k['adim'])
     for a in ('kaynak', 's'):
         if not k[a]: hata.append(f'{y}: {a} yok')
+    if ders != 'anayasa' and not k.get('as') and not k.get('tur'): hata.append(f'{y}: tur yok')
     if not 3 <= n <= 16: hata.append(f'{y}: {n} adım (3–16)')
     for a in k['adim']:
         if len(a['b'].split()) > 9: hata.append(f"{y}: adım başlığı uzun: {a['b'][:60]}")
@@ -73,6 +81,7 @@ for k in L:
 if len({k['id'] for k in L}) != len(L): hata.append('id tekrarı')
 if hata: print('\n'.join(hata)); print('HİÇBİR ŞEY YAZILMADI'); sys.exit(1)
 M = {k['id']: k for k in G['kartlar']}; M.update({k['id']: k for k in L})
-G['kartlar'] = sorted(M.values(), key=lambda k: (k['ko'], bool(k.get('as')), k['id']))
+SI = {x['id']: i for i, x in enumerate(G['konular'])}
+G['kartlar'] = sorted(M.values(), key=lambda k: (SI[k['ko']], bool(k.get('as')), [int(z) for z in re.findall(r'\d+', k['id'])]))
 if '--kuru' not in sys.argv: json.dump(G, open(F, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(f"{ders}: {len(L)} kart işlendi, destede {len(G['kartlar'])} (aşama {sum('as' in k for k in G['kartlar'])})")
