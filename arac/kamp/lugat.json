@@ -16,6 +16,108 @@
    }
   },
   {
+   "id": "actio",
+   "ad": "actio",
+   "es": [
+    "actiones"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Roma hukukunda dava; bir hakkın mahkemede istenmesini sağlayan belirli dava türü.",
+   "ise": "Romalılar “hakkım var mı?” değil “davam var mı?” diye sorardı. Her talebin kendi adı ve kalıbı vardı.",
+   "or": "Satıcı malı vermiyorsa alıcı actio empti açardı.",
+   "kar": [
+    "exceptio",
+    "Actio davacının saldırı aracı, exceptio davalının savunma aracıdır."
+   ],
+   "g": {
+    "roma": 315
+   }
+  },
+  {
+   "id": "actio-doli",
+   "ad": "actio doli",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Hileye uğrayanın, kendisini aldatana karşı açtığı praetor davası.",
+   "ise": "Başka yol yoksa açılır, bir yıllık süresi vardır; mahkûm olan şerefini de yitirir. Üçüncü kişiye karşı açılamaz.",
+   "or": "Hasta atı sağlam diye satana karşı zararını istemek.",
+   "kar": [
+    "exceptio-doli",
+    "Dava edilince exceptio doli ile savunursun; zararını kendin istersen actio doli açarsın."
+   ],
+   "g": {
+    "roma": 31
+   }
+  },
+  {
+   "id": "actio-noxalis",
+   "ad": "actio noxalis",
+   "es": [
+    "noxalis",
+    "noxae deditio"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Kölenin ya da aile evladının haksız fiili için aile reisine açılan dava.",
+   "ise": "Reis ya zararı öder ya da faili zarar görene teslim ederek kurtulur.",
+   "or": "Kölenin komşunun testisini kırması: efendi öder ya da köleyi verir.",
+   "kar": [
+    "munzam-dava",
+    "Haksız fiilde actio noxalis, kölenin yaptığı sözleşmede munzam dava açılır."
+   ],
+   "g": {
+    "roma": 28
+   }
+  },
+  {
+   "id": "actio-publiciana",
+   "ad": "actio publiciana",
+   "es": [
+    "publiciana"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Usucapio süresi henüz dolmamış iyi niyetli zilyedi, süre dolmuş gibi koruyan praetor davası.",
+   "ise": "Malı elinden çıkan alıcı, henüz malik olmadan üçüncü kişiden geri isteyebilir. Gerçek malike karşı kural olarak sonuç vermez.",
+   "or": "Köleyi törensiz satın aldın, üçüncü ayda biri kaçırdı.",
+   "kar": [
+    "rei-vindicatio",
+    "Rei vindicatio malikin, actio publiciana malik olma yolundaki kişinin davasıdır."
+   ],
+   "g": {
+    "roma": 119
+   }
+  },
+  {
+   "id": "adam-calistiran",
+   "ad": "adam çalıştıran",
+   "es": [
+    "adam çalıştıranın sorumluluğu"
+   ],
+   "d": [
+    "borclar",
+    "medeni"
+   ],
+   "ne": "Başkasını kendi emri ve denetimi altında işinde kullanan kişi.",
+   "ise": "Çalışanın işini yaparken üçüncü kişiye verdiği zarardan kendi kusuru olmasa da sorumludur; özenini ispatlarsa kurtulabilir.",
+   "or": "Kuryenin teslimat sırasında yayaya çarpması ve yayanın şirketten tazminat istemesi.",
+   "kar": [
+    "ifa-yardimcisi",
+    "Zarar gören yabancıysa adam çalıştıran sorumluluğu; sözleşmenin karşı tarafıysa ifa yardımcısından sorumluluk uygulanır."
+   ],
+   "m": "TBK 66",
+   "g": {
+    "medeni": 1,
+    "borclar": 37
+   }
+  },
+  {
    "id": "adli-kolluk",
    "ad": "adli kolluk",
    "es": [
@@ -76,6 +178,111 @@
    }
   },
   {
+   "id": "alacagin-devri-temlik",
+   "ad": "alacağın devri (temlik)",
+   "es": [
+    "alacağın devri",
+    "alacağın temliki",
+    "temlik",
+    "alacağın devredil"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Alacaklının alacağını başka bir kişiye geçirmesi.",
+   "ise": "Borçlunun rızası gerekmez ama devir yazılı yapılmalıdır. Borçlu, eski alacaklıya karşı sahip olduğu savunmaları yenisine de ileri sürer.",
+   "or": "Ali'den alacağın 5.000 lirayı yazılı olarak Ayşe'ye devredersin; artık Ali Ayşe'ye öder.",
+   "kar": [
+    "halef",
+    "Alacağın devri alacaklının yaptığı yazılı işlemdir; halefiyette başkasının borcunu ödeyen, kanun gereği alacaklının yerine geçer."
+   ],
+   "m": "TBK 183",
+   "g": {
+    "medeni": 19,
+    "borclar": 13
+   }
+  },
+  {
+   "id": "aldatma-hile",
+   "ad": "aldatma (hile)",
+   "es": [
+    "aldatma",
+    "hile"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Birini sözleşme yapmaya itmek için onda bilerek yanlış bir kanı uyandırma ya da var olan yanılgısından yararlanma.",
+   "ise": "Aldatılan, yanılması esaslı olmasa bile sözleşmeyi bir yıl içinde iptal edebilir ve tazminat isteyebilir.",
+   "or": "Kaza geçirmiş arabayı “hiç çarpmadı” diyerek satmak.",
+   "kar": [
+    "esasli-yanilma",
+    "Yanılmada kişi kendi kendine yanılır; aldatmada yanılgıyı başkası bilerek yaratır."
+   ],
+   "m": "TBK 36",
+   "g": {
+    "medeni": 24,
+    "borclar": 89,
+    "umumi": 9,
+    "roma": 54,
+    "ceza": 24,
+    "genel-kamu": 5,
+    "hukuk-felsefesi": 2,
+    "thl": 31
+   }
+  },
+  {
+   "id": "alieni-iuris",
+   "ad": "alieni iuris",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Bir aile reisinin hâkimiyeti altında bulunan kişi.",
+   "ise": "Kazandığı kural olarak reisin olur. Kamu hakları tamdır: seçilip consul bile olabilir.",
+   "or": "Babası yaşayan elli yaşındaki Romalı.",
+   "kar": [
+    "sui-iuris",
+    "Fark yaş değil, tepesinde yaşayan bir aile reisi olup olmamasıdır."
+   ],
+   "g": {
+    "roma": 36
+   }
+  },
+  {
+   "id": "alim-istira",
+   "ad": "alım (iştira)",
+   "es": [
+    "alım hakkı",
+    "alım hakkını",
+    "alım hakkının",
+    "alım hakkına",
+    "alım hakkında",
+    "alım hakkıyla",
+    "alım hakkıdır",
+    "iştira"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Sözleşmeyle tanınan ve sahibine tek taraflı beyanla bir malın alıcısı olma imkânı veren hak.",
+   "ise": "Bugün almaya karar veremeyen kişi fırsatı elinde tutar. Beyan karşı tarafa ulaşınca satış ilişkisi kurulur, malikin ayrıca kabulü gerekmez.",
+   "or": "Kiracıya “iki yıl içinde istersen evi şu fiyata alırsın” hakkı tanınması.",
+   "kar": [
+    "onalim-sufa",
+    "Alım hakkı sahibi istediği anda kullanır; önalım ancak mal başkasına satılınca devreye girer."
+   ],
+   "tam": 1,
+   "g": {
+    "medeni": 44,
+    "borclar": 1
+   }
+  },
+  {
    "id": "asabiyet",
    "ad": "asabiyet",
    "es": [],
@@ -105,6 +312,78 @@
    "or": "Ev sahibinin değil kendi komisyonunun peşindeki emlakçı.",
    "g": {
     "maliye": 13
+   }
+  },
+  {
+   "id": "asiri-ifa-guclugu",
+   "ad": "aşırı ifa güçlüğü",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Sonradan çıkan, öngörülemeyen bir olay yüzünden borcun yerine getirilmesinin dürüstlüğe aykırı ölçüde ağırlaşması.",
+   "ise": "Borçlu önce hâkimden sözleşmenin yeni koşullara uyarlanmasını ister; mümkün değilse döner ya da fesheder.",
+   "or": "Savaş çıktı, taşıma maliyeti on katına çıktı; eski fiyata taşımak yıkım olur.",
+   "kar": [
+    "asiri-yararlanma-gabin",
+    "Birinde denge sonradan olağanüstü olayla bozulur, gabinde baştan karşı tarafın zaafından yararlanılarak bozulmuştur."
+   ],
+   "m": "TBK 138",
+   "g": {
+    "medeni": 7,
+    "borclar": 14
+   }
+  },
+  {
+   "id": "asiri-yararlanma-gabin",
+   "ad": "aşırı yararlanma (gabin)",
+   "es": [
+    "aşırı yararlanma",
+    "gabin"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Karşı tarafın zor durumundan, düşüncesizliğinden ya da deneyimsizliğinden yararlanarak edimler arasında açık oransızlık yaratma.",
+   "ise": "Zarar gören sözleşmeyle bağlı olmadığını bildirip verdiğini geri ister ya da sözleşmeyi ayakta tutup oransızlığın giderilmesini ister.",
+   "or": "Acil ameliyat parası arayan kişinin arabasını değerinin beşte birine kapatmak.",
+   "kar": [
+    "asiri-ifa-guclugu",
+    "Gabinde oransızlık sözleşme kurulurken vardır; aşırı ifa güçlüğünde sonradan ortaya çıkar."
+   ],
+   "m": "TBK 28",
+   "g": {
+    "medeni": 4,
+    "borclar": 29,
+    "roma": 1
+   }
+  },
+  {
+   "id": "askida-hukumsuzluk",
+   "ad": "askıda hükümsüzlük",
+   "es": [
+    "askıda hükümsüz",
+    "askıda"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "İşlemin kurulmuş olması ama eksik bir rızayı beklediği için henüz hüküm doğurmaması.",
+   "ise": "Onay gelirse işlem baştan itibaren geçerli olur, gelmezse kesin hükümsüzleşir. Küçüğü ve yetkisizce temsil edileni korur.",
+   "or": "16 yaşındaki kişi velisinden habersiz motosiklet alır: veli onaylayana kadar satış askıdadır.",
+   "kar": [
+    "butlan",
+    "Askıdaki işlem onayla kurtulabilir; butlanla sakat işlem onayla düzelmez."
+   ],
+   "g": {
+    "medeni": 32,
+    "borclar": 31,
+    "umumi": 4,
+    "roma": 2,
+    "hukuk-felsefesi": 11
    }
   },
   {
@@ -163,6 +442,102 @@
    }
   },
   {
+   "id": "ayip",
+   "ad": "ayıp",
+   "es": [
+    "ayıbı",
+    "ayıbın",
+    "ayıbını",
+    "ayıba",
+    "ayıpta",
+    "ayıptan",
+    "ayıptır",
+    "ayıplı",
+    "ayıpsız",
+    "ayıplar"
+   ],
+   "d": [
+    "borclar",
+    "medeni",
+    "roma"
+   ],
+   "ne": "Satılan malda ya da yapılan işte bulunması gereken niteliğin eksik olması, kusurlu olması.",
+   "ise": "Alıcı süresinde bildirirse sözleşmeden dönebilir, indirim, onarım ya da yenisini isteyebilir.",
+   "or": "Yeni ayakkabının bir haftada tabanının ayrılması.",
+   "kar": [
+    "zapt",
+    "Ayıpta malın kendisi bozuktur; zaptta mal sağlamdır ama üçüncü kişinin üstün hakkı yüzünden elden gider."
+   ],
+   "tam": 1,
+   "g": {
+    "medeni": 2,
+    "borclar": 16,
+    "roma": 7,
+    "genel-kamu": 1,
+    "hukuk-felsefesi": 1
+   }
+  },
+  {
+   "id": "ayirt-etme-gucu",
+   "ad": "ayırt etme gücü",
+   "es": [
+    "mümeyyiz",
+    "temyiz kudreti",
+    "temyiz kudretsizliği"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Kişinin davranışının anlamını ve sonucunu kavrayıp buna göre hareket edebilmesi.",
+   "ise": "Her olayda ayrıca bakılır. Yoksa kişinin işlemi kural olarak kesin hükümsüzdür ve haksız fiilinden kural olarak sorumlu olmaz.",
+   "or": "Çok sarhoş kişi o anda arabasını satıyorsa ne yaptığını kavrayamaz.",
+   "kar": [
+    "fiil-ehliyeti",
+    "Ayırt etme gücü fiil ehliyetinin yalnız bir şartıdır; ayrıca ergin olmak ve kısıtlı olmamak gerekir."
+   ],
+   "m": "TMK 13",
+   "g": {
+    "medeni": 183,
+    "borclar": 65,
+    "roma": 6,
+    "ceza": 2,
+    "hukuk-felsefesi": 6,
+    "thl": 1
+   }
+  },
+  {
+   "id": "ayni-hak",
+   "ad": "ayni hak",
+   "es": [
+    "aynî hak",
+    "ayni hakkı",
+    "aynî hakkı",
+    "ayni haklar"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Bir eşya üzerinde doğrudan hâkimiyet sağlayan ve herkese karşı ileri sürülebilen hak.",
+   "ise": "Eşya kime giderse gitsin hak onu izler. Türleri kanunda sınırlıdır: mülkiyet, irtifak, rehin, taşınmaz yükü.",
+   "or": "Evin sahibi olman yalnız komşuya değil, herkese karşı geçerlidir.",
+   "kar": [
+    "nisbi-hak",
+    "Ayni hak eşyaya bağlıdır ve herkese karşıdır; nisbi hak yalnız belirli kişiden istenir."
+   ],
+   "g": {
+    "medeni": 78,
+    "borclar": 7,
+    "umumi": 2,
+    "idare": 8,
+    "roma": 45,
+    "deniz": 1
+   }
+  },
+  {
    "id": "ayrilik-tezi",
    "ad": "ayrılık tezi",
    "es": [
@@ -175,6 +550,26 @@
    "ise": "Kötü bir yasaya da “geçerli ama ahlaksız” diyebilmeyi sağlar. İkisinin hiç ilgisi yok demek değildir.",
    "or": "Haksız bulduğun kanunun yine de yürürlükte olması.",
    "g": {
+    "hukuk-felsefesi": 20
+   }
+  },
+  {
+   "id": "bagisiklik",
+   "ad": "bağışıklık",
+   "es": [
+    "bağışıklığ"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Bir kişinin, geminin ya da devletin yargılanma ve zor kullanma gibi yetkilerin dışında tutulması.",
+   "ise": "Savaş gemisine çıkılamaz, el konulamaz; kurala uymazsa yalnız derhâl çıkması istenir, zarardan bayrak devleti sorumlu olur.",
+   "or": "Limandaki yabancı savaş gemisine polis izinsiz çıkamaz.",
+   "g": {
+    "umumi": 49,
+    "ceza": 8,
+    "anayasa": 30,
+    "deniz": 55,
     "hukuk-felsefesi": 20
    }
   },
@@ -266,6 +661,133 @@
    }
   },
   {
+   "id": "bitisik-bolge",
+   "ad": "bitişik bölge",
+   "es": [],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Karasularının ötesinde, esas hattan 24 mile kadar uzanabilen denetim bölgesi.",
+   "ise": "Kıyı devleti yalnız dört konuda, gümrük, maliye, göç ve sağlık kurallarının ihlalini önler ve cezalandırır.",
+   "or": "18. milde kıyıya sigara kaçıran geminin durdurulması.",
+   "kar": [
+    "karasulari",
+    "Bitişik bölge egemenlik değil, sınırlı denetim alanıdır."
+   ],
+   "m": "BMDHS 33",
+   "g": {
+    "umumi": 1,
+    "deniz": 122
+   }
+  },
+  {
+   "id": "bona-fides",
+   "ad": "bona fides",
+   "es": [
+    "bona fide"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Roma hukukunda iyi niyet; usucapio'da malı devredeni malik sanmak.",
+   "ise": "Usucapio'nun şartlarındandır ve yalnız başlangıçta aranır; sonradan öğrenmek süreyi bozmaz.",
+   "or": "Pazardan aldığın tabağın satıcıya ait olduğunu sanman.",
+   "kar": [
+    "iyiniyet",
+    "Bona fides Roma'daki karşılığıdır ve usucapio'da yalnız başlangıçta aranır; iyiniyet bugünkü TMK 3 kavramıdır."
+   ],
+   "g": {
+    "umumi": 1,
+    "roma": 19
+   }
+  },
+  {
+   "id": "borclandirici-islem",
+   "ad": "borçlandırıcı işlem",
+   "es": [
+    "borçlandırıcı işlemi",
+    "taahhüt işlemi",
+    "borçlandırıcı muamele"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Tarafa yalnız borç yükleyen, hakkı henüz geçirmeyen işlem.",
+   "ise": "Alacak hakkı doğurur. Başkasının malını satmak bu yüzden geçerlidir: borç doğar, ama mülkiyet geçmez.",
+   "or": "Bisiklet için “sattım, aldım” demek; bisiklet teslim edilene kadar senindir.",
+   "kar": [
+    "tasarruf-islemi",
+    "Borçlandırıcı işlem malvarlığının borçlarını artırır; tasarruf işlemi haklarını doğrudan azaltır."
+   ],
+   "g": {
+    "medeni": 9,
+    "roma": 9
+   }
+  },
+  {
+   "id": "butlan",
+   "ad": "butlan",
+   "es": [
+    "butlanı",
+    "butlanın",
+    "butlana",
+    "butlanla",
+    "butlanda",
+    "butlandır",
+    "batıl",
+    "bâtıl",
+    "batıldır",
+    "kesin hükümsüz",
+    "kesin hükümsüzdür",
+    "kesin hükümsüzlük",
+    "kesin hükümsüzlüğü",
+    "kesin hükümsüzlüğün",
+    "kesin hükümsüzlüğe",
+    "kesin hükümsüzlükte",
+    "kesin hükümsüzlüktür",
+    "kesin hükümsüzlükten"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Kurulmuş ama geçerlilik şartı eksik işlemin baştan beri hüküm doğurmaması; kesin hükümsüzlük.",
+   "ise": "Zaman geçmesiyle ya da onayla düzelmez; hâkim kendiliğinden gözetir, ilgili herkes ileri sürebilir. Emredici kuralları ve ahlakı korur.",
+   "or": "Evin el yazılı bir kâğıtla satılması: resmî şekil yok, satış hükümsüz.",
+   "kar": [
+    "yokluk",
+    "Yoklukta kurucu unsur, örneğin irade beyanı hiç yoktur; butlanda işlem kurulmuştur ama geçerlilik şartı eksiktir."
+   ],
+   "m": "TBK 27",
+   "tam": 1,
+   "g": {
+    "medeni": 125,
+    "borclar": 141,
+    "umumi": 27,
+    "idare": 1,
+    "roma": 74,
+    "hukuk-felsefesi": 25,
+    "thl": 1
+   }
+  },
+  {
+   "id": "capitis-deminutio",
+   "ad": "capitis deminutio",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Kişinin statüsünü kaybetmesi: hürriyet, vatandaşlık ya da aile durumu.",
+   "ise": "Hak ehliyetini azaltır ya da bitirir. Dereceleri maxima (hürriyet), media (vatandaşlık) ve minima (aile) diye ayrılır.",
+   "or": "Köle düşen Romalı en ağırına, evlat edinilen kişi en hafifine uğrar.",
+   "g": {
+    "roma": 17
+   }
+  },
+  {
    "id": "cekince",
    "ad": "çekince",
    "es": [
@@ -302,6 +824,45 @@
    }
   },
   {
+   "id": "ceza-kosulu",
+   "ad": "ceza koşulu",
+   "es": [
+    "cezai şart",
+    "ceza koşulunu"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Borç hiç ya da gereği gibi yerine getirilmezse ödenmek üzere önceden kararlaştırılan para ya da başka edim.",
+   "ise": "Borçluyu sözünü tutmaya zorlar; alacaklı zararını ispatlamadan isteyebilir. Aşırıysa hâkim indirir.",
+   "or": "“İnşaat gecikirse her gün için 1.000 lira ödenir” maddesi.",
+   "m": "TBK 179",
+   "g": {
+    "borclar": 17
+   }
+  },
+  {
+   "id": "cezir-yukseltisi",
+   "ad": "cezir yükseltisi",
+   "es": [
+    "cezir yükseltileri"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Deniz alçalınca (cezir) su üstüne çıkan, yükselince (kabarma) su altında kalan doğal kara parçası.",
+   "ise": "Kendi karasuyu yoktur. Karasuları içindeyse esas hat noktası alınabilir ve sınırı açığa itebilir.",
+   "or": "Sabah yürüyebildiğin, akşam kaybolan kumluk.",
+   "kar": [
+    "esas-hat",
+    "Karasuları içindeki cezir yükseltisi esas hattın noktası olabilir, dışındaki hiçbir etki doğurmaz."
+   ],
+   "m": "BMDHS 13",
+   "g": {
+    "deniz": 25
+   }
+  },
+  {
    "id": "cizye",
    "ad": "cizye",
    "es": [],
@@ -317,6 +878,68 @@
    ],
    "g": {
     "thl": 32
+   }
+  },
+  {
+   "id": "commodatum",
+   "ad": "commodatum",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Bir malın kullanılıp aynen geri verilmek üzere ücretsiz bırakılması; kullanım ödüncü.",
+   "ise": "Mülkiyet ve zilyetlik ödünç verende kalır, alan yalnız detentor olur.",
+   "or": "Arkadaşının atını bir günlüğüne ödünç almak.",
+   "kar": [
+    "mutuum",
+    "Commodatum'da “aynısını”, mutuum'da “aynı türden” geri verirsin."
+   ],
+   "g": {
+    "roma": 23
+   }
+  },
+  {
+   "id": "condictio",
+   "ad": "condictio",
+   "es": [
+    "condictiones"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Haklı sebep olmadan başkasının malvarlığına geçen şeyin geri verilmesini isteyen kişisel dava.",
+   "ise": "Mülkiyet karşı tarafa geçtiği için mülkiyet davası açılamayan yerde işe yarar. Bugünkü sebepsiz zenginleşme davasının atasıdır.",
+   "or": "Borcun olmadığını bilmeden ödediğin parayı geri istemek.",
+   "kar": [
+    "rei-vindicatio",
+    "Hâlâ maliksen rei vindicatio, mülkiyet geçtiyse condictio açarsın."
+   ],
+   "g": {
+    "borclar": 1,
+    "roma": 54
+   }
+  },
+  {
+   "id": "culpa-in-contrahendo",
+   "ad": "culpa in contrahendo",
+   "es": [
+    "sözleşme görüşmelerindeki kusur",
+    "sözleşme görüşmelerinde kusur"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Sözleşme görüşmeleri sırasında dürüstlüğe aykırı davranarak karşı tarafı zarara uğratma; “görüşme kusuru”.",
+   "ise": "Sözleşme kurulmasa ya da geçersiz olsa da zarar istenebilir; kural olarak olumsuz zarar ödenir.",
+   "or": "Satmaya hiç niyeti olmayan kişi haftalarca görüşüp sana boşuna ekspertiz parası harcatır.",
+   "kar": [
+    "olumsuz-zarar",
+    "Culpa in contrahendo sorumluluğun sebebidir; olumsuz zarar çoğunlukla bu sebeple istenen kalemdir."
+   ],
+   "g": {
+    "medeni": 9,
+    "borclar": 25
    }
   },
   {
@@ -342,6 +965,30 @@
     "idare": 133,
     "ceza": 3,
     "anayasa": 292
+   }
+  },
+  {
+   "id": "cuz-i-halefiyet",
+   "ad": "cüz'i halefiyet",
+   "es": [
+    "cüzi halefiyet",
+    "cüz’i halefiyet",
+    "cüz'i halef",
+    "cüz’i halef"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Tek tek belirli hakların, her biri kendi devir yoluyla başkasına geçmesi.",
+   "ise": "Ev için tescil, taşınır için teslim, alacak için yazılı devir gibi ayrı işlem yapılır; ötekiler geçmiş sayılmaz.",
+   "or": "Arkadaşının yalnız bisikletini satın almak.",
+   "kar": [
+    "kulli-halefiyet",
+    "Cüz'i halefiyet parça parça, külli halefiyet toptan geçiştir."
+   ],
+   "g": {
+    "medeni": 6
    }
   },
   {
@@ -424,6 +1071,59 @@
    }
   },
   {
+   "id": "defi",
+   "ad": "defi",
+   "es": [
+    "def'i",
+    "def’i",
+    "defiler",
+    "savunma defi"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Borcun varlığını inkâr etmeden, borçluya ödemekten kaçınma imkânı veren karşı hak.",
+   "ise": "Borçlu kendisi ileri sürmelidir; söylemezse hâkim dosyada görse bile dikkate alamaz ve borçlu davayı kaybedebilir. Borç silinmez, yalnız zorla istenemez hâle gelir.",
+   "or": "On iki yıl önceki borç için dava açıldı: “zamanaşımı doldu” dersen defi ileri sürmüş olursun.",
+   "kar": [
+    "itiraz",
+    "Defi var olan borcu ödememe hakkıdır, borçlu söylemelidir; itiraz borcun hiç doğmadığını ya da bittiğini bildirir, hâkim kendiliğinden gözetir."
+   ],
+   "m": "TBK 161",
+   "g": {
+    "medeni": 40,
+    "borclar": 76,
+    "idare": 3,
+    "roma": 67,
+    "hukuk-felsefesi": 15,
+    "thl": 10
+   }
+  },
+  {
+   "id": "deniz-alacagi",
+   "ad": "deniz alacağı",
+   "es": [
+    "deniz alacakları",
+    "deniz alacağ"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Geminin işletilmesinden doğan ve kanunda tek tek sayılan alacak: çatma zararı, kurtarma, yakıt, gemi adamı ücreti gibi.",
+   "ise": "Gemiyi haczettirebilmenin ön şartıdır. Listede yoksa gemi hakkında ihtiyati haciz istenemez.",
+   "or": "Kaptanın ödenmeyen maaşı.",
+   "kar": [
+    "ihtiyati-haciz",
+    "Deniz alacağı “neden?”, ihtiyati haciz “nasıl güvenceye alırım?” sorusunun cevabıdır."
+   ],
+   "m": "TTK 1352",
+   "g": {
+    "deniz": 29
+   }
+  },
+  {
    "id": "denklestirici-adalet",
    "ad": "denkleştirici adalet",
    "es": [],
@@ -442,6 +1142,26 @@
     "borclar": 1,
     "genel-kamu": 2,
     "hukuk-felsefesi": 26
+   }
+  },
+  {
+   "id": "detentio",
+   "ad": "detentio",
+   "es": [
+    "detentor"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Malı, kendisinin gibi tutma niyeti olmadan elde bulundurma.",
+   "ise": "Praetor detentor'u kendi adına korumaz; saldırıda emri malı ona veren zilyet ister.",
+   "or": "Ödünç aldığı ata binen kişi, kiracı, emanetçi.",
+   "kar": [
+    "zilyet",
+    "Zilyette “benim gibi tutuyorum” niyeti (animus) vardır; detentor'da yalnız fiilî tutma vardır."
+   ],
+   "g": {
+    "roma": 81
    }
   },
   {
@@ -567,6 +1287,90 @@
    }
   },
   {
+   "id": "donme",
+   "ad": "dönme",
+   "es": [
+    "dönmenin",
+    "dönmede",
+    "dönmedir",
+    "dönmeyle",
+    "dönme hakkı",
+    "dönme hakkını",
+    "sözleşmeden dönme",
+    "sözleşmeden dönmede",
+    "sözleşmeden dönmeyi",
+    "sözleşmeden dönmesi",
+    "sözleşmeden dönmenin"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Sözleşmeyi tek taraflı beyanla, baştan yapılmamış gibi geriye etkili biçimde sona erdirme.",
+   "ise": "Alınanlar geri verilir, kusurlu borçludan olumsuz zarar istenir. Tek seferde yerine getirilen sözleşmelerde (satış gibi) kullanılır.",
+   "or": "Aldığın buzdolabı bir türlü gelmedi; dönersin, paranı geri alırsın.",
+   "kar": [
+    "fesih",
+    "Dönme geçmişe etkilidir, verilenler iade edilir; fesih yalnız ileriye etkilidir, geçmişte yapılanlar yerinde kalır."
+   ],
+   "m": "TBK 125",
+   "tam": 1,
+   "g": {
+    "medeni": 16,
+    "borclar": 134,
+    "genel-kamu": 1,
+    "thl": 2
+   }
+  },
+  {
+   "id": "durustluk-kurali",
+   "ad": "dürüstlük kuralı",
+   "es": [
+    "dürüstlük kuralına",
+    "objektif iyiniyet"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Hakları kullanırken ve borçları yerine getirirken namuslu, makul bir insandan beklenen biçimde davranma kuralı.",
+   "ise": "Sözleşmeyi yorumlamada, tamamlamada ve kötüye kullanmayı engellemede ölçüdür. Herkes için geçerlidir, kişinin bilgisine bakmaz.",
+   "or": "Gece yarısı kapıya dayanıp borcu ödemek ya da istemek bu kurala uymaz.",
+   "kar": [
+    "iyiniyet",
+    "Dürüstlük “nasıl davrandın?”, iyiniyet “biliyor muydun?” sorusudur."
+   ],
+   "m": "TMK 2",
+   "g": {
+    "medeni": 40,
+    "borclar": 32,
+    "roma": 4,
+    "hukuk-felsefesi": 3
+   }
+  },
+  {
+   "id": "duz-esas-hat",
+   "ad": "düz esas hat",
+   "es": [
+    "düz esas hattı",
+    "düz esas hatt"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Girintili çıkıntılı ya da kıyısı boyunca ada dizisi bulunan yerde uç noktaları birleştiren düz çizgi.",
+   "ise": "İçeride kalan suları içsu yapar ve alanları açığa iter; bu yüzden istisnadır. Yeni içsu olan yerde zararsız geçiş sürer.",
+   "or": "Norveç'in fiyortlu kıyısında burundan buruna çizilen çizgiler.",
+   "kar": [
+    "esas-hat",
+    "Düz esas hat istisna, en düşük cezir hattı kuraldır."
+   ],
+   "m": "BMDHS 7",
+   "g": {
+    "deniz": 53
+   }
+  },
+  {
    "id": "duzenleyici-islem",
    "ad": "düzenleyici işlem",
    "es": [],
@@ -581,6 +1385,72 @@
     "idare": 4,
     "ceza": 7,
     "anayasa": 9
+   }
+  },
+  {
+   "id": "edictum",
+   "ad": "edictum",
+   "es": [
+    "edicta"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Magistranın, özellikle praetorun, görev yılında uygulayacağı kuralları ilan ettiği beyanname.",
+   "ise": "Kime hangi davayı ve savunmayı tanıyacağını önceden gösterir. Hadrianus döneminde Iulianus'un düzenlemesiyle sabitleşti.",
+   "or": "Yıl başında panoya asılan “bu durumlarda dava veririm” listesi.",
+   "kar": [
+    "ius-honorarium",
+    "Edictum belgedir; ius honorarium bu belgelerden doğan hukuktur."
+   ],
+   "g": {
+    "roma": 60
+   }
+  },
+  {
+   "id": "edim",
+   "ad": "edim",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Borçlunun yerine getirmek zorunda olduğu davranış: bir şey vermek, yapmak ya da yapmamak.",
+   "ise": "Borcun konusunu gösterir. İmkânsızlık, ayıp ve gecikme gibi sorunlar hep “hangi edim?” sorusuyla çözülür.",
+   "or": "Satışta satıcının edimi malı teslim, alıcının edimi parayı ödemektir.",
+   "kar": [
+    "ifa",
+    "Edim “ne borçluyum?” sorusunun, ifa “borcumu yerine getirdim mi?” sorusunun cevabıdır."
+   ],
+   "g": {
+    "medeni": 22,
+    "borclar": 154,
+    "idare": 6,
+    "roma": 7,
+    "anayasa": 5,
+    "thl": 1
+   }
+  },
+  {
+   "id": "egemen-haklar",
+   "ad": "egemen haklar",
+   "es": [
+    "egemen hak",
+    "egemen hakkı"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Devletin bir alanda yalnız kaynakları araştırma ve işletme için sahip olduğu sınırlı haklar.",
+   "ise": "Alan ülkenin parçası olmaz; başkaları seyir ve uçuş serbestliğini korur, ama kaynağa izinsiz dokunamaz.",
+   "or": "Kıyı devleti 150. milde gaz çıkarır, geçen yabancı gemiyi ise durduramaz.",
+   "kar": [
+    "karasulari",
+    "Karasularında tam egemenlik vardır; kıta sahanlığında ve MEB'de yalnız egemen haklar."
+   ],
+   "g": {
+    "umumi": 1,
+    "deniz": 29
    }
   },
   {
@@ -623,6 +1493,33 @@
    }
   },
   {
+   "id": "eksik-borc",
+   "ad": "eksik borç",
+   "es": [
+    "eksik borcu",
+    "eksik borca",
+    "tabii borç",
+    "doğal borç"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Var olan ama alacaklının dava yoluyla zorla alamadığı borç.",
+   "ise": "Borçlu kendi isteğiyle öderse geçerli ifa yapmış olur ve geri isteyemez.",
+   "or": "Halı sahada kaybettiğin iddia parası: dava edilemez, ama verdiysen geri alamazsın.",
+   "kar": [
+    "defi",
+    "Defi çoğu kez borçlunun ileri sürdüğü savunmadır; eksik borç, dava edilemeyen borcun kendisidir."
+   ],
+   "g": {
+    "medeni": 6,
+    "borclar": 23,
+    "roma": 11,
+    "hukuk-felsefesi": 10
+   }
+  },
+  {
    "id": "emanet-usulu",
    "ad": "emanet usulü",
    "es": [
@@ -642,6 +1539,31 @@
    "g": {
     "idare": 1,
     "thl": 2
+   }
+  },
+  {
+   "id": "emin-sifatiyla-zilyet",
+   "ad": "emin sıfatıyla zilyet",
+   "es": [
+    "emin sıfatıyla zilyed",
+    "emin sıfatıyla",
+    "emin zilyet",
+    "emin zilyed"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Malı, sahibinin kendi isteğiyle güvenip bıraktığı kişi: ödünç alan, kiracı, tamirci gibi.",
+   "ise": "O kişi malı satarsa iyiniyetli alıcı hemen malik olur; eski sahip malı alıcıdan değil, güvendiği kişiden zararını ister.",
+   "or": "Fotoğraf makineni ödünç verdin, arkadaşın sattı: durumu bilmeyen alıcı korunur.",
+   "kar": [
+    "istihkak-davasi",
+    "Mal isteyerek bırakılmışsa iyiniyetli alıcıya istihkak davası sonuç vermez; çalınmışsa kural olarak geri istenir."
+   ],
+   "m": "TMK 988",
+   "g": {
+    "medeni": 61,
+    "roma": 1
    }
   },
   {
@@ -717,6 +1639,53 @@
    }
   },
   {
+   "id": "esas-hat",
+   "ad": "esas hat",
+   "es": [
+    "esas hattı",
+    "esas hatt",
+    "normal esas hat"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Deniz alanlarının genişliğinin ölçülmeye başlandığı çizgi; normalde kıyıda en düşük cezir (çekilme) çizgisi.",
+   "ise": "12, 24 ve 200 mil bu çizgiden sayılır; kara tarafı içsudur. Çizgi kayarsa bütün alanlar kayar.",
+   "or": "Cetvelin sıfır noktası gibi düşün.",
+   "kar": [
+    "duz-esas-hat",
+    "Normal esas hat kıyıyı izler; düz esas hat kıyıdaki uç noktaları düz çizgilerle birleştirir."
+   ],
+   "g": {
+    "deniz": 152
+   }
+  },
+  {
+   "id": "esasli-yanilma",
+   "ad": "esaslı yanılma",
+   "es": [
+    "esaslı hata",
+    "esaslı yanıl"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Sözleşmeyi yapanın, bilseydi yapmayacağı ağırlıkta bir konuda yanılması: işlemin türü, konusu, kişisi ya da miktarı gibi.",
+   "ise": "Yanılan sözleşmeyle bağlı kalmaz, bir yıl içinde iptal edebilir. Kusurluysa karşı tarafın zararını ödemesi gerekebilir.",
+   "or": "1.500 yazacakken yanlışlıkla 150 liraya ilan verip satmak.",
+   "kar": [
+    "saik-yanilmasi",
+    "Esaslı yanılma beyanın kendisindedir; saik yanılması sözleşmeyi yapma sebebindedir ve kural olarak esaslı sayılmaz."
+   ],
+   "m": "TBK 30",
+   "g": {
+    "medeni": 1,
+    "borclar": 9,
+    "roma": 13
+   }
+  },
+  {
    "id": "estoppel",
    "ad": "estoppel",
    "es": [],
@@ -751,6 +1720,28 @@
    }
   },
   {
+   "id": "evleviyet",
+   "ad": "evleviyet",
+   "es": [
+    "evleviyetle"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Kural bir durumda geçerliyse, daha güçlü sebep bulunan durumda haydi haydi geçerli olduğu sonucu; öncelik çıkarımı.",
+   "ise": "Kanunun açıkça söylemediği ama daha da hak eden durumu kuralın içine alır.",
+   "or": "Parkta bisiklete izin yoksa motosiklete hiç yoktur.",
+   "kar": [
+    "kiyas",
+    "Kıyas eşit benzerliğe, evleviyet daha güçlü gerekçeye dayanır."
+   ],
+   "g": {
+    "medeni": 2,
+    "ceza": 1,
+    "anayasa": 5
+   }
+  },
+  {
    "id": "ex-aequo-et-bono",
    "ad": "ex aequo et bono",
    "es": [
@@ -766,6 +1757,44 @@
    "g": {
     "umumi": 16,
     "deniz": 9
+   }
+  },
+  {
+   "id": "exceptio",
+   "ad": "exceptio",
+   "es": [
+    "exceptiones"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Davalının, davacının iddiasını etkisiz bırakmak için formula'ya koydurduğu savunma kaydı; bugünkü definin atası.",
+   "ise": "Hak ius civile'ye göre var olsa bile praetor, haksız sonuç doğmasın diye davayı bununla düşürürdü.",
+   "or": "“Evet söz verdim ama beni kandırdı” savunması: exceptio doli.",
+   "kar": [
+    "replicatio",
+    "Exceptio davalının savunması, replicatio davacının bu savunmaya cevabıdır."
+   ],
+   "g": {
+    "roma": 119
+   }
+  },
+  {
+   "id": "exceptio-doli",
+   "ad": "exceptio doli",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Davacının hileli ya da dürüstlüğe aykırı davrandığını ileri süren savunma.",
+   "ise": "Henüz ifa etmemiş, aldatılmış borçluyu ödemekten kurtarır. Davayı açmanın kendisi dürüst değilse de kullanılır.",
+   "or": "Küçüğe mal satan kişi bedeli almadan teslim etmesi istenince bunu ileri sürer.",
+   "kar": [
+    "actio-doli",
+    "Exceptio doli savunmadır, ödemeden önce işe yarar; actio doli aldatana açılan davadır."
+   ],
+   "g": {
+    "roma": 40
    }
   },
   {
@@ -790,6 +1819,36 @@
    }
   },
   {
+   "id": "fer-i-hak",
+   "ad": "fer'i hak",
+   "es": [
+    "fer'i haklar",
+    "fer’i hak",
+    "fer’i haklar",
+    "fer'i",
+    "fer’i"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma",
+    "thl"
+   ],
+   "ne": "Fer'i: asıl olana bağlı, ikincil. Fer'i hak: varlığı asıl alacağa bağlı yan hak; kefalet, rehin, faiz gibi.",
+   "ise": "Asıl alacak devredilirse onunla geçer, biterse kural olarak o da biter. İslam hukukunda fer'i kaynak, ana kaynaklardan sonra başvurulan ikincil kaynaktır.",
+   "or": "Borcunu ödedin; kefilin sorumluluğu da kendiliğinden kalktı.",
+   "kar": [
+    "ayni-hak",
+    "Fer'ilik hakkın bağımlılığını anlatır, ayni olmak eşyaya bağlanmasını; rehin ikisini birden taşır."
+   ],
+   "g": {
+    "medeni": 9,
+    "borclar": 7,
+    "roma": 22,
+    "thl": 20
+   }
+  },
+  {
    "id": "ferman",
    "ad": "ferman",
    "es": [],
@@ -811,6 +1870,39 @@
    }
   },
   {
+   "id": "fesih",
+   "ad": "fesih",
+   "es": [
+    "fesh",
+    "feshi",
+    "feshe",
+    "feshin",
+    "feshet",
+    "feshed",
+    "feshedil"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Süregelen bir hukuki ilişkiyi tek taraflı beyanla ya da mahkeme kararıyla ileriye etkili olarak bitirme.",
+   "ise": "Kira, hizmet gibi sürekli ilişkilerde kullanılır; o güne kadarki sonuçlar geçerli kalır. Anayasada ise Meclisin görev süresine son verilip seçime gidilmesidir.",
+   "or": "Spor salonu üyeliğini bitirirsin; geçen ayların ücreti geri gelmez.",
+   "kar": [
+    "donme",
+    "Fesih bugünden sonrasını keser; dönme sözleşmeyi baştan siler."
+   ],
+   "g": {
+    "medeni": 102,
+    "borclar": 48,
+    "umumi": 3,
+    "idare": 22,
+    "anayasa": 292,
+    "deniz": 5,
+    "hukuk-felsefesi": 1
+   }
+  },
+  {
    "id": "fetva",
    "ad": "fetva",
    "es": [],
@@ -826,6 +1918,52 @@
    ],
    "g": {
     "thl": 128
+   }
+  },
+  {
+   "id": "fiducia",
+   "ad": "fiducia",
+   "es": [
+    "pactum fiduciae"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Güvence için malın mülkiyetini alacaklıya geçirip borç ödenince geri almaya dayanan en eski rehin yolu.",
+   "ise": "Alacaklı çok güçlüdür, çünkü malik olur; borçlu geri verme anlaşmasına güvenmek zorundadır.",
+   "or": "Borcun için köleni alacaklıya devredersin, ödeyince geri verir.",
+   "kar": [
+    "pignus",
+    "Fiducia'da mülkiyet de geçer; pignus'ta yalnız zilyetlik geçer."
+   ],
+   "g": {
+    "roma": 18
+   }
+  },
+  {
+   "id": "fiil-ehliyeti",
+   "ad": "fiil ehliyeti",
+   "es": [
+    "fiil ehliyetsizliği"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Kişinin kendi davranışıyla hak kazanabilmesi ve borç altına girebilmesi.",
+   "ise": "Tam olması için ayırt etme gücü, erginlik ve kısıtlı olmama gerekir. Eksikse işlem geçersiz olur ya da temsilcinin rızasını bekler.",
+   "or": "On yaşındaki çocuk ev sahibi olabilir ama evi kendisi satamaz.",
+   "kar": [
+    "hak-ehliyeti",
+    "Hak ehliyeti sahip olabilmek, fiil ehliyeti kendi işlemiyle kazanıp borçlanabilmektir: bebekte ilki vardır, ikincisi yoktur."
+   ],
+   "m": "TMK 9",
+   "g": {
+    "medeni": 47,
+    "borclar": 6,
+    "roma": 38,
+    "hukuk-felsefesi": 3
    }
   },
   {
@@ -845,6 +1983,30 @@
    "m": "TCK 44",
    "g": {
     "ceza": 13
+   }
+  },
+  {
+   "id": "gaiplik",
+   "ad": "gaiplik",
+   "es": [
+    "gaip",
+    "gaib"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Ölüm tehlikesi içinde kaybolan ya da uzun süredir haber alınamayan, ölümü çok olası kişi hakkında verilen mahkeme kararı.",
+   "ise": "Ölüme bağlı haklar kullanılabilir hâle gelir. Ama evlilik kendiliğinden bitmez; eşin feshi ayrıca istemesi gerekir.",
+   "or": "Dağa çıkan ve bir yıldan uzun süredir bulunamayan dağcı.",
+   "kar": [
+    "olum-karinesi",
+    "Gaiplik için süre, ilan ve mahkeme gerekir; ölüm karinesinde bunların hiçbiri aranmaz."
+   ],
+   "m": "TMK 32",
+   "g": {
+    "medeni": 176,
+    "borclar": 5,
+    "roma": 4
    }
   },
   {
@@ -889,6 +2051,65 @@
    }
   },
   {
+   "id": "gercek-bag",
+   "ad": "gerçek bağ",
+   "es": [
+    "genuine link"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Geminin bayrağını taşıdığı devletle arasında bulunması gereken gerçek ilişki.",
+   "ise": "Bayrak devletinin gemiyi gerçekten denetlemesini amaçlar. Kolay bayrak uygulamasında bu bağ zayıftır.",
+   "or": "Sahibi, mürettebatı ve işleteni başka ülkeden olan geminin yalnız vergi için Panama bayrağı çekmesi.",
+   "m": "BMDHS 91",
+   "g": {
+    "deniz": 12
+   }
+  },
+  {
+   "id": "gercek-olmayan-bosluk",
+   "ad": "gerçek olmayan boşluk",
+   "es": [
+    "gerçek olmayan boşluğu"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Kanunda hüküm bulunması ama uygulanınca tatmin etmeyen, adaletsiz görünen sonuç vermesi.",
+   "ise": "Hâkim kuralı beğenmediği için değiştiremez; ancak dürüstlük kuralı izin verdiği ölçüde düzeltebilir.",
+   "or": "Sınavda bir dakika gecikeni de almayan kural: sert, ama kural var.",
+   "kar": [
+    "ortulu-bosluk",
+    "Gerçek olmayan boşluk kötü çözümü de kapsar; örtülü boşlukta hüküm, kanunun ruhuyla çatışır."
+   ],
+   "g": {
+    "medeni": 18
+   }
+  },
+  {
+   "id": "geri-alim-vefa",
+   "ad": "geri alım (vefa)",
+   "es": [
+    "geri alım",
+    "vefa hakkı"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Malını satan kişiye, sattığı malı tek taraflı beyanla geri satın alma imkânı veren hak.",
+   "ise": "Paraya sıkışıp satan kişiye malını geri alma yolu bırakır. Kaynağı sözleşmedir; taşınmazda tapuya şerh edilirse yeni malike karşı da ileri sürülür.",
+   "or": "Dede evini satarken “beş yıl içinde parayı getirirsem geri alırım” hakkını saklı tutar.",
+   "kar": [
+    "alim-istira",
+    "Geri alımda hak sahibi malın eski sahibidir; alım hakkında ise mal hiç onun olmamış olabilir."
+   ],
+   "g": {
+    "medeni": 12
+   }
+  },
+  {
    "id": "gonullu-vazgecme",
    "ad": "gönüllü vazgeçme",
    "es": [],
@@ -930,6 +2151,84 @@
    }
   },
   {
+   "id": "hak-dusurucu-sure",
+   "ad": "hak düşürücü süre",
+   "es": [
+    "hak düşürücü",
+    "hak düşürücü süresi"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Dolduğunda hakkın kendisini ortadan kaldıran süre.",
+   "ise": "Hâkim kendiliğinden bakar, borçlunun söylemesi gerekmez. Kural olarak durmaz ve kesilmez; hak süre içinde kullanılmalıdır.",
+   "or": "Aldatıldığını öğrenen alıcı bir yıl içinde iptal etmezse iptal hakkı biter.",
+   "kar": [
+    "zamanasimi",
+    "Hak düşürücü süre hakkı bitirir ve kendiliğinden gözetilir; zamanaşımı hakkı bitirmez, borçlunun ileri sürmesi gerekir."
+   ],
+   "g": {
+    "medeni": 32,
+    "borclar": 17,
+    "hukuk-felsefesi": 3
+   }
+  },
+  {
+   "id": "hak-ehliyeti",
+   "ad": "hak ehliyeti",
+   "es": [
+    "hak ehliyetsizliği"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Haklara ve borçlara sahip olabilme yeteneği.",
+   "ise": "Bugün her insanda, sağ doğmak şartıyla ana rahmine düştüğü andan itibaren vardır. Roma'da kölede yoktu.",
+   "or": "Bir haftalık bebek ev sahibi olabilir, mirasçı olabilir.",
+   "kar": [
+    "fiil-ehliyeti",
+    "Hak ehliyeti hakka sahip olmaktır; fiil ehliyeti hakkı kendi işlemiyle kurup kullanabilmektir."
+   ],
+   "m": "TMK 8",
+   "g": {
+    "medeni": 58,
+    "borclar": 2,
+    "roma": 75,
+    "hukuk-felsefesi": 7
+   }
+  },
+  {
+   "id": "hakli-savunma",
+   "ad": "haklı savunma",
+   "es": [
+    "meşru müdafaa"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "deniz"
+   ],
+   "ne": "Kendine ya da başkasına yönelen haksız ve gerçekleşen saldırıyı, onunla orantılı biçimde savuşturma.",
+   "ise": "Saldırgana verilen zarar hukuka aykırı sayılmaz, tazminat ödenmez. Ölçü aşılırsa koruma biter. Devletler hukukunda da silahlı saldırıya karşı tanınır.",
+   "or": "Sana yumruk atanı itip düşürmek.",
+   "kar": [
+    "iztirar",
+    "Haklı savunmada saldırana zarar verilir, tazminat ödenmez; ıztırarda masuma zarar verilir, tazminat ödenebilir."
+   ],
+   "m": "TBK 64",
+   "g": {
+    "medeni": 27,
+    "borclar": 33,
+    "umumi": 13,
+    "ceza": 1,
+    "deniz": 5,
+    "thl": 28
+   }
+  },
+  {
    "id": "haksiz-tahrik",
    "ad": "haksız tahrik",
    "es": [],
@@ -946,6 +2245,35 @@
    "m": "TCK 29",
    "g": {
     "ceza": 27
+   }
+  },
+  {
+   "id": "halef",
+   "ad": "halef",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Bir hakta ya da borçta başkasının yerine geçen kişi.",
+   "ise": "Önceki kişinin hukuki konumunu olduğu gibi alır. Borçlarda başkasının borcunu ödeyen, kanundaki hâllerde alacaklının yerine geçer ve güvencelerini de kullanır.",
+   "or": "Kefil borcu öder ve alacaklının yerine geçip asıl borçluya döner.",
+   "kar": [
+    "rucu",
+    "Halef eski alacaklının hakkını aynen devralır; rücu, ödeyenin payından fazlasını asıl sorumludan isteme hakkıdır."
+   ],
+   "m": "TBK 127",
+   "g": {
+    "medeni": 16,
+    "borclar": 17,
+    "umumi": 1,
+    "idare": 1,
+    "roma": 5,
+    "genel-kamu": 5,
+    "anayasa": 22,
+    "hukuk-felsefesi": 1,
+    "thl": 14
    }
   },
   {
@@ -1098,6 +2426,69 @@
    }
   },
   {
+   "id": "hukmen-teslim",
+   "ad": "hükmen teslim",
+   "es": [
+    "constitutum possessorium"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Malı devreden kişinin, malı elinde tutmaya devam ederek artık alıcı adına bulundurması (constitutum possessorium).",
+   "ise": "Mal yer değiştirmeden zilyetlik geçer; malı git-gel yapma zahmetini önler.",
+   "or": "Evini satıp aynı gün alıcının kiracısı olarak oturmaya devam etmek.",
+   "kar": [
+    "kisa-elden-teslim",
+    "Hükmen teslimde mal devredende kalır; kısa elden teslimde mal zaten alıcıdadır."
+   ],
+   "g": {
+    "roma": 36
+   }
+  },
+  {
+   "id": "hypotheca",
+   "ad": "hypotheca",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Malın borçluda kaldığı, yalnız anlaşmayla kurulan rehin.",
+   "ise": "Borçlu tarlasını işleyip borcunu ödeyebilir; aynı mal sırayla birden çok alacaklıya gösterilebilir, önce kurulan önce gelir.",
+   "or": "Çiftçinin tarlasını ekmeye devam ederken güvence göstermesi.",
+   "kar": [
+    "ipotek",
+    "Hypotheca Roma'da taşınır için de kurulabilirdi; bugünkü ipotek yalnız taşınmazda ve tescille kurulur."
+   ],
+   "g": {
+    "roma": 41
+   }
+  },
+  {
+   "id": "ibra",
+   "ad": "ibra",
+   "es": [
+    "ibraname"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Alacaklının borçluyla anlaşarak alacağından tamamen ya da kısmen vazgeçmesi; “seni borcundan kurtardım” demek.",
+   "ise": "Borç ödenmeden sona erer. Alacaklı ve borçlunun anlaşması gerekir; borcu doğuran işlem şekle bağlı olsa bile ibra şekle bağlı değildir.",
+   "or": "Arkadaşın “o 500 lirayı unut” der, sen de kabul edersin.",
+   "kar": [
+    "ikale",
+    "İbra tek bir borcu kaldırır; ikale ise sözleşme ilişkisinin tamamını anlaşarak bitirir."
+   ],
+   "m": "TBK 132",
+   "g": {
+    "medeni": 39,
+    "borclar": 70,
+    "roma": 2
+   }
+  },
+  {
    "id": "icma",
    "ad": "icma",
    "es": [
@@ -1160,6 +2551,30 @@
    }
   },
   {
+   "id": "icsular",
+   "ad": "içsular",
+   "es": [
+    "iç sular",
+    "içsu",
+    "iç su",
+    "içsuyu"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Esas hattın kara tarafında kalan sular: liman, körfez içi, koy gibi.",
+   "ise": "Kıyı devletinin egemenliği tamdır; yabancı geminin kural olarak zararsız geçiş hakkı yoktur, giriş izne bağlanabilir.",
+   "or": "Limana giren yabancı yük gemisi artık içsudadır.",
+   "kar": [
+    "karasulari",
+    "Esas hattın içi içsu, dışı karasuyudur; zararsız geçiş kural olarak yalnız karasularında vardır."
+   ],
+   "g": {
+    "umumi": 1,
+    "deniz": 300
+   }
+  },
+  {
    "id": "ictima",
    "ad": "içtima",
    "es": [
@@ -1206,6 +2621,166 @@
    }
   },
   {
+   "id": "ifa",
+   "ad": "ifa",
+   "es": [
+    "ifayı",
+    "ifası",
+    "ifasını",
+    "ifasının",
+    "ifasına",
+    "ifasında",
+    "ifasından",
+    "ifasıyla",
+    "ifasıdır",
+    "ifanın",
+    "ifaya",
+    "ifadan",
+    "ifada",
+    "ifadır",
+    "ifayla",
+    "ifalar",
+    "ifalı"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Borçlunun, borçlandığı şeyi borca uygun biçimde yerine getirmesi.",
+   "ise": "Borcun olağan sona erme yoludur. Doğru kişiye, doğru yerde, zamanında ve eksiksiz yapılmazsa borçlu kurtulmaz.",
+   "or": "Kiracının kirayı gününde ev sahibinin hesabına yatırması.",
+   "kar": [
+    "edim",
+    "Edim borçlanılan şeyin kendisidir; ifa onu yerine getirme eylemidir."
+   ],
+   "tam": 1,
+   "g": {
+    "medeni": 64,
+    "borclar": 617,
+    "umumi": 17,
+    "roma": 34,
+    "hukuk-felsefesi": 12,
+    "thl": 6
+   }
+  },
+  {
+   "id": "ifa-yardimcisi",
+   "ad": "ifa yardımcısı",
+   "es": [
+    "yardımcı kişi"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Borçlunun, borcunu yerine getirirken kullandığı kişi: usta, kurye, çalışan gibi.",
+   "ise": "Yardımcının alacaklıya verdiği zarardan borçlu sorumludur; “onu dikkatle seçtim” diyerek kurtulamaz.",
+   "or": "Tesisatçının çırağı banyonu su bastırdı: tesisatçıdan zararı istersin.",
+   "kar": [
+    "adam-calistiran",
+    "İfa yardımcısında önceden bir borç ilişkisi vardır ve özen kanıtı yoktur; adam çalıştıranda ikisi de terstir."
+   ],
+   "m": "TBK 116",
+   "g": {
+    "borclar": 20
+   }
+  },
+  {
+   "id": "ifa-yerine-edim",
+   "ad": "ifa yerine edim",
+   "es": [
+    "ifa yerine",
+    "ifa yerini tutan edim",
+    "ifa yerini tutan"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Alacaklının, asıl borçlanılan şeyin yerine başka bir şeyi kabul etmesi ve borcun hemen bitmesi.",
+   "ise": "Borçlu parası yoksa malıyla kurtulabilir. Mal sonradan beklenenden ucuza gitse de kural olarak borç geri gelmez.",
+   "or": "10.000 lira borca karşılık dizüstü bilgisayarını verirsin, arkadaşın “tamam, ödeştik” der.",
+   "kar": [
+    "ifaya-yonelik-edim",
+    "İfa yerine edimde borç verince biter; ifaya yönelik edimde alacaklı malı satıp parayı alınca, aldığı kadar biter."
+   ],
+   "g": {
+    "borclar": 9
+   }
+  },
+  {
+   "id": "ifaya-yonelik-edim",
+   "ad": "ifaya yönelik edim",
+   "es": [
+    "ifaya yönelik",
+    "ifa uğruna edim"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Alacaklıya, satıp parasını borca saysın diye asıl edimden başka bir şey verilmesi.",
+   "ise": "Verildiği anda borç bitmez. Alacaklı malı paraya çevirir, elde ettiği kadarı borçtan düşer, kalanı istenebilir.",
+   "or": "100 liralık borca karşı bisikletini “sat, alacağını al” diye verirsin; 80 ederse 20 borcun kalır.",
+   "kar": [
+    "ifa-yerine-edim",
+    "Şüphede hangisi olduğunu niyet belirler: “ödeştik” dendiyse ifa yerine, “sat, say” dendiyse ifaya yöneliktir."
+   ],
+   "g": {
+    "borclar": 8
+   }
+  },
+  {
+   "id": "ihbar",
+   "ad": "ihbar",
+   "es": [
+    "ihbarname"
+   ],
+   "d": [
+    "borclar",
+    "deniz"
+   ],
+   "ne": "Bir durumu ilgilisine haber verme, bildirme.",
+   "ise": "Hakkı korumak için süresinde yapılması gerekebilir: alıcı ayıbı satıcıya ihbar etmezse hakkını yitirebilir. Denizde ise devlete geçişi önceden bildirmektir.",
+   "or": "Yeni aldığın kulaklık çalışmıyor; satıcıya hemen “bozuk çıktı” diye yazarsın.",
+   "kar": [
+    "ihtar",
+    "İhbar haber verir, ihtar yerine getirmeye çağırır."
+   ],
+   "g": {
+    "medeni": 1,
+    "borclar": 9,
+    "idare": 3,
+    "ceza": 6,
+    "deniz": 21,
+    "hukuk-felsefesi": 8
+   }
+  },
+  {
+   "id": "ihmal",
+   "ad": "ihmal",
+   "es": [],
+   "d": [
+    "borclar",
+    "medeni",
+    "ceza"
+   ],
+   "ne": "Sonucu istemeden, gereken özeni göstermeme.",
+   "ise": "Haksız fiil sorumluluğu için ihmal de yeter; ağır ve hafif diye ayrılır. Ceza hukukundaki “ihmali suç” ise yapılması gerekeni yapmamaktır, anlamı farklıdır.",
+   "or": "Telefona bakarken önündeki arabaya çarpmak.",
+   "kar": [
+    "kast",
+    "İhmalde “dikkat etmedi”, kastta “istedi ya da göze aldı” denir."
+   ],
+   "g": {
+    "medeni": 5,
+    "borclar": 44,
+    "maliye": 3,
+    "idare": 6,
+    "roma": 10,
+    "ceza": 174,
+    "anayasa": 7,
+    "thl": 4
+   }
+  },
+  {
    "id": "ihmali-suc",
    "ad": "ihmali suç",
    "es": [
@@ -1228,6 +2803,98 @@
    }
   },
   {
+   "id": "ihtar",
+   "ad": "ihtar",
+   "es": [
+    "ihtarname"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Karşı taraftan bir davranışı yerine getirmesini isteyen uyarı; borçlarda alacaklının “borcunu öde” çağrısı.",
+   "ise": "Muaccel borçta borçluyu temerrüde düşürür, faiz ve tazminat kapısını açar. Vade belirliyse gerekmez. Öteki derslerde yaptırım öncesi uyarı anlamına da gelir.",
+   "or": "“Kiranı bugün ödemeni istiyorum” mesajı.",
+   "kar": [
+    "ihbar",
+    "İhtar karşı taraftan bir şey ister; ihbar yalnız bir durumu haber verir."
+   ],
+   "m": "TBK 117",
+   "g": {
+    "medeni": 5,
+    "borclar": 130,
+    "umumi": 1,
+    "idare": 26,
+    "ceza": 3
+   }
+  },
+  {
+   "id": "ihtiyati-haciz",
+   "ad": "ihtiyati haciz",
+   "es": [
+    "ihtiyati hacz",
+    "ihtiyati haczi",
+    "ihtiyati haczin"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Alacak kesinleşmeden, borçlu mal kaçırmasın diye mahkemece konan geçici haciz.",
+   "ise": "Denizde gemi limandan ayrılıp kaybolmasın diye alıkonur. Yalnız kanunda sayılan deniz alacakları için istenebilir.",
+   "or": "Yakıt parasını ödemeyen geminin limandan çıkmasına engel olunması.",
+   "kar": [
+    "ihtiyati-tedbir",
+    "İhtiyati haciz para alacağını güvenceye alır; ihtiyati tedbir çekişmeli şeyin durumunu korur, deniz alacağı için uygulanmaz."
+   ],
+   "m": "TTK 1353",
+   "g": {
+    "deniz": 42
+   }
+  },
+  {
+   "id": "ihtiyati-tedbir",
+   "ad": "ihtiyati tedbir",
+   "es": [],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Dava sürerken hakkın elde edilmesi zorlaşmasın diye mahkemenin verdiği geçici koruma kararı.",
+   "ise": "Çekişmeli malın devrini yasaklamak gibi önlemler sağlar. Deniz alacağı için gemi hakkında tedbir değil, yalnız ihtiyati haciz istenir.",
+   "or": "Dava bitene kadar evin satılmasının yasaklanması.",
+   "kar": [
+    "ihtiyati-haciz",
+    "Tedbir davanın konusunu, ihtiyati haciz para alacağını korur."
+   ],
+   "g": {
+    "medeni": 3,
+    "umumi": 2,
+    "idare": 7,
+    "deniz": 16
+   }
+  },
+  {
+   "id": "ikale",
+   "ad": "ikale",
+   "es": [
+    "bozma sözleşmesi",
+    "bozma anlaşması"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Tarafların, aralarındaki sözleşmeyi yeni bir anlaşmayla ortadan kaldırması.",
+   "ise": "Tek tarafın hakkı ya da sebebi gerekmez, iki tarafın rızası yeter. Sözleşmeyi kavgasız bitirmek için kullanılır.",
+   "or": "Ev sahibi ve kiracı oturup “bu ay sonu sözleşmeyi bitirelim” diye anlaşır.",
+   "kar": [
+    "fesih",
+    "İkale iki tarafın anlaşmasıdır; fesih tek tarafın beyanıyla olur."
+   ],
+   "g": {
+    "medeni": 4,
+    "borclar": 1
+   }
+  },
+  {
    "id": "ikici-gorus",
    "ad": "ikici görüş",
    "es": [
@@ -1247,6 +2914,58 @@
    ],
    "g": {
     "umumi": 27
+   }
+  },
+  {
+   "id": "iktibas",
+   "ad": "iktibas",
+   "es": [
+    "iktibâs",
+    "resepsiyon"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Yabancı bir hukukun ya da kanunun benimsenip kendi hukuku yapılması; alıntılama.",
+   "ise": "Türkiye 1926'da İsviçre Medeni Kanunu'nu böyle aldı. Hazır ve denenmiş bir sistemi hızla kazandırır.",
+   "or": "Kulübünün tüzüğünü başka bir kulüpten uyarlayıp kabul etmesi.",
+   "kar": [
+    "ilga",
+    "İktibasla yeni kural gelir, ilgayla eskisi gider; 1926'da ikisi birlikte oldu."
+   ],
+   "g": {
+    "medeni": 3,
+    "roma": 25,
+    "ceza": 1,
+    "thl": 1
+   }
+  },
+  {
+   "id": "ilga",
+   "ad": "ilga",
+   "es": [
+    "mülga",
+    "ilga edil"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Yürürlükteki bir kuralın sonraki bir kuralla kaldırılması.",
+   "ise": "Eski kural artık yeni olaylara uygulanmaz. Yeni kanun bunu açıkça söyleyebilir ya da eskisiyle bağdaşmayarak üstü kapalı yapabilir.",
+   "or": "Yeni yönetmeliğin “eski yönetmelik yürürlükten kaldırılmıştır” demesi.",
+   "kar": [
+    "iktibas",
+    "İlga kuralı kaldırır; iktibas yabancı bir kuralı alıp yürürlüğe koyar."
+   ],
+   "g": {
+    "medeni": 12,
+    "idare": 1,
+    "roma": 15,
+    "ceza": 40,
+    "anayasa": 6,
+    "thl": 5
    }
   },
   {
@@ -1279,6 +2998,58 @@
    "or": "Miras bırakanı öldürenin mirastan yoksunluğunda sebep, mala erken kavuşma isteğidir.",
    "g": {
     "thl": 25
+   }
+  },
+  {
+   "id": "illi",
+   "ad": "illi",
+   "es": [
+    "illî",
+    "illilik",
+    "illiliğ"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Geçerliliği, dayandığı hukuki sebebin geçerliliğine bağlı olan (işlem).",
+   "ise": "Satış geçersizse devir de geçersiz olur ve mülkiyet satıcıda kalır. Taşınmaz devri böyledir.",
+   "or": "Ev satışı hükümsüz çıktı: tapu alıcıda görünse de ev hâlâ satıcının.",
+   "kar": [
+    "mucerret",
+    "İlli işlem sebebi sakatsa düşer; mücerret işlem sebepten bağımsız ayakta kalır."
+   ],
+   "g": {
+    "medeni": 4,
+    "roma": 28
+   }
+  },
+  {
+   "id": "illiyet-bagi",
+   "ad": "illiyet bağı",
+   "es": [
+    "illiyet",
+    "uygun illiyet",
+    "uygun illiyet bağı",
+    "nedensellik bağı"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Davranış ile zarar arasındaki neden-sonuç bağı.",
+   "ise": "Bağ yoksa tazminat da yoktur. “Uygun” illiyet, davranışın olağan akışa göre bu tür bir zararı doğurmaya elverişli olmasını arar.",
+   "or": "Kırmızıda geçip birine çarptın: kırık bacak senin davranışına bağlıdır.",
+   "kar": [
+    "mucbir-sebep",
+    "Mücbir sebep, illiyet bağını kesebilen olaylardan biridir."
+   ],
+   "g": {
+    "medeni": 2,
+    "borclar": 139,
+    "ceza": 14,
+    "thl": 1
    }
   },
   {
@@ -1362,6 +3133,150 @@
    }
   },
   {
+   "id": "in-integrum-restitutio",
+   "ad": "in integrum restitutio",
+   "es": [
+    "restitutio in integrum"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Praetorun, geçerli ama haksız bir işlemi yapılmamış sayarak eski durumu geri getirmesi.",
+   "ise": "Hile, tehdit ya da genç yaşta kandırılma gibi hâllerde işlemin sonuçlarını siler. Bugünkü iptalin izi burada görülür.",
+   "or": "Yirmi yaşındaki gencin kandırılarak yaptığı satışın geri çevrilmesi.",
+   "kar": [
+    "exceptio",
+    "Exceptio henüz ifa etmeyeni korur; eski hâle iade, ifa edilmiş olsa bile sonucu geri çevirir."
+   ],
+   "g": {
+    "roma": 30
+   }
+  },
+  {
+   "id": "in-iure-cessio",
+   "ad": "in iure cessio",
+   "es": [
+    "iure cessio"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Praetor önünde yapılan göstermelik davayla hak devri: alıcı malı ister, satıcı susar.",
+   "ise": "Hem res mancipi hem res nec mancipi mülkiyetini, ayrıca intifa gibi hakları kurup geçirebilirdi.",
+   "or": "Alıcı “bu köle benim” der, satıcı itiraz etmez, praetor köleyi alıcıya bırakır.",
+   "kar": [
+    "mancipatio",
+    "İkisi de törenlidir; in iure cessio magistra önünde, mancipatio tanıklar önünde yapılır."
+   ],
+   "g": {
+    "roma": 102
+   }
+  },
+  {
+   "id": "inancli-islem",
+   "ad": "inançlı işlem",
+   "es": [
+    "inançlı devir",
+    "inanç sözleşmesi"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Bir hakkın güvenilen kişiye gerçekten devredilmesi, onun da hakkı kararlaştırılan amaçla kullanmayı ya da geri vermeyi üstlenmesi.",
+   "ise": "Güvence ya da yönetim için kullanılır. Devralan gerçek malik olur; sözünü tutmazsa devreden kural olarak yalnız ondan hak ister.",
+   "or": "Borcuna güvence olarak bisikletinin mülkiyetini “ödeyince geri verirsin” diye arkadaşına geçirmek.",
+   "kar": [
+    "muvazaa",
+    "İnançlı işlem geçerlidir çünkü devir istenmiştir; muvazaalı işlem hükümsüzdür çünkü istenmemiştir."
+   ],
+   "g": {
+    "borclar": 50
+   }
+  },
+  {
+   "id": "interdictum",
+   "ad": "interdictum",
+   "es": [
+    "interdicta"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Praetorun, hak kime ait diye bakmadan verdiği hızlı emir ya da yasak.",
+   "ise": "Özellikle zilyetliği korur ve kavgayı durdurur; mülkiyet tartışması sonraya kalır.",
+   "or": "“Tarlaya kaba kuvvetle girme, eski hâline getir” emri.",
+   "kar": [
+    "actio",
+    "Interdictum bir emirdir, dava değildir; hakkın kime ait olduğunu kesin çözmez."
+   ],
+   "g": {
+    "roma": 37
+   }
+  },
+  {
+   "id": "intifa",
+   "ad": "intifa",
+   "es": [
+    "intifa hakkı",
+    "intifâ"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Başkasının malını kullanma ve ürünlerinden yararlanma hakkı; mülkiyet malikte kalır.",
+   "ise": "Kişiye bağlıdır, devredilemez, sahibinin ölümüyle biter. Kullanılması kural olarak başkasına bırakılabilir, örneğin ev kiraya verilebilir.",
+   "or": "Baba evi oğluna devreder ama ölene kadar oturma ve kirasını alma hakkını kendinde tutar.",
+   "kar": [
+    "oturma-hakki-sukna",
+    "İntifa kullanma ve ürün alma yetkisi verir; oturma hakkı yalnız konutta oturma yetkisidir."
+   ],
+   "m": "TMK 794",
+   "g": {
+    "medeni": 84,
+    "borclar": 31,
+    "roma": 138
+   }
+  },
+  {
+   "id": "ipotek",
+   "ad": "ipotek",
+   "es": [
+    "ipoteğ"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Alacağı güvenceye almak için taşınmaz üzerinde tapuya tescille kurulan rehin.",
+   "ise": "Malik evde oturmaya devam eder, isterse satar; borç ödenmezse ev satılıp alacak bedelden alınır. Ev kendiliğinden alacaklının olmaz.",
+   "or": "Konut kredisi alırken bankanın eve ipotek koyması.",
+   "kar": [
+    "lex-commissoria",
+    "İpotek satış bedelinden alma hakkı verir; lex commissoria kaydı malın doğrudan alacaklıya geçmesini ister ve yasaktır."
+   ],
+   "g": {
+    "medeni": 66,
+    "borclar": 4,
+    "deniz": 1
+   }
+  },
+  {
+   "id": "ipso-facto",
+   "ad": "ipso facto",
+   "es": [],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Latince “olgunun kendisinden”; ayrıca işlem ya da ilan gerekmeden kendiliğinden.",
+   "ise": "Kıta sahanlığı hakkı ilan edilmeden, ab initio (baştan beri) ve ipso facto vardır; MEB ise ilan ister.",
+   "or": "On sekizine bastığın an, başvurmadan ergin olman.",
+   "g": {
+    "deniz": 4
+   }
+  },
+  {
    "id": "iptal-davasi",
    "ad": "iptal davası",
    "es": [
@@ -1386,6 +3301,36 @@
    }
   },
   {
+   "id": "iptal-edilebilirlik",
+   "ad": "iptal edilebilirlik",
+   "es": [
+    "iptal edilebilir",
+    "iptal edilebilme",
+    "iptal hakkı",
+    "iptal edilebilen"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "İşlemin başta geçerli olması, ama iradesi sakatlanan tarafın onu tek taraflı ortadan kaldırabilmesi.",
+   "ise": "Yanılan, aldatılan ya da korkutulan kişi korunur. Bir yıl içinde kullanmazsa işlem kesinleşir. İptal edilirse baştan itibaren hükümsüz olur.",
+   "or": "Hurda arabayı “kazasız” diye satın aldın: istersen iptal edersin, istersen arabayı tutarsın.",
+   "kar": [
+    "butlan",
+    "İptal edilebilir işlemde karar yalnız sakatlanan taraftadır ve süreye bağlıdır; butlanı herkes her zaman ileri sürebilir."
+   ],
+   "m": "TBK 39",
+   "g": {
+    "medeni": 17,
+    "borclar": 59,
+    "idare": 1,
+    "roma": 4,
+    "anayasa": 3,
+    "hukuk-felsefesi": 9
+   }
+  },
+  {
    "id": "irtifak",
    "ad": "irtifak",
    "es": [
@@ -1393,7 +3338,9 @@
     "irtifak hakk"
    ],
    "d": [
-    "idare"
+    "idare",
+    "medeni",
+    "roma"
    ],
    "ne": "Başkasının taşınmazından belirli biçimde yararlanma hakkı.",
    "ise": "Mülkiyet sahibinde kalır; hak sahibi yalnız izin verilen kullanımı yapar. Ormanda ancak kamu yararı için kurulabilir.",
@@ -1468,6 +3415,26 @@
    }
   },
   {
+   "id": "israrli-itirazci",
+   "ad": "ısrarlı itirazcı",
+   "es": [
+    "ısrarlı itiraz"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Bir örf ve adet kuralı oluşurken baştan beri açıkça ve sürekli karşı çıkan devlet.",
+   "ise": "Kural başkalarını bağlasa da onu bağlamaz. Türkiye Ege'de 12 mil ve eşit uzaklık konusunda buna dayanır.",
+   "or": "Grup karar alırken en baştan “ben yokum” deyip bunu her seferinde yinelemek.",
+   "kar": [
+    "cekince",
+    "Israrlı itiraz örf ve adet kuralına, çekince yazılı antlaşmaya karşıdır."
+   ],
+   "g": {
+    "deniz": 41
+   }
+  },
+  {
    "id": "israrli-muhalif",
    "ad": "ısrarlı muhalif",
    "es": [],
@@ -1479,6 +3446,31 @@
    "or": "Yeni deniz sınırı kuralına ilk günden beri itiraz eden ülke.",
    "g": {
     "umumi": 13
+   }
+  },
+  {
+   "id": "istihkak-davasi",
+   "ad": "istihkak davası",
+   "es": [
+    "istihkak"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Malikin, malını haksız olarak elinde tutan kişiden geri istemesi için açtığı dava.",
+   "ise": "Mülkiyete dayanır, bu yüzden mal kimdeyse ona açılır ve zamanaşımına uğramaz. Roma'daki karşılığı rei vindicatio'dur.",
+   "or": "Çalınan bisikletini parkta birinde görürsün: istihkakla geri istersin.",
+   "kar": [
+    "sebepsiz-zenginlesme",
+    "Mülkiyet hâlâ sendeyse istihkak açılır; mülkiyet karşıya geçmişse sebepsiz zenginleşmeyle iade istenir."
+   ],
+   "m": "TMK 683",
+   "g": {
+    "medeni": 18,
+    "borclar": 19,
+    "roma": 1
    }
   },
   {
@@ -1537,6 +3529,172 @@
     "ceza": 46,
     "deniz": 1,
     "thl": 5
+   }
+  },
+  {
+   "id": "itiraz",
+   "ad": "itiraz",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Karşı tarafın hakkının hiç doğmadığını ya da sona erdiğini gösteren olguyu ileri sürmek; günlük dilde her türlü karşı çıkma.",
+   "ise": "Hak ortadan kalktığı için dava reddedilir. Dosyadan anlaşılıyorsa, taraf söylemese de hâkim dikkate alır.",
+   "or": "“O borcu mayısta ödedim” ya da “sözleşme yapıldığında ayırt etme gücüm yoktu” demek.",
+   "kar": [
+    "defi",
+    "İtirazda ortada hak yoktur, hâkim kendiliğinden bakar; defide hak vardır ama borçlu isterse ödemekten kaçınır."
+   ],
+   "g": {
+    "medeni": 57,
+    "borclar": 24,
+    "maliye": 2,
+    "umumi": 96,
+    "idare": 49,
+    "roma": 3,
+    "ceza": 5,
+    "genel-kamu": 16,
+    "anayasa": 36,
+    "deniz": 92,
+    "hukuk-felsefesi": 51,
+    "thl": 4
+   }
+  },
+  {
+   "id": "ius-civile",
+   "ad": "ius civile",
+   "es": [
+    "iuris civilis"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Roma vatandaşlarına uygulanan, eski ve şekilci medeni hukuk.",
+   "ise": "Yabancıya uygulanmazdı ve törenlere sıkı bağlıydı; praetor onu destekledi, tamamladı ve düzeltti.",
+   "or": "Mancipatio ancak vatandaşların kullanabildiği bir ius civile işlemidir.",
+   "kar": [
+    "ius-honorarium",
+    "Ius civile kanun ve örften, ius honorarium praetorun beyannamesinden doğar."
+   ],
+   "g": {
+    "roma": 117
+   }
+  },
+  {
+   "id": "ius-gentium",
+   "ad": "ius gentium",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Romalılarla yabancılar ve yabancılar arası ilişkilere uygulanan, daha az şekilci Roma hukuku.",
+   "ise": "Ticaretin ihtiyacını karşılar; satım, kira gibi rızayla kurulan sözleşmeler burada gelişti. Devletler hukuku değildir.",
+   "or": "Roma'da Yunan tüccardan şarap almak.",
+   "kar": [
+    "ius-civile",
+    "Ius civile vatandaşlara, ius gentium yabancının da bulunduğu ilişkilere uygulanır."
+   ],
+   "g": {
+    "roma": 13,
+    "hukuk-felsefesi": 1
+   }
+  },
+  {
+   "id": "ius-honorarium",
+   "ad": "ius honorarium",
+   "es": [
+    "ius praetorium"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Praetor ve öteki yargı magistralarının beyannameleriyle yarattığı hukuk.",
+   "ise": "Katı ius civile'yi yumuşatır: ona yardım eder, boşluğunu doldurur, haksız sonucunu düzeltir.",
+   "or": "Törensiz satın alan alıcıyı, malik olmasa da praetorun koruması.",
+   "kar": [
+    "ius-civile",
+    "İkisi çatışınca ius civile kâğıtta kalır; praetor dava ya da savunma vererek sonucu değiştirir."
+   ],
+   "g": {
+    "roma": 17
+   }
+  },
+  {
+   "id": "ivaz",
+   "ad": "ivaz",
+   "es": [
+    "ivazlı",
+    "ivazsız"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Bir kazandırmanın karşılığında verilen şey; karşılık.",
+   "ise": "İvazlı işlemde iki taraf da verir, ivazsızda biri karşılıksız kazandırır; bağışlayan gibi ivazsız borçlunun sorumluluğu daha hafiftir.",
+   "or": "Satışta para, malın ivazıdır; hediyede ivaz yoktur.",
+   "kar": [
+    "edim",
+    "Edim borçlanılan her davranıştır; ivaz, karşı edimin karşılığı olan edimdir."
+   ],
+   "g": {
+    "borclar": 3,
+    "idare": 2,
+    "roma": 7
+   }
+  },
+  {
+   "id": "iyiniyet",
+   "ad": "iyiniyet",
+   "es": [
+    "iyi niyet",
+    "iyiniyetli",
+    "hüsnüniyet"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Hakkı kazanmaya engel bir eksikliği bilmemek ve gereken özene rağmen bilememek.",
+   "ise": "Kanunun koruduğu hâllerde hak kazandırır; örneğin tapuya güvenen alıcı korunur. İyiniyet asıldır, kötüniyeti iddia eden ispatlar.",
+   "or": "Tapuda malik görünen kişiden ev aldın, kaydın yanlış olduğunu bilmiyordun.",
+   "kar": [
+    "durustluk-kurali",
+    "İyiniyet kişinin iç bilgisidir (bilmemek); dürüstlük kuralı dış davranış ölçüsüdür (doğru davranmak)."
+   ],
+   "m": "TMK 3",
+   "g": {
+    "medeni": 384,
+    "borclar": 151,
+    "umumi": 22,
+    "idare": 1,
+    "roma": 147,
+    "anayasa": 1,
+    "deniz": 16,
+    "hukuk-felsefesi": 4
+   }
+  },
+  {
+   "id": "iztirar",
+   "ad": "ıztırar",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Borçlar hukukunda zorunluluk hâli: kendini ya da başkasını yakın tehlikeden kurtarmak için suçsuz birinin malına zarar vermek zorunda kalma.",
+   "ise": "Fiil hukuka uygun sayılsa da zarar gören masumdur; hâkim, tazminat ödenip ödenmeyeceğini hakkaniyete göre belirler.",
+   "or": "Köpekten kaçarken komşunun çitini kırmak.",
+   "kar": [
+    "hakli-savunma",
+    "Haklı savunmada saldırgana zarar verilir, tazminat ödenmez; ıztırarda masum kişiye zarar verilir, tazminat ödenebilir."
+   ],
+   "m": "TBK 64",
+   "g": {
+    "medeni": 11
    }
   },
   {
@@ -1610,6 +3768,24 @@
     "idare": 2,
     "ceza": 143,
     "hukuk-felsefesi": 23
+   }
+  },
+  {
+   "id": "kabotaj",
+   "ad": "kabotaj",
+   "es": [],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Bir devletin kendi limanları arasında yük ve yolcu taşıma hakkı.",
+   "ise": "Kendi denizciliğini korumak için devlet bunu kendi bayraklı gemilerine ayırır; Türkiye 1926'da böyle yaptı.",
+   "or": "Yunan bayraklı gemi İzmir'den Bodrum'a yolcu taşıyamaz, ama Pire'den İzmir'e getirebilir.",
+   "kar": [
+    "zararsiz-gecis",
+    "Yabancı gemi karasularından geçebilir, ama iç limanlar arasında ticari taşıma yapamaz."
+   ],
+   "g": {
+    "deniz": 31
    }
   },
   {
@@ -1777,6 +3953,53 @@
    }
   },
   {
+   "id": "karasulari",
+   "ad": "karasuları",
+   "es": [
+    "karasu",
+    "karasuyu",
+    "kara suları"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Esas hattan başlayıp en çok 12 mile uzanan, kıyı devletinin egemenliğindeki deniz şeridi.",
+   "ise": "Devlet burada ülkesindeki gibi yetkilidir, ama yabancı gemilerin zararsız geçişine katlanır. Türkiye Ege'de 6 mil uygular.",
+   "or": "Kıyıdan 5 mil açıkta avlanan yabancı tekneye kıyı devleti müdahale edebilir.",
+   "kar": [
+    "bitisik-bolge",
+    "Karasularında egemenlik vardır; bitişik bölgede yalnız dört konuda denetim yetkisi."
+   ],
+   "g": {
+    "umumi": 11,
+    "idare": 1,
+    "ceza": 8,
+    "deniz": 460
+   }
+  },
+  {
+   "id": "karine",
+   "ad": "karine",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Bilinen bir olgudan bilinmeyen bir olguya varan sonuç; aksi gösterilene kadar doğru kabul edilen varsayım.",
+   "ise": "İspat işini kolaylaştırır. Adi karine aksi ispatla çürür; kesin karinede (tapu kaydının bilinmesi gibi) aksinin ispatına izin yoktur.",
+   "or": "Telefonu elinde tutanın, onun sahibi olduğu kabul edilir.",
+   "g": {
+    "medeni": 157,
+    "borclar": 46,
+    "idare": 2,
+    "roma": 7,
+    "ceza": 14,
+    "anayasa": 6,
+    "deniz": 2,
+    "thl": 1
+   }
+  },
+  {
    "id": "kariyer",
    "ad": "kariyer",
    "es": [],
@@ -1833,7 +4056,8 @@
    "ad": "kast",
    "es": [],
    "d": [
-    "ceza"
+    "ceza",
+    "borclar"
    ],
    "ne": "Failin suçun unsurlarını bilerek ve isteyerek hareket etmesi.",
    "ise": "Suç kural olarak kastla işlenir. Savcı bunu ispatlamalıdır; kast yoksa ancak kanunda yazan hâllerde taksirden ceza verilir.",
@@ -1858,6 +4082,30 @@
    }
   },
   {
+   "id": "kayyim",
+   "ad": "kayyım",
+   "es": [
+    "kayyımlık"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Belirli bir işi görmek ya da bir malvarlığını yönetmek için mahkemenin atadığı kişi.",
+   "ise": "Bugün kişinin fiil ehliyetini kural olarak etkilemez. Roma'da ise akıl hastası, savurgan ve 14–25 yaşındakiler için atanırdı.",
+   "or": "Uzun süredir bulunamayan kişinin dükkânını yönetmesi için birinin atanması.",
+   "kar": [
+    "vasi",
+    "Vasi kişinin bütününe, kayyım belirli işe bakar."
+   ],
+   "g": {
+    "medeni": 6,
+    "borclar": 1,
+    "roma": 57,
+    "anayasa": 3
+   }
+  },
+  {
    "id": "kazasker",
    "ad": "kazasker",
    "es": [],
@@ -1873,6 +4121,27 @@
    ],
    "g": {
     "thl": 36
+   }
+  },
+  {
+   "id": "kesin-vade",
+   "ad": "kesin vade",
+   "es": [
+    "kesin vadeli"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "İfanın tam o tarihte yapılmasının sözleşme için vazgeçilmez olduğu, sonrasında kabul edilmeyeceği vade.",
+   "ise": "Tarih geçince alacaklı ek süre vermeden vazgeçebilir ya da dönebilir. Yalnız günü belli olan (belirli) vadede ise sadece ihtar gerekmez.",
+   "or": "Düğün günü için sipariş edilen pasta: ertesi gün gelmesi işe yaramaz.",
+   "kar": [
+    "mehil",
+    "Mehil verilen ek süredir; kesin vadede ek süre vermeye gerek yoktur."
+   ],
+   "m": "TBK 124",
+   "g": {
+    "borclar": 12
    }
   },
   {
@@ -1921,6 +4190,30 @@
    }
   },
   {
+   "id": "kisa-elden-teslim",
+   "ad": "kısa elden teslim",
+   "es": [
+    "kısa elden",
+    "kısa elde",
+    "brevi manu",
+    "traditio brevi manu"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Mal zaten alıcının elindeyken, yalnız anlaşmayla zilyetliğin ona geçmesi (brevi manu).",
+   "ise": "Malı geri verip yeniden almaya gerek kalmaz; elde tutma niyeti değişir.",
+   "or": "Ödünç aldığın kitabı “bende kalsın, satın aldım” diye almak.",
+   "kar": [
+    "hukmen-teslim",
+    "Kısa elde detentor zilyet olur; hükmen teslimde zilyet detentor'a düşer."
+   ],
+   "g": {
+    "roma": 44
+   }
+  },
+  {
    "id": "kisas",
    "ad": "kısas",
    "es": [],
@@ -1957,6 +4250,102 @@
    "g": {
     "idare": 6,
     "anayasa": 16
+   }
+  },
+  {
+   "id": "kisitli",
+   "ad": "kısıtlı",
+   "es": [
+    "kısıtlılar",
+    "kısıtlama kararı",
+    "hacir",
+    "hacr",
+    "mahcur"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Akıl hastalığı, savurganlık gibi kanundaki bir sebeple mahkemenin işlem yapma ehliyetini sınırladığı ergin kişi.",
+   "ise": "Kendisine kural olarak vasi atanır; önemli işlemleri vasinin rızasını ister. Amaç kişiyi ve malını korumaktır.",
+   "or": "Bütün malını kumarda tüketen kişinin kısıtlanması.",
+   "kar": [
+    "yasal-danisman",
+    "Kısıtlının ehliyeti geniş biçimde sınırlanır; yasal danışman atanan kişi yalnız belirli işlerde sınırlıdır."
+   ],
+   "g": {
+    "medeni": 34,
+    "borclar": 1,
+    "roma": 6
+   }
+  },
+  {
+   "id": "kisiye-siki-bagli-hak",
+   "ad": "kişiye sıkı bağlı hak",
+   "es": [
+    "kişiye sıkı bağlı haklar",
+    "kişiye sıkı surette bağlı hak",
+    "kişiye sıkı surette bağlı haklar",
+    "sıkı bağlı hak"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Kişiliğe çok yakından bağlı olduğu için kural olarak başkasının onun yerine karar veremeyeceği hak.",
+   "ise": "Ayırt etme gücü olan küçük ya da kısıtlı, temsilcisinin rızası olmadan kullanabilir. Kural olarak devredilmez, mirasçıya geçmez.",
+   "or": "Nişanlanma ya da boşanma davası açma kararını kişinin kendisi verir.",
+   "kar": [
+    "fer-i-hak",
+    "Biri kişiye bağlıdır, fer'i hak ise başka bir hakka bağlıdır."
+   ],
+   "g": {
+    "medeni": 25
+   }
+  },
+  {
+   "id": "kismi-hukumsuzluk",
+   "ad": "kısmi hükümsüzlük",
+   "es": [
+    "kısmî hükümsüzlük",
+    "kısmi butlan"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Sözleşmenin yalnız sakat hükmünün düşmesi, geri kalanının ayakta kalması.",
+   "ise": "Sözleşmeyi kurtarır. Ama o hüküm olmadan sözleşmenin hiç yapılmayacağı açıkça anlaşılıyorsa tamamı hükümsüz olur.",
+   "or": "Kira sözleşmesindeki yasaya aykırı bir ceza maddesi düşer, kira devam eder.",
+   "kar": [
+    "tahvil",
+    "Kısmi hükümsüzlük sakat parçayı atar; tahvil geçersiz işlemi başka bir geçerli işleme çevirir."
+   ],
+   "m": "TBK 27",
+   "g": {
+    "medeni": 3,
+    "borclar": 10,
+    "hukuk-felsefesi": 3
+   }
+  },
+  {
+   "id": "kita-sahanligi",
+   "ad": "kıta sahanlığı",
+   "es": [],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Kıyı devletinin kara ülkesinin deniz altındaki uzantısı; deniz yatağı ve altı.",
+   "ise": "Petrol, maden ve midye gibi yerleşik türler üzerinde egemen hak verir. Kendiliğinden vardır, ilan gerekmez; üstündeki suyu kapsamaz.",
+   "or": "Karasularının ötesinde deniz dibinden gaz çıkarmak.",
+   "kar": [
+    "munhasir-ekonomik-bolge",
+    "Kıta sahanlığı yalnız yataktır ve kendiliğinden doğar; MEB su tabakasını da kapsar ve ilanla doğar."
+   ],
+   "m": "BMDHS 76",
+   "g": {
+    "umumi": 4,
+    "ceza": 3,
+    "deniz": 167
    }
   },
   {
@@ -2039,6 +4428,35 @@
    }
   },
   {
+   "id": "korkutma-ikrah",
+   "ad": "korkutma (ikrah)",
+   "es": [
+    "korkutma",
+    "ikrah",
+    "korkutul"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Birini, kendisine ya da yakınına yönelik ağır ve yakın bir zarar tehdidiyle sözleşme yapmaya zorlama.",
+   "ise": "İrade vardır ama özgür değildir; korkutulan, korku geçince bir yıl içinde sözleşmeyi iptal edebilir.",
+   "or": "“İmzalamazsan dükkânını yakarım” denerek imzalatılan senet.",
+   "kar": [
+    "aldatma-hile",
+    "Korkutmada kişi gerçeği bilir ama korkar; aldatmada korku yoktur, gerçek gizlenmiştir."
+   ],
+   "m": "TBK 37",
+   "g": {
+    "medeni": 21,
+    "borclar": 98,
+    "roma": 7,
+    "ceza": 2,
+    "hukuk-felsefesi": 1,
+    "thl": 4
+   }
+  },
+  {
    "id": "kovusturma",
    "ad": "kovuşturma",
    "es": [],
@@ -2057,6 +4475,52 @@
     "ceza": 39,
     "anayasa": 15,
     "thl": 1
+   }
+  },
+  {
+   "id": "kulli-halefiyet",
+   "ad": "külli halefiyet",
+   "es": [
+    "külli halef",
+    "külli haleftir"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Bir malvarlığının haklarıyla ve borçlarıyla bir bütün olarak, tek seferde başka kişiye geçmesi.",
+   "ise": "Her mal için ayrı devir işlemi gerekmez. En bilinen örneği mirastır; mirasçı borçları da üstlenir.",
+   "or": "Baban ölünce evi, hesabı ve kredi borcu birlikte sana geçer.",
+   "kar": [
+    "cuz-i-halefiyet",
+    "Külli halefiyette malvarlığının tamamı kendiliğinden geçer; cüz'i halefiyette tek bir hak kendi devir işlemiyle geçer."
+   ],
+   "m": "TMK 599",
+   "g": {
+    "medeni": 16,
+    "borclar": 4,
+    "roma": 3
+   }
+  },
+  {
+   "id": "kurtulus-kaniti",
+   "ad": "kurtuluş kanıtı",
+   "es": [
+    "kurtuluş beyyinesi"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Sorumlu tutulan kişinin, gerekli özeni gösterdiğini kanıtlayarak sorumluluktan çıkması.",
+   "ise": "Adam çalıştıran ve hayvan bulunduran buna başvurabilir. Yapı maliki ve ifa yardımcısından sorumlu borçlu için böyle bir özen kanıtı yoktur.",
+   "or": "Patronun çalışanı seçerken, talimat verirken ve denetlerken özenli davrandığını göstermesi.",
+   "kar": [
+    "adam-calistiran",
+    "Adam çalıştıran sorumlunun adıdır; kurtuluş kanıtı onun özenini ispatlayıp sorumluluktan çıkma yoludur."
+   ],
+   "g": {
+    "borclar": 47
    }
   },
   {
@@ -2116,6 +4580,29 @@
    }
   },
   {
+   "id": "lex-commissoria",
+   "ad": "lex commissoria",
+   "es": [
+    "lex commissoria yasağı"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "“Borç ödenmezse rehinli mal alacaklının olsun” kaydı.",
+   "ise": "Küçük borç için değerli malın kaptırılmasını önlemek üzere bugün geçersizdir; mal satılır, artan para borçluya döner. Roma'da da Constantinus yasaklamıştır.",
+   "or": "“10.000 lirayı ödemezsem arabam senin olur” sözü bağlamaz.",
+   "kar": [
+    "rehin",
+    "Rehin malı sattırıp bedelden alma yetkisi verir; bu kayıt ise malı doğrudan almaya çalışır."
+   ],
+   "m": "TMK 873",
+   "g": {
+    "medeni": 7,
+    "roma": 24
+   }
+  },
+  {
    "id": "liyakat",
    "ad": "liyakat",
    "es": [],
@@ -2154,6 +4641,44 @@
    "m": "AY 127",
    "g": {
     "idare": 16
+   }
+  },
+  {
+   "id": "mancipatio",
+   "ad": "mancipatio",
+   "es": [
+    "mancipationes"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Beş tanık ve bir terazi tutan önünde yapılan törensel mülkiyet devri.",
+   "ise": "Klasik dönemde res mancipi (İtalya arazisi, köle, büyükbaş hayvan) mülkiyetini geçirirdi. Sebep sakat olsa da mülkiyet geçerdi.",
+   "or": "Köle satan Romalının, alıcının bakırla teraziye vurduğu törenle köleyi devretmesi.",
+   "kar": [
+    "traditio",
+    "Mancipatio tören ister ve res mancipi içindir; traditio yalın teslimdir ve res nec mancipi'ye yeter."
+   ],
+   "g": {
+    "roma": 142
+   }
+  },
+  {
+   "id": "manus",
+   "ad": "manus",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Evlenen kadının girdiği koca hâkimiyeti.",
+   "ise": "Kadın eski ailesinden kopar, kocanın ailesine girer, malı da oraya geçer. Evlenmeyle kendiliğinden kurulmaz, ayrı bir işlem gerekir.",
+   "or": "Yılda üç gece evden ayrı kalan kadın, bir yıllık birlikte yaşamayla manus'a girmekten kurtulurdu.",
+   "kar": [
+    "patria-potestas",
+    "Manus'a giren kadın, babasının patria potestas'ından çıkar."
+   ],
+   "g": {
+    "roma": 39
    }
   },
   {
@@ -2214,6 +4739,30 @@
    ],
    "g": {
     "anayasa": 19
+   }
+  },
+  {
+   "id": "mehil",
+   "ad": "mehil",
+   "es": [
+    "önel",
+    "ek süre"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Borcunu yerine getirmesi için karşı tarafa tanınan ek süre.",
+   "ise": "Karşılıklı sözleşmede borçlu gecikince alacaklı önce uygun süre verir; süre boşa geçerse ifadan vazgeçip tazminat isteyebilir ya da sözleşmeden dönebilir.",
+   "or": "Mobilyacı dolabı getirmedi: “on gün daha veriyorum” dersin.",
+   "kar": [
+    "ihtar",
+    "İhtar borçluyu temerrüde düşüren çağrıdır; mehil, temerrütten sonra verilen son şanstır."
+   ],
+   "m": "TBK 123",
+   "g": {
+    "borclar": 60,
+    "idare": 3,
+    "anayasa": 2
    }
   },
   {
@@ -2326,6 +4875,79 @@
    }
   },
   {
+   "id": "muaccel",
+   "ad": "muaccel",
+   "es": [
+    "muacceliyet"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Vadesi gelmiş, alacaklının artık isteyebileceği (borç).",
+   "ise": "Alacaklı ancak bu andan sonra dava açabilir; zamanaşımı da kural olarak bu günden işler. Vade kararlaştırılmamışsa borç hemen muacceldir.",
+   "or": "“1 Haziran'da öderim” denen borç 1 Haziran'da muaccel olur, mayısta istenemez.",
+   "kar": [
+    "temerrut",
+    "Borç muaccel olunca istenebilir; borçlu kural olarak ancak ihtardan sonra temerrüde düşer."
+   ],
+   "m": "TBK 90",
+   "g": {
+    "medeni": 1,
+    "borclar": 90,
+    "deniz": 2,
+    "hukuk-felsefesi": 3
+   }
+  },
+  {
+   "id": "mucbir-sebep",
+   "ad": "mücbir sebep",
+   "es": [
+    "mücbir sebeb"
+   ],
+   "d": [
+    "borclar",
+    "deniz"
+   ],
+   "ne": "Dışarıdan gelen, önceden hesaba katılamayan ve karşı konulamayan olay: büyük deprem, sel gibi.",
+   "ise": "Neden-sonuç bağını keserek kusursuz sorumluluktan bile kurtarabilir. Denizde ise geminin durma, demirleme ya da limana girme gerekçesi olur.",
+   "or": "Depremde yıkılan yol yüzünden kargonun zamanında ulaşmaması.",
+   "kar": [
+    "asiri-ifa-guclugu",
+    "Mücbir sebep ifayı engelleyebilir ve bağı keser; aşırı ifa güçlüğünde ifa hâlâ mümkündür ama katlanılmaz ağırlaşmıştır."
+   ],
+   "g": {
+    "borclar": 27,
+    "idare": 1,
+    "roma": 1,
+    "ceza": 2,
+    "anayasa": 3,
+    "deniz": 28
+   }
+  },
+  {
+   "id": "mucerret",
+   "ad": "mücerret",
+   "es": [
+    "mücerred"
+   ],
+   "d": [
+    "roma",
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Geçerliliği, dayandığı sebepten bağımsız olan; soyut (işlem).",
+   "ise": "Sebep geçersiz olsa da hak geçer; veren malı mülkiyet davasıyla değil, sebepsiz zenginleşmeyle geri ister. Roma'da mancipatio böyledir.",
+   "or": "Üzerinde yalnız “100 lira vereceğim” yazan söz: alacaklı sebebi açıklamak zorunda değildir.",
+   "kar": [
+    "illi",
+    "Mücerrette mülkiyet yine de geçer, iade borcu doğar; illide mülkiyet hiç geçmez."
+   ],
+   "g": {
+    "roma": 26,
+    "thl": 1
+   }
+  },
+  {
    "id": "muessese",
    "ad": "müessese",
    "es": [],
@@ -2409,6 +5031,51 @@
    }
   },
   {
+   "id": "munhasir-ekonomik-bolge",
+   "ad": "münhasır ekonomik bölge",
+   "es": [
+    "meb"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Esas hattan 200 mile kadar, su, yatak ve toprak altı kaynaklarında kıyı devletine ekonomik haklar veren bölge.",
+   "ise": "Balıkçılığı ve öteki kaynakları kıyı devletine ayırır. İlanla doğar; öteki devletlerin seyir, uçuş ve kablo serbestliği sürer.",
+   "or": "100. milde izinsiz balık avlayan yabancı tekneye kıyı devletinin el koyması.",
+   "kar": [
+    "kita-sahanligi",
+    "MEB'de balık da kıyı devletinindir; kıta sahanlığında yalnız yataktaki kaynaklar."
+   ],
+   "m": "BMDHS 57",
+   "g": {
+    "umumi": 3,
+    "ceza": 2,
+    "anayasa": 1,
+    "deniz": 212
+   }
+  },
+  {
+   "id": "munzam-dava",
+   "ad": "munzam dava",
+   "es": [
+    "munzam davalar",
+    "munzam davası"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Köle ya da aile evladının işleminden dolayı aile reisine ek sorumluluk yükleyen praetor davaları.",
+   "ise": "Köleyle iş yapan alacaklıyı korur. Sorumluluk bazen peculium kadar, izin ya da işletme varsa tamamıdır.",
+   "or": "Dükkânın başına koyduğun köle borçlanırsa alacaklı sana gelir.",
+   "kar": [
+    "actio-noxalis",
+    "Munzam dava sözleşmeden, actio noxalis haksız fiilden doğar."
+   ],
+   "g": {
+    "roma": 20
+   }
+  },
+  {
    "id": "musadere",
    "ad": "müsadere",
    "es": [],
@@ -2485,6 +5152,125 @@
    }
   },
   {
+   "id": "muteselsil",
+   "ad": "müteselsil",
+   "es": [
+    "müteselsilen",
+    "teselsül",
+    "müteselsil borç",
+    "müteselsil borçlu",
+    "zincirleme sorumlu"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Birden çok borçludan her birinin borcun tamamından sorumlu olması; “zincirleme”.",
+   "ise": "Alacaklı istediğinden borcun tamamını isteyebilir, böylece ödeme gücü olanı seçer. Ödeyen, payından fazlası için ötekilere döner.",
+   "or": "İki kişi arabana çarptı: zararın tamamını birinden isteyebilirsin.",
+   "kar": [
+    "rucu",
+    "Müteselsillik “kimden tamamını isterim?”, rücu “ödeyen kime döner?” sorusudur."
+   ],
+   "m": "TBK 162",
+   "g": {
+    "medeni": 7,
+    "borclar": 107
+   }
+  },
+  {
+   "id": "mutlak-butlan",
+   "ad": "mutlak butlan",
+   "es": [
+    "mutlak butlanla"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Evlenmede, toplum düzenini ilgilendiren ağır bir sakatlık yüzünden evliliğin mahkeme kararıyla sona erdirilmesi.",
+   "ise": "Savcı kendiliğinden, ilgisi olan herkes de isterse dava açar. Karar verilene kadar evlilik geçerli evliliğin sonuçlarını doğurur.",
+   "or": "Zaten evli olan kişinin ikinci kez evlenmesi.",
+   "kar": [
+    "nisbi-butlan",
+    "Mutlak butlanı savcı ve ilgililer ileri sürebilir; nisbi butlanda dava hakkı korunan eştedir."
+   ],
+   "m": "TMK 145",
+   "g": {
+    "medeni": 17,
+    "umumi": 1,
+    "idare": 1
+   }
+  },
+  {
+   "id": "mutlak-hak",
+   "ad": "mutlak hak",
+   "es": [
+    "mutlak hakkı",
+    "mutlak haklar"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Herkese karşı ileri sürülebilen ve herkesin saygı göstermesi gereken hak.",
+   "ise": "Çiğneyen, aranızda sözleşme olmasa da sorumlu olur. Ayni haklar ve kişilik hakkı bu gruptadır.",
+   "or": "Tanımadığın biri arabanı çizerse mülkiyet hakkını çiğnemiş olur.",
+   "kar": [
+    "nisbi-hak",
+    "Mutlak hak herkese karşıdır; nisbi hak yalnız borçluya karşıdır."
+   ],
+   "g": {
+    "medeni": 11,
+    "borclar": 10,
+    "roma": 5
+   }
+  },
+  {
+   "id": "mutuum",
+   "ad": "mutuum",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Para, buğday gibi tüketilen şeylerin aynı tür ve miktarda geri verilmek üzere ödünç verilmesi.",
+   "ise": "Mülkiyet ödünç alana geçer, bu yüzden harcayabilir. Yalnız ödünç alan borçlanır.",
+   "or": "Komşudan bir kilo un alıp ertesi gün başka bir kilo un vermek.",
+   "kar": [
+    "commodatum",
+    "Mutuum'da benzeri, commodatum'da aynı mal geri verilir."
+   ],
+   "g": {
+    "roma": 24
+   }
+  },
+  {
+   "id": "muvazaa",
+   "ad": "muvazaa",
+   "es": [
+    "muvazaalı",
+    "danışıklı işlem"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Tarafların, üçüncü kişileri aldatmak için gerçek isteklerine uymayan bir işlemi yapmış gibi görünmekte anlaşması; danışıklı işlem.",
+   "ise": "Görünen işlem hükümsüzdür. Arkasında gizli bir işlem varsa, o kendi şartlarını taşıyorsa geçerli olur.",
+   "or": "Alacaklıdan kaçırmak için arabayı kuzene “satmış gibi” göstermek.",
+   "kar": [
+    "inancli-islem",
+    "Muvazaada görünen devir istenmez; inançlı işlemde devir gerçekten istenir, yalnız geri verme sözü alınır."
+   ],
+   "m": "TBK 19",
+   "g": {
+    "medeni": 28,
+    "borclar": 136,
+    "roma": 19
+   }
+  },
+  {
    "id": "naib",
    "ad": "naib",
    "es": [
@@ -2531,6 +5317,95 @@
    }
   },
   {
+   "id": "navlun",
+   "ad": "navlun",
+   "es": [
+    "navlun sözleşmesi"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Deniz yoluyla eşya taşıma ücreti; navlun sözleşmesi de bu taşımanın sözleşmesidir.",
+   "ise": "Taşıyan yükü taşımayı, taşıtan ücreti ödemeyi üstlenir. Geminin kendisi kiralanmış olmaz.",
+   "or": "Bir konteyner fıstığı Mersin'den Hamburg'a götürtmek için ödenen para.",
+   "g": {
+    "deniz": 9
+   }
+  },
+  {
+   "id": "nemo-plus-iuris",
+   "ad": "nemo plus iuris",
+   "es": [
+    "nemo plus"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Kimsenin sahip olduğundan fazla hakkı başkasına devredemeyeceği ilkesi.",
+   "ise": "Malik olmayan mal satabilir ama mülkiyeti geçiremez; alıcı ancak usucapio gibi başka bir yolla malik olabilir.",
+   "or": "Emanet kitabı satan kişi, alıcıyı kitabın sahibi yapamaz.",
+   "kar": [
+    "usucapio",
+    "Nemo plus iuris devren kazanmayı engeller; usucapio aslen kazandırdığı için bu engele takılmaz."
+   ],
+   "g": {
+    "roma": 33
+   }
+  },
+  {
+   "id": "nisbi-butlan",
+   "ad": "nisbi butlan",
+   "es": [
+    "nispi butlan",
+    "nisbî butlan"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Evlenmede bir eşin iradesini sakatlayan sebep yüzünden evliliğin mahkeme kararıyla iptali.",
+   "ise": "Yanılan, aldatılan ya da korkutulan eşi korur. O eş süresinde dava açmazsa evlilik sürer.",
+   "or": "Eşinin ağır ve bulaşıcı hastalığı gizlenerek evlendirilen kişinin iptal istemesi.",
+   "kar": [
+    "mutlak-butlan",
+    "Nisbi butlan bir eşi, mutlak butlan toplum düzenini korur."
+   ],
+   "g": {
+    "medeni": 2,
+    "borclar": 2
+   }
+  },
+  {
+   "id": "nisbi-hak",
+   "ad": "nisbi hak",
+   "es": [
+    "nispi hak",
+    "nisbî hak",
+    "nisbi hakkı",
+    "nisbi haklar",
+    "alacak hakkı",
+    "şahsi hak"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Yalnız belirli kişiye karşı ileri sürülebilen hak; tipik örneği alacak hakkıdır.",
+   "ise": "Alacaklı edimi yalnız borçlusundan isteyebilir, üçüncü kişiye kural olarak yöneltemez.",
+   "or": "Satıcı sana söz verdiği laptopu başkasına teslim etti: kural olarak laptopu alandan değil, satıcıdan hesap sorarsın.",
+   "kar": [
+    "mutlak-hak",
+    "Nisbi hakkın bir muhatabı vardır; mutlak hakkın muhatabı herkestir."
+   ],
+   "g": {
+    "medeni": 33,
+    "borclar": 9,
+    "roma": 14,
+    "thl": 10
+   }
+  },
+  {
    "id": "nomos",
    "ad": "nomos",
    "es": [],
@@ -2568,6 +5443,31 @@
    "g": {
     "ceza": 25,
     "hukuk-felsefesi": 1
+   }
+  },
+  {
+   "id": "odemezlik-defi",
+   "ad": "ödemezlik defi",
+   "es": [
+    "ödemezlik def'i",
+    "ödemezlik def’i",
+    "ödemezlik"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Karşılıklı borç yükleyen sözleşmede “sen kendi borcunu yerine getirmeden ben de getirmem” diyebilme hakkı.",
+   "ise": "Peşin güvenmek zorunda kalmanı önler. Borcu bitirmez, karşı taraf kendi edimini yapana ya da önerene kadar seni bekletir.",
+   "or": "Telefonu satan, parayı almadan telefonu vermeyebilir; alıcı da telefonu görmeden parayı vermeyebilir.",
+   "kar": [
+    "defi",
+    "Defi genel addır; ödemezlik defi, karşı edim gelene kadar süren geçici bir defidir."
+   ],
+   "m": "TBK 97",
+   "g": {
+    "medeni": 3,
+    "borclar": 14
    }
   },
   {
@@ -2613,6 +5513,146 @@
    }
   },
   {
+   "id": "olum-karinesi",
+   "ad": "ölüm karinesi",
+   "es": [],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Ölümüne kesin gözüyle bakılan bir olayda kaybolan kişinin, cesedi bulunmasa da ölmüş sayılması.",
+   "ise": "Mahkeme kararı beklenmez, en büyük mülki amirin emriyle kütüğe ölüm kaydı düşülür; miras açılır, evlilik biter. Aksi ispatlanabilir.",
+   "or": "Okyanusa düşen uçaktaki yolcunun bulunamaması.",
+   "kar": [
+    "gaiplik",
+    "Ölüm karinesinde ölüm kesin gibidir ve kaydı idare yapar; gaiplikte ölüm yalnız olasıdır ve mahkeme karar verir."
+   ],
+   "m": "TMK 31",
+   "g": {
+    "medeni": 75,
+    "roma": 2
+   }
+  },
+  {
+   "id": "olumlu-zarar",
+   "ad": "olumlu zarar",
+   "es": [
+    "olumlu zararı",
+    "müspet zarar",
+    "ifa çıkarı"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Sözleşme gereği gibi yerine getirilseydi alacaklının içinde olacağı durum ile şimdiki durumu arasındaki fark.",
+   "ise": "Sözleşmenin ayakta olduğu hâllerde istenir; ifa edilmemenin kaybını, kaçan kârı da içine alarak karşılar.",
+   "or": "100'e aldığın mal teslim edilmedi, piyasada 125 oldu: 25 olumlu zararındır.",
+   "kar": [
+    "olumsuz-zarar",
+    "Olumlu zarar “ifa edilseydi”, olumsuz zarar “bu sözleşmeye hiç güvenmeseydim” sorusunun cevabıdır."
+   ],
+   "g": {
+    "borclar": 51
+   }
+  },
+  {
+   "id": "olumsuz-zarar",
+   "ad": "olumsuz zarar",
+   "es": [
+    "olumsuz zararı",
+    "menfi zarar",
+    "güven zararı"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Sözleşmenin geçerliliğine ya da kurulacağına güvenmenin yol açtığı kayıp: boşa giden masraf, kaçan başka fırsat.",
+   "ise": "Sözleşme geçersizse ya da sözleşmeden dönülmüşse istenir; kişiyi görüşmeye hiç başlamamış gibi yapar.",
+   "or": "Ev alacaksın diye ekspertiz ve noter parası ödedin, satış geçersiz çıktı.",
+   "kar": [
+    "olumlu-zarar",
+    "Dönmede olumsuz zarar, sözleşme ayakta kalıp ifadan vazgeçilirse olumlu zarar istenir."
+   ],
+   "g": {
+    "medeni": 1,
+    "borclar": 127
+   }
+  },
+  {
+   "id": "onalim-sufa",
+   "ad": "önalım (şufa)",
+   "es": [
+    "önalım",
+    "şufa",
+    "şuf'a",
+    "önalım hakkı"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Taşınmaz üçüncü kişiye satılınca, hak sahibine onu öncelikle satın alma imkânı veren hak.",
+   "ise": "Paylı malda yabancının ortak olmasını önler. Kural olarak ancak satış yapılınca doğar, dava ile kullanılır ve hak sahibi alıcının yerine geçer.",
+   "or": "Kardeşinle ortak tarlan var; kardeşin payını komşuya satarsa payı aynı koşullarla sen alabilirsin.",
+   "kar": [
+    "alim-istira",
+    "Önalım için malikin malı başkasına satması gerekir; alım hakkında satış beklenmez, tek taraflı beyan yeter."
+   ],
+   "m": "TMK 732",
+   "g": {
+    "medeni": 20,
+    "borclar": 7
+   }
+  },
+  {
+   "id": "onama-icazet",
+   "ad": "onama (icazet)",
+   "es": [
+    "onama",
+    "icazet",
+    "onamaz",
+    "onarsa",
+    "onanır",
+    "onanma",
+    "onanmaz"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Eksik ya da yetkisiz yapılmış bir işlemi sonradan kabul etme.",
+   "ise": "Askıdaki işlemi yapıldığı andan itibaren geçerli kılar. Reddedilirse işlem kesin hükümsüz olur. Rıza işlemden önce verilirse buna izin denir.",
+   "or": "Kardeşin senin adına, sana sormadan bilet aldı; “iyi yapmışsın” dersin.",
+   "kar": [
+    "yetkisiz-temsil",
+    "Yetkisiz temsil sorunun adıdır; onama, temsil olunanın bu sorunu sonradan gidermesidir."
+   ],
+   "m": "TBK 46",
+   "g": {
+    "medeni": 11,
+    "borclar": 52,
+    "umumi": 11,
+    "idare": 3,
+    "roma": 6,
+    "hukuk-felsefesi": 1
+   }
+  },
+  {
+   "id": "oneriye-davet",
+   "ad": "öneriye davet",
+   "es": [
+    "icaba davet"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Kişinin bağlanma niyeti olmadan, karşı tarafı kendisine öneride bulunmaya çağırması.",
+   "ise": "“Kabul ettim” demek sözleşmeyi kurmaz; asıl öneri (icap) karşı taraftan gelir. Fiyatı gösterilerek sergilenen mal ise kural olarak öneridir.",
+   "or": "“Satılık ev, fiyat görüşülür” ilanı.",
+   "g": {
+    "borclar": 30
+   }
+  },
+  {
    "id": "opinio-juris",
    "ad": "opinio juris",
    "es": [],
@@ -2648,6 +5688,31 @@
    }
   },
   {
+   "id": "orta-hat",
+   "ad": "orta hat",
+   "es": [
+    "orta hatt",
+    "eşit uzaklık",
+    "eşit uzaklığ"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Her noktası iki devletin kıyısına aynı uzaklıkta olan sınır çizgisi.",
+   "ise": "Karasularında anlaşma yoksa kural budur; tarihi hak ya da özel durum başka çizgi gerektirebilir. Türkiye hakkaniyeti savunur.",
+   "or": "Aralarında 14 mil olan iki kıyıda sınır 7. milden geçer.",
+   "kar": [
+    "esas-hat",
+    "Orta hat iki devlet arasındaki sınırdır; esas hat ölçümün başladığı kıyı çizgisidir."
+   ],
+   "m": "BMDHS 15",
+   "g": {
+    "umumi": 8,
+    "genel-kamu": 1,
+    "deniz": 90
+   }
+  },
+  {
    "id": "orta-mali",
    "ad": "orta malı",
    "es": [
@@ -2665,6 +5730,52 @@
    ],
    "g": {
     "idare": 32
+   }
+  },
+  {
+   "id": "ortulu-bosluk",
+   "ad": "örtülü boşluk",
+   "es": [
+    "örtülü boşluğu"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Kanunda hüküm bulunması ama sözünün, olaya uygulanınca kuralın ruhuyla bağdaşmaması.",
+   "ise": "Hâkim hükmü o olaya uygulamayıp kuralı amacına göre daraltabilir ya da tamamlayabilir.",
+   "or": "“Araçla girilmez” parkına ambulansın girmesi: kural var ama bu olayı düşünmemiş.",
+   "kar": [
+    "gercek-olmayan-bosluk",
+    "Gerçek olmayan boşluk daha geniştir; yalnız beğenilmeyen, tatmin etmeyen çözümleri de içine alır."
+   ],
+   "g": {
+    "medeni": 7
+   }
+  },
+  {
+   "id": "oturma-hakki-sukna",
+   "ad": "oturma hakkı (sükna)",
+   "es": [
+    "oturma hakkı",
+    "sükna"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Başkasının evinde ya da evin bir bölümünde oturma hakkı veren kişisel irtifak.",
+   "ise": "Devredilemez, mirasçıya geçmez. Kiraya verip gelir elde etme yetkisi vermez.",
+   "or": "Dul kalan anneye evde ömür boyu oturma hakkı tanınması.",
+   "kar": [
+    "intifa",
+    "Oturma hakkı yalnız barınma sağlar; intifa ürün ve kira gelirini de kapsar."
+   ],
+   "m": "TMK 823",
+   "g": {
+    "medeni": 15,
+    "borclar": 6,
+    "roma": 13
    }
   },
   {
@@ -2754,6 +5865,29 @@
    }
   },
   {
+   "id": "parca-borcu",
+   "ad": "parça borcu",
+   "es": [
+    "parça borcunu",
+    "parça borcunda",
+    "ferden belirli"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Konusu tek ve belirli bir şey olan borç.",
+   "ise": "O şey yok olursa ifa imkânsızlaşır: borçlu sorumlu değilse kurtulur, sorumluysa tazminat öder.",
+   "or": "Dedenin imzaladığı o tek saatin satışı.",
+   "kar": [
+    "tur-borcu",
+    "Parça borcunda malın yok olması imkânsızlık doğurur; tür borcunda kural olarak doğurmaz."
+   ],
+   "g": {
+    "borclar": 10,
+    "hukuk-felsefesi": 5
+   }
+  },
+  {
    "id": "pareto-optimumu",
    "ad": "pareto optimumu",
    "es": [
@@ -2786,6 +5920,42 @@
    "g": {
     "maliye": 4,
     "hukuk-felsefesi": 16
+   }
+  },
+  {
+   "id": "patria-potestas",
+   "ad": "patria potestas",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Aile reisinin çocukları ve torunları üzerindeki, ölümüne kadar süren hâkimiyeti.",
+   "ise": "Çocuk ne kadar yaşlansa da kazandığı reisin olur. Reis isterse çocuğu bir işlemle (emancipatio) hâkimiyetinden çıkarabilir.",
+   "or": "Kırk yaşında evli oğulun aldığı evin babasının olması.",
+   "kar": [
+    "manus",
+    "Patria potestas çocuklar, manus evli kadın üzerindeki hâkimiyettir."
+   ],
+   "g": {
+    "roma": 11
+   }
+  },
+  {
+   "id": "peculium",
+   "ad": "peculium",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Aile reisinin köleye ya da aile evladına kullanması için ayırdığı mal topluluğu.",
+   "ise": "Mülkiyeti reiste kalır ama köle bununla iş yapar; alacaklıya reis bu miktar kadar sorumlu olur.",
+   "or": "Babanın “bununla ticaret yap” diye oğluna ayırdığı para.",
+   "kar": [
+    "munzam-dava",
+    "Peculium malın kendisi, munzam davalardan actio de peculio ise bu mal ölçüsünde açılan davadır."
+   ],
+   "g": {
+    "roma": 25
    }
   },
   {
@@ -2833,6 +6003,24 @@
    "g": {
     "genel-kamu": 1,
     "hukuk-felsefesi": 12
+   }
+  },
+  {
+   "id": "pignus",
+   "ad": "pignus",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Malın zilyetliğinin alacaklıya bırakıldığı rehin.",
+   "ise": "Borçlu malik kalır ama malı kullanamaz; alacaklı malı koruyup borç ödenince geri verir.",
+   "or": "Kolyeni borç ödenene kadar alacaklıya bırakmak.",
+   "kar": [
+    "hypotheca",
+    "Pignus'ta mal alacaklının elindedir; hypotheca'da borçluda kalır."
+   ],
+   "g": {
+    "roma": 41
    }
   },
   {
@@ -2896,6 +6084,27 @@
    }
   },
   {
+   "id": "praetor",
+   "ad": "praetor",
+   "es": [
+    "praetorlar"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Roma'da yargı işlerini yöneten, bir yıllığına seçilen yüksek görevli.",
+   "ise": "Hangi davanın görüleceğini belirler ve formula'yı yazar; kararı ise yargıç verir. Beyannamesiyle hukuku geliştirir.",
+   "or": "Yıl başında “hileye uğrayana dava vereceğim” diye ilan etmesi.",
+   "kar": [
+    "edictum",
+    "Praetor makamdır; edictum onun ilan ettiği programdır."
+   ],
+   "g": {
+    "roma": 318,
+    "genel-kamu": 1
+   }
+  },
+  {
    "id": "r-torsion",
    "ad": "rétorsion",
    "es": [
@@ -2931,6 +6140,34 @@
    ],
    "g": {
     "maliye": 12
+   }
+  },
+  {
+   "id": "re-sen",
+   "ad": "re'sen",
+   "es": [
+    "re’sen",
+    "resen"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Kimse istemeden, kendiliğinden (makamın harekete geçmesi).",
+   "ise": "Hâkimin taraf söylemese de dikkate alacağı konuları gösterir: kesin hükümsüzlük, hak düşürücü süre, itiraz gibi. Zamanaşımı bu gruba girmez.",
+   "or": "Hâkimin, kimse ileri sürmediği hâlde sözleşmenin şekil eksikliğini görüp hükümsüz sayması.",
+   "kar": [
+    "defi",
+    "Re'sen gözetilen konuda tarafın söylemesi gerekmez; defide mutlaka gerekir."
+   ],
+   "g": {
+    "medeni": 55,
+    "borclar": 46,
+    "idare": 9,
+    "roma": 3,
+    "ceza": 19,
+    "anayasa": 2,
+    "thl": 11
    }
   },
   {
@@ -2974,6 +6211,77 @@
    }
   },
   {
+   "id": "rehin",
+   "ad": "rehin",
+   "es": [
+    "rehn",
+    "rehni",
+    "rehne",
+    "rehnin",
+    "rehned",
+    "rehnet"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Alacağı güvenceye almak için belirli bir mal ya da hak üzerinde kurulan sınırlı ayni hak.",
+   "ise": "Borç ödenmezse mal paraya çevrilir ve rehinli alacaklı bedelden öncelikle alır. Alacak bitince rehin de biter.",
+   "or": "Altın bileziğini verip kuyumcudan borç almak.",
+   "kar": [
+    "ipotek",
+    "Rehin genel addır; ipotek taşınmaz üzerindeki, malın teslimini gerektirmeyen rehindir."
+   ],
+   "g": {
+    "medeni": 50,
+    "borclar": 37,
+    "umumi": 1,
+    "roma": 125,
+    "ceza": 3,
+    "deniz": 3,
+    "thl": 2
+   }
+  },
+  {
+   "id": "rei-vindicatio",
+   "ad": "rei vindicatio",
+   "es": [
+    "vindicatio"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Zilyet olmayan malikin, malı elinde tutan ama malik olmayan kişiye açtığı mülkiyet davası.",
+   "ise": "Malikliğin tespitini ve malın iadesini sağlar. Davacı mülkiyetini ispatlamak zorundadır.",
+   "or": "Çalınan atını pazarda bir yabancıda görüp geri istemek.",
+   "kar": [
+    "actio-publiciana",
+    "Rei vindicatio malikin, actio publiciana henüz malik olmamış iyi niyetli zilyedin davasıdır."
+   ],
+   "g": {
+    "roma": 136
+   }
+  },
+  {
+   "id": "replicatio",
+   "ad": "replicatio",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Davacının, davalının savunmasına (exceptio) karşı ileri sürdüğü cevap.",
+   "ise": "Savunmayı etkisiz bırakır. Örneğin satıp teslim eden malik “ben hâlâ malikim” derse alıcı “bana sattın ve teslim ettin” der.",
+   "or": "Tartışmada “ama” diyene “evet, ama sen de…” diye cevap vermek.",
+   "kar": [
+    "exceptio",
+    "Sıra şöyledir: davacı actio, davalı exceptio, davacı replicatio."
+   ],
+   "g": {
+    "roma": 35
+   }
+  },
+  {
    "id": "res-communis",
    "ad": "res communis",
    "es": [],
@@ -2990,6 +6298,71 @@
    "g": {
     "umumi": 9,
     "deniz": 1
+   }
+  },
+  {
+   "id": "res-mancipi",
+   "ad": "res mancipi",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Mülkiyeti ancak törenli işlemle geçen, tarım için önemli mallar: İtalya arazisi, köle, yük ve çekim hayvanı, köy irtifakları.",
+   "ise": "Klasik dönemde yalnız teslim edilirse ius civile mülkiyeti geçmez. Liste kapalıdır; Iustinianus ayrımı kaldırdı.",
+   "or": "At res mancipi'dir, saban ise değildir.",
+   "kar": [
+    "res-nec-mancipi",
+    "Res mancipi tören ister, res nec mancipi'ye teslim yeter."
+   ],
+   "g": {
+    "roma": 107
+   }
+  },
+  {
+   "id": "res-nec-mancipi",
+   "ad": "res nec mancipi",
+   "es": [
+    "nec mancipi"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Res mancipi listesinde yer almayan bütün mallar: para, eşya, çömlek, koyun gibi.",
+   "ise": "Geçerli bir sebeple yapılan yalın teslim (traditio) mülkiyeti hemen geçirir.",
+   "or": "Pazardan çömlek alıp eve götürmek.",
+   "kar": [
+    "res-mancipi",
+    "Listede varsa res mancipi, yoksa ne kadar değerli olursa olsun res nec mancipi'dir."
+   ],
+   "g": {
+    "roma": 34
+   }
+  },
+  {
+   "id": "rucu",
+   "ad": "rücu",
+   "es": [
+    "rücû",
+    "rücu hakkı"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Başkasının da sorumlu olduğu borcu ödeyen kişinin, ödediğini asıl sorumludan ya da öteki borçlulardan istemesi.",
+   "ise": "Yükü sonunda gerçek sorumlulara, payları oranında dağıtır. Önce zarar gören tatmin edilir, sonra sorumlular aralarında hesaplaşır.",
+   "or": "Üç arkadaş camı kırdınız, hepsini sen ödedin; ikisinden paylarını istersin.",
+   "kar": [
+    "muteselsil",
+    "Müteselsillik alacaklıya karşı dış ilişkidir; rücu borçlular arasındaki iç hesaplaşmadır."
+   ],
+   "m": "TBK 62",
+   "g": {
+    "medeni": 10,
+    "borclar": 102,
+    "idare": 16,
+    "roma": 2,
+    "ceza": 5
    }
   },
   {
@@ -3075,6 +6448,58 @@
    }
   },
   {
+   "id": "saik-yanilmasi",
+   "ad": "saik yanılması",
+   "es": [
+    "saik hatası",
+    "saikte yanılma",
+    "saikte hata"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Kişinin beyanında değil, onu bu işleme iten iç sebepte (saikte) yanılması.",
+   "ise": "Kural olarak sözleşmeyi iptal ettirmez. Ancak sebep, iş ilişkilerindeki dürüstlüğe göre sözleşmenin temeliyse ve karşı taraf bunu bilebiliyorsa esaslı sayılır.",
+   "or": "Tayinin çıkacak sanıp Ankara'da ev kiraladın, tayin çıkmadı.",
+   "kar": [
+    "esasli-yanilma",
+    "Saik “neden yaptım?” sorusundadır; esaslı yanılma çoğunlukla “ne yaptım?” sorusundadır."
+   ],
+   "m": "TBK 32",
+   "g": {
+    "borclar": 20,
+    "roma": 5
+   }
+  },
+  {
+   "id": "sebepsiz-zenginlesme",
+   "ad": "sebepsiz zenginleşme",
+   "es": [
+    "sebepsiz zenginleş",
+    "haksız iktisap"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Haklı bir sebep olmadan bir kişinin malvarlığının başkasının aleyhine artması.",
+   "ise": "Zenginleşen, aldığını geri vermekle yükümlü olur. Başka bir dava yolu (sözleşme, mülkiyet) yoksa başvurulan son çaredir.",
+   "or": "Yanlış IBAN'a gönderilen parayı alan kişinin iade borcu.",
+   "kar": [
+    "istihkak-davasi",
+    "Sebepsiz zenginleşmede şey artık karşı tarafındır, iadesi borçtur; istihkakta mal hâlâ senindir."
+   ],
+   "m": "TBK 77",
+   "g": {
+    "medeni": 15,
+    "borclar": 124,
+    "umumi": 2,
+    "roma": 5
+   }
+  },
+  {
    "id": "self-determinasyon",
    "ad": "self-determinasyon",
    "es": [
@@ -3151,6 +6576,33 @@
    }
   },
   {
+   "id": "serh",
+   "ad": "şerh",
+   "es": [
+    "tapuya şerh"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Bir kaydın yanına düşülen not. Medenide kişisel hakkın tapu kütüğüne yazılması; Roma'da hukuk metninin açıklaması.",
+   "ise": "Tapuya şerh edilen kira, önalım, alım gibi haklar taşınmazı sonradan alan kişiye karşı da ileri sürülebilir.",
+   "or": "Kira sözleşmen tapuya şerhli; ev satılsa da yeni malik onu bilmiyordum diyemez.",
+   "kar": [
+    "tescil",
+    "Tescil ayni hakkı kurar ya da geçirir; şerh kişisel hakkı güçlendirir, yeni malike karşı da korur."
+   ],
+   "m": "TMK 1009",
+   "g": {
+    "medeni": 65,
+    "borclar": 9,
+    "roma": 9,
+    "genel-kamu": 1,
+    "deniz": 1,
+    "thl": 6
+   }
+  },
+  {
    "id": "serik",
    "ad": "şerik",
    "es": [],
@@ -3189,6 +6641,28 @@
    "g": {
     "anayasa": 1,
     "thl": 49
+   }
+  },
+  {
+   "id": "sinirli-ehliyetsiz",
+   "ad": "sınırlı ehliyetsiz",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Ayırt etme gücü olan küçük ya da kısıtlı.",
+   "ise": "Borç altına girmek için yasal temsilcisinin rızası gerekir. Karşılıksız kazanmada ve kişiye sıkı bağlı haklarda tek başına davranır; haksız fiilinden sorumludur.",
+   "or": "16 yaşındaki lise öğrencisi: hediye alabilir, taksitle telefon alamaz.",
+   "kar": [
+    "tam-ehliyetsiz",
+    "Sınırlı ehliyetsizin ayırt etme gücü vardır, işlemi rızayla geçerli olur; tam ehliyetsizde bu güç yoktur."
+   ],
+   "m": "TMK 16",
+   "g": {
+    "medeni": 49,
+    "borclar": 1,
+    "hukuk-felsefesi": 3
    }
   },
   {
@@ -3360,6 +6834,44 @@
    }
   },
   {
+   "id": "stipulatio",
+   "ad": "stipulatio",
+   "es": [
+    "stipulationes"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Belirli sözlerle sorulan soruya aynı sözle cevap verilerek kurulan sözlü borç sözleşmesi.",
+   "ise": "Neredeyse her konuda bağlayıcı söz vermeyi sağlardı. Sözler söylenmezse işlem geçersizdi; borç tek taraflıdır.",
+   "or": "“100 vermeyi vaat ediyor musun?” “Vaat ediyorum.”",
+   "kar": [
+    "mancipatio",
+    "Stipulatio borç doğurur; mancipatio mülkiyeti geçirir."
+   ],
+   "g": {
+    "roma": 68
+   }
+  },
+  {
+   "id": "sui-iuris",
+   "ad": "sui iuris",
+   "es": [],
+   "d": [
+    "roma"
+   ],
+   "ne": "Hiçbir aile reisinin hâkimiyeti altında olmayan kişi.",
+   "ise": "Kendi malvarlığına sahip olabilir. Yaşı önemli değildir: babası ölmüş bebek sui iuris'tir ama vasisi olur.",
+   "or": "Babası ve dedesi ölmüş on yaşındaki çocuk.",
+   "kar": [
+    "alieni-iuris",
+    "Sui iuris kendi hukukuna, alieni iuris başkasının hâkimiyetine bağlıdır."
+   ],
+   "g": {
+    "roma": 101
+   }
+  },
+  {
    "id": "tahsis",
    "ad": "tahsis",
    "es": [],
@@ -3378,6 +6890,70 @@
     "anayasa": 2,
     "deniz": 30,
     "thl": 10
+   }
+  },
+  {
+   "id": "tahvil",
+   "ad": "tahvil",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Özel hukukta geçersiz bir işlemin, şartlarını taşıdığı başka bir geçerli işleme çevrilmesi. (Maliyede: devletin borçlanma senedi.)",
+   "ise": "Tarafların amacını kurtarır. Geçersizliği bilselerdi öteki işlemi istemiş olacakları kabul edilebilmelidir.",
+   "or": "Noterde yapılan geçersiz ev satışını, geçerli bir satış vaadi saymak.",
+   "kar": [
+    "kismi-hukumsuzluk",
+    "Tahvilde işlemin türü değişir; kısmi hükümsüzlükte işlem aynı kalır, yalnız sakat hükmü düşer."
+   ],
+   "g": {
+    "medeni": 23,
+    "borclar": 13
+   }
+  },
+  {
+   "id": "takas",
+   "ad": "takas",
+   "es": [],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Birbirine aynı türden borcu olan iki kişiden birinin beyanıyla borçların, az olanı kadar sona ermesi.",
+   "ise": "Paranın gidip gelmesini önler, alacağı da güvenceler. Karşı tarafın kabulü gerekmez, beyanın ona ulaşması yeter.",
+   "or": "Sen Ali'ye 300, Ali sana 200 lira borçlu; “takas ediyorum” dersin, 100 lira kalır.",
+   "kar": [
+    "ibra",
+    "Takasta iki borç karşılıklı kapanır; ibrada alacaklı karşılık almadan vazgeçebilir."
+   ],
+   "m": "TBK 139",
+   "g": {
+    "borclar": 98,
+    "maliye": 7,
+    "roma": 1,
+    "ceza": 1
+   }
+  },
+  {
+   "id": "takimada-devleti",
+   "ad": "takımada devleti",
+   "es": [
+    "takımada devletinin",
+    "takımada"
+   ],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Bütün ülkesi adalardan oluşan devlet; takımada, birbirine sıkıca bağlı ada topluluğudur.",
+   "ise": "En dıştaki adaları birleştiren hat çizip içerideki sularda egemenlik kurabilir. Anakarası olan devlet bu hattı çizemez.",
+   "or": "Endonezya ve Filipinler; Yunanistan'ın ise anakarası vardır.",
+   "kar": [
+    "duz-esas-hat",
+    "Takımada hattını yalnız takımada devleti çizer; düz esas hattı şartları varsa her kıyı devleti çizebilir."
+   ],
+   "m": "BMDHS 46",
+   "g": {
+    "deniz": 185
    }
   },
   {
@@ -3445,6 +7021,26 @@
    }
   },
   {
+   "id": "tam-ehliyetsiz",
+   "ad": "tam ehliyetsiz",
+   "es": [],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Ayırt etme gücü bulunmayan kişi.",
+   "ise": "Yaptığı işlemler kural olarak kesin hükümsüzdür; sonradan verilen rıza da kurtarmaz. İşlemlerini yasal temsilcisi yapar.",
+   "or": "Üç yaşındaki çocuğun oyuncağını “satması”.",
+   "kar": [
+    "sinirli-ehliyetsiz",
+    "Tam ehliyetsizin işlemi hükümsüzdür; sınırlı ehliyetsizinki rızayı bekler, yani askıdadır."
+   ],
+   "m": "TMK 15",
+   "g": {
+    "medeni": 47,
+    "borclar": 1
+   }
+  },
+  {
    "id": "tam-yargi-davasi",
    "ad": "tam yargı davası",
    "es": [
@@ -3496,6 +7092,50 @@
    "or": "Bayrağa saygısızlık için resmen özür dilenmesi.",
    "g": {
     "umumi": 2
+   }
+  },
+  {
+   "id": "tasarruf-islemi",
+   "ad": "tasarruf işlemi",
+   "es": [
+    "tasarruf işlem",
+    "tasarrufi işlem"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Bir hakkı doğrudan devreden, sınırlayan, değiştiren ya da sona erdiren işlem.",
+   "ise": "Etkisi hemen malvarlığında görülür. Yapanın tasarruf yetkisi olmalıdır; yoksa hak kural olarak geçmez.",
+   "or": "Sattığın bisikleti alıcıya teslim edip mülkiyetini geçirmek.",
+   "kar": [
+    "borclandirici-islem",
+    "Borçlandırıcı işlem “vereceğim” sözüdür; tasarruf işlemi vermenin kendisidir."
+   ],
+   "g": {
+    "medeni": 9,
+    "borclar": 9,
+    "roma": 13
+   }
+  },
+  {
+   "id": "tasinmaz-yuku",
+   "ad": "taşınmaz yükü",
+   "es": [],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Taşınmaz malikini, o taşınmazla sorumlu olmak üzere başkasına bir şey vermek ya da yapmakla yükümlü kılan ayni hak.",
+   "ise": "Malik değişince yeni malik borçlu olur. Alacaklı, borcu taşınmazın değerinden alabilir.",
+   "or": "Bahçenin sahibi kim olursa olsun komşuya her yıl zeytin verecek olması.",
+   "kar": [
+    "irtifak",
+    "Taşınmaz yükü yapma ya da verme borcu doğurur; irtifak yalnız katlanma ya da kaçınma."
+   ],
+   "m": "TMK 839",
+   "g": {
+    "medeni": 14
    }
   },
   {
@@ -3603,6 +7243,31 @@
    }
   },
   {
+   "id": "temerrut",
+   "ad": "temerrüt",
+   "es": [
+    "temerrüd",
+    "mütemerrit"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Borçlunun istenebilir hâle gelmiş borcunu ödemeyip hukuken gecikmiş sayılması; alacaklı da haksız yere ifayı kabul etmezse temerrüde düşer.",
+   "ise": "Gecikmenin sonuçlarını başlatır: temerrüt faizi, gecikme tazminatı, kazadan sorumluluk, gerekirse dönme. Kural olarak borcun muaccel olması ve ihtar gerekir.",
+   "or": "Borcunu isteyen mesajı aldın ama ödemedin: artık yalnız borçlu değil, temerrütte bir borçlusun.",
+   "kar": [
+    "muaccel",
+    "Muacceliyet borcun istenebilir olmasıdır; temerrüt, istenmesine rağmen ödenmemesinin doğurduğu durumdur."
+   ],
+   "m": "TBK 117",
+   "g": {
+    "medeni": 3,
+    "borclar": 264,
+    "idare": 1,
+    "hukuk-felsefesi": 1
+   }
+  },
+  {
    "id": "temsili-vekalet",
    "ad": "temsili vekâlet",
    "es": [
@@ -3665,6 +7330,31 @@
    }
   },
   {
+   "id": "tescil",
+   "ad": "tescil",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Bir hakkın ya da durumun resmî kütüğe kaydedilmesi; özellikle tapuya yazım.",
+   "ise": "Taşınmazda mülkiyet kural olarak sözleşmeyle değil tescille geçer. Dernek, vakıf ya da gemi gibi başka sicillerde de kullanılır.",
+   "or": "Noter ya da tapu önünde anlaşmak yetmez; adın kütüğe yazılınca ev senin olur.",
+   "kar": [
+    "serh",
+    "Tescil ayni hakkı kurar ya da geçirir; şerh kişisel hakkı güçlendirip yeni malike karşı da korur."
+   ],
+   "g": {
+    "medeni": 143,
+    "borclar": 114,
+    "umumi": 27,
+    "idare": 5,
+    "anayasa": 1,
+    "deniz": 6,
+    "thl": 1
+   }
+  },
+  {
    "id": "tesebbus",
    "ad": "teşebbüs",
    "es": [],
@@ -3687,6 +7377,28 @@
     "anayasa": 2,
     "hukuk-felsefesi": 1,
     "thl": 5
+   }
+  },
+  {
+   "id": "tevdi",
+   "ad": "tevdi",
+   "es": [
+    "tevdii",
+    "tevdi yeri"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Alacaklı haksız yere almadığında borçlunun borçlandığı şeyi mahkemenin belirlediği yere bırakması.",
+   "ise": "Borçlu alacaklının inadı yüzünden borçlu kalmaz; tevdiyle borcundan kurtulur.",
+   "or": "Ev sahibi kirayı almayı reddediyor; parayı mahkemenin gösterdiği hesaba yatırırsın.",
+   "kar": [
+    "ifa",
+    "İfada edim alacaklıya verilir; tevdide alacaklı kaçındığı için onun yerine bir yere bırakılır."
+   ],
+   "m": "TBK 107",
+   "g": {
+    "borclar": 46
    }
   },
   {
@@ -3750,6 +7462,70 @@
    }
   },
   {
+   "id": "traditio",
+   "ad": "traditio",
+   "es": [
+    "traditiones"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Mülkiyeti geçirmek için malın geçerli bir sebebe dayanarak teslim edilmesi.",
+   "ise": "Res nec mancipi'de mülkiyeti hemen geçirir. Klasik dönemde res mancipi'de yetmez; alıcı praetorca korunur, usucapio'yla malik olur.",
+   "or": "Çömlekçinin sattığı çömleği alıcının eline vermesi.",
+   "kar": [
+    "mancipatio",
+    "Traditio satış gibi geçerli sebebe bağlıdır (illi); mancipatio sebepten bağımsızdır (mücerret)."
+   ],
+   "g": {
+    "roma": 174
+   }
+  },
+  {
+   "id": "transit-gecis",
+   "ad": "transit geçiş",
+   "es": [],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Uluslararası seyre açık boğazlarda gemi ve uçakların kesintisiz ve hızlı geçiş hakkı.",
+   "ise": "Boğaz devleti geçişi durduramaz ve askıya alamaz. Montrö'nün uygulandığı Türk Boğazları'nda geçerli değildir.",
+   "or": "Karasularıyla kaplı uluslararası bir boğazdan denizaltının dalmış hâlde geçmesi.",
+   "kar": [
+    "zararsiz-gecis",
+    "Transit geçiş uçakları da kapsar ve askıya alınamaz; zararsız geçişte uçağın hakkı yoktur."
+   ],
+   "m": "BMDHS 38",
+   "g": {
+    "deniz": 104
+   }
+  },
+  {
+   "id": "tur-borcu",
+   "ad": "tür borcu",
+   "es": [
+    "tür borcunu",
+    "tür borcunda",
+    "cins borcu",
+    "çeşit borcu",
+    "nev'i borcu"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Konusu tek tek değil, türü ve miktarıyla belirlenen borç.",
+   "ise": "Eldeki mal yok olsa da borçlu kurtulmaz, aynı türden bulup vermelidir. Seçilen mal ortalama nitelikten aşağı olamaz.",
+   "or": "“On kilo pirinç” borcu: çuvalın yansa bile pirinç bulursun.",
+   "kar": [
+    "parca-borcu",
+    "Tür borcunda “bunlardan bir tane”, parça borcunda “tam bu” borçlanılır."
+   ],
+   "m": "TBK 86",
+   "g": {
+    "borclar": 21
+   }
+  },
+  {
    "id": "uniter-devlet",
    "ad": "üniter devlet",
    "es": [
@@ -3768,6 +7544,26 @@
    "g": {
     "idare": 2,
     "anayasa": 156
+   }
+  },
+  {
+   "id": "usucapio",
+   "ad": "usucapio",
+   "es": [
+    "usucapiones"
+   ],
+   "d": [
+    "roma"
+   ],
+   "ne": "Bir malı belirli süre, iyi niyetle ve haklı sebeple elinde tutarak malik olma.",
+   "ise": "Devredenin malik olmaması ya da yanlış devir şekli gibi eksiği zamanla giderir. Çalıntı mal bu yolla kazanılamaz.",
+   "or": "Klasik dönemde köleyi bir yıl, tarlayı iki yıl elinde tutan iyi niyetli alıcı.",
+   "kar": [
+    "zamanasimi",
+    "Usucapio süreyle mülkiyet kazandırır; borçlardaki zamanaşımı alacağın zorla istenmesini engeller."
+   ],
+   "g": {
+    "roma": 122
    }
   },
   {
@@ -3825,6 +7621,71 @@
    }
   },
   {
+   "id": "vasi",
+   "ad": "vasi",
+   "es": [
+    "vasinin",
+    "vasisi",
+    "vasisini",
+    "vasisinin",
+    "vasisiyle",
+    "vasisine",
+    "vasisiz",
+    "vasiye",
+    "vasiyi",
+    "vasidir",
+    "vasiyle",
+    "vasiler",
+    "vasiden",
+    "vasilik"
+   ],
+   "d": [
+    "medeni",
+    "roma"
+   ],
+   "ne": "Velayet altında olmayan küçüğü ya da kısıtlıyı koruyan, malını yöneten ve onu temsil eden kişi.",
+   "ise": "Vesayet altındakinin işlemlerine izin verir ya da onun adına yapar, mahkemece denetlenir. Roma'da küçüğün işlemine auctoritas ile katılırdı.",
+   "or": "Anne babası ölen çocuğa mahkemenin amcasını vasi ataması.",
+   "kar": [
+    "kayyim",
+    "Vasi kişinin genel koruyucusudur; kayyım belirli bir iş ya da malvarlığı için atanır."
+   ],
+   "tam": 1,
+   "g": {
+    "medeni": 30,
+    "borclar": 1,
+    "idare": 2,
+    "roma": 110,
+    "thl": 1
+   }
+  },
+  {
+   "id": "vekaletsiz-is-gorme",
+   "ad": "vekâletsiz iş görme",
+   "es": [
+    "vekaletsiz iş görme",
+    "vekâletsiz iş gören",
+    "vekâletsiz iş"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Yetkisi ya da görevi olmadan başkasının işini görme.",
+   "ise": "İş sahibinin yararına yapıldıysa gören masraflarını ister. Kendi çıkarına yapıldıysa elde ettiği kazancı iş sahibine vermek zorunda kalabilir.",
+   "or": "Tatildeki komşunun patlayan borusunu tamir ettirip parasını ondan istemek.",
+   "kar": [
+    "yetkisiz-temsil",
+    "Yetkisiz temsil başkası adına sözleşme yapmaktır; vekâletsiz iş görme her türlü iş olabilir ve iki kişi arasındaki iç ilişkidir."
+   ],
+   "m": "TBK 526",
+   "g": {
+    "medeni": 8,
+    "borclar": 14,
+    "roma": 1
+   }
+  },
+  {
    "id": "vesayet",
    "ad": "vesayet",
    "es": [
@@ -3850,6 +7711,23 @@
     "idare": 206,
     "roma": 22,
     "anayasa": 16
+   }
+  },
+  {
+   "id": "yansima-zarar",
+   "ad": "yansıma zarar",
+   "es": [
+    "yansıma zararı",
+    "yansıma yoluyla zarar"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Doğrudan zarar görenin yakını ya da ilişkide olduğu kişinin, bu yüzden dolaylı uğradığı zarar.",
+   "ise": "Kural olarak istenemez, çünkü sorumluluk sınırsız büyürdü. İstisna: ölenin desteğinden yoksun kalanlar, kanun izin verdiği için tazminat ister.",
+   "or": "Şarkıcı yaralandı; konser iptal olunca gelir kaybeden organizatörün zararı.",
+   "g": {
+    "borclar": 35
    }
   },
   {
@@ -3932,6 +7810,88 @@
    }
   },
   {
+   "id": "yasal-danisman",
+   "ad": "yasal danışman",
+   "es": [
+    "yasal danışmanlık",
+    "yasal danışmanlığ",
+    "oy danışmanlığı",
+    "oy danışmanı"
+   ],
+   "d": [
+    "medeni"
+   ],
+   "ne": "Kısıtlanması için yeterli sebep olmayan ama korunması gereken ergine, belirli işlerde yardım için atanan kişi.",
+   "ise": "Kanunda sayılan önemli işlemlerde (taşınmaz satışı, kefalet gibi) onun görüşü aranır; öteki işlerini kişi kendisi yapar.",
+   "or": "Kolay kandırılan yaşlı kişinin evini satarken danışmanının görüşünü alması.",
+   "kar": [
+    "vasi",
+    "Vasi temsil eder; oy danışmanı temsil etmez, kişinin işlemine katılır."
+   ],
+   "m": "TMK 429",
+   "g": {
+    "medeni": 17
+   }
+  },
+  {
+   "id": "yenileme-tecdit",
+   "ad": "yenileme (tecdit)",
+   "es": [
+    "tecdit",
+    "borcun yenilenmesi",
+    "yenileme sözleşmesi",
+    "yenileme kastı",
+    "yenileme iradesi",
+    "yenileme değildir",
+    "yenileme sayılmaz",
+    "yenileme 133",
+    "yenileme (133)",
+    "yenilemenin"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Tarafların eski borcu, yerine yeni bir borç koyarak sona erdirmesi.",
+   "ise": "Eski borçla birlikte onun kefili, rehni ve savunmaları da düşer. Tarafların yenileme isteği açık olmalıdır; yalnız yeni senet vermek yetmez.",
+   "or": "Araba bedeli borcunu bitirip aynı tutarı “ödünç borcu” olarak yeniden kurmak.",
+   "kar": [
+    "ibra",
+    "Yenilemede eski borcun yerine yenisi gelir; ibrada borç silinir, yerine bir şey konmaz."
+   ],
+   "m": "TBK 133",
+   "tam": 1,
+   "g": {
+    "borclar": 16,
+    "anayasa": 1
+   }
+  },
+  {
+   "id": "yenilik-doguran-hak",
+   "ad": "yenilik doğuran hak",
+   "es": [
+    "yenilik doğuran",
+    "yenilik doğurucu",
+    "yenilik doğuran hakkı",
+    "inşai hak"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Sahibinin tek taraflı iradesiyle bir hukuki ilişkiyi kurabildiği, değiştirebildiği ya da bitirebildiği hak.",
+   "ise": "Karşı tarafın kabulü gerekmez. Bir kez kullanılınca tükenir, kural olarak şarta bağlanamaz ve geri alınamaz.",
+   "or": "Aldatıldığını öğrenen alıcının “sözleşmeyi iptal ediyorum” demesi.",
+   "kar": [
+    "nisbi-hak",
+    "Alacaklı borçludan bir davranış bekler; yenilik doğuran hak sahibi sonucu kendi beyanıyla yaratır."
+   ],
+   "g": {
+    "medeni": 46,
+    "borclar": 17,
+    "roma": 1
+   }
+  },
+  {
    "id": "yerinden-yonetim",
    "ad": "yerinden yönetim",
    "es": [
@@ -3997,6 +7957,81 @@
    }
   },
   {
+   "id": "yetkisiz-temsil",
+   "ad": "yetkisiz temsil",
+   "es": [
+    "yetkisiz temsilci"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Kişinin yetkisi olmadan başkasının adına işlem yapması.",
+   "ise": "İşlem temsil olunan onayana kadar askıdadır. Onamazsa hükümsüz kalır ve yetkisiz temsilci karşı tarafın olumsuz zararını öder.",
+   "or": "Ev arkadaşının, haberin yokken senin adına dergi aboneliği yapması.",
+   "kar": [
+    "onama-icazet",
+    "Yetkisiz temsil sorundur; onama, temsil olunanın işlemi sonradan üstlenip sorunu gidermesidir."
+   ],
+   "m": "TBK 46",
+   "g": {
+    "medeni": 2,
+    "borclar": 44,
+    "roma": 1
+   }
+  },
+  {
+   "id": "yokluk",
+   "ad": "yokluk",
+   "es": [],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Kurucu unsuru eksik olduğu için işlemin hukuken hiç doğmamış sayılması.",
+   "ise": "Ortada düzeltilecek ya da iptal edilecek işlem yoktur; bunu herkes her zaman ileri sürebilir.",
+   "or": "Evlendirme memuru yerine bir arkadaşın önünde “evet” demek evlilik doğurmaz.",
+   "kar": [
+    "butlan",
+    "Yoklukta işlem hiç kurulmamıştır; butlanda kurulmuş ama baştan geçersizdir."
+   ],
+   "g": {
+    "medeni": 26,
+    "borclar": 27,
+    "umumi": 3,
+    "idare": 2,
+    "roma": 4,
+    "genel-kamu": 2,
+    "hukuk-felsefesi": 2
+   }
+  },
+  {
+   "id": "yolsuz-tescil",
+   "ad": "yolsuz tescil",
+   "es": [
+    "yolsuz kayıt",
+    "yolsuz kayd"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Geçerli bir hukuki sebebe dayanmayan, gerçek hak durumunu yansıtmayan tapu kaydı.",
+   "ise": "Gerçek malik düzeltme davası açabilir. Ama kayda iyiniyetle güvenerek hak kazanan üçüncü kişi korunur.",
+   "or": "Sahte vekâletle satılan evin tapuda başkasının adına yazılması.",
+   "kar": [
+    "tescil",
+    "Tescil geçerli sebebe dayanırsa hakkı geçirir; yolsuz tescil adını yazdırana hak kazandırmaz."
+   ],
+   "m": "TMK 1024",
+   "g": {
+    "medeni": 35,
+    "borclar": 7
+   }
+  },
+  {
    "id": "yuce-divan",
    "ad": "yüce divan",
    "es": [],
@@ -4011,6 +8046,112 @@
     "idare": 23,
     "ceza": 6,
     "anayasa": 46
+   }
+  },
+  {
+   "id": "zamanasimi",
+   "ad": "zamanaşımı",
+   "es": [
+    "zaman aşımı"
+   ],
+   "d": [
+    "medeni",
+    "borclar"
+   ],
+   "ne": "Kanundaki sürenin geçmesiyle alacağın dava yoluyla zorla alınamaz hâle gelmesi. (Ceza ve eşya hukukunda sürenin sonucu farklıdır.)",
+   "ise": "Borçlu ileri sürerse dava reddedilir. Borç yok olmaz: borçlu yine de öderse geri isteyemez. Süre durabilir ve kesilebilir.",
+   "or": "On bir yıl önce verdiğin borcu istiyorsun; arkadaşın “süre doldu” derse alamazsın.",
+   "kar": [
+    "hak-dusurucu-sure",
+    "Zamanaşımını borçlu söylemelidir; hak düşürücü süreyi hâkim kendiliğinden dikkate alır."
+   ],
+   "m": "TBK 146",
+   "g": {
+    "medeni": 110,
+    "borclar": 170,
+    "umumi": 15,
+    "idare": 19,
+    "roma": 26,
+    "ceza": 44,
+    "genel-kamu": 4,
+    "anayasa": 8,
+    "hukuk-felsefesi": 39,
+    "thl": 10
+   }
+  },
+  {
+   "id": "zapt",
+   "ad": "zapt",
+   "es": [
+    "zapttan sorumluluk",
+    "evictio"
+   ],
+   "d": [
+    "borclar",
+    "roma"
+   ],
+   "ne": "Satılan malın, üçüncü kişinin üstün hakkı yüzünden alıcının elinden alınması. (Denizde: gemiye ya da mala el koyma.)",
+   "ise": "Satıcı alıcıya karşı sorumlu olur, bedeli ve zararı öder. Roma'da alıcı bunun için actio empti açar.",
+   "or": "Aldığın ikinci el bisikletin çalıntı çıkması ve gerçek sahibinin geri alması.",
+   "kar": [
+    "ayip",
+    "Zapt hukuki, ayıp maddi eksikliktir."
+   ],
+   "g": {
+    "borclar": 2,
+    "umumi": 1,
+    "roma": 20,
+    "deniz": 3
+   }
+  },
+  {
+   "id": "zararsiz-gecis",
+   "ad": "zararsız geçiş",
+   "es": [],
+   "d": [
+    "deniz"
+   ],
+   "ne": "Yabancı geminin, kıyı devletinin barışını, düzenini ve güvenliğini bozmadan karasularından durmadan ve hızla geçmesi.",
+   "ise": "Egemenlik ile seyir serbestliğini dengeler. Denizaltı su üstünde geçer; kıyı devleti güvenlik için geçici olarak askıya alabilir.",
+   "or": "Yük gemisinin hiçbir yere uğramadan karasularından geçip gitmesi.",
+   "kar": [
+    "transit-gecis",
+    "Zararsız geçiş askıya alınabilir, denizaltı yüzeyde geçer; transit geçiş askıya alınamaz, denizaltı dalmış geçebilir."
+   ],
+   "m": "BMDHS 17",
+   "g": {
+    "umumi": 4,
+    "deniz": 179
+   }
+  },
+  {
+   "id": "zilyet",
+   "ad": "zilyet",
+   "es": [
+    "zilyed",
+    "zilyetlik",
+    "zilyedlik"
+   ],
+   "d": [
+    "medeni",
+    "borclar",
+    "roma"
+   ],
+   "ne": "Bir malı fiilen elinde, egemenliğinde bulunduran kişi; sahibi olması gerekmez.",
+   "ise": "Fiilî hâkimiyet hukukça korunur, taşınırda mülkiyete karine olur ve iyiniyetli kazanımın temelidir. Roma'da kendi malı gibi tutma niyeti de aranır.",
+   "or": "Kütüphane kitabı sende: malik kütüphane, zilyet sensin.",
+   "kar": [
+    "detentio",
+    "Zilyet malı kendisi için tutma niyetiyle elinde bulundurur; Roma'da detentor'da bu niyet yoktur ve kural olarak korunmaz."
+   ],
+   "m": "TMK 973",
+   "g": {
+    "medeni": 134,
+    "borclar": 22,
+    "umumi": 9,
+    "roma": 355,
+    "ceza": 58,
+    "deniz": 1
    }
   },
   {
@@ -4076,6 +8217,33 @@
    "m": "TCK 43",
    "g": {
     "ceza": 9
+   }
+  },
+  {
+   "id": "zit-anlam",
+   "ad": "zıt anlam",
+   "es": [
+    "zıt anlamıyla",
+    "zıt anlamı",
+    "mefhum-ı muhalif",
+    "mefhumu muhalif",
+    "zıt yorum"
+   ],
+   "d": [
+    "medeni",
+    "deniz"
+   ],
+   "ne": "Kural belirli bir durumu düzenliyorsa, söz edilmeyen durumda tersinin geçerli olduğu sonucuna varma (mefhum-ı muhalif).",
+   "ise": "Boşluk var mı yok mu anlamaya yarar: kanun bilerek susmuşsa kural genişletilmez.",
+   "or": "“18 yaşından küçükler giremez” tabelası, 18 ve üstünün girebileceğini söyler.",
+   "kar": [
+    "kiyas",
+    "Zıt anlam ters sonuç çıkarır, kıyas aynı sonucu benzer duruma taşır."
+   ],
+   "g": {
+    "medeni": 22,
+    "anayasa": 1,
+    "deniz": 8
    }
   },
   {
