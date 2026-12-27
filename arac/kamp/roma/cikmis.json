@@ -1005,6 +1005,767 @@
    ]
   },
   {
+   "id": "p3_06",
+   "ko": "d3",
+   "dk": "d3/b3",
+   "ad": "Baba mı, dede mi hâkim?",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Marcus, Publius, Servius, Quintus",
+   "s": "Dört kişinin hak ehliyetini belirleyip gerekçelendiriniz. (Ölçüt: Var = üç status tam; Sınırlı = hür, ama vatandaşlık ya da aile durumu eksik; Yok = hür değil ya da doğmamış.)",
+   "adim": [
+    {
+     "b": "Marcus: Sınırlı, alieni iuris",
+     "x": "Hür ve vatandaştır, ama paterfamilias’ı sağdır. Patria potestas yaşla, evlilikle ya da görevle bitmez.",
+     "o": 1
+    },
+    {
+     "b": "Marcus’un görevi neyi değiştirmez?",
+     "x": "Quaestor’luk kamu hukukuna aittir. Oy verir, seçilir; özel hukukta kazandığı yine paterfamilias’ın olur. Çocukları da aynı reisin hâkimiyetindedir."
+    },
+    {
+     "b": "Publius: Sınırlı, alieni iuris",
+     "x": "Paterfamilias babası değil dedesidir ve dede sağdır. Babanın ölümü patria potestas’ı bitirmez.",
+     "o": 1
+    },
+    {
+     "b": "Publius ne zaman sui iuris olur?",
+     "x": "Dedesi ölünce; çünkü arada babası kalmamıştır."
+    },
+    {
+     "b": "Servius: Sınırlı, alieni iuris",
+     "x": "Dede ölünce baba paterfamilias olur, torun onun hâkimiyetine geçer. Hâkim değişir, Servius’un durumu değişmez.",
+     "o": 1
+    },
+    {
+     "b": "Servius’a vasi gerekmez",
+     "x": "12 yaşında impubes’tir, ama vesayet yalnız sui iuris küçükler içindir."
+    },
+    {
+     "b": "Quintus: Var, sui iuris",
+     "x": "Üzerinde kimse yoktur; hür, vatandaş ve paterfamilias’tır. Oğlu da torunu da onun hâkimiyetindedir.",
+     "o": 1
+    },
+    {
+     "b": "Quintus’un yaşı sorun değil",
+     "x": "Tek başına ileri yaş fiil ehliyetini sınırlamaz."
+    }
+   ],
+   "tur": "okul",
+   "olay": "MS 150, Roma. Marcus 48 yaşında, evli ve eski bir quaestor’dur; paterfamilias’ı hayattadır. 20 yaşındaki Publius’un babası ölmüş, dedesi hayattadır. 12 yaşındaki Servius’un dedesi ölmüş, babası hayattadır. 70 yaşındaki Quintus’un babası ölmüştür; oğlu ve torunu vardır.",
+   "ne": "Aynı aile düzeninde dört erkek var: kiminin babası, kiminin dedesi yaşıyor, kiminin üstünde kimse kalmamış. Düğüm: her birinin üzerindeki en yaşlı erkek üst soy kim?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Baba mı, dede mi?",
+     "adim": [
+      {
+       "s": "Dede sağ mı?",
+       "e": "Hâkim dede: alieni iuris",
+       "h": "devam"
+      },
+      {
+       "s": "Baba sağ mı?",
+       "e": "Hâkim baba: alieni iuris",
+       "h": "sui iuris"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "**Marcus**: babası sağ, alieni iuris. Yaş, evlilik ve quaestor’luk etkisiz.",
+    "**Publius**: baba ölü, **dede sağ**; yine alieni iuris.",
+    "**Servius**: dede ölü, **baba sağ**; hâkimiyet babaya geçer.",
+    "**Quintus**: üstünde kimse yok, **sui iuris** ve paterfamilias."
+   ],
+   "eksik": [
+    "“Babası ölmüş” deyip hemen “Var” yazma; önce dedeye bak ve hâkimin kim olduğunu adıyla yaz."
+   ],
+   "bilgi": [
+    "Sınavda ölçüt verilmemişse alieni iuris için “hak ehliyeti yoktur” yaz; 2018 vizesinin cevabı böyledir. “Sınırlı” bu pratiğin kendi ölçütüdür."
+   ],
+   "kelime": [
+    "paterfamilias",
+    "alieni iuris",
+    "sui iuris",
+    "patria potestas"
+   ],
+   "iz": [
+    {
+     "a": "görev ve yaş",
+     "k": "Marcus 48 yaşında, evli ve eski bir quaestor’dur",
+     "x": "Hiçbiri patria potestas’ı bitirmez",
+     "t": 1
+    },
+    {
+     "a": "reis sağ",
+     "k": "paterfamilias’ı hayattadır",
+     "x": "Marcus alieni iuris"
+    },
+    {
+     "a": "baba ölü",
+     "k": "Publius’un babası ölmüş",
+     "x": "Tek başına sui iuris yapmaz, dedeye bak",
+     "t": 1
+    },
+    {
+     "a": "dede sağ",
+     "k": "dedesi hayattadır",
+     "x": "Publius’un paterfamilias’ı dedesidir"
+    },
+    {
+     "a": "hâkimiyet geçer",
+     "k": "Servius’un dedesi ölmüş, babası hayattadır",
+     "x": "Torun babasının hâkimiyetine geçer, yine alieni iuris"
+    },
+    {
+     "a": "üstünde kimse yok",
+     "k": "70 yaşındaki Quintus’un babası ölmüştür",
+     "x": "Sui iuris ve paterfamilias"
+    }
+   ]
+  },
+  {
+   "id": "p3_07",
+   "ko": "d3",
+   "dk": "d3/b4",
+   "ad": "Beş kadın: evlilik, manus, dulluk",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Gaia, Claudia, Fabia, Cornelia, Aemilia",
+   "s": "Beş kadının hak ehliyetini belirleyip gerekçelendiriniz. (Ölçüt: Var, Sınırlı, Yok.)",
+   "adim": [
+    {
+     "b": "Gaia: Var, sui iuris",
+     "x": "Babası ölmüştür, manus da yoktur. Hak ehliyetinde cinsiyet önemsizdir.",
+     "o": 1
+    },
+    {
+     "b": "Gaia’nın vasisi var",
+     "x": "Kadın vesayeti altındadır; borçlanma ve res mancipi devri için auctoritas gerekir. Bu yalnız fiil ehliyetini etkiler."
+    },
+    {
+     "b": "Claudia: Sınırlı, alieni iuris",
+     "x": "Manus’suz evlilik kadını babasının ailesinde bırakır. Babası sağ olduğu için onun hâkimiyetindedir.",
+     "o": 1
+    },
+    {
+     "b": "Fabia: Var, sui iuris",
+     "x": "Babası ölmüştür, evliliği manus’suzdur. Claudia’dan tek farkı babanın ölmüş olmasıdır.",
+     "o": 1
+    },
+    {
+     "b": "Fabia vesayetten de kurtulmuş",
+     "x": "Üç çocuklu hür doğmuş kadın vasisiz işlem yapar. Azatlı kadında sayı dörttür."
+    },
+    {
+     "b": "Cornelia: Sınırlı, alieni iuris",
+     "x": "Manus ile babasının ailesinden çıkmış, kocasının hâkimiyetine girmiştir. Kız evlat yerindedir; bu bir capitis deminutio minima’dır.",
+     "o": 1
+    },
+    {
+     "b": "Aemilia: Var, sui iuris",
+     "x": "Manus sahibi kocası ölünce kimsenin hâkimiyetinde kalmaz. Babasıyla bağı evlenirken kopmuştur, ona dönmez.",
+     "o": 1
+    },
+    {
+     "b": "Aemilia’ya da vasi gerekir",
+     "x": "Sui iuris kadındır ve üç çocuğu olduğu söylenmemiştir."
+    }
+   ],
+   "tur": "okul",
+   "olay": "MS 150, Roma. Gaia evli değildir, babası ölmüştür. Claudia manus’suz evlidir, babası hayattadır. Fabia manus’suz evlidir, babası ölmüştür, üç çocuğu vardır. Cornelia manus’lu evlenmiştir; kocası sui iuris’tir ve hayattadır, babası da hayattadır. Aemilia da manus’lu evlenmiştir; sui iuris kocası ölmüştür, babası hayattadır.",
+   "ne": "Beş kadının babası, kocası ve evliliğinin türü farklı. Düğüm: her biri bugün babasının mı, kocasının mı hâkimiyetinde, yoksa kimsenin mi?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Evli kadın kime bağlı?",
+     "adim": [
+      {
+       "s": "Manus’lu mu evlendi?",
+       "e": "Kocaya bak",
+       "h": "Babaya bak"
+      },
+      {
+       "s": "Baktığın kişi sağ mı?",
+       "e": "Onun hâkimiyetinde: alieni iuris",
+       "h": "Sui iuris"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kadın",
+      "Hâkimiyet",
+      "Cevap"
+     ],
+     "sat": [
+      [
+       "Gaia",
+       "yok",
+       "Var"
+      ],
+      [
+       "Claudia",
+       "baba",
+       "Sınırlı"
+      ],
+      [
+       "Fabia",
+       "yok",
+       "Var"
+      ],
+      [
+       "Cornelia",
+       "koca",
+       "Sınırlı"
+      ],
+      [
+       "Aemilia",
+       "yok",
+       "Var"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "Manus’suz evlilik durumu **değiştirmez**: Claudia babaya bağlı, Fabia sui iuris.",
+    "Manus’lu evlilikte bağ kocaya geçer: Cornelia **alieni iuris**.",
+    "Koca ölünce Aemilia **sui iuris** olur, babasına dönmez.",
+    "Vesayet yalnız **fiil ehliyetini** sınırlar; Gaia’nın cevabı yine “Var”."
+   ],
+   "eksik": [
+    "Cornelia’da gerekçeye babayı yazarsan yanlış olur; hâkim kocadır. “Vasisi var” diye Gaia’ya “Sınırlı” yazma."
+   ],
+   "bilgi": [
+    "Sınavda ölçüt verilmemişse Claudia ve Cornelia için “hak ehliyeti yoktur, çünkü alieni iuris’tir” yaz."
+   ],
+   "kelime": [
+    "manus",
+    "sui iuris",
+    "alieni iuris",
+    "auctoritas",
+    "capitis deminutio minima"
+   ],
+   "iz": [
+    {
+     "a": "evli değil, baba ölü",
+     "k": "Gaia evli değildir, babası ölmüştür",
+     "x": "Sui iuris; vasisi olması cevabı değiştirmez"
+    },
+    {
+     "a": "manus’suz, baba sağ",
+     "k": "Claudia manus’suz evlidir, babası hayattadır",
+     "x": "Babasının hâkimiyetinde kalır: alieni iuris"
+    },
+    {
+     "a": "manus’suz, baba ölü",
+     "k": "Fabia manus’suz evlidir, babası ölmüştür",
+     "x": "Sui iuris"
+    },
+    {
+     "a": "üç çocuk",
+     "k": "üç çocuğu vardır",
+     "x": "Vesayetten kurtulur; fiil ehliyetiyle ilgilidir"
+    },
+    {
+     "a": "manus’lu, koca sağ",
+     "k": "kocası sui iuris’tir ve hayattadır",
+     "x": "Cornelia kocasının hâkimiyetinde: alieni iuris"
+    },
+    {
+     "a": "koca ölü",
+     "k": "sui iuris kocası ölmüştür",
+     "x": "Aemilia sui iuris olur, babasına dönmez"
+    }
+   ]
+  },
+  {
+   "id": "p3_08",
+   "ko": "d3",
+   "dk": "d3/b3",
+   "ad": "Hâkimiyetten çıkan, giren, içeride mal edinen",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Sextus, Aulus, Rubria, Gnaeus",
+   "s": "Dört kişinin hak ehliyetini belirleyip gerekçelendiriniz. (Ölçüt: Var, Sınırlı, Yok.)",
+   "adim": [
+    {
+     "b": "Sextus: Var, sui iuris",
+     "x": "Emancipatio patria potestas’ı bitirir. Babanın sağ olması artık önemsizdir.",
+     "o": 1
+    },
+    {
+     "b": "Sextus’ta capitis deminutio kazandırdı",
+     "x": "Aile değişikliği capitis deminutio minima’dır; adı “kayıp” olsa da hak ehliyeti kazandırmıştır."
+    },
+    {
+     "b": "Aulus: Sınırlı, alieni iuris",
+     "x": "Adrogatio bir sui iuris’in evlat edinilmesidir. Yeni reisin hâkimiyetine girer, malı da ona geçer.",
+     "o": 1
+    },
+    {
+     "b": "Aulus’ta son durum esas",
+     "x": "Babası ölünce sui iuris olmuştu; geçen yılki adrogatio bunu geri aldı."
+    },
+    {
+     "b": "Rubria: Var, sui iuris",
+     "x": "Vesta rahibesi seçilen kız patria potestas’tan çıkar. Emancipatio gerekmez, kadın vesayetine de girmez.",
+     "o": 1
+    },
+    {
+     "b": "Gnaeus: Sınırlı, alieni iuris",
+     "x": "Paterfamilias’ı sağdır; askerlik aile durumunu değiştirmez.",
+     "o": 1
+    },
+    {
+     "b": "Gnaeus’un kölesi: peculium castrense",
+     "x": "Askerlikte kazandığı üzerinde kendisi, vasiyetle bile tasarruf eder. Bunun dışında kazandığı paterfamilias’ındır."
+    }
+   ],
+   "tur": "okul",
+   "olay": "MS 150, Roma. 35 yaşındaki Sextus’u babası emancipatio ile hâkimiyetinden çıkarmıştır; babası hayattadır. Babası ölmüş olan 16 yaşındaki Aulus, geçen yıl usulüne uygun adrogatio ile evlat edinilmiştir. Rubria Vesta rahibesidir, babası hayattadır. Asker Gnaeus’un paterfamilias’ı hayattadır; ganimet ve maaşıyla bir köle almıştır.",
+   "ne": "Dört kişinin aile durumu bir olayla değişmiş ya da değişmiş görünüyor: serbest bırakılma, evlat edinilme, rahibelik, askerlik. Soru şu: hangisi gerçekten durum değiştirir?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Sextus ile Aulus",
+     "sol": "Sextus",
+     "sag": "Aulus",
+     "sat": [
+      [
+       "İşlem",
+       "Emancipatio",
+       "Adrogatio"
+      ],
+      [
+       "Yön",
+       "Hâkimiyetten çıktı",
+       "Hâkimiyete girdi"
+      ],
+      [
+       "Önce",
+       "Alieni iuris",
+       "Sui iuris"
+      ],
+      [
+       "Sonra",
+       "Sui iuris",
+       "Alieni iuris"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**Emancipatio** çıkarır: Sextus, babası sağken de sui iuris.",
+    "**Adrogatio** sokar: Aulus alieni iuris, malı yeni reisin.",
+    "**Vesta rahibesi** babası sağken de sui iuris, vasisi de yok.",
+    "**Peculium castrense** tasarruf verir, tam hak ehliyeti vermez: Gnaeus alieni iuris."
+   ],
+   "eksik": [
+    "Gnaeus’ta “köle alabildi, o hâlde Var” deme; peculium castrense’yi adıyla yaz ve tam ehliyet vermediğini söyle."
+   ],
+   "bilgi": [
+    "Vesta rahibesi kuralı ders notunda yoktur; dayanağı Gai. 1,130 ve 1,145’tir.",
+    "Sınavda ölçüt verilmemişse Aulus ve Gnaeus için “hak ehliyeti yoktur, çünkü alieni iuris’tir” yaz."
+   ],
+   "kelime": [
+    "emancipatio",
+    "adrogatio",
+    "peculium castrense",
+    "capitis deminutio minima"
+   ],
+   "iz": [
+    {
+     "a": "çıkış",
+     "k": "Sextus’u babası emancipatio ile hâkimiyetinden çıkarmıştır",
+     "x": "Patria potestas biter: sui iuris"
+    },
+    {
+     "a": "önce sui iuris",
+     "k": "Babası ölmüş olan 16 yaşındaki Aulus",
+     "x": "Bu yüzden adoptio değil adrogatio"
+    },
+    {
+     "a": "sonra giriş",
+     "k": "usulüne uygun adrogatio ile evlat edinilmiştir",
+     "x": "Yeni reisin hâkimiyetine girer: alieni iuris"
+    },
+    {
+     "a": "baba sağ görünüyor",
+     "k": "Rubria Vesta rahibesidir, babası hayattadır",
+     "x": "Rahibe seçilen kız patria potestas’tan çıkar: sui iuris",
+     "t": 1
+    },
+    {
+     "a": "reis sağ",
+     "k": "Asker Gnaeus’un paterfamilias’ı hayattadır",
+     "x": "Alieni iuris"
+    },
+    {
+     "a": "köle aldı",
+     "k": "ganimet ve maaşıyla bir köle almıştır",
+     "x": "Peculium castrense; tam hak ehliyeti vermez",
+     "t": 1
+    }
+   ]
+  },
+  {
+   "id": "p3_09",
+   "ko": "d3",
+   "dk": "d3/b1",
+   "ad": "Cenin, bebek, evlilik dışı çocuk, yetim",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Cenin, Lucius, Spurius, Postumia",
+   "s": "Dört çocuğun hak ehliyetini belirleyip gerekçelendiriniz. (Ölçüt: Var, Sınırlı, Yok.)",
+   "adim": [
+    {
+     "b": "Cenin: Yok, henüz doğmadı",
+     "x": "Hak ehliyeti sağ ve tam doğumla başlar. Doğmamış çocuk henüz kişi değildir.",
+     "o": 1
+    },
+    {
+     "b": "Ama çıkarı korunur: nasciturus",
+     "x": "Çıkarı söz konusuysa doğmuş sayılır; miras payı saklı tutulur. Haklarını curator ventris korur.",
+     "o": 1
+    },
+    {
+     "b": "Lucius: Var, sui iuris",
+     "x": "Sağ doğmuştur, üzerinde baba ya da dede yoktur. Doğduğu anda sui iuris olur; postumus olarak mirasçıdır.",
+     "o": 1
+    },
+    {
+     "b": "Lucius infans: işlemi vasi yapar",
+     "x": "Fiil ehliyeti hiç yoktur; auctoritas da yetmez."
+    },
+    {
+     "b": "Spurius: Var, sui iuris",
+     "x": "Evlilik dışı çocuk annesinin durumunu izler: hür ve vatandaş. Hukuken babası yoktur, annesinin de potestas’ı olmaz.",
+     "o": 1
+    },
+    {
+     "b": "Spurius’a makam vasi atar",
+     "x": "Baba tarafından hısmı (agnat) yoktur; vasisi tutor dativus olur. O da infans’tır."
+    },
+    {
+     "b": "Postumia: Var, sui iuris",
+     "x": "Üzerinde paterfamilias kalmamıştır. Annesiyle yaşaması hâkimiyet doğurmaz.",
+     "o": 1
+    },
+    {
+     "b": "Postumia: yalnız kazandırıcı işlem",
+     "x": "9 yaşında impubes infantia maior’dur; borçlanmak için vasinin auctoritas’ı gerekir."
+    }
+   ],
+   "tur": "okul",
+   "olay": "MS 150, Roma. Bir baba vasiyetnamesinde, eşinin karnındaki çocuğu mirasçı atayıp ölmüştür; çocuk henüz doğmamıştır. Lucius üç günlüktür; babası doğumundan önce ölmüştür, dedesi yoktur. 4 yaşındaki Spurius evlilik dışı doğmuştur; annesi hür ve vatandaştır, biyolojik babası bilinmektedir. 9 yaşındaki Postumia’nın babası ve dedesi ölmüştür; annesiyle yaşar.",
+   "ne": "Biri doğmamış, üçü çok küçük dört çocuk var ve hiçbirinin yanında hâkim bir baba görünmüyor. Düğüm: hak sahibi olmak için yaş mı, doğum mu, başka bir şey mi aranır?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Hak ehliyeti ne zaman başlar?",
+     "nokta": [
+      {
+       "z": "Doğumdan önce",
+       "b": "Cenin: Yok",
+       "x": "çıkarı korunur"
+      },
+      {
+       "z": "Doğum anı",
+       "b": "Lucius: Var",
+       "x": "reis yoksa sui iuris"
+      },
+      {
+       "z": "0–7 yaş",
+       "b": "Infans",
+       "x": "işlemi vasi yapar"
+      },
+      {
+       "z": "7–12 yaş, kız",
+       "b": "Impubes infantia maior",
+       "x": "yalnız kazanır"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "**Cenin**: Yok; ama çıkarı için doğmuş sayılır (**nasciturus**), sağ doğarsa mirasçı olur.",
+    "**Lucius**: üç günlük, yine de **sui iuris**; yaş hak ehliyetini etkilemez.",
+    "**Spurius**: evlilik dışı, hukuken babasız; **sui iuris**.",
+    "**Postumia**: kadının potestas’ı olmaz; yetim kız **sui iuris**, vasisi var."
+   ],
+   "eksik": [
+    "Hak ehliyeti ile fiil ehliyetini ayrı cümlede yaz: “Hakkı vardır; işlemi vasisi yapar.”"
+   ],
+   "kelime": [
+    "nasciturus",
+    "curator ventris",
+    "postumus",
+    "infans",
+    "tutor dativus"
+   ],
+   "iz": [
+    {
+     "a": "doğmadı",
+     "k": "çocuk henüz doğmamıştır",
+     "x": "Hak ehliyeti yok; çıkarı için doğmuş sayılır"
+    },
+    {
+     "a": "çok küçük",
+     "k": "Lucius üç günlüktür",
+     "x": "Yaş hak ehliyetini etkilemez",
+     "t": 1
+    },
+    {
+     "a": "reis yok",
+     "k": "babası doğumundan önce ölmüştür, dedesi yoktur",
+     "x": "Doğduğu anda sui iuris"
+    },
+    {
+     "a": "evlilik dışı",
+     "k": "Spurius evlilik dışı doğmuştur",
+     "x": "Annesinin durumunu izler; hukuken babası yok"
+    },
+    {
+     "a": "baba biliniyor",
+     "k": "biyolojik babası bilinmektedir",
+     "x": "Hâkimiyet doğurmaz; Spurius sui iuris",
+     "t": 1
+    },
+    {
+     "a": "annesiyle yaşıyor",
+     "k": "annesiyle yaşar",
+     "x": "Kadının potestas’ı olmaz; Postumia sui iuris",
+     "t": 1
+    }
+   ]
+  },
+  {
+   "id": "p3_10",
+   "ko": "d3",
+   "dk": "d3/b2",
+   "ad": "Köle, vindicta ve dostlar önünde azat",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Stichus, Davus, Syrus",
+   "s": "Üç kişinin hak ehliyetini belirleyip gerekçelendiriniz. (Ölçüt: Var, Sınırlı, Yok.)",
+   "adim": [
+    {
+     "b": "Stichus: Yok, status libertatis eksik",
+     "x": "Köle hakkın süjesi değil konusudur. İşletme yönetmesi bunu değiştirmez.",
+     "o": 1
+    },
+    {
+     "b": "Peculium onun malı değil",
+     "x": "Bağlar da dükkân da hukuken efendinindir; köle yalnız fiilen işletir. Aklı ve yaşı yerindeyse fiil ehliyeti olabilir."
+    },
+    {
+     "b": "Davus: Var, hür, vatandaş, sui iuris",
+     "x": "Vindicta ius civile azadıdır; hem hürriyet hem vatandaşlık kazandırır.",
+     "o": 1
+    },
+    {
+     "b": "Efendi artık patronus",
+     "x": "Eski efendi paterfamilias değildir, Davus’u alieni iuris yapmaz. Davus seçilemez, patronus’a saygı ve hizmet borçludur."
+    },
+    {
+     "b": "Syrus: Sınırlı, hür ama vatandaş değil",
+     "x": "Inter amicos azat yalnız praetor korumalıdır. MS I. yy’dan beri ius civile’ye göre de hür sayılır, vatandaşlık kazanmaz.",
+     "o": 1
+    },
+    {
+     "b": "Syrus’un eksiği: vasiyetname",
+     "x": "Vasiyetname yapamaz; ölünce malı eski efendisine kalır. “Hür yaşar, köle ölür.”",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "MS 150, Roma. Köle Stichus efendisinin dükkânını yönetir; peculium’unda üç bağ ile bu dükkân vardır. Davus’u efendisi praetor önünde vindicta ile usulüne uygun azat etmiştir; efendi hayattadır. 35 yaşındaki Syrus’u ise efendisi dostlarının önünde azat etmiştir; azada başka engel yoktur.",
+   "ne": "Biri hâlâ köle, ikisi azat edilmiş üç kişi var; azatların yolu farklı. Asıl soru: azadın biçimi, kazanılan durumu nasıl değiştirir?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Azat edilen ne oldu?",
+     "adim": [
+      {
+       "s": "Azat edildi mi?",
+       "e": "devam",
+       "h": "Köle: Yok"
+      },
+      {
+       "s": "Ius civile yolu mu?",
+       "e": "Hür ve vatandaş: Var",
+       "h": "Hür, vatandaş değil: Sınırlı"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "**Stichus**: köle; peculium efendinin. Hak ehliyeti **yok**.",
+    "**Davus**: vindicta ile **hür ve vatandaş**; hak ehliyeti var.",
+    "**Syrus**: inter amicos; **hür, ama vatandaş değil**. Hür yaşar, köle ölür."
+   ],
+   "eksik": [
+    "Davus ile Syrus’un tek farkının azat biçimi olduğunu söyle ve iki yolu adıyla yaz."
+   ],
+   "bilgi": [
+    "Bu kişileri hür sayan kanun lex Iunia’dır; durumlarına Latinus Iunianus denir (Gai. 1,22). Ders notu kanunun adını vermez."
+   ],
+   "kelime": [
+    "status libertatis",
+    "peculium",
+    "vindicta",
+    "inter amicos",
+    "patronus"
+   ],
+   "iz": [
+    {
+     "a": "köle",
+     "k": "Köle Stichus",
+     "x": "Status libertatis yok: hak ehliyeti yok"
+    },
+    {
+     "a": "malı var gibi",
+     "k": "peculium’unda üç bağ ile bu dükkân vardır",
+     "x": "Hukuken efendinin malıdır",
+     "t": 1
+    },
+    {
+     "a": "ius civile azadı",
+     "k": "praetor önünde vindicta ile usulüne uygun azat etmiştir",
+     "x": "Davus hür ve vatandaş olur"
+    },
+    {
+     "a": "efendi sağ",
+     "k": "efendi hayattadır",
+     "x": "O artık patronus’tur, paterfamilias değil",
+     "t": 1
+    },
+    {
+     "a": "praetor korumalı azat",
+     "k": "efendisi dostlarının önünde azat etmiştir",
+     "x": "Inter amicos: Syrus hür, ama vatandaş değil"
+    }
+   ]
+  },
+  {
+   "id": "p3_11",
+   "ko": "d3",
+   "dk": "d3/b2",
+   "ad": "Esir, sürgün ve yabancı",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Marcellus, Valerius, Dionysios",
+   "s": "Üç kişinin hak ehliyetini belirleyip gerekçelendiriniz. (Ölçüt: Var, Sınırlı, Yok.)",
+   "adim": [
+    {
+     "b": "Marcellus: Yok, hürriyetini kaybetti",
+     "x": "Esaret capitis deminutio maxima’dır; vatandaşlık ve aile durumu da onunla gider.",
+     "o": 1
+    },
+    {
+     "b": "Dönerse: ius postliminii",
+     "x": "Haklarını geçmişe etkili geri kazanır; evlilik ve zilyetlik kendiliğinden dönmez.",
+     "o": 1
+    },
+    {
+     "b": "Esarette ölürse: fictio legis Corneliae",
+     "x": "Esir düştüğü anda hür ölmüş sayılır, vasiyetnamesi geçerli kalır."
+    },
+    {
+     "b": "Valerius: Sınırlı, vatandaşlığını kaybetti",
+     "x": "Sürgün capitis deminutio media’dır. Hürriyeti kalır, ius civile’ye özgü hakları gider.",
+     "o": 1
+    },
+    {
+     "b": "Valerius neyi yapabilir?",
+     "x": "Yabancı durumundadır; satım, kira gibi ius gentium işlemlerini yapar."
+    },
+    {
+     "b": "Dionysios: Sınırlı, peregrinus",
+     "x": "Hürdür, ama vatandaş değildir. Uzun süre oturmak vatandaşlık kazandırmaz.",
+     "o": 1
+    },
+    {
+     "b": "212 fermanı henüz yok",
+     "x": "Olay MS 150’dedir; herkese vatandaşlık veren Constitutio Antoniniana 62 yıl sonradır."
+    },
+    {
+     "b": "Dionysios’un ehliyeti neye göre?",
+     "x": "Kendi hukukuna ya da ius gentium’a göre belirlenir. Babasının ölmesi eksik olan vatandaşlığı tamamlamaz."
+    }
+   ],
+   "tur": "okul",
+   "olay": "MS 150. Romalı Marcellus savaşta Germenlere esir düşmüştür ve hâlâ onların elindedir. Romalı Valerius bir suçtan dolayı deportatio ile adaya sürülmüştür. Hür bir yabancı olan Dionysios 20 yıldır Roma’da yaşar; babası ölmüştür.",
+   "ne": "Biri düşman elinde, biri adada sürgün, biri yıllardır Roma’da yaşayan bir yabancı. Soru şu: her birinde üç statustan hangisi eksik?",
+   "gor": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kişi",
+      "Eksik status",
+      "Cevap"
+     ],
+     "sat": [
+      [
+       "Marcellus",
+       "hürriyet (maxima)",
+       "Yok"
+      ],
+      [
+       "Valerius",
+       "vatandaşlık (media)",
+       "Sınırlı"
+      ],
+      [
+       "Dionysios",
+       "vatandaşlık (hiç olmadı)",
+       "Sınırlı"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**Marcellus**: esaret, **maxima**; hak ehliyeti yok, dönerse **ius postliminii**.",
+    "**Valerius**: sürgün, **media**; hür ama vatandaş değil.",
+    "**Dionysios**: **peregrinus**; 20 yıl oturmak vatandaş yapmaz, 212 henüz gelmedi."
+   ],
+   "eksik": [
+    "Marcellus’ta postliminium’u yazmadan bırakma; Dionysios’ta yılı (MS 150, 212’den önce) söyle."
+   ],
+   "kelime": [
+    "capitis deminutio",
+    "ius postliminii",
+    "fictio legis Corneliae",
+    "peregrinus",
+    "ius gentium"
+   ],
+   "iz": [
+    {
+     "a": "yıl",
+     "k": "MS 150",
+     "x": "212 fermanından önce; yabancılar vatandaş değil"
+    },
+    {
+     "a": "hâlâ esir",
+     "k": "savaşta Germenlere esir düşmüştür ve hâlâ onların elindedir",
+     "x": "Capitis deminutio maxima: hak ehliyeti yok, dönerse postliminium"
+    },
+    {
+     "a": "sürgün",
+     "k": "deportatio ile adaya sürülmüştür",
+     "x": "Capitis deminutio media: hür, ama vatandaş değil"
+    },
+    {
+     "a": "uzun ikamet",
+     "k": "20 yıldır Roma’da yaşar",
+     "x": "Oturmak vatandaşlık kazandırmaz",
+     "t": 1
+    },
+    {
+     "a": "baba ölü",
+     "k": "babası ölmüştür",
+     "x": "Eksik olan aile durumu değil, vatandaşlık",
+     "t": 1
+    }
+   ]
+  },
+  {
    "id": "p4_01",
    "ko": "d4",
    "dk": "d4/b6",
