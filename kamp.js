@@ -273,13 +273,13 @@ function lgYukle() {
 }
 const LG_YOK = 'svg,a,button:not([data-act="km-c-is"]),summary,nav,h1,h2,h3,th,header,figcaption,.km-bar,.km-roz,.pill,.km-et,.km-ilr,.km-lg,.km-lug,.km-anl,.km-kagitlik,.km-sayi,.km-md,input';
 function lgIsle(kok) {
-  if (!LG || !lgRe.length || U.lgk || !kok) return;
+  if (!LG || !lgRe.length || !kok) return;
   const w = document.createTreeWalker(kok, NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeValue.length > 3 && n.parentElement && !n.parentElement.closest(LG_YOK) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT }), D2 = new Map(), ns = [];
   while (w.nextNode()) ns.push(w.currentNode);
   for (const n of ns) {
     const t = lgK(n.nodeValue); if (t.length !== n.nodeValue.length) continue;
     const yer = n.parentElement.closest('.km-b,.km-cy,.km-dene,.km-hap,article,section') || kok, gor = D2.get(yer) || D2.set(yer, new Set()).get(yer), H = [];
-    for (const re of lgRe) { re.lastIndex = 0; let m; while ((m = re.exec(t))) { const id = LG.m[m[1].replace(/\s+/g, ' ')]; if (id && !gor.has(id) && !(LG.id[id].yal && Y.ders && !LG.id[id].d.includes(Y.ders)) && !lgR(id).o && !H.some(h => m.index < h[1] && m.index + m[0].length > h[0])) { gor.add(id); H.push([m.index, m.index + m[0].length, id]); } } }
+    for (const re of lgRe) { re.lastIndex = 0; let m; while ((m = re.exec(t))) { const id = LG.m[m[1].replace(/\s+/g, ' ')]; if (id && !gor.has(id) && !(LG.id[id].yal && Y.ders && !LG.id[id].d.includes(Y.ders)) && !H.some(h => m.index < h[1] && m.index + m[0].length > h[0])) { gor.add(id); H.push([m.index, m.index + m[0].length, id]); } } }
     if (!H.length) continue;
     H.sort((a, b) => a[0] - b[0]); const f = document.createDocumentFragment(), x = n.nodeValue; let i = 0;
     for (const [a, b, id] of H) { if (a > i) f.append(x.slice(i, a)); const s = document.createElement('span'); s.className = 'km-lg'; s.dataset.lg = id; s.setAttribute('role', 'button'); s.tabIndex = 0; s.textContent = x.slice(a, b); f.append(s); i = b; }
@@ -290,7 +290,7 @@ function lgIsle(kok) {
    paket/kamp-madde.json (arac/kamp/madde.py kur): kan kanun adları, yalin/yalindk yalın "m. 4"ün kanunu, m maddeler, on dersin en çok sorulan maddeleri.
    Atıf deseni madde.py'deki ANA, DEV ve atif() ile aynıdır; biri değişirse öteki de değişir. Emin olunmayan atıf işaretlenmez. */
 let MD = null, mdYuk = false;
-const mdKey = a => '~md/' + a, mdR = a => R.o[mdKey(a)] || {}, mdNo = n => parseInt(n, 10);
+const mdKey = a => '~md/' + a, mdNo = n => parseInt(n, 10);
 const mdAd = a => { const i = a.indexOf(' '), k = MD.kan[a.slice(0, i)] || [a.slice(0, i)]; return k[0] + (/\d$/.test(k[0]) ? ' m. ' : ' ') + a.slice(i + 1); };
 function mdYukle() {   // boşta: açılışı ve ilk çizimi bekletmez
   if (MD || mdYuk) return; mdYuk = true;
@@ -327,13 +327,13 @@ function mdBag() {
 /* cevabı bekleyen soru (.bek, .km-yq) ve süreli deneme işaretlenmez: madde metni cevabı verir */
 const MD_YOK = LG_YOK + ',.km-lg,.km-w.bek,.km-yq,.km-mc', MD_IC = 'strong,em,.madde,.km-lg,.km-hata', MD_KAP = '.km-mx,.km-b,.km-cy,.km-dene,.km-hap,article,section';
 function mdIsle(kok, bag) {
-  if (!MD || U.lgk || !kok || !bag && kok.querySelector('[data-sure]')) return;
+  if (!MD || !kok || !bag && kok.querySelector('[data-sure]')) return;
   const [d, dk] = bag || mdBag(), w = document.createTreeWalker(kok, NodeFilter.SHOW_TEXT), G = [], D2 = new Map(); let son = null;
   while (w.nextNode()) { const n = w.currentNode; let g = n.parentElement; while (g !== kok && g.matches(MD_IC)) g = g.parentElement; if (son && son.g === g) { son.L.push(n); son.s += n.nodeValue; } else G.push(son = { g, L: [n], s: n.nodeValue }); }
   for (const { L, s } of G) {
     if (!/\d/.test(s)) continue; const A = atif(s, d, dk); if (!A.length) continue;
     const yer = L[0].parentElement.closest(MD_KAP) || kok, gor = D2.get(yer) || D2.set(yer, new Set()).get(yer), H = []; let o = 0; const N = L.map(n => { const z = [n, o, o + n.nodeValue.length, !!n.parentElement.closest(MD_YOK)]; o = z[2]; return z; });
-    for (const [a, i, j] of A) if (MD.m[a] && !gor.has(a) && !mdR(a).o && !(H.length && i < H[H.length - 1][2]) && !N.some(z => z[3] && z[1] < j && z[2] > i)) { gor.add(a); H.push([a, i, j, 0]); }
+    for (const [a, i, j] of A) if (MD.m[a] && !gor.has(a) && !(H.length && i < H[H.length - 1][2]) && !N.some(z => z[3] && z[1] < j && z[2] > i)) { gor.add(a); H.push([a, i, j, 0]); }
     if (H.length) for (const [n, b0, b1] of N) {
       const K2 = H.filter(h => h[1] < b1 && h[2] > b0); if (!K2.length) continue; const f = document.createDocumentFragment(), x = n.nodeValue; let i = 0;
       for (const h of K2) { const a = Math.max(0, h[1] - b0), b = Math.min(x.length, h[2] - b0), z = document.createElement('span'); if (a > i) f.append(x.slice(i, a)); z.className = 'km-md'; z.dataset.md = h[0]; if (!h[3]++) { z.setAttribute('role', 'button'); z.tabIndex = 0; } z.textContent = x.slice(a, b); f.append(z); i = b; }
@@ -344,7 +344,11 @@ function mdIsle(kok, bag) {
 /* ---------- panel: lügat terimi (lg), madde (md), iki terim yan yana (yan). lgY: panel içi geçiş yığını ---------- */
 let lgP = null, lgY = [];
 const lgGov = (t, kart) => `${kart ? '' : `<p class="km-lgd">${t.d.map(d => esc(kisa(d))).join(' · ')}${t.m ? ` · ${esc(t.m)}` : ''}</p>`}<p class="km-lgn">${mt(t.ne)}</p><div class="km-lgi"><span class="km-et">Ne işe yarar?</span><p>${mt(t.ise)}</p></div><div><span class="km-et">Örnek</span><p>${mt(t.or)}</p></div>${t.kar && LG.id[t.kar[0]] ? `<div class="km-kr1"><span class="km-et">Karıştırma: ${esc(LG.id[t.kar[0]].ad)}</span><p>${mt(t.kar[1])}</p>${kart ? '' : `<p class="km-lgk2"><button class="btn sm" data-lgyan="${t.id}">Yan yana gör</button><button class="km-link" data-lgac="${t.kar[0]}">${esc(lgBas(LG.id[t.kar[0]].ad))} ne demek?</button></p>`}</div>` : ''}`;
-const lgYan = (t, k) => `<div class="km-kr1"><span class="km-et">Fark</span><p>${mt(t.kar[1])}</p></div><div class="km-yan${Math.max(t.ne.length, k.ne.length) > 125 ? ' uz' : ''}">${[t, k].map(z => `<section><h3>${esc(lgBas(z.ad))}</h3><p>${mt(z.ne)}</p><div><span class="km-et">Örnek</span><p>${mt(z.or)}</p></div></section>`).join('')}</div>`;
+/* yan yana: fark, kıyas tablosu (LG.ky["a|b"].t: [ölçüt, a, b]) ve "Hangisi?" mini olayı (v: {s, d: doğru id, n}) */
+const lgKy = (t, k) => { const a = [t.id, k.id].sort(), y = (LG.ky || {})[a.join('|')]; return y && { t: y.t.map(z => a[0] === t.id ? z : [z[0], z[2], z[1]]), v: y.v }; };
+const lgTab = (t, k, y) => y ? `<div class="km-kars" role="table"><div class="km-kr km-kb" role="row"><span role="columnheader"></span><b role="columnheader">${esc(lgBas(t.ad))}</b><b role="columnheader">${esc(lgBas(k.ad))}</b></div>${y.t.map(z => `<div class="km-kr" role="row"><span class="km-ko" role="rowheader">${mt(z[0])}</span><span role="cell">${mt(z[1])}</span><span role="cell">${mt(z[2])}</span></div>`).join('')}</div>` : '';
+const lgHng = (t, k, y) => y && y.v ? `<div class="km-hng"><span class="km-et">Hangisi?</span><p>${mt(y.v.s)}</p><p class="km-hgb">${[t, k].map(z => `<button class="btn" data-lghng="${z.id === y.v.d ? 1 : 0}">${esc(lgBas(z.ad))}</button>`).join('')}</p><p class="km-hs" aria-live="polite" data-ad="${esc(lgBas(LG.id[y.v.d].ad))}" data-n="${esc(y.v.n)}"></p></div>` : '';
+const lgYan = (t, k) => { const y = lgKy(t, k); return `<div class="km-kr1"><span class="km-et">Fark</span><p>${mt(t.kar[1])}</p></div>${lgTab(t, k, y)}${lgHng(t, k, y)}<div class="km-yan${Math.max(t.ne.length, k.ne.length) > 125 ? ' uz' : ''}">${[t, k].map(z => `<section><h3>${esc(lgBas(z.ad))}</h3><p>${mt(z.ne)}</p><div><span class="km-et">Örnek</span><p>${mt(z.or)}</p></div></section>`).join('')}</div>`; };
 function mdGov(a) {
   const m = MD.m[a], kn = MD.kan[a.slice(0, a.indexOf(' '))] || [], acik = mdBag()[0], pd = (ad, alt, ic, o) => `<details class="km-pd"${o ? ' open' : ''}><summary><span><b>${ad}</b>${alt ? `<small>${alt}</small>` : ''}</span>${ik('asagi')}</summary>${ic}</details>`;
   const S2 = arr(m.s).filter(x => dersE(x[0])).sort((x, y) => (y[0] === acik) - (x[0] === acik)), sat = L => `<ul>${L.map(x => `<li><button data-mdkart="${x[0]}/${x[1]}"><span>${mt(x[2])}${x[0] === acik ? '' : `<small>${esc(kisa(x[0]))}</small>`}</span>${IC('ileri')}</button></li>`).join('')}</ul>`;
@@ -369,15 +373,10 @@ function pnlCiz() {
   if (!lgP) { lgP = document.createElement('div'); lgP.className = 'km-lgp'; lgP.setAttribute('role', 'dialog'); document.body.appendChild(lgP); }
   lgP.setAttribute('aria-label', md ? 'Madde' : 'Hukuk lügati'); lgP.classList.toggle('genis', !!k2);
   const bas = md ? `${esc(mdAd(z.id))}${MD.m[z.id].b ? `<span class="km-pa2">${esc(MD.m[z.id].b)}</span>` : ''}` : k2 ? `${esc(lgBas(t.ad))} <span>ile</span> ${esc(k2.ad)}` : esc(lgBas(t.ad));
-  lgP.innerHTML = `${on ? `<button class="km-lgg" data-lggeri>${IC('geri')}${esc(pnlAd(on))}</button>` : ''}<div class="km-lgh"><h2>${bas}</h2><button class="btn sm" data-lgkapat aria-label="Kapat">${ik('carpi')}</button></div>${md ? mdGov(z.id) : k2 ? lgYan(t, k2) : lgGov(t)}${k2 ? '' : `<div class="km-lgb"><button class="btn" data-lgog>${(R.o[pnlKey(z)] || {}).o ? 'Altını yeniden çiz' : 'Öğrendim, altını çizme'}</button>${md ? '' : '<a class="btn" href="#kamp-lugat">Lügati aç</a>'}</div>`}`;
+  lgP.innerHTML = `${on ? `<button class="km-lgg" data-lggeri>${IC('geri')}${esc(pnlAd(on))}</button>` : ''}<div class="km-lgh"><h2>${bas}</h2><button class="btn sm" data-lgkapat aria-label="Kapat">${ik('carpi')}</button></div>${md ? mdGov(z.id) : k2 ? lgYan(t, k2) : lgGov(t)}${k2 || md ? '' : '<div class="km-lgb"><a class="btn" href="#kamp-lugat">Lügati aç</a></div>'}`;
   mdIsle(lgP, ['', '']); if (md) lgP.querySelectorAll('.km-md').forEach(x => { if (x.dataset.md === z.id) x.replaceWith(x.textContent); });
   if (z.a) [...lgP.querySelectorAll('details')].forEach((x, i) => { x.open = !!z.a[i]; });
   lgP.hidden = false; lgP.scrollTop = z.y || 0; document.body.classList.add('km-lg-acik');
-}
-function pnlOgren() {
-  const z = lgY[lgY.length - 1], o = (R.o[pnlKey(z)] || {}).o ? 0 : 1; yaz(pnlKey(z), { o }); lgKapat();
-  if (o) document.querySelectorAll(z.t === 'md' ? '.km-md' : '.km-lg').forEach(x => { if ((x.dataset.md || x.dataset.lg) === z.id) x.replaceWith(x.textContent); });
-  toast(o ? `“${z.t === 'md' ? mdAd(z.id) : LG.id[z.id].ad}” öğrenildi; altı çizilmeyecek.` : 'Yeniden altı çizilecek.'); if (Y.alt === 'lugat') render();
 }
 function lgKapat() { if (lgP && !lgP.hidden) { lgP.hidden = true; document.body.classList.remove('km-lg-acik'); return true; } return false; }
 document.addEventListener('click', e => {
@@ -390,7 +389,11 @@ document.addEventListener('click', e => {
   if (v) {
     dur();
     if (v.lgac) return lgAc(v.lgac, 1); if (v.mdac) return mdAc(v.mdac, 1); if (v.lgyan) return pnlAc('yan', v.lgyan, 1);
-    if (v.lggeri != null) { lgY.pop(); return pnlCiz(); } if (v.lgog != null) return pnlOgren();
+    if (v.lggeri != null) { lgY.pop(); return pnlCiz(); }
+    if (v.lghng != null) {
+      const g = b.closest('.km-hng'), h = g.querySelector('.km-hs'), ok = v.lghng === '1'; g.querySelectorAll('[data-lghng]').forEach(z => { z.classList.remove('km-ok', 'km-no'); if (z.dataset.lghng === '1') z.classList.add('km-ok'); else if (z === b) z.classList.add('km-no'); });
+      h.innerHTML = `<b>${ok ? 'Doğru.' : esc(h.dataset.ad) + '.'}</b> ${mt(h.dataset.n)}`; return;
+    }
     if (v.mdgit) { lgKapat(); return bolumeGit(v.mdgit); }
     if (v.mdkart) { const [d, id] = v.mdkart.split('/'); return kartAc(d, id, MD.m[lgY[lgY.length - 1].id].s.filter(z => z[0] === d).map(z => z[1])); }
     return;
@@ -435,9 +438,10 @@ document.addEventListener('toggle', e => { if (e.target.classList && e.target.cl
 const kirmizi = p => !p.cikmis ? [] : asil(p).map(o => ({ o, L: p.cikmis.kartlar.filter(x => x.dk.startsWith(o.id + '/')).flatMap(x => arr(x.eksik).map((s, i) => ({ s, i, x }))).sort((a, b) => a.i - b.i || (SORT[turK(a.x)] ?? 3) - (SORT[turK(b.x)] ?? 3) || (b.x.kac || 1) - (a.x.kac || 1)) })).filter(g => g.L.length);
 const onM = d => MD ? arr(MD.on[d]).filter(x => MD.m[x[0]]) : [];
 function vBak(e, p) {
-  const O = onM(e.id), G = kirmizi(p), sat = z => `<li><button data-act="km-kk" data-v="${z.x.id}"><span><b>${mt(z.s)}</b><span>${mt(z.x.ad)}</span></span>${IC('ileri')}</button></li>`;
-  return `<section class="km col km-onc2">${geri('#kamp-' + e.id, p.kisa)}<h1 class="title">Sınavdan önce bak</h1>${!O.length && !G.length ? `<p class="lead">${MD ? 'Bu derste gösterilecek bir şey yok.' : 'Hazırlanıyor…'}</p>` : ''}
+  const O = onM(e.id), G = kirmizi(p), K2 = LG ? lgCift(lgDers(e.id)).sort((a, b) => LG.id[b.kar[0]].d.includes(e.id) - LG.id[a.kar[0]].d.includes(e.id) || a.ad.localeCompare(b.ad, 'tr')) : [], ks = t => `<li><button data-act="km-ks" data-v="${t.id}"><span><b>${esc(lgBas(t.ad))} <i>ile</i> ${esc(LG.id[t.kar[0]].ad)}</b><span>${mt(t.kar[1])}</span></span>${IC('ileri')}</button></li>`, sat = z => `<li><button data-act="km-kk" data-v="${z.x.id}"><span><b>${mt(z.s)}</b><span>${mt(z.x.ad)}</span></span>${IC('ileri')}</button></li>`;
+  return `<section class="km col km-onc2">${geri('#kamp-' + e.id, p.kisa)}<h1 class="title">Sınavdan önce bak</h1>${!O.length && !G.length && !K2.length ? `<p class="lead">${MD ? 'Bu derste gösterilecek bir şey yok.' : 'Hazırlanıyor…'}</p>` : ''}
     ${O.length ? `<h2>Dersin ${O.length} maddesi</h2><p class="muted small">En çok soruda geçenler. Dokun: ne diyor, püf noktası, metni.</p><ol class="km-ylist km-onm">${O.map(([a, n], i) => `<li><button data-act="km-md-ac" data-v="${esc(a)}"><i class="tnum">${i + 1}</i><span><b>${esc(mdAd(a))}</b> ${esc(MD.m[a].b)}</span><small class="tnum">${n} soruda</small></button></li>`).join('')}</ol>` : ''}
+    ${K2.length ? `<h2>Karışanlar</h2><p class="muted small">Birbirine karışan terimler. Dokun: yan yana, ölçüt ölçüt.</p><p class="km-kst"><button class="btn" data-act="km-ks-tur">Hangisi? ${Math.min(10, K2.length)} soru</button></p><ul class="km-ylist km-ksl">${K2.slice(0, 5).map(ks).join('')}</ul>${K2.length > 5 ? `<details class="km-pf"><summary>+${K2.length - 5} çift${ik('asagi')}</summary><ul class="km-ylist km-ksl">${K2.slice(5).map(ks).join('')}</ul></details>` : ''}` : ''}
     ${G.length ? `<h2 class="km-kkb">${ik('kalem')}Kırmızı kalem</h2><p class="muted small">Kâğıtta puan kırdıran eksikler, durak durak. Satıra dokun, kartı açılsın.</p>${G.map(({ o, L }) => `<h3>${o.no}. ${mt(o.ad)}</h3><ul class="km-ylist km-kk">${L.slice(0, 5).map(sat).join('')}</ul>${L.length > 5 ? `<details class="km-pf"><summary>+${L.length - 5} satır${ik('asagi')}</summary><ul class="km-ylist km-kk">${L.slice(5).map(sat).join('')}</ul></details>` : ''}`).join('')}` : ''}</section>`;
 }
 document.addEventListener('input', e => { if (e.target.id === 'km-lgara') { ui('~lugat').ara = e.target.value; lgSuz(); } });
@@ -453,19 +457,23 @@ function vLugat() {
   if (!LG) { lgYukle(); return bekle(g0, 'Lügat açılıyor…'); }
   const L = e ? lgDers(e.id) : LG.t, bak = L.filter(t => lgR(t.id).n).sort((a, b) => lgR(b.id).t - lgR(a.id).t), C = lgCift(L), og = say(t => lgR(t.id).o, L);
   if (arr(u.q).length) {
-    const h = u.q[u.i], cf = h && h[0] === '!', t = h && LG.id[cf ? h.slice(1) : h], g1 = `<a class="back" href="${location.hash}" data-act="km-l-cik">${IC('geri')}Lügat</a>`;
-    if (!t) return `<section class="km col km-lug">${g1}<div class="km-sonuc"><p class="km-buyuk tnum">${u.d || 0}<span>/${u.q.length}</span></p><h2>terimi bildin</h2><p class="muted">İki kez üst üste bildiğin terimin altı artık çizilmez.</p></div>${bar('<button class="btn pri" data-act="km-l-cik">Lügate dön</button>')}</section>`;
-    const k2 = cf && LG.id[t.kar[0]];
+    const h = u.q[u.i], cf = h && h[0] === '!', t = h && LG.id[cf ? h.slice(1) : h], g1 = `<a class="back" href="${location.hash}" data-act="km-l-cik">${IC('geri')}${u.don ? 'Sınavdan önce bak' : 'Lügat'}</a>`;
+    if (!t) return `<section class="km col km-lug">${g1}<div class="km-sonuc"><p class="km-buyuk tnum">${u.d || 0}<span>/${u.q.length}</span></p><h2>terimi bildin</h2><p class="muted">İki kez üst üste bildiğin terim çalışma destesinden çıkar; altı metinde hep çizili kalır.</p></div>${bar(`<button class="btn pri" data-act="km-l-cik">${u.don ? 'Listeye' : 'Lügate'} dön</button>`)}</section>`;
+    const k2 = cf && LG.id[t.kar[0]], y = cf && lgKy(t, k2);
+    if (y && y.v) {
+      const ok = u.sc === y.v.d, dg = LG.id[y.v.d];
+      return `<section class="km col km-lug km-ck">${g1}<div class="km-ilr"><span class="tnum">${u.i + 1}/${u.q.length}</span><span class="pbar" aria-hidden="true"><i style="width:${u.i / u.q.length * 100}%"></i></span></div><article class="ck-kart km-cy"><span class="km-et">Hangisi?</span><p class="km-lgs">${mt(y.v.s)}</p>${u.n ? `<div class="km-lgk"><div class="${ok ? 'km-si1' : 'km-kr1'}" role="status"><span class="km-et">${ok ? 'Doğru' : 'Olmadı'}: ${esc(dg.ad)}</span><p>${mt(y.v.n)}</p></div><div><span class="km-et">Fark</span><p>${mt(t.kar[1])}</p></div>${lgTab(t, k2, y)}</div>` : ''}</article>${bar(u.n ? `<button class="btn pri" data-act="km-l-not" data-v="${ok ? 1 : 0}">Sıradaki</button>` : [t, k2].map(z => `<button class="btn" data-act="km-l-hng" data-v="${z.id}">${esc(lgBas(z.ad))}</button>`).join(''))}</section>`;
+    }
     return `<section class="km col km-lug km-ck">${g1}<div class="km-ilr"><span class="tnum">${u.i + 1}/${u.q.length}</span><span class="pbar" aria-hidden="true"><i style="width:${u.i / u.q.length * 100}%"></i></span></div><article class="ck-kart km-cy"><p class="km-lgs">${cf ? `${esc(lgBas(t.ad))} ile ${esc(k2.ad)}: farkı ne?` : `${esc(lgBas(t.ad))} ne demek, ne işe yarar?`}</p>${u.n ? `<div class="km-lgk">${cf ? `<div class="km-kr1"><span class="km-et">Fark</span><p>${mt(t.kar[1])}</p></div><div><span class="km-et">${esc(lgBas(t.ad))}</span><p>${mt(t.ne)}</p></div><div><span class="km-et">${esc(lgBas(k2.ad))}</span><p>${mt(k2.ne)}</p></div>` : lgGov(t, 1)}</div>` : '<p class="km-cn">Bir cümleyle söyle, sonra çevir.</p>'}</article>${bar(u.n ? '<button class="btn km-no" data-act="km-l-not" data-v="0">Bilemedim</button><button class="btn km-ok" data-act="km-l-not" data-v="1">Bildim</button>' : '<button class="btn pri" data-act="km-l-cevir">Kartı çevir</button>')}</section>`;
   }
   const sec = ['hepsi', 'bak', 'cift'].includes(u.s) ? u.s : 'hepsi', X = sec === 'bak' ? bak : sec === 'cift' ? C : L.slice().sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
   const sat = t => `<li data-s="${esc(lgK([t.ad].concat(arr(t.es), sec === 'cift' ? [LG.id[t.kar[0]].ad] : []).join(' ')))}"><button data-act="km-l-ac" data-v="${t.id}"><span><b>${esc(lgBas(t.ad))}${sec === 'cift' ? ` <i>ile</i> ${esc(LG.id[t.kar[0]].ad)}` : ''}</b><span>${mt(sec === 'cift' ? t.kar[1] : t.ne)}</span></span>${lgR(t.id).o ? `<span class="km-ct" aria-label="Öğrendin">${ik('tik')}</span>` : IC('ileri')}</button></li>`;
   return `<section class="km col km-lug">${g0}<h1 class="title">Hukuk lügati${e ? ` · ${esc(kisa(e.id))}` : ''}</h1><p class="lead">Kampta altı noktalı çizili terime ya da düz çizgili maddeye dokun, ne demek gör. Baktığın terimler burada birikir.</p>${bakV(e && e.id)}
     <input id="km-lgara" class="km-lga" type="search" placeholder="Terim ara: defi, şufa, butlan" aria-label="Terim ara" autocomplete="off" value="${esc(u.ara || '')}">
-    <div class="km-klb">${bak.length ? `<button class="btn pri" data-act="km-l-tur" data-v="bak">Baktıklarımı çalış <span class="tnum">${say(t => !lgR(t.id).o, bak)}</span></button>` : ''}<button class="btn${bak.length ? '' : ' pri'}" data-act="km-l-tur" data-v="cift">Karıştırılanları çalış</button><button class="btn" data-act="km-l-tur" data-v="hepsi">10 terim çalış</button></div>
+    <div class="km-klb">${bak.length ? `<button class="btn pri" data-act="km-l-tur" data-v="bak">Baktıklarımı çalış <span class="tnum">${say(t => !lgR(t.id).o, bak)}</span></button>` : ''}<button class="btn${bak.length ? '' : ' pri'}" data-act="km-l-tur" data-v="cift">Hangisi? Karışanlar</button><button class="btn" data-act="km-l-tur" data-v="hepsi">10 terim çalış</button></div>
     <nav class="km-sek uc" aria-label="Lügat bölümleri">${[['hepsi', 'Hepsi', L.length], ['bak', 'Baktıklarım', bak.length], ['cift', 'Karıştırılanlar', C.length]].map(([v, a, n]) => `<button data-act="km-l-sec" data-v="${v}"${v === sec ? ' aria-current="page"' : ''}>${a} <span class="tnum">${n}</span></button>`).join('')}</nav>
     <ul class="km-ylist km-lgl">${X.map(sat).join('')}</ul><p class="muted km-lgyok"${X.length ? ' hidden' : ''}>${sec === 'bak' && !X.length ? 'Henüz bir terime dokunmadın.' : 'Bu adla terim yok.'}</p>
-    <p class="km-lgalt"><span class="muted small tnum">${og} terimi öğrendin</span><button class="km-link small" data-act="km-l-ciz">${U.lgk ? 'Metinde terim ve maddelerin altını çiz' : 'Altını çizmeyi kapat'}</button></p></section>`;
+    ${og ? `<p class="km-lgalt"><span class="muted small tnum">${og} terimi çalışırken bildin</span></p>` : ''}</section>`;
 }
 /* ================= ŞEMALAR ================= */
 const devam = s => /^devam\.?$/i.test(String(s).trim());
@@ -521,12 +529,12 @@ const rozet = x => `<p class="km-roz">${x.tur ? `<span class="pill${x.tur === 'o
 const yeniKeys = (p, d) => [].concat(...asil(p).map(o => o.hap.concat(o.dene).filter(x => x.yeni && !R.o[`${d}/${o.id}/${x.id}`]).map(x => `${d}/${o.id}/${x.id}`)));
 /* Olayın röntgeni: iz [{a: ad, k: olaydan kesit, x: tetiklediği kural, m: madde, t: 1 tuzak}]. Kapalıyken olay düz durur; açılınca kesitler numarayla boyanır, altında kural satırları gelir. */
 const izAc = (x, u, on) => u.iz === x.id || !!on && u.iz !== '-' + x.id;
-function olayV(x, iz, id, ac) {
+function olayV(x, iz, id, ac, sr) {   // sr: olay yok, soru kökünün röntgeni
   if (!x) return '';
   if (!arr(iz).length) return `<div class="km-olay"><span class="km-et">Olay</span><p>${mt(x)}</p></div>`;
   let i = 0, h = '';
   iz.forEach((z, n) => { const j = x.indexOf(z.k, i); if (j < 0) return; h += mt(x.slice(i, j)) + `<span class="km-iz${z.t ? ' tz' : ''}" data-act="km-iz-n" data-v="${n + 1}">${mt(z.k)}<sup>${n + 1}</sup></span>`; i = j + z.k.length; });
-  return `<div class="km-olay" data-iz="${ac ? 1 : 0}"><div class="km-izb"><span class="km-et">Olay</span><button class="btn sm" data-act="km-iz" data-v="${id}" aria-pressed="${!!ac}">${ik('goz')}Röntgen</button></div><p>${h + mt(x.slice(i))}</p>
+  return `<div class="km-olay" data-iz="${ac ? 1 : 0}"><div class="km-izb"><span class="km-et">${sr ? 'Soru' : 'Olay'}</span><button class="btn sm" data-act="km-iz" data-v="${id}" aria-pressed="${!!ac}">${ik('goz')}Röntgen</button></div>${(h + mt(x.slice(i))).split('\n').map(z => `<p${sr ? ' class="km-csoru"' : ''}>${z}</p>`).join('')}
     <ol class="km-izl">${iz.map((z, n) => `<li${z.t ? ' class="tz"' : ''} data-n="${n + 1}"><button data-act="km-iz-n" data-v="${n + 1}" aria-label="${n + 1}. ipucu"><span class="tnum">${n + 1}</span></button><p><b>${esc(lgBas(z.a))}.</b> ${mt(z.x)}${z.m ? ` <span class="km-izm muted${z.m.length < 13 ? " nw" : ""}">${esc(z.m)}</span>` : ''}</p></li>`).join('')}</ol></div>`;
 }
 const geriB = (ok, bas, x) => `<div class="km-geri ${ok ? 'ok' : 'no'}" role="status"><span class="km-gi">${ik(ok ? 'tik' : 'carpi')}</span><div><b>${bas}</b>${x ? `<p>${mt(x)}</p>` : ''}</div></div>`;
@@ -1016,7 +1024,7 @@ function vCikKart(e, p, u) {
   const n = x.adim.length, ko = C.konular.find(k => k.id === x.ko), I = u.c || {}, v = x.adim.filter((_, i) => I[i]).length, ek = cikEk(d, x.id);
   const ust = `<div class="km-ilr"><span class="tnum">${u.i + 1}/${u.q.length}</span><span class="pbar" aria-hidden="true"><i style="width:${u.i / u.q.length * 100}%"></i></span><span class="pill">${esc(ko.ad)}</span></div>`;
   const kun = `<p class="km-roz"><span class="pill accent">${cikEt(x)}</span><span>${esc(x.kaynak.replace(/^Aşama kartı · /, ''))}${x.puan ? ` · ${x.puan} puan` : ''}</span></p>`;
-  const soru = x.s.split('\n').map(z => `<p class="km-csoru">${mt(z)}</p>`).join('');
+  const soru = !x.olay && arr(x.iz).length ? olayV(x.s, x.iz, x.id, izAc(x, u, u.n), 1) : x.s.split('\n').map(z => `<p class="km-csoru">${mt(z)}</p>`).join('');
   const neB = x.ne ? `<span class="km-et">Ne oluyor, ne soruluyor?</span><p>${mt(x.ne)}</p>` : '', grs = arr(x.gorus).length ? `<div class="km-cgr"><span class="km-et">Tartışmalı: iki görüşü de yaz</span><div>${x.gorus.slice(0, 2).map(g => `<section><h3>${mt(g.b)}</h3><p>${mt(g.x)}</p></section>`).join('')}</div><p class="km-cgs"><b>${mt(x.gorus[2].b)}:</b> ${mt(x.gorus[2].x)}</p></div>` : '';
   const gec = `<button class="btn km-cg" data-act="km-c-git" data-v="-1" aria-label="Önceki kart"${u.i ? '' : ' disabled'}>${ik('geri')}</button>`;
   if (!u.n) return `<section class="km col km-ck">${g0}${ust}<article class="ck-kart km-cy" data-yuz="on">${kun}${olayV(x.olay, x.iz, x.id, izAc(x, u))}${soru}${neB ? `<details class="km-cne"><summary>Ne oluyor, ne soruluyor?${ik('asagi')}</summary><p>${mt(x.ne)}</p></details>` : ''}<p class="km-cn"><b class="tnum">${n} adım</b> bekleniyor. Önce kendin say, sonra aç.</p></article>${bar(`${gec}<button class="btn" data-act="km-c-yuz" data-v="hap">Hap cevap</button><button class="btn pri" data-act="km-c-yuz" data-v="tam">Kartı çevir</button>`)}</section>`;
@@ -1247,14 +1255,16 @@ Object.assign(ACT, {
   'km-bk-ac': el => pnlAc(el.dataset.t, el.dataset.v),
   'km-bk-bil': el => { yaz(pnlKey({ t: el.dataset.t, id: el.dataset.v }), { bk: Date.now() }); renderSoon(); },
   'km-l-sec': el => { ui('~lugat').s = el.dataset.v; ciz(); lgSuz(); },
-  'km-l-ciz': () => { U.lgk = U.lgk ? 0 : 1; ciz(); },
-  'km-l-cik': () => { ui('~lugat').q = null; ciz(true); },
+  'km-l-cik': () => { const u = ui('~lugat'), d = u.don; u.q = null; u.don = 0; if (d) { uiYaz(); location.hash = `#kamp-${d}-bak`; } else ciz(true); },
   'km-l-cevir': () => { ui('~lugat').n = 1; ciz(); },
   'km-l-tur': el => {
     const L = Y.ders ? lgDers(Y.ders) : LG.t, v = el.dataset.v, a = v === 'bak' ? L.filter(t => lgR(t.id).n && !lgR(t.id).o).sort((x, y) => lgR(x.id).t - lgR(y.id).t).map(t => t.id) : v === 'cift' ? shuffle(lgCift(L).map(t => '!' + t.id), Date.now()) : shuffle(L.filter(t => !lgR(t.id).o).map(t => t.id), Date.now());
-    if (!a.length) return toast('Bu listede çalışılacak terim kalmadı.'); Object.assign(ui('~lugat'), { q: a.slice(0, v === 'bak' ? 20 : 10), i: 0, n: 0, d: 0 }); ciz(true);
+    if (!a.length) return toast('Bu listede çalışılacak terim kalmadı.'); Object.assign(ui('~lugat'), { q: a.slice(0, v === 'bak' ? 20 : 10), i: 0, n: 0, d: 0, don: 0 }); ciz(true);
   },
-  'km-l-not': el => { const u = ui('~lugat'), id = u.q[u.i].replace('!', ''), ok = el.dataset.v === '1', b = ok ? (lgR(id).b || 0) + 1 : 0; yaz(lgKey(id), Object.assign({ b, n: lgR(id).n || 1 }, b >= 2 ? { o: 1 } : {})); u.d = (u.d || 0) + (ok ? 1 : 0); u.i++; u.n = 0; ciz(true); },
+  'km-ks': el => pnlAc('yan', el.dataset.v),
+  'km-ks-tur': () => { const d = Y.ders; Object.assign(ui('~lugat'), { q: shuffle(lgCift(lgDers(d)).map(t => '!' + t.id), Date.now()).slice(0, 10), i: 0, n: 0, d: 0, don: d }); uiYaz(); location.hash = `#kamp-${d}-lugat`; },
+  'km-l-hng': el => { const u = ui('~lugat'); u.sc = el.dataset.v; u.n = 1; ciz(true); },
+  'km-l-not': el => { const u = ui('~lugat'), id = u.q[u.i].replace('!', ''), ok = el.dataset.v === '1', b = ok ? (lgR(id).b || 0) + 1 : 0; yaz(lgKey(id), Object.assign({ b, n: lgR(id).n || 1 }, b >= 2 ? { o: 1 } : {}, ok ? {} : { bt: Date.now(), o: 0 })); u.d = (u.d || 0) + (ok ? 1 : 0); u.i++; u.n = 0; ciz(true); },
   'km-bs': el => { const d = Y.ders, L = P[d].cikmis.kartlar, x = L.find(z => z.id === el.dataset.v), q = L.filter(z => z.dk === x.dk && !z.as).map(z => z.id); Object.assign(ui(d + '/cikmis'), { q, i: q.indexOf(x.id), n: 0, c: {}, son: {}, don: d + '/' + x.dk }); uiYaz(); location.hash = `#kamp-${d}-cikmis`; },
   'km-c-don': () => { const u = uD(), k = u.don; if (k.h) return kartDon(u, k); u.q = null; u.don = 0; bolumeGit(k); },
   'km-c-ac': el => { const L = P[Y.ders].cikmis.kartlar, x = L.find(z => z.id === el.dataset.v), q = L.filter(z => z.ko === x.ko).map(z => z.id); Object.assign(uD(), { don: 0, q, i: q.indexOf(x.id), n: 0, c: {}, son: {} }); ciz(true); },

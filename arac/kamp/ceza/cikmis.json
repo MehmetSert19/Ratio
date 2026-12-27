@@ -115,6 +115,31 @@
      "b": "Ağır basan",
      "x": "Aykırılık. Cezalandırılabilirliği kuran idare olduğu için karşı görüş kabul edilmez."
     }
+   ],
+   "iz": [
+    {
+     "a": "kanuna gönderme",
+     "k": "“bu Kanun hükümlerine göre temin edilmiş",
+     "x": "Bilet ölçütü yine kanuna gönderir; boşluğu idare doldurmaz"
+    },
+    {
+     "a": "yalnız alt sınır",
+     "k": "en az 50 gün adli para cezası",
+     "x": "Belirsizlik yok: üst sınır genel hükümden, 730 gün",
+     "m": "TCK 52/1"
+    },
+    {
+     "a": "idare genişletiyor",
+     "k": "e-bilet uygulamasına geçilmeyen liglerde",
+     "x": "Kanundaki bilet kavramı burada yok; suç yeni liglere taşınıyor",
+     "m": "TCK 2/2"
+    },
+    {
+     "a": "yeni ölçüt",
+     "k": "“usulüne uygun düzenlenmiş bilet olmaksızın”",
+     "x": "Kapsamı idare belirliyor: yönetmelik aykırı, hâkim mahkûm edemez",
+     "m": "TCK 2/2"
+    }
    ]
   },
   {
@@ -222,7 +247,40 @@
     "geçmişe yürüme yasağı",
     "kabahat"
    ],
-   "ne": "(O)'nun bakımsız otelinde yangında üç kişi ölüyor. Sonra bakımsızlığa hapis getiren yeni kanun çıkıyor, Bakanlık da genelgeyle tedbir listesine yeni şeyler ekliyor. Düğüm: Genelge suçu genişletebilir mi ve bunlar (O)'ya uygulanır mı?"
+   "ne": "(O)'nun bakımsız otelinde yangında üç kişi ölüyor. Sonra bakımsızlığa hapis getiren yeni kanun çıkıyor, Bakanlık da genelgeyle tedbir listesine yeni şeyler ekliyor. Düğüm: Genelge suçu genişletebilir mi ve bunlar (O)'ya uygulanır mı?",
+   "iz": [
+    {
+     "a": "fiil tarihi",
+     "k": "yalnız idari para cezası gereken bir kabahattir",
+     "x": "Sonraki yeni suç geriye yürümez; bakımsızlık yalnız kabahat",
+     "m": "TCK 7/1"
+    },
+    {
+     "a": "üç ölüm",
+     "k": "Yangında üç kişi ölür",
+     "x": "Ölüm sorumluluğu zaten var olan suçlardan; cevap değişmez",
+     "m": "TCK 81–85",
+     "t": 1
+    },
+    {
+     "a": "yönetmeliğe atıf",
+     "k": "“bakanlıkça çıkarılacak yönetmelikte öngörülen",
+     "x": "Atıf tek başına aykırı değil; ama yalnız yönetmelik tamamlayabilir"
+    },
+    {
+     "a": "genelge",
+     "k": "Bakanlık genelge yayımlar",
+     "x": "Yönetmelik yerine geçmez, mahkemeyi bağlamaz",
+     "m": "AY 138/2",
+     "t": 1
+    },
+    {
+     "a": "kavramı aşan tedbir",
+     "k": "acil tıp teknisyeni çalıştırmayı ve tahliye simülasyonu",
+     "x": "Yangın tedbiri sözünü aşar: kıyas yasağı ve belirlilik ihlali",
+     "m": "TCK 2/3"
+    }
+   ]
   },
   {
    "id": "p1_03",
@@ -328,7 +386,33 @@
     "gerekçe",
     "beraat"
    ],
-   "ne": "Polisler bir çocuğu yakalamak istiyor, çocuk yalnızca kaçmaya çalışıyor. Yerel mahkeme onu göreve direnmekten mahkûm ediyor, Yargıtay bozuyor. Soru şu: Sadece kaçmak, maddenin aradığı cebir ya da tehdit sayılır mı?"
+   "ne": "Polisler bir çocuğu yakalamak istiyor, çocuk yalnızca kaçmaya çalışıyor. Yerel mahkeme onu göreve direnmekten mahkûm ediyor, Yargıtay bozuyor. Soru şu: Sadece kaçmak, maddenin aradığı cebir ya da tehdit sayılır mı?",
+   "iz": [
+    {
+     "a": "yalnız kaçma",
+     "k": "Çocuk yalnız kaçmaya çalışır",
+     "x": "Pasif direnme: bağlı hareketli tipe uymaz",
+     "m": "TCK 265/1"
+    },
+    {
+     "a": "cebir yok",
+     "k": "cebir ya da tehditten söz etmez",
+     "x": "Unsur yok; kaçmayı cebir saymak kıyas olur",
+     "m": "TCK 2/3"
+    },
+    {
+     "a": "gerekçe eksik",
+     "k": "nasıl oluştuğunu gerekçede tartışmaz",
+     "x": "Gerekçe zorunluluğuna aykırı; bozmanın usul yönü",
+     "m": "CMK 230"
+    },
+    {
+     "a": "kanun metni",
+     "k": "cebir veya tehdit kullanan kişi",
+     "x": "Seçimlik hareketler; biri yeter ama biri mutlaka aranır",
+     "m": "TCK 265/1"
+    }
+   ]
   },
   {
    "id": "p1_a1",
@@ -562,7 +646,31 @@
     "eşitlik",
     "salt itaatsizlik"
    ],
-   "ne": "Kanuna 2015'te bir cümle ekleniyor: toplumsal olaylar baş gösterince valinin ilan ettiği tedbirlere uymayana üç aydan bir yıla kadar hapis. Başka ihlallerde ise idari para cezası var. Tartışmanın özü: Böyle bir suç, suç politikası ilkelerine uyar mı?"
+   "ne": "Kanuna 2015'te bir cümle ekleniyor: toplumsal olaylar baş gösterince valinin ilan ettiği tedbirlere uymayana üç aydan bir yıla kadar hapis. Başka ihlallerde ise idari para cezası var. Tartışmanın özü: Böyle bir suç, suç politikası ilkelerine uyar mı?",
+   "iz": [
+    {
+     "a": "eski yaptırım",
+     "k": "uymayanlara idari para cezası verir",
+     "x": "Hafif araç zaten vardı: son çare ilkesi zedelenir"
+    },
+    {
+     "a": "geniş koşul",
+     "k": "toplumsal olayların baş göstermesi hâlinde",
+     "x": "Belirsiz koşulu vali takdir ediyor: belirlilik sorunu"
+    },
+    {
+     "a": "içeriği vali koyuyor",
+     "k": "vali tarafından alınan ve usulüne göre ilan",
+     "x": "Yasağı kanun değil vali belirler; ilan kısmi güvence",
+     "m": "TCK 2/2"
+    },
+    {
+     "a": "aynı aralık",
+     "k": "üç aydan bir yıla kadar hapisle cezalandırılır",
+     "x": "Her ihlale aynı hapis: ölçülülük ve son çare sorunu",
+     "m": "TCK 3/1"
+    }
+   ]
   },
   {
    "id": "p2_02",
@@ -669,6 +777,26 @@
     "iştirak",
     "içtima",
     "idari para cezası"
+   ],
+   "iz": [
+    {
+     "a": "manevi fark",
+     "k": "manevi unsur",
+     "x": "Suçta kast kural; kabahatte kast ve taksir eşit",
+     "m": "KK 9"
+    },
+    {
+     "a": "iki fark",
+     "k": "teşebbüs, iştirak",
+     "x": "Kabahate teşebbüs özel hüküm yoksa cezasız; katılan herkes fail",
+     "m": "KK 13–14"
+    },
+    {
+     "a": "içtima farkı",
+     "k": "içtima kuralları",
+     "x": "En ağır idari para cezası; fiil suçsa yalnız suçtan yaptırım",
+     "m": "KK 15"
+    }
    ]
   },
   {
@@ -801,7 +929,34 @@
     "AY 38/1",
     "geriye yürüme"
    ],
-   "ne": "(A) tavuk çiftliğinin atığını dereye döktürüyor, işletmeyi 2004'te kapatıyor. Mahkeme, 2006'da kaldırılmış maddeden 5 yıl veriyor; Yargıtay yürürlükteki TCK 181'i lehe buluyor. Düğüm: Hangi kanun uygulanmalı, ceza süreleri farklı olsaydı ne değişirdi?"
+   "ne": "(A) tavuk çiftliğinin atığını dereye döktürüyor, işletmeyi 2004'te kapatıyor. Mahkeme, 2006'da kaldırılmış maddeden 5 yıl veriyor; Yargıtay yürürlükteki TCK 181'i lehe buluyor. Düğüm: Hangi kanun uygulanmalı, ceza süreleri farklı olsaydı ne değişirdi?",
+   "iz": [
+    {
+     "a": "kapatma tarihi",
+     "k": "işletmeyi 2004'te kapatır",
+     "x": "Suç tarihinde 20/A yürürlükte; lehe kanun karşılaştırması gerekir",
+     "m": "TCK 7/2"
+    },
+    {
+     "a": "ilga",
+     "k": "2006'da ilga edilen ve 2–5 yıl",
+     "x": "İlga suç olmaktan çıkarma değil; fiil TCK 181'de suç",
+     "m": "TCK 181",
+     "t": 1
+    },
+    {
+     "a": "aleyhe karar",
+     "k": "(A)'ya 5 yıl hapis verir",
+     "x": "Aleyhe, kalkmış hüküm; 181'in üst sınırını da aşar",
+     "m": "TCK 181"
+    },
+    {
+     "a": "lehe hüküm",
+     "k": "TCK 181'in (6 ay–2 yıl) daha lehe",
+     "x": "Alt ve üst sınır düşük: Yargıtay isabetli",
+     "m": "TCK 7/2"
+    }
+   ]
   },
   {
    "id": "p3_02",
@@ -900,7 +1055,40 @@
     "TCK 109/2",
     "lehe kanun"
    ],
-   "ne": "(K), (L)'yi 30 Mayıs 2005'te zorla kaçırıp yazlığında bir hafta tutuyor; 6 Haziran'da yakalanıyorlar. Arada, 1 Haziran'da yeni Ceza Kanunu yürürlüğe giriyor. Soru şu: (K)'ya eski kanun mu, yeni kanun mu uygulanır?"
+   "ne": "(K), (L)'yi 30 Mayıs 2005'te zorla kaçırıp yazlığında bir hafta tutuyor; 6 Haziran'da yakalanıyorlar. Arada, 1 Haziran'da yeni Ceza Kanunu yürürlüğe giriyor. Soru şu: (K)'ya eski kanun mu, yeni kanun mu uygulanır?",
+   "iz": [
+    {
+     "a": "suçun başlangıcı",
+     "k": "30 Mayıs 2005 günü evinden kaçırır",
+     "x": "Suç burada başlar ama tarih bu değil; kesinti beklenir",
+     "t": 1
+    },
+    {
+     "a": "cebir",
+     "k": "zorla yazlık evine götürür",
+     "x": "Cebirle yoksun kılma: temel şekil değil, 109/2",
+     "m": "TCK 109/2"
+    },
+    {
+     "a": "süren suç",
+     "k": "(L)'yi bir hafta orada tutar",
+     "x": "Kesintisiz suç; ortada tek suç vardır",
+     "m": "TCK 109"
+    },
+    {
+     "a": "suç tarihi",
+     "k": "6 Haziran 2005 günü yakalanırlar",
+     "x": "Kesinti anı; 5237 yürürlükte, geriye yürüme yok",
+     "m": "TCK 66/6"
+    },
+    {
+     "a": "ad değişikliği",
+     "k": "evlenme maksadıyla cebirle kadın kaçırma",
+     "x": "Adı yeni kanunda yok ama fiil suç olmaktan çıkmadı",
+     "m": "TCK 7/1",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p3_03",
@@ -1016,7 +1204,34 @@
     "lehe kanun",
     "iyi hâl"
    ],
-   "ne": "12 yıl hapis alan (H)'nin cezası infaz edilirken ziyaret süresi kısalıyor, koşullu salıverilme oranı yarıdan üçte ikiye çıkıyor. Mahkeme ikisini de hemen uyguluyor. Düğüm: İki değişiklik de (H)'ye aynı kurala göre mi uygulanır?"
+   "ne": "12 yıl hapis alan (H)'nin cezası infaz edilirken ziyaret süresi kısalıyor, koşullu salıverilme oranı yarıdan üçte ikiye çıkıyor. Mahkeme ikisini de hemen uyguluyor. Düğüm: İki değişiklik de (H)'ye aynı kurala göre mi uygulanır?",
+   "iz": [
+    {
+     "a": "infaz aşaması",
+     "k": "infazın beşinci yılındadır",
+     "x": "İnfaz rejimi derhal uygulanır; üç istisna ayrıca",
+     "m": "TCK 7/3"
+    },
+    {
+     "a": "ziyaret süresi",
+     "k": "üst sınırı bir buçuk saatten bir saate indirilir",
+     "x": "Kurumdaki yaşamı düzenler: aleyhe de olsa hemen uygulanır",
+     "m": "TCK 7/3"
+    },
+    {
+     "a": "salıverilme oranı",
+     "k": "“yarısı”ndan “üçte ikisi”ne çıkarılır",
+     "x": "İstisna: lehe kanun; 8 değil 6 yıl",
+     "m": "TCK 7/2"
+    },
+    {
+     "a": "tek ilke",
+     "k": "derhal uygulama ilkesi geçerli diyerek iki değişikliği",
+     "x": "Yalnız ziyaret için doğru; salıverilmede mahkeme isabetsiz",
+     "m": "TCK 7/2",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p3_a1",
@@ -1218,7 +1433,31 @@
     "öncelikli yetki",
     "kuvvet mensubu"
    ],
-   "ne": "Türkiye'de görevli İngiliz subay (S)'yi, asker olmayan eşi (E) lojmanda bıçakla yaralıyor. İngiltere “mağdur bizim subayımız, biz yargılarız” diyor. Soru şu: (E)'yi yargılama yetkisi kimin?"
+   "ne": "Türkiye'de görevli İngiliz subay (S)'yi, asker olmayan eşi (E) lojmanda bıçakla yaralıyor. İngiltere “mağdur bizim subayımız, biz yargılarız” diyor. Soru şu: (E)'yi yargılama yetkisi kimin?",
+   "iz": [
+    {
+     "a": "gönderen devlet",
+     "k": "NATO Kuvvetleri Sözleşmesi kapsamında",
+     "x": "Gönderen devlete yalnız kendi askerî kanununa tabi kişiler için yetki"
+    },
+    {
+     "a": "failin statüsü",
+     "k": "İngiliz vatandaşıdır ve askerlik statüsü yoktur",
+     "x": "Bağımlıdır; kesin yetki Türkiye'de"
+    },
+    {
+     "a": "suçun yeri",
+     "k": "oturdukları lojmanda",
+     "x": "Lojman Türk ülkesi: mülkilik, Türk kanunu uygulanır",
+     "m": "TCK 8"
+    },
+    {
+     "a": "mağdur subay",
+     "k": "mağdurun kendi subayları olduğunu belirterek",
+     "x": "Failin niteliğine bakılır; mağdurun subaylığı öncelik doğurmaz",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p4_02",
@@ -1328,7 +1567,40 @@
     "ceza zamanaşımı",
     "üyelik süresi"
    ],
-   "ne": "Dokunulmazlığı kaldırılan milletvekili (B), taksirle yaralamadan 1 yıl 6 ay hapis alıyor ve karar kesinleşiyor. Ardından erken seçimde yeniden seçiliyor. Soru şu: Sıfatı düşer mi, ceza hemen çektirilir mi, zamanaşımı işler mi?"
+   "ne": "Dokunulmazlığı kaldırılan milletvekili (B), taksirle yaralamadan 1 yıl 6 ay hapis alıyor ve karar kesinleşiyor. Ardından erken seçimde yeniden seçiliyor. Soru şu: Sıfatı düşer mi, ceza hemen çektirilir mi, zamanaşımı işler mi?",
+   "iz": [
+    {
+     "a": "kaldırılan engel",
+     "k": "dokunulmazlığı Meclis Genel Kurulu kararıyla kaldırılır",
+     "x": "Yalnız yargılama engeli kalkar; infaz ayrı kurala tabi",
+     "m": "AY 83/2"
+    },
+    {
+     "a": "taksirli suç",
+     "k": "“taksirle yaralama” suçundan",
+     "x": "Bir yıl sınırı işlemez: milletvekilliği düşmez",
+     "m": "AY 76/2"
+    },
+    {
+     "a": "bir yılı aşıyor",
+     "k": "1 yıl 6 ay hapis cezası alır",
+     "x": "Tuzak: taksirli suçta sınır aşılsa da üyelik sürer",
+     "m": "AY 76/2",
+     "t": 1
+    },
+    {
+     "a": "kesinleşme",
+     "k": "karar kesinleşir",
+     "x": "Zamanaşımı buradan başlar ama üyelik süresince durur",
+     "m": "TCK 68/5"
+    },
+    {
+     "a": "yeniden seçilme",
+     "k": "(B) yeniden milletvekili seçilir",
+     "x": "İnfaz yeni üyeliğin sonuna kalır",
+     "m": "AY 83/3"
+    }
+   ]
   },
   {
    "id": "p4_03",
@@ -1445,7 +1717,33 @@
     "TCK 67/1",
     "tazminat"
    ],
-   "ne": "Milletvekili (M) kürsüde konuşurken sözünü kesen (İ)'ye hakaret ediyor, arbedede de yüzüne yumruk atıyor. (İ) savcılığa gidiyor. Düğüm: Söz ile yumruk aynı korumadan yararlanır mı, (İ) tazminat isteyebilir mi?"
+   "ne": "Milletvekili (M) kürsüde konuşurken sözünü kesen (İ)'ye hakaret ediyor, arbedede de yüzüne yumruk atıyor. (İ) savcılığa gidiyor. Düğüm: Söz ile yumruk aynı korumadan yararlanır mı, (İ) tazminat isteyebilir mi?",
+   "iz": [
+    {
+     "a": "söz",
+     "k": "kürsüde konuşan muhalefet milletvekili (M)",
+     "x": "Meclis çalışması: sözler için sorumsuzluk, sürekli ve mutlak",
+     "m": "AY 83/1"
+    },
+    {
+     "a": "hakaret",
+     "k": "iktidar milletvekili (İ)'ye hakaret eder",
+     "x": "Kovuşturmaya yer yok; baskın görüşte tazminat da istenemez",
+     "m": "CMK 172"
+    },
+    {
+     "a": "fiil",
+     "k": "(İ)'nin yüzüne yumruk atar",
+     "x": "Söz değil fiil: dokunulmazlık, fezleke; tazminat istenebilir",
+     "m": "AY 83/2"
+    },
+    {
+     "a": "başvuru",
+     "k": "Cumhuriyet Başsavcılığına suç duyurusunda bulunur",
+     "x": "İki isnadı ayır; yumrukta Meclis kararı beklenir, zamanaşımı durur",
+     "m": "TCK 67/1"
+    }
+   ]
   },
   {
    "id": "p4_a1",
@@ -1703,6 +2001,38 @@
      "b": "Ağır basan",
      "x": "(G) yardım eden değildir; suçu bildirmemekten (TCK 278/1) sorumludur."
     }
+   ],
+   "iz": [
+    {
+     "a": "gece giriş",
+     "k": "gece gizlice girer",
+     "x": "İşyeri dokunulmazlığının ihlali; yağmada gece nitelikli hâl",
+     "m": "TCK 116"
+    },
+    {
+     "a": "güvenlik görevi",
+     "k": "güvenlik görevlisi (G)",
+     "x": "Sözleşmeden garantör; ihmalle yine de hırsızlık faili değil",
+     "m": "TCK 2/3"
+    },
+    {
+     "a": "ihmal",
+     "k": "alarma basmaz, kapıları kilitlemez",
+     "x": "İhmali davranış; yalnız suçu bildirmeme",
+     "m": "TCK 278/1"
+    },
+    {
+     "a": "mal içeride",
+     "k": "kitabı çantasına koyar",
+     "x": "Hırsızlık bitmedi: mal hâlâ müzenin alanında",
+     "t": 1
+    },
+    {
+     "a": "yağmaya dönüş",
+     "k": "(M)'nin kafasına levyeyle vurup",
+     "x": "Nitelikli yağma; ağır yaralama için ayrıca ceza",
+     "m": "TCK 149/2"
+    }
    ]
   },
   {
@@ -1817,7 +2147,33 @@
     "nitelikli hırsızlık",
     "iştirak"
    ],
-   "ne": "Belediyede tahsilat şefi (Ş), görevi gereği topladığı paradan 20.000 TL alıyor. Aynı gün memur olmayan taşeron temizlikçi (P), aynı kasadan 5.000 TL alıyor. Soru şu: İkisinin suçu aynı mı, faillik sıfatı neyi değiştirir?"
+   "ne": "Belediyede tahsilat şefi (Ş), görevi gereği topladığı paradan 20.000 TL alıyor. Aynı gün memur olmayan taşeron temizlikçi (P), aynı kasadan 5.000 TL alıyor. Soru şu: İkisinin suçu aynı mı, faillik sıfatı neyi değiştirir?",
+   "iz": [
+    {
+     "a": "görevli fail",
+     "k": "tahsilat şefi olarak çalışan (Ş)",
+     "x": "Kamu görevlisi: özgü suçun faili olabilir",
+     "m": "TCK 6/1-c"
+    },
+    {
+     "a": "elindeki para",
+     "k": "görevi gereği tahsil ettiği paralardan",
+     "x": "Devredilmiş zilyetlik: zimmet, hırsızlık değil; görünüşte özgü suç",
+     "m": "TCK 247/1"
+    },
+    {
+     "a": "sıfatsız fail",
+     "k": "kamu görevlisi olmayan taşeron temizlik personeli",
+     "x": "Zimmet faili olamaz; para ona devredilmemiş"
+    },
+    {
+     "a": "aynı kasa",
+     "k": "aynı kasadan 5.000 TL alır",
+     "x": "İştirak yok: nitelikli hırsızlık, ayrı tek failli suç",
+     "m": "TCK 142/1-a",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p5_03",
@@ -1940,6 +2296,31 @@
      "b": "Ağır basan",
      "x": "(V). Baskın görüşe göre mağdur yalnız gerçek kişi olabilir."
     }
+   ],
+   "iz": [
+    {
+     "a": "ödünç alan",
+     "k": "bisikletini bir haftalığına ödünç alır",
+     "x": "Fer'î zilyet: mağdur (K), malik (L) zarar gören",
+     "m": "TMK 974"
+    },
+    {
+     "a": "vezne hâkimiyeti",
+     "k": "vezne memuru (V)'nin bir anlık dalgınlığından",
+     "x": "Fiilî hâkimiyet (V)'de: mağdur (V), banka zarar gören",
+     "m": "TMK 973"
+    },
+    {
+     "a": "sonradan fark",
+     "k": "(V) bunu sonradan fark eder",
+     "x": "Sonradan fark etmek suçu ve mağduru değiştirmez",
+     "t": 1
+    },
+    {
+     "a": "haksız zilyet",
+     "k": "Masadaki cüzdanını (C) gizlice alır",
+     "x": "Mağdur (H); zilyetliğin hukuka uygun olması aranmaz"
+    }
    ]
   },
   {
@@ -2059,7 +2440,39 @@
     "varsayımsal nedensellik",
     "TCK 83"
    ],
-   "ne": "İki ayrı olay: (E) epilepsi nöbeti başlarken kolu vitrindeki vazoya çarpıp onu kırıyor. (A) ise bebeğini günlerce beslemiyor ve bebek ölüyor. Soru şu: Ceza hukuku anlamında ortada bir fiil var mı, varsa nasıl bir fiil?"
+   "ne": "İki ayrı olay: (E) epilepsi nöbeti başlarken kolu vitrindeki vazoya çarpıp onu kırıyor. (A) ise bebeğini günlerce beslemiyor ve bebek ölüyor. Soru şu: Ceza hukuku anlamında ortada bir fiil var mı, varsa nasıl bir fiil?",
+   "iz": [
+    {
+     "a": "istemsiz hareket",
+     "k": "epilepsi nöbeti geçirmeye başlayan (E)'nin kolu",
+     "x": "İradi hareket yok: fiil ve suç yok"
+    },
+    {
+     "a": "kırılan vazo",
+     "k": "vazoya çarpar, vazo kırılır",
+     "x": "Taksirli mala zarar suç değil; bedel hukuk yolunda",
+     "m": "TCK 22/1",
+     "t": 1
+    },
+    {
+     "a": "garantör anne",
+     "k": "Anne (A)",
+     "x": "Velayet bakım yükümlülüğü verir: kanundan garantör",
+     "m": "TCK 83/2-a"
+    },
+    {
+     "a": "ihmal",
+     "k": "bebeğini günlerce beslemez",
+     "x": "İhmal icraya eşdeğer; günlerce sürmesi kastı gösterir",
+     "m": "TCK 83/1"
+    },
+    {
+     "a": "netice",
+     "k": "bebek ölür",
+     "x": "Nitelikli ihmali öldürme: altsoy ve çocuk",
+     "m": "TCK 82/1-d, e"
+    }
+   ]
   },
   {
    "id": "p5_05",
@@ -2198,6 +2611,37 @@
     "sırf hareket suçu",
     "neticeli suç",
     "suçun konusu"
+   ],
+   "iz": [
+    {
+     "a": "kişiye karşı",
+     "k": "TCK 84 (intihara yönlendirme), 86 (kasten yaralama)",
+     "x": "84 seçimlik, konu yönlendirilen kişi; 86 serbest, neticeli, konu vücut",
+     "m": "TCK 84, 86"
+    },
+    {
+     "a": "sırf hareket",
+     "k": "106 (tehdit), 116 (konut dokunulmazlığının ihlali)",
+     "x": "106 bağlı, konu tehdit edilen; 116 seçimlik, çıkmama ihmali, konu konut",
+     "m": "TCK 106, 116"
+    },
+    {
+     "a": "aletle dinleme",
+     "k": "133 (konuşmaların dinlenmesi ve kayda alınması)",
+     "x": "Seçimlik, vasıtaya bağlı; konu aleni olmayan konuşma"
+    },
+    {
+     "a": "taşınır mal",
+     "k": "141 (hırsızlık), 148 (yağma)",
+     "x": "141 bağlı: almak; 148 bileşik: cebir ya da tehditle mecbur kılma",
+     "m": "TCK 141, 148"
+    },
+    {
+     "a": "aşamalı",
+     "k": "157 (dolandırıcılık) suçlarını fiil ve konu yönünden",
+     "x": "Fiil: hile, aldatma, zarar ve yarar; konu: malvarlığı değeri",
+     "m": "TCK 157"
+    }
    ]
   },
   {
@@ -2317,6 +2761,34 @@
     "bağlı hareketli",
     "seçimlik hareketli",
     "tehlike suçu"
+   ],
+   "iz": [
+    {
+     "a": "öldürme",
+     "k": "a) Kasten öldürme (81/1)",
+     "x": "Genel suç, serbest hareketli; netice ölüm, mağdur yaşayan insan"
+    },
+    {
+     "a": "işkence",
+     "k": "b) işkence (94/1)",
+     "x": "Özgü suç: fail kamu görevlisi; davranışın elverişliliği yeter",
+     "m": "TCK 40/2"
+    },
+    {
+     "a": "hırsızlık",
+     "k": "c) hırsızlık (141/1)",
+     "x": "Bağlı hareket almak; konu başkasının taşınır malı"
+    },
+    {
+     "a": "sahtecilik",
+     "k": "d) resmî belgede sahtecilik (204/1)",
+     "x": "Seçimlik hareketli tehlike suçu; mağdur toplum"
+    },
+    {
+     "a": "kapsam sınırı",
+     "k": "tipikliğin maddi unsurları",
+     "x": "Fail, mağdur, konu, hareket, netice, nedensellik; manevi unsur dışarıda"
+    }
    ]
   },
   {
@@ -2377,7 +2849,7 @@
    ],
    "tur": "okul",
    "kac": 2,
-   "olay": "(F), alacaklı olduğu (A)'dan tahsilat yapabilmek için bilgisayarda (A)'nın imzasını taklit eder, sahte bir borç ikrarı belgesi düzenler ve evindeki çekmeceye koyar. Belge icra dairesine ya da mahkemeye sunulmadan, ihbar üzerine yapılan aramada ele geçer. TCK 207/1: Bir özel belgeyi sahte olarak düzenleyen veya gerçek bir özel belgeyi başkalarını aldatacak şekilde değiştiren **ve** kullanan kişi cezalandırılır.",
+   "olay": "(F), alacaklı olduğu (A)'dan tahsilat yapabilmek için bilgisayarda (A)'nın imzasını taklit eder, sahte bir borç ikrarı belgesi düzenler ve evindeki çekmeceye koyar. Belge icra dairesine ya da mahkemeye sunulmadan, ihbar üzerine yapılan aramada ele geçer. TCK 207/1: Bir özel belgeyi sahte olarak düzenleyen veya gerçek bir özel belgeyi başkalarını aldatacak şekilde değiştiren ve kullanan kişi cezalandırılır.",
    "gor": [
     {
      "t": "sema",
@@ -2438,6 +2910,37 @@
     {
      "b": "Ağır basan",
      "x": "Yargıtay yaklaşımı: hazırlık hareketi; (F) cezasızdır."
+    }
+   ],
+   "iz": [
+    {
+     "a": "tahsil amacı",
+     "k": "(A)'dan tahsilat yapabilmek için",
+     "x": "Amaç tahsilat olsa da kullanmaya yönelik adım yok",
+     "t": 1
+    },
+    {
+     "a": "düzenleme",
+     "k": "sahte bir borç ikrarı belgesi düzenler",
+     "x": "İlk tipik hareket; bileşik suçta tek başına yetmez",
+     "m": "TCK 207/1"
+    },
+    {
+     "a": "kullanım yok",
+     "k": "evindeki çekmeceye koyar",
+     "x": "Yargıtay: hazırlık hareketi, cezasız; karşı görüş teşebbüs",
+     "m": "TCK 35"
+    },
+    {
+     "a": "sunulmadan",
+     "k": "icra dairesine ya da mahkemeye sunulmadan",
+     "x": "Tamamlanmış suç yok; aldatma yoluna girilmemiş"
+    },
+    {
+     "a": "bağlaç",
+     "k": "değiştiren ve kullanan kişi",
+     "x": "Bileşik (çok) hareketli suç; 204 ise seçimlik",
+     "m": "TCK 207"
     }
    ]
   },
@@ -2551,7 +3054,39 @@
     "kusur",
     "TCK 28/1"
    ],
-   "ne": "Bekçi (B)'nin tasmasız saldığı şirket köpeği, komşu (K)'nin vazolarını kırıyor. Ayrıca silahlı (T), başına tabanca dayadığı (Ç)'ye hasta verilerini kopyalatıyor. Düğüm: Köpeğin yaptığı ve (Ç)'nin zorla yaptığı, fiil sayılır mı?"
+   "ne": "Bekçi (B)'nin tasmasız saldığı şirket köpeği, komşu (K)'nin vazolarını kırıyor. Ayrıca silahlı (T), başına tabanca dayadığı (Ç)'ye hasta verilerini kopyalatıyor. Düğüm: Köpeğin yaptığı ve (Ç)'nin zorla yaptığı, fiil sayılır mı?",
+   "iz": [
+    {
+     "a": "şirket",
+     "k": "(X) Güvenlik A.Ş.'nin gece bekçisi (B)",
+     "x": "Tüzel kişiye ceza yok; zarar tazminle karşılanır",
+     "m": "TCK 20",
+     "t": 1
+    },
+    {
+     "a": "köpeği salma",
+     "k": "eğitimli köpeğini kontrol için tasmasız",
+     "x": "Salma iradi ama kast yok; taksirli mala zarar suç değil",
+     "m": "TCK 22/1"
+    },
+    {
+     "a": "hayvan hareketi",
+     "k": "bütün “dur” komutlarına rağmen",
+     "x": "Hayvan hareketi fiil değil; (B)'nin iradesine dayanmaz"
+    },
+    {
+     "a": "zorlayıcı tehdit",
+     "k": "derhal öldüreceğini söyler",
+     "x": "Fiil var, kusur yok; (T) fail sayılır",
+     "m": "TCK 28/1"
+    },
+    {
+     "a": "iradi kayıt",
+     "k": "(Ç) korkuyla verileri kaydedip teslim eder",
+     "x": "Mutlak cebir yok: 135'in fiil unsuru gerçekleşir",
+     "m": "TCK 135"
+    }
+   ]
   },
   {
    "id": "p5_09",
@@ -2669,6 +3204,37 @@
     {
      "b": "Ağır basan",
      "x": "Aleni değil. Alenilik alıcıların sonraki davranışına göre belirlenmez."
+    }
+   ],
+   "iz": [
+    {
+     "a": "kapalı liste",
+     "k": "“yakın arkadaşlar” listesindeki yirmi kişiyle",
+     "x": "Belirli ve sınırlı çevre: (S) bakımından alenilik yok",
+     "m": "TCK 217/A"
+    },
+    {
+     "a": "genel sağlık",
+     "k": "içme suyuna zehir karıştırıldığına dair",
+     "x": "Konu genel sağlık; bilgi gerçeğe aykırı, panik doğurmaya elverişli"
+    },
+    {
+     "a": "bilerek",
+     "k": "metnin niteliğini bilerek",
+     "x": "Özgür ve kasıtlı karar: (S)'ye isnat edilemez"
+    },
+    {
+     "a": "aleni yayma",
+     "k": "herkese açık hesabından yayımlar",
+     "x": "(T)'de fiil unsuru tam; ilk yazan olmak gerekmez",
+     "m": "TCK 217/A"
+    },
+    {
+     "a": "saik",
+     "k": "Sırf halk arasında endişe, korku veya panik",
+     "x": "Fiil unsuru değil saik; ceza için ayrıca ispatlanır",
+     "m": "TCK 217/A",
+     "t": 1
     }
    ]
   },
@@ -2927,6 +3493,39 @@
      "b": "Ağır basan",
      "x": "(K) sorumlu değildir: önerisi reddedildi, (D) kararı sonradan (K)'nın bilgisi dışında verdi."
     }
+   ],
+   "iz": [
+    {
+     "a": "abinin sözü",
+     "k": "“fişini çekseniz de hem o kurtulsa",
+     "x": "Rıza geçersiz; (K)'nın kastı sonraki fiili kapsamıyor, suç yok",
+     "m": "TCK 26/2",
+     "t": 1
+    },
+    {
+     "a": "kendiliğinden durma",
+     "k": "cihaz voltaj dalgalanmasıyla durur",
+     "x": "(D)'nin davranışı ihmal: garantörün ihmaliyle öldürme",
+     "m": "TCK 83"
+    },
+    {
+     "a": "kasıtlı terk",
+     "k": "yedek oksijen ünitesini açmadan çıkar",
+     "x": "Kurtarabilirdi; doğrudan kast, kendini savunamayan mağdur",
+     "m": "TCK 82/1-e"
+    },
+    {
+     "a": "arkadaş",
+     "k": "(A)'nın çocukluk arkadaşı (F)",
+     "x": "Garantör değil: yalnız yardım ve bildirim yükümlülüğü",
+     "m": "TCK 98/1"
+    },
+    {
+     "a": "ölüm yok",
+     "k": "kalıcı bitkisel hayata girer",
+     "x": "(D) teşebbüs; (F) için 98/2 uygulanmaz",
+     "m": "TCK 35"
+    }
    ]
   },
   {
@@ -3073,6 +3672,44 @@
      "b": "Ağır basan",
      "x": "Olası kast (83 + 21/2); kurtuluş kesine yakın değilse yalnız 98 tartışılır."
     }
+   ],
+   "iz": [
+    {
+     "a": "bakımsızlık",
+     "k": "iki yıldır bakım yaptırmaz",
+     "x": "Önceki tehlikeli davranış; konaklama sözleşmesiyle birlikte garantörlük",
+     "m": "TCK 83/2"
+    },
+    {
+     "a": "açık vana",
+     "k": "ocak vanasını açık unutur",
+     "x": "Özene aykırılık: (Ş) taksirle birden çok ölüm",
+     "m": "TCK 85/2"
+    },
+    {
+     "a": "uyarmadan kaçış",
+     "k": "kimseyi uyarmadan kasadaki paraları alıp kaçar",
+     "x": "(O) ölümü kabullendi: olası kastla ihmali öldürme",
+     "m": "TCK 21/2"
+    },
+    {
+     "a": "bırakılan bebek",
+     "k": "bebeği (B)'yi odada bırakıp",
+     "x": "Anne garantör; altsoy ve çocuk nitelikli hâlleri",
+     "m": "TCK 82/1-d, e"
+    },
+    {
+     "a": "bencil bekçi",
+     "k": "“üzerime düşerse yaralanırım” diye",
+     "x": "Sözleşmeden garantör; yaralanma endişesi yükümlülüğü kaldırmaz",
+     "m": "TCK 83"
+    },
+    {
+     "a": "geciken itfaiyeci",
+     "k": "borsa bildirimine baktığı için dört dakika gecikir",
+     "x": "Öngördü ama güvendi: bilinçli taksir",
+     "m": "TCK 22/3"
+    }
    ]
   },
   {
@@ -3199,6 +3836,39 @@
     {
      "b": "Ağır basan",
      "x": "Garantör değildir; ama yardım etmeme (98/2) gündeme gelebilir."
+    }
+   ],
+   "iz": [
+    {
+     "a": "meşru savunma",
+     "k": "meşru savunma sınırları içinde kalarak",
+     "x": "Hukuka uygun yaralama garantör yapmaz (ağırlıklı görüş)",
+     "m": "TCK 25/1"
+    },
+    {
+     "a": "yardımsız ölüm",
+     "k": "Kimse yardım etmeyince (B) kan kaybından ölür",
+     "x": "83 yok; yardım yükümlülüğü ihlali gündeme gelir",
+     "m": "TCK 98/2"
+    },
+    {
+     "a": "önceki davranış",
+     "k": "Alkollü sürücü (S)",
+     "x": "Hukuka aykırı çarpma: (S) garantördür",
+     "m": "TCK 83/2-b"
+    },
+    {
+     "a": "terk",
+     "k": "yol kenarında yaralı hâlde bırakıp kaçar",
+     "x": "Tuzak: (Y) zaten ölü; 83 uygulanmaz",
+     "m": "TCK 83",
+     "t": 1
+    },
+    {
+     "a": "anında ölüm",
+     "k": "saniyeler içinde öldüğü",
+     "x": "Konu ve varsayımsal nedensellik yok; çarpmadan taksirle öldürme",
+     "m": "TCK 85"
     }
    ]
   },
@@ -3329,6 +3999,38 @@
     {
      "b": "Ağır basan",
      "x": "Baskın görüşe göre (B) garantördür: 82/1-d, e + 83."
+    }
+   ],
+   "iz": [
+    {
+     "a": "hasta isteği",
+     "k": "acı çekmek istemediğini",
+     "x": "Rıza sonucu değiştirmez: yaşam tasarruf edilebilir hak değil",
+     "m": "TCK 26/2",
+     "t": 1
+    },
+    {
+     "a": "genel söz",
+     "k": "“ne gerekiyorsa yapılsın”",
+     "x": "Somut fiili kapsamaz: (B) sorumlu değil"
+    },
+    {
+     "a": "doktor garantör",
+     "k": "Ötanazi yanlısı (K)",
+     "x": "Tedavi sözleşmesinden garantör; doğrudan kastla hareket etmiştir",
+     "m": "TCK 83"
+    },
+    {
+     "a": "durmuş cihaz",
+     "k": "tıbbi cihazın durduğunu görür",
+     "x": "Kendisi kapatmadı: icrai değil, ihmali öldürme",
+     "m": "TCK 83"
+    },
+    {
+     "a": "çalıştırmama",
+     "k": "çalıştırmadan çıkar; (A) ölür",
+     "x": "Kendini savunamayan hasta: nitelikli ihmali öldürme",
+     "m": "TCK 82/1-e"
     }
    ]
   },
@@ -3470,6 +4172,39 @@
      "b": "Ağır basan",
      "x": "Teşebbüs; nedensellik var ama isnat yok."
     }
+   ],
+   "iz": [
+    {
+     "a": "habersiz failler",
+     "k": "birbirinden habersiz (C)'nin yemeğine",
+     "x": "İştirak yok; herkes kendi fiilinden sorumlu",
+     "m": "TCK 37"
+    },
+    {
+     "a": "iki öldürücü doz",
+     "k": "İki zehir de öldürücü dozdadır",
+     "x": "Alternatif nedensellik: ikisi de tamamlanmış öldürme",
+     "m": "TCK 81"
+    },
+    {
+     "a": "belirsiz kurşun",
+     "k": "hangi kurşunla öldüğü tespit edilemez",
+     "x": "Alternatif sanma: ispat sorunu, şüpheden sanık yararlanır",
+     "m": "CMK 223/2-e",
+     "t": 1
+    },
+    {
+     "a": "eş mağdur",
+     "k": "Eşi (C)'nin şiddetinden bıkan (A)",
+     "x": "(A) eşe karşı; haksız tahrik yalnız cezada tartışılır",
+     "m": "TCK 82/1-d"
+    },
+    {
+     "a": "eksik dozlar",
+     "k": "Tek başına öldürücü olmayan dozlar birleşir",
+     "x": "Kümülatif: şart var, isnat yok; ikisi teşebbüs",
+     "m": "TCK 35"
+    }
    ]
   },
   {
@@ -3582,7 +4317,33 @@
     "müşterek faillik",
     "teşebbüs"
    ],
-   "ne": "(A) patronu (C)'nin suyuna zehir koyuyor, ama (C) o sırada hasımlarınca vuruluyor. (Y) ise havaalanı girişinde öldürülüyor; binecek olduğu uçak da düşüyor. Soru şu: Zaten gelecek ya da gelebilecek başka bir ölüm neyi değiştirir?"
+   "ne": "(A) patronu (C)'nin suyuna zehir koyuyor, ama (C) o sırada hasımlarınca vuruluyor. (Y) ise havaalanı girişinde öldürülüyor; binecek olduğu uçak da düşüyor. Soru şu: Zaten gelecek ya da gelebilecek başka bir ölüm neyi değiştirir?",
+   "iz": [
+    {
+     "a": "zehir",
+     "k": "patronu (C)'nin suyuna zehir koyar",
+     "x": "İcra başlamış ama ölüm zehirden değil: teşebbüs",
+     "m": "TCK 35"
+    },
+    {
+     "a": "araya giren kurşun",
+     "k": "hasımları onu vurarak öldürür",
+     "x": "Sollayan nedensellik: hasımlar tamamlanmış öldürme",
+     "m": "TCK 81"
+    },
+    {
+     "a": "girişte ölüm",
+     "k": "girişte hasımları tarafından vurularak öldürülür",
+     "x": "Atış olmasa o anda ölmezdi; bağ ve isnat var",
+     "m": "TCK 81"
+    },
+    {
+     "a": "düşen uçak",
+     "k": "Bineceği uçak kalkışta arıza yapıp çakılır",
+     "x": "Varsayımsal neden hesaba katılmaz; ceza da azalmaz",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p7_03",
@@ -3686,7 +4447,33 @@
     "teşebbüs",
     "taksirle öldürme"
    ],
-   "ne": "(A)'nın zehirlediği (C) hastaneye giderken sürücü (B)'nin çarpmasıyla ölüyor. (T)'nin omzundan vurduğu (Y) de ambulansa alkollü (S)'nin kamyonu çarpınca ölüyor. Düğüm: Ölüm, ilk saldırganlara yüklenebilir mi?"
+   "ne": "(A)'nın zehirlediği (C) hastaneye giderken sürücü (B)'nin çarpmasıyla ölüyor. (T)'nin omzundan vurduğu (Y) de ambulansa alkollü (S)'nin kamyonu çarpınca ölüyor. Düğüm: Ölüm, ilk saldırganlara yüklenebilir mi?",
+   "iz": [
+    {
+     "a": "icra başlamış",
+     "k": "(C)'nin yemeğine zehir koyar",
+     "x": "Ölüm yüklenemez: (A) yalnız teşebbüs",
+     "m": "TCK 35"
+    },
+    {
+     "a": "yolda çarpma",
+     "k": "Yolda sürücü (B) ona çarpar",
+     "x": "Trafik riski gerçekleşti; (B) kusuruna göre sorumlu",
+     "m": "TCK 85/1"
+    },
+    {
+     "a": "hafif yara",
+     "k": "omzundan yaralar; hayati tehlike yoktur",
+     "x": "Ölümü yara doğurmadı; (T) kastına göre sorumlu",
+     "m": "TCK 86/1"
+    },
+    {
+     "a": "alkollü kamyon",
+     "k": "alkollü sürücü (S)'nin kamyonu ambulansa çarpar",
+     "x": "Ölüm (S)'nin yarattığı riskin sonucu",
+     "m": "TCK 85"
+    }
+   ]
   },
   {
    "id": "p7_04",
@@ -3802,7 +4589,38 @@
     "zorunluluk hâli",
     "varsayılan rıza"
    ],
-   "ne": "(A) kırmızıda geçtikten 600 metre sonra yola fırlayan (B)'ye çarpıyor. (C), düşen betondan kurtarmak için (D)'yi itip kemiğini kırıyor. (E)'nin bakımlı aracı arızalanıp (F)'yi yaralıyor. Soru şu: Neden oldular diye sorumlu tutulurlar mı?"
+   "ne": "(A) kırmızıda geçtikten 600 metre sonra yola fırlayan (B)'ye çarpıyor. (C), düşen betondan kurtarmak için (D)'yi itip kemiğini kırıyor. (E)'nin bakımlı aracı arızalanıp (F)'yi yaralıyor. Soru şu: Neden oldular diye sorumlu tutulurlar mı?",
+   "iz": [
+    {
+     "a": "ışık ihlali",
+     "k": "kavşakta kırmızı ışıkta geçer",
+     "x": "Kaza normun koruma amacı dışında; isnat yok",
+     "t": 1
+    },
+    {
+     "a": "kurala uygun",
+     "k": "bütün kurallara uyarak giderken",
+     "x": "Kaza anında özen ihlali yok",
+     "m": "TCK 22/2"
+    },
+    {
+     "a": "risk azaltma",
+     "k": "Uyarmaya vakit bulamayan (C) onu sertçe iter",
+     "x": "Ölüm tehlikesini kırığa indirdi: isnat yok; ikinci savunma zorunluluk hâli",
+     "m": "TCK 25/2"
+    },
+    {
+     "a": "izin verilen risk",
+     "k": "Bakımlarını yetkili serviste zamanında yaptıran (E)",
+     "x": "Bakımlı araçla kurallı sürüş: netice yüklenmez"
+    },
+    {
+     "a": "öngörülemez arıza",
+     "k": "direksiyon beklenmedik arızayla kilitlenir",
+     "x": "Özen ihlali de isnat da yok",
+     "m": "TCK 89"
+    }
+   ]
   },
   {
    "id": "p7_05",
@@ -3928,6 +4746,33 @@
     {
      "b": "Ağır basan",
      "x": "Okul çözümü bu görüştedir: ölüm öngörülebilir (23), 87/4 uygulanır. Pratik kitabı öteki görüşü baskın sayar; tercihini gerekçelendir."
+    }
+   ],
+   "iz": [
+    {
+     "a": "risk yaratma",
+     "k": "bıçakla saldırır ve onu kolundan yaralar",
+     "x": "Nedensellik ve önemli risk var; silahla yaralama",
+     "m": "TCK 86/3-e"
+    },
+    {
+     "a": "acil ihtiyaç",
+     "k": "yaşaması için acil kan nakli gerekir",
+     "x": "Hayati tehlike doğmuş; ölüm öngörülebilir",
+     "m": "TCK 23"
+    },
+    {
+     "a": "özgür ret",
+     "k": "doktorların bütün uyarılarına rağmen",
+     "x": "İki görüş: ret isnadı keser mi?",
+     "m": "TCK 87/4"
+    },
+    {
+     "a": "kendi imzası",
+     "k": "Hastaneden kendi imzasıyla ayrılır",
+     "x": "Ret kesin görünür; okul çözümü ölümü yine (A)'ya yükler",
+     "m": "TCK 87/4",
+     "t": 1
     }
    ]
   },
@@ -4063,6 +4908,36 @@
      "b": "Ağır basan",
      "x": "İsnat vardır; öngörülebilirse 85, ayrıca 257."
     }
+   ],
+   "iz": [
+    {
+     "a": "ortadaki silah",
+     "k": "dolu hâlde salon masasında bırakıp",
+     "x": "Nedensellik var; ama güven ilkesi (A)'yı korur"
+    },
+    {
+     "a": "kasıtlı araya girme",
+     "k": "silahı gizlice alır, sokakta (C)'yi vurup öldürür",
+     "x": "Özgür kasıtlı fiil isnadı keser: yalnız (B)",
+     "m": "TCK 81"
+    },
+    {
+     "a": "bilinen risk",
+     "k": "Firar riski yüksek olduğu için",
+     "x": "İzin kuralı tam bu riski önler; gerçekleşen de o"
+    },
+    {
+     "a": "aykırı izin",
+     "k": "mevzuata aykırı izin verir",
+     "x": "İzin verilmeyen risk: (Y) taksirle öldürme, görevi kötüye kullanma",
+     "m": "TCK 257"
+    },
+    {
+     "a": "yedek neden",
+     "k": "o gece kaçıp bu cinayeti işleyecektim",
+     "x": "Gerçekleşmemiş neden hesaba katılmaz",
+     "t": 1
+    }
    ]
   },
   {
@@ -4188,7 +5063,32 @@
     "başkasına ait",
     "nitelikli hâl"
    ],
-   "ne": "(K), komşusu (L)'nin bahçesindeki antika saksıyı beğenip izinsiz evine götürüyor. Sonradan saksının dedesinden miras kalan kendi malı olduğu ortaya çıkıyor. Soru şu: Kendini hırsız sanmak (K)'yi hırsız yapar mı?"
+   "ne": "(K), komşusu (L)'nin bahçesindeki antika saksıyı beğenip izinsiz evine götürüyor. Sonradan saksının dedesinden miras kalan kendi malı olduğu ortaya çıkıyor. Soru şu: Kendini hırsız sanmak (K)'yi hırsız yapar mı?",
+   "iz": [
+    {
+     "a": "görünüş",
+     "k": "komşusu (L)'nin bahçesinde duran",
+     "x": "(K) başkasının sanıyor: yanılgı olguda, sözde suç değil"
+    },
+    {
+     "a": "izinsiz alma",
+     "k": "antika saksıyı izinsiz alıp",
+     "x": "Alma, rıza yokluğu var; kast da var",
+     "m": "TCK 141"
+    },
+    {
+     "a": "gerçek malik",
+     "k": "miras yoluyla (K)'ye geçtiği",
+     "x": "“Başkasına ait” unsuru yok: işlenemez suç, teşebbüs de yok",
+     "m": "TCK 35"
+    },
+    {
+     "a": "komşunun zilyetliği",
+     "k": "(L)'nin onu yanlışlıkla kendi eşyaları arasına kattığı",
+     "x": "(L) zilyet ama malik değil; hırsızlık yine oluşmaz",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p8_02",
@@ -4322,6 +5222,31 @@
      "b": "Ağır basan",
      "x": "(L) 85/1 ve 22/3'ten sorumludur; hoca kesilme görüşünü kabul etmedi."
     }
+   ],
+   "iz": [
+    {
+     "a": "sürücüsüz sefer",
+     "k": "otonom tırı, yazılıma güvenip sürücüsüz",
+     "x": "(L)'nin fiili yola çıkarmak; bilinçli taksir",
+     "m": "TCK 22/3"
+    },
+    {
+     "a": "aykırı yük",
+     "k": "standarda aykırı sabitlenmiş yükünden",
+     "x": "(K) ilk fiil taksirli yaralama; 87'ye gidilmez",
+     "m": "TCK 89"
+    },
+    {
+     "a": "kaçış",
+     "k": "yardım etmeden kaçar",
+     "x": "(K) garantör oldu; ölümü kabullendi",
+     "m": "TCK 83"
+    },
+    {
+     "a": "kurtarılabilirdi",
+     "k": "Zamanında turnike yapılıp 112 aransaydı",
+     "x": "(K) için nedensellik; (L)'nin isnadını kaldırmaz"
+    }
    ]
   },
   {
@@ -4429,7 +5354,39 @@
     "yaşamı tehlikeye sokma",
     "mağdur"
    ],
-   "ne": "İlk yardım sertifikalı muavin (M), yaralı (S)'yi bırakıp şoför (K)'yle kaçıyor; (S) ölüyor. (S)'nin ortağı (D), korkutmak için cama vururken anahtar (K)'nin şakağına geliyor. Soru: (M), (D) ve (S) neden sorumlu?"
+   "ne": "İlk yardım sertifikalı muavin (M), yaralı (S)'yi bırakıp şoför (K)'yle kaçıyor; (S) ölüyor. (S)'nin ortağı (D), korkutmak için cama vururken anahtar (K)'nin şakağına geliyor. Soru: (M), (D) ve (S) neden sorumlu?",
+   "iz": [
+    {
+     "a": "bekleyen mağdur",
+     "k": "Emniyet şeridinde lastiği patladığı için bekleyen",
+     "x": "(S) hukuka uygun bekliyor: sorumluluğu yok"
+    },
+    {
+     "a": "sertifika",
+     "k": "ilk yardım sertifikalıdır",
+     "x": "Garantör yapmaz: herkesin yardım yükümlülüğü",
+     "m": "TCK 98"
+    },
+    {
+     "a": "ölümü fark etme",
+     "k": "turnike yapılmazsa (S)'nin öleceğini fark eder",
+     "x": "Kabullense de 83 olmaz; 98/2",
+     "m": "TCK 98/2",
+     "t": 1
+    },
+    {
+     "a": "korkutma amacı",
+     "k": "Yalnız camı kırıp (K)'yi korkutmak için",
+     "x": "Kast yok; öngördü, güvendi: bilinçli taksir",
+     "m": "TCK 22/3"
+    },
+    {
+     "a": "yaralanma",
+     "k": "Beyin kanaması geçiren (K)",
+     "x": "Ölmedi: netice nitelikli yaralama, teşebbüs tartışılmaz",
+     "m": "TCK 89/1-2"
+    }
+   ]
   },
   {
    "id": "p8_04",
@@ -4555,6 +5512,45 @@
     {
      "b": "Ağır basan",
      "x": "Teşebbüs; CGK yerel mahkemenin direnmesini isabetli bulmuştur."
+    }
+   ],
+   "iz": [
+    {
+     "a": "önceki darp",
+     "k": "eşini (katılan) döver",
+     "x": "Gerginliği sanık başlattı: tahrik indirimi az",
+     "m": "TCK 29"
+    },
+    {
+     "a": "hakaret",
+     "k": "sanığa hakaret eder",
+     "x": "Haksız fiil: tahrik var, indirim asgariye yakın",
+     "m": "TCK 29"
+    },
+    {
+     "a": "bekleme",
+     "k": "koşup ruhsatsız av tüfeğini alır, minibüsün geçeceği yerde bekler",
+     "x": "Tasarlama sanma: süre kısa, öfke sürüyor",
+     "m": "TCK 82/1-a",
+     "t": 1
+    },
+    {
+     "a": "atış verisi",
+     "k": "6–7 metreden hedef gözeterek",
+     "x": "Dış veriler doğrudan kastı gösterir",
+     "m": "TCK 21/1"
+    },
+    {
+     "a": "maktulün ölümü",
+     "k": "İç taraftaki maktul ölür",
+     "x": "Birinci derece doğrudan kast: kasten öldürme",
+     "m": "TCK 81/1"
+    },
+    {
+     "a": "görerek ateş",
+     "k": "Sanık katılanı görerek ateş etmiştir",
+     "x": "Kaçınılmaz yan sonuç: ikinci derece kast, teşebbüs",
+     "m": "TCK 35"
     }
    ]
   },
@@ -4689,6 +5685,30 @@
      "b": "Ağır basan",
      "x": "İlk görüş; yoksa kasten yol açan, taksirle yol açandan az ceza alabilir."
     }
+   ],
+   "iz": [
+    {
+     "a": "temel suç",
+     "k": "arkasından girip darbeder",
+     "x": "Kasıtlı temel suç; ağır netice için en az taksir",
+     "m": "TCK 23"
+    },
+    {
+     "a": "ağır netice",
+     "k": "kırılan cam yüzünde sabit iz bırakır",
+     "x": "Sabit iz: kastın türü tartışılıyor",
+     "m": "TCK 87/1-c"
+    },
+    {
+     "a": "eksik araştırma",
+     "k": "tarafların cama göre konumunu ve mesafesini araştırmadan",
+     "x": "Zorunlu sonuç gösterilmemiş: bozma usulden yerinde"
+    },
+    {
+     "a": "zorunlu mu",
+     "k": "zorunlu mu muhtemel mi olduğunun",
+     "x": "Kaçınılmazsa doğrudan, muhtemelse olası kast"
+    }
    ]
   },
   {
@@ -4814,7 +5834,40 @@
     "tüzel kişi",
     "TCK 22/5"
    ],
-   "ne": "Elektriği kesmesi gereken mühendis (K) işi çaycı (A)'ya yaptırmayı söylüyor, (A) yanlış anahtarı kapatıyor. Amir (L), malzeme isteyen işçi (M)'yi direğe çıkarıyor ve (M) çarpılıp ölüyor. Soru şu: Ölümde kimin payı var?"
+   "ne": "Elektriği kesmesi gereken mühendis (K) işi çaycı (A)'ya yaptırmayı söylüyor, (A) yanlış anahtarı kapatıyor. Amir (L), malzeme isteyen işçi (M)'yi direğe çıkarıyor ve (M) çarpılıp ölüyor. Soru şu: Ölümde kimin payı var?",
+   "iz": [
+    {
+     "a": "iş sahibi",
+     "k": "Belediyenin işini alan (Y) Ltd.'nin",
+     "x": "Şirkete ceza verilemez; belediyenin kusuru da yok",
+     "m": "TCK 20",
+     "t": 1
+    },
+    {
+     "a": "ehil olmayan",
+     "k": "çaycı (A)'nın cüzi ücretle yapabileceğini",
+     "x": "(K) görevini devretti, (A) üstlendi: ikisi taksirli",
+     "m": "TCK 85/1"
+    },
+    {
+     "a": "donanım yok",
+     "k": "şirketin malzeme vermediğini",
+     "x": "(O) koruyucu malzeme sağlamadı: taksirle öldürme",
+     "m": "TCK 85/1"
+    },
+    {
+     "a": "uyarılı emir",
+     "k": "direğe çıkmasını emreder",
+     "x": "(L) uyarıya rağmen güvendi: bilinçli taksir",
+     "m": "TCK 22/3"
+    },
+    {
+     "a": "yanlış anahtar",
+     "k": "(A) yanlış anahtarı kapatmıştır",
+     "x": "Taksirde iştirak yok: herkes kendi kusurundan",
+     "m": "TCK 22/5"
+    }
+   ]
   },
   {
    "id": "p8_07",
@@ -4948,6 +6001,44 @@
      "b": "Ağır basan",
      "x": "Olası kast; yetkili ekonomik çıkar uğruna ölümlere kayıtsız kalmıştır."
     }
+   ],
+   "iz": [
+    {
+     "a": "uzun tecrübe",
+     "k": "Piroteknik fabrikanın 25 yıllık yetkilisi",
+     "x": "Güvenme savunması tartılır ama kabullenmeyi aşamaz",
+     "m": "TCK 22/3",
+     "t": 1
+    },
+    {
+     "a": "uyarılar",
+     "k": "önceki patlamalara ve uyarılara rağmen",
+     "x": "Kabullenme verisi: kanaat olası kast",
+     "m": "TCK 21/2"
+    },
+    {
+     "a": "aşırı hız",
+     "k": "ıslak yolda yaklaşık 140 km/s hızla",
+     "x": "Alkol, hız, makas: kayıtsızlığı gösteren dış veriler"
+    },
+    {
+     "a": "açık irade",
+     "k": "“kırmızı ışıklara karşı takıntım var, durmuyorum”",
+     "x": "“Olursa olsun” tavrı: olası kast",
+     "m": "TCK 21/2"
+    },
+    {
+     "a": "uyarı bastırma",
+     "k": "duymamak için müziği sonuna kadar açar",
+     "x": "Kabullenmeyi güçlendirir; her ölen için ayrı suç",
+     "m": "TCK 81"
+    },
+    {
+     "a": "şikâyetten vazgeçme",
+     "k": "hafif yaralanan üçüncüsü şikâyetinden vazgeçer",
+     "x": "Basit yaralama şikâyete bağlı: düşer",
+     "m": "TCK 86/2"
+    }
    ]
   },
   {
@@ -5065,7 +6156,39 @@
     "basit taksir",
     "azmettirme"
    ],
-   "ne": "(B)'nin mesajının ardından (A), (F)'nin fabrikasını yakıyor, beş işçi ölüyor. Sonra (F)'nin oğlu (O)'yu dövüp kolunu kırıyor; el frenini çekmediği arabası da durakta can alıyor. Soru: Her netice için kim, nasıl sorumlu?"
+   "ne": "(B)'nin mesajının ardından (A), (F)'nin fabrikasını yakıyor, beş işçi ölüyor. Sonra (F)'nin oğlu (O)'yu dövüp kolunu kırıyor; el frenini çekmediği arabası da durakta can alıyor. Soru: Her netice için kim, nasıl sorumlu?",
+   "iz": [
+    {
+     "a": "hakaretli mesaj",
+     "k": "(A)'ya hakaretli bir mesaj gönderir",
+     "x": "Azmettirme değil: (B) sorumlu olmaz",
+     "t": 1
+    },
+    {
+     "a": "kast mala",
+     "k": "gece, kimsenin olmayacağını düşünerek fabrikayı yakar",
+     "x": "Mala zarar kastı; ölümlerde bilinçli taksir",
+     "m": "TCK 22/3"
+    },
+    {
+     "a": "beş ölüm",
+     "k": "mesaideki beş işçi ölür",
+     "x": "Tek fiil, fikri içtima: ceza 85/2'den",
+     "m": "TCK 44"
+    },
+    {
+     "a": "unutulan fren",
+     "k": "arabasının el frenini çekmeyi unutur",
+     "x": "Durak neticeleri bundan: basit taksir, hepsi 85/2'de birleşir",
+     "m": "TCK 85/2"
+    },
+    {
+     "a": "kasten dövme",
+     "k": "(O)'yu sopayla dövüp kolunu kırar",
+     "x": "Silahla yaralama ve kemik kırığı",
+     "m": "TCK 87/3"
+    }
+   ]
   },
   {
    "id": "p8_a1",
@@ -5313,6 +6436,29 @@
      "b": "Ağır basan",
      "x": "Varsayılan rıza kabul edilir; şartlarını tek tek yaz."
     }
+   ],
+   "iz": [
+    {
+     "a": "rıza şartları",
+     "k": "İlgilinin rızasının şartlarını",
+     "x": "Hak sahibi ve ehil, özgür açıklama, tasarruf edilebilir hak",
+     "m": "TCK 26/2"
+    },
+    {
+     "a": "fark",
+     "k": "varsayılan rızadan farkını",
+     "x": "Açıklanmış irade yok: “bilseydi razı olurdu”"
+    },
+    {
+     "a": "çatışma",
+     "k": "yükümlülüklerin çatışmasını",
+     "x": "Yalnız ihmali suçta: üstün olan, eşitse biri yeter"
+    },
+    {
+     "a": "örnek şartı",
+     "k": "birer örnekle gösteriniz",
+     "x": "Boğulanı yaralayarak kurtarmak ve batan kayık örnekleri"
+    }
    ]
   },
   {
@@ -5432,7 +6578,39 @@
     "geçici yakalama",
     "kanun hükmünü yerine getirme"
    ],
-   "ne": "(A), evindeki hırsız (H)'ye eşya fırlatıyor, (H) malla kaçarken de sürdürüyor. Gözcü (G) taş atıp (A)'nın kaşında iz bırakıyor. Geçen (M) ve (N) hırsızları polise kadar tutuyor. Soru: Kimin yaptığı hukuka uygun?"
+   "ne": "(A), evindeki hırsız (H)'ye eşya fırlatıyor, (H) malla kaçarken de sürdürüyor. Gözcü (G) taş atıp (A)'nın kaşında iz bırakıyor. Geçen (M) ve (N) hırsızları polise kadar tutuyor. Soru: Kimin yaptığı hukuka uygun?",
+   "iz": [
+    {
+     "a": "gece saldırısı",
+     "k": "Gece salonda çekmeceleri karıştıran (H)'yi",
+     "x": "Güncel haksız saldırı: konut ve mal korunur",
+     "m": "TCK 25/1"
+    },
+    {
+     "a": "kaçan hırsız",
+     "k": "çaldığı eşyalarla bahçeye kaçar",
+     "x": "Mal güvenceye alınmadı: saldırı bahçede de sürüyor",
+     "m": "TCK 25/1"
+    },
+    {
+     "a": "ortağın taşı",
+     "k": "(H)'yi kurtarmak için (A)'ya taş atar",
+     "x": "Meşru savunmaya karşı savunma olmaz: silahla yaralama",
+     "m": "TCK 86/3-e"
+    },
+    {
+     "a": "kalıcı iz",
+     "k": "kaşında iz kalır",
+     "x": "İz sabitse ağırlaşmış yaralama uygulanır",
+     "m": "TCK 87/1-c"
+    },
+    {
+     "a": "yakalama",
+     "k": "(H) ile (G)'yi yakalar, hemen polisi arar",
+     "x": "Herkesin yakalama yetkisi: hukuka uygun",
+     "m": "CMK 90/1"
+    }
+   ]
   },
   {
    "id": "p10_a1",
