@@ -104,3 +104,9 @@ Deniz d7 (Türk Boğazları ve Montrö, Okul Pratiği 2) `sira` 5.1 ile d5'ten s
 Şema tipi `cizim`: `{"t":"sema","tip":"cizim","cz":"duz-hat","ad":"…","svg":"<svg viewBox=\"0 0 340 H\" role=\"img\" aria-label=\"…\">…</svg>","adim":[{"b":"…","x":"…"}],"not":"…","pratik":{"ad":"Okul Pratiği 1 · Soru 1","x":"…","p":"deniz-h1"}}` (`adim`, `not`, `pratik` isteğe bağlı).
 SVG satır içidir ve 340 birim geniştir (telefonda ~326 px): yazı en az 13 birim, renk yalnız kamp.css'teki `.km-cz` sınıflarıyla (açık ve koyu tema). `data-k="2"` ya da `"4 5"` öğenin adımını söyler; satıra dokununca öteki adımlar soluklaşır. Hap olayında `"cz":"duz-hat"` cevaplar açılınca aynı çizimi gösterir.
 Deniz çizimleri `arac/kamp/cizim/deniz.py`'de üretilir, `python3 arac/kamp/cizim/yerlestir.py` ile d1–d7'ye yerleşir (yinelenebilir). `"dn"` alanı, nottaki kutu ya da çubuk görselin (paket/deniz-k*.fig.json) duyarlı karşılığını gösterir.
+
+## Kapsam sonradan daralırsa (`ek` duraklar)
+
+Durağa `"ek": "2. dönem"` yazılır; içerik silinmez, listenin altında katlı durur, plana ve provaya girmez (derle.py’nin alt sınırları ek durakta gevşektir). Klasik soru, Pratikler kartı ve test sorusu bağlı olduğu durağa (`dk`, `ko`) göre kendiliğinden ayrılır; yazılı denemeye ve teste elle `ek` yazılır. Sınav sabahında kapsam dışı satırlar `sabah.ek` altındadır.
+Öğe başka durağa taşınırsa kayıt kaybolmasın diye kamp.js `TASI` haritasına eski ve yeni yeri yazılır. Taşınan eski id bir daha kullanılmaz.
+Roma (27.12.2026): vize Tahiroğlu s. 1–157; d1, d10, d2, d8, d3 kapsamda, d9, d4–d7 2. dönem.

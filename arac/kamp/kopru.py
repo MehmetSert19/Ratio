@@ -28,7 +28,7 @@ if '--paket' in sys.argv:
         if len(t['d'])>1: print(t['id'],'|',t['ad'],'|',' '.join(t['d']))
     print('\n## LÜGAT: öteki terimler (kimlik | ders)'); print(' ; '.join(f"{t['id']} | {t['d'][0]}" for t in LG.values() if len(t['d'])==1))
     sys.exit()
-H=[]; L=[]; x=None
+H=[]; L=[]; x=None; EKL=set()
 for n,l in enumerate(open(sys.argv[1]),1):
     l=l.strip()
     if not l: continue
@@ -40,7 +40,7 @@ for n,l in enumerate(open(sys.argv[1]),1):
     elif a in('a','b'):
         p=[z.strip() for z in v.split('::')]
         if len(p)!=2 or p[0] not in B: h(f'bölüm yok: {v}'); continue
-        if B[p[0]][3]: h('ek durak (vizede yok)')
+        if B[p[0]][3]: EKL.add(x['id'])                 # 2. dönem: dosyada kalır, derle.py pakete koymaz
         d,k=p[0].split(' '); x[a]={'d':d,'k':k,'t':p[1]}
     elif a in('ort','fark','kul'):
         s={'ort':26,'fark':34,'kul':24}[a]; w=len(v.split()); x[a]=v
@@ -58,6 +58,6 @@ for x in L:
 if len({x['id'] for x in L})!=len(L): H.append('kimlik tekrarı')
 from collections import Counter
 print(len(L),'köprü;',dict(Counter(z for x in L if 'a' in x and 'b' in x for z in(x['a']['d'],x['b']['d']))))
-print('\n'.join(H) or 'hata yok')
+print('kapsam dışı, gizli:',sorted(EKL)); print('\n'.join(H) or 'hata yok')
 if H or '--kuru' in sys.argv: sys.exit(1 if H else 0)
 json.dump(L,open(f'{K}/kopru.json','w'),ensure_ascii=False,indent=1)

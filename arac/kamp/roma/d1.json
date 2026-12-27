@@ -1,21 +1,19 @@
 {
  "id": "d1",
  "no": 1,
- "ad": "Şehir devleti, praetor ve ius",
- "alt": "Roma’nın dört devrini, 12 Levha’yı ve praetorun hukuku nasıl değiştirdiğini sınav cümleleriyle yazabileceksin.",
+ "ad": "Siyasi devirler: Krallıktan Dominatus’a",
+ "alt": "Kitapta önsöz ve s. 1–40. Dört devri, magistraları, senatusu, halk meclislerini ve imparatorluğun iki yüzünü tarihleriyle yazabileceksin.",
  "dk": 50,
  "agirlik": 3,
  "konular": [
-  2,
-  3,
-  4,
-  8
+  1,
+  2
  ],
  "isinma": {
   "kanca": {
-   "b": "Kanun yapamayan ama hukuku değiştiren memur",
-   "x": "Roma’da bir memur var. Kanun çıkaramıyor, davada kararı da o vermiyor. Görevi yalnız bir yıl sürüyor. Buna rağmen katı şehir hukukunu yüzyıllar içinde o yumuşatıyor; bugünkü “satıcı sattığı malı geri isteyemez” fikri bile onun buluşu. Elinde kanun yoksa hukuku neyle değiştiriyor?",
-   "c": "İurisdictio ile: dava verir ya da reddeder, defi tanır, formula yazar; bu yolla ius honorarium doğar."
+   "b": "Kral yok, ama her şey tek adamın elinde",
+   "x": "Yıl MÖ 27. Octavianus senatusun karşısına çıkıyor ve olağanüstü yetkilerini geri verdiğini söylüyor. Consuller yine seçiliyor, senatus yine toplanıyor, meclis yine oy veriyor. Kâğıt üzerinde Cumhuriyet yaşıyor. Peki tarihçiler neden tam bu yılı Cumhuriyetin sonu sayıyor?",
+   "c": "Çünkü imperium proconsulare ile tribunicia potestas aynı kişide toplandı; kurumlar görünüşte kaldı, güç princeps’e geçti."
   },
   "resim": {
    "tip": "zaman",
@@ -32,14 +30,9 @@
      "x": "Yıllık ve çift magistralar"
     },
     {
-     "z": "MÖ 451–450",
-     "b": "12 Levha",
-     "x": "İlk yazılı hukuk"
-    },
-    {
      "z": "MÖ 367",
-     "b": "Praetor",
-     "x": "Yargı yürütmeden ayrılır"
+     "b": "Praetorluk",
+     "x": "Yargı işi consul’den ayrılır"
     },
     {
      "z": "MÖ 27",
@@ -47,9 +40,9 @@
      "x": "Augustus; görünüşte Cumhuriyet"
     },
     {
-     "z": "MS 130",
-     "b": "Edictum Perpetuum",
-     "x": "Praetor hukuku donar"
+     "z": "MS 212",
+     "b": "Constitutio Antoniniana",
+     "x": "Hür halka vatandaşlık"
     },
     {
      "z": "MS 284",
@@ -65,26 +58,20 @@
   },
   "sorular": [
    {
+    "id": "w10",
+    "t": "dy",
+    "s": "Bugün Türkiye’de bir hâkim, kanunda boşluk bulursa doğrudan Digesta’yı uygular.",
+    "d": false,
+    "x": "Roma hukuku bugün doğrudan uygulanmaz; kanunlar aracılığıyla dolaylı yaşar.",
+    "b": "b9"
+   },
+   {
     "id": "w1",
     "t": "dy",
     "s": "Roma’da iki consul aynı anda görev yapar ve ikisi de aynı yetkilere sahiptir.",
     "d": true,
     "x": "Cumhuriyetin krallığa tepkisi budur: yetki tek kişide ve ömür boyu kalmasın.",
     "b": "b1"
-   },
-   {
-    "id": "w2",
-    "t": "sec",
-    "s": "Romalılar “kanunlar gizli kalmasın” diye ilk büyük metni MÖ 451–450’de hazırladı. Hangisi?",
-    "o": [
-     "Corpus Iuris Civilis",
-     "12 Levha",
-     "Edictum Perpetuum",
-     "Lex Aebutia"
-    ],
-    "a": 1,
-    "x": "Patricius–pleb mücadelesinin ürünüdür; ilk yazılı hukuktur.",
-    "b": "b3"
    },
    {
     "id": "w3",
@@ -112,87 +99,204 @@
     "b": "b1"
    },
    {
-    "id": "w4",
-    "t": "dy",
-    "s": "Davaya baştan sona praetor bakar ve hükmü de o verir.",
-    "d": false,
-    "x": "Praetor davayı kurar, hükmü yargıç (iudex) verir. Usul iki aşamalıdır.",
-    "b": "b6"
-   },
-   {
-    "id": "w5",
-    "t": "bosluk",
-    "s": "Praetorun ilkelerini ilan ettiği beyannameye ____ denir.",
-    "a": "edictum",
-    "o": [
-     "edictum",
-     "plebiscitum",
-     "senatus consultum"
-    ],
-    "x": "Beyaz levhalara yazılırdı; praetor görev süresince onunla bağlıydı.",
-    "b": "b5"
-   },
-   {
-    "id": "w6",
+    "id": "w11",
     "t": "sec",
-    "s": "Bir kanun 1000 as’ı aşan vasiyeti yasaklıyor. Aykırı vasiyet geçerli ama alan dört kat ceza öder. Bu kanun türü?",
+    "s": "Cumhuriyette büyük bir tehlike var, bir dictator gerekiyor. Onu kim belirler?",
     "o": [
-     "Lex perfecta",
-     "Lex minus quam perfecta",
-     "Lex imperfecta",
-     "Plebiscitum"
+     "Halk meclisi seçer",
+     "Consullerden biri tayin eder",
+     "Senatus oylar"
     ],
     "a": 1,
-    "x": "İşlem ayakta kalır, ceza gelir. Perfecta’da işlem batıldır, imperfecta’da hiçbir şey olmaz.",
-    "b": "b4"
+    "x": "Dictator’u consul tayin eder; meclis seçmez. Görevi en çok altı aydır.",
+    "b": "b2"
    },
    {
-    "id": "w7",
-    "t": "sira",
-    "s": "Formula usulünü sıraya diz",
-    "o": [
-     "Taraflar praetor önüne gelir",
-     "Praetor uyuşmazlığı ve kuralı belirler",
-     "Yargıç atanır, formula yazılır",
-     "Yargıç karar verir"
+    "id": "w12",
+    "t": "esle",
+    "s": "Magistrayı işiyle eşleştir",
+    "c": [
+     [
+      "Praetor",
+      "Özel hukuk yargısı"
+     ],
+     [
+      "Censor",
+      "Nüfus sayımı ve ahlak"
+     ],
+     [
+      "Quaestor",
+      "Hazine ve vergi"
+     ],
+     [
+      "Aedilis curulis",
+      "Çarşı pazar düzeni"
+     ]
     ],
-    "x": "İlk üç adım in iure, son adım apud iudicem aşamasıdır.",
-    "b": "b6"
+    "x": "Tribunus plebis ise plebleri korur; imperium’u yok, vetosu vardır.",
+    "b": "b2"
    },
    {
-    "id": "w8",
-    "t": "fazla",
-    "s": "Hangisi ötekilerden farklı?",
+    "id": "w13",
+    "t": "dy",
+    "s": "Halk meclisi, magistranın getirdiği kanun tasarısını tartışıp değiştirebilir.",
+    "d": false,
+    "x": "Meclis müzakere edemez, değişiklik yapamaz; yalnız kabul ya da ret oyu verir.",
+    "b": "b10"
+   },
+   {
+    "id": "w14",
+    "t": "sira",
+    "s": "Cumhuriyeti yıkan zinciri sırala",
     "o": [
-     "ius civile",
-     "ius honorarium",
-     "ius gentium",
-     "fas"
+     "Fetihlerle ucuz tahıl gelir",
+     "Büyük çiftlikler küçük çiftçiyi bitirir",
+     "Topraksız halk Roma’ya yığılır",
+     "Toprak reformu engellenir",
+     "Komutanların iç savaşı başlar"
+    ],
+    "x": "Son halkada Caesar, ardından Octavianus vardır.",
+    "b": "b11"
+   },
+   {
+    "id": "w15",
+    "t": "bosluk",
+    "s": "Princeps’in gücü imperium proconsulare ile ____ yetkisinin birleşmesidir.",
+    "o": [
+     "tribunicia potestas",
+     "coercitio",
+     "ius edicendi"
+    ],
+    "a": "tribunicia potestas",
+    "x": "İlki orduyu ve eyaletleri, ikincisi dokunulmazlığı ve vetoyu verir.",
+    "b": "b12"
+   },
+   {
+    "id": "w16",
+    "t": "fazla",
+    "s": "Hangisi Dominatus’a ait değildir?",
+    "o": [
+     "Dominus et Deus unvanı",
+     "Narh kanunu",
+     "Consistorium",
+     "Senatus ile ikili idare (diarchia)"
     ],
     "a": 3,
-    "x": "Fas ilahi hukuktur; ötekiler insani hukukun (ius) katmanlarıdır.",
-    "b": "b7"
-   },
-   {
-    "id": "w9",
-    "t": "sec",
-    "s": "Roma’da bir Yunan tüccar ile Romalı alıcı anlaşmazlığa düştü. Hangi hukuk?",
-    "o": [
-     "Yunan hukuku",
-     "ius civile",
-     "ius gentium",
-     "Uluslararası hukuk"
-    ],
-    "a": 2,
-    "x": "Ius gentium yine Roma hukukudur; yabancılarla ilişkiye uygulanır, praetor peregrinus geliştirmiştir.",
-    "b": "b8"
+    "x": "Diarchia, Principatus için ileri sürülen görüştür. Dominatus’ta bütün güç imparatordadır.",
+    "b": "b13"
    }
   ]
  },
  "tekrar": [
   {
+   "id": "b9",
+   "ad": "Neden Roma hukuku? Türkiye ile bağı (önsöz)",
+   "k": [
+    1
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Roma hukuku bugün doğrudan uygulanmaz; Kara Avrupası kanunları aracılığıyla dolaylı yaşar ve hukukçuya kavramların tarihî gelişimini öğretir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Avrupa hukuk ilmi **XI. yüzyılda** Corpus Iuris Civilis üzerindeki çalışmalarla doğdu. **Hukuk ilmi** = pozitif hukuk + hukuk tarihi + hukuk felsefesi."
+    },
+    {
+     "t": "p",
+     "x": "**İktibas** (_Rezeption_) yalnız kuralların değil, Roma hukukçularının **düşünce tarzı ve metodunun** benimsenmesidir. Roma hukukunun üç kaynağı: **usul tekniği, kanunlaştırmalar, klasik hukukçular**."
+    },
+    {
+     "t": "ornek",
+     "x": "Satılan mal teslimden önce yanarsa kim kaybeder? İsviçre BK Roma’ya sadık kaldı: hasar **alıcıya** geçer. BGB hasarı **teslime** bağladı. İki kanunu anlamak için tarihi bilmek gerekir."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Türkiye ile üç temas",
+     "adim": [
+      {
+       "b": "Bizans",
+       "x": "Sıkı ilişki"
+      },
+      {
+       "b": "Osmanlı",
+       "x": "Gevşek; Rum halka Harmenopulos’un Hexabiblos’u (1345) uygulanır"
+      },
+      {
+       "b": "Cumhuriyet",
+       "x": "Yeniden önemli; 1933 üniversite reformu, Honig ve Schwarz"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "İktibas, kuralı kopyalamak değildir; metodu benimsemektir."
+   ],
+   "kanca": "Sıkı, gevşek, yeniden: Bizans, Osmanlı, Cumhuriyet.",
+   "sinav": "Klasik soru: “Roma hukukunun bugünkü önemi ve Türk hukukuyla ilişkisi.”",
+   "yokla": {
+    "q": "Osmanlı’da Rum halka hangi eser uygulandı?",
+    "c": "Harmenopulos’un Hexabiblos’u (1345)."
+   },
+   "notlar": [
+    {
+     "p": "roma-r0",
+     "ad": "Roma hukukunun önemi"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Neden hâlâ okutulur?** Dört gerekçe yaz:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Açı",
+      "Gerekçe"
+     ],
+     "sat": [
+      [
+       "**Düşünce tarzı**",
+       "Klasik hukukçular **kazuistik** (meseleci) çalıştı; Yunan filozoflarından aldıkları analiz ve sentezle kavramları sisteme oturttu, kuralı yorum ve kıyasla genişletti"
+      ],
+      [
+       "**Hukuk tarihi**",
+       "Kurumun neden var olduğunu gösterir: intifanın neden devredilemediği ancak kökeninden anlaşılır"
+      ],
+      [
+       "**Mukayeseli hukuk**",
+       "Yabancı hukukları anlamada ortak anahtardır; Akdeniz hukuklarının etkileşimi de böyle görülür (pey akçesi, müşterek avarya)"
+      ],
+      [
+       "**Dünya kültürü**",
+       "İktibasa direnen İngiltere’de, ABD’de, hatta Sovyetler’de bile okutuldu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Hukuk kuralı toplumun siyasi ve ekonomik gerçeğinden bağımsız değildir: mutlakiyette devlet her alana el atar, Cumhuriyette kişiye geniş serbesti kalır. Bu yüzden derse **siyasi devirlerle** başlanır."
+    },
+    {
+     "t": "p",
+     "x": "**Yayılma.** Millî devlet fikri her ülkeye kendi kanununu yaptırdı; Roma kuralları bu kanunların maddelerinde yaşadı. **Roma-Cermen sistemi** Güney Amerika’ya, Afrika’nın büyük kısmına, Japonya’ya yayıldı. İskoçya, İsrail, Quebec gibi yerlerde hukuk **karmadır**: bir kısmı Roma-Cermen, bir kısmı Anglo-Sakson."
+    },
+    {
+     "t": "ornek",
+     "x": "Hasarın alıcıya geçmesi kuralını İsviçre BK’ya bir Cermen hukukçusu olan **Eugen Huber** aldı; Türk hukukunda eski BK 183’tü ve çok eleştirildi."
+    },
+    {
+     "t": "p",
+     "x": "**Türkiye.** Bizans döneminde Roma hukuku bu topraklarda **yürürlükteki hukuktu**; Corpus Iuris İstanbul’da yapıldı. Osmanlı’da İslam hukuku geçerliydi; benzerlikler genelde aynı ihtiyacın aynı kurumu doğurmasıyla açıklanır. Cumhuriyet İsviçre MK ve BK’yı **iktibas** etti, Türkiye böylece Kara Avrupası sistemine girdi. **Mahmut Esat**’ın gerekçesi: dine dayalı kanun, farklı dinlerden vatandaşlar için ayrı kanunlar gerektirir; bu da millî birliğe aykırıdır."
+    }
+   ]
+  },
+  {
    "id": "b1",
-   "ad": "Civitas ve dört siyasi devir",
+   "ad": "Civitas ve dört siyasi devir (s. 1–4)",
    "k": [
     2
    ],
@@ -267,77 +371,12 @@
     {
      "t": "p",
      "x": "**Krallık.** Rex politik, dinî, askerî ve yargı gücünü toplar, halefini kendisi gösterir. Göstermeden ölürse senatus üyeleri sırayla interrex olur. Meclis çoğunlukla dinî-merasimli iş görür. Son Etrüsk kralı _Tarquinius Superbus_ keyfî yönetimi yüzünden devrildi; patricius’ların amacı imtiyazlarını korumaktı. Yani monarşi önce **oligarşiye** döndü."
-    },
-    {
-     "t": "p",
-     "x": "**Cumhuriyet neden çöktü?** Pön (Kartaca) savaşları, MÖ 264–146, Roma’yı Akdeniz’in hâkimi yaptı; ama civitas için **arazi genişlemesi zayıflama sebebidir**: halk bir araya gelemez, ruh birliği dağılır."
-    },
-    {
-     "t": "sema",
-     "tip": "akis",
-     "ad": "Cumhuriyetin krize gidişi",
-     "adim": [
-      {
-       "b": "Fetih ve ucuz tahıl",
-       "x": "Sicilya ve Afrika’dan gelir"
-      },
-      {
-       "b": "Latifundium",
-       "x": "Köle emeğiyle büyük arazi"
-      },
-      {
-       "b": "Proletarius",
-       "x": "Topraksız kalan çiftçi Roma’ya göçer"
-      },
-      {
-       "b": "Gracchus kardeşler",
-       "x": "MÖ 133 ve 123/122: toprak reformu engellenir"
-      },
-      {
-       "b": "Paralı ordu, iç savaş",
-       "x": "Caesar, sonra Octavianus"
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "x": "İki zengin sınıf çekişiyordu: yüksek makamları tutan **nobilitas** ve ticaretle zenginleşen süvariler (_equites_). Ailesinde magistra olmadan yükselene _homo novus_ denirdi (Cicero). İtalya halkı vatandaşlığı MÖ 91–88’de, kanlı bir isyandan sonra aldı. Roma’nın gücü, yendiği devletlere **tahakküm etmemesiydi**: Pön savaşlarında hiçbir müttefiki isyan etmedi."
-    },
-    {
-     "t": "p",
-     "x": "**Principatus.** Octavianus Actium’da Antonius’u yendi, MÖ 27’de “Augustus” payesini aldı. Yeni rejim kurmadığını söyledi; _Monumentum Ancyranum_’da (Ankara) üstünlüğünü **auctoritas**’a bağladı. Oysa birçok makamın yetkisi süresiz olarak onda toplanmıştı."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "_Imperium proconsulare_: ordulara ve imparator eyaletlerine komuta. _Tribunicia potestas_: dokunulmazlık, meclisleri ve senatusu toplama, magistra kararlarını bozma.",
-      "**Diarchia** (Mommsen): imparator ile senatusun ikili idaresi. Nota göre eleştirilir: princeps fiilen ve hukuken üstündü.",
-      "Yeni makamlar: **praefectus praetorio** (muhafız komutanı, sonra âdeta adalet bakanı; Papinianus) ve _praefectus urbi_ (Roma şehir valisi).",
-      "Meclisler seçim yetkisini Augustus’tan sonra, kanun yapmayı I. yy sonunda yitirdi. Senatus önce güçlendi (600 üye), II. yy’dan sonra şeklî kaldı; _consilium principis_ öne geçti.",
-      "İlk iki yüzyıl **Pax Romana**’dır. Marcus Aurelius’un yerine oğlu Commodus’un geçmesiyle monarşi belirginleşti; sonra imparatoru ordular belirledi. 235–284 en kanlı devirdir: ordu masrafı, ağır vergi, enflasyon. Zayıf nokta hep aynıdır: **halefiyet kuralı yoktur**; imparator halefini evlat edinerek gösterir, ama bu bağlayıcı değildir."
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Constitutio Antoniniana**’nın maddi sebebi: yalnız vatandaşların ödediği **%5 veraset vergisi** herkesten alınacaktı."
-    },
-    {
-     "t": "p",
-     "x": "**Dominatus.** Diocletianus Doğu’ya, Nikomedia’ya (İzmit) yerleşti. Yasama, yürütme, yargı imparatorda toplandı; danışma kurulu _consistorium_, hukuk işlerinin başı _quaestor sacri palatii_ idi. Halk **tebaa** oldu; _colonus_ toprağa bağlandı, _decurio_ toplanamayan vergiden malıyla sorumlu tutuldu. Narh kanunu (_Edictum de pretiis rerum venalium_) tutmadı, çünkü üretimi artırma imkânı yoktu; mallar piyasadan kayboldu."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Constantinus**: Milano beyannamesiyle Hristiyanlığa hoşgörü; 330’da Constantinopolis başkent.",
-      "**Theodosius**: Hristiyanlık resmî din; vasiyetiyle 395’te kesin bölünme.",
-      "476’da Batı’ya Cermen komutanı **Odoacre** son verdi. Romanistler devri 1453’te değil 565’te bitirir: Iustinianus’tan sonra Helen ve Doğu kültürü ağır basar."
-     ]
     }
    ]
   },
   {
    "id": "b2",
-   "ad": "Cumhuriyetin organları ve karma anayasa",
+   "ad": "Magistralar ve karma anayasa (s. 4–11)",
    "k": [
     2
    ],
@@ -498,7 +537,19 @@
     {
      "t": "p",
      "x": "**Cursus honorum**, makamlarda alttan yukarı yükselme sırasıdır: tribunus plebis → quaestor → aedilis curulis → praetor → consul → censor. Consul ilk dönemde patricius’tu; MÖ 367’den sonra pleblere açıldı, MÖ 342’den itibaren consullerden biri pleb oldu. Censorluk ders notuna göre MÖ 443’te kuruldu; kötü notu (**nota censoria**) vatandaşı itibarsız kılardı."
-    },
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "ad": "Senatus, halk ve meclisler (s. 11–17)",
+   "k": [
+    2
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Senatus yaşlıların kuruludur: kanun yapmaz, ama devamlılığı ve ağırlığıyla yön verir. Meclis yasar, ama kendi kendine toplanamaz ve tasarıyı değiştiremez.",
+   "blocks": [
     {
      "t": "tablo",
      "bas": [
@@ -536,812 +587,217 @@
     {
      "t": "p",
      "x": "**Senatus** (_senes_, yaşlılar) eski magistralardan oluştuğu için devamlılığı sağlar; Cumhuriyette 300 kişidir, listesini censor yapar. Kararı hukuken **istişaridir**, ama meclis kararlarını **auctoritas patrum** ile tasdik eder ve dış siyaseti yürütür. Tehlikede _senatus consultum ultimum_ ile consule her tedbiri alma yetkisi verir."
-    },
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Senatus kararı Cumhuriyette hukuken istişaridir; kanun gücünü İlk İmparatorlukta kazanır.",
+    "Provocatio ad populum, ceza alan vatandaşın meclise başvurmasıdır; özel hukuk davası meclise gitmez."
+   ],
+   "kanca": "Curiata merasim, centuriata savaş ve seçim, tributa küçük makamlar, concilia yalnız plebler.",
+   "sinav": "İstanbul Hukuk vizesi (08.01.2020) sordu: meclisin yetkileri arasında hangisi yoktur? Cevap: hukuki uyuşmazlığı çözmek.",
+   "yokla": {
+    "q": "Meclis bir tasarı karşısında ne yapabilir?",
+    "c": "Yalnız kabul ya da ret oyu verir; tartışamaz, değiştiremez."
+   },
+   "ayrinti": [
     {
      "t": "p",
      "x": "**Halk:** _patricius_ (soylu), _pleb_, _cliens_ (patricius’a bağlı himaye gören). Eyaletler (_provincia_) valiyle yönetilir; _municipium_ idari ve yargısal bağımsızlığı olan birim, _colonia_ Romalı ya da Latin yerleştirilen yeni kuruluştur."
     }
-   ]
-  },
-  {
-   "id": "b3",
-   "ad": "Eski hukuk devri ve 12 Levha",
-   "k": [
-    3
    ],
-   "et": "not",
-   "onem": 3,
-   "oz": "Eski hukuk devri (MÖ 753 – MÖ II. yy ortası) dar ve şekilci ius civile devridir; başlıca kaynakları örf ve âdet, 12 Levha, rahiplerin yorumu ve az sayıda kanundur.",
-   "blocks": [
-    {
-     "t": "p",
-     "x": "Örf ve âdetin (**mores maiorum**) hukuk kuralı sayılması için üç şart: uzun süre **tekrarlanma**, **zorunluluk fikri** (_opinio necessitatis_), **müeyyide**."
-    },
-    {
-     "t": "ol",
-     "items": [
-      "**MÖ 451–450**’de **decemviri** (on kişilik kurul) hazırladı.",
-      "**İlk yazılı hukuk** ve ilk kanunlaştırmadır; **patricius–pleb** mücadelesinin ürünüdür.",
-      "**Usul** hükümleriyle başlar (mahkemeye davet).",
-      "Teamülü hâkim bırakır.",
-      "_Mancipatio_ ve _in iure cessio_’yu düzenlemez, **teyit eder**.",
-      "Açıkça **ilga edilmemiştir**.",
-      "Metni elimize doğrudan geçmemiştir."
-     ]
-    },
-    {
-     "t": "fig",
-     "p": "roma-r2a",
-     "id": "rn006",
-     "cap": "12 Levha: hazırlanışı, içeriği, önemi"
-    }
-   ],
-   "kanun": [
-    {
-     "m": "12 Levha",
-     "b": "Lex Duodecim Tabularum",
-     "x": "Usulle başlar; mancipatio ve in iure cessio’yu teyit eder; taşınırda 1, taşınmazda 2 yıllık zamanaşımını tanır."
-    }
-   ],
-   "karistirma": [
-    "“12 Levha mancipatio’yu düzenler” yanlıştır; var olan işlemi teyit eder.",
-    "“12 Levha yürürlükten kaldırılmıştır” yanlıştır; açıkça ilga edilmedi."
-   ],
-   "kanca": "Usulle başlar, teamülü bırakır, teyit eder, ilga edilmez.",
-   "sinav": "Genel tekrar sorusu: “12 Levha’nın hazırlanışını ve önemini anlatınız.”",
-   "yokla": {
-    "q": "12 Levha hangi toplumsal mücadelenin ürünüdür?",
-    "c": "Patricius–pleb mücadelesinin."
-   },
    "notlar": [
     {
-     "p": "roma-r2a",
-     "ad": "Eski hukuk devri ve 12 Levha"
-    }
-   ],
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "**Hukuk kaynağı** iki anlama gelir: hukuku yaratan kaynaklar (**fontes originis**: meclis, senatus, hukukçular, imparator) ve hukuku öğreten belgeler (**fontes cognoscendi**: kitaplar, anıtlar). İkincinin en önemlileri Corpus Iuris Civilis ile Gaius’un _Institutiones_’idir. Hukuk devirleri siyasi devirlerle **örtüşmez**: klasik devir hem Cumhuriyetin son bir buçuk asrını hem Principatus’u kapsar."
-    },
-    {
-     "t": "p",
-     "x": "**12 Levha neden istendi?** Hukuku yalnız patricius rahipler biliyordu; plebler yüksek faizle borçlanıp sert icraya uğruyordu; iki sınıf evlenemiyordu. Bu yüzden metin **usul ve icrayla** başlar. İlk kurul yalnız patricius’tu, **10 levha** yaptı; ertesi yıl karma kurul **2 levha** ekledi. Halk oyladı, Forum’da ilan edildi; levhalar Galya istilasında yok oldu."
-    },
-    {
-     "t": "sema",
-     "tip": "akis",
-     "ad": "Şahıs üzerine icra",
-     "adim": [
-      {
-       "b": "Mahkûmiyet",
-       "x": "30 gün ödeme süresi"
-      },
-      {
-       "b": "Manus iniectio",
-       "x": "Alacaklı borçluya el koyar"
-      },
-      {
-       "b": "60 gün",
-       "x": "Üç kez pazarda borç ilan edilir"
-      },
-      {
-       "b": "Tiber’in ötesi",
-       "x": "Köle olarak satılır"
-      }
-     ]
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Alan",
-      "12 Levha’da ne var?"
-     ],
-     "sat": [
-      [
-       "Haksız fiil",
-       "Anlaşma yoksa kısas (**talio**); kemik kırma hür 300, köle 150 as; hafif tecavüz 25 as"
-      ],
-      [
-       "Hırsızlık",
-       "Suçüstünde (_furtum manifestum_) öldürülebilir; değilse **iki kat**"
-      ],
-      [
-       "Aile",
-       "Oğlunu üç kez satan baba hâkimiyeti yitirir; kadın yılda **üç gece** dışarıda kalırsa manus doğmaz; vesayet ve kayyımlık"
-      ],
-      [
-       "Miras",
-       "Vasiyetname yoksa en yakın _agnat_, o da yoksa _gens_"
-      ],
-      [
-       "Borç",
-       "**Nexum**: borçlunun merasimle alacaklının hâkimiyetine girmesi; faiz yılda en çok %100"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Müeyyidenin evrimi:** kısas → ihtiyari diyet → kanuni diyet. Komşuluk kuralları bugüne kadar yaşar: komşuya taşan dal ve kökün kesilmesi, komşu araziye düşen palamudun toplanması. Kasıt ile taksir ayrımı bile biliniyordu."
-    },
-    {
-     "t": "p",
-     "x": "**Gerçek mi?** Bugünkü öğreti evet der: dili ve hükümleri küçük, tarımcı bir şehir devletine uyar; borçlunun Tiber’in ötesinde satılması da eskiliği gösterir. Yunan etkisi (Solon) tartışmalıdır, ama hükümler Roma’ya özgüdür. Livius onu “bütün kamu ve özel hukukun kaynağı” sayar. Getirdikleri: kişisel mülkiyet, vasiyet, **kanun önünde eşitlik**, hükümsüz öldürme yasağı."
+     "p": "roma-r1",
+     "ad": "Magistra, senatus, meclisler"
     }
    ]
   },
   {
-   "id": "b4",
-   "ad": "Rahip tekelinin kırılması ve kanun türleri",
+   "id": "b11",
+   "ad": "Cumhuriyetin krizi ve sonu (s. 17–22)",
    "k": [
-    3
+    2
    ],
    "et": "not",
    "onem": 2,
-   "oz": "Hukuk bilgisi önce patricius rahiplerdeydi; tekel MÖ 304’ten sonra kırıldı. Kanunlar, aykırı işleme bağladıkları sonuca göre üçe ayrılır.",
+   "oz": "Fetihler Roma’yı büyüttü, şehir devletini yıktı: küçük çiftçi battı, ordu paralı oldu, iktidar komutanlara kaldı.",
    "blocks": [
     {
+     "t": "p",
+     "x": "**Cumhuriyet neden çöktü?** Pön (Kartaca) savaşları, MÖ 264–146, Roma’yı Akdeniz’in hâkimi yaptı; ama civitas için **arazi genişlemesi zayıflama sebebidir**: halk bir araya gelemez, ruh birliği dağılır."
+    },
+    {
      "t": "sema",
-     "tip": "zaman",
-     "ad": "Hukuk halka açılıyor",
-     "nokta": [
+     "tip": "akis",
+     "ad": "Cumhuriyetin krize gidişi",
+     "adim": [
       {
-       "z": "MÖ 445",
-       "b": "Lex Canuleia",
-       "x": "Plebler patricius’larla evlenebilir (conubium)"
+       "b": "Fetih ve ucuz tahıl",
+       "x": "Sicilya ve Afrika’dan gelir"
       },
       {
-       "z": "MÖ 304",
-       "b": "Flavius",
-       "x": "Appius Claudius’un kâtibi legis actio’ları yayımlar"
+       "b": "Latifundium",
+       "x": "Köle emeğiyle büyük arazi"
       },
       {
-       "z": "MÖ 300",
-       "b": "Pleb rahipler",
-       "x": "Rahiplik pleblere açılır"
+       "b": "Proletarius",
+       "x": "Topraksız kalan çiftçi Roma’ya göçer"
       },
       {
-       "z": "Ardından",
-       "b": "Tiberius Coruncanius",
-       "x": "Pleb rahip sorulara alenen cevap verir"
+       "b": "Gracchus kardeşler",
+       "x": "MÖ 133 ve 123/122: toprak reformu engellenir"
       },
       {
-       "z": "MÖ 286",
-       "b": "Lex Hortensia",
-       "x": "Plebiscitum patricius’ları da bağlar"
+       "b": "Paralı ordu, iç savaş",
+       "x": "Caesar, sonra Octavianus"
       }
      ]
     },
     {
      "t": "p",
-     "x": "Gaius (1,3): _Lex est quod populus iubet atque constituit_: kanun, **halkın emrettiği ve karar verdiği** şeydir. **Lex Hortensia** ile _plebiscitum_’lar da **lex** sayılır."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Kanun türü",
-      "Aykırı işlem",
-      "Örnek"
-     ],
-     "sat": [
-      [
-       "**Lex perfecta**",
-       "**Batıl**",
-       "Lex Aelia Sentia"
-      ],
-      [
-       "**Lex minus quam perfecta**",
-       "**Geçerli + ceza**",
-       "Lex Furia testamentaria (MÖ ~200): 1000 as’ı aşan vasiyeti alan **dört kat** öder"
-      ],
-      [
-       "**Lex imperfecta**",
-       "Geçerli, **yaptırım yok**",
-       "Lex Cincia (MÖ 204): bağışlamaya sınır"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Postklasik devirden itibaren kanuna aykırılığın sonucu **butlan** kabul edildi."
+     "x": "İki zengin sınıf çekişiyordu: yüksek makamları tutan **nobilitas** ve ticaretle zenginleşen süvariler (_equites_). Ailesinde magistra olmadan yükselene _homo novus_ denirdi (Cicero). İtalya halkı vatandaşlığı MÖ 91–88’de, kanlı bir isyandan sonra aldı. Roma’nın gücü, yendiği devletlere **tahakküm etmemesiydi**: Pön savaşlarında hiçbir müttefiki isyan etmedi."
     }
    ],
-   "kanun": [
-    {
-     "m": "Gai. 1,3",
-     "b": "Kanunun tanımı",
-     "x": "Kanun, halkın emrettiği ve karar verdiği şeydir."
-    }
-   ],
+   "kanun": [],
    "karistirma": [
-    "Lex Canuleia evlenme hakkı verir; Lex Hortensia pleb kararını bütün halk için bağlayıcı yapar."
+    "Cumhuriyetin son büyük adı Caesar’dır, ama İlk İmparatorluğu kuran o değil, Octavianus’tur (MÖ 27)."
    ],
-   "kanca": "Perfecta: işlem ölür. Minus quam: işlem yaşar, ceza gelir. Imperfecta: hiçbir şey olmaz.",
-   "sinav": "Boşluk doldurma: “Lex Cincia bir …… kanunudur.”",
+   "kanca": "Tahıl, latifundium, proletarius, Gracchus, iç savaş.",
+   "sinav": "Kitabın sorabileceği kalıp: “Cumhuriyetin sona ermesinin sosyal ve ekonomik sebeplerini açıklayınız.”",
    "yokla": {
-    "q": "Plebiscitum patricius’ları ne zaman bağlamaya başladı?",
-    "c": "MÖ 286, Lex Hortensia ile."
+    "q": "Gracchus kardeşler ne istedi?",
+    "c": "Büyük arazilerin topraksız halka dağıtılmasını; reform engellendi."
    },
+   "ayrinti": [],
    "notlar": [
-    {
-     "p": "roma-r2a",
-     "ad": "Rahipler ve kanunlar"
-    },
     {
      "p": "roma-r1",
-     "ad": "Kanunun yapılışı"
+     "ad": "Cumhuriyetin sonu"
     }
+   ]
+  },
+  {
+   "id": "b12",
+   "ad": "İlk İmparatorluk: Principatus (s. 22–31)",
+   "k": [
+    2
    ],
-   "ayrinti": [
-    {
-     "t": "tablo",
-     "bas": [
-      "Rahip hukukçunun işi",
-      "Anlamı",
-      "Ürünü"
-     ],
-     "sat": [
-      [
-       "**Cavere**",
-       "Yeni işlem ve dava kalıbı bulma",
-       "_In iure cessio, manumissio vindicta, adoptio, emancipatio_"
-      ],
-      [
-       "**Interpretare**",
-       "Kanunu yorumlama; önce **lafzi**",
-       "Yorumla doğan hukuk da ius civile’dir"
-      ],
-      [
-       "**Respondere**",
-       "Soruya cevap verme",
-       "_Responsa_"
-      ]
-     ]
-    },
-    {
-     "t": "ornek",
-     "x": "12 Levha “oğlunu üç kez satan baba hâkimiyeti yitirir” der. Rahipler bu cezayı araca çevirdi: üç göstermelik satışla **emancipatio** doğdu. Kanun değişmeden yeni kurum yaratıldı."
-    },
+   "et": "not",
+   "onem": 3,
+   "oz": "Augustus yeni bir rejim kurduğunu söylemedi; eski kurumları yerinde bırakıp yetkileri kendinde topladı. İlk iki yüzyıl Pax Romana’dır.",
+   "blocks": [
     {
      "t": "p",
-     "x": "Rahiplere _pontifex_, başlarına _pontifex maximus_ denir. Roma erken dönemde din hukukunu (_fas_) ius’tan ayırdı."
+     "x": "**Principatus.** Octavianus Actium’da Antonius’u yendi, MÖ 27’de “Augustus” payesini aldı. Yeni rejim kurmadığını söyledi; _Monumentum Ancyranum_’da (Ankara) üstünlüğünü **auctoritas**’a bağladı. Oysa birçok makamın yetkisi süresiz olarak onda toplanmıştı."
     },
     {
      "t": "sema",
-     "tip": "akis",
-     "ad": "Bir kanun nasıl çıkar?",
-     "adim": [
-      {
-       "b": "Rogatio legis",
-       "x": "Tasarıyı yalnız magistra hazırlar"
-      },
-      {
-       "b": "Promulgatio",
-       "x": "Levhalarda ilan; oylamaya kadar üç hafta"
-      },
-      {
-       "b": "Oylama",
-       "x": "uti rogas (kabul), antiquo (ret)"
-      },
-      {
-       "b": "Renuntiatio",
-       "x": "Sonuç açıklanır"
-      },
-      {
-       "b": "Auctoritas patrum",
-       "x": "Senatus tasdiki"
-      },
-      {
-       "b": "Publicatio",
-       "x": "Yayım"
-      }
+     "tip": "kars",
+     "ad": "Cumhuriyetten Principatus’a",
+     "sol": "Cumhuriyet",
+     "sag": "Principatus",
+     "sat": [
+      [
+       "Baştaki kişi",
+       "Yıllık, çift consul",
+       "Ömür boyu princeps"
+      ],
+      [
+       "Meclis",
+       "Kanun yapar, magistra seçer",
+       "Önce seçimi, I. yy sonunda kanun yapmayı yitirir"
+      ],
+      [
+       "Senatus",
+       "Karar istişari",
+       "Karar kanun gücü kazanır, sonra princeps’in nutku okunur"
+      ],
+      [
+       "Praetor",
+       "Beyannamesiyle hukuk yaratır",
+       "Beyannamesi MS 130’da donar"
+      ]
      ]
     },
     {
      "t": "ul",
      "items": [
-      "Kanun, teklif eden magistranın adını taşır. **Lex Aquilia** (MÖ 286) mala verilen zararı düzenler; **lex Poetelia** (MÖ 326) şahıs üzerine icrayı hafifletir.",
-      "**Lex Caecilia Didia** (MÖ 98): ilgisiz konular aynı tasarıya konamaz.",
-      "_Leges rogatae_ meclisin kabul ettiği; _leges datae_ meclisin yetkilendirdiği magistranın eyalet ya da municipium için çıkardığı kanundur.",
-      "Minus quam perfecta’ya ikinci örnek: dul kadının **10 aylık** yas süresinde evlenmesi; evlilik geçerli, ceza var (TMK 132 ile karşılaştır).",
-      "Yaptırımsız kanun da **emredicidir**; taraflar aksini kararlaştıramaz."
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**İlga:** _lex posterior derogat priori_ (sonraki kanun öncekini), _lex specialis derogat legi generali_ (özel kanun geneli) kaldırır. Kural, yürürlükten sonraki olaylara uygulanır. Kanun uzun süre uygulanmasa da **hukuken ilga edilmiş olmaz**. Yine de Roma özel hukukunu asıl geliştiren kanun değil, teamül, praetor ve hukukçulardır."
-    }
-   ]
-  },
-  {
-   "id": "b5",
-   "ad": "Praetor ve edictum",
-   "k": [
-    4
-   ],
-   "et": "not",
-   "onem": 3,
-   "oz": "Praetor kanun koyamaz; gücü iurisdictio’dur: dava verir ya da vermez, defi tanır, formula hazırlar ve bu yolla fiilen ius honorarium’u yaratır.",
-   "blocks": [
-    {
-     "t": "p",
-     "x": "Klasik devir: **MÖ II. yy ortası – MS III. yy**. Göreve gelen praetor ilkelerini beyaz levhalara yazılı **edictum** ile ilan eder (_ius edicendi_). **Lex Cornelia de iurisdictione** (MÖ 67) praetoru kendi beyannamesiyle bağlar."
-    },
-    {
-     "t": "p",
-     "x": "Praetor ius civile’de dayanağı olan talebi **reddedebilir**; korunmaya değer ilişkiye **actio in factum** verebilir. Bu kararlar **decreta**’dır."
-    },
-    {
-     "t": "sema",
-     "tip": "harita",
-     "ad": "Praetorun himaye araçları",
-     "merkez": "Praetor",
-     "kol": [
-      {
-       "b": "actio",
-       "x": "Dava"
-      },
-      {
-       "b": "exceptio",
-       "x": "Defi"
-      },
-      {
-       "b": "in integrum restitutio",
-       "x": "Eski hâle iade"
-      },
-      {
-       "b": "interdictum",
-       "x": "Emir ya da yasak"
-      },
-      {
-       "b": "stipulationes praetoriae",
-       "x": "Zorunlu taahhüt"
-      },
-      {
-       "b": "missiones in possessionem",
-       "x": "Malvarlığına el koydurma"
-      }
-     ]
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Terim",
-      "Anlamı"
-     ],
-     "sat": [
-      [
-       "**edictum perpetuum**",
-       "Bir yıl boyunca geçerli beyanname"
-      ],
-      [
-       "**edictum repentinum**",
-       "Yeni olay için ani, ek beyanname"
-      ],
-      [
-       "**edictum tralaticium**",
-       "Beyannameden beyannameye aynen geçen kısım"
-      ],
-      [
-       "**Edictum Perpetuum (MS 130)**",
-       "**Hadrianus**’un emriyle **Salvius Iulianus**’un değişmez yaptığı metin"
-      ]
+      "_Imperium proconsulare_: ordulara ve imparator eyaletlerine komuta. _Tribunicia potestas_: dokunulmazlık, meclisleri ve senatusu toplama, magistra kararlarını bozma.",
+      "**Diarchia** (Mommsen): imparator ile senatusun ikili idaresi. Nota göre eleştirilir: princeps fiilen ve hukuken üstündü.",
+      "Yeni makamlar: **praefectus praetorio** (muhafız komutanı, sonra âdeta adalet bakanı; Papinianus) ve _praefectus urbi_ (Roma şehir valisi).",
+      "Meclisler seçim yetkisini Augustus’tan sonra, kanun yapmayı I. yy sonunda yitirdi. Senatus önce güçlendi (600 üye), II. yy’dan sonra şeklî kaldı; _consilium principis_ öne geçti.",
+      "İlk iki yüzyıl **Pax Romana**’dır. Marcus Aurelius’un yerine oğlu Commodus’un geçmesiyle monarşi belirginleşti; sonra imparatoru ordular belirledi. 235–284 en kanlı devirdir: ordu masrafı, ağır vergi, enflasyon. Zayıf nokta hep aynıdır: **halefiyet kuralı yoktur**; imparator halefini evlat edinerek gösterir, ama bu bağlayıcı değildir."
      ]
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Küçük harfli edictum perpetuum Cumhuriyette bir yıllık beyannamedir; MS 130’dan sonra Iulianus’un kesinleştirdiği değişmez metnin adıdır. Bundan sonra hukuk yaratma imparatora geçer."
+    "Principatus’ta magistralıklar kaldırılmadı; yetkileri boşaldı.",
+    "Augustus = Octavianus. “Augustus” MÖ 27’de verilen paye, “princeps” ise birinci vatandaş demektir."
    ],
-   "kanca": "Yıllık, ani, aktarılan, donmuş: perpetuum, repentinum, tralaticium, 130.",
-   "sinav": "Praetorun rolü 2024 vizesinde 15 puandı.",
+   "kanca": "Kurum yerinde, güç princeps’te.",
+   "sinav": "Pratik kitabı Olay 40 soru 1: “İlk İmparatorluk dönemini diğer dönemlerden ayıran özellikler nelerdir?” Olay 28 soru 1 ise Augustus’u sorar.",
    "yokla": {
-    "q": "Praetor kanun koyamadığı hâlde hukuku nasıl değiştirir?",
-    "c": "Iurisdictio ile: dava verir ya da reddeder, defi tanır, formula yazar."
+    "q": "Principatus’un değişmeyen zayıf noktası neydi?",
+    "c": "İmparatorun yerine kimin geçeceğini belirleyen bir kural yoktu."
    },
-   "notlar": [
-    {
-     "p": "roma-r2b",
-     "ad": "Praetor ve beyannamesi"
-    }
-   ],
    "ayrinti": [
     {
      "t": "p",
-     "x": "**Neden gerekti?** Kartaca savaşlarından sonra ticaret ve yabancılarla ilişki arttı; vatandaşa özgü, şekilci ius civile yetmedi. Önceleri yabancı (_hostis_) kural olarak hukuksuzdu; ancak misafirlik antlaşması (_hospitium_) onu korurdu. MÖ 242’de kurulan praetor peregrinus, ius civile’ye bağlı olmadığı için daha serbestti ve **ius gentium**’u yarattı."
-    },
+     "x": "**Constitutio Antoniniana**’nın maddi sebebi: yalnız vatandaşların ödediği **%5 veraset vergisi** herkesten alınacaktı."
+    }
+   ],
+   "notlar": [
     {
-     "t": "p",
-     "x": "**Iurisdictio** “hukuku söylemek”tir (_ius dicere_): davayı karara bağlamak değil, yargılamayı başlatıp uygulanacak kuralı belirlemektir. Kökü imperium’dur; bu yüzden beyanname görevle birlikte bir yılda sona erer. Yeni praetor öncekiyle bağlı değildir ama yerleşmiş kısmı aynen alır; **edictum tralaticium** istikrarı böyle sağlar."
-    },
-    {
-     "t": "p",
-     "x": "**Consilium**: praetorun hukukçulardan oluşan danışma kurulu. Praetorluk siyasi makamdı; yeniliğin **içeriği** hukukçulardan, **yürürlüğü** praetorun gücünden gelirdi. Görüş bağlayıcı değildi ama genelde uyulurdu."
-    },
-    {
-     "t": "p",
-     "x": "**Yenilik nasıl yayıldı?** Şehir praetoru olmak için kural olarak önce yabancılar praetoru olunurdu. Orada denenen kural, sonra vatandaşlar arasına taşındı. Edictum bu yüzden **kanun ile örf ve âdet arasında** bir kaynaktır; ağırlığı usuldedir (dava ve defiler)."
-    },
-    {
-     "t": "p",
-     "x": "**MS 130’da neden donduruldu?** Mutlaklaşan imparator, yanında başka bir hukuk yaratıcısı istemedi. Iulianus eskimiş kısımları çıkardı, metin **senatus kararıyla** onaylandı. Yeni praetorlar aynı metni yayımladı; Edictum Perpetuum kanun olmadı ama hukuk kaynağı olarak şerh edildi. Otto **Lenel** onu Digesta’daki şerhlerden yeniden kurdu."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "Praetor ius civile’yi de işletir: 25 yaşından küçükleri koruyan **lex Plaetoria** ve SC Macedonianum onun dava ve defileriyle uygulandı.",
-      "Beyanname çıkaran ötekiler: praetor peregrinus, **aedilis curulis**, eyalet valileri.",
-      "_Quaestiones_: MÖ II. yy’da belli suçlar için kurulan, praetorun başkanlık ettiği ceza mahkemeleri."
-     ]
+     "p": "roma-r1",
+     "ad": "İlk İmparatorluk"
     }
    ]
   },
   {
-   "id": "b6",
-   "ad": "Formula usulü: in iure ve apud iudicem",
+   "id": "b13",
+   "ad": "Son İmparatorluk: Dominatus (s. 32–38)",
    "k": [
-    4
+    2
    ],
    "et": "not",
-   "onem": 3,
-   "oz": "Yargılama iki aşamalıdır: praetor in iure aşamasında hukuku söyler (ius dicere) ve formula yazar; yargıç apud iudicem aşamasında karar verir.",
+   "onem": 2,
+   "oz": "Diocletianus ile imparator efendi, halk tebaa olur. 395’te imparatorluk bölünür, 476’da Batı biter; Romanistler devri 565’te kapatır.",
    "blocks": [
     {
-     "t": "sema",
-     "tip": "akis",
-     "ad": "Bir davanın yolu",
-     "adim": [
-      {
-       "b": "Taraflar praetor önünde",
-       "x": "in iure"
-      },
-      {
-       "b": "Ius dicere",
-       "x": "Taraflar, sebep, konu ve kural belirlenir"
-      },
-      {
-       "b": "Yargıç atanır",
-       "x": "iudex"
-      },
-      {
-       "b": "Formula yazılır",
-       "x": "Yazılı dava programı"
-      },
-      {
-       "b": "Karar",
-       "x": "apud iudicem: mahkûm et ya da akla"
-      }
+     "t": "p",
+     "x": "**Dominatus.** Diocletianus Doğu’ya, Nikomedia’ya (İzmit) yerleşti. Yasama, yürütme, yargı imparatorda toplandı; danışma kurulu _consistorium_, hukuk işlerinin başı _quaestor sacri palatii_ idi. Halk **tebaa** oldu; _colonus_ toprağa bağlandı, _decurio_ toplanamayan vergiden malıyla sorumlu tutuldu. Narh kanunu (_Edictum de pretiis rerum venalium_) tutmadı, çünkü üretimi artırma imkânı yoktu; mallar piyasadan kayboldu."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Constantinus**: Milano beyannamesiyle Hristiyanlığa hoşgörü; 330’da Constantinopolis başkent.",
+      "**Theodosius**: Hristiyanlık resmî din; vasiyetiyle 395’te kesin bölünme.",
+      "476’da Batı’ya Cermen komutanı **Odoacre** son verdi. Romanistler devri 1453’te değil 565’te bitirir: Iustinianus’tan sonra Helen ve Doğu kültürü ağır basar."
      ]
-    },
-    {
-     "t": "p",
-     "x": "**Formula**, belirli söz kalıplarından oluşan yazılı **dava programıdır**. Amacı yargılamanın **çerçevesini** çizmek ve yargıcı karar vermekle **görevlendirmektir**."
-    },
-    {
-     "t": "ornek",
-     "x": "“X yargıç olsun. Aulus Agerius’a Numerius Negidius’un 100 sestertius vermesi gerektiği **sabitse**, ey yargıç, onu 100 sestertiusa **mahkûm et**; sabit değilse **akla**.”"
-    },
-    {
-     "t": "p",
-     "x": "**Lex Aebutia** (MÖ II. yy) formula usulünü kanunileştirdi; usul, eski _legis actio_’ların **yanında** vatandaşlar arasında da uygulandı. Praetor hukukunun en parlak devri böyle başladı."
-    },
-    {
-     "t": "p",
-     "x": "Üç usul sırası: eski devirde **legis actio** (kanuni dava şekilleri), klasikte **formula**, Dominatus’ta **cognitio extra ordinem** (davaya maaşlı memur hâkim bakar)."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Hükmü praetor değil yargıç verir. Praetorun işi iurisdictio, yani uygulanacak hukuku belirlemektir.",
-    "Lex Aebutia legis actio’ları kaldırmadı, yanlarına formula usulünü koydu."
+    "395 bölünme, 476 Batı’nın sonu, 565 Iustinianus’un ölümü. Üç tarihi karıştırma."
    ],
-   "kanca": "Praetor söyler, yargıç hükmeder.",
-   "sinav": "“Ius dicere ve formula kavramlarını yerinde kullanarak praetorların rolünü açıklayınız.” (2024, 15 puan)",
+   "kanca": "Princeps birinci vatandaştı; dominus efendidir.",
+   "sinav": "İmparator iradesinin kanun sayılması: İstanbul Hukuk finali (04.06.2015) bunu Son İmparatorluğun özelliği olarak sordu.",
    "yokla": {
-    "q": "In iure aşamasında praetor hangi dört şeyi belirler?",
-    "c": "Tarafları, sebebi, konuyu ve uygulanacak hukuk kuralını."
+    "q": "Romanistler neden 1453’ü değil 565’i alır?",
+    "c": "Iustinianus’tan sonra Helen ve Doğu kültürü ağır basar, hukuk Bizans hukukuna döner."
    },
+   "ayrinti": [],
    "notlar": [
     {
-     "p": "roma-r2b",
-     "ad": "Iurisdictio ve formula"
-    },
-    {
-     "p": "roma-r2c",
-     "ad": "Fevkalade usul"
-    }
-   ],
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "**Üç usulü ayıran iki soru:** dava kalıbı nereden gelir, kararı kim verir?"
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Legis actio**: kanuni dava şekilleri. Rahip arşivinde saklıydı; dava ancak rahibin yardımıyla açılabiliyordu. MÖ 304’te Flavius yayımlayınca herkes dava açabildi.",
-      "**Formula**: praetor davayı uygun bulursa tanır, formula’yı yazar ve seçtiği yargıca (_iudex_) gönderir. **Lex Aebutia** ile ius civile’den doğan taleplerde de kullanıldı. Mahkûmiyet **para** üzerinedir.",
-      "**Cognitio extra ordinem** (nizam harici, fevkalade usul): davayı devletin **maaşlı memur hâkimi** görür. Dominatus’ta tek usul oldu; hukuk okullarına duyulan ihtiyacın bir sebebi de budur."
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Decreta** praetorun günlük “dava veriyorum / vermiyorum” kararlarıdır. İki yönde yaratıcıdır: ius civile’de dayanağı olan talebi reddedebilir; hiçbir hukukta yeri olmayan ama korunmaya değer ilişkiye _actio in factum_ verebilir."
-    },
-    {
-     "t": "p",
-     "x": "Davanın sınırlarını çizen an **litis contestatio**’dur; formula usulünde de eski legis actio’larda da vardı. Praetor yeniliği böyle eski kurumlara dayandırırdı."
-    },
-    {
-     "t": "p",
-     "x": "Klasik hukukçular bu yüzden özel hukuka hak değil **dava ve defi** gözüyle bakar; yargıç önündeki aşamayla, örneğin ispatla, pek ilgilenmezler. Tarafları hukukçular değil **hatipler** savunurdu."
-    }
-   ]
-  },
-  {
-   "id": "b7",
-   "ad": "Ius nedir? Üç ilke ve hukuku bilmemek",
-   "k": [
-    8
-   ],
-   "et": "not",
-   "onem": 1,
-   "oz": "Ius hem hukuk hem hak demektir; hukuk kuralını ahlak ve dinden ayıran, maddi yaptırımıdır.",
-   "blocks": [
-    {
-     "t": "ul",
-     "items": [
-      "**Fas** ilahi, **ius** insani hukuktur. Roma hukuku **MÖ III. yy**’dan itibaren laikleşti.",
-      "**Celsus**: _ius est ars boni et aequi_; hukuk, iyi ve adil olanın sanatıdır."
-     ]
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Ulpianus’un üç ilkesi",
-      "Türkçesi"
-     ],
-     "sat": [
-      [
-       "**honeste vivere**",
-       "Dürüst yaşa"
-      ],
-      [
-       "**alterum non laedere**",
-       "Başkasına zarar verme"
-      ],
-      [
-       "**suum cuique tribuere**",
-       "Herkese hakkını ver"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Hukuku bilmemek (**ignorantia iuris**) mazeret değildir, bilmeyene zarar verir (Paulus). İstisna, deneyimsizlikleri yüzünden **25 yaşından küçükler** ve **kadınlardır**."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Tanım Celsus’un, üç ilke Ulpianus’undur; isimleri karıştırma."
-   ],
-   "kanca": "Dürüst yaşa, zarar verme, hakkını ver.",
-   "sinav": "Boşluk doldurma: “Hukuku bilmemenin zarar vermediği kişiler ……”",
-   "yokla": {
-    "q": "Hukuku bilmemek kimlere zarar vermez?",
-    "c": "25 yaşından küçüklere ve kadınlara."
-   },
-   "notlar": [
-    {
-     "p": "roma-r5",
-     "ad": "Ius kavramı"
-    }
-   ],
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "Ahlak ve din kurallarının müeyyidesi manevidir; hukukunki **maddidir** (ceza ya da tazminat). Ius ilk dönemde tanrılardan gelen, rahiplerin bildiği düzen sanılırdı; rahip tekeli kırılınca laikleşti: _fas lex divina, ius humana est_."
-    },
-    {
-     "t": "p",
-     "x": "Kaynaklarda hukukun **tam tanımı yoktur**. Iavolenus’a göre hukukta her tanım tehlikelidir. Hukuk hep **adaletle** (_iustitia_) açıklanır; Ulpianus’ta adalet, herkese hakkını tanıma yönünde _constans et perpetua voluntas_, yani istikrarlı ve sürekli iradedir. Hukukçular bu yüzden “adaletin rahipleri” sayılır."
-    },
-    {
-     "t": "p",
-     "x": "Hukuk ilmi (_iurisprudentia_) “ilahi ve beşeri şeylerin bilgisi, haklı ile haksızın ilmi”dir. Bugün hukuk sanattan çok **bilim** sayılır; ama aynı sebep her zaman aynı sonucu vermediği için kesin bilim değildir."
-    },
-    {
-     "t": "p",
-     "x": "**Hukuk güvenliği** Roma’da zayıftı: yürürlükteki kuralın ne olduğu her zaman açık değildi. Bu açığı hukukçulara duyulan **güven** kapattı. Yine de hukuku bilmemek mazeret sayılmadı."
-    }
-   ]
-  },
-  {
-   "id": "b8",
-   "ad": "Hukukun katmanları: civile, honorarium, gentium, publicum",
-   "k": [
-    8
-   ],
-   "et": "not",
-   "onem": 3,
-   "oz": "Roma hukuku kaynak, uygulama alanı ve korunan çıkar ölçütüne göre birbirini örten katmanlara ayrılır.",
-   "blocks": [
-    {
-     "t": "tablo",
-     "bas": [
-      "Ölçüt",
-      "Ayrım",
-      "Kilit nokta"
-     ],
-     "sat": [
-      [
-       "**Kaynak**",
-       "ius civile – ius honorarium",
-       "Kanun, teamül, âlim görüşü – magistra beyannamesi"
-      ],
-      [
-       "**Uygulama alanı**",
-       "ius civile (Quiritium) – ius gentium",
-       "Yalnız vatandaş – yabancıyla ilişki"
-      ],
-      [
-       "**Korunan çıkar**",
-       "ius publicum – ius privatum",
-       "Devletin yararı – kişilerin yararı (Ulpianus)"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Praetor ius civile’ye üç şekilde dokunur: destekler (**adiuvandi**), tamamlar (**supplendi**), düzeltir (**corrigendi gratia**). Marcianus’a göre ius honorarium, _viva vox iuris civilis_’tir: medenî hukukun canlı sesi."
-    },
-    {
-     "t": "p",
-     "x": "Neden gerekti? Ius civile **yabancıya uygulanmaz** ve **katı şekilcidir**; çağın ekonomisine ayak uyduramadı. Amaç hakkaniyettir (**aequitas**). Düzeltmenin örneği **actio Publiciana**’dır."
-    },
-    {
-     "t": "p",
-     "x": "**Ius gentium**, _fides_ ve _naturalis ratio_’ya dayanır; **praetor peregrinus** geliştirdi. Papinianus: _ius publicum privatorum pactis mutari non potest_; emredici kural kişilerin anlaşmasıyla değiştirilemez."
-    },
-    {
-     "t": "fig",
-     "p": "roma-r5",
-     "id": "rn015",
-     "cap": "Hukuk katmanları"
-    }
-   ],
-   "kanun": [
-    {
-     "m": "D. 1.1.7.1",
-     "b": "Praetor hukuku (Papinianus)",
-     "x": "Praetorların kamu yararı için ius civile’ye yardım etmek, onu tamamlamak ve düzeltmek üzere getirdiği kurallardır."
-    }
-   ],
-   "karistirma": [
-    "Ius gentium bugünkü devletler hukuku değildir; yine Roma hukukudur.",
-    "Praetor peregrinus’un yeniliği şehir praetorunun beyannamesine girince bazı ius honorarium kurumları sonra ius civile’ye geçti."
-   ],
-   "kanca": "A-S-C: adiuvandi, supplendi, corrigendi.",
-   "sinav": "2024 vizesinde D. 1.1.7.1 alıntısıyla 15 puanlık soru.",
-   "yokla": {
-    "q": "Düzeltme ile tamamlama nasıl ayrılır?",
-    "c": "Praetor kuralı ius civile kuralını engelleyip yepyeni kural getiriyorsa düzeltme; onun daha etkin uygulanmasını sağlıyorsa yardım ya da tamamlama."
-   },
-   "notlar": [
-    {
-     "p": "roma-r5",
-     "ad": "Hukukun ayrımları"
-    }
-   ],
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "“Ius civile” iki ayrı karşıtlıkta kullanılır: ius **honorarium** karşısında **kaynağı** (praetor hukuku olmayan), ius **gentium** karşısında **uygulama alanını** (yalnız vatandaş) anlatır. Soruda hangisi olduğuna bak."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Praetorun işlevi",
-      "Miras hukukundan örnek"
-     ],
-     "sat": [
-      [
-       "**adiuvandi**",
-       "Ius civile mirasçısına _bonorum possessio_ (praetor mirasçılığı) da verir"
-      ],
-      [
-       "**supplendi**",
-       "Ius civile mirasçısı yoksa mirasçılığı başkasına verir"
-      ],
-      [
-       "**corrigendi**",
-       "Ius civile mirasçısını hakkaniyete aykırı bulur, başkasını korur; o da _hereditatis petitio_’ya karşı _exceptio doli_ ileri sürer"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Praetor kimseyi ius civile **maliki ya da mirasçısı yapamaz**; kendi araçlarıyla benzer sonuç yaratır. Ius honorarium’a **aedilis curulis**’in ayıptan sorumluluk kuralı da girer. Adı, praetorluğun şeref (_honor_) makamı olmasından gelir."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "",
-      "Ius civile",
-      "Ius gentium"
-     ],
-     "sat": [
-      [
-       "Dayanak",
-       "Roma’nın karakteri, âdeti",
-       "**Fides**, doğal akıl"
-      ],
-      [
-       "Kurumlar",
-       "Mancipatio, in iure cessio, usucapio, patria potestas, stipulatio",
-       "Şekilsiz satım, kira, şirket; traditio"
-      ],
-      [
-       "Sonu",
-       "MS 212 ile alanı genişledi",
-       "Bir kısmı ius civile’ye geçti; ayrım önemini yitirdi"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Ius civile’nin yalnız vatandaşa uygulanması **kanunların şahsiliği** ilkesidir; Latin gibi yakın kavimlere istisna tanınırdı. Ius gentium malvarlığı hukukunda gelişti ve modern hukuku asıl o etkiledi. Ulpianus üçüncü bir katman ekler: **ius naturale**, doğanın bütün canlılara öğrettiği hukuk. Kölelik ius gentium’da vardır, ius naturale’de yoktur."
-    },
-    {
-     "t": "p",
-     "x": "**Ius publicum**’un iki anlamı var: kamu hukuku (devlet teşkilatı) ve **emredici hukuk** (_ius cogens_). Papinianus’un sözü ikinciyi de kapsar. Tamamlayıcı kuralın (_ius dispositivum_) aksi kararlaştırılabilir: örneğin borçlunun hafif ihmalden sorumlu olmaması."
+     "p": "roma-r1",
+     "ad": "Son İmparatorluk"
     }
    ]
   }
  ],
  "hap": [
-  {
-   "id": "h1",
-   "tur": "cikmis",
-   "kaynak": "Ara Sınav 25.01.2024 · S1 (15 p)",
-   "b": "b6",
-   "baslik": "Praetorun yargılamadaki rolü",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Klasik dönemde praetorların medenî yargılamadaki rolünü, ius dicere ve formula kavramlarını kullanarak açıkla.",
-     "cevap": [
-      "Usul iki aşamalıdır; her dava praetor önünde başlar.",
-      "In iure: praetor tarafları dinler, hukuku söyler (ius dicere): taraflar, sebep, konu, uygulanacak kural.",
-      "Yargıç atar ve bunları formulaya, yani yazılı dava programına döker.",
-      "Apud iudicem: yargıç, formulanın çizdiği çerçevede karar verir: “sabitse mahkûm et, değilse akla”."
-     ],
-     "dikkat": "Hükmü praetorun verdiğini yazma."
-    }
-   ],
-   "akil": "Praetor hukuku söyler, formula yazar; yargıç hükmeder."
-  },
-  {
-   "id": "h2",
-   "tur": "cikmis",
-   "kaynak": "Ara Sınav 25.01.2024 · S2 (15 p)",
-   "b": "b8",
-   "baslik": "Ius civile ile praetor hukuku",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Ius civile – ius praetorium ayrımını, praetorların neden yeni kural koyduğunu ve “düzeltme”ye bir örneği yaz.",
-     "cevap": [
-      "Ius civile şehir devletinin hukukudur: örf ve âdet, kanun, plebisit, senatus kararı, hukuk âlimleri. Yalnız vatandaşa uygulanır, katı şekilcidir.",
-      "Praetor hukuku, magistra beyannameleriyle gelen kurallardır.",
-      "Sebep: ius civile yabancıya uygulanmıyor, şekiller zaman kaybettiriyor; amaç hakkaniyet (aequitas).",
-      "Düzeltme: ius civile kuralını engelleyip yeni kural getirme. Örnek: iyiniyetli zilyede, bazı hâllerde ius civile malikine karşı bile actio Publiciana in rem tanınması."
-     ],
-     "dikkat": "Destekleme ve tamamlamada ius civile kuralı daha etkin uygulanır; düzeltmede uygulanması engellenir."
-    }
-   ],
-   "akil": "Eskiyen kural + hakkaniyet = praetor hukuku; örneği Publiciana."
-  },
   {
    "id": "h3",
    "tur": "cikmis",
@@ -1364,28 +820,6 @@
    "akil": "M-M, S-O, H-D: magistra monarşi, senatus oligarşi, halk demokrasi."
   },
   {
-   "id": "h4",
-   "tur": "kitap",
-   "kaynak": "Pratik notu · Olay 21, S1",
-   "b": "b5",
-   "baslik": "Praetor kimdir?",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Praetor kimdir, faaliyetleri nelerdir?",
-     "cevap": [
-      "Adlî işlerle görevli magistra; imperium sahibidir.",
-      "Praetor urbanus Romalılar arası, praetor peregrinus yabancılı uyuşmazlıklara bakar.",
-      "Kanun koyucu değildir; işlevi iurisdictio’dur.",
-      "Edictum ve himaye araçlarıyla ius honorarium’u kurar. Adı honor’dan gelir: görev ücretsiz bir şereftir.",
-      "Iulianus’un metni değişmez yapmasıyla (MS 130) bu faaliyet biter."
-     ],
-     "dikkat": ""
-    }
-   ],
-   "akil": "Kanun koymaz, dava verir."
-  },
-  {
    "id": "h5",
    "tur": "kitap",
    "kaynak": "Pratik notu · Olay 24, S2",
@@ -1405,47 +839,6 @@
     }
    ],
    "akil": "Yıllık, çift, ücretsiz, sorumlu."
-  },
-  {
-   "id": "h6",
-   "tur": "not",
-   "kaynak": "Ders notu · Genel tekrar 3",
-   "b": "b3",
-   "baslik": "12 Levha",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "12 Levha Kanunu’nun hazırlanışını ve önemini anlat.",
-     "cevap": [
-      "MÖ 451–450’de decemviri hazırladı; patricius–pleb mücadelesinin sonucudur.",
-      "İlk yazılı hukuk ve ilk kanunlaştırmadır.",
-      "Usulle başlar; teamülü hâkim bırakır; mancipatio ve in iure cessio’yu teyit eder.",
-      "Açıkça ilga edilmedi; metni doğrudan elimize geçmedi."
-     ],
-     "dikkat": ""
-    }
-   ],
-   "akil": "451–450, on kişi, usulle başlar."
-  },
-  {
-   "id": "h7",
-   "tur": "not",
-   "kaynak": "Ders notu · Genel tekrar 4 ve 9",
-   "b": "b8",
-   "baslik": "Praetorun üç işlevi",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Adiuvandi, supplendi, corrigendi gratia ne demektir? Ius civile–ius gentium farkını da ekle.",
-     "cevap": [
-      "Adiuvandi: ius civile’ye yardım eder. Supplendi: eksiğini tamamlar. Corrigendi: düzeltir.",
-      "Araç: edictum; sonuç: ius honorarium.",
-      "Ius civile vatandaşlara, ius gentium yabancıyla ilişkiye uygulanır; ikisi de Roma hukukudur."
-     ],
-     "dikkat": ""
-    }
-   ],
-   "akil": "Yardım et, tamamla, düzelt."
   },
   {
    "id": "h8",
@@ -1498,86 +891,125 @@
    "akil": "Tek kral, çift magistra, tek princeps, tek efendi."
   },
   {
-   "id": "h9",
+   "id": "h10",
    "yeni": 1,
-   "kaynak": "Ders notu · Praetor ve edictum",
-   "b": "b5",
+   "kaynak": "Ders notu · Roma hukukunun önemi",
+   "b": "b9",
    "tur": "not",
-   "baslik": "Beyannameden Edictum Perpetuum’a",
+   "baslik": "Roma hukuku neden okutulur?",
    "olay": "",
    "sorular": [
     {
-     "s": "Edictum nedir? Edictum repentinum ve edictum tralaticium ne demektir?",
+     "s": "Roma hukukunun bugünkü önemini ve Türk hukukuyla ilişkisini açıkla.",
      "dikkat": "",
      "cevap": [
-      "Edictum, göreve gelen praetorun hangi hâllerde dava ve defi vereceğini ilan ettiği beyannamedir; bir yıl geçerlidir.",
-      "**Repentinum**: yıl içinde yeni bir olay için çıkarılan ek beyanname.",
-      "**Tralaticium**: yeni praetorun öncekinden aynen aldığı kısım; istikrarı sağlar.",
-      "Lex Cornelia (MÖ 67) praetoru kendi beyannamesiyle bağladı."
+      "Bugün doğrudan uygulanmaz; Kara Avrupası kanunları aracılığıyla **dolaylı** yaşar.",
+      "Klasik hukukçuların kazuistik **düşünce tarzını** ve kavramlarını öğretir.",
+      "Hukuk tarihidir: bir kurumun neden var olduğunu gösterir.",
+      "Türkiye bağı: Cumhuriyet İsviçre MK ve BK’yı **iktibas** etti, böylece Kara Avrupası sistemine girdi."
      ]
     },
     {
-     "s": "MS 130’da ne oldu ve bunun anlamı nedir?",
-     "dikkat": "Edictum Perpetuum kanun olmadı, ama hukuk kaynağı olarak şerh edildi.",
-     "kural": "Praetorun hukuk yaratması, beyannameyi her yıl değiştirebilmesine dayanır.",
-     "uygula": "Hadrianus’un emriyle Salvius Iulianus metni kesinleştirdi, senatus onayladı.",
-     "sonuc": "Yeni praetorlar aynı metni yayımladı; hukuk yaratma imparatora geçti."
+     "s": "İktibas yalnız kuralın alınması mıdır?",
+     "dikkat": "",
+     "kural": "İktibas, kuralla birlikte Roma hukukçularının düşünce tarzının ve metodunun benimsenmesidir.",
+     "uygula": "Hasarın geçişinde İsviçre BK Roma’ya sadık kaldı, BGB teslimi esas aldı.",
+     "sonuc": "Kuralı anlamak için tarihini ve metodunu bilmek gerekir."
     }
    ],
-   "akil": "130’dan önce praetor yazar, sonra yalnız yayımlar."
+   "akil": "Kural değil, metot da alınır."
+  },
+  {
+   "id": "h11",
+   "yeni": 3,
+   "kaynak": "Pratik kitabı · Olay 40, S1 (kitapta cevapsız)",
+   "b": "b12",
+   "tur": "kitap",
+   "baslik": "İlk İmparatorluğu ayıran özellikler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "İlk İmparatorluk dönemini diğer siyasi dönemlerden ayıran özellikler nelerdir?",
+     "dikkat": "Kitap bu soruyu cevaplamıyor; cevap ders notundan kuruldu.",
+     "kural": "Principatus (MÖ 27 – MS 284) görünüşte Cumhuriyettir; güç princeps’te toplanır.",
+     "uygula": "Magistra, senatus ve meclis yerinde kalır. Princeps, imperium proconsulare ile tribunicia potestas’ı elinde tutar. Senatus kararı kanun gücü kazanır, praetor beyannamesi MS 130’da donar, ius respondendi hukukçuyu imparatora bağlar.",
+     "sonuc": "Krallıktan kurumlarıyla, Cumhuriyetten tek kişide toplanan güçle, Dominatus’tan ise açık mutlakiyet olmamasıyla ayrılır."
+    }
+   ],
+   "akil": "Kurumlar yerinde, güç tek elde."
+  },
+  {
+   "id": "h12",
+   "yeni": 3,
+   "kaynak": "Pratik kitabı · Olay 28, S1 (kitapta cevapsız)",
+   "b": "b12",
+   "tur": "kitap",
+   "baslik": "Octavianus Augustus kimdir?",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Octavianus Augustus kimdir? Döneminde Roma hukukunun kaynakları nelerdi?",
+     "dikkat": "",
+     "cevap": [
+      "Caesar’ın ardılıdır; Actium’da Antonius’u yendi, MÖ 27’de **Augustus** payesini aldı ve **Principatus**’u kurdu.",
+      "Yeni rejim kurduğunu söylemedi; üstünlüğünü **auctoritas**’a dayandırdı (Monumentum Ancyranum).",
+      "Dönem **klasik hukuk** devrindedir. Kaynaklar: magistra beyannameleri, hukukçuların faaliyeti, senatus kararları, imparator emirnameleri.",
+      "Kendine yakın hukukçulara **imparator adına cevap verme** imtiyazı (ius respondendi) tanıdı."
+     ]
+    }
+   ],
+   "akil": "Augustus: Cumhuriyet elbisesi giymiş imparator."
+  },
+  {
+   "id": "h13",
+   "yeni": 3,
+   "kaynak": "Pratik kitabı · Olay 17, S1 ve Olay 40, S2",
+   "b": "b2",
+   "tur": "kitap",
+   "baslik": "Censor ve aedilis curulis",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Censor ve aedilis curulis hakkında bilgi veriniz.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Censor",
+       "Aedilis curulis"
+      ],
+      "sat": [
+       [
+        "Görevi",
+        "Nüfus ve servet sayımı (census), ahlak denetimi, senatus listesi",
+        "Çarşı pazar düzeni, erzak, oyunlar"
+       ],
+       [
+        "Süresi",
+        "Beş yılda bir seçilir, işi 18 ayda bitirir",
+        "Bir yıl"
+       ],
+       [
+        "Imperium",
+        "Yok",
+        "Yok"
+       ],
+       [
+        "Hukuka katkısı",
+        "Kötü not (nota censoria) itibarı zedeler",
+        "Satılan malın ayıbından sorumluluğu beyannamesine koyar"
+       ]
+      ]
+     },
+     "cevap": [
+      "Olay 17’nin cevabı kitapta var. Olay 40’ın bu sorusunu kitap cevaplamıyor; aedilis sütunu ders notundan."
+     ]
+    }
+   ],
+   "akil": "Censor sayar ve ayıplar, aedilis pazarı denetler."
   }
  ],
  "dene": [
-  {
-   "id": "t1",
-   "kaynak": "Ara Sınav 25.01.2024 · S1",
-   "b": "b6",
-   "zor": 2,
-   "olay": "",
-   "s": "Klasik dönemde praetorun yargılamadaki rolü nedir?",
-   "c": [
-    {
-     "x": "Dava praetor önünde (in iure) başlar. Praetor hukuku söyler: tarafları, sebebi, konuyu ve kuralı belirler, yargıç atar, formulayı yazar. Kararı yargıç verir.",
-     "d": true,
-     "n": "Ius dicere ve formula yerinde; hüküm yargıca bırakılmış."
-    },
-    {
-     "x": "Dava praetor önünde başlar. Praetor delilleri inceler, formulayı yazar ve [[hükmü kendisi verir]]. Yargıç ikinci aşamada yalnız bu hükmün yerine getirilmesini sağlar.",
-     "d": false,
-     "n": "Hükmü apud iudicem aşamasında yargıç verir."
-    },
-    {
-     "x": "Dava praetor önünde başlar. Praetor, [[halk meclisinden geçirdiği kanunla]] uyuşmazlığı çözer, bunu formulaya yazar; yargıç da kanunu olaya uygulayarak karar verir.",
-     "d": false,
-     "n": "Praetor kanun koymaz; gücü iurisdictio’dur."
-    }
-   ]
-  },
-  {
-   "id": "t2",
-   "kaynak": "Ara Sınav 25.01.2024 · S2",
-   "b": "b8",
-   "zor": 3,
-   "olay": "",
-   "s": "Praetor hukukunun ius civile’yi “düzelttiği” hâl hangisidir?",
-   "c": [
-    {
-     "x": "Praetorun kuralı ius civile kuralının [[daha etkin uygulanmasını sağlıyorsa]] düzeltme vardır. Örneğin praetor, ius civile malikinin davasını hızlandırarak hakkını korur.",
-     "d": false,
-     "n": "Bu yardım ya da tamamlama işlevidir."
-    },
-    {
-     "x": "Praetorun kuralı ius civile’nin uygulanmasını engeller ve yeni bir kural getirirse düzeltme vardır. Praetor malikine actio Publiciana in rem tanınması buna örnektir.",
-     "d": true,
-     "n": "Engelleme + yeni kural ölçütü ve doğru örnek."
-    },
-    {
-     "x": "Praetorun kuralı ius civile’yi [[yürürlükten kaldırırsa]] düzeltme vardır. Actio Publiciana’dan sonra mancipatio’ya ilişkin eski kural artık hiçbir olayda uygulanmamıştır.",
-     "d": false,
-     "n": "Praetor ius civile’yi kaldıramaz; yalnız somut uygulamasını engeller."
-    }
-   ]
-  },
   {
    "id": "t3",
    "kaynak": "Ara Sınav 25.01.2024 · S6",
@@ -1602,145 +1034,6 @@
      "n": "Üç eşleşme ve iki yetki doğru."
     }
    ]
-  },
-  {
-   "id": "t4",
-   "kaynak": "Ders notu · Genel tekrar 3",
-   "b": "b3",
-   "zor": 1,
-   "olay": "",
-   "s": "12 Levha Kanunu’nun önemi nedir?",
-   "c": [
-    {
-     "x": "Decemviri’nin MÖ 451–450’de hazırladığı ilk yazılı hukuktur. Usul hükümleriyle başlar, teamülü yerinde bırakır ve açıkça ilga edilmemiştir.",
-     "d": true,
-     "n": "Tarih, kurul ve ayırt edici özellikler doğru."
-    },
-    {
-     "x": "Decemviri’nin MÖ 451–450’de hazırladığı ilk yazılı hukuktur. Usul hükümleriyle başlar ve [[örf ve âdet hukukunu bütünüyle ortadan kaldırmıştır]].",
-     "d": false,
-     "n": "Usulle başlar ve teamülü hâkim bırakır."
-    },
-    {
-     "x": "Praetorların MÖ 451–450’de [[beyanname olarak yayımladığı]] ilk yazılı hukuktur. Usul hükümleriyle başlar, teamülü bırakır ve ilga edilmemiştir.",
-     "d": false,
-     "n": "Praetorluk MÖ 367’de kuruldu; metni decemviri hazırladı."
-    }
-   ]
-  },
-  {
-   "id": "t5",
-   "kaynak": "Ders notu · §3",
-   "b": "b4",
-   "zor": 2,
-   "olay": "Bir kanun belli miktarı aşan vasiyeti yasaklıyor; aykırı vasiyet ayakta kalıyor, ama alan kişi dört kat ceza ödüyor.",
-   "s": "Bu nasıl bir kanundur?",
-   "c": [
-    {
-     "x": "Lex perfecta’dır; çünkü [[aykırı davranışa bir yaptırım bağlamıştır]]. İşlem geçerli kalsa da ceza öngörülmesi kanunu tam müeyyideli yapar. Örnek: Lex Aelia Sentia.",
-     "d": false,
-     "n": "Lex perfecta’da işlem batıldır."
-    },
-    {
-     "x": "Lex minus quam perfecta’dır. İşlem geçerli kalır, aykırı davranan ceza öder. Örnek, 1000 as’ı aşan vasiyete dört kat ceza getiren Lex Furia testamentaria’dır.",
-     "d": true,
-     "n": "Geçerli işlem + ceza ve doğru örnek."
-    },
-    {
-     "x": "Lex imperfecta’dır; çünkü [[vasiyetin geçerliliğine dokunmamıştır]]. İşlemi batıl kılmayan bütün kanunlar bu türdendir. Örnek, bağışlamayı sınırlayan Lex Cincia’dır.",
-     "d": false,
-     "n": "Imperfecta’da hiç yaptırım yoktur; burada ceza var."
-    }
-   ]
-  },
-  {
-   "id": "t6",
-   "kaynak": "Ders notu · §8",
-   "b": "b8",
-   "zor": 2,
-   "olay": "Romalı bir satıcı ile Yunan bir tüccar Roma’da uyuşmazlığa düşüyor.",
-   "s": "Hangi hukuk uygulanır?",
-   "c": [
-    {
-     "x": "[[Ius civile]] uygulanır. Uyuşmazlık Roma’da çıkmıştır ve taraflardan biri Romalıdır; praetor urbanus davayı mancipatio ve stipulatio gibi şekillere göre çözer.",
-     "d": false,
-     "n": "Ius civile yalnız Roma vatandaşlarına uygulanır."
-    },
-    {
-     "x": "Ius gentium uygulanır. Bu, [[devletlerin aralarındaki ilişkileri düzenleyen]] uluslararası hukuktur; Roma ile Yunan şehirleri arasındaki antlaşmalara dayanır.",
-     "d": false,
-     "n": "Ius gentium devletler hukuku değil, Roma hukukunun bir katmanıdır."
-    },
-    {
-     "x": "Ius gentium uygulanır. Bu, fides’e dayanan, Romalı ile yabancı arasındaki ilişkiye uygulanan Roma hukukudur; praetor peregrinus geliştirmiştir.",
-     "d": true,
-     "n": "Tanım, dayanak ve geliştiren magistra tam."
-    }
-   ]
-  },
-  {
-   "id": "t7",
-   "yeni": 1,
-   "kaynak": "Ders notu · Formula usulü",
-   "b": "b6",
-   "zor": 2,
-   "olay": "",
-   "s": "Bir arkadaşın formula usulünü anlatıyor. Hangi cümlesi yanlış?",
-   "c": [
-    {
-     "x": "In iure aşamasında praetor davayı verip vermeyeceğini söyler ve formula’yı yazar.",
-     "d": false,
-     "n": ""
-    },
-    {
-     "x": "Formula, yargılamanın çerçevesini çizer ve yargıcı görevlendirir.",
-     "d": false,
-     "n": ""
-    },
-    {
-     "x": "Lex Aebutia, legis actio’ları kaldırıp yerine formula usulünü koymuştur.",
-     "d": true,
-     "n": "Lex Aebutia eski usulü kaldırmadı; formula usulü legis actio’ların yanında vatandaşlar arasında da uygulanır oldu."
-    },
-    {
-     "x": "Apud iudicem aşamasında kararı praetor değil yargıç verir.",
-     "d": false,
-     "n": ""
-    }
-   ],
-   "tip": "hata"
-  },
-  {
-   "id": "t8",
-   "yeni": 1,
-   "kaynak": "Ders notu · Ius civile ve ius gentium",
-   "b": "b8",
-   "zor": 2,
-   "olay": "MÖ 100’de Roma vatandaşı (A), kölesini Roma vatandaşı (B)’ye mancipatio ile devrediyor.",
-   "s": "Temel olayda sonuç: işlem ius civile’ye tabidir. Şu değişikliklerde uygulanacak hukuk değişir mi?",
-   "c": [
-    {
-     "x": "(B) vatandaş değil, Yunan bir tüccar olsaydı",
-     "d": true,
-     "n": "Değişir: ius civile yabancıya uygulanmaz, ilişki ius gentium’a girer."
-    },
-    {
-     "x": "Köle yerine at devredilseydi",
-     "d": false,
-     "n": "Değişmez: iki taraf da vatandaş, at da res mancipi’dir."
-    },
-    {
-     "x": "İki taraf da yabancı olsaydı",
-     "d": true,
-     "n": "Değişir: yabancılar arasındaki ilişkiyi praetor peregrinus ius gentium’a göre çözer."
-    },
-    {
-     "x": "Yunan tüccar yerine MS 230’da yaşayan, imparatorlukta hür doğmuş bir Yunan olsaydı",
-     "d": false,
-     "n": "Değişmez: MS 212’den sonra hür halk vatandaştır."
-    }
-   ],
-   "tip": "degis"
   },
   {
    "id": "t9",
@@ -1785,82 +1078,161 @@
    ]
   },
   {
-   "id": "t10",
-   "yeni": 1,
-   "kaynak": "Ders notu · Praetor ve edictum",
-   "b": "b5",
-   "zor": 3,
-   "olay": "(A)’nın talebinin ius civile’de hiçbir dayanağı yok. Ama praetor ilişkiyi korunmaya değer buluyor.",
-   "s": "Praetor ne yapabilir?",
+   "id": "t15",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. final · 04.06.2015 · D/Y 5–8’den",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir arkadaşın magistraları anlatıyor. Hangi cümlesi yanlış?",
    "c": [
     {
-     "x": "Praetor hiçbir şey yapamaz; çünkü [[yalnız ius civile’nin tanıdığı davaları verebilir]]. (A) ancak halk meclisinden yeni bir kanun çıkmasını beklemelidir.",
+     "x": "Quaestor hazineyi ve vergiyi yönetir.",
      "d": false,
-     "n": "Praetor, hiçbir hukukta yeri olmayan ama korunmaya değer ilişkiye de dava verebilir."
+     "n": ""
     },
     {
-     "x": "Praetor bu ilişki için [[kanun çıkarır ve ius civile’ye yeni bir kural ekler]]. Bu kural bütün vatandaşları süresiz bağlar; sonraki praetorlar da onu değiştiremez.",
+     "x": "Magistralık şeref görevidir, ücreti yoktur.",
      "d": false,
-     "n": "Praetor kanun koyamaz; gücü iurisdictio’dan gelir ve beyannamesi bir yıl geçerlidir."
+     "n": ""
     },
     {
-     "x": "Praetor kanun koyamaz, ama iurisdictio yetkisiyle (A)’ya actio in factum verebilir. Dava tanıyınca ilişki korunur; ius honorarium fiilen böyle doğar.",
+     "x": "Imperium sahibi magistralar dictator, praetor ve censor’dur.",
      "d": true,
-     "n": "Tam puan: yetkinin kaynağı, aracı ve sonucu birlikte yazılmış."
+     "n": "Doğrusu consul, praetor ve dictator. Censor’un imperium’u yoktur."
+    },
+    {
+     "x": "Kanunları kaldırma yetkisi magistraya değil, halk meclisine aittir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t11",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. vize · 08.01.2020 · S8",
+   "b": "b10",
+   "zor": 1,
+   "olay": "",
+   "s": "Cumhuriyet devrinde aşağıdakilerden hangisi halk meclislerinin yetkisi değildir?",
+   "c": [
+    {
+     "x": "Kanun çıkarmak",
+     "d": false,
+     "n": "Yasama meclistedir."
+    },
+    {
+     "x": "Magistra seçmek",
+     "d": false,
+     "n": "Consul ve praetor meclisçe seçilir."
+    },
+    {
+     "x": "Özel hukuk uyuşmazlıklarını çözmek",
+     "d": true,
+     "n": "Bu iş praetorun ve yargıcındır; meclis yalnız ceza işinde provocatio’ya bakar."
+    },
+    {
+     "x": "Savaş ve barışa karar vermek",
+     "d": false,
+     "n": "Comitia centuriata’nın işidir."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t12",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. vize · 08.01.2020 · S5’ten",
+   "b": "b12",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "II yanlış: ius edicendi, imperium sahibi öteki magistralarda da vardır; aedilis curulis de beyanname yayımlar."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Magistra ancak görevi bitince hesap verir.",
+    "Beyanname yayımlama hakkı yalnız praetorundur.",
+    "Augustus, kendine yakın hukukçulara imparator adına cevap verme imtiyazı tanımıştır."
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 3,
+   "kaynak": "Ders notu · Cumhuriyetin sonu",
+   "b": "b11",
+   "zor": 2,
+   "olay": "",
+   "s": "Cumhuriyetin sona ermesinin ekonomik sebebi nedir?",
+   "c": [
+    {
+     "x": "Küçük çiftçi ucuz tahıl ve köle emeğiyle yarışamadı, toprağını bıraktı; [[senatus toprağı eşit dağıtınca]] büyük aileler orduyu ele geçirdi.",
+     "d": false,
+     "n": "Reform yapılmadı; Gracchus kardeşlerin girişimi engellendi."
+    },
+    {
+     "x": "Fethedilen yerlerden gelen ucuz tahıl ve köle emekli latifundium’lar küçük çiftçiyi batırdı; topraksız halk paralı orduya yöneldi, komutanlar iktidara yürüdü.",
+     "d": true,
+     "n": "Sebep, ara halka ve sonuç tam."
+    },
+    {
+     "x": "Pön savaşları kaybedilince [[vergi geliri kesildi]] ve devlet memurlarına ücret ödeyemedi; magistralar görevi bırakınca Augustus yönetimi üstlendi.",
+     "d": false,
+     "n": "Savaşlar kazanıldı; magistralara zaten ücret ödenmez."
     }
    ]
+  },
+  {
+   "id": "t14",
+   "yeni": 3,
+   "kaynak": "Ders notu · Siyasi devirler",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Bir metinde şu yazıyor: “Devleti iki consul yönetiyor, görevleri bir yıl; kanunu halk meclisi yapıyor.”",
+   "s": "Temel metinde dönem Cumhuriyettir. Şu değişikliklerde dönem değişir mi?",
+   "c": [
+    {
+     "x": "“Consuller var ama son sözü princeps söylüyor.”",
+     "d": true,
+     "n": "Principatus: kurumlar görünüşte sürer."
+    },
+    {
+     "x": "“İmparator efendi ve tanrı diye anılıyor, halk tebaa sayılıyor.”",
+     "d": true,
+     "n": "Dominatus."
+    },
+    {
+     "x": "“Savaşta bir dictator altı aylığına başa geçti.”",
+     "d": false,
+     "n": "Yine Cumhuriyet; dictator olağanüstü bir Cumhuriyet magistrasıdır."
+    }
+   ],
+   "tip": "degis"
   }
  ],
  "kartlar": [
-  {
-   "id": "k1",
-   "tur": "cikmis",
-   "kaynak": "Ara Sınav 25.01.2024 · S1",
-   "b": "b6",
-   "on": "Ius dicere nedir, hangi aşamada olur?",
-   "arka": [
-    "Praetorun hukuku söylemesi: taraflar, sebep, konu ve uygulanacak kuralı belirlemesi.",
-    "In iure aşamasında olur; ardından yargıç atanır, formula yazılır."
-   ],
-   "hatirla": "Praetor söyler, yargıç hükmeder."
-  },
-  {
-   "id": "k2",
-   "tur": "cikmis",
-   "kaynak": "Ara Sınav 25.01.2024 · S1",
-   "b": "b6",
-   "on": "Formula nedir, amacı ne?",
-   "arka": [
-    "Belirli söz kalıplarından oluşan yazılı dava programı.",
-    "Yargılamanın çerçevesini çizer, yargıcı karar vermekle görevlendirir.",
-    "“Sabitse mahkûm et, değilse akla.”"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k3",
-   "tur": "cikmis",
-   "kaynak": "Ara Sınav 25.01.2024 · S2",
-   "b": "b8",
-   "on": "Praetorlar neden yeni kural koydu?",
-   "arka": [
-    "Ius civile çağın koşullarına uymuyordu: yabancıya uygulanmıyor, katı şekilci.",
-    "Amaç hakkaniyet (aequitas)."
-   ],
-   "hatirla": "Yabancı yok, şekil çok."
-  },
-  {
-   "id": "k4",
-   "tur": "cikmis",
-   "kaynak": "Ara Sınav 25.01.2024 · S2",
-   "b": "b8",
-   "on": "“Praetor hukuku ius civile’yi düzeltir” cümlesine örnek ver.",
-   "arka": [
-    "Actio Publiciana in rem.",
-    "Praetor malikine, bazı hâllerde ius civile malikine karşı bile malı geri alma imkânı verir."
-   ],
-   "hatirla": "Corrigendi = Publiciana."
-  },
   {
    "id": "k5",
    "tur": "cikmis",
@@ -1910,80 +1282,6 @@
    "hatirla": ""
   },
   {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Ders notu · Genel tekrar 3",
-   "b": "b3",
-   "on": "12 Levha’yı üç cümlede anlat.",
-   "arka": [
-    "MÖ 451–450, decemviri, ilk yazılı hukuk.",
-    "Usulle başlar, teamülü bırakır.",
-    "Mancipatio ve in iure cessio’yu teyit eder; ilga edilmedi."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Ders notu · §3",
-   "b": "b4",
-   "on": "Lex perfecta, minus quam perfecta, imperfecta?",
-   "arka": [
-    "Batıl · geçerli + ceza · geçerli, yaptırım yok.",
-    "Lex Aelia Sentia · Lex Furia testamentaria · Lex Cincia."
-   ],
-   "hatirla": "Ölür, cezalanır, bir şey olmaz."
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Ders notu · §3",
-   "b": "b4",
-   "on": "Lex Canuleia ile Lex Hortensia ne getirdi?",
-   "arka": [
-    "Canuleia (MÖ 445): pleb–patricius evliliği (conubium).",
-    "Hortensia (MÖ 286): plebiscitum herkesi bağlar."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Ders notu · §4",
-   "b": "b5",
-   "on": "MS 130 neden önemli?",
-   "arka": [
-    "Hadrianus’un emriyle Salvius Iulianus edictum’u değişmez yaptı.",
-    "Hukuk yaratma imparatora geçti."
-   ],
-   "hatirla": "130: praetor hukuku donar."
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Ders notu · §4",
-   "b": "b5",
-   "on": "Edictum repentinum ve tralaticium?",
-   "arka": [
-    "Repentinum: görev içinde ani, ek beyanname.",
-    "Tralaticium: eskisinden aynen aktarılan kısım."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Ders notu · §8",
-   "b": "b7",
-   "on": "Ulpianus’un üç ilkesi?",
-   "arka": [
-    "Honeste vivere: dürüst yaşa.",
-    "Alterum non laedere: başkasına zarar verme.",
-    "Suum cuique tribuere: herkese hakkını ver."
-   ],
-   "hatirla": ""
-  },
-  {
    "id": "k15",
    "tur": "not",
    "kaynak": "Ders notu · §2",
@@ -2023,46 +1321,6 @@
    "hatirla": ""
   },
   {
-   "id": "k18",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b6",
-   "on": "Roma’nın üç yargılama usulü?",
-   "arka": [
-    "Legis actio: kanuni dava şekilleri",
-    "Formula: praetor dava programını yazar, yargıç karar verir",
-    "Cognitio extra ordinem: davaya maaşlı memur hâkim bakar"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ara Sınav 25.01.2024 · S2",
-   "b": "b8",
-   "tur": "cikmis",
-   "on": "D. 1.1.7.1 metnindeki üç fiil: yardım, tamamlama, düzeltme. Latinceleri?",
-   "arka": [
-    "Yardım: **adiuvandi**",
-    "Tamamlama: **supplendi**",
-    "Düzeltme: **corrigendi gratia**"
-   ],
-   "hatirla": "Kamu yararı için"
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Ius honorarium",
-   "b": "b8",
-   "tur": "not",
-   "on": "Praetor bir kişiyi ius civile maliki ya da mirasçısı yapabilir mi?",
-   "arka": [
-    "**Hayır.**",
-    "Dava, defi ve bonorum possessio gibi kendi araçlarıyla benzer sonuç yaratır."
-   ],
-   "hatirla": ""
-  },
-  {
    "id": "k21",
    "yeni": 1,
    "kaynak": "Ders notu · Cumhuriyet organları",
@@ -2077,29 +1335,204 @@
    "hatirla": ""
   },
   {
-   "id": "k22",
-   "yeni": 1,
-   "kaynak": "Ders notu · Eski hukuk",
-   "b": "b3",
+   "id": "k24",
    "tur": "not",
-   "on": "Örf ve âdet hangi üç şartla hukuk kuralı olur?",
+   "kaynak": "Ders notu · §1",
+   "b": "b9",
+   "on": "Roma hukuku bugün nasıl yaşıyor?",
    "arka": [
-    "Uzun süre **tekrarlanma**",
-    "**Zorunluluk fikri** (opinio necessitatis)",
-    "**Müeyyide**"
+    "Doğrudan uygulanmaz; Kara Avrupası kanunları aracılığıyla dolaylı yaşar.",
+    "İktibas, kuralın yanında düşünce tarzının ve metodun alınmasıdır."
    ],
    "hatirla": ""
   },
   {
-   "id": "k23",
-   "yeni": 1,
-   "kaynak": "Ders notu · 12 Levha",
-   "b": "b3",
+   "id": "k25",
    "tur": "not",
-   "on": "12 Levha mancipatio’yu kurdu mu, sonradan ilga edildi mi?",
+   "kaynak": "Ders notu · §1",
+   "b": "b9",
+   "on": "Hasarın geçişinde İsviçre BK ile BGB farkı?",
    "arka": [
-    "Kurmadı; var olan işlemi **teyit etti**.",
-    "Açıkça **ilga edilmedi**."
+    "İsviçre BK Roma’ya sadık: hasar alıcıya geçer.",
+    "BGB: hasar teslimle geçer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "yeni": 3,
+   "kaynak": "Pratik kitabı · Olay 17, S1",
+   "b": "b2",
+   "tur": "kitap",
+   "on": "Censor’un üç işi ve görev süresi?",
+   "arka": [
+    "Nüfus ve servet sayımı, ahlak denetimi, senatus listesi",
+    "Beş yılda bir gelir, işini **18 ayda** bitirir; imperium’u yoktur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "yeni": 3,
+   "kaynak": "Pratik kitabı · Olay 40, S2 · cevabı ders notundan",
+   "b": "b2",
+   "tur": "kitap",
+   "on": "Aedilis curulis hukuka ne kattı?",
+   "arka": [
+    "Pazardaki satışta **ayıptan sorumluluğu** beyannamesiyle getirdi",
+    "Bu kural ius honorarium’a girer"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · yılı yazılı değil",
+   "b": "b2",
+   "tur": "cikmis",
+   "on": "Dictator’u kim belirler, ne kadar kalır?",
+   "arka": [
+    "**Consul** tayin eder, meclis seçmez",
+    "En çok **altı ay**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · yılı yazılı değil",
+   "b": "b1",
+   "tur": "cikmis",
+   "on": "Roma toplumunu küçükten büyüğe sırala.",
+   "arka": [
+    "gens, curia, tribus, civitas"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. final · 04.06.2015 · D/Y 5",
+   "b": "b1",
+   "tur": "cikmis",
+   "on": "Magistra, senatus ve meclis hangi devirde en uyumlu çalıştı?",
+   "arka": [
+    "**Cumhuriyette**; İlk İmparatorlukta denge princeps lehine bozuldu"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "yeni": 3,
+   "kaynak": "Ders notu · Krallık",
+   "b": "b1",
+   "tur": "not",
+   "on": "Kral halefini göstermeden ölürse?",
+   "arka": [
+    "Senatus üyeleri sırayla **interrex** olur",
+    "Kral ömür boyu görev yapan tek magistradır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "yeni": 3,
+   "kaynak": "Ders notu · Senatus",
+   "b": "b10",
+   "tur": "not",
+   "on": "Senatus kararı hangi devirde ne değer taşır?",
+   "arka": [
+    "Cumhuriyet: hukuken **istişari**, fiilen ağır",
+    "İlk İmparatorluk: **kanun gücünde**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "yeni": 3,
+   "kaynak": "Ders notu · Halk meclisleri",
+   "b": "b10",
+   "tur": "not",
+   "on": "Provocatio ad populum nedir?",
+   "arka": [
+    "Ölüm, kırbaç ya da ağır para cezası alan vatandaşın **halk meclisine başvurması**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k34",
+   "yeni": 3,
+   "kaynak": "Ders notu · Halk meclisleri",
+   "b": "b10",
+   "tur": "not",
+   "on": "Plebiscitum nerede doğar?",
+   "arka": [
+    "**Concilia plebis**’te; meclisi tribunus plebis toplar",
+    "MÖ 286’da Lex Hortensia ile bütün halkı bağlar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k35",
+   "yeni": 3,
+   "kaynak": "Ders notu · Cumhuriyetin sonu",
+   "b": "b11",
+   "tur": "not",
+   "on": "Latifundium ve proletarius ne demek?",
+   "arka": [
+    "**Latifundium**: köle emeğiyle işletilen büyük arazi",
+    "**Proletarius**: toprağını yitirip Roma’ya göçen yoksul vatandaş"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "yeni": 3,
+   "kaynak": "Ders notu · İlk İmparatorluk",
+   "b": "b12",
+   "tur": "not",
+   "on": "Tribunicia potestas princeps’e ne sağlar?",
+   "arka": [
+    "Dokunulmazlık, meclisi ve senatusu toplama, **veto**",
+    "Imperium proconsulare ise ordu ve eyalet komutası verir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k37",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru derlemesi · açık uçlu 26",
+   "b": "b12",
+   "tur": "cikmis",
+   "on": "Pax Romana nedir?",
+   "arka": [
+    "İlk İmparatorluğun **ilk iki yüzyılındaki** barış ve istikrar dönemi",
+    "Halefiyet krizleriyle bozuldu; 235–284 en kanlı devirdir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k38",
+   "yeni": 3,
+   "kaynak": "Ders notu · Son İmparatorluk",
+   "b": "b13",
+   "tur": "not",
+   "on": "Diocletianus’un narh kanunu neden tutmadı?",
+   "arka": [
+    "Üretimi artırma imkânı yoktu; mallar piyasadan **kayboldu**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k39",
+   "yeni": 3,
+   "kaynak": "Ders notu · Son İmparatorluk",
+   "b": "b13",
+   "tur": "not",
+   "on": "395, 476 ve 565’te ne oldu?",
+   "arka": [
+    "395: imparatorluk ikiye bölündü · 476: Batı yıkıldı",
+    "565: Iustinianus öldü; Romanistler devri burada bitirir"
    ],
    "hatirla": ""
   }

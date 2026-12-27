@@ -1,0 +1,1254 @@
+{
+ "id": "d9",
+ "isinma": {
+  "kanca": {
+   "b": "On üç yaşında, zengin ve tek başına alışverişte",
+   "x": "On üç yaşındaki yetim Carus kuyumcudan değerli bir yüzük alıyor, parasını ödemeden eve götürüyor. Kuyumcu parayı istiyor, Carus “ben çocuğum” diyor. Kuyumcu yüzüğü istiyor, Carus onu da vermek istemiyor. Hukuk ikisini birden koruyabilir mi?",
+   "c": "İşlem topaldır: çocuk borçlanmaz, ama kazandığını bedelsiz de tutamaz; satıcının defi ve sebepsiz zenginleşme davası vardır."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Olayda bir kişi görünce",
+   "adim": [
+    {
+     "s": "Hür mü?",
+     "e": "devam",
+     "h": "Köle: hak ehliyeti yok"
+    },
+    {
+     "s": "Roma vatandaşı mı?",
+     "e": "devam",
+     "h": "Romalılara özgü hakları kazanamaz"
+    },
+    {
+     "s": "Sui iuris mi?",
+     "e": "Hak ehliyeti var; devam",
+     "h": "Alieni iuris: kazandığı aile reisinin"
+    },
+    {
+     "s": "7 yaşını doldurmuş mu?",
+     "e": "devam",
+     "h": "Infans: işlem batıl, vasi yapar"
+    },
+    {
+     "s": "14 (kız 12) yaşını doldurmuş mu?",
+     "e": "devam",
+     "h": "Yalnız kazandırıcı işlem; auctoritas gerek"
+    },
+    {
+     "s": "25 yaşını doldurmuş, aklı yerinde, müsrif değil mi?",
+     "e": "Tam ehliyet",
+     "h": "Kayyım; kadınsa vasi"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "13 yaşındaki yetime amcası para bağışlıyor. Vasi yok. Geçerli mi?",
+    "o": [
+     "Evet, yalnız kazanıyor",
+     "Hayır, 14 yaşında değil",
+     "Hayır, vasi şart",
+     "Yalnız praetor onaylarsa"
+    ],
+    "a": 0,
+    "x": "7–14 arası küçük yalnız kazandırıcı işlemi tek başına yapar.",
+    "b": "b5"
+   },
+   {
+    "id": "w6",
+    "t": "sira",
+    "s": "Vasi nasıl bulunur? Önceliğe göre diz",
+    "o": [
+     "Vasiyetnameyle atanan",
+     "En yakın agnat",
+     "Magistranın atadığı"
+    ],
+    "x": "Testamentarius, legitimus, dativus.",
+    "b": "b7"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Akıl hastası, mahkeme onu kısıtlayana kadar geçerli işlem yapar.",
+    "d": false,
+    "x": "Furiosus kendiliğinden ehliyetsizdir. Karar gereken kişi müsriftir.",
+    "b": "b6"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Akıl hastası",
+     "Müsrif",
+     "20 yaşındaki genç",
+     "8 yaşındaki yetim"
+    ],
+    "a": 3,
+    "x": "İlk üçüne kayyım, çocuğa vasi verilir.",
+    "b": "b7"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Çocuk vasisiz bir yüzük alıyor. Bedeli ödemiyor ama yüzüğü istiyor. Satıcı ne yapar?",
+    "o": [
+     "Mecburen verir",
+     "Hile defi ileri sürer",
+     "Çocuğu köle yapar",
+     "Hiçbir şey, akit tam geçerli"
+    ],
+    "a": 1,
+    "x": "Topal muamelede çocuk borçlanmaz; satıcı da exceptio doli ile ifadan kaçınır.",
+    "b": "b6"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b3",
+   "ad": "Patria potestas ve peculium",
+   "k": [
+    11
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Dar anlamda familia, pater familias ile hâkimiyeti altındakilerdir; malvarlığı yalnız pater familias’tadır ve hâkimiyet ölümüne kadar sürer.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Patria potestas ile velayet",
+     "sol": "Patria potestas",
+     "sag": "Velayet",
+     "sat": [
+      [
+       "Kimin yararına",
+       "Aile reisinin hakkı",
+       "Çocuğun yararına"
+      ],
+      [
+       "Ne zaman biter",
+       "Reisin ölümüyle",
+       "Ergenlikle"
+      ],
+      [
+       "Yaşın etkisi",
+       "Yok",
+       "Belirleyici"
+      ],
+      [
+       "Mallar",
+       "Reise ait",
+       "Çocuğa ait"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "_Ius vitae et necis_ (hayat ve ölüm yetkisi) **Constantinus** ile kalktı.",
+      "**Giriş**: doğum, **adrogatio** (sui iuris’in evlat edinilmesi), **adoptio** (alieni iuris’in), legitimatio.",
+      "**Çıkış**: ölüm, capitis deminutio, **emancipatio** (üç kez mancipatio; 12 Levha’nın “üç kez satılan oğul babadan kurtulur” hükmünden).",
+      "**Agnatio**: aynı hâkimiyete dayanan, erkek tarafından hukuki hısımlık. **Cognatio**: kan hısımlığı; praetor ve Iustinianus ile öne çıktı."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Peculium",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "profecticium",
+       "Babanın ayırdığı; mülkiyet **babada**"
+      ],
+      [
+       "castrense",
+       "Askerlikte kazanılan; evladın kendi malı gibi"
+      ],
+      [
+       "quasi castrense",
+       "Devlet ve kilise hizmetinde kazanılan"
+      ],
+      [
+       "adventicium",
+       "Anneden ve başkalarından gelen"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Adrogatio ile adoptio: ilkinde evlat edinilen zaten bir aile reisidir (sui iuris), ikincisinde başka birinin evladıdır."
+   ],
+   "kanca": "Profecticium pederden, castrense kışladan.",
+   "sinav": "Genel tekrar sorusu: “Patria potestas’ın içeriği ve sona erme hâlleri.”",
+   "yokla": {
+    "q": "Emancipatio nasıl yapılır?",
+    "c": "Üç kez mancipatio ile."
+   },
+   "notlar": [
+    {
+     "p": "roma-r8",
+     "ad": "Roma ailesi ve patria potestas"
+    },
+    {
+     "p": "roma-h2",
+     "ad": "Okul pratiği: 23 kişinin hak ehliyeti"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Familia** geniş anlamda kişiler, köleler ve malların tümüdür; dar anlamda (_proprio iure_) aile reisi ve ona bağlı hür kişilerdir. Hâkimiyetin adı kişiye göre değişir: çocuk üzerinde **patria potestas**, karı üzerinde **manus**, köle üzerinde **dominium**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Adrogatio",
+      "Adoptio"
+     ],
+     "sat": [
+      [
+       "Evlat edinilen",
+       "**Sui iuris**; malı ve kendi evlatları da yeni aileye geçer",
+       "**Alieni iuris**; yalnız kendisi geçer"
+      ],
+      [
+       "Usul",
+       "_Comitia curiata_ önünde, rahiplerin incelemesiyle; sonra imparator onayı",
+       "**Mancipatio**’lar + in iure cessio"
+      ],
+      [
+       "Sonuç",
+       "Hak ehliyetini **yitirir**",
+       "Yine alieni iuris’tir"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Iustinianus** adoptio’yu resmî makama beyana indirdi; en az **18 yaş farkı** aradı (evlat edinme tabiatı taklit eder); çocuklarını kaybetmiş **kadına** da izin verdi. Çocuğun eski ailesiyle bağı artık kural olarak kopmaz. Bugünkü evlat edinme bu biçimden gelir."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Emancipatio adım adım",
+     "adim": [
+      {
+       "b": "1. mancipatio",
+       "x": "Baba güvendiği kişiye devreder; o azat eder, oğul babaya döner"
+      },
+      {
+       "b": "2. mancipatio",
+       "x": "Aynısı tekrarlanır"
+      },
+      {
+       "b": "3. mancipatio",
+       "x": "Baba hâkimiyeti kesin biter"
+      },
+      {
+       "b": "Geri devir",
+       "x": "Devralan oğlu eski babaya verir"
+      },
+      {
+       "b": "Son azat",
+       "x": "Oğul sui iuris olur"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kız ve torun için **bir** mancipatio ve bir azat yeter. Iustinianus’ta makam önünde beyan yeterlidir. Çocuk hak ehliyeti kazanır, ama aileden çıkmak yine de **capitis deminutio minima**’dır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Peculium",
+      "Hukuki durumu"
+     ],
+     "sat": [
+      [
+       "profecticium",
+       "Mülkiyet babada; baba evladın borçlarından **peculium kadar** sorumlu"
+      ],
+      [
+       "castrense",
+       "Evlat vasiyetle bile tasarruf eder; vasiyetsiz ölürse babaya kalır"
+      ],
+      [
+       "adventicium",
+       "Mülkiyet **evlatta**, faydalanma ve idare babada"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "**Agnatio** testi: Dede sağ olsaydı ikisi de onun hâkimiyetinde olur muydu? Oğulun çocuğu: evet, agnat. **Kızın çocuğu**: hayır, o kendi babasının hâkimiyetindedir; yalnız **cognat**’tır."
+    },
+    {
+     "t": "p",
+     "x": "Evlilikte en erken **7.**, en geç **10. ayda** doğan çocuk evlilik içi sayılır. _Legitimatio_: evlilik dışı birliktelikte (**concubinatus**) doğan çocuk, ana babanın sonradan evlenmesiyle ya da imparator kararıyla düzelir. Baba ölünce çocukları sui iuris olur, **torunlar** ise kendi babalarının hâkimiyetine girer."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olayda yazan",
+      "Hâkim kim?",
+      "Durum"
+     ],
+     "sat": [
+      [
+       "Baba sağ",
+       "Baba (dede de sağsa **dede**)",
+       "Alieni iuris"
+      ],
+      [
+       "Baba ölmüş, dede sağ",
+       "**Dede**",
+       "Alieni iuris"
+      ],
+      [
+       "Dede ölmüş, baba sağ",
+       "**Baba**",
+       "Alieni iuris"
+      ],
+      [
+       "İkisi de ölmüş",
+       "Kimse; bebek bile olsa",
+       "**Sui iuris**"
+      ],
+      [
+       "Evlilik dışı doğmuş",
+       "Kimse; ananın potestas’ı olmaz",
+       "**Sui iuris**"
+      ],
+      [
+       "Emancipatio ile çıkmış",
+       "Kimse; baba sağ olsa da",
+       "**Sui iuris**"
+      ],
+      [
+       "Adrogatio ile evlat edinilmiş",
+       "Evlat edinen",
+       "Alieni iuris"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Fiil ehliyeti: yaş grupları",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Fiil ehliyeti hakları kendi fiilleriyle kullanabilmektir; yaş, temyiz kudreti, israf ve cinsiyetten etkilenir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Yaş",
+      "Durum",
+      "Ne yapabilir?"
+     ],
+     "sat": [
+      [
+       "**Infans** (0–7)",
+       "Ehliyet yok",
+       "Hiçbir işlem; auctoritas da kurtarmaz, işlemi **vasi** yapar"
+      ],
+      [
+       "**Impubes infantia maior** (7–14 E, 7–12 K)",
+       "Sınırlı",
+       "Tek başına yalnız **kazandırıcı** işlem; borçlandırıcı ve tasarruf için **auctoritas**"
+      ],
+      [
+       "**Puberes minores** (14–25)",
+       "Tam ama korunur",
+       "**Lex Plaetoria**; sonra kayyımın **consensus**’u"
+      ],
+      [
+       "**25 ve üstü**",
+       "Tam",
+       "Akıl hastası ya da müsrif değilse her işlem"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ergenlik: erkek **14** (Proculianus görüşü), kız **12**. **Venia aetatis** (Constantinus): erkek **20**, kız **18** yaşında erken ehliyet; bugünkü karşılığı TMK 12."
+    },
+    {
+     "t": "p",
+     "x": "**Lex Plaetoria** (MÖ II. yy) aldatılan 14–25 yaşındakine üç araç verir: _exceptio legis Plaetoriae_, _in integrum restitutio_, _actio legis Plaetoriae_."
+    },
+    {
+     "t": "fig",
+     "p": "roma-r11",
+     "id": "rn025",
+     "cap": "Yaş grupları"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TMK 12",
+     "b": "Venia aetatis’in bugünkü karşılığı",
+     "x": "Küçük, mahkeme kararıyla ergin kılınabilir."
+    }
+   ],
+   "karistirma": [
+    "13 yaşındaki için “impubes” demek eksiktir (0–14’ü kapsar); doğru ad impubes infantia maior’dur."
+   ],
+   "kanca": "7 – 14 – 25: hiç, yalnız kazan, korunarak yap.",
+   "sinav": "2018 vizesinde yaş grubunun Latince adı boşluk olarak soruldu.",
+   "yokla": {
+    "q": "13 yaşındaki çocuk tek başına bağış kabul edebilir mi?",
+    "c": "Evet; yalnız kazandırıcı işlemdir."
+   },
+   "notlar": [
+    {
+     "p": "roma-r11",
+     "ad": "Fiil ehliyeti"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Hak ehliyeti",
+      "Fiil ehliyeti"
+     ],
+     "sat": [
+      [
+       "Nitelik",
+       "**Statik**: sahip olma",
+       "**Aktif**: kendi fiiliyle sonuç yaratma"
+      ],
+      [
+       "İki yaşındaki sui iuris",
+       "Var; mirasçı olur",
+       "Yok"
+      ],
+      [
+       "Kazanılması",
+       "Doğumla",
+       "Yaşla, **aşama aşama**"
+      ],
+      [
+       "Kölede",
+       "Yok",
+       "Şartları varsa **olabilir**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fiil ehliyetinin iki alt türü: **hukuki muamele ehliyeti** ve **haksız fiil ehliyeti**. Eksiklik özellikle sui iuris’te önemlidir, çünkü korunacak malı olan odur."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Infans**: şekilci sözleri söyleyemeyen (_qui fari non possunt_). Gaius onu akıl hastasına benzetir. Haksız fiilden sorumlu değildir; ama **haberci** (nuntius) olabilir, çünkü ilettiği irade kendisinin değildir. Yedi yaş, Iustinianus’ta kesin sınır oldu.",
+      "**Impubes infantia maior**: evlenemez, vasiyetname yapamaz. Stipulatio ile **alacaklı** olabilir, sahipsiz malı kazanabilir. Haksız fiilde, kötülüğü anlayacak olgunluktaysa (**doli capax**) sorumludur.",
+      "**Minor**: başta tam ehliyetliydi. Karşı taraf lex Plaetoria davasından çekinip onunla iş yapmaz oldu; genç bu yüzden **kendisi kayyım istemeye** başladı. Koruma kanunu böylece kayyımlığı doğurdu."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Lex Plaetoria aracı",
+      "Ne sağlar?"
+     ],
+     "sat": [
+      [
+       "_exceptio legis Plaetoriae_",
+       "Dava edilen genç ifadan **kaçınır**"
+      ],
+      [
+       "_in integrum restitutio_",
+       "İşlem **hiç yapılmamış** sayılır"
+      ],
+      [
+       "_actio legis Plaetoriae_",
+       "Aldatana karşı **ceza** davası"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Şekil notu:** Roma’da şekil kural, bugün istisnadır (TBK 12). **Geçerlilik şekline** (stipulatio sözleri) uyulmazsa işlem geçersizdir; **ispat şekli** (sonradan düzenlenen belge) eksikse işlem geçerlidir, yalnız ispat güçleşir."
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Topal muamele, akıl hastası, müsrif",
+   "k": [
+    12
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Küçüğün auctoritas olmadan yaptığı iki taraflı akit topaldır (negotium claudicans): küçük alacak kazanır, borç altına girmez.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Topal satış nasıl işler?",
+     "adim": [
+      {
+       "b": "Küçük satın alır",
+       "x": "Auctoritas yok"
+      },
+      {
+       "b": "Kazandırıcı kısım geçerli",
+       "x": "Alacağı doğar"
+      },
+      {
+       "b": "Borçlandırıcı kısım geçersiz",
+       "x": "Bedel borcu doğmaz"
+      },
+      {
+       "b": "Satıcının savunması",
+       "x": "Bedelsiz isterse: exceptio doli"
+      },
+      {
+       "b": "Satıcı teslim ettiyse",
+       "x": "Condictio: sebepsiz zenginleşme"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kişi",
+      "Ne zaman ehliyetsiz?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Akıl hastası (**furiosus**)",
+       "**Kendiliğinden** (_ipso iure_)",
+       "İşlemi **batıl**"
+      ],
+      [
+       "Müsrif (**prodigus**)",
+       "Ancak **hacirle**",
+       "Hakkın kötüye kullanılması düşüncesi (Gai. 1,53)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Dava sonucunu iki ihtimalle yaz: mal **teslim edilmediyse** satıcı **exceptio doli generalis** ile kaçınır; **teslim edildiyse** satıcı **condictio** ile geri ister."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Infans’ın işlemi topal değil batıldır; topal muamele 7–14 yaş arasındadır.",
+    "Kaynakta “negotium claudians” yazımı geçer; doğrusu “negotium claudicans”tır."
+   ],
+   "kanca": "Topal: bir ayağı (alacak) basar, öteki (borç) basmaz.",
+   "sinav": "2018 vizesi: 13 yaşındaki Andronicus’un şarap alımı.",
+   "yokla": {
+    "q": "Satıcı topal akitte malı teslim ettiyse hangi davayı açar?",
+    "c": "Condictio (sebepsiz zenginleşme)."
+   },
+   "notlar": [
+    {
+     "p": "roma-r11",
+     "ad": "Topal muamele, akıl hastası, müsrif"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "ornek",
+     "x": "12 yaşındaki sui iuris Gaius, vasisi olmadan atını sattı. **Bedeli isteyebilir**, ama atı teslim borcu yoktur. _Actio venditi_ açarsa alıcı **exceptio doli** der: “önce atı ver.” Akdin kaderi küçüğün elindedir. Alıcı bedeli önceden ödediyse, **Antoninus Pius**’un emirnamesine göre parayı sebepsiz zenginleşme davasıyla geri alır."
+    },
+    {
+     "t": "p",
+     "x": "Bugün “topal muamele” yoktur, işlem **askıdadır**; yine de küçük bağlanmaz, karşı taraf bağlıdır (TMK 16). Adı müşterek hukukta verildi."
+    },
+    {
+     "t": "p",
+     "x": "**Auctoritas neden izin ya da icazet değildir?** Vasi işleme **bizzat katılıp** küçüğün iradesini tamamlar. Mektupla izin verir ya da sonradan onaylarsa işlem hüküm doğurmaz. Kayyımın consensus’u ise önce de sonra da verilebilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Akıl hastası",
+      "Müsrif"
+     ],
+     "sat": [
+      [
+       "Hacir kararı",
+       "**Gerekmez**",
+       "Magistra kararı **gerekir**"
+      ],
+      [
+       "İşlem ehliyeti",
+       "Hiç yok",
+       "Kazandırıcı işlem **geçerli**; azaltan ve borçlandıran için consensus"
+      ],
+      [
+       "Haksız fiil",
+       "**Sorumsuz**",
+       "**Sorumlu**"
+      ],
+      [
+       "Kayyımın alanı",
+       "Şahıs + malvarlığı",
+       "Yalnız malvarlığı"
+      ],
+      [
+       "Sona erme",
+       "İyileşince kendiliğinden",
+       "Doğru davranışa dönünce; karar kalkınca"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Aklı ara sıra yerine gelen hastanın o andaki işlemi bazen **geçerli** sayılırdı. Müsrifin kısıtlanması bireyi değil **aileyi** korur; Gai. 1,53 bu yüzden önemlidir: hakkın kötüye kullanılmasını (**TMK 2**) Roma’da açıklayan nadir metinlerdendir. Aynı düşünce: _expedit rei publicae, ne quis re sua male utatur_, kimsenin malını kötü kullanmamasında toplumun yararı vardır."
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Vasi (tutela) ve kayyım (cura)",
+   "k": [
+    13
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Vasi sui iuris impubes’e ve sui iuris kadına, kayyım akıl hastasına, müsrife ve 14–25 yaşındakilere verilir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Vasi ile kayyım",
+     "sol": "Vasi (tutor)",
+     "sag": "Kayyım (curator)",
+     "sat": [
+      [
+       "Kime",
+       "Impubes, kadın",
+       "Akıl hastası, müsrif, 14–25"
+      ],
+      [
+       "Amaç",
+       "Kişiyi korumak",
+       "Malvarlığını korumak"
+      ],
+      [
+       "Katılımı",
+       "Auctoritas",
+       "Consensus"
+      ],
+      [
+       "Ne zaman",
+       "İşlem sırasında, hazır bulunarak",
+       "Önce ya da sonra"
+      ],
+      [
+       "Kaynak",
+       "testamentarius, legitimus, dativus",
+       "12 Levha: furiosi, prodigi; lex Plaetoria: minorum"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Vasi sırası: **testamentarius** (vasiyetname) → **legitimus** (en yakın **agnat**) → **dativus** (magistra). Kabul **zorunlu**; muafiyet sebepleri _excusationes_. Kadın kural olarak postklasik devirden itibaren vasi olabilir.",
+      "Vasi **domini loco** (malik gibi) tasarruf eder; envanter çıkarır, _cautio rem pupilli salvam fore_ teminatı verir.",
+      "Iustinianus’ta vesayet _quasi contractus_: **actio tutelae directa** (küçük vasiye), **contraria** (vasi küçüğe).",
+      "Temsil: vasi **vasıtalı** temsil eder, sonuç önce ona doğar. 7–14 yaşta küçük işlemi kendisi yapar, vasi auctoritas verir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kurum, **aile yararından** küçüğün korunmasına ve kamu görevine evrildi."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Alieni iuris’e vasi atanmaz; onun başında zaten pater familias vardır.",
+    "Auctoritas sonradan verilemez; consensus verilebilir."
+   ],
+   "kanca": "Vasi kişilere, kayyım mallara verilir.",
+   "sinav": "2018 vizesinin iki öğretiminde de boşluk olarak soruldu.",
+   "yokla": {
+    "q": "21 yaşındaki sui iuris’in işlemine kim, nasıl katılır?",
+    "c": "Kayyım, consensus ile; önce ya da sonra verebilir."
+   },
+   "notlar": [
+    {
+     "p": "roma-r9",
+     "ad": "Vesayet ve kayyımlık"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Vesayetin üç aşaması:** (1) Eski devirde vasi, küçüğün mirasçısı olacak **agnat**’tır; kendi gelecekteki malını korur. (2) Cumhuriyetten itibaren **küçüğün** korunması öne çıkar. (3) Vesayet devletin denetlediği **kamu görevi** olur; Marcus Aurelius bu iş için ayrı bir praetorluk kurdu. Vasinin hakkı da patria potestas’a benzeyen bir hâkimiyetten eğitme ve koruma görevine döndü."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Mazeretler** (_excusationes_): yaş küçüklüğü, akıl hastalığı, sağır-dilsizlik, **çok çocuk**, kamu hizmeti, askerlik.",
+      "**Yasaklar**: vasi küçüğün malını **bağışlayamaz**; Milattan sonra taşınmazını da **satamaz**. Parayı gelir getiren işe yatırır.",
+      "**Sorumluluk**: klasikte her kusurdan; Iustinianus’ta hafif ihmalde kendi işlerinde gösterdiği özen aranır. _Actio tutelae_’de mahkûm olan vasi **infamis** olur."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Davası",
+      "Kim, ne ister?"
+     ],
+     "sat": [
+      [
+       "**actio tutelae directa**",
+       "Küçük; kötü idareden doğan zararı"
+      ],
+      [
+       "**actio tutelae contraria**",
+       "Vasi; yaptığı masrafları ve girdiği borçlardan kurtarılmayı"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Vasi, 5 yaşındaki küçüğe ev alacak: işlemi kendi adına yapar, ev **önce vasinin** olur, küçük ergen olunca ona devreder (**vasıtalı temsil**). Kestirme yol: işleme küçüğün **kölesini** sokmak; kölenin kazandığı doğrudan sahibinindir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kayyımlık",
+      "Kime, nasıl?",
+      "Özelliği"
+     ],
+     "sat": [
+      [
+       "**Cura furiosi**",
+       "Sui iuris akıl hastası; en yakın agnat (12 Levha)",
+       "Bütün işlemleri kayyım yapar"
+      ],
+      [
+       "**Cura prodigi**",
+       "Hacir kararından sonra en yakın agnat",
+       "12 Levha yeni kural getirmedi, **teamülü** benimsedi"
+      ],
+      [
+       "**Cura minorum**",
+       "14–25; gencin **kendi başvurusuyla**",
+       "Zamanla malı da yönetti; iradesine karşı atanmaz"
+      ],
+      [
+       "Diğer",
+       "Gaip, cenin, sürekli hasta, sağır-dilsiz, esirin malı, boş tereke",
+       "Praetor atar"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kayyım ile akıl hastası ya da genç arasındaki hesap **vekâletsiz iş görme** (_negotiorum gestio_) kurallarıyla görülür. Bugün farklıdır: müsrife ve akıl hastasına kayyım değil **vasi** atanır (TMK 405, 406)."
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1, S2–S3",
+   "b": "b5",
+   "baslik": "Altı yaşındaki alıcı",
+   "olay": "Iustinianus döneminde altı yaşındaki Romalı sui iuris Amulius, köle pazarında Stichus’u 100 as karşılığında satın almak için köle taciriyle el sıkışır. İki gün sonra ergin ağabeyi Lucius köleyi teslim alır.",
+   "sorular": [
+    {
+     "s": "Sözleşme geçerli midir?",
+     "kural": "0–7 yaş grubu infans’tır; hiçbir işlem yapamaz, auctoritas da kurtarmaz.",
+     "uygula": "Amulius altı yaşındadır.",
+     "sonuc": "Satış geçersizdir; Amulius infans’tır.",
+     "dikkat": "Üstün yetenekli ya da sui iuris olması sonucu değiştirmez."
+    },
+    {
+     "s": "Amulius’un işlemlerini kim yapar?",
+     "kural": "Infans adına işlemi vasi doğrudan yapar; vasiyetname yoksa vasi en yakın agnattır.",
+     "uygula": "Amulius sui iuris olduğundan başında pater familias yoktur.",
+     "sonuc": "Vasi (tutor) yapar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "6 yaş → infans → batıl → işi vasi yapar."
+  },
+  {
+   "id": "h2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 3, S5–S10",
+   "b": "b6",
+   "baslik": "13 yaşındaki şarap alıcısı",
+   "olay": "13 yaşındaki Roma vatandaşı alieni iuris Andronicus, 27 yaşındaki pater familias şarap taciri Paulus ile iki amfora Falernum şarabının 100 as karşılığında devri konusunda anlaşır ve amforaları teslim alır. 100 as bir hafta sonra ödenecektir.",
+   "sorular": [
+    {
+     "s": "Andronicus’un hak ehliyeti var mıdır?",
+     "kural": "Hür, Romalı ve sui iuris olmak gerekir.",
+     "uygula": "Andronicus alieni iuris’tir.",
+     "sonuc": "Yoktur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Hangi yaş grubundadır, tek başına ne yapabilir?",
+     "kural": "7–14: impubes infantia maior. Karşılıksız kazandırma serbest; borçlandırıcı ve tasarruf işlemi yasak.",
+     "uygula": "13 yaşında, tek başına satış yapmıştır.",
+     "sonuc": "Alacak kazanır, borç altına girmez; borçlandırıcı kısım geçersizdir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Bu sözleşmeye ne denir, şarap verilmemiş olsaydı Paulus ne yapardı?",
+     "kural": "Topal muamele (negotium claudicans). Bedel ödemeden mal istemeye karşı exceptio doli generalis.",
+     "uygula": "Andronicus kendi borcunu ifa etmeden amforaları istemektedir.",
+     "sonuc": "Paulus genel hile defiyle ifadan kaçınır.",
+     "dikkat": "Mal teslim edilmişse yol condictio’dur."
+    },
+    {
+     "s": "Sui iuris olsaydı, ayrıca 21 yaşında olsaydı?",
+     "kural": "Impubes’e vasi (auctoritas), 14–25’e kayyım (consensus).",
+     "uygula": "13 yaşında: vasi işlem sırasında hazır bulunur. 21 yaşında: kayyımın onayı yeter.",
+     "sonuc": "Vasi + auctoritas; kayyım + consensus.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "13: alır ama borçlanmaz."
+  },
+  {
+   "id": "h6",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 19",
+   "b": "b6",
+   "baslik": "13 yaşındaki Carus’un yüzüğü",
+   "olay": "30 yaşındaki sui iuris Septimus, 13 yaşındaki sui iuris Carus’a bağışlama sebebiyle stipulatio ile 1500 sestertius vaat eder ve öder. Carus, vasisi yanında olmadan kuyumcu Marcus’tan altın yüzük satın alır.",
+   "sorular": [
+    {
+     "s": "Septimus–Carus stipulatio’su geçerli mi?",
+     "kural": "7–14 yaşındaki küçük yalnız lehine olan işlemi tek başına yapar.",
+     "uygula": "Carus yalnız alacak kazanır, borçlanan Septimus’tur.",
+     "sonuc": "Geçerlidir; ödemeyi de kabul edebilir.",
+     "dikkat": "Carus 6 yaşında olsaydı geçersizdi: infans gereken sözleri söyleyemez."
+    },
+    {
+     "s": "Yüzük satışı geçerli mi?",
+     "kural": "Auctoritas olmadan yapılan iki taraflı akit topaldır.",
+     "uygula": "Carus alacak kazanır, bedel borcu doğmaz.",
+     "sonuc": "Topal muameledir. Marcus’a karşı actio empti açılırsa exceptio doli; yüzük verildiyse condictio.",
+     "dikkat": ""
+    },
+    {
+     "s": "Carus 17 yaşında olsaydı?",
+     "kural": "MÖ II. yy’dan önce tam ehliyetli; sonra lex Plaetoria ve kayyım.",
+     "uygula": "17 yaş, 14–25 grubundadır.",
+     "sonuc": "Lex Plaetoria sonrası dönemde kayyımın onayı aranır; aldatılırsa defi, eski hâle iade ve ceza davası vardır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Bağış tamam, satış topal."
+  },
+  {
+   "id": "h8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Genel tekrar 13",
+   "b": "b7",
+   "tur": "not",
+   "baslik": "Vasi ile kayyım",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Vesayet ile kayyımlığı karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Vasi (tutela)",
+       "Kayyım (cura)"
+      ],
+      "sat": [
+       [
+        "Kime?",
+        "Sui iuris impubes, sui iuris kadın",
+        "Akıl hastası, müsrif, 14–25 yaş"
+       ],
+       [
+        "Katılım",
+        "**Auctoritas**: işlem anında, bizzat",
+        "**Consensus**: önce ya da sonra"
+       ],
+       [
+        "Atama sırası",
+        "Vasiyetname, en yakın agnat, magistra",
+        "Akıl hastası ve müsrifte en yakın agnat; gençte kendi başvurusu"
+       ],
+       [
+        "Hesap davası",
+        "Actio tutelae",
+        "Negotiorum gestio kuralları"
+       ]
+      ]
+     },
+     "cevap": [
+      "İkisi de yalnız sui iuris için gerekir; alieni iuris’in başında pater familias vardır."
+     ]
+    },
+    {
+     "s": "Lex Plaetoria ne getirdi, kayyımlığı nasıl doğurdu?",
+     "dikkat": "",
+     "kural": "Lex Plaetoria (MÖ II. yy) aldatılan 14–25 yaşındakini korur.",
+     "uygula": "Karşı taraf davadan çekinip gençle iş yapmaz oldu; genç kendisi kayyım istemeye başladı.",
+     "sonuc": "Koruma kanunu, cura minorum’u doğurdu."
+    }
+   ],
+   "akil": "Auctoritas o anda, consensus her zaman."
+  },
+  {
+   "id": "h9",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 18",
+   "b": "b6",
+   "tur": "kitap",
+   "baslik": "Ayırt etme gücü olmayan aile evladı",
+   "olay": "MS 1. yy’da 26 yaşındaki aile evladı Cassius, ayırt etme gücünü engelleyen bir bozukluk içindedir. Babası Tiberius’un bıraktığı 250 sestersi arkadaşı Marcus’a ödünç verir.",
+   "sorular": [
+    {
+     "s": "Cassius’un hak ehliyeti var mıdır?",
+     "dikkat": "",
+     "kural": "Hak ehliyeti için hür, vatandaş ve sui iuris olmak gerekir.",
+     "uygula": "Cassius babasının hâkimiyetindedir.",
+     "sonuc": "Yoktur; malvarlığı pater familias’ındır."
+    },
+    {
+     "s": "Ödünç geçerli midir?",
+     "dikkat": "",
+     "kural": "Akıl hastası kendiliğinden ehliyetsizdir; hacir kararı aranmaz.",
+     "uygula": "26 yaş tam ehliyet yaşıdır, ama ayırt etme gücü yoktur.",
+     "sonuc": "İşlem batıldır."
+    },
+    {
+     "s": "Cassius akıl hastası değil müsrif olsaydı?",
+     "dikkat": "",
+     "kural": "Müsrif ancak magistranın hacir kararıyla kısıtlanır.",
+     "uygula": "Olayda karar yoktur; aile üyelerinin görüş birliği yetmez.",
+     "sonuc": "Karar alınana kadar israf tek başına ehliyeti kaldırmaz."
+    }
+   ],
+   "akil": "Furiosus kendiliğinden, prodigus kararla."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 3",
+   "b": "b6",
+   "zor": 2,
+   "olay": "13 yaşındaki Roma vatandaşı alieni iuris Andronicus, 27 yaşındaki pater familias şarap taciri Paulus ile iki amfora Falernum şarabının 100 as karşılığında devri konusunda anlaşır ve amforaları teslim alır. 100 as bir hafta sonra ödenecektir. Bir varsayımda amforalar henüz teslim edilmemiştir.",
+   "s": "Andronicus bedeli ödemeden amforaları dava ile isterse ne olur?",
+   "c": [
+    {
+     "x": "Satış baştan sona batıldır; [[Andronicus alacak da kazanmamıştır]]. 13 yaşındaki küçük vasisiz hiçbir işlem yapamaz. Paulus davaya karşı butlanı ileri sürer ve amforaları vermez.",
+     "d": false,
+     "n": "7–14 yaşındaki küçük kazandırıcı kısmı tek başına yapabilir; muamele topaldır."
+    },
+    {
+     "x": "Satış topal muameledir: Andronicus alacak kazanmış, borç altına girmemiştir. Paulus exceptio doli generalis ileri sürer ve bedel ödenmedikçe amforaları vermekten kaçınır.",
+     "d": true,
+     "n": "Topal muamele + doğru defi."
+    },
+    {
+     "x": "Satış topal muameledir: Andronicus alacak kazanmış, borç altına girmemiştir. Paulus [[condictio açarak]] amforaları geri ister; çünkü küçük sebepsiz zenginleşmiştir.",
+     "d": false,
+     "n": "Mal henüz teslim edilmedi; condictio teslimden sonra gerekir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Iustinianus döneminde altı yaşındaki Romalı sui iuris Amulius, köle pazarında Stichus’u 100 as karşılığında satın almak için köle taciriyle el sıkışır. İki gün sonra ergin ağabeyi Lucius köleyi teslim alır.",
+   "s": "Satış geçerli midir?",
+   "c": [
+    {
+     "x": "Geçersizdir. Amulius 0–7 yaş grubundadır, yani infans’tır; hiçbir işlemi kendisi yapamaz. İşlemi onun yerine en yakın agnat olan vasisi yapmalıydı.",
+     "d": true,
+     "n": "Yaş grubu, sonuç ve doğru kişi bir arada."
+    },
+    {
+     "x": "Topaldır. Amulius ergin olmadığı için [[alacak kazanır ama borç altına girmez]]. Tacir bedeli isteyemez, köleyi teslim ettiyse condictio ile geri alabilir.",
+     "d": false,
+     "n": "Topal muamele 7–14 yaş içindir; infans’ın işlemi batıldır."
+    },
+    {
+     "x": "Geçersizdir, ama düzeltilebilir. Amulius infans’tır; [[vasisi yanında bulunup auctoritas verirse]] satış baştan itibaren geçerli olur ve bedel borcu doğar.",
+     "d": false,
+     "n": "Infans’ta auctoritas işlemi kurtarmaz; vasi işlemi kendisi yapar."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 3, S10",
+   "b": "b7",
+   "zor": 1,
+   "olay": "21 yaşındaki, sui iuris bir Romalı erkek arazisini satmak istiyor.",
+   "s": "İşlem için kimin katılımı gerekir?",
+   "c": [
+    {
+     "x": "Vasinin [[auctoritas’ı gerekir]]. 25 yaşını doldurmayan herkes vesayet altındadır; vasi işlem sırasında hazır bulunmalı ve rızasını o anda açıklamalıdır.",
+     "d": false,
+     "n": "Vesayet erkekte 14 yaşında biter; 14–25 arası kayyım vardır."
+    },
+    {
+     "x": "Kayyımın consensus’u gerekir. 14–25 yaş arasındaki ergin küçüğe kayyım verilir; onay önce ya da sonra açıklanabilir, hazır bulunması aranmaz.",
+     "d": true,
+     "n": "Doğru kişi, doğru katılım türü ve zamanı."
+    },
+    {
+     "x": "Kayyımın consensus’u gerekir. Bu onay [[işlem anında ve kayyım hazır bulunarak]] verilmelidir; sonradan açıklanan onay satışı geçerli hâle getirmez.",
+     "d": false,
+     "n": "Hazır bulunma auctoritas’ın şartıdır; consensus sonra da verilebilir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Ders notu · §13",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Yedi yaşındaki yetim Titus’un babası vasiyetname bırakmadan ölmüştür. En yakın agnatı amcasıdır.",
+   "s": "Titus’a kim vasi olur?",
+   "c": [
+    {
+     "x": "[[Magistranın atadığı kişi]] vasi olur. Vasiyetname yoksa seçim magistraya geçer; amca hısım olduğu için küçüğün mirasında menfaati vardır ve görev alamaz.",
+     "d": false,
+     "n": "Vasiyetname yoksa önce tutor legitimus gelir; magistra en son devreye girer."
+    },
+    {
+     "x": "Amcası tutor legitimus olur. Vasiyetnameyle atanmış vasi bulunmadığından görev en yakın agnata düşer. Kabul zorunludur; excusatio sebebi varsa muaf olur.",
+     "d": true,
+     "n": "Sıra ve kabul zorunluluğu doğru."
+    },
+    {
+     "x": "Amcası tutor legitimus olur. Vasiyetnameyle atanmış vasi bulunmadığından görev en yakın agnata düşer; ama amca [[isterse sebep göstermeden]] görevi reddedebilir.",
+     "d": false,
+     "n": "Görev zorunludur; muafiyet için excusatio sebebi gerekir."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Fiil ehliyeti",
+   "b": "b5",
+   "zor": 2,
+   "olay": "13 yaşındaki sui iuris Titus, vasisinin haberi olmadan bir at satın alıyor.",
+   "s": "Temel olayda sonuç: topal muamele; Titus alacak kazanır, borçlanmaz. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Titus altı yaşında olsaydı",
+     "d": true,
+     "n": "Değişir: infans’ın işlemi topal değil batıldır."
+    },
+    {
+     "x": "At satın almıyor, atı bağış olarak alıyor olsaydı",
+     "d": true,
+     "n": "Değişir: yalnız kazandıran işlemi tek başına yapar, tam geçerlidir."
+    },
+    {
+     "x": "Vasi ertesi gün mektupla onay verseydi",
+     "d": false,
+     "n": "Değişmez: auctoritas işlem anında bizzat verilir, sonradan verilemez."
+    },
+    {
+     "x": "Titus 15 yaşında olsaydı",
+     "d": true,
+     "n": "Değişir: ergin sayılır, borçlanır; yalnız lex Plaetoria ile korunur."
+    }
+   ],
+   "tip": "degis"
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k2",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S2",
+   "b": "b5",
+   "on": "6 yaşındaki sui iuris’in yaptığı satış?",
+   "arka": [
+    "Geçersiz; infans’tır.",
+    "İşlemi vasisi doğrudan yapar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S6",
+   "b": "b5",
+   "on": "13 yaşındaki çocuğun yaş grubunun Latince adı?",
+   "arka": [
+    "Impubes infantia maior (7–14).",
+    "Yalnız “impubes” demek fazla geniştir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S7–S8",
+   "b": "b6",
+   "on": "13 yaşındaki çocuk vasisiz satın alırsa?",
+   "arka": [
+    "Topal muamele (negotium claudicans): alacak kazanır, borçlanmaz.",
+    "Satıcı: teslimden önce exceptio doli generalis, sonra condictio."
+   ],
+   "hatirla": "Bir ayağı basar."
+  },
+  {
+   "id": "k5",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S9–S10",
+   "b": "b7",
+   "on": "Auctoritas ile consensus farkı?",
+   "arka": [
+    "Auctoritas: vasi, işlem sırasında, hazır bulunarak.",
+    "Consensus: kayyım, önce ya da sonra."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 18",
+   "b": "b3",
+   "on": "Aile evladının sattığı malın bedelini kim isteyebilir?",
+   "arka": [
+    "Aile reisi; evladın kazandığı hak ona aittir.",
+    "Karşı taraf köleyse dava efendiye yöneltilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 19",
+   "b": "b5",
+   "on": "13 yaşındakine yapılan bağış vaadi geçerli mi?",
+   "arka": [
+    "Geçerli; yalnız alacak kazanır, auctoritas gerekmez.",
+    "6 yaşında olsaydı geçersizdi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 13",
+   "b": "b7",
+   "on": "Vasi kime, kayyım kime?",
+   "arka": [
+    "Vasi: impubes ve kadın.",
+    "Kayyım: akıl hastası, müsrif, 14–25."
+   ],
+   "hatirla": "Vasi kişilere, kayyım mallara."
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · §12",
+   "b": "b6",
+   "on": "Furiosus ile prodigus farkı?",
+   "arka": [
+    "Akıl hastası kendiliğinden ehliyetsiz, işlemi batıl.",
+    "Müsrif ancak hacirle sınırlanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Ders notu · §11",
+   "b": "b3",
+   "on": "Adrogatio ile adoptio?",
+   "arka": [
+    "Adrogatio: sui iuris’in evlat edinilmesi.",
+    "Adoptio: alieni iuris’in evlat edinilmesi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b7",
+   "on": "Vesayetin amacı devirlere göre nasıl değişti?",
+   "arka": [
+    "Önce ailenin / mirasçı olacak vasinin yararı",
+    "Sonra küçüğün korunması",
+    "Sonunda devletin denetlediği kamu görevi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Agnatio",
+   "b": "b3",
+   "tur": "not",
+   "on": "Kızın çocuğu dedesinin agnatı mı?",
+   "arka": [
+    "**Hayır**, yalnız cognatıdır.",
+    "O, kendi babasının hâkimiyetindedir.",
+    "Oğulun çocuğu agnattır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lex Plaetoria",
+   "b": "b5",
+   "tur": "not",
+   "on": "Lex Plaetoria’nın verdiği üç araç?",
+   "arka": [
+    "**Exceptio**: ifadan kaçınma",
+    "**In integrum restitutio**: işlem hiç yapılmamış sayılır",
+    "**Actio**: aldatana ceza davası"
+   ],
+   "hatirla": ""
+  }
+ ],
+ "no": 6,
+ "ad": "Baba hâkimiyeti, yaş ve vasi: kim işlem yapabilir?",
+ "alt": "Kitapta s. 157’den sonra. Patria potestas’ı anlatıp kişiyi yaş tablosundan geçirerek işleminin sonucunu yazabileceksin.",
+ "dk": 40,
+ "agirlik": 3,
+ "konular": [
+  12,
+  13
+ ],
+ "sira": 3.5,
+ "ek": "2. dönem"
+}

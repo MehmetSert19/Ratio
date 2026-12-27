@@ -1,12 +1,11 @@
 {
  "id": "d5",
- "no": 5,
+ "no": 8,
  "ad": "Mal, mülkiyet, zilyetlik",
  "alt": "Olaydaki malı ve dönemi teşhis edip mülkiyetin geçip geçmediğini, kimin zilyet kimin detentor olduğunu yazabileceksin.",
  "dk": 50,
  "agirlik": 3,
  "konular": [
-  9,
   18,
   19
  ],
@@ -38,20 +37,6 @@
    ]
   },
   "sorular": [
-   {
-    "id": "w1",
-    "t": "sec",
-    "s": "Roma’da “hakkım var ama davam yok” diyen birine ne denirdi?",
-    "o": [
-     "Hakkın yine var",
-     "Davan yoksa hakkın da yok",
-     "Praetor hakkını yazar",
-     "Senatus karar verir"
-    ],
-    "a": 1,
-    "x": "Usuli görüş: actio olmadan hak olmaz.",
-    "b": "b1"
-   },
    {
     "id": "w2",
     "t": "fazla",
@@ -108,33 +93,6 @@
     "b": "b7"
    },
    {
-    "id": "w6",
-    "t": "bosluk",
-    "s": "Kimse sahip olduğundan ____ hak devredemez.",
-    "a": "fazla",
-    "o": [
-     "fazla",
-     "eski",
-     "küçük"
-    ],
-    "x": "Nemo plus iuris kuralı.",
-    "b": "b2"
-   },
-   {
-    "id": "w7",
-    "t": "sec",
-    "s": "Başkasının atını satmak mümkün mü?",
-    "o": [
-     "Hayır, satış batıl",
-     "Evet, satış borç doğurur",
-     "Evet, mülkiyet de geçer",
-     "Yalnız praetor izniyle"
-    ],
-    "a": 1,
-    "x": "Satış yalnız borç doğurur. Geçmeyen, mülkiyettir.",
-    "b": "b2"
-   },
-   {
     "id": "w8",
     "t": "sira",
     "s": "Çömleğin sana geçişi",
@@ -163,293 +121,6 @@
   ]
  },
  "tekrar": [
-  {
-   "id": "b1",
-   "ad": "Hak ve dava: usuli görüş",
-   "k": [
-    9
-   ],
-   "et": "not",
-   "onem": 2,
-   "oz": "Romalılara göre davası olmayan hak yoktur; bu yüzden hakları değil davaları ayırdılar: actio in rem ve actio in personam.",
-   "blocks": [
-    {
-     "t": "p",
-     "x": "Sübjektif **ius**, hukukun tanıdığı yetkidir (_ius dominii, ius pignoris, ius crediti_). Hak serbestçe kullanılır (_nullus videtur dolo facere qui suo iure utitur_) ama **kötüye kullanılamaz** (Gai. 1,53; TMK 2)."
-    },
-    {
-     "t": "sema",
-     "tip": "kars",
-     "ad": "Aynî ve şahsi",
-     "sol": "Aynî hak",
-     "sag": "Şahsi (alacak) hakkı",
-     "sat": [
-      [
-       "Nitelik",
-       "Mutlak: herkese karşı",
-       "Nisbi: yalnız borçluya karşı"
-      ],
-      [
-       "Dava",
-       "actio in rem",
-       "actio in personam"
-      ],
-      [
-       "Örnek dava",
-       "rei vindicatio, actio negatoria",
-       "actio empti, actio conducti"
-      ],
-      [
-       "Sayı",
-       "Sınırlı (numerus clausus)",
-       "Her alacağın kendi davası"
-      ]
-     ]
-    },
-    {
-     "t": "ul",
-     "items": [
-      "Aynî haklar: **mülkiyet** ve başkasının malı üzerindeki haklar (**iura in re aliena**: irtifaklar, rehin). Son İmparatorlukta **superficies** (üst hakkı), **emphyteusis** (uzun süreli işletme).",
-      "Şahıs üzerindeki mutlak haklar: _patria potestas_, _manus_.",
-      "Halefiyet: **cüz’i** (tek tek hak) – **külli** (malvarlığının bütünü: miras, adrogatio, bonorum venditio).",
-      "Zaman hem kazandırır hem kaybettirir."
-     ]
-    }
-   ],
-   "kanun": [
-    {
-     "m": "TMK 2",
-     "b": "Hakkın kötüye kullanılması",
-     "x": "Hak dürüstlüğe uygun kullanılır; açıkça kötüye kullanılması korunmaz."
-    }
-   ],
-   "karistirma": [
-    "Aynî–şahsi hak ayrımını Romalılar değil Ortaçağ hukuku kurdu; sonra mutlak–nisbi ayrımı geldi. Romalıların ayrımı davalardaydı."
-   ],
-   "kanca": "Dava yoksa hak yok.",
-   "sinav": "Genel tekrar sorusu: “Usuli görüş nedir?”",
-   "yokla": {
-    "q": "Külli halefiyete üç örnek?",
-    "c": "Miras, adrogatio, bonorum venditio."
-   },
-   "notlar": [
-    {
-     "p": "roma-r6",
-     "ad": "Hak ve dava"
-    }
-   ],
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "**Usuli görüş neden baskındı?** Praetor göreve başlarken hangi **davaları** vereceğini ilan ederdi; hak, davanın gölgesinde görünürdü. Bugün önce hak vardır, dava onu korur; Roma’da sıra **terstir**."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Talep",
-      "Şahsi davası"
-     ],
-     "sat": [
-      [
-       "Satıcı bedeli ister",
-       "_actio venditi_"
-      ],
-      [
-       "Alıcı malı ya da tazminatı ister",
-       "_actio empti_"
-      ],
-      [
-       "Kiraya veren · kiracı",
-       "_actio locati_ · _actio conducti_"
-      ],
-      [
-       "Malına zarar verilen",
-       "_actio legis Aquiliae_"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Mutlak hak** herkesçe ihlal edilebilir, herkese (_erga omnes_) karşı ileri sürülür. **Nisbi hakkı** yalnız borçlu ihlal eder. Aynî haklarda **sınırlı sayı** vardır. Dikkat: Roma’da sözleşmelerde de serbestlik yoktu, **tipe bağlılık** vardı. Bugün üçüncü bir tür daha sayılır: **yenilik doğuran** haklar (XIX. yy)."
-    },
-    {
-     "t": "ornek",
-     "x": "**Masa olayı.** A masayı B’ye sattı, teslim etmeden C’ye satıp teslim etti. Malik **C**’dir. B, C’den hiçbir şey isteyemez; A’ya _actio empti_ ile tazminat davası açar."
-    },
-    {
-     "t": "ornek",
-     "x": "**Kiralık at olayı.** A atını B’ye kiraladı, sonra C’ye mancipatio ile devretti. C, atı B’den **rei vindicatio** ile alır; kira C’yi bağlamaz. B zararını A’dan _actio conducti_ ile ister. Aynî hak şahsi hakkı yener."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "",
-      "Arzi irtifak",
-      "Şahsi irtifak"
-     ],
-     "sat": [
-      [
-       "Kimin için?",
-       "Taşınmaz için (geçit)",
-       "Kişi için (intifa, oturma)"
-      ],
-      [
-       "Malik değişirse",
-       "Sürer",
-       "Sürer"
-      ],
-      [
-       "Hak sahibi ölürse",
-       "Sürer",
-       "**Biter**"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Köle üzerindeki yetki şahıs üzerindeki hak değil **mülkiyettir**. Rehinli alacaklı maldan yararlanmaz, yalnız **satış değerinden** yararlanır. Hak kaybı ikiye ayrılır: hak başkasına geçer ya da mal tükenince **sona erer**."
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "ad": "Nemo plus iuris: sat, ama devredemezsin",
-   "k": [
-    9,
-    18
-   ],
-   "et": "not",
-   "onem": 3,
-   "oz": "Kimse sahip olduğundan fazla hakkı devredemez; başkasının malını satmak geçerlidir ama mülkiyeti geçirmez.",
-   "blocks": [
-    {
-     "t": "p",
-     "x": "Kural: _**nemo plus iuris** ad alium transferre potest quam ipse habet_. Malik olmayandan devren kazanma yoktur."
-    },
-    {
-     "t": "sema",
-     "tip": "akis",
-     "ad": "Mülkiyet için üç koşul",
-     "adim": [
-      {
-       "b": "Borçlandırıcı işlem",
-       "x": "Satış, bağış"
-      },
-      {
-       "b": "Tasarruf işlemi",
-       "x": "Mancipatio, in iure cessio, traditio"
-      },
-      {
-       "b": "Tasarruf yetkisi",
-       "x": "Devreden malik olmalı"
-      }
-     ]
-    },
-    {
-     "t": "ornek",
-     "x": "Seia, Marcus’un kölesini Lentulus’a sattı. **Satış geçerli**: Seia borçlandı. **Mülkiyet geçmedi**: Seia malik değil. Lentulus **iyi niyetli zilyettir**. Roma’da ona çare **usucapio**’dur."
-    },
-    {
-     "t": "p",
-     "x": "Satım yalnız **borç** doğurur. Satıcının borcu malı teslim etmek ve alıcının onu huzurla elinde tutmasını sağlamaktır (_habere licere_). Mal gerçek malik tarafından alınırsa satıcı **zapttan** (_evictio_) sorumludur: **actio empti**."
-    }
-   ],
-   "kanun": [
-    {
-     "m": "D. 50.17.54",
-     "b": "Nemo plus iuris (Ulpianus)",
-     "x": "Kimse başkasına kendi sahip olduğundan fazla hak devredemez."
-    },
-    {
-     "m": "D. 18.1.28",
-     "b": "Başkasının malının satımı",
-     "x": "Başkasının malı satılabilir; satım vardır, ama mal alıcıdan zaptedilebilir."
-    },
-    {
-     "m": "TMK 988",
-     "b": "Bugünkü iyiniyet koruması",
-     "x": "Emin sıfatıyla zilyetten iyiniyetle edinen korunur; Roma’da bu yoktu, çare usucapio idi."
-    }
-   ],
-   "karistirma": [
-    "“Başkasının malı satılamaz” yanlıştır. Satılır; devredilemez."
-   ],
-   "kanca": "Satar, borçlanır; devredemez.",
-   "sinav": "Okul Pratiği 1’in 2. ve 3. soruları tam bu ayrımdır.",
-   "yokla": {
-    "q": "Zapt durumunda alıcı hangi davayı açar?",
-    "c": "Satıcıya karşı actio empti."
-   },
-   "notlar": [
-    {
-     "p": "roma-r6",
-     "ad": "Hakkın kazanılması"
-    },
-    {
-     "p": "roma-pa",
-     "ad": "Mülkiyetin devri"
-    }
-   ],
-   "ayrinti": [
-    {
-     "t": "tablo",
-     "bas": [
-      "Kazanma",
-      "Nasıl?"
-     ],
-     "sat": [
-      [
-       "**Aslen**",
-       "Önceki sahibe dayanmaz: denizden tutulan balık, sahipsiz mal (_res nullius_; taşınırda ihraz, taşınmazda işgal), usucapio"
-      ],
-      [
-       "**Devren**",
-       "Önceki sahibe dayanır; onun hakkı kadar kazanırsın"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Nemo plus iuris yalnız **devren** kazanmayı keser. Bu yüzden iyi niyetli alıcıya kalan yol hep **aslen** olandır: usucapio. Kural rehinde de geçerlidir: malik olmayanın verdiği rehin hakkı doğurmaz."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Halefiyet",
-      "Ne geçer?",
-      "Örnek"
-     ],
-     "sat": [
-      [
-       "**Cüz’i** (_successio in singulas res_)",
-       "Tek hak, kendi devir işlemiyle",
-       "Atın mancipatio ile verilmesi"
-      ],
-      [
-       "**Külli** (_successio per universitatem_)",
-       "Aktif ve **pasifiyle** bütün malvarlığı, tek seferde; ayrı işlem gerekmez",
-       "Miras, adrogatio, _bonorum venditio_"
-      ]
-     ]
-    },
-    {
-     "t": "ornek",
-     "x": "**Tamire verilen masa.** B, A’nın tamir için bıraktığı masayı C’ye satıp teslim etti. **Roma**: C iyi niyetli olsa da malik olamaz; A korunur. **Bugün**: C taşınırı iyi niyetle devraldıysa malik olur (TMK 988); A’nın malı çalınmış ya da kaybolmuş olsaydı olamazdı."
-    },
-    {
-     "t": "p",
-     "x": "**Olay kalıbı** (Flavius’un atı): Marcus, miras sandığı atı Stichus’a satıp mancipatio ile devretti. Şekil doğru, ama yetki yok. Sonuç sırası: satış **geçerli** → mülkiyet **geçmedi** → malik hâlâ Flavius → Stichus şartlar varsa **usucapio** ile kazanır."
-    },
-    {
-     "t": "p",
-     "x": "Satıcı, alıcı malı **rahatça** kullandığı sürece malik olmasa bile sorumlu değildir; sorumluluk malın elden alınmasıyla (**evictio**) doğar. Malda intifa ya da rehin varsa bu **hakta ayıptır**, alıcı yine _actio empti_ açar."
-    },
-    {
-     "t": "p",
-     "x": "Bir sözleşmenin tek başına mülkiyeti geçirip geçirmemesi **tercih** meselesidir: Roma ve Türk hukukunda geçirmez, Fransız Medeni Kanunu’nda satış anlaşması yeter."
-    }
-   ]
-  },
   {
    "id": "b3",
    "ad": "Res mancipi – res nec mancipi",
@@ -1353,31 +1024,6 @@
    "akil": "Aynı an: zilyetlik geçti, mülkiyet geçmedi."
   },
   {
-   "id": "h10",
-   "tur": "kitap",
-   "kaynak": "Pratik notu · Olay 8",
-   "b": "b1",
-   "baslik": "İki kez satılan çömlek",
-   "olay": "Antonius, Felix’in atölyesindeki bir çömleği 500 sesterse almak için anlaşır ve ertesi güne kadar ayırmasını ister. Döndüğünde çömleğin Titus’a satılıp teslim edildiğini öğrenir.",
-   "sorular": [
-    {
-     "s": "Çömleğin maliki kim, Antonius onu Titus’tan isteyebilir mi?",
-     "kural": "Satış yalnız alacak doğurur; mülkiyet res nec mancipi’de traditio ile geçer. Alacak nisbidir.",
-     "uygula": "Teslim yalnız Titus’a yapılmıştır.",
-     "sonuc": "Malik Titus’tur; Antonius ondan isteyemez.",
-     "dikkat": ""
-    },
-    {
-     "s": "Antonius ne yapmalı?",
-     "kural": "Alıcı, sözleşmeye uymayan satıcıya actio empti açar.",
-     "uygula": "Felix borcunu ifa etmemiştir.",
-     "sonuc": "Felix’e karşı actio empti ile bedelin iadesini ve tazminatı ister.",
-     "dikkat": ""
-    }
-   ],
-   "akil": "Önce anlaşan değil, teslim alan malik olur."
-  },
-  {
    "id": "h11",
    "tur": "kitap",
    "kaynak": "Pratik notu · Olay 10",
@@ -1394,35 +1040,6 @@
     }
    ],
    "akil": "Zilyet detentor’a düşer: hükmen."
-  },
-  {
-   "id": "h12",
-   "yeni": 1,
-   "kaynak": "Ders notu · Genel tekrar 10",
-   "b": "b1",
-   "tur": "not",
-   "baslik": "Usuli görüş ve hak ayrımları",
-   "olay": "",
-   "sorular": [
-    {
-     "s": "Romalıların usuli görüşü nedir? Mutlak ve nisbi hak ayrımıyla ilişkisini kur.",
-     "dikkat": "",
-     "cevap": [
-      "Romalıya göre **davası olmayan hak yoktur**; praetor önce davaları ilan eder, hak davanın arkasında görünür.",
-      "Bu yüzden hakları değil davaları ayırdılar: **actio in rem** ve **actio in personam**.",
-      "Aynî ve şahsi hak ayrımını Ortaçağ hukuku bu dava ayrımından çıkardı; sonra mutlak ve nisbi hak ayrımı geldi.",
-      "Mutlak hak herkese, nisbi hak yalnız borçluya karşı ileri sürülür."
-     ]
-    },
-    {
-     "s": "(A) atını (B)’ye kiralar, sonra (C)’ye mancipatio ile devreder. (B) atı elinde tutabilir mi?",
-     "dikkat": "",
-     "kural": "Aynî hak herkese, kiracının alacak hakkı yalnız kiraya verene karşıdır.",
-     "uygula": "(C) yeni maliktir; kira sözleşmesinin tarafı değildir.",
-     "sonuc": "Tutamaz. (C) rei vindicatio ile atı alır; (B) zararını (A)’dan actio conducti ile ister."
-    }
-   ],
-   "akil": "Önce dava, sonra hak."
   },
   {
    "id": "h13",
@@ -1560,31 +1177,6 @@
    ]
   },
   {
-   "id": "t5",
-   "kaynak": "Pratik notu · Olay 8",
-   "b": "b1",
-   "zor": 2,
-   "olay": "Antonius, Felix’in atölyesindeki bir çömleği 500 sesterse almak için anlaşır ve ertesi güne kadar ayırmasını ister. Döndüğünde çömleğin Titus’a satılıp teslim edildiğini öğrenir.",
-   "s": "Antonius ne yapabilir?",
-   "c": [
-    {
-     "x": "Çömleği Titus’tan rei vindicatio ile ister; çünkü [[satış önce kendisiyle yapılmıştır]] ve mülkiyet anlaşma anında ona geçmiştir. Titus bedelini Felix’ten alır.",
-     "d": false,
-     "n": "Satış mülkiyeti geçirmez; malik teslim alan Titus’tur."
-    },
-    {
-     "x": "Titus’a karşı [[actio empti]] açar. Satıştan doğan alacağı daha eskidir; Titus kötü niyetli olmasa bile önceki satışa saygı göstermek ve çömleği vermek zorundadır.",
-     "d": false,
-     "n": "Alacak nisbidir; yalnız borçlu Felix’e karşı ileri sürülür."
-    },
-    {
-     "x": "Felix’e karşı actio empti açar; ödediği bedeli ve tazminatı ister. Titus’a başvuramaz, çünkü alacağı nisbidir; Titus teslimle malik olmuştur.",
-     "d": true,
-     "n": "Nisbi hak–aynî hak ayrımı doğru kurulmuş."
-    }
-   ]
-  },
-  {
    "id": "t6",
    "kaynak": "Pratik notu · Olay 3",
    "b": "b5",
@@ -1606,31 +1198,6 @@
      "x": "Exceptio iusti dominii ileri sürmelidir. Claudius’un davası, [[Mancinus’un haklı malik olması]] nedeniyle reddedilir; çünkü bağ kendisine satılıp teslim edilmiştir.",
      "d": false,
      "n": "Bu defi ius civile malikinindir; Mancinus ius civile maliki değildir."
-    }
-   ]
-  },
-  {
-   "id": "t7",
-   "kaynak": "Okul Pratiği 1 · Çalışma I, S2–S3 (30.11.2026)",
-   "b": "b2",
-   "zor": 2,
-   "olay": "Klasik dönemde Seia, Marcus’a ait köleyi Lentulus’a satar ve teslim eder.",
-   "s": "Seia köleyi satabilir ve mülkiyetini devredebilir mi?",
-   "c": [
-    {
-     "x": "Ne satabilir ne devredebilir. [[Başkasının malına ilişkin satış geçersizdir]]; Seia tasarruf yetkisi olmadığından Lentulus’a karşı hiçbir borç altına da girmez.",
-     "d": false,
-     "n": "Satış yalnız borç doğurur; başkasının malı satılabilir."
-    },
-    {
-     "x": "Hem satabilir hem devredebilir. Lentulus iyi niyetli olduğundan [[mülkiyeti teslim anında kazanır]]; Marcus’un yapabileceği, Seia’dan tazminat istemektir.",
-     "d": false,
-     "n": "Roma’da iyi niyetle anında kazanma yoktur; nemo plus iuris geçerlidir."
-    },
-    {
-     "x": "Satabilir ama devredemez. Satım yalnız borç doğurur; başkasının malı da satılabilir. Mülkiyet ise geçmez, çünkü Seia malik değildir (nemo plus iuris).",
-     "d": true,
-     "n": "Borçlandırıcı işlem ile tasarruf ayrılmış."
     }
    ]
   },
@@ -1859,19 +1426,6 @@
    "hatirla": ""
   },
   {
-   "id": "k9",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026)",
-   "b": "b2",
-   "on": "Başkasının kölesi satılabilir mi, devredilebilir mi?",
-   "arka": [
-    "Satılabilir: satım yalnız borç doğurur.",
-    "Devredilemez: nemo plus iuris.",
-    "Satıcı zapttan sorumludur: actio empti."
-   ],
-   "hatirla": "Satar, devredemez."
-  },
-  {
    "id": "k10",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026)",
@@ -1908,18 +1462,6 @@
    "hatirla": ""
   },
   {
-   "id": "k13",
-   "tur": "kitap",
-   "kaynak": "Pratik notu · Olay 8",
-   "b": "b1",
-   "on": "Çömleği önce sen aldın, teslim başkasına yapıldı?",
-   "arka": [
-    "Malik teslim alandır.",
-    "Sen satıcıya actio empti açarsın."
-   ],
-   "hatirla": ""
-  },
-  {
    "id": "k14",
    "tur": "kitap",
    "kaynak": "Pratik notu · Olay 9",
@@ -1928,18 +1470,6 @@
    "arka": [
     "Evet; işaret koyma ile zilyetliği o an kazanır.",
     "Depo anahtarının verilmesi de sembolik teslimdir."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Ders notu · Genel tekrar 10",
-   "b": "b1",
-   "on": "Romalıların usuli görüşü?",
-   "arka": [
-    "Actio olmadan hak olmaz.",
-    "Hakları değil davaları ayırdılar: in rem – in personam."
    ],
    "hatirla": ""
   },
@@ -1954,18 +1484,6 @@
     "Mal elinde ama el atılıyorsa negatoria."
    ],
    "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b1",
-   "on": "A masayı B’ye sattı, sonra C’ye satıp teslim etti. B ne yapar?",
-   "arka": [
-    "C maliktir; B ona dava açamaz (B’nin hakkı şahsidir)",
-    "B, A’ya actio empti ile tazminat davası açar"
-   ],
-   "hatirla": "Satış borç doğurur, teslim malik yapar."
   },
   {
    "id": "k18",
@@ -1991,19 +1509,6 @@
     "**Usus**: kullanma",
     "**Fructus**: ürün ve kira alma",
     "**Abusus**: devir, yük koyma, yok etme"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kazanma yolları",
-   "b": "b2",
-   "tur": "not",
-   "on": "Aslen kazanma ile devren kazanma?",
-   "arka": [
-    "**Aslen**: önceki hakka dayanmaz. İhraz, usucapio.",
-    "**Devren**: önceki hak kadar kazanılır; nemo plus iuris burada geçerli."
    ],
    "hatirla": ""
   },
@@ -2034,5 +1539,6 @@
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "ek": "2. dönem"
 }

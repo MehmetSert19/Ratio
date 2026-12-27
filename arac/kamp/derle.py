@@ -76,7 +76,7 @@ def durak(d, o, konular, sayac):
     I = o.get('isinma') or {}; d.dolu(y0 + '.isinma', I, 'kanca', 'resim', 'sorular'); d.dolu(y0 + '.kanca', I.get('kanca') or {}, 'b', 'x', 'c')
     if I.get('resim'): sema(d, y0 + '.resim', I['resim'])
     S = I.get('sorular') or []
-    if not 8 <= len(S) <= 11: d.hata(y0 + '.isinma', f'{len(S)} soru (8–10)')
+    if not (5 if o.get('ek') else 8) <= len(S) <= 11: d.hata(y0 + '.isinma', f'{len(S)} soru (8–10)')
     if len({q.get('t') for q in S}) < 4: d.hata(y0 + '.isinma', 'en az 4 farklı soru türü')
     for q in S:
         y = f"{y0}.{q.get('id')}"; kim(y, q.get('id')); t = q.get('t'); d.dolu(y, q, 's', 'x', 'b')
@@ -182,7 +182,7 @@ def durak(d, o, konular, sayac):
         g = [i for i, c in enumerate(C) if c['d']][0]; sayac['top'] += 1; sayac['uzun'] += L[g] == max(L)
     # kart
     K = o.get('kartlar') or []
-    if not (8 if o.get('id') == 'd1' and d.ders == 'ornek' else 20) <= len(K) <= 40: d.hata(y0, f'{len(K)} kart (20–40)')
+    if not (8 if o.get('ek') or o.get('id') == 'd1' and d.ders == 'ornek' else 20) <= len(K) <= 40: d.hata(y0, f'{len(K)} kart (20–40)')
     for k in K:
         y = f"{y0}.{k.get('id')}"; kim(y, k.get('id')); d.dolu(y, k, 'tur', 'kaynak', 'b', 'on', 'arka')
         if k.get('tur') not in TUR: d.hata(y, 'tur')
@@ -268,6 +268,7 @@ if __name__ == '__main__':
     if not kuru and os.path.exists(lf):                # hukuk lügati
         L = json.load(open(lf, encoding='utf-8')); kf = os.path.join(BURA, 'kiyas.json'); KY = json.load(open(kf, encoding='utf-8')) if os.path.exists(kf) else {}
         pf = os.path.join(BURA, 'kopru.json'); KP = json.load(open(pf, encoding='utf-8')) if os.path.exists(pf) else []
+        ekm = lambda z: json.load(open(os.path.join(BURA, z['d'], z['k'].split('/')[0] + '.json'), encoding='utf-8')).get('ek'); KP = [x for x in KP if not ekm(x['a']) and not ekm(x['b'])]   # vizede olmayan durağa köprü kurma
         json.dump({'v': 1, 'ky': KY, 'kp': KP, 't': [{k: v for k, v in t.items() if k != 'g' and v not in ([], None)} for t in L['t']]}, open(os.path.join(KOK, 'paket', 'lugat.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     if not kuru:
         dizin = {'v': 1, 'dersler': []}
@@ -275,7 +276,8 @@ if __name__ == '__main__':
             e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
-                P = json.load(open(f, encoding='utf-8')); e.update(hazir=True, kisa=P['kisa'], test=len(P['test']), **({'klasik': len(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': len(P['cikmis']['kartlar']), 'cikAd': P['cikmis'].get('ad') or 'Çıkmışlar'} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
+                P = json.load(open(f, encoding='utf-8')); EK = {o['id'] for o in P['duraklar'] if o.get('ek')}; ic = lambda L: sum(not x.get('ek') and (x.get('dk') or '').split('/')[0] not in EK for x in L or [])   # kapsam dışı (ek) olanlar sayılmaz
+                e.update(hazir=True, kisa=P['kisa'], test=ic(P['test']), **({'klasik': ic(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': ic(P['cikmis']['kartlar']), 'cikAd': P['cikmis'].get('ad') or 'Çıkmışlar'} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
             dizin['dersler'].append(e)
         pr = os.path.join(BURA, 'program.json')
         if os.path.exists(pr): dizin['program'] = json.load(open(pr, encoding='utf-8'))['gunler']   # gün → [ders, dk, tür]
