@@ -237,6 +237,24 @@ async function madde(b, url) {
   await ctx.close();
 }
 /* gerçek paketle: panel, yığın, kartta gidip dönme, yan yana, Sınavdan önce bak */
+/* sınav gecesi, bu olay ne soruyor, şöyle olsaydı */
+async function geceG(pg, w, d) {
+  const git = async a => { await pg.evaluate(h => { location.hash = h; }, `#kamp-${d}${a}`); await pg.waitForTimeout(220); }, say = s => pg.locator(s).count();
+  await git('-gece'); ok(await say('.km-gece h1') === 1, `${w} ${d} sınav gecesi açılmadı`); await denet(pg, `${w} ${d} sınav gecesi (ilk)`);
+  const v = await pg.evaluate(d => { const C = (window.RATIO_KAMP_T.P[d].cikmis || {}).kartlar || []; return { n: C.filter(x => x.kur && x.olay).length, o: C.reduce((s, x) => s + (x.ya || []).length, 0) }; }, d);
+  await git('-cikmis'); ok(await say(`a[href="#kamp-${d}-ne"]`) === (v.n ? 1 : 0) && await say(`a[href="#kamp-${d}-olsa"]`) === (v.o ? 1 : 0), `${w} ${d} olay turlarının girişi`);
+  if (v.n) {
+    await git('-ne'); const top = Math.min(10, v.n);
+    for (let i = 0; i < top; i++) { ok(await pg.locator('[data-act="km-ne-bak"]').isDisabled(), `${w} ${d} seçmeden Bak açık`); await pg.locator('[data-act="km-ne-s"]').first().click(); if (!i) await denet(pg, `${w} ${d} ne soruyor`); await pg.locator('[data-act="km-ne-bak"]').click(); ok(await say('.km-ne .km-ok, .km-ne .km-at') >= 2 && await say('.km-nq .km-csoru') >= 1, `${w} ${d} ne soruyor yanıtı`); await denet(pg, `${w} ${d} ne soruyor ${i}`); await pg.locator('[data-act="km-ne-git"]').click(); }
+    ok(await say('.km-sonuc') === 1, `${w} ${d} ne soruyor sonucu`);
+  }
+  if (v.o) {
+    await git('-olsa'); const top = Math.min(10, v.o);
+    for (let i = 0; i < top; i++) { await pg.locator('[data-act="km-ya"]').nth(i % 2).click(); ok(await say('.km-ya .km-ok') === 1 && await say('.km-ya .km-no') <= 1, `${w} ${d} şöyle olsaydı yanıtı`); await denet(pg, `${w} ${d} şöyle olsaydı ${i}`); await pg.locator('[data-act="km-olsa-git"]').click(); }
+    ok(await say('.km-sonuc') === 1, `${w} ${d} şöyle olsaydı sonucu`);
+  }
+  if (v.n || v.o) { await git('-gece'); await denet(pg, `${w} ${d} sınav gecesi (dolu)`); const k = pg.locator('[data-act="km-g-kart"]:visible'); if (await k.count()) { await k.first().click(); await pg.waitForTimeout(250); ok(await say('.km-cy') === 1, `${w} ${d} geceden kart`); await pg.locator('.back').first().click(); await pg.waitForTimeout(300); ok(/-gece$/.test(await pg.evaluate(() => location.hash)), `${w} ${d} geceye dönüş`); } }
+}
 async function maddeG(pg, w, d, ds) {
   const T = f => pg.evaluate(f, d), acik = () => pg.locator('.km-lgp:not([hidden])').count(), bas = () => pg.locator('.km-lgp h2').innerText().then(x => x.split('\n')[0]), foto = ad => pg.screenshot({ path: path.join(OUT, `kamp-g-${w}-${d}-madde-${ad}.png`) }), G = '.km-md[role]:not(details:not([open]) *):not([hidden] *)';
   await pg.waitForFunction(() => window.RATIO_KAMP_T.MD());
@@ -323,7 +341,7 @@ async function gercek(b, url, w) {
         await pg.evaluate(d => { location.hash = `#kamp-${d}-lugat`; }, d); await pg.waitForTimeout(300); await denet(pg, `${w} ${d} lügat sayfası`); await foto('2');
         for (const v of ['cift', 'hepsi']) { await pg.locator(`[data-act="km-l-tur"][data-v="${v}"]`).click(); await pg.waitForTimeout(60); const hg = pg.locator('[data-act="km-l-hng"]'), cv = pg.locator('[data-act="km-l-cevir"]'); if (v === 'cift') ok(await hg.count() === 2, `${w} ${d} hangisi turu iki düğme`); if (await hg.count() || await cv.count()) { await (await hg.count() ? hg.first() : cv).click(); await denet(pg, `${w} ${d} lügat kartı ${v}`); await foto(v); await pg.locator('[data-act="km-l-not"]').last().click(); await pg.locator('.back').click(); } }
       }
-      await maddeG(pg, w, d, ds); say += 8;
+      await maddeG(pg, w, d, ds); say += 8; await geceG(pg, w, d); say += 6;
       {   // yeni dene türleri: doğru çözülünce "doğru", yanlışta deftere
         const T3 = await pg.evaluate(d => { const o = []; for (const tip of ['hata', 'degis', 'test']) for (const y of [1, 0]) { const L = []; window.RATIO_KAMP_T.P[d].duraklar.forEach(z => z.dene.forEach((t, i) => { if (t.tip === tip) L.push({ dk: z.id, i, id: t.id, tip, y, d: t.c.map(c => !!c.d) }); })); if (L[y]) o.push(L[y]); } return o; }, d);
         for (const x of T3) {
