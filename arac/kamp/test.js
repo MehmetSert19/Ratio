@@ -246,7 +246,7 @@ async function geceG(pg, w, d) {
   await git('-cikmis'); ok(await say(`a[href="#kamp-${d}-ne"]`) === (v.n ? 1 : 0) && await say(`a[href="#kamp-${d}-olsa"]`) === (v.o ? 1 : 0), `${w} ${d} olay turlarının girişi`);
   if (v.n) {
     await git('-ne'); const top = Math.min(10, v.n);
-    for (let i = 0; i < top; i++) { ok(await pg.locator('[data-act="km-ne-bak"]').isDisabled(), `${w} ${d} seçmeden Bak açık`); await pg.locator('[data-act="km-ne-s"]').first().click(); if (!i) await denet(pg, `${w} ${d} ne soruyor`); await pg.locator('[data-act="km-ne-bak"]').click(); ok(await say('.km-ne .km-ok, .km-ne .km-at') >= 2 && await say('.km-nq .km-csoru') >= 1, `${w} ${d} ne soruyor yanıtı`); await denet(pg, `${w} ${d} ne soruyor ${i}`); await pg.locator('[data-act="km-ne-git"]').click(); }
+    for (let i = 0; i < top; i++) { ok(await pg.locator('[data-act="km-ne-bak"]').isDisabled(), `${w} ${d} seçmeden Bak açık`); await pg.locator('[data-act="km-ne-s"]').first().click(); if (!i) { ok(!/saniye|\d\d?:\d\d/.test(await pg.locator('.km-ck').innerText()) && !await say('.km-ck i[style*="animation"]'), `${w} ${d} ne soruyor süresiz`); await denet(pg, `${w} ${d} ne soruyor`); } await pg.locator('[data-act="km-ne-bak"]').click(); ok(await say('.km-ne .km-ok, .km-ne .km-at') >= 2 && await say('.km-nq .km-csoru') >= 1, `${w} ${d} ne soruyor yanıtı`); await denet(pg, `${w} ${d} ne soruyor ${i}`); await pg.locator('[data-act="km-ne-git"]').click(); }
     ok(await say('.km-sonuc') === 1, `${w} ${d} ne soruyor sonucu`);
   }
   if (v.o) {
