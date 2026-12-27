@@ -15,6 +15,11 @@ VARS_DK={'umumi/d9':'VAHS','umumi/d10':'VAHS','umumi/d11':'AY','umumi/d15':'RS',
 NUM=r'(\d{1,4}(?:/[A-HJ-UYZ](?![A-Za-zÇĞİÖŞÜçğıöşü]))?)'   # 20/A var; 1/I fıkradır
 ANA=re.compile(rf"(?<![\w/]){AD}(?:[’']\w+)?(?:\s*s\.\s*K\.)?\s*(?:md?\.|madde)?\s*{NUM}(?![\d.:%])|(?<![\w.])md?\.\s*{NUM}(?![\d.:])")
 DEV=re.compile(r"(?:/[\da-zçğıöşü](?:[-–,.][\da-zçğıöşü])*)?(\s*(?:,|ve|ile|veya|ya da|–|-)\s*)(\d{1,4})(?![\d.:%/]?\d|\s*(?:yıl|ay|gün|saat|kişi|yaş|TL|mil|metre|soru|puan|hafta|dakika))")
+# Yalın "md. 12" önündeki cümlede en son anılan anayasa yabancı ya da mülga ise bizim madde değildir (kamp.js mdYabanci ile aynı)
+YAB=re.compile(r"(?<!\w)(?:Fransa|Fransız|İspanya|İtalya|Almanya|Alman|Weimar|Belçika|Portekiz|İrlanda|Romanya|İsviçre|Avusturya|ABD|GG|Any\.|\w*Bildirge|1787|1789|1876|1909|1921|1924|1958|1961)|(?<!\w)(Türkiye|1982|1995|2001|2004|2007|2010|2017|TBMM|AYM|AY|[Bb]izde|[Bb]izim)(?!\d)")
+CUM=re.compile(r"(?<!\bmd)(?<!\bm)(?<!Any)(?<!\bs)(?<!\bf)[.!?;]\s+")
+def yabanci(s,i):
+    o=s[max(0,i-200):i]; k=[x.end() for x in CUM.finditer(o)]; L=list(YAB.finditer(o[k[-1]:] if k else o)); return bool(L) and not L[-1][1]
 def atif(s,ders='',dk=''):
     for m in ANA.finditer(s):
         ad=m[1]; k=ESK.get(ad,ad) if ad else VARS_DK.get(f'{ders}/{dk}') or VARS.get(ders)
@@ -22,6 +27,7 @@ def atif(s,ders='',dk=''):
             on=s[max(0,m.start()-28):m.start()]
             if re.search(r'(s\.\s*K|Kanun|Sözleşme|Statü|Viyana|UHK|Montrö|Şart|taslağ|KKK|TİHV|İHAS|AİHS|Tüzük|Yönetmelik|TTK|HMK|İçtüzük|CMK|DMK|Mecelle|[A-ZÇĞİÖŞÜ]{2,})(?:\.\s*|[^.;]{0,14})$',on): continue
         if not k or not ad and k=='BMDHS' and 'Montrö' in s: continue
+        if not ad and k=='AY' and yabanci(s,m.start()): continue
         n=m[2] or m[3]
         if k=='BMDHS' and int(re.match(r'\d+',n)[0])>320: k='TTK'
         if k=='MONTRÖ' and int(re.match(r'\d+',n)[0])>29: k='BMDHS'

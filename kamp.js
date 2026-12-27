@@ -308,6 +308,10 @@ const MD_NUM = '(\\d{1,4}(?:/[A-HJ-UYZ](?![A-Za-zÇĞİÖŞÜçğıöşü]))?)',
 const MD_ANA = new RegExp(`(?<![${MD_W}/])(Roma Statüsü|UAD Statüsü|UHK 2001|Montrö|AY|Anayasa|TMK|TBK|TCK|İYUK|CMK|TTK|KTK|PVSK|MÖHUK|BMDHS|BM Şartı|BM|5393|5216|5442|2911|2674|Viyana 1961|Viyana 1963|Viyana)(?:[’'][${MD_W}]+)?(?:\\s*s\\.\\s*K\\.)?\\s*(?:md?\\.|madde)?\\s*${MD_NUM}(?![\\d.:%])|(?<![${MD_W}.])md?\\.\\s*${MD_NUM}(?![\\d.:])`, 'gu');
 const MD_DEV = /(?:\/[\da-zçğıöşü](?:[-–,.][\da-zçğıöşü])*)?(\s*(?:,|ve|ile|veya|ya da|–|-)\s*)(\d{1,4})(?![\d.:%/]?\d|\s*(?:yıl|ay|gün|saat|kişi|yaş|TL|mil|metre|soru|puan|hafta|dakika))/uy;
 const MD_DIS = /(s\.\s*K|Kanun|Sözleşme|Statü|Viyana|UHK|Montrö|Şart|taslağ|KKK|TİHV|İHAS|AİHS|Tüzük|Yönetmelik|TTK|HMK|İçtüzük|CMK|DMK|Mecelle|[A-ZÇĞİÖŞÜ]{2,})(?:\.\s*|[^.;]{0,14})$/u;
+/* yalın "md. 12" önündeki cümlede en son anılan anayasa yabancı ya da mülga ise bizim madde değildir (madde.py yabanci ile aynı) */
+const MD_YAB = new RegExp(`(?<![${MD_W}])(?:Fransa|Fransız|İspanya|İtalya|Almanya|Alman|Weimar|Belçika|Portekiz|İrlanda|Romanya|İsviçre|Avusturya|ABD|GG|Any\\.|[${MD_W}]*Bildirge|1787|1789|1876|1909|1921|1924|1958|1961)|(?<![${MD_W}])(Türkiye|1982|1995|2001|2004|2007|2010|2017|TBMM|AYM|AY|[Bb]izde|[Bb]izim)(?!\\d)`, 'gu');
+const MD_CUM = new RegExp(`(?<!(?<![${MD_W}])(?:md|m|Any|s|f))[.!?;]\\s+`, 'gu');
+const mdYabanci = (s, i) => { const o = s.slice(Math.max(0, i - 200), i), k = [...o.matchAll(MD_CUM)].pop(), L = [...(k ? o.slice(k.index + k[0].length) : o).matchAll(MD_YAB)].pop(); return !!L && !L[1]; };
 /* s içindeki atıflar: [[madde, baş, son], …] */
 function atif(s, ders, dk) {
   const C = []; let m; MD_ANA.lastIndex = 0;
@@ -315,6 +319,7 @@ function atif(s, ders, dk) {
     const ad = m[1], n = m[2] || m[3]; let k = ad ? MD_ESK[ad] || ad : MD.yalindk[ders + '/' + dk] || MD.yalin[ders];
     if (!ad && MD_DIS.test(s.slice(Math.max(0, m.index - 28), m.index))) continue;
     if (!k || !ad && k === 'BMDHS' && s.includes('Montrö')) continue;
+    if (!ad && k === 'AY' && mdYabanci(s, m.index)) continue;
     if (k === 'BMDHS' && mdNo(n) > 320) k = 'TTK';
     if (k === 'MONTRÖ' && mdNo(n) > 29) k = 'BMDHS';
     let e = m.index + m[0].length, on = mdNo(n), d; C.push([k + ' ' + n, m.index, e]);
