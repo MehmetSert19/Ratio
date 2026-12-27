@@ -527,7 +527,7 @@ function olayV(x, iz, id, ac) {
   let i = 0, h = '';
   iz.forEach((z, n) => { const j = x.indexOf(z.k, i); if (j < 0) return; h += mt(x.slice(i, j)) + `<span class="km-iz${z.t ? ' tz' : ''}" data-act="km-iz-n" data-v="${n + 1}">${mt(z.k)}<sup>${n + 1}</sup></span>`; i = j + z.k.length; });
   return `<div class="km-olay" data-iz="${ac ? 1 : 0}"><div class="km-izb"><span class="km-et">Olay</span><button class="btn sm" data-act="km-iz" data-v="${id}" aria-pressed="${!!ac}">${ik('goz')}Röntgen</button></div><p>${h + mt(x.slice(i))}</p>
-    <ol class="km-izl">${iz.map((z, n) => `<li${z.t ? ' class="tz"' : ''} data-n="${n + 1}"><button data-act="km-iz-n" data-v="${n + 1}" aria-label="${n + 1}. ipucu"><span class="tnum">${n + 1}</span></button><p><b>${esc(lgBas(z.a))}.</b> ${mt(z.x)}${z.m ? ` <span class="km-izm muted">${esc(z.m)}</span>` : ''}</p></li>`).join('')}</ol></div>`;
+    <ol class="km-izl">${iz.map((z, n) => `<li${z.t ? ' class="tz"' : ''} data-n="${n + 1}"><button data-act="km-iz-n" data-v="${n + 1}" aria-label="${n + 1}. ipucu"><span class="tnum">${n + 1}</span></button><p><b>${esc(lgBas(z.a))}.</b> ${mt(z.x)}${z.m ? ` <span class="km-izm muted${z.m.length < 13 ? " nw" : ""}">${esc(z.m)}</span>` : ''}</p></li>`).join('')}</ol></div>`;
 }
 const geriB = (ok, bas, x) => `<div class="km-geri ${ok ? 'ok' : 'no'}" role="status"><span class="km-gi">${ik(ok ? 'tik' : 'carpi')}</span><div><b>${bas}</b>${x ? `<p>${mt(x)}</p>` : ''}</div></div>`;
 
