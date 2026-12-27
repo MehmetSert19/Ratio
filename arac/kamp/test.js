@@ -242,6 +242,7 @@ async function geceG(pg, w, d) {
   const git = async a => { await pg.evaluate(h => { location.hash = h; }, `#kamp-${d}${a}`); await pg.waitForTimeout(220); }, say = s => pg.locator(s).count();
   await git('-gece'); ok(await say('.km-gece h1') === 1, `${w} ${d} sınav gecesi açılmadı`); await denet(pg, `${w} ${d} sınav gecesi (ilk)`);
   const v = await pg.evaluate(d => { const C = (window.RATIO_KAMP_T.P[d].cikmis || {}).kartlar || []; return { n: C.filter(x => x.kur && x.olay).length, o: C.reduce((s, x) => s + (x.ya || []).length, 0) }; }, d);
+  await git('-bak'); { const k = pg.locator('.km-kpl .km-kp:visible'), n = await pg.evaluate(d => (window.RATIO_KAMP_T.LG().kp || []).filter(x => x.a.d === d || x.b.d === d).length, d); ok(n ? await k.count() >= Math.min(5, n) : !await k.count(), `${w} ${d} köprü sayısı`); if (n) { await k.first().locator('summary').click(); ok(await k.first().locator('.km-kpg .btn').count() === 2, `${w} ${d} köprü düğmeleri`); await denet(pg, `${w} ${d} köprü`); await k.first().locator('.km-kpg .btn').last().click(); await pg.waitForTimeout(350); ok(/^#kamp-.+-d\d+$/.test(await pg.evaluate(() => location.hash)), `${w} ${d} köprüden bölüme`); } }
   await git('-cikmis'); ok(await say(`a[href="#kamp-${d}-ne"]`) === (v.n ? 1 : 0) && await say(`a[href="#kamp-${d}-olsa"]`) === (v.o ? 1 : 0), `${w} ${d} olay turlarının girişi`);
   if (v.n) {
     await git('-ne'); const top = Math.min(10, v.n);

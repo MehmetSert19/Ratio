@@ -267,7 +267,8 @@ if __name__ == '__main__':
     lf = os.path.join(BURA, 'lugat.json')
     if not kuru and os.path.exists(lf):                # hukuk lügati
         L = json.load(open(lf, encoding='utf-8')); kf = os.path.join(BURA, 'kiyas.json'); KY = json.load(open(kf, encoding='utf-8')) if os.path.exists(kf) else {}
-        json.dump({'v': 1, 'ky': KY, 't': [{k: v for k, v in t.items() if k != 'g' and v not in ([], None)} for t in L['t']]}, open(os.path.join(KOK, 'paket', 'lugat.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        pf = os.path.join(BURA, 'kopru.json'); KP = json.load(open(pf, encoding='utf-8')) if os.path.exists(pf) else []
+        json.dump({'v': 1, 'ky': KY, 'kp': KP, 't': [{k: v for k, v in t.items() if k != 'g' and v not in ([], None)} for t in L['t']]}, open(os.path.join(KOK, 'paket', 'lugat.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     if not kuru:
         dizin = {'v': 1, 'dersler': []}
         for k, t, _ in SINAV:
