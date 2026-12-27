@@ -33,8 +33,9 @@ if '--hap' in sys.argv:                          # dosya: "@id" + "hap: …" sat
 DU.sort(key=lambda o: o.get('sira') or int(o['id'][1:]))
 if G is None:                                     # Anayasa dışındaki dersler: konular = kampın durakları (ek duraklar girmez)
     G = {'v': 1, 'ad': 'Pratikler', 'kartlar': []}
-if ders != 'anayasa': G['konular'] = [{'id': o['id'], 'ad': o['ad'], 'alt': o.get('alt', '')} for o in DU if not o.get('ek')]
-KON = {k['id'] for k in G['konular']}; hata, L, k, s0 = [], [], None, None
+VAR = {k['ko'] for k in G['kartlar']}              # kapsam sonradan daralınca ek durağın eski kartları durur, yeni kart eklenmez
+if ders != 'anayasa': G['konular'] = [{'id': o['id'], 'ad': o['ad'], 'alt': o.get('alt', ''), **({'ek': o['ek']} if o.get('ek') else {})} for o in DU if not o.get('ek') or o['id'] in VAR]
+KON = {k['id'] for k in G['konular'] if not k.get('ek')}; hata, L, k, s0 = [], [], None, None
 SEMA = {'akis', 'karar', 'agac', 'kars', 'zaman'}
 for no, s in enumerate(open(dosya, encoding='utf-8'), 1):
     s = s.strip()
