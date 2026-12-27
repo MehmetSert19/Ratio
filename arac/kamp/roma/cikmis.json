@@ -145,6 +145,10 @@
     {
      "b": "Dominatus’tan farkı",
      "x": "Mutlakiyet henüz açık değildir; imparator efendi değil, birinci vatandaştır."
+    },
+    {
+     "b": "Dönemin hukuk kaynakları",
+     "x": "Magistra beyannameleri, hukukçuların faaliyeti (iurisprudentia), senatus kararları ve imparator emirnameleri. Dönem klasik hukuk dönemidir."
     }
    ],
    "tur": "kitap",
@@ -188,6 +192,23 @@
     "imperium proconsulare",
     "tribunicia potestas",
     "auctoritas"
+   ],
+   "iz": [
+    {
+     "a": "kişi",
+     "k": "Octavianus Augustus kimdir",
+     "x": "Caesar’ın ardılı; Antonius’u yendi, MÖ 27’de Augustus oldu."
+    },
+    {
+     "a": "dönem",
+     "k": "İlk İmparatorluk dönemini",
+     "x": "MÖ 27 – MS 284, Principatus: başta princeps, birinci vatandaş."
+    },
+    {
+     "a": "ayırt edici yanlar",
+     "k": "diğer siyasi dönemlerden ayıran özellikler",
+     "x": "Görünüşte Cumhuriyet, iki yetki tek kişide, halefiyet kuralı yok."
+    }
    ]
   },
   {
@@ -196,7 +217,7 @@
    "dk": "d1/b2",
    "ad": "Magistra, censor ve aedilis curulis",
    "kaynak": "Pratik kitabı · Olay 17 · soru 1; Olay 24 · soru 2; Olay 40 · soru 2",
-   "s": "Magistra kimdir? Censor ve aedilis curulis hakkında bilgi veriniz.",
+   "s": "Magistra kimdir, Cumhuriyet magistralarının genel özellikleri nelerdir? Censor ve aedilis curulis hakkında bilgi veriniz.",
    "adim": [
     {
      "b": "Magistra",
@@ -233,6 +254,14 @@
     {
      "b": "Aedilis curulis: hukuk",
      "x": "Beyannamesiyle satılan malın ayıbından sorumluluğu getirdi; bu kural ius honorarium’dur."
+    },
+    {
+     "b": "Üç devirde magistra",
+     "x": "Krallıkta tek magistra kraldır. Cumhuriyette magistralıklar çoğalır. İlk İmparatorlukta hepsinin üstünde, yetkilerini birlikte taşıyan princeps vardır."
+    },
+    {
+     "b": "Censor: ne zaman kuruldu?",
+     "x": "Ders notuna göre MÖ 443’ten beri iki kişidir; pratik kitabı kuruluşu MÖ 4. yüzyıl ortası gösterir. Tarih yazacaksan ders notununkini kullan."
     }
    ],
    "tur": "kitap",
@@ -285,6 +314,121 @@
     "imperium",
     "potestas",
     "ayıptan sorumluluk"
+   ],
+   "iz": [
+    {
+     "a": "magistra",
+     "k": "Magistra kimdir",
+     "x": "Meclisçe seçilir; yıllık, çift, ücretsiz, hesap verir."
+    },
+    {
+     "a": "censor",
+     "k": "Censor ve",
+     "x": "Sayım ve ahlak denetimi; beş yılda bir, 18 ay, imperium’suz."
+    },
+    {
+     "a": "aedilis",
+     "k": "aedilis curulis",
+     "x": "Pazarı yönetir; beyannamesiyle ayıptan sorumluluğu getirdi."
+    }
+   ]
+  },
+  {
+   "id": "p1_06",
+   "ko": "d1",
+   "dk": "d1/b12",
+   "ad": "MS I. yüzyıl: klasik hukuk dönemi",
+   "kaynak": "Pratik kitabı · Olay 14 · soru 1 (ikizi: Olay 43 · soru 1)",
+   "s": "MS I. yüzyıl, Roma hukukunun hangi dönemidir? Bu dönem hakkında bilgi veriniz.",
+   "adim": [
+    {
+     "b": "Dönemin adı: klasik hukuk",
+     "x": "MS I. yüzyıl klasik hukuk dönemine girer.",
+     "o": 1
+    },
+    {
+     "b": "Süresi: MÖ II – MS III. yüzyıl",
+     "x": "Siyasi olarak Cumhuriyetin son yılları ile İlk İmparatorluk (Principatus) dönemini kapsar.",
+     "o": 1
+    },
+    {
+     "b": "Özelliği: Roma hukukunun zirvesi",
+     "x": "Kurumlar kökleşir; hukuku yaratan, yürürlükte olan ve bilgi veren kaynaklar çeşitlenir.",
+     "o": 1
+    },
+    {
+     "b": "Kaynak: magistra beyannameleri",
+     "x": "Başta praetorun edictum’u gelir; ius honorarium bununla büyür.",
+     "o": 1
+    },
+    {
+     "b": "Kaynak: hukukçuların faaliyeti",
+     "x": "Iurisprudentia; görüş bildirir, hukuku işler ve geliştirirler.",
+     "o": 1
+    },
+    {
+     "b": "Kaynak: senatus kararları",
+     "x": "Senatus consultum bu dönemde kanun gücü kazanır.",
+     "o": 1
+    },
+    {
+     "b": "Kaynak: imparator emirnameleri",
+     "x": "Constitutiones principis giderek öne çıkar.",
+     "o": 1
+    }
+   ],
+   "tur": "kitap",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Klasik dönem nerede durur?",
+     "nokta": [
+      {
+       "z": "MÖ II. yy’a kadar",
+       "b": "eski hukuk",
+       "x": "12 Levha, şekilcilik"
+      },
+      {
+       "z": "MÖ II – MS III. yy",
+       "b": "klasik hukuk",
+       "x": "MS I. yy burada"
+      },
+      {
+       "z": "MS III. yy sonrası",
+       "b": "klasik sonrası",
+       "x": "derlemeler, Iustinianus"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "MS I. yy **klasik hukuk dönemidir** (MÖ II – MS III. yy); Roma hukukunun **zirvesi**.",
+    "Siyasi karşılığı: Cumhuriyetin sonu ve **İlk İmparatorluk**.",
+    "Dört kaynak: **edictum**, **iurisprudentia**, **senatus consultum**, **constitutiones principis**."
+   ],
+   "eksik": [
+    "Dönemin adını yazıp bırakma; siyasi karşılığını ve dört kaynağı da say."
+   ],
+   "kelime": [
+    "klasik hukuk",
+    "Principatus",
+    "edictum",
+    "iurisprudentia",
+    "senatus consultum",
+    "constitutiones principis"
+   ],
+   "iz": [
+    {
+     "a": "tarih",
+     "k": "MS I. yüzyıl",
+     "x": "Önce dönemin adını koy: klasik hukuk (MÖ II – MS III. yy)"
+    },
+    {
+     "a": "iki kat istiyor",
+     "k": "Bu dönem hakkında bilgi veriniz",
+     "x": "Siyasi karşılığını, özelliğini ve dört kaynağı say"
+    }
    ]
   },
   {
@@ -469,6 +613,18 @@
     "patricius–pleb",
     "usul ve icra",
     "teyit"
+   ],
+   "iz": [
+    {
+     "a": "kanunun kendisi",
+     "k": "XII Levha Kanunu",
+     "x": "MÖ 451–450, decemviri, ilk yazılı hukuk; açıkça ilga edilmedi."
+    },
+    {
+     "a": "sebepler",
+     "k": "yapılma sebepleri",
+     "x": "Rahip tekeli, borç ve sert icra, patricius–pleb mücadelesi."
+    }
    ]
   },
   {
@@ -486,7 +642,7 @@
     },
     {
      "b": "Bağış geçerli",
-     "x": "Kanun hükümsüzlük öngörmez; aykırı bağış ayakta kalır, ceza da yoktur.",
+     "x": "Kanun hükümsüzlük öngörmez; mal bağışlananın malvarlığına girmişse aykırı bağış ayakta kalır, ceza da yoktur.",
      "o": 1
     },
     {
@@ -554,7 +710,49 @@
     "lex perfecta",
     "lex minus quam perfecta",
     "geçerli"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "dönem",
+     "k": "MÖ 204 tarihli",
+     "x": "Cumhuriyet dönemi; halk meclisinin kabul ettiği bir kanun."
+    },
+    {
+     "a": "yasak var",
+     "k": "belli miktarı aşan bağışları yasaklar",
+     "x": "Yasak tek başına geçersizlik getirmez; yaptırıma bak.",
+     "t": 1
+    },
+    {
+     "a": "yaptırım yok",
+     "k": "hiçbir yaptırım öngörmez",
+     "x": "Lex imperfecta: aykırı bağış geçerli, ceza da yok."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Lex Cincia, yasağa aykırı bağışı batıl sayan bir hüküm içerseydi, bu bağış yine geçerli olur muydu?",
+     "e": 1,
+     "c": "Kanun lex perfecta olurdu; aykırı işlem batıl sayılır ve bağış ayakta kalmazdı."
+    },
+    {
+     "d": "Bağışlayan yasağı bildiği hâlde sınırı kat kat aşsaydı, bağış bu yüzden geçersiz olur muydu?",
+     "e": 0,
+     "c": "Bağış yine geçerlidir; kanun yaptırım bağlamadığından bilmek ya da aşımın büyüklüğü sonucu etkilemez."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Kanun türleri",
+     "Yaptırımsız kanun"
+    ],
+    "y": [
+     "Praetor beyannamesi",
+     "Senatus kararı",
+     "İmparator emirnamesi",
+     "Ius respondendi"
+    ]
+   }
   },
   {
    "id": "p2_01",
@@ -724,7 +922,7 @@
     },
     {
      "b": "Bugüne etkisi",
-     "x": "Bolonya’da Digesta’nın bulunması Roma hukukunun ikinci hayatını başlattı."
+     "x": "Digesta el yazmasının Pisa’da bulunup Bolonya’da incelenmesi Roma hukukunun ikinci hayatını başlattı."
     },
     {
      "b": "565: son",
@@ -772,6 +970,23 @@
     "interpolatio",
     "Institutiones",
     "565"
+   ],
+   "iz": [
+    {
+     "a": "kişi",
+     "k": "Iustinianus kimdir",
+     "x": "MS 527–565 arasında hüküm süren Doğu Roma imparatoru."
+    },
+    {
+     "a": "önemi",
+     "k": "Roma hukuk tarihi bakımından önemi",
+     "x": "Corpus Iuris Civilis’i hazırlattı; Bolonya’da Roma hukuku yeniden canlandı."
+    },
+    {
+     "a": "Digesta",
+     "k": "Digesta’yı kısaca tanıtınız",
+     "x": "Klasik hukukçulardan 50 kitap, kanun gücünde, interpolatio’lu."
+    }
    ]
   },
   {
@@ -1438,7 +1653,7 @@
    "ko": "d8",
    "dk": "d8/b5",
    "ad": "Tullia’nın hakkı ve Cinna",
-   "kaynak": "Okul Pratiği II · Üzüm bağı · soru 1, 2 ve 4",
+   "kaynak": "Okul Pratiği I · Çalışma II (üzüm bağı) · soru 1, 2 ve 4",
    "s": "Hak ve özellikleri nedir, nasıl kurulur? Cinna ile satımdan ne tür hak doğmuştur?",
    "adim": [
     {
@@ -1572,7 +1787,7 @@
    "ko": "d8",
    "dk": "d8/b5",
    "ad": "Tullia: yangın, satış, miras",
-   "kaynak": "Okul Pratiği II · soru 3 ve 5 (ikizi: Pratik kitabı · Olay 11 · soru 10)",
+   "kaynak": "Okul Pratiği I · Çalışma II (üzüm bağı) · soru 3 ve 5 (ikizi: Pratik kitabı · Olay 11 · soru 10)",
    "s": "a) Bağ tamamen yanarsa, b) Makedo bağı Gaius’a devrederse, c) Makedo ölür ve Tullia tek mirasçı olursa hak ne olur? Gaius yararlanmaya engel olabilir mi?",
    "adim": [
     {
@@ -1728,7 +1943,7 @@
    "ko": "d8",
    "dk": "d8/b5",
    "ad": "Aquilius’un arazisi: hypotheca",
-   "kaynak": "Okul Pratiği III · Teminat · soru 1–2 (ikizi: Pratik kitabı · Olay 14)",
+   "kaynak": "Okul Pratiği I · Çalışma III (teminat) · soru 1–2 (ikizi: Pratik kitabı · Olay 14)",
    "s": "Varius’un hakkı ve özellikleri nelerdir? a) Borç ödenirse, b) kısmen ödenirse, c) arazi satılırsa hak ne olur?",
    "adim": [
     {
@@ -1958,7 +2173,50 @@
     "ius in personam",
     "ius in rem",
     "actio empti"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "anlaşma",
+     "k": "bir çömlek için 500 sesterse anlaşır",
+     "x": "Mal ve bedelde anlaşma yeter: satış kuruldu."
+    },
+    {
+     "a": "teslim yok",
+     "k": "ertesi gün alacağını söyler",
+     "x": "Önce anlaşmak malik yapmaz; mülkiyet için teslim gerekir.",
+     "t": 1
+    },
+    {
+     "a": "Titus’a teslim",
+     "k": "Titus’a satılıp teslim edildiğini",
+     "x": "Malik Titus; Antonius yalnız Felix’e actio empti açar."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Felix çömleği Titus’a satsa ama henüz teslim etmeseydi, çömleğin maliki yine Titus olur muydu?",
+     "e": 1,
+     "c": "Satış mülkiyeti geçirmez; teslim olmadığından malik hâlâ Felix’tir, Titus’un da yalnız alacak hakkı vardır."
+    },
+    {
+     "d": "Antonius 500 sesterseyi peşin ödemiş ama çömleği almamış olsaydı, Titus’tan çömleği isteyebilir miydi?",
+     "e": 0,
+     "c": "Ödeme mülkiyet kazandırmaz; Antonius’un hakkı nisbi kalır, Felix’ten bedeli ve zararını ister."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Satışın kurulması",
+     "Mülkiyetin devri",
+     "Mutlak ve nisbi haklar"
+    ],
+    "y": [
+     "Zapttan sorumluluk",
+     "Rehin",
+     "İntifa hakkı",
+     "Actio noxalis"
+    ]
+   }
   },
   {
    "id": "p8_02",
@@ -2050,7 +2308,55 @@
     "nisbi",
     "evictio",
     "actio empti"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "başkasının malı",
+     "k": "C’ye ait koyunu",
+     "x": "A malik değil; imkânsızlık yalnız sübjektif, satışı bozmaz."
+    },
+    {
+     "a": "satış",
+     "k": "10 as karşılığında B’ye satar",
+     "x": "Borçlandırıcı işlem geçerli; satıcının malik olması gerekmez."
+    },
+    {
+     "a": "teslim yetmez",
+     "k": "bir hafta sonra teslim eder",
+     "x": "Tasarruf yetkisi yok: mülkiyet B’ye geçmez, C malik kalır.",
+     "t": 1
+    },
+    {
+     "a": "dava",
+     "k": "geri almak için dava açar",
+     "x": "C rei vindicatio açar; B, A’dan actio empti ile zararını ister."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Koyun C’nin değil A’nın kendi koyunu olsaydı, B teslimle koyunun maliki olur muydu?",
+     "e": 1,
+     "c": "Malik olan A’nın tasarruf yetkisi bulunurdu; teslimle mülkiyet B’ye geçerdi."
+    },
+    {
+     "d": "B, koyunun C’ye ait olduğunu hiç bilmeseydi, bu teslimle hemen koyunun maliki olur muydu?",
+     "e": 0,
+     "c": "İyiniyet tasarruf yetkisinin yerini tutmaz; nemo plus iuris gereği malik yine C’dir."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Satışın geçerliliği",
+     "Nemo plus iuris",
+     "Rei vindicatio ve zapt"
+    ],
+    "y": [
+     "Rehin",
+     "İntifa hakkı",
+     "Temsil",
+     "Hile"
+    ]
+   }
   },
   {
    "id": "p8_03",
@@ -2132,7 +2438,64 @@
     "çıplak mülkiyet",
     "kişiye bağlı",
     "iyi aile reisi"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "intifa",
+     "k": "Didius lehine intifa hakkı kurar",
+     "x": "Ölçü: malın özü ve amacı korunur, hak kişide kalır."
+    },
+    {
+     "a": "bağ",
+     "k": "bağa çevirmek",
+     "x": "Hayır: malın özü ve ekonomik amacı değişir."
+    },
+    {
+     "a": "kira",
+     "k": "kiraya vermek",
+     "x": "Evet: kira bedeli hukuki üründür, Didius’undur."
+    },
+    {
+     "a": "devir ve kullanım",
+     "k": "hakkı ya da kullanılmasını karısına bırakmak",
+     "x": "Hak devredilemez; kullanılması ise bırakılabilir."
+    },
+    {
+     "a": "geçit",
+     "k": "komşuya geçit tanımak",
+     "x": "Hayır: intifa konusu üzerinde başkasına aynî hak tanıyamaz."
+    },
+    {
+     "a": "ürün",
+     "k": "zeytinleri satmak",
+     "x": "Evet: topladığı doğal ürünün malikidir."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Tacitus, Didius’a intifa kurmayıp bahçenin mülkiyetini devretseydi, Didius onu bağa çevirebilir miydi?",
+     "e": 1,
+     "c": "Malik malının niteliğini de değiştirebilir; özü ve amacı koruma yükümü intifa sahibine aittir."
+    },
+    {
+     "d": "Didius hakkını karısına değil, iyi bir bedel ödeyecek bir tüccara devretmek isteseydi, devredebilir miydi?",
+     "e": 0,
+     "c": "İntifa kişiye bağlıdır; devralan kim olursa olsun devredilemez, bedel ödenmesi de bunu değiştirmez."
+    }
+   ],
+   "kur": {
+    "d": [
+     "İntifa hakkı",
+     "Hukuki ve doğal ürün",
+     "Devir ve kullanım farkı"
+    ],
+    "y": [
+     "Rehin",
+     "Oturma hakkı",
+     "Muvazaa",
+     "Actio noxalis"
+    ]
+   }
   },
   {
    "id": "p8_04",
@@ -2174,6 +2537,18 @@
     {
      "b": "Sona erince",
      "x": "Usus ve fructus kendiliğinden malike döner, mülkiyet tamamlanır."
+    },
+    {
+     "b": "16 ay kullanmama: bitirmez",
+     "x": "Klasik dönemde taşınmazda 2, taşınırda 1 yıl kullanmama intifayı bitirir; Iustinianus’ta süre taşınmazda 10 ya da 20, taşınırda 3 yıldır. Bahçede 16 ay yetmez."
+    },
+    {
+     "b": "Meyveleri satabilir",
+     "x": "Umbricius topladığı meyvenin maliki olur, satar ve bedelini alır; toplanmamış ürün de satılabilir."
+    },
+    {
+     "b": "Hakkı koruyan dava",
+     "x": "Klasik dönemde vindicatio ususfructus, Iustinianus döneminde actio confessoria; ikisi de actio in rem’dir."
     }
    ],
    "tur": "kitap",
@@ -2219,7 +2594,55 @@
     "mutlak hak",
     "actio conducti",
     "birleşme"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "intifa",
+     "k": "on yıllığına intifa hakkı kurar",
+     "x": "Sınırlı aynî hak: kullanma ve ürün; abusus malikte."
+    },
+    {
+     "a": "süre",
+     "k": "Bir yıl sonra",
+     "x": "On yıl dolmadı; satış da süreyi kesmez.",
+     "t": 1
+    },
+    {
+     "a": "satış",
+     "k": "bahçeyi Gaius’a satıp devreder",
+     "x": "Çıplak malik satabilir; Gaius bahçeyi intifayla yüklü alır."
+    },
+    {
+     "a": "çıkarma isteği",
+     "k": "Gaius Umbricius’un çıkmasını ister",
+     "x": "Çıkaramaz: hak mutlaktır. Kiracı olsaydı sonuç değişirdi."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Gaius’un çıkma isteği on yıllık süre dolduktan sonra gelseydi, Umbricius bahçede yine kalabilir miydi?",
+     "e": 1,
+     "c": "Süre dolunca intifa sona erer; kullanma ve ürün yetkisi malike döner, Gaius çıkmasını isteyebilir."
+    },
+    {
+     "d": "Gaius bahçeyi alırken üzerinde intifa bulunduğunu bilmeseydi, Umbricius’u çıkarabilir miydi?",
+     "e": 0,
+     "c": "İntifa herkese karşı ileri sürülen aynî haktır; Gaius bilmese de bahçeyi intifayla yüklü alır."
+    }
+   ],
+   "kur": {
+    "d": [
+     "İntifa hakkı",
+     "İntifa ile kira farkı",
+     "Aynî hakkın mutlaklığı"
+    ],
+    "y": [
+     "Rehin",
+     "Arzi irtifak",
+     "Zapttan sorumluluk",
+     "Muvazaa"
+    ]
+   }
   },
   {
    "id": "p8_05",
@@ -2258,6 +2681,10 @@
      "b": "Ölüm bitirir",
      "x": "Mirasçı Mancinus ocağı işletmeye devam edemez.",
      "o": 1
+    },
+    {
+     "b": "Çıkan taştan figür yapıp satmak",
+     "x": "Taş ocağın ürünüdür; çıkarınca Cassius’un olur, işleyip satabilir. Tartışmalı olan, yeni ocak açmasıdır."
     }
    ],
    "tur": "kitap",
@@ -2296,7 +2723,55 @@
     "çıplak malik",
     "hak ehliyeti",
     "ölüm"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "intifa",
+     "k": "on yıllık intifa hakkı var",
+     "x": "Sınırlı aynî hak; ölümle ve hak ehliyetinin kaybıyla biter."
+    },
+    {
+     "a": "yeni ocak",
+     "k": "Yeni ocaklar açar",
+     "x": "Özü ve amacı değiştiriyorsa yetki aşılır; tartış."
+    },
+    {
+     "a": "süre",
+     "k": "Bir yıl sonra",
+     "x": "On yıllık süre dolmadı; intifa bu yüzden bitmez.",
+     "t": 1
+    },
+    {
+     "a": "devir",
+     "k": "Durus araziyi Domitius’a devreder",
+     "x": "Çıplak malik devredebilir; intifa sürer."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Durus araziyi Domitius’a değil, intifa sahibi Cassius’a devretseydi, intifa hakkı yine sürer miydi?",
+     "e": 1,
+     "c": "İntifa ile mülkiyet aynı kişide birleşince intifa sona erer; kimse kendi malında irtifak sahibi olmaz."
+    },
+    {
+     "d": "Durus araziyi satmak yerine Domitius’a bağışlayıp devretseydi, Cassius’un intifa hakkı sona erer miydi?",
+     "e": 0,
+     "c": "Aynî hak malı izler; devrin satıştan ya da bağıştan doğması intifayı etkilemez."
+    }
+   ],
+   "kur": {
+    "d": [
+     "İntifada malın özü",
+     "Aynî hakkın mutlaklığı",
+     "İntifanın sona ermesi"
+    ],
+    "y": [
+     "Rehin",
+     "Kanuni su irtifakı",
+     "Zapttan sorumluluk",
+     "Muvazaa"
+    ]
+   }
   },
   {
    "id": "p8_06",
@@ -2338,6 +2813,10 @@
     {
      "b": "Ödenmezse satış",
      "x": "Alacaklı malı satar; malik olmadan mülkiyeti geçirmesi nemo plus iuris’in istisnasıdır."
+    },
+    {
+     "b": "Ev satılırsa Varius’un çaresi",
+     "x": "Rehin hakta ayıptır. Banker evi satışa çıkarırsa zapt gerçekleşir; Varius, rahat zilyetliği sağlamayan Salvius’a actio empti açar."
     }
    ],
    "tur": "kitap",
@@ -2386,7 +2865,54 @@
     "aynî hak",
     "abusus",
     "ius distrahendi"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "alacak",
+     "k": "bankerden ödünç para alır",
+     "x": "Rehnin ilk şartı: güvenceye alınacak bir alacak."
+    },
+    {
+     "a": "teminat",
+     "k": "Roma’daki evini teminat gösterir",
+     "x": "Alacağa bağlı sınırlı aynî hak; şekilsiz anlaşmayla kurulur."
+    },
+    {
+     "a": "zilyetlik",
+     "k": "ev elinde kalır",
+     "x": "Hypotheca; teslim edilseydi pignus olurdu."
+    },
+    {
+     "a": "satış",
+     "k": "evi Varius’a satıp devreder",
+     "x": "Salvius satabilir; rehin yeni malike karşı da sürer."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Salvius evi teminat göstermeden yalnız ödünç alsaydı, banker yeni malik Varius’un elindeki eve başvurabilir miydi?",
+     "e": 1,
+     "c": "Rehin kurulmadığından bankerin yalnız Salvius’a karşı alacağı olur; Varius’un evine yönelemez."
+    },
+    {
+     "d": "Varius evi alırken bankerin rehninden hiç haberdar olmasaydı, rehin ona karşı yine ileri sürülür müydü?",
+     "e": 0,
+     "c": "Rehin aynî haktır ve malı izler; Varius’un bilmemesi bankerin hakkını ortadan kaldırmaz."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Rehin türleri",
+     "Aynî hakkın malı izlemesi",
+     "Nemo plus iuris istisnası"
+    ],
+    "y": [
+     "İntifa hakkı",
+     "Zapttan sorumluluk",
+     "Arzi irtifak",
+     "Muvazaa"
+    ]
+   }
   },
   {
    "id": "p8_07",
@@ -2471,7 +2997,54 @@
     "yararlanan taşınmaz",
     "yüklü taşınmaz",
     "şahsi irtifak"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "yararlanan arazi",
+     "k": "Susuz arazisi olan Titius",
+     "x": "Hak arazi yararına: arzi irtifak, kişiye bağlı değil."
+    },
+    {
+     "a": "su hakkı",
+     "k": "komşusu Livius’un kuyusundan yararlanma hakkı",
+     "x": "Kanuni su irtifakı: Livius’un arazisine yüklenmiş aynî hak."
+    },
+    {
+     "a": "devir",
+     "k": "arazisini Claudius’a devreder",
+     "x": "Arazi kime geçerse irtifak da ona geçer."
+    },
+    {
+     "a": "kişisel sanma",
+     "k": "“hak Titius’undu” diyerek suyu keser",
+     "x": "Yanlış: hak araziye bağlı. İntifa olsaydı haklı olurdu.",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "Claudius araziyi edinmeden, yalnız Titius’un dostu olarak su almak isteseydi, kuyudan yararlanabilir miydi?",
+     "e": 1,
+     "c": "Arzi irtifak yararlanan taşınmaza bağlıdır; araziyi edinmeyen kişi bu hakka dayanamaz."
+    },
+    {
+     "d": "Titius araziyi devrederken su hakkından hiç söz etmeseydi, Claudius kuyudan yine yararlanabilir miydi?",
+     "e": 0,
+     "c": "Arzi irtifak taşınmaza bağlıdır; ayrıca konuşulmasa da araziyle birlikte Claudius’a geçer."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Kanuni su irtifakı",
+     "Arzi ve şahsi irtifak"
+    ],
+    "y": [
+     "Rehin",
+     "Zapttan sorumluluk",
+     "Actio noxalis",
+     "Nemo plus iuris istisnası"
+    ]
+   }
   },
   {
    "id": "p8_08",
@@ -2512,6 +3085,10 @@
     {
      "b": "Devletler hukuku değildir",
      "x": "Ius gentium bugünkü milletlerarası hukuk değil, Roma hukukudur."
+    },
+    {
+     "b": "Kesiştikleri yer",
+     "x": "Ius gentium kurallarını çoğunlukla praetor peregrinus koyduğu için bunlar aynı zamanda ius honorarium’dur; iki ayrım birbirini örter."
     }
    ],
    "tur": "kitap",
@@ -2555,6 +3132,23 @@
     "beyanname",
     "kaynak",
     "uygulama alanı"
+   ],
+   "iz": [
+    {
+     "a": "ius gentium",
+     "k": "Ius gentium nedir",
+     "x": "Yabancıya da uygulanan Roma hukuku; praetor peregrinus geliştirdi."
+    },
+    {
+     "a": "ius honorarium",
+     "k": "Ius honorarium",
+     "x": "Magistra beyannamesinden doğar; yardım eder, tamamlar, düzeltir."
+    },
+    {
+     "a": "ölçüt",
+     "k": "ile karşılaştırınız",
+     "x": "Birinde uygulama alanı, ötekinde kaynak; ikisi ius civile’yi yumuşatır."
+    }
    ]
   },
   {
@@ -2636,7 +3230,292 @@
     "mutlak hak",
     "nisbi hak",
     "zamanda öncelik"
+   ],
+   "iz": [
+    {
+     "a": "K’nın hakkı",
+     "k": "beş yıllığına 3000 sesterse K’ya kullandırır",
+     "x": "İntifa mı kira mı? İki ihtimali ayrı ayrı yaz."
+    },
+    {
+     "a": "sıra",
+     "k": "Sonra B’ye villada",
+     "x": "İki aynî hak çatışırsa zamanca önce kurulan kazanır."
+    },
+    {
+     "a": "B’nin hakkı",
+     "k": "başkasına kiralama yetkisi de veren aynî bir hak",
+     "x": "İntifa: kullanma ve kiraya verip ürününü alma."
+    },
+    {
+     "a": "boşaltma isteği",
+     "k": "K’dan villayı boşaltmasını ister",
+     "x": "K intifacıysa kalır; kiracıysa çıkar, zararını R’den ister."
+    }
+   ],
+   "ya": [
+    {
+     "d": "B’nin aynî hakkı K’nınkinden önce kurulmuş olsaydı, K intifa sahibi sayılsa bile villada kalabilir miydi?",
+     "e": 1,
+     "c": "İki aynî hak çatışınca önce kurulan önde gelir; bu kez B öncedir ve K villayı bırakır."
+    },
+    {
+     "d": "Kira beş değil yirmi yıllık olsaydı, kiracı sayılan K, B’nin boşaltma isteğine karşı koyabilir miydi?",
+     "e": 0,
+     "c": "Kira hakkı süresi ne olursa olsun nisbidir; K villayı bırakır, zararını R’den ister."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Mutlak ve nisbi haklar",
+     "Zamanda öncelik",
+     "İntifa hakkı"
+    ],
+    "y": [
+     "Rehin",
+     "Usucapio",
+     "Arzi irtifak",
+     "Nemo plus iuris"
+    ]
+   }
+  },
+  {
+   "id": "p8_10",
+   "ko": "d8",
+   "dk": "d8/b4",
+   "ad": "Mülkiyet hakkı ve iki davası",
+   "kaynak": "Pratik kitabı · Olay 1 · soru 2",
+   "s": "Mülkiyet hakkını (ius dominii) ve özelliklerini açıklayınız.",
+   "adim": [
+    {
+     "b": "Aynî haktır",
+     "x": "Maddi mal üzerinde sahibine doğrudan hâkimiyet verir.",
+     "o": 1
+    },
+    {
+     "b": "Mutlak haktır",
+     "x": "Herkes ihlal edebilir; ihlal eden herkese karşı ileri sürülür.",
+     "o": 1
+    },
+    {
+     "b": "En geniş aynî haktır",
+     "x": "Öbür aynî haklar malikin yetkilerinden yalnız bir kısmını verir.",
+     "o": 1
+    },
+    {
+     "b": "Kaynaklarda tarifi yok",
+     "x": "Yetkileri Orta Çağ doktrini toplamıştır: ius utendi, fruendi, abutendi."
+    },
+    {
+     "b": "Usus, fructus, abusus",
+     "x": "Kullanma; ürününden yararlanma; başkasına devretme, üzerinde hak kurma, değiştirme ve yok etme.",
+     "o": 1
+    },
+    {
+     "b": "Sınırı",
+     "x": "Malik, hukuk düzeni ve yaptığı hukuki muamelelerle sınırlanmadıkça dilediği gibi davranır. Bugünkü karşılığı TMK 683’tür."
+    },
+    {
+     "b": "Rei vindicatio",
+     "x": "Zilyet olmayan malik, malik olmayan zilyede karşı açar. Amaç mülkiyetin tespiti ve malın geri alınmasıdır.",
+     "o": 1
+    },
+    {
+     "b": "Actio negatoria",
+     "x": "Mal malikin elindeyken kullanması engellenirse açılır. Amaç müdahaleyi durdurmak ve ilerisini önlemektir.",
+     "o": 1
+    }
+   ],
+   "tur": "kitap",
+   "gor": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Rei vindicatio",
+      "Actio negatoria"
+     ],
+     "sat": [
+      [
+       "Mal kimde?",
+       "başkasında",
+       "malikte"
+      ],
+      [
+       "Sorun ne?",
+       "zilyetliği kaybetti",
+       "kullanması engelleniyor"
+      ],
+      [
+       "Ne ister?",
+       "malı geri",
+       "müdahalenin bitmesi"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "Mülkiyet **aynî** ve **mutlak** haktır; aynî hakların **en genişidir**.",
+    "Üç yetki: **usus**, **fructus**, **abusus**.",
+    "Mal başkasındaysa **rei vindicatio**; mal sende ama engelleniyorsan **actio negatoria**."
+   ],
+   "eksik": [
+    "İki davayı da yaz ve farkını malın kimde olduğuna bağla."
+   ],
+   "kelime": [
+    "ius dominii",
+    "aynî hak",
+    "mutlak hak",
+    "usus",
+    "fructus",
+    "abusus",
+    "rei vindicatio",
+    "actio negatoria"
+   ],
+   "iz": [
+    {
+     "a": "tanım",
+     "k": "Mülkiyet hakkını (ius dominii)",
+     "x": "Aynî, mutlak ve en geniş hak diye başla"
+    },
+    {
+     "a": "özellik",
+     "k": "özelliklerini açıklayınız",
+     "x": "Üç yetki, sınırı ve onu koruyan iki dava"
+    }
    ]
+  },
+  {
+   "id": "p8_11",
+   "ko": "d8",
+   "dk": "d8/b8",
+   "ad": "Fenikeli tacirden alınan mor boya",
+   "kaynak": "Pratik kitabı · Olay 39 · soru 1–2 (kitapta cevap yok)",
+   "s": "a) Fenikeli tacir ile Tacitus arasındaki satış geçerli midir?\nb) Tacitus aile evladı olsaydı satış yine kurulur muydu?",
+   "adim": [
+    {
+     "b": "a) Ius civile yalnız vatandaşa",
+     "x": "Fenikeli tacir peregrinus’tur; ius civile’ye özgü muameleleri yapamaz.",
+     "o": 1
+    },
+    {
+     "b": "a) Satış ius gentium’dandır",
+     "x": "Yabancıların da yapabildiği işlemlerdendir; bu yüzden Romalı ile yabancı arasında geçerli kurulur.",
+     "o": 1
+    },
+    {
+     "b": "a) Şekil aranmaz",
+     "x": "Satış, mal ve bedel üzerinde iradelerin uyuşmasıyla (consensus) kurulur.",
+     "o": 1
+    },
+    {
+     "b": "a) Uyuşmazlığa kim bakar?",
+     "x": "Romalı ile yabancı arasındaki davalar MÖ 242’den beri praetor peregrinus’un görevidir."
+    },
+    {
+     "b": "b) Satış yine kurulur",
+     "x": "Ergin ve aklı yerinde aile evladının fiil ehliyeti vardır; muamele geçerlidir.",
+     "o": 1
+    },
+    {
+     "b": "b) Hak paterfamilias’ın olur",
+     "x": "Aile evladının hak ehliyeti yoktur; kazandığı alacak ve mal aile reisine geçer.",
+     "o": 1
+    }
+   ],
+   "tur": "kitap",
+   "olay": "Boya ticareti yapan Romalı Tacitus, Fenikeli bir tacirden 75 kilo mor boya satın alır. Fenikeli tacir Roma vatandaşı değildir. Tacitus boyayı daha sonra kumaş taciri Casus’a satmayı taahhüt eder.",
+   "ne": "Romalı bir boya tüccarı, vatandaş olmayan bir yabancıdan mal alıyor. Düğüm: yabancıyla yapılan bu satışa hangi hukuk uygulanır ve alıcı aile evladı olsaydı hak kimin olurdu?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Yabancıyla işlem",
+     "adim": [
+      {
+       "s": "İşlem ius civile’ye mi özgü (mancipatio gibi)?",
+       "e": "commercium yoksa yapılamaz",
+       "h": "devam"
+      },
+      {
+       "s": "Ius gentium işlemi mi (satım, kira, traditio)?",
+       "e": "geçerli",
+       "h": "-"
+      },
+      {
+       "s": "Uyuşmazlık çıktı mı?",
+       "e": "praetor peregrinus",
+       "h": "-"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "a) **Geçerli**: satış **ius gentium** işlemidir, yabancıyla da kurulur; şekil gerekmez.",
+    "a) Davaya **praetor peregrinus** bakar.",
+    "b) Yine kurulur; aile evladı işlem yapar, hak **paterfamilias**’ın olur."
+   ],
+   "eksik": [
+    "b’de fiil ehliyeti ile hak ehliyetini ayır: işlem geçerli, hak aile reisinin."
+   ],
+   "bilgi": [
+    "Cevap kitapta yok; çözümlü olaylardaki kurallara dayanır."
+   ],
+   "kelime": [
+    "peregrinus",
+    "ius gentium",
+    "consensus",
+    "praetor peregrinus",
+    "aile evladı",
+    "paterfamilias"
+   ],
+   "iz": [
+    {
+     "a": "alıcı Romalı",
+     "k": "Romalı Tacitus",
+     "x": "Tek taraf vatandaş; ius civile iki tarafı birden kapsamaz"
+    },
+    {
+     "a": "satış",
+     "k": "75 kilo mor boya satın alır",
+     "x": "Satış şekilsizdir, iradelerin uyuşmasıyla kurulur"
+    },
+    {
+     "a": "yabancı satıcı",
+     "k": "Roma vatandaşı değildir",
+     "x": "Peregrinus: ius gentium işlemi yapabilir"
+    },
+    {
+     "a": "sonraki satış",
+     "k": "daha sonra kumaş taciri Casus’a satmayı taahhüt eder",
+     "x": "İlk satışın geçerliliğini etkilemez",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "Fenikeli tacir boyayı satmak yerine bir köleyi mancipatio ile devretmek isteseydi, işlem yine geçerli olur muydu?",
+     "e": 1,
+     "c": "Mancipatio ius civile işlemidir; commercium hakkı olmayan yabancı onu yapamaz, işlem geçersiz olur."
+    },
+    {
+     "d": "Satış sözleşmesi yazıya dökülmemiş olsaydı, yine geçerli olur muydu?",
+     "e": 0,
+     "c": "Satış iradelerin uyuşmasıyla kurulur; yazı ya da başka bir şekil aranmaz."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Ius gentium",
+     "Praetor peregrinus",
+     "Aile evladının işlemi"
+    ],
+    "y": [
+     "Azat etme",
+     "Manus",
+     "Capitis deminutio"
+    ]
+   }
   },
   {
    "id": "p3_02",
@@ -2881,7 +3760,7 @@
    "dk": "d3/b1",
    "ad": "Verus’un dükkânı: ehliyet",
    "kaynak": "Pratik kitabı · Olay 18 · soru 1–6",
-   "s": "Marcus, Verus, Caius ve Indus’un hak ehliyetini değerlendiriniz. Satış geçerli mi? Bedel ödenmezse kim kime dava açar?",
+   "s": "Marcus, Verus, Caius ve Indus’un hak ehliyetini değerlendiriniz. Marcus 7 yaşında sui iuris olsaydı? Manus altındaki anne Clodia’nın hak ehliyeti nedir? Satış geçerli mi? Bedel ödenmezse kim kime dava açar?",
    "adim": [
     {
      "b": "Hak ehliyeti: üç status birlikte",
@@ -2926,6 +3805,14 @@
      "b": "Verus, Severus’a munzam dava açar",
      "x": "Indus efendisinin talimatıyla davrandığı için Severus ek sorumludur.",
      "o": 1
+    },
+    {
+     "b": "Marcus 7 yaşında sui iuris olsaydı: ehliyet var",
+     "x": "Sui iuris olmak yaşa bağlı değildir; yedi yaşındaki Marcus’un da hak ehliyeti olurdu."
+    },
+    {
+     "b": "Clodia: manus altında, ehliyet yok",
+     "x": "Kocasının kız evladı yerindedir, alieni iuris’tir. Kocası Verus ölünce sui iuris olur, ama hiçbir zaman pater familias olamaz."
     }
    ],
    "tur": "kitap",
@@ -3156,7 +4043,7 @@
     {
      "d": "Marcus’un paterfamiliası olan babası dün ölmüş olsaydı, cevap yine “Sınırlı” mı olurdu?",
      "e": 1,
-     "c": "Üzerinde paterfamilias kalmadığından sui iuris olur; hak ehliyeti “Var”dır ve iki çocuğu artık onun hâkimiyetindedir."
+     "c": "Üzerinde paterfamilias kalmadığından sui iuris olur; hak ehliyeti “Var”dır; çocukları varsa artık onun hâkimiyetindedir."
     },
     {
      "d": "Servius 12 değil 30 yaşında olsaydı, dedesinin ölümü onu sui iuris yapar mıydı?",
@@ -3221,6 +4108,14 @@
     {
      "b": "Aemilia’ya da vasi gerekir",
      "x": "Sui iuris kadındır ve üç çocuğu olduğu söylenmemiştir."
+    },
+    {
+     "b": "Claudia ile Cornelia’nın vasisi yok",
+     "x": "Kadın vesayeti yalnız sui iuris kadın içindir; ikisi alieni iuris olduğu için vasiye bağlı değildir."
+    },
+    {
+     "b": "Koca alieni iuris olsaydı",
+     "x": "Hâkimiyet kocada değil, kocanın paterfamilias’ında olurdu. Olayda “kocası sui iuris” denmesi bu yüzden önemlidir."
     }
    ],
    "tur": "okul",
@@ -3838,6 +4733,10 @@
     {
      "b": "Dionysios’un ehliyeti neye göre?",
      "x": "Kendi hukukuna ya da ius gentium’a göre belirlenir. Babasının ölmesi eksik olan vatandaşlığı tamamlamaz."
+    },
+    {
+     "b": "Valerius neyi kaybeder?",
+     "x": "Vatandaşlıkla birlikte malvarlığını ve varsa çocukları üzerindeki patria potestas’ı yitirir. Hafif sürgün relegatio’da bunlar kalır."
     }
    ],
    "tur": "okul",
@@ -3990,6 +4889,14 @@
     {
      "b": "Terk azat değildir",
      "x": "Efendi mülkiyetten vazgeçerse köle sahipsiz mal olur, statusu değişmez."
+    },
+    {
+     "b": "MS I. yüzyıldan sonra",
+     "x": "Praetor azatlısı ius civile’ye göre de hür sayıldı; kitaba göre mülkiyet ve vasiyetname hakkı olmadı. Iustinianus iki azat türünün farkını kaldırdı."
+    },
+    {
+     "b": "Kölenin haksız fiili",
+     "x": "Borcu tam borçtur, ama kölenin dava ehliyeti yoktur. Efendiye actio noxalis açılır; efendi cezayı öder ya da köleyi teslim eder."
     }
    ],
    "tur": "kitap",
@@ -4035,7 +4942,49 @@
     "censu",
     "testamento",
     "inter amicos"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "patronus",
+     "k": "Augustus döneminde Marcus",
+     "x": "Eski efendi: azatlının kanuni mirasçısı; karşılıklı nafaka var."
+    },
+    {
+     "a": "azatlı",
+     "k": "Yunan azatlısı Celeus’tan",
+     "x": "Azatla hür olan köle; hak ehliyeti kısıtlı, köleden farklı."
+    },
+    {
+     "a": "süren bağ",
+     "k": "oğluna hitabet öğretmesini ister",
+     "x": "Azatlı ile eski efendi arasındaki patronus bağı sürer."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Marcus, Celeus’u azat etmeyip yalnız üzerindeki mülkiyetten vazgeçmiş olsaydı, Celeus yine azatlı sayılır mıydı?",
+     "e": 1,
+     "c": "Terk azat değildir; Celeus sahipsiz bir mal olur ve kölelik statüsü değişmez."
+    },
+    {
+     "d": "Celeus çok zengin ve ünlü bir hitabet ustası olsaydı, azatlı hâliyle senatus’a girebilir miydi?",
+     "e": 0,
+     "c": "Azatlının hak ehliyeti kısıtlıdır; serveti ve ünü senatus yasağını kaldırmaz."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Azatlının statüsü",
+     "Azat yolları",
+     "Kölenin statüsü"
+    ],
+    "y": [
+     "Manus",
+     "Emancipatio",
+     "Adrogatio",
+     "Kişiliğin başlangıcı"
+    ]
+   }
   },
   {
    "id": "p3_13",
@@ -4052,7 +5001,7 @@
     },
     {
      "b": "Sonuçları",
-     "x": "Görev alamaz, başkasını temsil edemez, tanıklık yapamaz; hak ehliyeti daralır, bitmez.",
+     "x": "Görev alamaz, dava açamaz, başkasını temsil edemez, tanıklık yapamaz; hak ehliyeti daralır, bitmez.",
      "o": 1
     },
     {
@@ -4080,7 +5029,7 @@
     }
    ],
    "tur": "kitap",
-   "olay": "Emancipatio ile çıkmış Mancinus’un annesi, kocasının manus’u altındadır. Kardeşi Proculus hırsızlıktan mahkûm olur; babası resmindeki yüzünü “itibarını yitirdi” diye kazır.",
+   "olay": "Emancipatio ile çıkmış Mancinus’un annesi, kocasının manus’u altındadır. Sui iuris olan 18 yaşındaki kardeşi Proculus hırsızlıktan mahkûm olur; babası resmindeki yüzünü “itibarını yitirdi” diye kazır.",
    "ne": "Bir ailede üç farklı durum var: infamis oğul, hâkimiyetten çıkan oğul, koca hâkimiyetindeki anne. Her birinin hak ehliyeti soruluyor.",
    "gor": [
     {
@@ -4126,7 +5075,60 @@
     "manus",
     "alieni iuris",
     "emancipatio"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "emancipatio",
+     "k": "Emancipatio ile çıkmış Mancinus’un",
+     "x": "Baba hâkimiyeti biter: sui iuris; capitis deminutio minima."
+    },
+    {
+     "a": "manus",
+     "k": "annesi, kocasının manus’u altındadır",
+     "x": "Alieni iuris: hak ehliyeti yok, kazandığı kocasınındır."
+    },
+    {
+     "a": "mahkûmiyet",
+     "k": "Proculus hırsızlıktan mahkûm olur",
+     "x": "Infamia bu mahkûmiyetle kendiliğinden doğar."
+    },
+    {
+     "a": "babanın tepkisi",
+     "k": "babası resmindeki yüzünü",
+     "x": "İtibar kaybını kazıma değil, mahkûmiyet doğurur.",
+     "t": 1
+    },
+    {
+     "a": "infamia",
+     "k": "itibarını yitirdi",
+     "x": "Görev, temsil, tanıklık yok; hak ehliyeti daralır, bitmez."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Mancinus’un annesi manus’suz evli olsaydı ve babası da ölmüş bulunsaydı, hak ehliyeti yine olmaz mıydı?",
+     "e": 1,
+     "c": "Annesi sui iuris olur; kocasına da tabi olmadığından hak ehliyeti vardır."
+    },
+    {
+     "d": "Mancinus emancipatio’dan sonra babasının evinde oturmaya devam etseydi, yine sui iuris sayılır mıydı?",
+     "e": 0,
+     "c": "Statüyü oturulan yer değil hâkimiyet belirler; emancipatio ile potestas bitmiştir."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Infamia",
+     "Manus",
+     "Emancipatio"
+    ],
+    "y": [
+     "Adrogatio",
+     "Postliminium",
+     "Azat yolları",
+     "Actio noxalis"
+    ]
+   }
   },
   {
    "id": "p3_14",
@@ -4210,7 +5212,55 @@
     "noxa",
     "teslim",
     "peculium"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "köle",
+     "k": "Iulius’un kölesi Lentulus",
+     "x": "Köle borçlanır ama dava ehliyeti yok: dava efendiye."
+    },
+    {
+     "a": "haksız fiil",
+     "k": "tartışmada Sabinus’u yaralar",
+     "x": "Actio noxalis: efendi ya öder ya köleyi teslim eder."
+    },
+    {
+     "a": "eski efendi",
+     "k": "Iulius bunu duyunca",
+     "x": "Satış sonrası Iulius davalı yazılmaz; noxa köleyi izler.",
+     "t": 1
+    },
+    {
+     "a": "yeni efendi",
+     "k": "köleyi hemen Titus’a satıp devreder",
+     "x": "Davalı Titus; kusursuz olması onu kurtarmaz."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Iulius köleyi Titus’a satmasaydı, Sabinus’un actio noxalis’te davalısı yine Titus mu olurdu?",
+     "e": 1,
+     "c": "Davalı Iulius olur; noxa sorumluluğu köleyi izler ve satış yoksa efendi değişmemiştir."
+    },
+    {
+     "d": "Titus köleyi satın alırken yaralamadan hiç haberdar olmasaydı, actio noxalis yine ona açılır mıydı?",
+     "e": 0,
+     "c": "Efendinin bilgisi ve kusuru aranmaz; sorumluluk köleyi izlediğinden davalı Titus’tur."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Actio noxalis",
+     "Kölenin haksız fiili",
+     "Peculium"
+    ],
+    "y": [
+     "Azat yolları",
+     "Zapttan sorumluluk",
+     "Rehin",
+     "Manus"
+    ]
+   }
   },
   {
    "id": "p3_15",
@@ -4297,7 +5347,56 @@
     "status familiae",
     "sui iuris",
     "alieni iuris"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "yaş",
+     "k": "23 yaşındaki",
+     "x": "25 yaşından küçük olmak hak ehliyetini etkilemez.",
+     "t": 1
+    },
+    {
+     "a": "üç şart",
+     "k": "hür Romalı sui iuris Amulius",
+     "x": "Hür, vatandaş, sui iuris: hak ehliyeti var."
+    },
+    {
+     "a": "yine yaş",
+     "k": "26 yaşındaki Cassius",
+     "x": "Yetişkin olmak sonucu değiştirmez.",
+     "t": 1
+    },
+    {
+     "a": "hâkimiyet",
+     "k": "babası Tiberius’un hâkimiyetindedir",
+     "x": "Alieni iuris: hak ehliyeti yok, kazandığı babasınındır."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Tiberius ölmüş ve Cassius’un üstünde başka aile büyüğü kalmamış olsaydı, Cassius yine hak ehliyetsiz mi olurdu?",
+     "e": 1,
+     "c": "Cassius sui iuris olur; hür bir Romalı olarak üç şart tamamlanır ve hak ehliyeti kazanır."
+    },
+    {
+     "d": "Amulius 23 değil 13 yaşında olsaydı, hür, Romalı ve sui iuris olarak hak ehliyeti yine olur muydu?",
+     "e": 0,
+     "c": "Yaş hak ehliyetini etkilemez; küçüklük yalnız işlem yapabilme, yani fiil ehliyeti sorunudur."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Hak ehliyetinin şartları",
+     "Alieni iuris olmak",
+     "Azatlı ve Latin’in ehliyeti"
+    ],
+    "y": [
+     "Capitis deminutio",
+     "Postliminium",
+     "Adrogatio",
+     "Kişiliğin başlangıcı"
+    ]
+   }
   },
   {
    "id": "p3_16",
@@ -4335,6 +5434,10 @@
      "b": "İntifa olsaydı biterdi",
      "x": "İntifa hak ehliyetinin kaybıyla sona erer.",
      "o": 1
+    },
+    {
+     "b": "Oturma hakkı ile intifa",
+     "x": "İkisi de devredilmez, mirasa geçmez. Oturma hakkı yalnız evde oturma ve kiraya verme yetkisi verir; intifa her tür malda tam yararlanma sağlar."
     }
    ],
    "tur": "kitap",
@@ -4383,7 +5486,49 @@
     "capitis deminutio minima",
     "habitatio",
     "ususfructus"
-   ]
+   ],
+   "iz": [
+    {
+     "a": "aile reisi",
+     "k": "Aile reisi Probatius’un",
+     "x": "Sui iuris; evlat edinilmesine adrogatio denir, adoptio değil."
+    },
+    {
+     "a": "oturma hakkı",
+     "k": "oturma hakkı (habitatio) vardır",
+     "x": "Hak ehliyetinin kaybıyla bitmez; intifa olsaydı biterdi."
+    },
+    {
+     "a": "evlat edinme",
+     "k": "Titus, onu evlat edinir",
+     "x": "Alieni iuris olur, hak ehliyetini yitirir; malı Titus’a geçer."
+    }
+   ],
+   "ya": [
+    {
+     "d": "Titus Probatius’u değil de Probatius Titus’u adrogatio ile edinseydi, Probatius ehliyetini yine yitirir miydi?",
+     "e": 1,
+     "c": "Evlat edinen sui iuris kalır; hâkimiyet altına giren edinilendir, Probatius ehliyetini korur."
+    },
+    {
+     "d": "Probatius daha önce consul olmuş saygın biri olsaydı, adrogatio ile yine alieni iuris olur muydu?",
+     "e": 0,
+     "c": "Kamu görevi ve saygınlık aile durumunu korumaz; evlat edinilen Titus’un hâkimiyetine girer."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Adrogatio",
+     "Capitis deminutio minima",
+     "Oturma hakkı"
+    ],
+    "y": [
+     "Emancipatio",
+     "Manus",
+     "Azat yolları",
+     "Actio noxalis"
+    ]
+   }
   },
   {
    "id": "p3_01",

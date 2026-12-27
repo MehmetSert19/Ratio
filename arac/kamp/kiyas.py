@@ -24,4 +24,5 @@ for a,v in J.items():
     if 'v' not in v: H.append(f'{a}: mini olay yok')
     if '—' in json.dumps(v,ensure_ascii=False): H.append(f'{a}: uzun çizgi')
 print(len(J),'çift; eksik',sorted(C-set(J))[:10],'· doğru cevap ilk/ikinci:',sum(v.get('v',{}).get('d')==a.split('|')[0] for a,v in J.items()),sum(v.get('v',{}).get('d')==a.split('|')[1] for a,v in J.items())); print('\n'.join(H) or 'hata yok')
-if '--kuru' not in sys.argv: json.dump(J,open(K+'/kiyas.json','w'),ensure_ascii=False,indent=1,sort_keys=True)
+if '--kuru' not in sys.argv: J={**(json.load(open(K+'/kiyas.json')) if os.path.exists(K+'/kiyas.json') else {}),**J}; json.dump(J,   # var olanlar durur
+  open(K+'/kiyas.json','w'),ensure_ascii=False,indent=1,sort_keys=True)
