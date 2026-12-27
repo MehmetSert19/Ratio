@@ -613,6 +613,19 @@ body.km-ses-acik:not(.oki-acik) .oki-bar{display:none}
 .km-ck{max-width:760px;width:100%;margin-inline:auto}.km-ck .km-ilr{margin:14px 0 12px}
 .ck-kart.km-cy{padding:18px;touch-action:auto;max-width:none}
 .km-cy .km-olay{margin-top:14px}
+.km-izb{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-6px 0 4px}.km-izb .btn .ic{width:18px;height:18px}
+.km-olay[data-iz="0"] :is(.km-izl,sup),.km-olay:not([data-iz]) sup{display:none}
+.km-olay[data-iz="1"] .km-iz{cursor:pointer;background:var(--accent-soft);border-radius:4px;padding:1px 3px;margin:0 -1px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.km-olay[data-iz="1"] .km-iz.tz{background:var(--bad-soft)}
+.km-iz sup{font-family:var(--f-ui);font-size:.66em;font-weight:700;line-height:0;margin-left:2px;color:var(--accent)}.km-iz.tz sup{color:var(--bad)}
+.km-izl{list-style:none;margin:12px 0 0;padding:4px 0 0;border-top:1px solid var(--rule)}
+.km-izl li{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:start;border-radius:var(--r-m)}
+.km-izl button{all:unset;cursor:pointer;display:grid;place-items:center;width:40px;min-height:44px}.km-izl button:focus-visible{outline:2px solid var(--focus);border-radius:8px}
+.km-izl button span{display:grid;place-items:center;width:24px;height:24px;border-radius:7px;background:var(--accent-soft);color:var(--accent);font-size:13px;font-weight:700}
+.km-izl .tz button span{background:var(--bad-soft);color:var(--bad)}
+.km-izl li p{font-family:var(--f-ui);font-size:calc(16px*var(--ok));line-height:calc(1.5*var(--olh));padding:10px 6px 8px 0}
+.km-izm{font-size:.92em;white-space:nowrap}
+.km-iz.sec,.km-izl li.sec{box-shadow:0 0 0 2px var(--accent)}.km-iz.tz.sec,.km-izl li.tz.sec{box-shadow:0 0 0 2px var(--bad)}
 .km-csoru{font-family:var(--f-display);font-size:calc(19px*var(--ok));line-height:calc(1.55*var(--olh));margin-top:14px}
 .km-cn{margin-top:20px;padding-top:14px;border-top:1px solid var(--rule);color:var(--ink-2);line-height:1.5}.km-cn b{color:var(--ink)}
 .km-cs{margin-top:10px}.km-cs summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;min-height:44px;font-size:19px;font-weight:600;line-height:1.3}.km-cs summary::-webkit-details-marker{display:none}.km-cs[open] summary .ic{transform:rotate(180deg)}.km-cs .km-csoru{font-size:calc(16.5px*var(--ok));margin-top:8px}

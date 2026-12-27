@@ -106,7 +106,39 @@
     "TBK 5/1",
     "TBK 11/1"
    ],
-   "ne": "Ressam (A), galerici (B)'ye mektupla tablosunu 100.000 TL'ye satmayı öneriyor. (B) mektupla evet diyor; mektup atölyeye varıyor ama (A)'ya üç gün sonra veriliyor. Düğüm: sözleşme hangi gün kuruldu, hangi günden işler?"
+   "ne": "Ressam (A), galerici (B)'ye mektupla tablosunu 100.000 TL'ye satmayı öneriyor. (B) mektupla evet diyor; mektup atölyeye varıyor ama (A)'ya üç gün sonra veriliyor. Düğüm: sözleşme hangi gün kuruldu, hangi günden işler?",
+   "iz": [
+    {
+     "a": "süresiz öneri",
+     "k": "100.000 TL'ye satmaya hazır olduğunu yazar",
+     "x": "Konu ve bedel belli, bağlanma iradesi var: öneridir",
+     "m": "TBK 1"
+    },
+    {
+     "a": "kabul gönderimi",
+     "k": "13.10.2026'da postayla yanıt verir",
+     "x": "Sözleşme kurulunca hüküm bu günden doğar",
+     "m": "TBK 11/1"
+    },
+    {
+     "a": "uygun kabul",
+     "k": "teklifi uygun bulduğunu ve tabloyu almak istediğini",
+     "x": "Öneriye uygun beyandır: kabul",
+     "m": "TBK 1"
+    },
+    {
+     "a": "ulaşma",
+     "k": "16.10.2026'da (A)'nın atölyesine gelir",
+     "x": "Hâkimiyet alanına girdi, sözleşme o gün kurulur",
+     "m": "TBK 1"
+    },
+    {
+     "a": "geç öğrenme",
+     "k": "ancak 19.10.2026'da verir",
+     "x": "Tuzak: öğrenme aranmaz, tarih değişmez",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p1_02",
@@ -204,7 +236,33 @@
     "yapılmamış sayılır",
     "TBK 11/1"
    ],
-   "ne": "Ressam (A)'nın tablo önerisine (B) 13.10.2026'da mektupla evet diyor. Bir ihtimalde mektup on gün sonra ulaşıyor; ötekinde (B), mektup varmadan e-postayla vazgeçiyor. Soru şu: her ihtimalde sözleşmenin akıbeti ne?"
+   "ne": "Ressam (A)'nın tablo önerisine (B) 13.10.2026'da mektupla evet diyor. Bir ihtimalde mektup on gün sonra ulaşıyor; ötekinde (B), mektup varmadan e-postayla vazgeçiyor. Soru şu: her ihtimalde sözleşmenin akıbeti ne?",
+   "iz": [
+    {
+     "a": "zamanında gönderim",
+     "k": "13.10.2026'da postayla kabul mektubu gönderir",
+     "x": "Kabul zamanında; geç ulaşma postadan kaynaklanıyor",
+     "m": "TBK 5/3"
+    },
+    {
+     "a": "geç ulaşma",
+     "k": "mektup atölyeye 23.10.2026'da ulaşır",
+     "x": "Öneren bağlı kalmayacaksa hemen bildirmeli",
+     "m": "TBK 5/3"
+    },
+    {
+     "a": "normal ulaşma",
+     "k": "Mektup 16.10.2026'da ulaşır",
+     "x": "Geri alma bundan bir gün önce ulaşmış",
+     "m": "TBK 10/2"
+    },
+    {
+     "a": "geri alma",
+     "k": "15.10.2026'da (A)'ya tabloyu almaktan vazgeçtiğini",
+     "x": "Kabul yapılmamış sayılır, sözleşme kurulmaz",
+     "m": "TBK 10/2"
+    }
+   ]
   },
   {
    "id": "p1_03",
@@ -308,7 +366,26 @@
     "TBK 8/2",
     "herkese açık öneri"
    ],
-   "ne": "(M) penceresine fiyatlı “kiralık” ilanı asıyor, (K) evi gezip tuttuğunu söylüyor. (Z) firması ise kuaförlere fiyatlı boya broşürü dağıtıyor. Asıl soru: ilan ve broşür sahiplerini ne ölçüde bağlar?"
+   "ne": "(M) penceresine fiyatlı “kiralık” ilanı asıyor, (K) evi gezip tuttuğunu söylüyor. (Z) firması ise kuaförlere fiyatlı boya broşürü dağıtıyor. Asıl soru: ilan ve broşür sahiplerini ne ölçüde bağlar?",
+   "iz": [
+    {
+     "a": "kiralık ilanı",
+     "k": "“50.000 TL'YE SAHİBİNDEN KİRALIK DAİRE”",
+     "x": "Kiracının kişiliği önemli, tek daire: öneriye davet",
+     "m": "TBK 8/1"
+    },
+    {
+     "a": "tuttum beyanı",
+     "k": "daireyi tuttuğunu (M)'ye bildirir",
+     "x": "Bu kabul değil öneridir; kira kurulmadı"
+    },
+    {
+     "a": "broşür",
+     "k": "boyalarının fiyatlarının yer aldığı broşürler",
+     "x": "Fiyat listesi herkese açık öneridir, (Z) bağlı",
+     "m": "TBK 8/2"
+    }
+   ]
   },
   {
    "id": "p1_04",
@@ -410,7 +487,34 @@
     "örtülü kabul yok",
     "risk gönderende"
    ],
-   "ne": "(Z) firması, istemediği hâlde kuaför (M)'nin kapısına 50 TL etiketli saç boyası bırakıyor. (M) boyayı kullanıyor; ertesi gün gelen yetkili para ya da iade istiyor. Düğüm: kullanmak (M)'yi borçlu yapar mı?"
+   "ne": "(Z) firması, istemediği hâlde kuaför (M)'nin kapısına 50 TL etiketli saç boyası bırakıyor. (M) boyayı kullanıyor; ertesi gün gelen yetkili para ya da iade istiyor. Düğüm: kullanmak (M)'yi borçlu yapar mı?",
+   "iz": [
+    {
+     "a": "kuaför",
+     "k": "(Z) firması, kuaför (M)'nin",
+     "x": "Mesleki kullanım: tüketici değil, TBK 7 uygulanır",
+     "m": "TBK 7"
+    },
+    {
+     "a": "sipariş edilmemiş",
+     "k": "dükkân kapısına, üzerinde 50 TL fiyat etiketi",
+     "x": "Ismarlanmamış şey öneri sayılmaz; etiket bunu değiştirmez",
+     "m": "TBK 7"
+    },
+    {
+     "a": "kullanma",
+     "k": "ürünü dün kullandığını",
+     "x": "Tuzak: öneri yoksa kullanmak kabul değildir",
+     "m": "TBK 7",
+     "t": 1
+    },
+    {
+     "a": "fiyat savunması",
+     "k": "etikette fiyatın yazdığını ve ürün sahibinin",
+     "x": "Etiket ve broşür bırakılanı öneriye çevirmez",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p1_05",
@@ -521,7 +625,46 @@
     "susma",
     "TBK 6"
    ],
-   "ne": "(A), borçlularına faizde indirim olabileceğini yazıyor; (B) ve (C) yanıtlıyor, (C) sonradan daha yüksek indirim istiyor. (A) ayrıca bir otele makine önerip susarsa kabul sayacağını söylüyor. Soru şu: hangi yazışmadan sözleşme doğdu?"
+   "ne": "(A), borçlularına faizde indirim olabileceğini yazıyor; (B) ve (C) yanıtlıyor, (C) sonradan daha yüksek indirim istiyor. (A) ayrıca bir otele makine önerip susarsa kabul sayacağını söylüyor. Soru şu: hangi yazışmadan sözleşme doğdu?",
+   "iz": [
+    {
+     "a": "belirsiz ihtar",
+     "k": "“karşılıklı değerlendirilecektir”",
+     "x": "Kesin değil: öneriye davet, sözleşme kurmaz",
+     "m": "TBK 8/1"
+    },
+    {
+     "a": "seçenekli öneri",
+     "k": "18 ya da 24 aylık plan sunar",
+     "x": "Kesin açıklama öneridir; (A) 18 ayı kabul etti"
+    },
+    {
+     "a": "sonraki yazı",
+     "k": "sonra %60 isteyen ikinci yazıyı yollar",
+     "x": "Tuzak: öğrenilen öneri sonradan geri alınamaz",
+     "m": "TBK 10",
+     "t": 1
+    },
+    {
+     "a": "kabul",
+     "k": "ikincisi ulaşmadan 18 aylık planı kabul etmiştir",
+     "x": "%55 ve 18 ayla sözleşme kurulur",
+     "m": "TBK 11/1"
+    },
+    {
+     "a": "susma kaydı",
+     "k": "7 gün içinde olumsuz yanıt yoksa",
+     "x": "Öneren karşı tarafa yanıt yükümü yükleyemez",
+     "m": "TBK 6",
+     "t": 1
+    },
+    {
+     "a": "susma",
+     "k": "Otel susar",
+     "x": "Susma kabul değildir, satış kurulmadı",
+     "m": "TBK 6"
+    }
+   ]
   },
   {
    "id": "p1_a1",
@@ -735,7 +878,40 @@
     "TBK 34/2",
     "TBK 19/1"
    ],
-   "ne": "(A) müzayedede manzara tablosunu almak isterken forma yanlışlıkla otoportrenin kodu olan 1004'ü yazıyor. Paketten otoportre çıkıyor; galerici (G) “siz yazdınız” diyor. Düğüm: yazılan kod mu geçerli, (A) kurtulabilir mi?"
+   "ne": "(A) müzayedede manzara tablosunu almak isterken forma yanlışlıkla otoportrenin kodu olan 1004'ü yazıyor. Paketten otoportre çıkıyor; galerici (G) “siz yazdınız” diyor. Düğüm: yazılan kod mu geçerli, (A) kurtulabilir mi?",
+   "iz": [
+    {
+     "a": "kod listesi",
+     "k": "Manzara 1001, otoportreler 1004 ve 1005 koduyla",
+     "x": "1004 otoportredir; (G) formu böyle anlamakta haklı",
+     "m": "TBK 1"
+    },
+    {
+     "a": "yanlış kod",
+     "k": "“1001” yerine “1004” yazar",
+     "x": "Konuda esaslı açıklama yanılması; dikkatsizlik kusurdur",
+     "m": "TBK 31/1"
+    },
+    {
+     "a": "öğrenme",
+     "k": "evine gelen pakette otoportreyi görür",
+     "x": "Bir yıllık süre bu andan başlar",
+     "m": "TBK 39/1"
+    },
+    {
+     "a": "bildirim",
+     "k": "(G)'yi arayıp yanlışlık olduğunu söyler",
+     "x": "Şekilsiz beyan yeter; kusurlu (A) menfi zarar öder",
+     "m": "TBK 35/1"
+    },
+    {
+     "a": "el yazısı",
+     "k": "formda (A)'nın el yazısıyla 1004 yazdığını",
+     "x": "Sözleşmeyi 1004'te kurar ama iptali engellemez",
+     "m": "TBK 30",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p2_02",
@@ -855,7 +1031,45 @@
     "menfi zarar",
     "TBK 35/1"
    ],
-   "ne": "(A), lokanta açmak için (B)'den 5.000.000 TL'ye taşınmaz alıyor, ama imar yüzünden ruhsat çıkmıyor. (A) vazgeçip anahtarı yolluyor; (B) daha yüksek bir teklifi kaçırmış, değer de düşmüş. Soru: kim neye katlanacak?"
+   "ne": "(A), lokanta açmak için (B)'den 5.000.000 TL'ye taşınmaz alıyor, ama imar yüzünden ruhsat çıkmıyor. (A) vazgeçip anahtarı yolluyor; (B) daha yüksek bir teklifi kaçırmış, değer de düşmüş. Soru: kim neye katlanacak?",
+   "iz": [
+    {
+     "a": "lokanta amacı",
+     "k": "lokanta olarak işletmek üzere",
+     "x": "Temel saik: (B) bunu bilebilir durumda",
+     "m": "TBK 32"
+    },
+    {
+     "a": "kaçan teklif",
+     "k": "5.500.000 TL'lik teklifi reddetmek zorunda kalır",
+     "x": "Menfi zarar ölçüsü bu kaçan fırsattır",
+     "m": "TBK 35/1"
+    },
+    {
+     "a": "imar engeli",
+     "k": "İmar planındaki sorunlar nedeniyle ruhsat verilmez",
+     "x": "Sözleşme anında var olan olguda temel yanılması",
+     "m": "TBK 32"
+    },
+    {
+     "a": "iptal beyanı",
+     "k": "noter ihtarnamesiyle sözleşmeden vazgeçtiğini bildirir",
+     "x": "Bağlı olmama beyanı; bir yıl içinde yapılır",
+     "m": "TBK 39/1"
+    },
+    {
+     "a": "anahtar",
+     "k": "anahtarı (B)'ye yollar",
+     "x": "Örtülü irade açıklaması: geri verme iradesi",
+     "m": "TBK 1/2"
+    },
+    {
+     "a": "güncel değer",
+     "k": "4.300.000 TL'ye düşmüştür",
+     "x": "Zarar 5.500.000 eksi 4.300.000: 1.200.000 TL",
+     "m": "TBK 35/1"
+    }
+   ]
   },
   {
    "id": "p2_03",
@@ -966,7 +1180,33 @@
     "TBK 39",
     "hakkaniyet"
    ],
-   "ne": "Otomatik araba arayan (A), düz vitesli aracı istemeyince galerici (C) silahını gösterip tehdit ediyor. (A) korkuyla aracı sahibi (B)'den satın alıyor. Düğüm: baskıyı satıcı değil galerici yapmışken (A) sözleşmeden kurtulabilir mi?"
+   "ne": "Otomatik araba arayan (A), düz vitesli aracı istemeyince galerici (C) silahını gösterip tehdit ediyor. (A) korkuyla aracı sahibi (B)'den satın alıyor. Düğüm: baskıyı satıcı değil galerici yapmışken (A) sözleşmeden kurtulabilir mi?",
+   "iz": [
+    {
+     "a": "ilk ret",
+     "k": "düz vites kullanmayı bilmediğini söyleyip",
+     "x": "İstemiyordu: tehdit satışa yol açtı, illiyet var"
+    },
+    {
+     "a": "silah tehdidi",
+     "k": "belindeki silahı işaret eder",
+     "x": "Ağır ve yakın, hukuka aykırı tehlike: korkutma",
+     "m": "TBK 38/1"
+    },
+    {
+     "a": "razı olma",
+     "k": "bu sözlerin etkisiyle razı olur",
+     "x": "Tuzak: irade sakat ama var; sözleşme kurulmuş",
+     "m": "TBK 37/1",
+     "t": 1
+    },
+    {
+     "a": "üçüncü kişi",
+     "k": "(B) ile satış işlemlerini tamamlar",
+     "x": "Korkutan (C); (B) bilmese de (A) bağlanmaz",
+     "m": "TBK 37/1"
+    }
+   ]
   },
   {
    "id": "p2_04",
@@ -1091,7 +1331,40 @@
     "culpa in contrahendo",
     "TBK 34/2"
    ],
-   "ne": "(A), 26 numaralı parselini satmak isterken dil sürçmesiyle hep 25'i söylüyor ve (B)'ye 25 devrediliyor. Müteahhit (B) ise (C)'den aldığı arsanın zemini bozuk çıkınca şaşırıyor. Asıl soru: bu yanılmalar sözleşmeden dönmeye yeter mi?"
+   "ne": "(A), 26 numaralı parselini satmak isterken dil sürçmesiyle hep 25'i söylüyor ve (B)'ye 25 devrediliyor. Müteahhit (B) ise (C)'den aldığı arsanın zemini bozuk çıkınca şaşırıyor. Asıl soru: bu yanılmalar sözleşmeden dönmeye yeter mi?",
+   "iz": [
+    {
+     "a": "yanlış parsel",
+     "k": "yanlışlıkla hep 25'ten söz eder",
+     "x": "Konuda esaslı açıklama yanılması",
+     "m": "TBK 31"
+    },
+    {
+     "a": "tapu tarihi",
+     "k": "11.01.2016'da 25 numaralı parsel",
+     "x": "Tuzak: süre satış gününden işlemez",
+     "m": "TBK 39",
+     "t": 1
+    },
+    {
+     "a": "öğrenme günü",
+     "k": "09.04.2016'da fark edip",
+     "x": "Bir yıllık süre bu günden başlar",
+     "m": "TBK 39"
+    },
+    {
+     "a": "kâr amacı",
+     "k": "kâr amacını açıkça söyleyerek",
+     "x": "(C) zeminin (B) için temel olduğunu biliyor",
+     "m": "TBK 32"
+    },
+    {
+     "a": "gizli bozukluk",
+     "k": "önceden tespit edilemeyen zemin bozukluğu",
+     "x": "Temel yanılması: (B) bir yıl içinde iptal eder",
+     "m": "TBK 32"
+    }
+   ]
   },
   {
    "id": "p2_05",
@@ -1204,7 +1477,33 @@
     "TBK 39/2",
     "menfi zarar"
    ],
-   "ne": "(A), çok yol yapmış otomobilinin kilometresini düşürtüp “az kullanıldı” diyerek (C)'ye satıyor. (C) servise göstermeden alıyor, sonradan gerçeği öğreniyor. Düğüm: (C)'nin ihmali, geri verme ya da tazminat hakkını etkiler mi?"
+   "ne": "(A), çok yol yapmış otomobilinin kilometresini düşürtüp “az kullanıldı” diyerek (C)'ye satıyor. (C) servise göstermeden alıyor, sonradan gerçeği öğreniyor. Düğüm: (C)'nin ihmali, geri verme ya da tazminat hakkını etkiler mi?",
+   "iz": [
+    {
+     "a": "hile",
+     "k": "(B)'ye 15.000 km civarına düşürtür",
+     "x": "Aldatıcı davranış ve kast: aldatma",
+     "m": "TBK 36/1"
+    },
+    {
+     "a": "yanlış bilgi",
+     "k": "aracın az kullanıldığını ve çok iyi durumda",
+     "x": "Aldatma illiyetli; esaslılık aranmaz",
+     "m": "TBK 36/1"
+    },
+    {
+     "a": "kontrol etmeme",
+     "k": "kontrol ettirmeden aynı gün noterde satın alır",
+     "x": "Tuzak: (C)'nin kusuru haklarını etkilemez",
+     "t": 1
+    },
+    {
+     "a": "öğrenme",
+     "k": "yetkili serviste göstergeyle oynandığını öğrenir",
+     "x": "Bir yıl içinde iptal; tazminat hakkı sürer",
+     "m": "TBK 39/1"
+    }
+   ]
   },
   {
    "id": "p2_06",
@@ -1314,7 +1613,40 @@
     "maddi zorlama",
     "yokluk"
    ],
-   "ne": "(B), (A)'nın oğlu (C)'ye “işyerini bana kiralamazsan babana icra açarım” diyor; (C) çok ucuza kiralıyor. Varsayımlarda tehdidi başkası yapıyor ya da silah çekiliyor. Soru: hukuki yola başvurmakla korkutmak sözleşmeyi nasıl etkiler?"
+   "ne": "(B), (A)'nın oğlu (C)'ye “işyerini bana kiralamazsan babana icra açarım” diyor; (C) çok ucuza kiralıyor. Varsayımlarda tehdidi başkası yapıyor ya da silah çekiliyor. Soru: hukuki yola başvurmakla korkutmak sözleşmeyi nasıl etkiler?",
+   "iz": [
+    {
+     "a": "icra tehdidi",
+     "k": "babasına icra takibi başlatıp",
+     "x": "Hak kullanma tehdidi; aşırı menfaat varsa korkutma",
+     "m": "TBK 38/2"
+    },
+    {
+     "a": "aşırı menfaat",
+     "k": "emsallerinin çok altında bedelle (B)'ye kiralar",
+     "x": "Zor durumdan aşırı menfaat: kira (C)'yi bağlamaz",
+     "m": "TBK 38/2"
+    },
+    {
+     "a": "ödeme günü",
+     "k": "(A), borcunu faiziyle öder",
+     "x": "Korkunun etkisi kalktı: bir yıl başlar",
+     "m": "TBK 39/1"
+    },
+    {
+     "a": "üçüncü kişi",
+     "k": "Tehdidi (B)'nin arkadaşı (D) yapar",
+     "x": "Cevap değişmez; bilmeyen (B)'ye tazminat doğabilir",
+     "m": "TBK 37/2",
+     "t": 1
+    },
+    {
+     "a": "silah",
+     "k": "(B) silah doğrultur",
+     "x": "Maddi zorlama: irade yok, sözleşme kurulmaz",
+     "m": "TBK 1"
+    }
+   ]
   },
   {
    "id": "p2_a1",
@@ -1537,7 +1869,33 @@
     "TMK 1023",
     "TBK 49/2"
    ],
-   "ne": "(D), evini kızı (P)'ye bağışlamak istiyor ama eşi (E)'den çekindiği için tapuda 3.000.000 TL'ye satış gösteriyor. Soru şu: (E) bu işleme karşı ne yapabilir, ev (L)'ye geçerse ne değişir?"
+   "ne": "(D), evini kızı (P)'ye bağışlamak istiyor ama eşi (E)'den çekindiği için tapuda 3.000.000 TL'ye satış gösteriyor. Soru şu: (E) bu işleme karşı ne yapabilir, ev (L)'ye geçerse ne değişir?",
+   "iz": [
+    {
+     "a": "gizli bağış",
+     "k": "(P)'ye bağışlamak ister",
+     "x": "Gizli bağış resmî şekle uymadığından hükümsüz",
+     "m": "TBK 288/2"
+    },
+    {
+     "a": "aldatma amacı",
+     "k": "eşi (E)'nin tepkisinden çekinir",
+     "x": "Üçüncü kişiyi aldatma amacı: nisbi muvazaa"
+    },
+    {
+     "a": "görünüşte satış",
+     "k": "işlemi satış olarak göstermeyi seçerler",
+     "x": "İstenmeyen satış kesin hükümsüz, tescil yolsuz",
+     "m": "TBK 19/1"
+    },
+    {
+     "a": "resmî şekil",
+     "k": "resmî şekle uygun, 3.000.000 TL bedelli",
+     "x": "Tuzak: şekle uygun satış yine hükümsüzdür",
+     "m": "TBK 19/1",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p3_02",
@@ -1644,7 +2002,33 @@
     "TBK 19/2",
     "iyiniyet"
    ],
-   "ne": "(A), itibarı bozulan arkadaşı (B) güçlü görünsün diye hiç borcu yokken 700.000 TL'lik senet veriyor. (B)'nin bu senedi (Ü)'ye devretmesi ihtimali de var. Düğüm: kâğıttaki borç kime karşı ödenmek zorunda?"
+   "ne": "(A), itibarı bozulan arkadaşı (B) güçlü görünsün diye hiç borcu yokken 700.000 TL'lik senet veriyor. (B)'nin bu senedi (Ü)'ye devretmesi ihtimali de var. Düğüm: kâğıttaki borç kime karşı ödenmek zorunda?",
+   "iz": [
+    {
+     "a": "borçsuzluk",
+     "k": "Hiç borcu olmadığı hâlde",
+     "x": "Borç istenmiyor: mutlak muvazaa, taraflar arasında geçersiz",
+     "m": "TBK 19/1"
+    },
+    {
+     "a": "itibar amacı",
+     "k": "iş hayatında itibar sağlaması için",
+     "x": "Üçüncü kişileri aldatma amacı vardır"
+    },
+    {
+     "a": "yazılı senet",
+     "k": "700.000 TL borçlu olduğunu belirten bir senet",
+     "x": "Sebep yazmaması geçersizlik sebebi değildir",
+     "m": "TBK 18",
+     "t": 1
+    },
+    {
+     "a": "devir",
+     "k": "senedi (Ü)'ye devreder",
+     "x": "İyiniyetli (Ü)'ye muvazaa ileri sürülemez",
+     "m": "TBK 19/2"
+    }
+   ]
   },
   {
    "id": "p3_03",
@@ -1766,7 +2150,37 @@
     "TMK 1023",
     "TBK 49/2"
    ],
-   "ne": "(A), 3.000.000 TL borcuna güvence olsun diye dairesini (B)'ye tapuda devrediyor. Borcu ödediği hâlde (B) daireyi geri vermiyor, hatta kötüniyetli (C)'ye geçiriyor. Asıl soru: bu devir geçerli miydi, (A) daireyi kurtarabilir mi?"
+   "ne": "(A), 3.000.000 TL borcuna güvence olsun diye dairesini (B)'ye tapuda devrediyor. Borcu ödediği hâlde (B) daireyi geri vermiyor, hatta kötüniyetli (C)'ye geçiriyor. Asıl soru: bu devir geçerli miydi, (A) daireyi kurtarabilir mi?",
+   "iz": [
+    {
+     "a": "teminat devri",
+     "k": "borca teminat olmak üzere",
+     "x": "Teminat amaçlı inanç sözleşmesi; muvazaa yok"
+    },
+    {
+     "a": "tescil",
+     "k": "(B) adına tescil ettirir",
+     "x": "Devir geçerli, (B) gerçek malik olur"
+    },
+    {
+     "a": "geri devir sözü",
+     "k": "borcunu ödeyince (B) daireyi geri devredecektir",
+     "x": "Yalnız tarafları bağlayan nisbi borç"
+    },
+    {
+     "a": "borç ödendi",
+     "k": "(A) borcunu vadesinde öder",
+     "x": "Geri devir borcu doğdu: tescil ya da tazminat",
+     "m": "TMK 716"
+    },
+    {
+     "a": "kötüniyetli alıcı",
+     "k": "iyiniyetli olmayan (C)'ye devretmiştir",
+     "x": "Tuzak: tescil yolsuz değil, (C) malik olur",
+     "m": "TMK 1023",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p3_04",
@@ -1898,6 +2312,45 @@
      "b": "Ağır basan",
      "x": "(A) dayanamaz; olgular birlikte ele alınınca iddia hakkın kötüye kullanılmasıdır (TMK 2/2)."
     }
+   ],
+   "iz": [
+    {
+     "a": "sözlü satış",
+     "k": "3.000.000 TL'ye verebileceğini söyler",
+     "x": "Resmî şekil yok: satış geçersiz",
+     "m": "TBK 237/1"
+    },
+    {
+     "a": "tam ödeme",
+     "k": "“arsa bedeli ödeme” açıklamasıyla",
+     "x": "Edim tam; şekli tamamlamaz, kötüye kullanmayı gösterir",
+     "m": "TMK 2/2"
+    },
+    {
+     "a": "teslim",
+     "k": "(A), arsanın anahtarını verir",
+     "x": "(B)'de haklı güven yaratır",
+     "m": "TMK 2/2"
+    },
+    {
+     "a": "bilinen yatırım",
+     "k": "(A) bundan haberdardır",
+     "x": "Ses çıkarmadı: güven güçlendi",
+     "m": "TMK 2/2"
+    },
+    {
+     "a": "süre",
+     "k": "Bir buçuk yıl sonra arsa değerlenir",
+     "x": "Süre kısa; asıl olgu dönüşün değer artışından olması",
+     "m": "TMK 2/2",
+     "t": 1
+    },
+    {
+     "a": "şekle sığınma",
+     "k": "yazılı sözleşme olmadığı için satışın geçersiz olduğunu",
+     "x": "Bu iddia hakkın kötüye kullanılmasıdır, dinlenmez",
+     "m": "TMK 2/2"
+    }
    ]
   },
   {
@@ -2015,7 +2468,40 @@
     "beş yıl",
     "hak düşürücü"
    ],
-   "ne": "Gece yarısı hastaneye yetişmesi gereken (M), başka araç bulamayınca kayıkçı (N)'ye normalin üç katı olan 12.000 TL'yi ödüyor. Sekiz ay sonra bir kısmını geri istiyor. Soru: çaresizlikle kabul edilen fiyattan dönülür mü, süre geçmiş mi?"
+   "ne": "Gece yarısı hastaneye yetişmesi gereken (M), başka araç bulamayınca kayıkçı (N)'ye normalin üç katı olan 12.000 TL'yi ödüyor. Sekiz ay sonra bir kısmını geri istiyor. Soru: çaresizlikle kabul edilen fiyattan dönülür mü, süre geçmiş mi?",
+   "iz": [
+    {
+     "a": "zor durum",
+     "k": "Vapur ve deniz otobüsü yoktur",
+     "x": "Başka araç yok: (M) zor durumda",
+     "m": "TBK 28/1"
+    },
+    {
+     "a": "bilerek yararlanma",
+     "k": "(M), kayıkçı (N)'ye durumu anlatır",
+     "x": "(N) durumu öğrendi, bilerek yararlandı",
+     "m": "TBK 28/1"
+    },
+    {
+     "a": "açık oransızlık",
+     "k": "Gece tarifesi yaklaşık 4.000 TL iken",
+     "x": "12.000 TL üç katı: oransızlık açık",
+     "m": "TBK 28/1"
+    },
+    {
+     "a": "ölüm ve yas",
+     "k": "(Y) iki hafta sonra ölür",
+     "x": "Tuzak: yas sürenin başlangıcını ertelemez",
+     "m": "TBK 28/2",
+     "t": 1
+    },
+    {
+     "a": "ihtar",
+     "k": "8 ay sonra ihtar çeker",
+     "x": "Bir yıl dolmadan; kısmi iade yolu seçilmiş",
+     "m": "TBK 28/2"
+    }
+   ]
   },
   {
    "id": "p3_06",
@@ -2137,6 +2623,44 @@
     {
      "b": "Ağır basan",
      "x": "Hâkim görüş kesin hükümsüzlüktür; tarlada tam ifa olmadığından iki görüşte de satış geçersiz kalır."
+    }
+   ],
+   "iz": [
+    {
+     "a": "adi satış",
+     "k": "tarlasını (B)'ye adi yazılı metinle satar",
+     "x": "Resmî şekil yok: kesin hükümsüz",
+     "m": "TBK 237/1"
+    },
+    {
+     "a": "kısmi ödeme",
+     "k": "kalanı altı ay sonraya bırakılır",
+     "x": "İfa tam değil: esnek görüşte de düzelmez",
+     "t": 1
+    },
+    {
+     "a": "iradi şekil",
+     "k": "ortak istekle noterde",
+     "x": "Taraflarca seçilmiş şekil: TBK 13 uygulanmaz",
+     "m": "TBK 17"
+    },
+    {
+     "a": "değişiklik",
+     "k": "adi yazılı ek sözleşmeyle aylık 2.750 TL",
+     "x": "Taşınır kirası: adi yazılı değişiklik geçerli",
+     "m": "TBK 13"
+    },
+    {
+     "a": "bilerek şekilsizlik",
+     "k": "şekle aykırılığı bilerek ve bilgisiz (D) ile",
+     "x": "(A) eksikliği kendisi yarattı: dayanması kötüye kullanma",
+     "m": "TMK 2/2"
+    },
+    {
+     "a": "geçersizlik iddiası",
+     "k": "sonra geçersizliği ileri sürer",
+     "x": "İddia dinlenmez, intifa baştan geçerli gibi",
+     "m": "TMK 2/2"
     }
    ]
   },
@@ -2264,6 +2788,38 @@
      "b": "Ağır basan",
      "x": "Kesin hükümsüzlük; (B) süreye bağlı olmadan ileri sürebilir, hâkim kendiliğinden gözetir."
     }
+   ],
+   "iz": [
+    {
+     "a": "aldatma amacı",
+     "k": "eşi (B)'nin birikimlerinde hak istemesini engellemek",
+     "x": "Muvazaa kastı: üçüncü kişi (B)'yi aldatmak",
+     "m": "TBK 19/1"
+    },
+    {
+     "a": "kardeşe satış",
+     "k": "750.000 TL'ye kardeşi (C)'ye satıp",
+     "x": "Gerçekte istenmeyen satış kesin hükümsüz",
+     "m": "TBK 19/1"
+    },
+    {
+     "a": "borç tanıması",
+     "k": "3.000.000 TL borçlu olduğunu yazılı olarak kabul eder",
+     "x": "(D) devrederse iyiniyetli (E)'ye muvazaa ileri sürülemez",
+     "m": "TBK 19/2"
+    },
+    {
+     "a": "muvazaa anlaşması",
+     "k": "iki sözleşmenin de sonuç doğurmayacağını kararlaştırırlar",
+     "x": "Mutlak ve tam muvazaa; ikisi de hükümsüz",
+     "m": "TBK 19/1"
+    },
+    {
+     "a": "ispat savunması",
+     "k": "ispatın (B)'ye düştüğünü savunur",
+     "x": "İspat (B)'de ama her delile başvurabilir",
+     "t": 1
+    }
    ]
   },
   {
@@ -2387,6 +2943,32 @@
      "b": "Ağır basan",
      "x": "818 sayılı BK; kamu düzeni savunması uygulamada kabul edilmez."
     }
+   ],
+   "iz": [
+    {
+     "a": "imza tarihi",
+     "k": "sonra 08.10.2012'de",
+     "x": "01.07.2012 sonrası: genel işlem koşulu hükümleri uygulanır",
+     "m": "TBK 20"
+    },
+    {
+     "a": "matbu metin",
+     "k": "matbu “Oyunculuk Anlaşması”nı imzalar",
+     "x": "Önceden, tek yanlı hazırlanmış: genel işlem koşulu",
+     "m": "TBK 20"
+    },
+    {
+     "a": "değiştirme yetkisi",
+     "k": "(B)'nin bu hükümleri her zaman değiştirebilmesi",
+     "x": "Tek yanlı değiştirme kaydı yazılmamış sayılır",
+     "m": "TBK 24"
+    },
+    {
+     "a": "bilgi yok",
+     "k": "koşullar hakkında bilgi verilmemiştir",
+     "x": "Kapsam denetimi geçilemez: yazılmamış sayılır",
+     "m": "TBK 21"
+    }
    ]
   },
   {
@@ -2496,7 +3078,44 @@
     "bir yıl",
     "beş yıl"
    ],
-   "ne": "Yalnız, okuma yazma bilmeyen ve yas içindeki yaşlı (A)'yı emlakçı (B) ikna edip evini yarı fiyatın altında alıyor. Varsayımda satışı borçları yüzünden (A) kendisi öneriyor. Soru: (A) evini ya da aradaki farkı geri alabilir mi?"
+   "ne": "Yalnız, okuma yazma bilmeyen ve yas içindeki yaşlı (A)'yı emlakçı (B) ikna edip evini yarı fiyatın altında alıyor. Varsayımda satışı borçları yüzünden (A) kendisi öneriyor. Soru: (A) evini ya da aradaki farkı geri alabilir mi?",
+   "iz": [
+    {
+     "a": "manevi zor durum",
+     "k": "Bütün ailesini trafik kazasında yitiren",
+     "x": "Zor durum şartı gerçekleşmiştir",
+     "m": "TBK 28/1"
+    },
+    {
+     "a": "deneyimsizlik",
+     "k": "okuma yazma bilmez",
+     "x": "Deneyimsizlik de vardır",
+     "m": "TBK 28/1"
+    },
+    {
+     "a": "sömürme kastı",
+     "k": "bu durumdan yararlanıp evi ucuza almak için",
+     "x": "Bilerek yararlanma şartı tamam"
+    },
+    {
+     "a": "açık oransızlık",
+     "k": "piyasa fiyatının yarısından düşüktür",
+     "x": "Bağlı olmama ya da oransızlığın giderilmesi istenir",
+     "m": "TBK 28/1"
+    },
+    {
+     "a": "muhtar uyarısı",
+     "k": "Muhtar, bedelin çok az olduğunu",
+     "x": "Deneyimsizlikte bir yıl öğrenmeden işler; üst süre beş yıl",
+     "m": "TBK 28/2"
+    },
+    {
+     "a": "kendi önerisi",
+     "k": "düşük bedelle satmayı kendisi önermiştir",
+     "x": "Tuzak: kusur ve öneri korumayı kaldırmaz",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p4_01",
@@ -2599,7 +3218,41 @@
     "çifte iyiniyet",
     "TBK 45"
    ],
-   "ne": "(A), (B)'ye makine alma yetkisi veriyor, sonra e-postayla geri alıyor. Hastanedeki (B) mesajı görmeden ertesi gün (C) ile satışı imzalıyor. Asıl soru: yetkisi alınmış birinin imzası (A)'yı bağlar mı?"
+   "ne": "(A), (B)'ye makine alma yetkisi veriyor, sonra e-postayla geri alıyor. Hastanedeki (B) mesajı görmeden ertesi gün (C) ile satışı imzalıyor. Asıl soru: yetkisi alınmış birinin imzası (A)'yı bağlar mı?",
+   "iz": [
+    {
+     "a": "yetki",
+     "k": "satın alması için (B)'yi yetkilendirir",
+     "x": "Doğrudan temsil: işlem (A)'ya ait olur",
+     "m": "TBK 40"
+    },
+    {
+     "a": "geri alma e-postası",
+     "k": "mesai saatinde (B)'nin iş e-postasına",
+     "x": "Ulaştı: okunmasa da yetki o gün bitti",
+     "m": "TBK 42"
+    },
+    {
+     "a": "habersizlik",
+     "k": "(B) mesajdan habersizdir",
+     "x": "Yetki sürmez; ama temsilci iyiniyetli",
+     "m": "TBK 45",
+     "t": 1
+    },
+    {
+     "a": "satış",
+     "k": "(C) ile satış sözleşmesini imzalar",
+     "x": "İki taraf iyiniyetli: (A) satışla bağlı",
+     "m": "TBK 45"
+    },
+    {
+     "a": "bildirim yok",
+     "k": "ne yetkiyi ne de geri almayı bildirmiştir",
+     "x": "Tuzak: 42/3 uygulanmaz, dayanak 45",
+     "m": "TBK 42/3",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p4_02",
@@ -2703,7 +3356,46 @@
     "TBK 42/3",
     "dış temsil yetkisi"
    ],
-   "ne": "(A), taşınmazını kiralaması için kardeşi (D)'ye verdiği yetkiyi telefonla geri alıyor. (D) yine de (A)'nın durumu bilen dostu (E)'ye kiralıyor. Düğüm: (A) bu kirayla bağlı mı, yetkiyi (E)'ye duyurmuş olsaydı ne değişirdi?"
+   "ne": "(A), taşınmazını kiralaması için kardeşi (D)'ye verdiği yetkiyi telefonla geri alıyor. (D) yine de (A)'nın durumu bilen dostu (E)'ye kiralıyor. Düğüm: (A) bu kirayla bağlı mı, yetkiyi (E)'ye duyurmuş olsaydı ne değişirdi?",
+   "iz": [
+    {
+     "a": "telefonla geri alma",
+     "k": "telefonla bu yetkiyi geri alır",
+     "x": "Yetki o anda bitti: (D) yetkisiz temsilci",
+     "m": "TBK 42"
+    },
+    {
+     "a": "aldırmama",
+     "k": "(D) aldırmaz ve taşınmaz için",
+     "x": "Temsilci kötüniyetli: TBK 45 korumaz",
+     "m": "TBK 45"
+    },
+    {
+     "a": "sıfat söylenmedi",
+     "k": "(D) temsilci olduğunu söylemese de",
+     "x": "Tuzak: (E) durumdan anladı, işlem (D)'ye ait olmaz",
+     "m": "TBK 40/2",
+     "t": 1
+    },
+    {
+     "a": "durumdan anlaşılma",
+     "k": "(A)'yla dostluğu nedeniyle indirim yapmıştır",
+     "x": "(E) temsili anlamış; işlem askıda, (E) bağlı",
+     "m": "TBK 46/1"
+    },
+    {
+     "a": "bildirim yok",
+     "k": "(A), (E)'ye yetki verdiğini bildirmemiştir",
+     "x": "(E) 42/3'e dayanamaz; onama gerekir",
+     "m": "TBK 42/3"
+    },
+    {
+     "a": "bildirim varsayımı",
+     "k": "(A), (D)'ye yetki verdiğini (E)'ye bildirmiştir",
+     "x": "Geri alma bildirilmediyse kira (A)'yı bağlar",
+     "m": "TBK 42/3"
+    }
+   ]
   },
   {
    "id": "p4_03",
@@ -2799,7 +3491,33 @@
     "TBK 47/2",
     "hakkaniyet"
    ],
-   "ne": "Yetkisi geri alınmış (D), kardeşi (A)'nın taşınmazını (E)'ye kiralıyor; (A) onaylamıyor. Bu kiraya güvenen (E), daha yüksek kira öneren (F)'yi geri çevirmiş. Soru şu: (E) zararını kimden, ne ölçüde isteyebilir?"
+   "ne": "Yetkisi geri alınmış (D), kardeşi (A)'nın taşınmazını (E)'ye kiralıyor; (A) onaylamıyor. Bu kiraya güvenen (E), daha yüksek kira öneren (F)'yi geri çevirmiş. Soru şu: (E) zararını kimden, ne ölçüde isteyebilir?",
+   "iz": [
+    {
+     "a": "geri alınan yetki",
+     "k": "telefonla geri aldığı yetkiye aldırmadan",
+     "x": "(D) yetkisiz ve kusurlu: ek zarar da istenir",
+     "m": "TBK 47/2"
+    },
+    {
+     "a": "güven",
+     "k": "(E), bu kiraya güvenerek",
+     "x": "İyiniyetli (E) olumsuz zararını ister",
+     "m": "TBK 47/1"
+    },
+    {
+     "a": "kaçan fırsat",
+     "k": "kira öneren (F)'yi reddeder",
+     "x": "Kaçırılan öneri olumsuz zarara girer",
+     "m": "TBK 47/1"
+    },
+    {
+     "a": "onamama",
+     "k": "(A) kirayı onamaz",
+     "x": "Zarar (A)'dan değil (D)'den istenir",
+     "m": "TBK 47/1"
+    }
+   ]
   },
   {
    "id": "p4_a1",
@@ -3042,6 +3760,38 @@
      "b": "Ağır basan",
      "x": "Okul çözümüne göre kasten vurulduğu için indirim yapılmaz."
     }
+   ],
+   "iz": [
+    {
+     "a": "kasıtlı yumruk",
+     "k": "(A)'ya yumruk atar",
+     "x": "Hukuka aykırı, kasıtlı fiil: sorumluluk doğar",
+     "m": "TBK 49/1"
+    },
+    {
+     "a": "tümör",
+     "k": "Beyninde tümör bulunan",
+     "x": "Tuzak: illiyeti kesmez, kasıtta indirim sağlamaz",
+     "t": 1
+    },
+    {
+     "a": "ameliyat",
+     "k": "ciddi beyin ameliyatları geçirir",
+     "x": "Tedavi giderleri istenir",
+     "m": "TBK 54"
+    },
+    {
+     "a": "felç",
+     "k": "sol kolu ve eli felç olur",
+     "x": "Çalışma gücü kaybı, ekonomik gelecek, manevi tazminat",
+     "m": "TBK 54"
+    },
+    {
+     "a": "duran işler",
+     "k": "işler altı ay durur",
+     "x": "Geçici kazanç kaybı ayrı kalemdir",
+     "m": "TBK 54"
+    }
    ]
   },
   {
@@ -3149,7 +3899,34 @@
     "cenaze giderleri",
     "TMK 25"
    ],
-   "ne": "(B)'nin yumruğu, beyninde tümör olan (A)'nın olay yerinde ölümüne yol açıyor. Geride çalışmayan eşi (D), kızı (E) ve işler durunca zarar gören tedarikçi (C) var. Soru: bu kişilerden hangisi (B)'den ne isteyebilir?"
+   "ne": "(B)'nin yumruğu, beyninde tümör olan (A)'nın olay yerinde ölümüne yol açıyor. Geride çalışmayan eşi (D), kızı (E) ve işler durunca zarar gören tedarikçi (C) var. Soru: bu kişilerden hangisi (B)'den ne isteyebilir?",
+   "iz": [
+    {
+     "a": "tümör",
+     "k": "Beyninde tümör bulunan",
+     "x": "İlliyeti kesmez: (B) ölümden de sorumlu",
+     "m": "TBK 49/1",
+     "t": 1
+    },
+    {
+     "a": "olay yerinde ölüm",
+     "k": "bütün müdahalelerine rağmen olay yerinde ölür",
+     "x": "(A)'nın manevi istemi mirasçılara geçmez",
+     "m": "TMK 25"
+    },
+    {
+     "a": "eş ve kız",
+     "k": "çalışmayan eşi (D) ile ortak kızları (E)",
+     "x": "Destekten yoksun kalma ve manevi tazminat isterler",
+     "m": "TBK 53"
+    },
+    {
+     "a": "tedarikçi",
+     "k": "sürekli mal tedarik eden (C)",
+     "x": "Ticari yansıma zarar: (C) isteyemez",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p5_03",
@@ -3269,7 +4046,38 @@
     "fark teorisi",
     "bakım ihtiyacı"
    ],
-   "ne": "Alkollü sürücü (S), kaldırımdaki mimar (M)'ye çarpıyor; (M) hafif yaralanıyor, telefonu kırılıyor, projesi yetişmiyor. Evde yatılı çalışanı (Ç) ona bakıyor. Asıl soru: hangi kayıplar (S)'ye yüklenebilir?"
+   "ne": "Alkollü sürücü (S), kaldırımdaki mimar (M)'ye çarpıyor; (M) hafif yaralanıyor, telefonu kırılıyor, projesi yetişmiyor. Evde yatılı çalışanı (Ç) ona bakıyor. Asıl soru: hangi kayıplar (S)'ye yüklenebilir?",
+   "iz": [
+    {
+     "a": "alkollü sürücü",
+     "k": "Alkollü araç kullanan (S)",
+     "x": "Kusurlu sürücü ve işleten olarak sorumlu",
+     "m": "TBK 49"
+    },
+    {
+     "a": "rapor",
+     "k": "bir hafta raporlu olarak evinde dinlenir",
+     "x": "Bir haftalık kazanç kaybı istenir",
+     "m": "TBK 54"
+    },
+    {
+     "a": "kaçan proje",
+     "k": "önemli projeyi teslim edemez",
+     "x": "Yalnız somut ve ispatlıysa istenir",
+     "t": 1
+    },
+    {
+     "a": "telefon",
+     "k": "telefonu da zarar görür",
+     "x": "Eşya zararı ayrıca istenir"
+    },
+    {
+     "a": "yatılı çalışan",
+     "k": "yanında yatılı çalışan (Ç)",
+     "x": "Tuzak: ücret zaten ödenecekti, kural olarak istenemez",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p5_04",
@@ -3387,7 +4195,40 @@
     "müteselsil",
     "illiyetin kesilmesi"
    ],
-   "ne": "Alacaklı (A), borçlusu (B)'yi bacağından bıçaklıyor; (B) de yumruk atıp (C)'nin kapılarını kırarak saklanıyor. Sonra geçen (D), kırık kapıdan girip iki bisikleti çalıyor. Düğüm: her zarar kimin üzerinde kalır?"
+   "ne": "Alacaklı (A), borçlusu (B)'yi bacağından bıçaklıyor; (B) de yumruk atıp (C)'nin kapılarını kırarak saklanıyor. Sonra geçen (D), kırık kapıdan girip iki bisikleti çalıyor. Düğüm: her zarar kimin üzerinde kalır?",
+   "iz": [
+    {
+     "a": "ödenmeyen borç",
+     "k": "kendisine borcunu ödemeyen (B)",
+     "x": "Tuzak: alacak, bıçaklı saldırıyı haklı kılmaz",
+     "m": "TBK 49",
+     "t": 1
+    },
+    {
+     "a": "bıçaklama",
+     "k": "bıçağını (B)'nin bacağına saplar",
+     "x": "Kasten ve hukuka aykırı yaralama: (A) sorumlu",
+     "m": "TBK 49"
+    },
+    {
+     "a": "savunma yumruğu",
+     "k": "(B), (A)'nın yüzüne yumruk atar",
+     "x": "Saldırı sürüyor, orantılı: haklı savunma",
+     "m": "TBK 64/1"
+    },
+    {
+     "a": "kapı kırma",
+     "k": "bahçe ve ev kapılarını kırıp saklanır",
+     "x": "Zorunluluk: (B) hakkaniyetle, (A) tam sorumlu",
+     "m": "TBK 64/2"
+    },
+    {
+     "a": "hırsızlık",
+     "k": "bahçedeki iki bisikleti çalar",
+     "x": "Yalnız (D) sorumlu; kasıtlı fiil illiyeti keser",
+     "m": "TBK 49"
+    }
+   ]
   },
   {
    "id": "p5_05",
@@ -3501,7 +4342,40 @@
     "TBK 66/4",
     "TBK 73"
    ],
-   "ne": "(B)'nin arsasında inşaat yapan (A) şirketinin vinç operatörü (C), telefonla konuşurken yükü (D)'nin aracına düşürüyor. Şirket eğitim ve bakım yaptığını söylüyor. Soru şu: zararı kim, neye göre öder, sonra kime döner?"
+   "ne": "(B)'nin arsasında inşaat yapan (A) şirketinin vinç operatörü (C), telefonla konuşurken yükü (D)'nin aracına düşürüyor. Şirket eğitim ve bakım yaptığını söylüyor. Soru şu: zararı kim, neye göre öder, sonra kime döner?",
+   "iz": [
+    {
+     "a": "arsa sözleşmesi",
+     "k": "(B)'nin arsasında",
+     "x": "Araç (B)'nin olsaydı sözleşme sorumluluğu da doğardı",
+     "m": "TBK 116"
+    },
+    {
+     "a": "çalışan",
+     "k": "Vinç operatörü (C)",
+     "x": "İşini yaparken zarar verdi: (A) sorumlu, rücu sınırlı",
+     "m": "TBK 66"
+    },
+    {
+     "a": "telefonla kullanım",
+     "k": "telefonla konuşarak vinci kullanırken",
+     "x": "(C) kusurlu; (A) için denetim eksikliği",
+     "m": "TBK 49"
+    },
+    {
+     "a": "araç hasarı",
+     "k": "(D)'nin park hâlindeki aracının üzerine düşürür",
+     "x": "(C) ile (A) müteselsilen sorumlu",
+     "m": "TBK 61"
+    },
+    {
+     "a": "özen savunması",
+     "k": "düzenli eğitim verdiğini ve vincin bakımının",
+     "x": "Tuzak: eğitim ve bakım kurtarmaz",
+     "m": "TBK 66/3",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p5_06",
@@ -3624,7 +4498,39 @@
     "TBK 69",
     "TBK 61"
    ],
-   "ne": "(E)'nin bağlamadan bıraktığı köpeği (K), apartmana yeni taşınan kiracı (F)'yi ısırıyor; (F) aşı oluyor, birkaç gün çalışamıyor. Varsayımlarda (E) köpeği bilerek salıyor ya da (F) kırık basamaktan düşüyor. Düğüm: kim, neden sorumlu?"
+   "ne": "(E)'nin bağlamadan bıraktığı köpeği (K), apartmana yeni taşınan kiracı (F)'yi ısırıyor; (F) aşı oluyor, birkaç gün çalışamıyor. Varsayımlarda (E) köpeği bilerek salıyor ya da (F) kırık basamaktan düşüyor. Düğüm: kim, neden sorumlu?",
+   "iz": [
+    {
+     "a": "güven tahmini",
+     "k": "saldırmayacağını düşünerek köpeği",
+     "x": "Tuzak: tahmin özen ispatı değildir",
+     "m": "TBK 67/2",
+     "t": 1
+    },
+    {
+     "a": "yeni kiracı",
+     "k": "Aynı apartmana kiracı olarak yeni taşınan",
+     "x": "Kırık basamakta kiraya veren, kira sözleşmesinden de sorumlu olurdu"
+    },
+    {
+     "a": "ısırık",
+     "k": "(F)'yi bacağından ısırır",
+     "x": "Bulunduran sorumlu; manevi tazminat da istenir",
+     "m": "TBK 67/1"
+    },
+    {
+     "a": "giderler",
+     "k": "kuduz ve tetanoz aşısı olur",
+     "x": "Hastane ve aşı gideri maddi zarardır",
+     "m": "TBK 54"
+    },
+    {
+     "a": "kazanç kaybı",
+     "k": "birkaç gün çalışamaz",
+     "x": "Çalışılmayan günlerin kazancı istenir",
+     "m": "TBK 54"
+    }
+   ]
   },
   {
    "id": "p5_07",
@@ -3742,7 +4648,46 @@
     "TBK 52/1",
     "TBK 51"
    ],
-   "ne": "(L), otomobilini oğlu (N)'ye veriyor. (N), kemer takmayan arkadaşı (P)'yi alıp hızla karşı şeride geçiyor ve motosikletli (O)'ya çarpıyor. (P) malul kalıyor. Asıl soru: iki yaralı kimlerden ne alabilir?"
+   "ne": "(L), otomobilini oğlu (N)'ye veriyor. (N), kemer takmayan arkadaşı (P)'yi alıp hızla karşı şeride geçiyor ve motosikletli (O)'ya çarpıyor. (P) malul kalıyor. Asıl soru: iki yaralı kimlerden ne alabilir?",
+   "iz": [
+    {
+     "a": "işleten",
+     "k": "adına tescilli otomobilini ehliyetli oğlu",
+     "x": "(L) işleten kalır; (O)'ya kusursuz sorumlu",
+     "m": "KTK 85"
+    },
+    {
+     "a": "hatır yolcusu",
+     "k": "arkadaşı (P)'yi de alır",
+     "x": "Hatır taşıması: genel hükümler ve indirim",
+     "m": "KTK 87"
+    },
+    {
+     "a": "kemer",
+     "k": "(P) emniyet kemeri takmaz",
+     "x": "Sorumluluğu kaldırmaz, yalnız indirim sebebidir",
+     "m": "TBK 52/1",
+     "t": 1
+    },
+    {
+     "a": "ağır kusur",
+     "k": "hız sınırını yaklaşık %40 aşar",
+     "x": "(N) TBK 49'a göre sorumlu",
+     "m": "TBK 49"
+    },
+    {
+     "a": "kalıcı maluliyet",
+     "k": "(P) ağır yaralanır ve kalıcı malul olur",
+     "x": "Tazminatı artırıcı yönde etkiler",
+     "m": "TBK 54"
+    },
+    {
+     "a": "kusursuz karşı taraf",
+     "k": "(O), kendi şeridinde ve hız sınırı içindedir",
+     "x": "(O), (P)'nin zararından sorumlu tutulamaz",
+     "m": "KTK 86"
+    }
+   ]
   },
   {
    "id": "p5_08",
@@ -3847,7 +4792,34 @@
     "TBK 72/1",
     "sekiz yıl"
    ],
-   "ne": "(N), babasının sigortalı aracıyla (O)'ya çarpıyor; arkadaşı (P) malul kalıyor. Ceza davasında kusur ispatlanamadığı için beraat çıkıyor. Soru şu: sigortaya gidilebilir mi, beraat ve geçen zaman davaları engeller mi?"
+   "ne": "(N), babasının sigortalı aracıyla (O)'ya çarpıyor; arkadaşı (P) malul kalıyor. Ceza davasında kusur ispatlanamadığı için beraat çıkıyor. Soru şu: sigortaya gidilebilir mi, beraat ve geçen zaman davaları engeller mi?",
+   "iz": [
+    {
+     "a": "sigortalı araç",
+     "k": "zorunlu mali sorumluluk sigortalı aracıyla",
+     "x": "Yazılı başvuru ve 15 günle sigortacıya gidilir",
+     "m": "KTK 97"
+    },
+    {
+     "a": "taksirle yaralama",
+     "k": "(P) ağır yaralanır ve kalıcı malul olur",
+     "x": "Ceza zamanaşımı sekiz yıl uygulanır",
+     "m": "KTK 109/2"
+    },
+    {
+     "a": "beraat",
+     "k": "kusurun ispatlanamadığı gerekçesiyle beraat",
+     "x": "Tuzak: hukuk hâkimini bağlamaz",
+     "m": "TBK 74",
+     "t": 1
+    },
+    {
+     "a": "süre",
+     "k": "kazadan iki yıl sekiz ay sonra",
+     "x": "Sekiz yıl içinde: dava açılabilir",
+     "m": "TBK 72/1"
+    }
+   ]
   },
   {
    "id": "p10_01",
@@ -3958,11 +4930,37 @@
     },
     {
      "b": "İlliyet kurulabilir",
-     "x": "Okul Pratiği 5'te köpekten kaçarken düşme illiyeti kesmez; kaçarken yaralanmada sonuç olaya göre değişir."
+     "x": "Aynı evde yaşayanın ağır ölüm tehdidi panikle kaçışa elverişli sayılabilir; tehlikeli kaçış yolu ancak indirim sebebi olur (TBK 52/1)."
     },
     {
      "b": "Ağır basan",
      "x": "Kitabın çözümü davanın reddidir; farklı sonuç savunursan gerekçesini yaz."
+    }
+   ],
+   "iz": [
+    {
+     "a": "ölüm tehdidi",
+     "k": "seni uyurken boğarak öldüreceğim",
+     "x": "Kasıtlı ve hukuka aykırı fiil",
+     "m": "TBK 49/1"
+    },
+    {
+     "a": "balkondan atlama",
+     "k": "ikinci kattaki balkondan atlayarak kaçarken düşer",
+     "x": "Tuzak: uygun illiyet yok, dava reddedilir",
+     "t": 1
+    },
+    {
+     "a": "bedensel zarar",
+     "k": "iki bacağı ve omurgası kırılır",
+     "x": "Zarar var; illiyet olmadan yetmez",
+     "m": "TBK 49/1"
+    },
+    {
+     "a": "kazanç kaybı",
+     "k": "sezonun en yoğun döneminde çalışamaz",
+     "x": "Yoksun kalınan kazanç, gider ise fiili zarar",
+     "m": "TBK 54"
     }
    ]
   },
@@ -4080,7 +5078,33 @@
     "ağır bedensel zarar",
     "duygusal bağ"
    ],
-   "ne": "(A)'nın kardeşi (C), (A)'yı tehdit eden (B)'yi intikam için bıçaklıyor; (B) bir böbreğini ve dalağını kaybediyor. Eşi (D) de büyük acı çektiğini söylüyor. Soru: (B) hangi kayıplarını, (D) ise ne isteyebilir?"
+   "ne": "(A)'nın kardeşi (C), (A)'yı tehdit eden (B)'yi intikam için bıçaklıyor; (B) bir böbreğini ve dalağını kaybediyor. Eşi (D) de büyük acı çektiğini söylüyor. Soru: (B) hangi kayıplarını, (D) ise ne isteyebilir?",
+   "iz": [
+    {
+     "a": "intikam bıçağı",
+     "k": "(B)'yi intikam için bıçaklar",
+     "x": "(C) kasten sorumlu; maddi ve manevi tazminat",
+     "m": "TBK 49/1"
+    },
+    {
+     "a": "yoğun bakım",
+     "k": "uzun süre yoğun bakımda kalır",
+     "x": "Tedavi gideri ve geçici kazanç kaybı",
+     "m": "TBK 54"
+    },
+    {
+     "a": "organ kaybı",
+     "k": "bir böbreği ve dalağı alınır",
+     "x": "Ağır bedensel zarar; sürekli kayıp tıbben saptanmalı",
+     "m": "TBK 54"
+    },
+    {
+     "a": "eşin acısı",
+     "k": "büyük acı duyduğunu ileri sürer",
+     "x": "Yakın sıfatıyla manevi tazminat davası açabilir",
+     "m": "TBK 56/2"
+    }
+   ]
   },
   {
    "id": "p10_03",
@@ -4194,7 +5218,32 @@
     "TBK 56/2",
     "TBK 72"
    ],
-   "ne": "Taksi durağındaki kavgada (A) bıçakla, (C) tornavidayla (B)'yi yaralıyor; (B) ölüyor. (D)'nin (C)'ye attığı taş ise parktaki 7 yaşındaki (E)'yi öldürüyor. Asıl soru: ölümlerden kim sorumlu, ana-baba ne isteyebilir?"
+   "ne": "Taksi durağındaki kavgada (A) bıçakla, (C) tornavidayla (B)'yi yaralıyor; (B) ölüyor. (D)'nin (C)'ye attığı taş ise parktaki 7 yaşındaki (E)'yi öldürüyor. Asıl soru: ölümlerden kim sorumlu, ana-baba ne isteyebilir?",
+   "iz": [
+    {
+     "a": "taş sapması",
+     "k": "taş karşıdaki parkta oynayan 7 yaşındaki",
+     "x": "(E)'nin ölümünden (D) sorumlu; çocuk farazi destektir",
+     "m": "TBK 53"
+    },
+    {
+     "a": "iki yara",
+     "k": "(C) tornavidayla (B)'yi yaralar",
+     "x": "(A) ve (C) müteselsilen sorumlu",
+     "m": "TBK 61"
+    },
+    {
+     "a": "ayrı sebep",
+     "k": "(E) kafa travmasından ölmüştür",
+     "x": "Taşı atan (D)'ye destek davası açılır",
+     "m": "TBK 53"
+    },
+    {
+     "a": "yarışan illiyet",
+     "k": "her biri yaşamsal organlara zarar vermiştir",
+     "x": "Her yara tek başına öldürücü: yarışan illiyet"
+    }
+   ]
   },
   {
    "id": "p10_04",
@@ -4314,7 +5363,39 @@
     "TBK 64/1",
     "TBK 63"
    ],
-   "ne": "Çok sarhoş (A), yolda iki kişiyi taşla yaralıyor; şoför (E) ona çarpmamak için kırınca (F)'nin tabelaları zarar görüyor. Eşinin babasına bıçakla saldıran (A)'yı (H) vurup öldürüyor. Düğüm: zarar veren herkes aynı ölçüde mi sorumlu?"
+   "ne": "Çok sarhoş (A), yolda iki kişiyi taşla yaralıyor; şoför (E) ona çarpmamak için kırınca (F)'nin tabelaları zarar görüyor. Eşinin babasına bıçakla saldıran (A)'yı (H) vurup öldürüyor. Düğüm: zarar veren herkes aynı ölçüde mi sorumlu?",
+   "iz": [
+    {
+     "a": "geçici kayıp",
+     "k": "alkolle ayırt etme gücünü geçici olarak yitirir",
+     "x": "Kendi içti: verdiği zarardan sorumlu",
+     "m": "TBK 59"
+    },
+    {
+     "a": "taşlama",
+     "k": "(C) ve (D)'ye taş atıp",
+     "x": "(A) zararlarını öder",
+     "m": "TBK 59"
+    },
+    {
+     "a": "kaçınma manevrası",
+     "k": "çarpmamak için otobüsü çevirir",
+     "x": "Zorunluluk hâli; hakkaniyet tazminatı kalabilir",
+     "m": "TBK 64/2"
+    },
+    {
+     "a": "uyarı",
+     "k": "“teslim ol yoksa vururum”",
+     "x": "Önce uyardı: savunma dengeli",
+     "m": "TBK 64/1"
+    },
+    {
+     "a": "süren saldırı",
+     "k": "sustalı bıçağı (G)'ye saplayacakken",
+     "x": "Haklı savunma: (H) sorumlu değil",
+     "m": "TBK 64/1"
+    }
+   ]
   },
   {
    "id": "p10_a1",
@@ -4557,7 +5638,40 @@
     "TBK 116",
     "TBK 61"
    ],
-   "ne": "Duvar ustası (B), ehliyetsiz (C)'yi iş makinesine oturtuyor; (C), (D)'nin park hâlindeki otomobiline çarpıyor. (D) iki yıl sonra (B)'ye dava açıyor. Soru şu: (B) başkasının yaptığından sorumlu mu, süre dolmuş mu?"
+   "ne": "Duvar ustası (B), ehliyetsiz (C)'yi iş makinesine oturtuyor; (C), (D)'nin park hâlindeki otomobiline çarpıyor. (D) iki yıl sonra (B)'ye dava açıyor. Soru şu: (B) başkasının yaptığından sorumlu mu, süre dolmuş mu?",
+   "iz": [
+    {
+     "a": "sözleşme",
+     "k": "duvar ustası (B) ile anlaşır",
+     "x": "(A)'nın zararında TBK 116 ile 66 yarışır",
+     "m": "TBK 116/1"
+    },
+    {
+     "a": "ehliyetsiz seçim",
+     "k": "iş makinesi ehliyeti olmayan (C)'yi",
+     "x": "Seçimde özensizlik: kurtuluş olmaz",
+     "m": "TBK 66/2"
+    },
+    {
+     "a": "emir talimat",
+     "k": "(C) emir ve talimatı (B)'den alır",
+     "x": "Bağımlılık var: (B) adam çalıştıran",
+     "m": "TBK 66/1"
+    },
+    {
+     "a": "olay günü",
+     "k": "29.04.2014'te (C), hatalı manevrayla",
+     "x": "(C) sorumlu; iki yıl bu günden sayılmaz",
+     "m": "TBK 49/1",
+     "t": 1
+    },
+    {
+     "a": "öğrenme",
+     "k": "yaklaşık altı ay sonra öğrenir",
+     "x": "İki yıl öğrenmeden işler, dava süresinde",
+     "m": "TBK 72/1"
+    }
+   ]
   },
   {
    "id": "p11_02",
@@ -4672,7 +5786,34 @@
     "intifa",
     "TBK 72"
    ],
-   "ne": "(A)'nın boş binasında temizliği ertelenen su borusu taşıyor, elektrikten yangın çıkıp komşu (B)'nin iş yerine sıçrıyor. (A) sonra binayı (C)'ye satıyor ve davanın (C)'ye açılmasını istiyor. Düğüm: zararı kim ödemeli?"
+   "ne": "(A)'nın boş binasında temizliği ertelenen su borusu taşıyor, elektrikten yangın çıkıp komşu (B)'nin iş yerine sıçrıyor. (A) sonra binayı (C)'ye satıyor ve davanın (C)'ye açılmasını istiyor. Düğüm: zararı kim ödemeli?",
+   "iz": [
+    {
+     "a": "erteleme",
+     "k": "yatırım yapmamak için erteler",
+     "x": "Bakım eksikliği ve ek kusur",
+     "m": "TBK 69/1"
+    },
+    {
+     "a": "yayılan yangın",
+     "k": "çıkan yangın komşu (B)'nin iş yerine sıçrar",
+     "x": "Zarar bakım eksikliğinin uygun sonucu",
+     "m": "TBK 69/1"
+    },
+    {
+     "a": "satış",
+     "k": "binayı (C)'ye satar ve tescil yapılır",
+     "x": "Tuzak: sorumlu zarar anındaki malik (A)",
+     "m": "TBK 69/1",
+     "t": 1
+    },
+    {
+     "a": "dava günü",
+     "k": "18.01.2016'da (A)'ya tazminat davası açar",
+     "x": "İki ve on yıllık süreler dolmamış",
+     "m": "TBK 72"
+    }
+   ]
   },
   {
    "id": "p11_03",
@@ -4790,7 +5931,40 @@
     "maddi olgu",
     "bekletici sorun"
    ],
-   "ne": "Babası (B)'nin arabasını ödünç alan (A), direksiyon arızasıyla (C)'nin aracına çarpıyor. Kavgada (C)'nin başı yaralanıyor; ceza mahkemesi (E)'nin yumruk atmadığını saptıyor. Soru: (B) araçtan sorumlu mu, beraat hukuk davasını bağlar mı?"
+   "ne": "Babası (B)'nin arabasını ödünç alan (A), direksiyon arızasıyla (C)'nin aracına çarpıyor. Kavgada (C)'nin başı yaralanıyor; ceza mahkemesi (E)'nin yumruk atmadığını saptıyor. Soru: (B) araçtan sorumlu mu, beraat hukuk davasını bağlar mı?",
+   "iz": [
+    {
+     "a": "ödünç araç",
+     "k": "otomobilini gezi için ödünç alır",
+     "x": "(B) işleten kalır, kusursuz sorumlu",
+     "m": "KTK 85/1"
+    },
+    {
+     "a": "araç arızası",
+     "k": "Hidrolik direksiyon arızası yüzünden",
+     "x": "Araçtaki bozukluk: işleten kurtulamaz",
+     "m": "KTK 86/1"
+    },
+    {
+     "a": "erken dava",
+     "k": "(C), sonucu beklemeden (E)'ye tazminat davası açar",
+     "x": "Ceza davası bekletici sorun yapılır",
+     "t": 1
+    },
+    {
+     "a": "olgu saptaması",
+     "k": "yumruk atılmadığını ve (C)'nin ayağı kayarak",
+     "x": "Maddi olgu bağlar: (E)'ye dava reddedilir",
+     "m": "TBK 74"
+    },
+    {
+     "a": "beraat",
+     "k": "saptayıp beraat verir",
+     "x": "Beraatin kendisi değil, saptanan olgu bağlar",
+     "m": "TBK 74",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p11_a1",
@@ -5007,7 +6181,32 @@
     "tapu kütüğünün düzeltilmesi",
     "yarışmaz"
    ],
-   "ne": "(A), taşınmaz payını (B)'ye satarken dışarıdan belli olmayan bir panik atakla o an ne yaptığını bilemez hâle geliyor. Hemen toparlanıp tescili istiyor, sonra satışa karşı çıkıyor. Asıl soru: payı nasıl geri alır?"
+   "ne": "(A), taşınmaz payını (B)'ye satarken dışarıdan belli olmayan bir panik atakla o an ne yaptığını bilemez hâle geliyor. Hemen toparlanıp tescili istiyor, sonra satışa karşı çıkıyor. Asıl soru: payı nasıl geri alır?",
+   "iz": [
+    {
+     "a": "fark edilmeme",
+     "k": "dışarıdan anlaşılmayan bir atakla",
+     "x": "Tuzak: (B) anlamasa da sözleşme hükümsüz",
+     "t": 1
+    },
+    {
+     "a": "geçici kayıp",
+     "k": "ayırt etme gücünü geçici olarak yitirir",
+     "x": "Satış anında güç yok: satış kesin hükümsüz"
+    },
+    {
+     "a": "iyileşme",
+     "k": "Hemen kendine gelip tescil ister",
+     "x": "Tuzak: sonradan iyileşme satışı düzeltmez",
+     "t": 1
+    },
+    {
+     "a": "tescil",
+     "k": "pay (B) adına tescil edilir",
+     "x": "Sebepsiz tescil yolsuz; düzeltme davası açılır",
+     "m": "TMK 1024"
+    }
+   ]
   },
   {
    "id": "p12_02",
@@ -5121,7 +6320,34 @@
     "TMK 3",
     "TBK 117/2"
    ],
-   "ne": "Şirket, muhasebe hatasıyla müdür (A)'ya 10.000 TL fazla prim yatırıyor. Primini önceden hesaplayan (A) farkı görüyor ama sormadan tatilde harcıyor. Düğüm: harcanmış parayı yine de geri vermek zorunda mı?"
+   "ne": "Şirket, muhasebe hatasıyla müdür (A)'ya 10.000 TL fazla prim yatırıyor. Primini önceden hesaplayan (A) farkı görüyor ama sormadan tatilde harcıyor. Düğüm: harcanmış parayı yine de geri vermek zorunda mı?",
+   "iz": [
+    {
+     "a": "muhasebe hatası",
+     "k": "10.000 TL fazla prim ödenir",
+     "x": "Borçlanılmamış edim; hata iadeyi engellemez",
+     "m": "TBK 78/1"
+    },
+    {
+     "a": "fark etme",
+     "k": "farkı hemen görür",
+     "x": "İyiniyetli değil: tamamını geri verir",
+     "m": "TBK 79/2"
+    },
+    {
+     "a": "sormama",
+     "k": "nedenini sormaz",
+     "x": "Özensiz kişi iyiniyet iddia edemez",
+     "m": "TMK 3"
+    },
+    {
+     "a": "harcama",
+     "k": "fazlayı ödül sayıp tatilde harcar",
+     "x": "Tuzak: harcadım savunması geçmez",
+     "m": "TBK 79/2",
+     "t": 1
+    }
+   ]
   },
   {
    "id": "p12_a1",

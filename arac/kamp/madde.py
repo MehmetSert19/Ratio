@@ -13,7 +13,7 @@ AD=r'(Roma Statüsü|UAD Statüsü|UHK 2001|Montrö|AY|Anayasa|TMK|TBK|TCK|İYUK
 ESK={'Anayasa':'AY','BM Şartı':'BM','Viyana 1961':'VK61','Viyana 1963':'VK63','Viyana':'VAHS','Roma Statüsü':'RS','UAD Statüsü':'UADS','UHK 2001':'UHK','Montrö':'MONTRÖ'}
 VARS_DK={'umumi/d9':'VAHS','umumi/d10':'VAHS','umumi/d11':'AY','umumi/d15':'RS','deniz/d7':'MONTRÖ'}   # durağa göre yalın madde
 NUM=r'(\d{1,4}(?:/[A-HJ-UYZ](?![A-Za-zÇĞİÖŞÜçğıöşü]))?)'   # 20/A var; 1/I fıkradır
-ANA=re.compile(rf"(?<![\w/]){AD}(?:[’']\w+)?(?:\s*s\.\s*K\.)?\s*(?:md?\.|madde)?\s*{NUM}(?![\d.:%])|(?<![\w.])m\.\s*{NUM}(?![\d.:])")
+ANA=re.compile(rf"(?<![\w/]){AD}(?:[’']\w+)?(?:\s*s\.\s*K\.)?\s*(?:md?\.|madde)?\s*{NUM}(?![\d.:%])|(?<![\w.])md?\.\s*{NUM}(?![\d.:])")
 DEV=re.compile(r"(?:/[\da-zçğıöşü](?:[-–,.][\da-zçğıöşü])*)?(\s*(?:,|ve|ile|veya|ya da|–|-)\s*)(\d{1,4})(?![\d.:%/]?\d|\s*(?:yıl|ay|gün|saat|kişi|yaş|TL|mil|metre|soru|puan|hafta|dakika))")
 def atif(s,ders='',dk=''):
     for m in ANA.finditer(s):

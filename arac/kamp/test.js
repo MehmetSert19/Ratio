@@ -304,6 +304,11 @@ async function gercek(b, url, w) {
         await pg.locator('[data-act="km-c-tur"][data-v="yeni"]').click();
         for (const [i, [id, n]] of L3.entries()) {
           await denet(pg, `${w} ${d} çıkmış ${id} ön`); if (!i) await foto('2');
+          if (await pg.locator('[data-act="km-iz"]').count()) {   // olayın röntgeni
+            ok(!await pg.locator('.km-izl').isVisible(), `${id} röntgen kapalı başlar`); await pg.locator('[data-act="km-iz"]').click();
+            const z = await pg.evaluate(() => [document.querySelectorAll('.km-iz').length, document.querySelectorAll('.km-izl li').length]); ok(z[0] === z[1] && z[0] >= 3, `${id} röntgen ${z}`);
+            await pg.locator('.km-izl button').first().click(); ok(await pg.locator('.sec').count() === 2, `${id} röntgen eşleşme`); if (i < 4) await denet(pg, `${w} ${d} röntgen ${id}`); await pg.locator('[data-act="km-iz"]').click();
+          }
           await pg.locator('.km-bar [data-act="km-c-yuz"][data-v="hap"]').click(); ok(await pg.locator('.km-chp li').count() >= 2 && await pg.locator('.km-cgor > *').count() >= 1, `${id} hap cevap ve şema`); await denet(pg, `${w} ${d} çıkmış ${id} hap`); if (i < 3 || /a1$/.test(id)) await foto('hap-' + id);
           await pg.locator('.km-bar [data-act="km-c-yuz"][data-v="tam"]').click(); ok(await pg.locator('.km-cad li').count() === n, `${id} adım sayısı`); await denet(pg, `${w} ${d} çıkmış ${id} arka`); if (i < 2 || /a1$/.test(id)) await foto(id);
           if (i === 1) await pg.locator('[data-act="km-c-is"]').first().click(); else await pg.locator('[data-act="km-c-hep"]').click();

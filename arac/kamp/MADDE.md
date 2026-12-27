@@ -17,3 +17,6 @@ kar: TBK 116 :: zarar görenle sözleşme yok | borç ilişkisi var || özenini 
 1. `metin` (resmî güncel metin) üstündür. 2. `kutu` = uygulamada zaten yazılı özler (öğrencinin ders notundan; dili kullan, ama metinle çelişirse metne uy). 3. `gecti` = maddenin kartlarda kullanıldığı yer; püf noktasını buradan çıkar. Bunların dışında bilgi ekleme. `metin` boşsa yalnız kutudan yaz.
 ## Teslim
 Paketteki HER madde için bir kayıt. `kutu` ile resmî metin arasında hukuki çelişki görürsen çıktı dosyasının sonuna `#uyari TBK 66 | d5/b5 | sorun` satırı ekle.
+
+# Olayın röntgeni (`iz`)
+Kart ya da klasik soruda `iz: [{a, k, x, m?, t?}]`: k olay metninde aynen ve bir kez geçer. İşleme: `python3 arac/kamp/iz.py <ders> <dosya>`; biçim dosyanın başında.
