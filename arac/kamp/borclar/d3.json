@@ -1022,7 +1022,7 @@
     14
    ],
    "et": "not",
-   "onem": 2,
+   "onem": 3,
    "oz": "Düzenleyenin çok sayıda benzer sözleşmede kullanmak için önceden tek başına hazırlayıp sunduğu hükümler GİK'tir; geçersiz olmak zorunda değildir, denetlenir.",
    "blocks": [
     {
@@ -1055,7 +1055,7 @@
       [
        "**25**",
        "**Dürüstlüğe aykırı** olarak aleyhe",
-       "**Geçersiz** (içerik)"
+       "**Kesin hükümsüz** (içerik, gerekçe)"
       ],
       [
        "**23**",
@@ -1087,10 +1087,11 @@
     }
    ],
    "karistirma": [
-    "TBK 21 **kabul sürecine** bakar, menfaate aykırılık yeter. TBK 25 **içeriğe** bakar, dürüstlüğe aykırı ölçüde aleyhte olmalıdır."
+    "TBK 21 **kabul sürecine** bakar, menfaate aykırılık yeter. TBK 25 **içeriğe** bakar, dürüstlüğe aykırı ölçüde aleyhte olmalıdır.",
+    "Önce **nitelik** (20: genel işlem koşulu mu?), sonra **kapsam** (21: sözleşmeye girdi mi?). Karşı tarafın habersiz olması niteliği değil kapsamı etkiler."
    ],
    "kanca": "Tanım 20, kapsam 21, kalan 22, yorum 23, değiştirme 24, içerik 25.",
-   "sinav": "",
+   "sinav": "Okul Pratiği 7 (23.12.2026): kayıtların niteliği, sözleşmeye girip girmediği, TBK 24 ile 25 farkı ve “olmasaydı yapmazdım” savunması.",
    "yokla": {
     "q": "Kapsama girmeyen koşulda TBK 25'e geçer misin?",
     "c": "Hayır; zaten yazılmamış sayılmıştır."
@@ -1131,6 +1132,30 @@
     {
      "t": "p",
      "x": "Sözleşme TBK'nın yürürlüğünden (**1.7.2012**) önce yapılmışsa (Olay 4): işlemin geçerliliğine kural olarak **eski kanun** uygulanır. GİK hükümlerinin kamu düzeninden sayılıp eski sözleşmelere de uygulanacağı savunulabilir, ama uygulama bunu kabul etmez."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kayıt neye takıldı?",
+      "Yaptırım",
+      "“Olmasaydı yapmazdım” savunması"
+     ],
+     "sat": [
+      [
+       "21 (kapsam), 24 (değiştirme)",
+       "Yazılmamış sayılma",
+       "**22** kapatır"
+      ],
+      [
+       "25 (içerik)",
+       "Kısmi **kesin hükümsüzlük**",
+       "27/2 istisnası **uygulanmaz**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Okul Pratiği 7'de derste özellikle söylendi: 25'e takılan kayıtta “**22'ye gidiyoruz**” denmez, dayanak **27**'dir. Sonuç aynı, dayanak farklıdır. Yazılmamış sayılmanın niteliğinde derste savunulan görüş ise yokluk değil **kesin hükümsüzlüktür**."
     }
    ],
    "notlar": [
@@ -1499,6 +1524,25 @@
     }
    ],
    "akil": "Kim batırdı, kim önerdi sorulmaz; kim sömürdü sorulur."
+  },
+  {
+   "id": "h14",
+   "yeni": 7,
+   "kaynak": "Okul Pratiği 7 · Olay II",
+   "b": "b8",
+   "tur": "okul",
+   "baslik": "Bildirimsiz zam ve peşin ceza",
+   "olay": "Operatörün matbu sözleşmesinde iki kayıt var: 7. madde ücreti bildirmeden değiştirme yetkisi, 11. madde erken fesihte kalan bütün ücretleri peşin ödeme borcu ve operatöre bedelsiz fesih hakkı verir.",
+   "sorular": [
+    {
+     "s": "İki kaydın yaptırımı neden farklıdır?",
+     "dikkat": "7. maddede dayanak TBK 22, 11. maddede TBK 27'dir; 27/2 istisnası uygulanmaz.",
+     "kural": "Tek yanlı değiştirme yetkisi veren kayıt yazılmamış sayılır (TBK 24). Dürüstlüğe aykırı biçimde karşı tarafın durumunu ağırlaştıran kayıt ise kesin hükümsüzdür (TBK 25).",
+     "uygula": "7. madde ücreti tek başına değiştirtir: 24. 11. madde değiştirme yetkisi vermez, ama açık dengesizlik yaratır: 25.",
+     "sonuc": "7. madde yazılmamış sayılır, 11. madde kesin hükümsüzdür. İkisinde de sözleşme ayakta kalır."
+    }
+   ],
+   "akil": "Değiştirme 24, dengesizlik 25."
   }
  ],
  "dene": [
@@ -1879,6 +1923,70 @@
     }
    ],
    "tip": "hata"
+  },
+  {
+   "id": "t14",
+   "yeni": 7,
+   "kaynak": "Okul Pratiği 7 · Olay I",
+   "b": "b8",
+   "zor": 2,
+   "olay": "Bahçe sergisinde satıcı, bütün eşyalar için hazırladığı şartları eşyaların üstüne asar. Alıcıya bunlardan hiç söz etmez.",
+   "s": "Öğrencinin cevabında hangi cümle yanlıştır?",
+   "c": [
+    {
+     "x": "Şartlar önceden, tek başına ve çok sayıda satış için hazırlandığından genel işlem koşuludur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Alıcı şartlardan habersiz olduğu için bunlar genel işlem koşulu sayılmaz.",
+     "d": true,
+     "n": "Habersiz olmak nitelendirmeyi (20) değil, kapsam denetimini (21) ilgilendirir."
+    },
+    {
+     "x": "Aleyhe şartlar yazılmamış sayılır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Satış, kalan hükümleriyle geçerlidir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t15",
+   "yeni": 7,
+   "kaynak": "Okul Pratiği 7 · Olay I · Soru 3",
+   "b": "b8",
+   "zor": 2,
+   "olay": "",
+   "s": "Satılan eşya kiraya verilirse gelirin yarısının satıcıya ödeneceğine dair habersiz konmuş koşul hangi denetimde elenir?",
+   "c": [
+    {
+     "x": "Yorum denetimi (TBK 23)",
+     "d": false,
+     "n": "Kayıt açıktır, yorum sorunu yoktur."
+    },
+    {
+     "x": "Değiştirme yasağı (TBK 24)",
+     "d": false,
+     "n": "Kayıt düzenleyene değiştirme yetkisi vermez."
+    },
+    {
+     "x": "Kapsam denetimi, şaşırtıcı kayıt (TBK 21/2)",
+     "d": true,
+     "n": "Satışın niteliğine yabancıdır; yazılmamış sayılır, içeriğe geçilmez."
+    },
+    {
+     "x": "İçerik denetimi (TBK 25)",
+     "d": false,
+     "n": "Kapsama girmeyen kaydın içeriği incelenmez."
+    }
+   ],
+   "tip": "test"
   }
  ],
  "kartlar": [
@@ -2215,6 +2323,35 @@
    "arka": [
     "Evet; kusur da önerinin kimden geldiği de önemsizdir.",
     "Üç unsurun varlığı yeter."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "yeni": 7,
+   "kaynak": "Okul Pratiği 7 · Olay II",
+   "b": "b8",
+   "tur": "okul",
+   "on": "TBK 24 ile 25'in yaptırım farkı?",
+   "arka": [
+    "24 (tek yanlı değiştirme): yazılmamış sayılma, dayanak 22",
+    "25 (dürüstlüğe aykırı içerik): kesin hükümsüzlük, dayanak 27",
+    "İkisinde de “olmasaydı yapmazdım” denemez"
+   ],
+   "hatirla": "Biri yazılmamış, biri hükümsüz."
+  },
+  {
+   "id": "k28",
+   "yeni": 7,
+   "kaynak": "Okul Pratiği 7 · Olay I",
+   "b": "b8",
+   "tur": "okul",
+   "on": "Genel işlem koşulu denetiminin sırası?",
+   "arka": [
+    "Nitelik: TBK 20",
+    "Kapsam: 21/1 bilgi ve kabul, 21/2 yabancı kayıt",
+    "Yorum: 23",
+    "İçerik: 24 ve 25"
    ],
    "hatirla": ""
   }

@@ -253,7 +253,7 @@ def ders(d, yaz, kesin):
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
     if yarim: return dz
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, 'test': G.get('test') or [], **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), 'duraklar': DR}
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return dz
