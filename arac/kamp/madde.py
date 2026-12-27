@@ -11,7 +11,7 @@ ANTL={'BMDHS':'bm_26','BM':'bm_01','VK61':'bm_40','VK63':'bm_16'}
 VARS={'anayasa':'AY','deniz':'BMDHS','borclar':'TBK','medeni':'TMK','ceza':'TCK'}   # yalın "m. 4" hangi kanun
 AD=r'(Roma Statüsü|UAD Statüsü|UHK 2001|Montrö|AY|Anayasa|TMK|TBK|TCK|İYUK|CMK|TTK|KTK|PVSK|MÖHUK|BMDHS|BM Şartı|BM|5393|5216|5442|2911|2674|Viyana 1961|Viyana 1963|Viyana)'
 ESK={'Anayasa':'AY','BM Şartı':'BM','Viyana 1961':'VK61','Viyana 1963':'VK63','Viyana':'VAHS','Roma Statüsü':'RS','UAD Statüsü':'UADS','UHK 2001':'UHK','Montrö':'MONTRÖ'}
-VARS_DK={'umumi/d9':'VAHS','umumi/d10':'VAHS','umumi/d11':'AY','umumi/d15':'RS'}   # durağa göre yalın madde
+VARS_DK={'umumi/d9':'VAHS','umumi/d10':'VAHS','umumi/d11':'AY','umumi/d15':'RS','deniz/d7':'MONTRÖ'}   # durağa göre yalın madde
 NUM=r'(\d{1,4}(?:/[A-HJ-UYZ](?![A-Za-zÇĞİÖŞÜçğıöşü]))?)'   # 20/A var; 1/I fıkradır
 ANA=re.compile(rf"(?<![\w/]){AD}(?:[’']\w+)?(?:\s*s\.\s*K\.)?\s*(?:md?\.|madde)?\s*{NUM}(?![\d.:%])|(?<![\w.])m\.\s*{NUM}(?![\d.:])")
 DEV=re.compile(r"(?:/[\da-zçğıöşü](?:[-–,.][\da-zçğıöşü])*)?(\s*(?:,|ve|ile|veya|ya da|–|-)\s*)(\d{1,4})(?![\d.:%/]?\d|\s*(?:yıl|ay|gün|saat|kişi|yaş|TL|mil|metre|soru|puan|hafta|dakika))")
@@ -20,10 +20,11 @@ def atif(s,ders='',dk=''):
         ad=m[1]; k=ESK.get(ad,ad) if ad else VARS_DK.get(f'{ders}/{dk}') or VARS.get(ders)
         if not ad:
             on=s[max(0,m.start()-28):m.start()]
-            if re.search(r'(s\.\s*K|Kanun|Sözleşme|Statü|Viyana|UHK|Montrö|Şart|taslağ|KKK|TİHV|İHAS|AİHS|Tüzük|Yönetmelik|TTK|HMK|İçtüzük|CMK|DMK|Mecelle|[A-ZÇĞİÖŞÜ]{2,})[^.;]{0,14}$',on): continue
-        if not k: continue
+            if re.search(r'(s\.\s*K|Kanun|Sözleşme|Statü|Viyana|UHK|Montrö|Şart|taslağ|KKK|TİHV|İHAS|AİHS|Tüzük|Yönetmelik|TTK|HMK|İçtüzük|CMK|DMK|Mecelle|[A-ZÇĞİÖŞÜ]{2,})(?:\.\s*|[^.;]{0,14})$',on): continue
+        if not k or not ad and k=='BMDHS' and 'Montrö' in s: continue
         n=m[2] or m[3]
         if k=='BMDHS' and int(re.match(r'\d+',n)[0])>320: k='TTK'
+        if k=='MONTRÖ' and int(re.match(r'\d+',n)[0])>29: k='BMDHS'
         yield k,n
         e=m.end(); on=int(re.match(r'\d+',n)[0])
         while True:
@@ -45,10 +46,12 @@ def metin(o):
     elif isinstance(o,list):
         for v in o: yield from metin(v)
     elif isinstance(o,str): yield o
+def dip(x):   # satır sonundaki dipnot sayıları
+    return re.sub(r'(?<=[).,;:”"a-zçğıöşü…])\d{0,3}(?:\s\d{1,3})*$','',x.strip())
 def temizle(L):
     L=[re.sub(r'\((?:Değişik|Ek|Mülga ibare|Mülga cümle|Değişik ibare|Ek ibare|Ek cümle|Değişik cümle)[^)]*?md\.\)\s*','',x) for x in L]
-    L=[re.sub(r'(?<=[\)\.,;a-zçğıöşü…])\s?\d{1,3}(?=$|\s*$)','',re.sub(r'\(…\)\s*\d{1,3}(?=\s)','(…)',x)).strip() for x in L]
-    L=[x for x in L if x]
+    L=[dip(re.sub(r'\(…\)\s*\d{1,3}(?=\s)','(…)',x)) for x in L]
+    L=[re.sub(r'(?<=[a-zçğıöşü][.;])\s?\d{1,3}(?=\s+[A-ZÇĞİÖŞÜ(])','',x) for x in L if x and not re.fullmatch(r'\d{1,3}',x)]
     while len(L)>1 and not re.search(r'[.;,)”"]$',L[-1]) : L.pop()
     while len(L)>1 and re.match(r'^(?:[A-ZÇĞİÖŞÜ]|[IVX]+|\d+|[a-z])[.)]\s*[^.;]{3,90}$',L[-1]) and not re.search(r'[.;,]$',L[-1]): L.pop()
     return L
@@ -64,17 +67,19 @@ def ayikla():
             C.setdefault(f'{k} {no2}',{'b':bas,'t':temizle(L)})
     for k,f in ANTL.items():
         t=open(f'/tmp/kanun/bm/{f}.txt',errors='ignore').read().translate(str.maketrans('õÕ','ıI'))
-        t=re.sub(r'(?m)^.*(UNIC Turkey|BM Enformasyon Merkezi).*$','',t).replace('\f','\n')
+        t=re.sub(r'(?m)^.*(UNIC Turkey|BM Enformasyon Merkezi|BMM İnsan Haklar).*$','',t).replace('\f','\n')
         P=[(m.start(),m[1],m.end()) for m in re.finditer(r'(?mi)^[ \t]*madde\s*:?\s*(\d+)\b\s*[-–—.:]*',t)]
         for i,(b,no2,e) in enumerate(P):
-            g=t[e:P[i+1][0] if i+1<len(P) else len(t)]; L=[re.sub(r'\s+',' ',x).strip() for x in re.split(r'\n\s*\n',g)]; L=[x for x in L if x]
+            g=t[e:P[i+1][0] if i+1<len(P) else len(t)]; L=[re.sub(r'\s+',' ',x).strip() for x in re.split(r'\n\s*\n',g)]; L=[y.strip() for x in L if x for y in re.split(r'(?<=[.:;)])\s+(?=\d{1,2}\s?[.-]\s*[A-ZÇĞİÖŞÜ])',re.sub(r'\s*\b[IVX]+\. ?BÖLÜM.*$|\s*KISIM\s+[IVX\d]+\b.*$|\s*(?:ALT )?BÖLÜM\s+[\dA-C]\b.*$','',x)) if y.strip()]
+            while len(L)>1 and not re.search(r'[a-zçğıöşü]{3}',L[-1]): L.pop()
             C.setdefault(f'{k} {no2}',{'b':L[0] if L and len(L[0])<110 else '','t':L[1:] if L and len(L[0])<110 else L})
     if os.path.exists(KAY+'uads.json'): C.update(json.load(open(KAY+'uads.json')))
     json.dump(C,open(TMP+'metin.json','w'),ensure_ascii=False,indent=0); return C
 SOZ={'VAHS','RS','UHK','MONTRÖ'}   # tam metni yok, yalnız öz
 DERS=['medeni','borclar','umumi','idare','roma','ceza','genel-kamu','anayasa','deniz','hukuk-felsefesi','thl','maliye']
+DN=collections.defaultdict(collections.Counter)   # Kendini dene sorularında geçiş
 def tara():
-    M=json.load(open(TMP+'metin.json')); S=collections.defaultdict(collections.Counter); K=collections.defaultdict(list); O=collections.defaultdict(list); yok=collections.Counter()
+    M=json.load(open(TMP+'metin.json')); S=collections.defaultdict(collections.Counter); K=collections.defaultdict(list); O=collections.defaultdict(list); yok=collections.Counter(); DN.clear()
     for d in DERS:
         for f in sorted(glob.glob(f'{KOK}/{d}/*.json')):
             j=json.load(open(f)); D0=j['id'] if isinstance(j,dict) and 'tekrar' in j else ''
@@ -92,6 +97,8 @@ def tara():
                 for c in j['kartlar']:
                     say=collections.Counter(f'{k} {n}' for s,q in metin2(c) for k,n in atif(s,d,q)); hap={f'{k} {n}' for s in c.get('hap',[]) for k,n in atif(s,d,(c.get('dk') or '').split('/')[0])}
                     for a in say: K[a].append([d,c['id'],c.get('ad',''),1 if a in hap else 0])
+            for q in (j.get('dene',[]) if isinstance(j,dict) and 'tekrar' in j else []):
+                for a in {f'{k} {n}' for s in metin(q) for k,n in atif(s,d,D0)}: DN[d][a]+=1
             if f.endswith('genel.json'):
                 for c in j.get('klasik',[]):
                     for a in {f'{k} {n}' for s,q in metin2(c) for k,n in atif(s,d,q)}: K[a].append([d,'klasik:'+c['id'],'',0])
@@ -129,6 +136,7 @@ def kur(cik=None):
     for a,c in S.items():
         w=J.get(a,{}); o=O.get(a,[]); m=M.get(a,{}); e={}
         e['b']=w.get('ad') or (o[0][3] if o else '') or re.sub(r'^(?:[A-ZÇĞİÖŞÜ]|[IVX]+|\d+|[a-z])[.)]\s*','',m.get('b','')).rstrip(':')
+        if not w.get('ad') and re.fullmatch(r'(?i)(genel olarak|süresi|koşulları|sebepleri|hükümleri|diğer hükümler|uygulama alanı|kapsamı|konusu|şekli|tanımı?|genel kural|kural|istisnaları|- .*)',e['b'].strip()): e['b']=''
         e['x']=w.get('x') or (max(o,key=lambda z:len(z[4]))[4] if o else '')
         if w.get('p'): e['p']=w['p']
         if w.get('kar'):
@@ -159,6 +167,7 @@ def kur(cik=None):
         for a,v in K.items():
             if a in R: 
                 n=len({x[1] for x in v if x[0]==d}); 
+                n+=DN[d][a]
                 if n: c[a]=n
         L=[[a,n] for a,n in c.most_common(10) if n>=2]
         if len(L)>=6: on[d]=L
