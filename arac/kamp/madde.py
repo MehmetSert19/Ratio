@@ -136,6 +136,7 @@ def kur(cik=None):
     for a,c in S.items():
         w=J.get(a,{}); o=O.get(a,[]); m=M.get(a,{}); e={}
         e['b']=w.get('ad') or (o[0][3] if o else '') or re.sub(r'^(?:[A-ZÇĞİÖŞÜ]|[IVX]+|\d+|[a-z])[.)]\s*','',m.get('b','')).rstrip(':')
+        if not w.get('ad') and len(e['b'])>90: e['b']=''
         if not w.get('ad') and re.fullmatch(r'(?i)(genel olarak|süresi|koşulları|sebepleri|hükümleri|diğer hükümler|uygulama alanı|kapsamı|konusu|şekli|tanımı?|genel kural|kural|istisnaları|- .*)',e['b'].strip()): e['b']=''
         e['x']=w.get('x') or (max(o,key=lambda z:len(z[4]))[4] if o else '')
         if w.get('p'): e['p']=w['p']
@@ -154,7 +155,7 @@ def kur(cik=None):
             d.setdefault(dd,[])
         e['d']={k:v[:2] for k,v in sorted(d.items(),key=lambda z:DERS.index(z[0]))}
         s=sorted([x for x in K.get(a,[]) if not x[1].startswith('klasik:')],key=lambda x:-x[3]); 
-        if s: e['s']=s[:14]
+        if s: e['s']=s[:40]
         y=[[b,n] for b,n in es[a].most_common(8) if n>=3 and n/max(1,len(K[a]))>=.3][:3]
         if y: e['y']=y
         for q,mx in (('x',36),('p',32)):
