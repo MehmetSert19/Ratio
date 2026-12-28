@@ -2,7 +2,7 @@
  "id": "d1",
  "no": 1,
  "ad": "Töre, kut ve kalın: İslamiyet öncesi",
- "alt": "Kaynakları sayıp hakanın yetki sınırını açıklayacak, nişan ve miras olaylarında kalının kime kalacağını söyleyeceksin.",
+ "alt": "Kaynakları sorunlarıyla sayacak, hakanı, kurultayı ve töreyi anlatacak, nişan ve miras olaylarında kalının ve malın kime kalacağını söyleyeceksin.",
  "dk": 50,
  "agirlik": 3,
  "konular": [
@@ -25,27 +25,27 @@
    "kol": [
     {
      "b": "Kaynak",
-     "x": "7 kaynak; en geniş bilgi Çin'den"
-    },
-    {
-     "b": "Din",
-     "x": "Gök Tanrı; kam, kader"
+     "x": "Sınırlı; özel hukukta Uygur belgeleri"
     },
     {
      "b": "Devlet",
-     "x": "Kut, hakan, şura"
+     "x": "İl, hakan, kurultay, vezir"
     },
     {
      "b": "Ceza",
-     "x": "Devletin yetkisi, şahsi"
+     "x": "Yetki devletin; ihkak-ı hak yok"
     },
     {
      "b": "Aile",
-     "x": "Kalın, levirat, sororat"
+     "x": "Kalın, boşanma, evlat edinme"
     },
     {
      "b": "Miras",
-     "x": "Kalan mal küçük oğula"
+     "x": "Baba ocağı küçük oğula"
+    },
+    {
+     "b": "Borçlar",
+     "x": "Gelişmiş sözleşmeler hukuku"
     }
    ]
   },
@@ -53,82 +53,78 @@
    {
     "id": "w1",
     "t": "dy",
-    "s": "Bir devlet yıkılınca kanunları da aynı gün yürürlükten kalkar.",
-    "d": false,
-    "x": "Kanun, kaldırılana kadar uygulanır. Osmanlı kuralları da Türkiye'de kaldırılana kadar sürdü.",
+    "s": "Uygur hukuk belgeleri özel hukuk hakkında doğrudan bilgi verir.",
+    "d": true,
+    "x": "Satım, kefalet, evlat edinme gibi işlemlerin belgeleridir.",
     "b": "b1"
    },
    {
     "id": "w2",
     "t": "sec",
-    "s": "İslamiyet öncesi Türk hukuku için en geniş yabancı kaynak hangisi?",
+    "s": "Hangi kaynak hukukçu olmayanlarca ve çoğu kez düşman bir milletçe yazıldığı için çok dikkatli kullanılmalı?",
     "o": [
-     "Arap",
-     "Çin",
-     "Yunan",
-     "Rus"
+     "Çin tarihleri",
+     "Uygur hukuk belgeleri",
+     "Orhun kitabeleri",
+     "Divanü Lügati't-Türk"
     ],
-    "a": 1,
-    "x": "En geniş ve etraflı bilgi Çin kaynaklarındadır.",
+    "a": 0,
+    "x": "Çin kaynaklarında ayrıca alfabe güçlüğü vardır.",
     "b": "b1"
    },
    {
     "id": "w3",
     "t": "esle",
-    "s": "Eski Türkçe kavramı karşılığıyla eşleştir",
+    "s": "Devleti özelliğiyle eşleştir",
     "c": [
      [
-      "Uçmağ",
-      "Cennet"
+      "Hun",
+      "Bilinen ilk Türk devleti"
      ],
      [
-      "Tamu",
-      "Cehennem"
+      "Göktürk",
+      "Resmi adında “Türk” geçen ilk devlet"
      ],
      [
-      "Yükünç",
-      "Namaz"
-     ],
-     [
-      "Yazuk",
-      "Günah"
+      "Uygur",
+      "Hukuk belgeleri ve medeniyet"
      ]
     ],
-    "x": "Bunlar Gök Tanrı dininin kavramlarıdır.",
+    "x": "İki “ilk”i karıştırma: ilk devlet Hun, ilk ad Göktürk.",
     "b": "b2"
    },
    {
     "id": "w4",
     "t": "dy",
-    "s": "Şamanizm eski Türklerin diniydi.",
+    "s": "“Türk” adını resmi devlet adı olarak ilk Hun Devleti kullanmıştır.",
     "d": false,
-    "x": "Şamanizm bir din değil metottur. Din, Gök Tanrı dinidir; Türkler şaman yerine “kam” derdi.",
+    "x": "Resmi devlet adı olarak ilk Göktürk Devleti’nde görülür.",
     "b": "b2"
    },
    {
     "id": "w5",
     "t": "bosluk",
-    "s": "Hakanın Allah'tan aldığına inanılan siyasi hakimiyete ____ denir.",
+    "s": "Hakana Allah'ın verdiği siyasi hâkimiyete ____ denir.",
     "a": "kut",
     "o": [
      "kut",
      "toy",
      "kalın"
     ],
-    "x": "Kötü idare eden hakandan kutun geri alındığına inanılırdı.",
+    "x": "Allah’ın takdiri hakanı kutsal yapmaz: ulu ve mübarektir, mukaddes değildir.",
     "b": "b3"
    },
    {
     "id": "w6",
     "t": "sira",
-    "s": "Türk cemiyetini küçükten büyüğe diz",
+    "s": "Siyasi teşkilatı küçükten büyüğe diz",
     "o": [
-     "Aile",
+     "Aile grupları",
      "Boy",
-     "Budun",
-     "Kavim"
+     "Bodun",
+     "İl"
     ],
-    "x": "Cemiyetin temeli ailedir.",
+    "x": "Boylar birleşir bodun olur; güçlenen bodun devlete (il) varır.",
     "b": "b3"
    },
    {
@@ -139,16 +135,16 @@
      "Kurultay",
      "Kengeş",
      "Toy",
-     "Hassa"
+     "Buyruk"
     ],
     "a": 3,
-    "x": "İlk üçü danışma meclisinin adıdır; hassa, hakanın kendi ordusudur.",
-    "b": "b3"
+    "x": "İlk üçü meclisin adıdır; buyruk vezir demektir.",
+    "b": "b7"
    },
    {
     "id": "w8",
     "t": "sec",
-    "s": "Kocası ölen kadın kayınbiraderiyle evlenirse bu âdetin adı ne?",
+    "s": "Kocası ölen kadın, kocasının küçük kardeşiyle evlenirse bu âdetin adı ne?",
     "o": [
      "Sororat",
      "Levirat",
@@ -156,13 +152,13 @@
      "Süt sevinci"
     ],
     "a": 1,
-    "x": "Kadın kocanın ailesinden biriyle evlenir: levirat.",
+    "x": "Türklerde leviratın daha çok görülen biçimi yenge ile evlenmedir.",
     "b": "b4"
    },
    {
     "id": "w9",
     "t": "sec",
-    "s": "Nişanı erkek bozdu, kızın ağır kusuru yok. Kalın?",
+    "s": "Nişanı erkek tarafı bozdu, kızın ağır kusuru yok. Kalın?",
     "o": [
      "İade edilir",
      "Yarısı iade edilir",
@@ -170,157 +166,136 @@
      "Mahkeme takdir eder"
     ],
     "a": 2,
-    "x": "Vazgeçen erkek tarafıysa kalın dönmez.",
+    "x": "Vazgeçen erkek tarafıysa kalın geri alınmaz.",
     "b": "b5"
    },
    {
     "id": "w10",
     "t": "dy",
-    "s": "Baba ölünce kalan mallar büyük oğula geçerdi.",
+    "s": "Baba ölünce baba ocağı en büyük oğula kalırdı.",
     "d": false,
-    "x": "Büyük oğul evlenirken hissesini alıp ayrılır; kalan mal küçük oğula kalırdı.",
+    "x": "Evlenen oğul ayrı ev kurar; ocak en küçük erkek kardeşe kalır.",
     "b": "b6"
+   },
+   {
+    "id": "w11",
+    "t": "sec",
+    "s": "Genç bir kızla zina eden kişiye ne yapılırdı?",
+    "o": [
+     "İdam edilirdi",
+     "Kızla evlendirilirdi",
+     "Sürgüne gönderilirdi",
+     "Yalnız azarlanırdı"
+    ],
+    "a": 1,
+    "x": "Evli kadınla zinada ise çoğu kez idam vardır.",
+    "b": "b8"
    }
   ]
  },
  "tekrar": [
   {
    "id": "b1",
-   "ad": "Dönemler ve yedi kaynak",
+   "ad": "Kaynaklar ve sorunları",
    "k": [
     1
    ],
    "et": "not",
    "onem": 2,
-   "oz": "Ders iki döneme ayrılır; bir kanun, devlet değişse bile kaldırılana kadar uygulanır.",
+   "oz": "Birinci el kaynak azdır; özel hukukta en sağlam bilgi Uygur belgelerinden gelir.",
    "blocks": [
     {
-     "t": "sema",
-     "tip": "kars",
-     "ad": "İki dönem",
-     "sol": "İslamiyet öncesi",
-     "sag": "İslamiyet sonrası",
-     "sat": [
-      [
-       "Süre",
-       "Çok uzun",
-       "10 asır"
-      ],
-      [
-       "Bilgi",
-       "Çok az",
-       "Çok"
-      ],
-      [
-       "Alt ayrım",
-       "Yok",
-       "Klasik ve modern devir"
-      ]
-     ]
-    },
-    {
      "t": "p",
-     "x": "Türkiye Osmanlı'nın devamı değil **varisidir**. Osmanlı kuralları **kaldırılana kadar** yürürlükte kaldığı için uygulandı."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Kaynak (7)",
-      "Örnek"
-     ],
-     "sat": [
-      [
-       "**Lisan**",
-       "Gelin; güvey “güvenilen”; evlenmek “ev kurmak”"
-      ],
-      [
-       "**Edebiyat**",
-       "_Kutadgu Bilig_ (Yusuf Has Hacib), _Divanü Lügati't-Türk_ (Kaşgarlı Mahmud), Oğuzname"
-      ],
-      [
-       "**Örf ve âdet**",
-       "Yazısız kaideler"
-      ],
-      [
-       "**Kanunnameler**",
-       "Oğuz töresi, Büyük Yasa (Cengiz töresi), Tevke Han kanunu"
-      ],
-      [
-       "**Kitabeler**",
-       "Orhun, Yenisey"
-      ],
-      [
-       "**Vesikalar**",
-       "Vasiyetname, satış, kira"
-      ],
-      [
-       "**Yabancı kaynaklar**",
-       "En geniş: **Çin**; biraz Yunan"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Arap, Fars ve Rus eserleri de bilgi verir. Türkolojinin kurucusu **Macarlardır**."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Devamlılık ≠ varislik. Osmanlı kuralının Türkiye'de uygulanması devletin aynı olmasından değil, kuralın henüz kaldırılmamasındandır."
-   ],
-   "kanca": "LEÖ-KKH-Y: Lisan, Edebiyat, Örf; Kanunname, Kitabe, Hukuki vesika; Yabancı.",
-   "sinav": "Sınavda böyle sorulabilir: “İslamiyet öncesi Türk hukukunun kaynaklarını sayıp birer örnek veriniz.”",
-   "yokla": {
-    "q": "Yedi kaynağı kitaba bakmadan say.",
-    "c": "Lisan, edebiyat, örf ve âdet, kanunnameler, kitabeler, vesikalar, yabancı kaynaklar."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "İslamiyet öncesi Türk hukuku denince **Hun, Göktürk ve Uygur** devletlerinin hukuku anlaşılır. Birinci el kaynak azdır; dolaylı kaynaklar **kayd-ı ihtiyatla** (temkinle) kullanılır. Dönemin özünü bir atasözü verir: “**İl gider, töre kalır**.”"
+     "x": "**Hun, Göktürk, Uygur** ve öteki Türk devletlerinin hukuku birlikte anlatılır. Sebep iki: bilgi **sınırlıdır** ve bu hukuklar ana hatlarıyla **birbirine benzer**. Kaynakların bir kısmı da sorunludur."
     },
     {
      "t": "tablo",
      "bas": [
       "Kaynak",
-      "Değeri",
+      "Ne verir?",
       "Sorunu"
      ],
      "sat": [
       [
-       "Çin tarihleri",
-       "Çok bilgi verir",
-       "Hukukçu olmayanlarca ve genelde düşman bir milletçe yazılmış; alfabe güçlüğü"
+       "**Çin** tarihleri",
+       "Türkler hakkında bilgi",
+       "Hukukçu olmayanlar yazdı; alfabe güç; çoğu kez düşman gözü"
       ],
       [
-       "İran kaynakları",
-       "Dolaylı bilgi",
-       "Yazarlar hukukçu değil, çoğu zaman dost da değil"
+       "**İran** kaynakları",
+       "Türkler hakkında bilgi",
+       "Yazanlar hukukçu değil; ilişkiler dostane değil"
       ],
       [
-       "Orhun kitabeleri (730–734)",
-       "Devlet yapısı için az ama değerli",
-       "Geç dönem ürünü"
+       "Kitabe, belge, mezar taşı",
+       "Az bilgi",
+       "Hukuk bakımından zengin değil"
+      ],
+      [
+       "**Orhun kitabeleri** (730–734)",
+       "Devlet yapısı: az ama değerli",
+       "Nispeten sonraki dönem"
       ],
       [
        "**Uygur hukuk belgeleri** (Doğu Türkistan)",
-       "Satım, kefalet, evlat edinme, vefaen satış, trampa, faizli ödünç: özel hukukun en sağlam kaynağı",
-       "Sonraki dönemin ürünü"
+       "Satım, kefalet, evlat edinme, vefaen satış, trampa, faizli ödünç",
+       "Sonraki dönem ürünü"
       ],
       [
-       "_Kutadgu Bilig_, _Divanü Lügati't-Türk_",
-       "Uygur dönemi teşkilatı; dil tarihi",
-       "XI. yüzyıl eserleri"
+       "_Kutadgu Bilig_ (Yusuf Has Hacib)",
+       "Uygur dönemi devlet teşkilatı",
+       "XI. yüzyılda yazıldı"
+      ],
+      [
+       "_Divanü Lügati't-Türk_ (Kaşgarlı Mahmud)",
+       "Türk dil tarihi",
+       "XI. yüzyılda yazıldı"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "Uygur hukuk belgelerinde satış, trampa, kira, ödünç, faizli ödünç, rehin görülür. Belgeye taraflar, konu, ifa şekli, şahitler, tarih, yazan kişi ve imza ya da mühür düzenli biçimde geçer. Bu, gelişmiş bir **sözleşmeler hukuku** demektir."
+     "x": "Birinci el kaynak az olduğu için **dolaylı** kaynaklara da bakılır. Bunlar **kayd-ı ihtiyatla** (temkinle) kullanılır."
     },
     {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki “geç” kaynak",
+     "sol": "Orhun kitabeleri",
+     "sag": "Uygur belgeleri",
+     "sat": [
+      [
+       "Ne?",
+       "Taşa yazılı kitabe",
+       "Hukuki işlem belgesi"
+      ],
+      [
+       "Konu",
+       "Devlet yapısı",
+       "Özel hukuk"
+      ],
+      [
+       "Değeri",
+       "Az ama değerli",
+       "Doğrudan, çok kıymetli"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Uygur belgeleri de Orhun kitabeleri gibi sonraki dönemin ürünüdür; farkı, doğrudan hukuki işlem belgesi olmasıdır."
+   ],
+   "kanca": "Çin ile İran dışarıdan, Orhun devletten, Uygur sözleşmeden anlatır.",
+   "sinav": "Sınavda böyle sorulabilir: “İslamiyet öncesi Türk hukukunun kaynaklarını ve sorunlarını yazınız.”",
+   "yokla": {
+    "q": "Kitaba bakmadan: özel hukuk bilgisinin asıl kaynağı hangisi, neden?",
+    "c": "Uygur hukuk belgeleri; satım, kefalet, evlat edinme gibi işlemlerin doğrudan belgesidir."
+   },
+   "ayrinti": [
+    {
      "t": "p",
-     "x": "Ders kitabının planı da aynı çizgiyi izler: İslamiyet öncesi Türk hukuku, temeller, hukukun dalları, modernleşme. Vize notu edebiyat kaynaklarına Manas destanını da ekler."
+     "x": "**Kitapta yok, başka nottan:** Kaynaklar yedi başlıkta da sayılır: lisan, edebiyat (Oğuzname, Manas), örf ve âdet, kanunnameler (Oğuz töresi, Cengiz yasası, Tevke Han), kitabeler (Orhun, Yenisey), vesikalar, yabancı kaynaklar. Aynı not Türkiye’nin Osmanlı’nın devamı değil varisi olduğunu, bir kanunun kaldırılana kadar uygulandığını yazar."
     }
    ],
    "notlar": [
@@ -336,126 +311,116 @@
   },
   {
    "id": "b2",
-   "ad": "Türk devletleri ve Gök Tanrı dini",
+   "ad": "“Türk” adı ve Hun Devleti",
    "k": [
     2
    ],
    "et": "not",
-   "onem": 1,
-   "oz": "Hunlar idare ve askeri teşkilatın kurucusudur; eski Türklerin dini Gök Tanrı dinidir.",
+   "onem": 2,
+   "oz": "Bilinen ilk Türk devleti Hun’dur; “Türk” ise resmi devlet adı olarak ilk Göktürk’te görülür.",
    "blocks": [
     {
-     "t": "sema",
-     "tip": "akis",
-     "ad": "Devletler zinciri",
-     "adim": [
-      {
-       "b": "İskitler",
-       "x": "hâkim unsur Türk"
-      },
-      {
-       "b": "Hunlar",
-       "x": "teşkilatın kurucusu"
-      },
-      {
-       "b": "Akhun, Avarlar",
-       "x": "kavimler göçünden sonra"
-      },
-      {
-       "b": "Göktürk",
-       "x": "Bumin ve İstemi, Ötüken"
-      },
-      {
-       "b": "Uygur, Hazar",
-       "x": "sonra Kıpçak, Memlük, Karluk"
-      }
-     ]
+     "t": "p",
+     "x": "Türklerin tarihi yaklaşık **dört bin yıllık** sayılır. Anayurt **Altay** dağları ya da Altay–Ural arası kabul edilir. Siyasi, askeri ve demografik sebeplerle göç ettiler; bu yüzden tarihleri dağınıktır."
     },
     {
-     "t": "ul",
-     "items": [
-      "**Hunlar**: Türk idare ve askeri teşkilatının kurucusu. Çin savaşlarından sonra kavimler göçü başladı; Batı Hun = **Akhun**.",
-      "**Göktürk**: idare Bilge Kağan ve Kültigin'de; en mühim eser **Orhun abideleri**.",
-      "**Uygurlar**: Çin buluşlarını Avrupa'ya tanıttı; Mânihaizmi kabul etti."
-     ]
+     "t": "p",
+     "x": "**“Türk”** adının anlamı tartışmalıdır. Ağır basan görüş: isim olarak **güç, kuvvet**; sıfat olarak güçlü. Altaylı kavimler için **V. yüzyılda** kullanıldığı bilinir. Resmi devlet adı olarak ilk **Göktürk** Devleti’nde görülür."
     },
     {
      "t": "tablo",
      "bas": [
-      "Kavram",
-      "Karşılığı"
+      "Konu",
+      "Hun Devleti"
      ],
      "sat": [
       [
-       "**Çalap**",
-       "Allah"
+       "Yeri",
+       "Bilinen **ilk Türk devleti**; siyasi varlığı **M.Ö. IV. yüzyıldan** izlenir"
       ],
       [
-       "**Uçmağ** / **Tamu**",
-       "Cennet / cehennem"
+       "**Mete** (Mo-tun), M.Ö. 209–174",
+       "Türk soyundan toplulukları tek bayrakta topladı; sonrakilere siyasi, idari, askeri **örnek** oldu"
       ],
       [
-       "**Yükünç**",
-       "Namaz"
+       "**M.Ö. 58**",
+       "İkiye bölündü: Ho-han-yeh Çin himayesini istedi (Güney Hunları); kardeşi **Çi-çi** direndi"
       ],
       [
-       "**Uluğ gün**",
-       "Kıyamet"
+       "M.Ö. 36",
+       "Çin başkenti yıktı; Çi-çi ortadan kaldırıldı"
       ],
       [
-       "**Yazuk**",
-       "Günah"
+       "Batı Hunları",
+       "**Kavimler göçünü** başlattı; V. yüzyıl ortasına kadar Avrupa’da"
       ]
      ]
     },
     {
-     "t": "p",
-     "x": "Kader inancı vardır; zina, yalan, zulüm yasaktır. Temas edilen dinler: Budizm (az tesir), Zerdüşt (**Nevruz**), Mânihaizm, Konfüçyüsçülük, Yahudilik, Hristiyanlık."
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Hun’dan Uygur’a",
+     "nokta": [
+      {
+       "z": "M.Ö. 58",
+       "b": "Hun bölünür",
+       "x": "Güney Hunları ve Çi-çi"
+      },
+      {
+       "z": "552",
+       "b": "Göktürk kurulur",
+       "x": "Bumin Kağan"
+      },
+      {
+       "z": "582",
+       "b": "Göktürk ikiye",
+       "x": "Tardu"
+      },
+      {
+       "z": "682",
+       "b": "İkinci kuruluş",
+       "x": "Kutluğ İlteriş"
+      },
+      {
+       "z": "742",
+       "b": "Göktürk biter",
+       "x": "İttifak yener"
+      },
+      {
+       "z": "745",
+       "b": "Uygur başlar",
+       "x": "Kutluğ Bilge Kül"
+      },
+      {
+       "z": "840",
+       "b": "Uygur yıkılır",
+       "x": "Kırgızlar"
+      }
+     ]
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Notta en eski Türk topluluğu İskitler, en eski Türk kavmi Hunlar olarak geçer. İki ifadeyi karıştırma."
+    "“Türk” adlı ilk devlet Göktürk; bilinen ilk Türk devleti Hun."
    ],
-   "kanca": "Çalap Uçmağ'a çağırır, Tamu'dan korur; Yükünç kıl, Uluğ gün gelmeden Yazuk'tan kaç.",
-   "sinav": "“Eski Türklerin dini nedir? Şamanizm ile ilişkisini açıklayınız.”",
+   "kanca": "İlk devlet Hun, ilk ad Göktürk.",
+   "sinav": "Sınavda böyle sorulabilir: “Türk adı resmi devlet adı olarak ilk nerede görülür? Hun Devleti’nin önemi nedir?”",
    "yokla": {
-    "q": "Şamanizm neden “din” diye yazılmaz?",
-    "c": "Din değil metottur; din Gök Tanrı dinidir. Türkler şaman yerine kam derdi."
+    "q": "Hun Devleti M.Ö. 58’de neden ikiye ayrıldı?",
+    "c": "İktisadi sıkıntı ve prens anlaşmazlığı vardı; Ho-han-yeh Çin himayesine girmek istedi, Çi-çi direndi."
    },
    "ayrinti": [
     {
      "t": "p",
-     "x": "Anayurt için Altay dağları ya da Altay–Ural arası kabul edilir. “**Türk**” adı ağır basan görüşe göre güç, kuvvet demektir; V. yüzyılda kullanıldığı bilinir. Bir devletin resmî adı olarak ilk kez **Göktürk Devleti**nde görülür."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Devlet",
-      "Kuruluş ve yükseliş",
-      "Sona eriş"
-     ],
-     "sat": [
-      [
-       "**Hun** (bilinen ilk Türk devleti)",
-       "M.Ö. IV. yüzyıldan izlenir. **Mete** (M.Ö. 209–174) Türk topluluklarını bir bayrak altında topladı; sonraki devletlere örnek oldu",
-       "M.Ö. 58'de ikiye bölündü: Güney Hunları (Ho-han-yeh) ve Çi-çi. Batıya göçenler kavimler göçünü başlattı"
-      ],
-      [
-       "**Göktürk** (Türk adını taşıyan ilk devlet)",
-       "552 Bumin; batı kanadı İstemi'de. 582'de ikiye bölündü; 630–680 Çin hâkimiyeti, Kürşad isyanı; 682'de Kutluğ (İlteriş) ve Tonyukuk ile yeniden kuruluş",
-       "Kül Tegin (731) ve Bilge Kağan (734) öldü; Basmıl–Karluk–Uygur ittifakıyla 742'de bitti"
-      ],
-      [
-       "**Uygur**",
-       "745 Kutluğ Bilge Kül Kağan; merkez Ordubalık. Bögü Hakan Mani dinini kabul etti; bu din savaşçılığı zayıflattı",
-       "840 Kırgızlar; sonra Kan-çou ve Doğu Türkistan Uygurları"
-      ]
-     ]
+     "x": "Devleti Türklerin mi Moğolların mı kurduğu tam açık değildir; ama kuran ve yürüten asıl unsurun Türk olduğuna dair çok delil vardır. Çin, Hun akınlarına karşı M.Ö. III. yüzyılda Çin Seddi’ni yaptırdı."
     },
     {
      "t": "p",
-     "x": "Tabgaç, Kırgız, Türgiş, Karluk, Avar, Hazar ve Peçenekler de devlet kurmuştur."
+     "x": "Zayıflama sebepleri: Mete’nin haleflerinin onun kadar başarılı olamaması; Çin’in merkezi devlet olup ordusunu Hun düzeninde eğitmesi. Güney Hun Devleti M.S. II. yüzyılın sonunda sona erdi."
+    },
+    {
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** Eski Türklerin dini Gök Tanrı dinidir; Çalap (Allah), uçmağ (cennet), tamu (cehennem), yükünç (namaz), uluğ gün (kıyamet), yazuk (günah). Şamanizm din değil yöntemdir; Türkler şamana kam derdi."
     }
    ],
    "notlar": [
@@ -466,127 +431,332 @@
    ]
   },
   {
+   "id": "b9",
+   "ad": "Göktürk ve Uygur Devletleri",
+   "k": [
+    2
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Göktürk 552’de kuruldu, 742’de yıkıldı; 745’te başlayan Uygurlar hukuk belgeleriyle öne çıktı.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Tarih",
+      "Göktürk Devleti"
+     ],
+     "sat": [
+      [
+       "**552**",
+       "**Bumin** Kağan kurdu; batıyı kardeşi **İstemi** yönetti"
+      ],
+      [
+       "553–572",
+       "Mu-kan doğuda büyüttü"
+      ],
+      [
+       "**582**",
+       "Tardu devleti resmen ikiye böldü"
+      ],
+      [
+       "630–680",
+       "Çin boyunduruğu; en ünlü isyan Kürşad’ınki"
+      ],
+      [
+       "**682**",
+       "**Kutluğ (İlteriş)**, Tonyukuk’un desteğiyle yeniden kurdu"
+      ],
+      [
+       "692–716",
+       "**Kapgan**: eski sınırlar; İslam ordularıyla ilk temas"
+      ],
+      [
+       "716–734",
+       "**Bilge Kağan**, Kül-Tegin, Tonyukuk: yeniden yükseliş"
+      ],
+      [
+       "**742**",
+       "Basmıl, Karluk, Uygur ittifakı yendi; yazara göre devletin sonu"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Uygur:** **745**’te Kutluğ Bilge Kül kağan oldu; merkez **Ordubalık** (Orhun kıyısı). **Bögü Hakan** **Mani dinini** kabul etti; et yemeyi yasaklayan bu din savaşçılığı zayıflattı. **840**’ta **Kırgızlar** başkenti aldı. İkinci safhada Kan-çou ve Doğu Türkistan Uygurları toprak yerine **dostluk ve ticareti** seçti. Bu yüzden **medeniyet tarihi** bakımından önemlidirler."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Göktürk ve Uygur",
+     "sol": "Göktürk",
+     "sag": "Uygur",
+     "sat": [
+      [
+       "Kuruluş",
+       "552, Bumin",
+       "745, Kutluğ Bilge Kül"
+      ],
+      [
+       "Merkez",
+       "Ötüken",
+       "Ordubalık"
+      ],
+      [
+       "Yıkılış",
+       "742, ittifak",
+       "840, Kırgızlar"
+      ],
+      [
+       "Önemi",
+       "“Türk” adlı ilk devlet",
+       "Hukuk belgeleri, medeniyet"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Göktürk’ü Basmıl–Karluk–Uygur ittifakı (742), Uygur’un siyasi gücünü Kırgızlar (840) yıktı."
+   ],
+   "kanca": "552 Bumin, 745 Uygur; Bögü gelir, Mani gelir.",
+   "sinav": "Sınavda böyle sorulabilir: “Göktürk ve Uygur devletlerini hukuk tarihi bakımından karşılaştırınız.”",
+   "yokla": {
+    "q": "Uygurlar ikinci safhada neden siyasi değil medeniyet tarihi bakımından önemlidir?",
+    "c": "Toprak genişletmek yerine komşularıyla dostluk ve ticareti seçtiler."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Göktürkler İran’a karşı işbirliği için Orta Asya’dan Bizans’a ilk kez elçi gönderdi; Bizans, Zemarkhos başkanlığında heyetle karşılık verdi. Mu-kan öldüğünde devlet yaklaşık 10 milyon km² idi."
+    },
+    {
+     "t": "p",
+     "x": "751 Talas savaşından sonra Tarım havzası Uygurlara geçti. Maniheizm’den sonra Budizm, daha sonra Karahanlılar yoluyla İslam yayıldı. Tabgaç, Kırgız, Türgiş, Karluk, Avar, Hazar ve Peçenekler de devlet kurdu."
+    }
+   ]
+  },
+  {
    "id": "b3",
-   "ad": "Töre, kut, hakan, şura ve ceza",
+   "ad": "Teşkilat ve hakan: kut, hanedan, ikili idare",
    "k": [
     3
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Töre Türk hukukudur; hakan kutla yönetir ama töre ve şura kararlarıyla sınırlıdır.",
+   "oz": "Hakan kut sahibi ve geniş yetkilidir, ama mukaddes değildir; boy beyleri, kurultay ve töre yetkisini yumuşatır.",
    "blocks": [
-    {
-     "t": "ul",
-     "items": [
-      "**Töre**: halkta doğan, beğenilmiş kaide. Töreye aykırı davranan hakan tahtından, hatta hayatından olurdu.",
-      "**Kut**: Allah'tan geldiğine inanılan siyasi hakimiyet. İyi idare etmeyenden **geri alınır**; o zaman baş kaldırmak meşrudur.",
-      "**Kutalmış aile**: seçilmiş hanedan; kökeni, kurdun kurtardığı çocuk anlatısıdır."
-     ]
-    },
-    {
-     "t": "sema",
-     "tip": "kars",
-     "ad": "Taht kimin?",
-     "sol": "Eski Türkler",
-     "sag": "Avrupa",
-     "sat": [
-      [
-       "Hak sahibi",
-       "Hanedanın bütün üyeleri",
-       "Babadan oğula, yoksa kıza"
-      ],
-      [
-       "Mantık",
-       "Hakimiyet ailenin ortak malı",
-       "Tek çizgide geçiş"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Hakan başa üç yolla gelir: **beylerin seçimi**, evvelki beyin **tayini**, **zor**. Ordunun kumandanı, kanun koyucu ve başhâkimdir. Rejim **meşruti monarşi**dir; yetkiler tek elde toplanır (**tevhid-i kuvva**, kuvvetler birliği)."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Kurum",
-      "İçerik"
-     ],
-     "sat": [
-      [
-       "**Şura** (kurultay, kengeş, toy)",
-       "Beyler, devlet ricali, halkın ileri gelenleri; danışır, karar alır, töre düzenler"
-      ],
-      [
-       "Ordu",
-       "Hakanın **hassa** ordusu + devletin eyalet askerleri"
-      ],
-      [
-       "Hazine",
-       "Hakanın hazinesi + devletin hazinesi"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Cezanın dört özelliği: yetki **devletindir**; ceza **şahsidir**; **kan davası yoktur**; **ihkak-ı hak** (hakkını kendi eliyle alma) yoktur."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Kut hakanı sınırsız yapmaz: kut geri alınabilir.",
-    "Fatih'in kardeş katli yasası kut anlayışına darbe vurmuştur; çünkü eski usulde hanedanın bütün üyeleri taht hakkına sahipti."
-   ],
-   "kanca": "Aile Boy Budun Kavim; kurultayda kengeş edip toy kurulur.",
-   "sinav": "“Kut nedir? Hakanın yetkisi sınırsız mıdır?”",
-   "yokla": {
-    "q": "Hakanın yetkisini ne sınırlar?",
-    "c": "Töre kaideleri ve şura kararları; kötü yönetirse kutun geri alındığı kabul edilir."
-   },
-   "ayrinti": [
     {
      "t": "sema",
      "tip": "akis",
-     "ad": "Siyasi basamaklar",
+     "ad": "Aileden devlete",
      "adim": [
       {
-       "b": "Aile",
-       "x": "temel"
+       "b": "Aile grupları",
+       "x": "boyun temeli"
       },
       {
        "b": "Boy",
-       "x": "başında boy beyi; en küçük siyasi birim"
+       "x": "boy beyi; en küçük siyasi birim"
       },
       {
        "b": "Bodun",
        "x": "boyların birliği; yabgu, şad, ilteber"
       },
       {
-       "b": "İl (devlet)",
-       "x": "başında hakan"
+       "b": "İl",
+       "x": "devlet; başında hakan"
       }
      ]
     },
     {
      "t": "p",
-     "x": "Boy ve bodunlar devlet içinde de varlığını korurdu. Türk devletlerinin **kolay kurulup kolay yıkılması** buna bağlanır."
+     "x": "Devlet içinde **boy ve bodunlar** varlığını sürdürür; eski Türk devletleri bu yüzden **kolay kurulur, kolay yıkılır**. Temel unsurlar: **hakan, kurultay, vezirler, töre**."
     },
     {
      "t": "ul",
      "items": [
-      "**Kut teokratik değildir**: hakan mukaddes değil, ulu ve mübarektir.",
-      "Hakanlık hanedan içinde geçer (**irsilik**): Hunlarda Tu-ku, Göktürklerde Aşina, Uygurlarda Yağlakar. Belirli veraset usulü yoktur, **liyakat** aranır.",
-      "**İkili idare (koşulu kağanlık)**: devlet doğu–batı, güney–kuzey ya da iç–dış diye ikiye ayrılır. Bazıları çifte krallık der; Bahattin Ögel'e göre bir taraf ötekine tabidir, bu ikili idaredir.",
-      "Hakan bir **monarktır**; yargıyı çoğunlukla şahsına yönelik suikast gibi suçlarda kendisi yapar."
+      "**Kut:** Allah'ın hakana verdiği siyasi hâkimiyet. **Teokratik değildir**: hakan mukaddes değil, **ulu ve mübarek**tir.",
+      "**Hanedan:** hakanlık kurucu ailede irsidir: Hunlarda Tu-ku, Göktürklerde Aşina, Uygurlarda Yağlakar.",
+      "**Usul:** aile içinde belirli bir veraset usulü yoktur. Halk ve beyler seçebilir; kanlı taht kavgası da çıkar. **Liyakat** önemlidir.",
+      "**Yetkiler:** ordu kumandanlığı, **kanun koyma**, bazı davalarda **yargı** (özellikle hakana suikast).",
+      "**Nitelik:** yazara göre **merkeziyetçi monarşi**. Boy beyleri, kurultay ve töre iktidarı sınırlamış olabilir."
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İkili idare nasıl okunur?",
+     "sol": "Çifte krallık",
+     "sag": "İkili idare (koşulu kağanlık)",
+     "sat": [
+      [
+       "Hâkimiyet",
+       "İki hakan vardır",
+       "Tek taraftadır; öteki tabidir"
+      ],
+      [
+       "Dayanak",
+       "Devlet ikiye ayrılır",
+       "Kitabeler tek hakandan söz eder"
+      ],
+      [
+       "Kim savunur?",
+       "Bazı araştırıcılar",
+       "Bahattin Ögel; yazar da"
+      ]
      ]
     },
     {
      "t": "p",
-     "x": "**Kurultay**: Hunlarda yılda üç kez toplanır. En önemlisi beşinci aydakidir; katılmayan bey isyan etmiş sayılır. Sonbahardaki askeridir. Batı Hunlarında seçkinler meclisi, Hazarlarda ihtiyarlar meclisi vardır. **Vezirlere** aygucı, üge, kitabelerde buyruk (iç-buyruk) denir; en ünlüsü Bilge Tonyukuk."
+     "x": "Ayrılış biçimi: Göktürklerde **doğu–batı**, Asya Hunlarında **güney–kuzey**, Oğuz ve Karluklarda **iç–dış**. Bir kısmı hakan, ötekini hanedandan biri (çoğu kez kardeşi) yönetir. Sebep: yönetim kolaylığı ve kurucunun çocuklarının **paylaşma hakkı**."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kut hakanı mukaddes yapmaz.",
+    "İkili idare, iki eşit hakanlık demek değildir (Ögel: koşulu kağanlık)."
+   ],
+   "kanca": "Kut verir; bey, kurultay, töre yumuşatır.",
+   "sinav": "Sınavda böyle sorulabilir: “Kut nedir? Hakanın yetkileri nelerdir, sınırsız mıdır?”",
+   "yokla": {
+    "q": "Hakanın üç yetkisi nedir, hangi suçluları bizzat yargılar?",
+    "c": "Kumandanlık, yasama, yargı; özellikle şahsına suikast gibi suçların faillerini."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Unvanlar: Asya Hun imparatoru “Gök Tanrı tarafından tahta çıkarılmış Hunların büyük hakanı” (Mete’nin M.Ö. 176 mektubu); Uygurlarda “Gün ve Ay Tanrı’dan kut bulmuş kağan”. Kut anlayışının Çin’den Hunlara mı, Hunlardan Çin’e mi geçtiği tartışılır."
     },
     {
      "t": "p",
-     "x": "**Törenin** (törö, törü) üç yolu: örf ve âdet, hakanın iradesi, kurultay kararı."
+     "x": "Göktürklerde annesi asil olmayan ya da Çinli prens hakan olamazdı: Mu-kan’ın asil olmayan eşinden olan Talobien yerine Mu-kan’ın kardeşi Ta-po geçti. Son dönemde ve Uygurlarda annesi Çinli prensler de hakan oldu. Altıncı Göktürk kağanı İşbara, taht kavgasında beyler ve halkça seçildi."
+    },
+    {
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** İyi yönetmeyen hakandan kutun geri alındığı ve ona baş kaldırmanın meşru sayıldığı; hakanın seçim, tayin ya da zorla başa geldiği; töreye aykırı davrananın tahtını kaybedebileceği; rejimin meşruti monarşi olduğu ve yetkilerin tek elde toplandığı (tevhid-i kuvva) yazar. Kitabın yazarı merkeziyetçi monarşi der."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b0",
+     "ad": "İslamiyet öncesi Türk hukuku"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Kurultay, vezirler ve töre",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kurultay karar alır ve töreyi değiştirebilir; vezir yardım eder; töre devletten devlete geçer.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Kurultay** (toy, **kengeş**, devlet meclisi) siyasi-askeri meclis, dini tören ve şölendir. Hakan, ileri gelen görevliler, **boy beyleri** ve halkın önde gelenleri katılır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hunlarda toplantı",
+      "Zamanı",
+      "Özelliği"
+     ],
+     "sat": [
+      [
+       "Birinci",
+       "Yılın ilk ayı",
+       "Ayrıntı yok (Arsal: hukuki ve idari kararlar)"
+      ],
+      [
+       "İkinci",
+       "**Beşinci ay**",
+       "Dini tören, hakana bağlılık; **katılmayan bey asi sayılır**; **töre** değişebilir"
+      ],
+      [
+       "Üçüncü",
+       "**Sonbahar**",
+       "Askeri hazırlık; sonra Çin’e akın"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Sınırlama örneği:** Bilge Kağan’ın şehirleri surla çevirme ve Budizm ile Taoizm’e izin verme teklifleri mecliste **reddedildi**."
+    },
+    {
+     "t": "p",
+     "x": "**Vezirler:** aygucı, üge; kitabelerde **buyruk** (iç-buyruk). Ünlüler: Göktürklerde **Bilge Tonyukuk**, Uygurlarda **Kutlug**. Çin kaynakları Göktürk ve Uygurlarda **dokuz** vezir sayar: **altı dış**, **üç iç**."
+    },
+    {
+     "t": "p",
+     "x": "**Töre** (törö, törü): sosyal ve hukuki kuralların bütünü. Orhun kitabelerinde **11** yerde geçer. “**İl gider, töre kalır**”: devlet yıkılır, örf ve âdet hukuku öteki devlete geçer."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Törenin üç yolu",
+     "kok": "Töre",
+     "dal": [
+      {
+       "b": "Örf ve âdet",
+       "x": "zamanla hukuki yaptırım kazanır",
+       "alt": [
+        "Şahıs, aile, miras töresi"
+       ]
+      },
+      {
+       "b": "Hakanın iradesi",
+       "x": "töreyi hakan koyar",
+       "alt": [
+        "Bumin ve İstemi düzenledi"
+       ]
+      },
+      {
+       "b": "Kurultay kararı",
+       "x": "yeni töre ya da değişiklik"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kurultay yalnız danışma yeri değildir: karar alır, törede değişiklik yapabilir.",
+    "Aygucı ve üge vezirdir; boyun başındaki ise boy beyidir."
+   ],
+   "kanca": "Töre üç yoldan gelir: halk, hakan, kurultay.",
+   "sinav": "Sınavda böyle sorulabilir: “Törenin oluşma yolları nelerdir? ‘İl gider töre kalır’ neyi anlatır?”",
+   "yokla": {
+    "q": "Hun kurultayının hangi toplantısına katılmamak isyan sayılır?",
+    "c": "Beşinci aydaki ilkbahar toplantısına."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Dede Korkut’ta Dış Oğuz, Bayındır Han’ın toplantısına gelmeyince düşman ilan edilir. Batı Hunlarında (Atilla) seçkinler meclisi, Hazarlarda ihtiyarlar meclisi vardı. Tabgaç hükümdarı Budizm propagandasını böyle bir meclis kararıyla yasakladı. Göktürk ve Uygurlarda kurultayı bazen hakan yerine vezirler yönetti."
+    },
+    {
+     "t": "p",
+     "x": "Kaşgarlı Mahmud kelimeyi törö okur. Aynı anlamdaki yasak / yasağ muhtemelen Moğolcadır. Osmanlılarda bu anlam için daha çok örf ve kanun kelimeleri kullanıldı."
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "ad": "Ceza, yargılama ve borçlar",
+   "k": [
+    3
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Ceza yetkisi devlete geçmiş, yargılama süratlidir; Uygurlarda gelişmiş bir sözleşmeler hukuku vardır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İlk Türk devletlerinden beri **cezalandırma yetkisi devletindir**. Kişinin hakkını kendi eliyle alması (**ihkak-ı hak**) kaldırılmıştır. Suçlar genellikle **ağır** ve **hafif** diye ayrılır."
     },
     {
      "t": "tablo",
@@ -596,153 +766,188 @@
      ],
      "sat": [
       [
-       "Adam öldürme, evli kadının ırzına geçme, suçüstü hırsızlık, başkasına kılıç çekme, harp anında gevşeklik",
-       "İdam"
+       "**Adam öldürme**, evli kadının ırzına geçme, **suçüstü hırsızlık**, başkasına kılıç çekme, harpte gevşeklik",
+       "**İdam**"
       ],
       [
-       "Genç kızla zina",
-       "Faille evlendirme"
+       "Evli kadınla zina",
+       "Çoğu kez idam"
+      ],
+      [
+       "Genç kızla zina ya da ırzına geçme",
+       "Kızla **evlendirilir**"
       ],
       [
        "Hafif suçlar",
-       "Çoğunlukla mali ceza"
+       "Çoğu kez **mali ceza**; yüz dağlama gibi cezalar da"
+      ],
+      [
+       "Kavgada gözü kör etme (Çin kaynağı)",
+       "Kızını verir; kızı yoksa tazminat"
       ]
      ]
     },
     {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Yargılama",
+     "adim": [
+      {
+       "b": "Kim yargılar?",
+       "x": "genellikle uzman hâkimler"
+      },
+      {
+       "b": "İstisna",
+       "x": "hakana karşı siyasi suçta hakan"
+      },
+      {
+       "b": "Hız",
+       "x": "Hunlarda on günü geçmez"
+      },
+      {
+       "b": "İnfaz",
+       "x": "suçlu hemen cezalandırılır"
+      }
+     ]
+    },
+    {
      "t": "p",
-     "x": "Yargılama ihtisas kazanmış hâkimlerce ve **süratle** yapılır; Hunlarda on günden fazla sürmezdi."
+     "x": "Hâkimlik **itibarlıdır**: Hunlarda hakan soyundan kişiler, Göktürklerde vezirlikten sonra **Tonyukuk** hâkimlik yapmıştır."
+    },
+    {
+     "t": "p",
+     "x": "**Borçlar:** bilgimiz **Uygur belgelerinden** gelir. Akitler: satış, trampa (takas), kira, ödünç, **faizli ödünç**, rehin. Sözleşmeye yazılanlar: **taraflar, konu, ifa şekli, şahitler, tarih, düzenleyen, imza ya da mühür**. Bu, gelişmiş bir **sözleşmeler hukuku** demektir."
     }
    ],
-   "notlar": [
+   "kanun": [],
+   "karistirma": [
+    "Evli kadınla zina çoğu kez idam; genç kızla zina kızla evlendirme.",
+    "Göz kör etme bilgisi Çin kaynağındandır; ihtiyatla yaz."
+   ],
+   "kanca": "Yetki devlette, yargı hızlı: on gün.",
+   "sinav": "Sınavda böyle sorulabilir: “Eski Türk ceza ve yargılama hukukunun esaslarını yazınız.”",
+   "yokla": {
+    "q": "Uygur sözleşmelerine hangi unsurlar yazılır?",
+    "c": "Taraflar, konu, ifa şekli, şahitler, tarih, düzenleyen, imza ya da mühür."
+   },
+   "ayrinti": [
     {
-     "p": "thl-b0",
-     "ad": "İslamiyet öncesi Türk hukuku"
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** Cezanın şahsi olduğu ve kan davasına rastlanmadığı yazar."
     }
    ]
   },
   {
    "id": "b4",
-   "ad": "Kalın, levirat, sororat, evlatlık",
+   "ad": "Aile, kalın, levirat, evlat edinme",
    "k": [
     4
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Pederşahi ailede erkek kadının ailesine kalın verir; kalın ödenmeden evlilik olmaz.",
+   "oz": "Aile ataerkil ama küçüktür; düğün ancak kalının tamamı ödenince yapılır.",
    "blocks": [
     {
      "t": "p",
-     "x": "Kadın devrine göre ileri statüdedir ama siyasette söz sahibi değildir. Çok eşlilik ve **egzogami** (kabile dışından evlenme) vardır."
+     "x": "Aile devletten devlete pek değişmez, çünkü **örf ve âdet** hukukuyla oluşmuştur. **Ataerkil**dir, ama babanın yetkisi Roma’daki aile reisinden **hayli sınırlıdır**; bazıları bu yüzden **pederi** aile der. Büyük aile değildir: evlenen oğul ayrı ev kurar. Kadının **seçkin** yeri vardır: 21 kitabenin **9**’unda ilk kadın anılır."
     },
     {
      "t": "p",
-     "x": "**Kalın**: erkeğin kadının **ailesine** verdiği mal ya da para. Üç amacı: **düğün masrafı**, **velayetin intikali**, **kızın terbiyesi** için yapılan masraf. Bir kısmı söz kesilirken babaya, bir kısmı nişandan sonra kıza hediye olarak verilir."
+     "x": "**Evlenme:** **dıştan evlenme** (exogamy) uygulanır; Ziya Gökalp içten evlenmeyi savunur. **Tek evlilik** esastır, çok evlilik de görülür. **Nişanlılık** dönemi vardır."
+    },
+    {
+     "t": "p",
+     "x": "**Kalın:** erkeğin **kızın ailesine** yaptığı ödeme. Miktarı söz kesilirken serbestçe belirlenir. Düğün **tamamı** ödenince yapılır; kız tarafı **çeyiz** hazırlar."
     },
     {
      "t": "sema",
-     "tip": "kars",
-     "ad": "Kalın mı, mehr mi?",
-     "sol": "Kalın",
-     "sag": "Mehr (mehir)",
-     "sat": [
-      [
-       "Kime?",
-       "Kadının ailesine",
-       "Kadına; onun mülkü"
-      ],
-      [
-       "Nikâhla bağı",
-       "Şartı",
-       "Neticesi: konuşulmasa da doğar"
-      ],
-      [
-       "İade",
-       "Muayyen hallerde var",
-       "Gerdekten önce bitse de yok"
-      ]
+     "tip": "agac",
+     "ad": "Kalının mahiyeti: dört görüş",
+     "kok": "Kalın nedir?",
+     "dal": [
+      {
+       "b": "Satış bedeli",
+       "x": "kadının kitabelerdeki saygınlığı buna engel"
+      },
+      {
+       "b": "Masrafların iadesi",
+       "x": "çok az kalını açıklayamaz"
+      },
+      {
+       "b": "Velayetin devri",
+       "x": "hiçbir emare yok"
+      },
+      {
+       "b": "Hediye ve düğüne katkı",
+       "x": "yazarın tercihi"
+      }
      ]
     },
     {
      "t": "tablo",
      "bas": [
-      "Âdet",
-      "Kim ölür?",
-      "Kiminle evlenilir?"
-     ],
-     "sat": [
-      [
-       "**Levirat**",
-       "Koca",
-       "Kadın; üvey oğlu, kayınbiraderi ya da kayınbiraderinin oğlu. Bir vazife sayılırdı"
-      ],
-      [
-       "**Sororat**",
-       "Kadın",
-       "Erkek; umumiyetle baldızı. Teyze iyi anne olur, eşyalar kardeşte kalır"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Evlat edinme**: birinci sebep **ailenin devamı**, sonra fakirlik. Verene ödenen bedel **süt sevinci**dir. Çocuk kötü ruhlardan korunsun diye de verilirdi."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Mehir İslam hukukunun kurumudur; İslamiyet öncesi bir olayda kalın yerine mehir yazma."
-   ],
-   "kanca": "Levirat = Ladies (kadın yeniden evlenir), Sororat = Sister (baldız).",
-   "sinav": "“Kalın ile mehri karşılaştırınız.”",
-   "yokla": {
-    "q": "Kalın ile mehrin üç farkı?",
-    "c": "Kalın aileye, mehr kadına; kalın şart, mehr netice; kalın bazen iade edilir, mehr edilmez."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "Aile **ataerkildir** (pederşahi), ama babanın yetkisi Roma'daki aile reisine (_pater familias_) göre çok sınırlıdır; bu yüzden bazıları “**pederi**” aile der. Kadının seçkin yeri vardır: 21 eski kitabenin dokuzunda ilk sırada kadın anılır."
-    },
-    {
-     "t": "p",
-     "x": "Dıştan evlenme (exogamy) uygulanır; Ziya Gökalp ise içten evlenmeyi savunur. Tek evlilik esastır, çok evlilik zaman zaman görülür."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Kalının bölümü (H. Timur)",
+      "Hıfzı Timur: bölüm",
       "Kime, ne için?"
      ],
      "sat": [
       [
-       "Kara mal",
-       "Söz kesmede babaya; baba bununla çeyiz hazırlar"
+       "**Kara mal**",
+       "Söz kesmede babaya; baba çeyiz hazırlar"
       ],
       [
-       "Yelü",
+       "**Yelü**",
        "İlk ziyarette nişanlıya hediye"
       ],
       [
-       "Tüy mal",
+       "**Tüy mal**",
        "Düğün masrafına katkı"
       ],
       [
-       "Süt hakkı",
-       "Kızın annesine hediye"
+       "**Süt hakkı**",
+       "Damadın, kızın annesine hediyesi"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "**Kalının hukuki mahiyeti, dört görüş**: satım bedeli; masrafların iadesi; velayet hakkının devri karşılığı; nezaket gereği hediye ve düğün masraflarına katılma. Kitaba göre en muhtemeli **dördüncüsüdür**."
+     "x": "**Levirat:** kocası ölen kadının kocanın ailesinden biriyle evlenmesi: yenge ile küçük kardeş ya da üvey anne ile oğul. Türklerde daha çok **yenge** ile. Sebepleri: dul eş ve çocukların **bakımı**, **mülkün** bölünmemesi, dul eşin ölen kocanın **ruhuna** hizmete devamı."
     },
     {
      "t": "p",
-     "x": "**Levirat** daha çok yenge ile evlenme biçimindedir. Sebepleri: dul eşin ve çocukların bakımı, aile mülkünün parçalanmasını ve yabancıya gitmesini önleme, dul eşin kocasının ruhuna hizmetini sürdürmesi."
+     "x": "**Evlat edinme** iki tarafın **antlaşmasıyla** kurulur. Evlatlığa bakılır, **mirastan yararlanır**, öz çocuktan ayrılmaz. Karşılık verilirse adı **süt sevinci**dir. Asıl aile çocuğu geri isterse bütün masrafı öder. Sebepler: çocuksuzluk, fakirlik, dini inanış."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Süt sevinci evlatlık karşılığıdır; süt hakkı kalının bir bölümüdür.",
+    "Uygurlardaki borç evlatlığı gerçek evlatlık değil, insan rehnidir."
+   ],
+   "kanca": "Kalın dört parça: kara mal, yelü, tüy mal, süt hakkı.",
+   "sinav": "Sınavda böyle sorulabilir: “Kalının hukuki mahiyeti hakkındaki görüşleri yazınız.”",
+   "yokla": {
+    "q": "Yazar kalını ne sayar, satış görüşünü neden reddeder?",
+    "c": "Nezaket hediyesi ve düğün masrafına katılma; kadının saygın yeri onun mal gibi satılamayacağını gösterir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Evlat edinme inanışları:** Yakutlarda çocuk ölümlerine karşı bebek akrabaca “kaçırılır”, kötü ruhlar yanıltılır. Altaylarda çocukları ölen aile başkasının çocuğunu çalmayı hak sayar; asıl aile bedelle geri alabilir. Genelde erkek çocuk alınır, Kırgızlarda kız da."
     },
     {
      "t": "p",
-     "x": "**Evlatlık** antlaşmayla kurulur; evlatlık mirastan yararlanır. Asıl aile çocuğu geri isterse bütün masrafları ödemek zorundadır. Genelde erkek alınır, Kırgızlarda kız da. Uygurlardaki **borç evlatlığı** aslında bir insan rehnidir."
+     "x": "**Borç evlatlığı (Uygur):** ödünce karşılık borçlunun çocuğu teminat ve yardımcı olarak verilir; konumu aşağıdır, alan onu çalıştırabilir."
+    },
+    {
+     "t": "p",
+     "x": "Levirat başta Yahudiler olmak üzere pek çok toplumda görülür. Arsal gibi bazıları üvey anne ile evlenmeyi şüpheli bulur; bir Uygur vasiyetnamesinde babanın oğullarına bunu yasaklayıp mali ceza öngörmesi uygulamanın varlığını gösterir."
+    },
+    {
+     "t": "p",
+     "x": "Orhun kitabelerinde hakanın eşinden saygıyla söz edilir; bazıları bunun yalnız hakan ailesi olduğunu söyler, yazar topluma da yansıdığını düşünür. Mezar taşlarında eşten ayrılık hasretle anılır; Dede Korkut’ta kadının yeri yüksektir. Mehir (İslam hukuku, vize dışı) kalından farklı olarak kadının kendisine ödenir."
+    },
+    {
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** Karısı ölen erkeğin baldızıyla evlenmesine sororat denir; teyzenin çocuklara iyi anne olacağı düşünülür."
     }
    ],
    "notlar": [
@@ -754,48 +959,38 @@
   },
   {
    "id": "b5",
-   "ad": "Kalın iade edilir mi? Nişan ve boşanma",
+   "ad": "Nişan, ölüm ve boşanma: kalın ne olur?",
    "k": [
     4
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Kural tek cümle: vazgeçen kız tarafıysa kalın döner, vazgeçen erkek tarafıysa dönmez.",
+   "oz": "Nişanı erkek bozarsa kalın dönmez; ölümde yerine geçme ve rızaya, boşanmada kusura bakılır.",
    "blocks": [
     {
      "t": "sema",
      "tip": "karar",
-     "ad": "Nişan bitti: kalın döner mi?",
+     "ad": "Nişanlılıkta kalın",
      "adim": [
       {
-       "s": "Nişanı erkek mi bozdu (kızın ağır kusuru yok)?",
-       "e": "İade edilmez",
+       "s": "Nişanı erkek tarafı mı bozdu?",
+       "e": "Geri alınmaz (kızın ağır kusuru hariç)",
        "h": "devam"
       },
       {
-       "s": "Nişanı kız mı bozdu?",
+       "s": "Kız tarafı mı bozdu?",
        "e": "İade edilir",
        "h": "devam"
       },
       {
+       "s": "Erkek mi öldü?",
+       "e": "Kardeşi geçebilir: kız tarafı istemezse iade; kardeşlerin hiçbiri istemezse iade yok",
+       "h": "devam"
+      },
+      {
        "s": "Kız mı öldü?",
-       "e": "Kız kardeşi yerine geçerse ekleme, geçmezse iade",
-       "h": "devam (erkek öldü)"
-      },
-      {
-       "s": "Erkeğin kardeşi var mı?",
-       "e": "devam",
-       "h": "İade edilir"
-      },
-      {
-       "s": "Kardeş yerine geçmeyi kabul ediyor mu?",
-       "e": "devam",
-       "h": "İade edilmez"
-      },
-      {
-       "s": "Kadın razı mı?",
-       "e": "Kardeşle evlenir, iade yok",
-       "h": "İade edilir"
+       "e": "Kız kardeş geçmeli (küçük ek: baldız kalını); geçmezse iade",
+       "h": "Boşanma tablosuna bak"
       }
      ]
     },
@@ -807,87 +1002,75 @@
      ],
      "sat": [
       [
-       "Erkek bozdu, kız ağır kusurlu değil",
+       "Erkek tarafı bozdu, kızın ağır kusuru yok",
        "**İade edilmez**"
       ],
       [
-       "Kız bozdu",
+       "Kız tarafı bozdu",
        "**İade edilir**"
       ],
       [
-       "Erkek öldü, kardeşi yerine geçti",
-       "İade edilmez"
+       "Erkek öldü, **kız tarafı** kardeşi istemiyor",
+       "**İade edilir**"
       ],
       [
-       "Erkek öldü, kardeşi kabul etmedi",
+       "Erkek öldü, **erkek kardeşlerin hiçbiri** istemiyor",
        "**İade edilmez**"
-      ],
-      [
-       "Erkek öldü, **kadın razı değil** ya da kardeş yok",
-       "**İade edilir**"
       ],
       [
        "Kız öldü, kız kardeşi yerine geçti",
-       "Bir miktar **ekleme**"
+       "İade yok; küçük ek: **baldız kalını**"
       ],
       [
-       "Kız öldü, kız kardeşi yok ya da istemiyor",
+       "Kız öldü, kız kardeş yerine geçmedi",
        "**İade edilir**"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "**Boşanma**: kadın için sebepler erkeğin **zinası**, **iktidarsızlığı** ve **kötü muamelesi**. Erkek boşarsa kalını geri alamaz; **kadının kusuru** varsa alabilir."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "“Kardeş kabul etmedi” ile “kardeş yok” aynı değildir: ilkinde iade yok, ikincisinde iade var."
-   ],
-   "kanca": "Kim vazgeçerse bedelini o öder.",
-   "sinav": "Kısa olay: nişanlının ölümü ya da kusurlu boşanma; “kalın iade edilir mi?”",
-   "yokla": {
-    "q": "Erkek öldü, kardeşi yerine geçmek istemedi. Kalın?",
-    "c": "İade edilmez; vazgeçen erkek tarafıdır."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "Kalının miktarı söz kesme anında serbestçe belirlenir; **düğün, kalının tamamı ödendikten sonra** yapılır. Kız tarafı da buna uygun bir çeyiz hazırlar."
-    },
-    {
-     "t": "p",
-     "x": "Kız ölüp kız kardeşi yerine geçerse ödenen küçük ilaveye **baldız kalını** denir."
+     "x": "**Boşanma**, aile birliği yürümeyince olur. **Kadının** sebepleri: kocanın **fena muamelesi**, **gayrimeşru ilişkisi**, **iktidarsızlığı**. **Kocanın** sebebi: kadının gayrimeşru ilişkisi."
     },
     {
      "t": "tablo",
      "bas": [
-      "Boşanmada kusur",
-      "Kalın ve çeyiz"
+      "Kusur",
+      "Kalın",
+      "Çeyiz"
      ],
      "sat": [
       [
-       "**Koca** kusurlu (kötü muamele, gayrimeşru ilişki, iktidarsızlık)",
-       "Kadın kalını iade etmez, çeyizini geri götürür"
+       "**Koca** kusurlu",
+       "Kadın iade etmez",
+       "Kadın geri götürür"
       ],
       [
-       "**Kadın** kusurlu (gayrimeşru ilişki)",
-       "Kadının ailesi kalını iade eder"
+       "**Kadın** kusurlu",
+       "Kadının ailesi iade eder",
+       "Kitapta belirtilmez"
       ],
       [
        "**Kimse** kusurlu değil",
-       "Kalın ve çeyiz karşılıklı iade edilir"
+       "Kadının ailesi iade eder",
+       "Erkek geri verir"
       ]
      ]
-    },
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Erkek ölünce: kız tarafı istemezse iade var, erkek tarafı istemezse iade yok."
+   ],
+   "kanca": "Kim vazgeçerse kalının yükü onda.",
+   "sinav": "Sınavda böyle sorulabilir: kısa olay (nişanlının ölümü ya da boşanma); “kalın iade edilir mi?”",
+   "yokla": {
+    "q": "Kimse kusurlu değilken boşanmada kalın ve çeyiz ne olur?",
+    "c": "Karşılıklı iade: kadının ailesi kalını, erkek çeyizi geri verir."
+   },
+   "ayrinti": [
     {
      "t": "p",
-     "x": "Üçüncü satır kapsamlı notun ekidir. Vize notu yalnız “erkek boşarsa geri alamaz, kadının kusurunda alabilir” der."
-    },
-    {
-     "t": "ornek",
-     "x": "Eşler kusursuz ayrılır. Kadının ailesi kalını, erkek de çeyizi geri verir."
+     "x": "**Kitapta yok, başka nottan:** Ölen nişanlının hiç erkek kardeşi yoksa kalının iade edileceği yazar. Kitap yalnız “kardeşi varsa” durumunu anlatır."
     }
    ],
    "notlar": [
@@ -899,131 +1082,98 @@
   },
   {
    "id": "b6",
-   "ad": "Sosyal sınıflar ve miras",
+   "ad": "Miras: pay, baba ocağı, vasiyet",
    "k": [
     5
    ],
    "et": "not",
    "onem": 2,
-   "oz": "Sınıflar kapalı değildir; büyük oğul payını önceden alır, kalan her şey küçük oğula geçer.",
+   "oz": "Payını önceden alan çocuk mirasa katılmaz; kalan erkek çocuklarındır, baba ocağı en küçük oğula kalır.",
    "blocks": [
+    {
+     "t": "p",
+     "x": "Miras hakkında ayrıntılı bilgi yoktur. Bilinen esaslar şunlardır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim?",
+      "Mirasta durumu"
+     ],
+     "sat": [
+      [
+       "**Mal alıp ayrılmış** evli oğul",
+       "Pay **yok**"
+      ],
+      [
+       "**Çeyiz almış** evli kız",
+       "Pay **yok**"
+      ],
+      [
+       "**Dul eş**",
+       "Pay **var**; oranı zamanla değişir"
+      ],
+      [
+       "**Erkek çocuklar**",
+       "Kalan tereke (geride kalan mal) aralarında **paylaşılır**"
+      ],
+      [
+       "**En küçük oğul**",
+       "**Baba ocağı** onundur; ek yükü vardır"
+      ]
+     ]
+    },
     {
      "t": "sema",
      "tip": "agac",
-     "ad": "Toplum",
-     "kok": "Üç sınıf",
+     "ad": "Küçük oğul ve ocak",
+     "kok": "En küçük oğul",
      "dal": [
       {
-       "b": "Asiller",
-       "x": "idareciler",
+       "b": "Alır",
+       "x": "baba ocağı",
        "alt": [
-        "Arazi, köle, sürü"
+        "Kız kardeş evlenirken gelen kalın"
        ]
       },
       {
-       "b": "Hürler",
-       "x": "halk",
+       "b": "Yüklenir",
+       "x": "bakım ve çeyiz",
        "alt": [
-        "Yerleşik",
-        "Göçebe"
+        "Anneye bakar",
+        "Bekâr kız kardeşlere bakar",
+        "Evlenene çeyiz verir"
        ]
-      },
-      {
-       "b": "Köleler",
-       "x": "genellikle savaş esiri"
       }
      ]
     },
     {
      "t": "p",
-     "x": "Şartları sağlayan herkes **üst sınıfa geçebilirdi**."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Kişi",
-      "Mirastaki durumu"
-     ],
-     "sat": [
-      [
-       "**Büyük oğul**",
-       "**Evlenirken** hissesini alıp ayrılır"
-      ],
-      [
-       "**Küçük oğul**",
-       "Baba ölünce kalan **bütün mallar** onundur"
-      ],
-      [
-       "**Çeyizini alan kız**",
-       "Ayrıca miras hissesi **yok**"
-      ],
-      [
-       "**Kadın**",
-       "**Ayrı mülkiyet** hakkı var"
-      ]
-     ]
+     "x": "**Neden küçük oğul?** Evlenen oğullar ayrı ev kurar, yuva geride kalana kalır. Yazara göre göçebeliğin geç bırakılmasının etkisi olabilir."
     },
     {
      "t": "p",
-     "x": "Dördüncü kural: **mirastan vazgeçilemez**."
+     "x": "Kanuni mirasçılığın yanında **vasiyetle** mirasçılık da **mümkündür**."
     },
     {
      "t": "ornek",
-     "x": "Baba üç çocuk bırakır: hissesini alıp ayrılmış büyük oğul, çeyizle evlenmiş kız, evde kalan küçük oğul. Kalan malların hepsi küçük oğulundur."
+     "x": "Baba ölür. Büyük oğul hissesini alıp ayrılmış, kız çeyizle evlenmiş, küçük oğul evdedir. Büyük oğul ve kız pay alamaz. Dul eşin payı vardır. Ocak küçük oğulundur."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Sınavda vize notunun kuralını yaz: kalan bütün mallar küçük oğula geçer. Kapsamlı notta ise kalan mal, ayrılmamış erkek çocuklar arasında paylaşılır; küçük oğula kalan baba ocağıdır."
+    "“Baba ocağı küçük oğula” ile “bütün mal küçük oğula” aynı değildir: kalan tereke erkek çocuklar arasında paylaşılır."
    ],
-   "kanca": "Büyük alır gider, küçük kalır alır.",
-   "sinav": "Kısa olay: baba ölür, üç çocuk kalır; “mallar kime kalır?”",
+   "kanca": "Alan çıkar, kalan paylaşır, ocak küçüğe.",
+   "sinav": "Sınavda böyle sorulabilir: kısa olay: baba ölür, eş ve çocuklar kalır; “kim ne alır?”",
    "yokla": {
-    "q": "Eski Türk miras hukukunun dört kuralı?",
-    "c": "Vazgeçilemez; kadının ayrı mülkiyeti var; büyük oğul payını alıp ayrılır, kalan küçük oğula; çeyizini alan kızın hissesi yok."
+    "q": "En küçük oğlun baba ocağına karşılık yükleri neler?",
+    "c": "Anneye ve bekâr kız kardeşlere bakmak, evlenen kız kardeşe çeyiz vermek."
    },
    "ayrinti": [
     {
      "t": "p",
-     "x": "Kapsamlı not miras düzenini daha ayrıntılı verir. İki notu birlikte yazarsan önce vize notunun kuralını, sonra eki yaz."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "Mal alarak ayrılmış erkek çocukların ve **çeyiz almış kızların** anne-baba mirasında payı yoktur.",
-      "**Dul eşin** miras payı vardır; oranı zamanla değişir.",
-      "Kalan tereke ölenin **erkek çocukları** arasında paylaştırılır; **baba ocağı** en küçük erkek kardeşe kalır.",
-      "Küçük kardeş annesine ve evlenmemiş kız kardeşlerine bakar, onlara çeyiz verir. Kız kardeşler için ödenen kalın da onundur.",
-      "Kanuni mirasçılığın yanında **vasiyet** yoluyla mirasçılık da mümkündür."
-     ]
-    },
-    {
-     "t": "sema",
-     "tip": "kars",
-     "ad": "İki not ne der?",
-     "sol": "Vize notu",
-     "sag": "Kapsamlı not",
-     "sat": [
-      [
-       "Kalan mal",
-       "Bütünü küçük oğula",
-       "Evdeki erkek çocuklar paylaşır, ocak küçüğe"
-      ],
-      [
-       "Dul eş",
-       "Değinmez",
-       "Payı var"
-      ],
-      [
-       "Vasiyet",
-       "Kaynak olarak vasiyetname",
-       "Vasiyetle mirasçılık mümkün"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Evlenen erkek ayrı ev kurar; bu yüzden aile “büyük aile” değildir. Ocağın en küçüğe kalmasında göçebeliğin geç bırakılması etkilidir."
+     "x": "**Kitapta yok, başka nottan:** Kalan bütün malların küçük oğula geçtiği, mirastan vazgeçilemediği, kadının ayrı mülkiyet hakkı olduğu; sosyal sınıfların asiller, hürler ve köleler olup kapalı olmadığı yazar. Kitaba göre kalan tereke erkek çocuklar arasında paylaşılır."
     }
    ],
    "notlar": [
@@ -1045,13 +1195,13 @@
    "sorular": [
     {
      "s": "Kalın iade edilir mi?",
-     "kural": "Nişanlı erkek ölürse kardeşi yerine geçebilir; kadın razı olmazsa kalın iade edilir.",
-     "uygula": "Er hazırdır ama kız istememektedir. Vazgeçen kız tarafıdır.",
+     "kural": "Nişanlı erkek düğünden önce ölürse kardeşi yerine geçebilir. Kız tarafı razı olmazsa kalın iade edilir.",
+     "uygula": "Er hazırdır, ama kız bu evliliği istemiyor.",
      "sonuc": "Kalın iade edilir.",
-     "dikkat": "Er kabul etmeseydi iade edilmezdi; Alp'in kardeşi olmasaydı iade edilirdi."
+     "dikkat": "Erkek kardeşlerin hiçbiri razı olmasaydı iade mecburiyeti kalkardı."
     }
    ],
-   "akil": "Ölen erkek → önce kardeş, sonra kızın rızası."
+   "akil": "Ölen erkek: önce kardeş, sonra kız tarafının rızası."
   },
   {
    "id": "h2",
@@ -1063,20 +1213,20 @@
    "sorular": [
     {
      "s": "Kadının boşanma sebebi var mı?",
-     "kural": "Erkeğin zinası, iktidarsızlığı ve kötü muamelesi kadın için boşanma sebebidir.",
+     "kural": "Kocanın fena muamelesi, gayrimeşru ilişkisi ve iktidarsızlığı kadın için boşanma sebebidir.",
      "uygula": "Koca kötü muamele etmiştir.",
      "sonuc": "Vardır.",
      "dikkat": ""
     },
     {
      "s": "Koca kalını geri alabilir mi?",
-     "kural": "Erkek ancak kadının kusuruyla biten evlilikte kalını geri alabilir.",
+     "kural": "Koca kusurluysa kadın kalını iade etmez ve çeyizini geri götürür.",
      "uygula": "Kusur kocadadır.",
-     "sonuc": "Geri alamaz.",
-     "dikkat": ""
+     "sonuc": "Geri alamaz; kadın çeyizini de götürür.",
+     "dikkat": "Kimse kusurlu olmasaydı karşılıklı iade olurdu."
     }
    ],
-   "akil": "Kusur kimdeyse kalın onun aleyhine."
+   "akil": "Kusur kimdeyse yük onda."
   },
   {
    "id": "h3",
@@ -1084,45 +1234,46 @@
    "kaynak": "Ders notu · kurgu olay",
    "b": "b6",
    "baslik": "Üç çocuk, bir sürü",
-   "olay": "Bir baba ölür. Büyük oğlu yıllar önce evlenirken hissesini alıp ayrılmıştır. Kızı çeyizini alarak evlenmiştir. Küçük oğlu babasıyla oturmaktadır. Büyük oğul ve kız, kalan sürüden pay ister.",
+   "olay": "Bir baba ölür. Büyük oğlu yıllar önce evlenirken mal alıp ayrılmıştır. Kızı çeyizini alarak evlenmiştir. Küçük oğlu ana babasıyla oturmaktadır. Büyük oğul ve kız, kalan sürüden pay ister.",
    "sorular": [
     {
-     "s": "Kalan mallar kime geçer?",
-     "kural": "Büyük oğul evlenirken hissesini alıp ayrılır; çeyizini alan kızın miras hissesi yoktur; kalan bütün mallar küçük oğula geçer.",
-     "uygula": "Büyük oğul ve kız paylarını önceden almıştır.",
-     "sonuc": "Bütün mallar küçük oğulundur.",
+     "s": "Büyük oğul ve kız pay alabilir mi?",
+     "kural": "Mal alıp ayrılmış evli oğulun ve çeyiz almış evli kızın ana baba mirasında payı yoktur.",
+     "uygula": "İkisi de payını önceden almıştır.",
+     "sonuc": "Alamazlar.",
      "dikkat": ""
     },
     {
-     "s": "Küçük oğul mirastan vazgeçebilir mi?",
-     "kural": "Eski Türk hukukunda mirastan vazgeçilemez.",
-     "uygula": "Vazgeçme beyanı sonuç doğurmaz.",
-     "sonuc": "Vazgeçemez.",
-     "dikkat": ""
+     "s": "Geride kalanlar ne alır?",
+     "kural": "Dul eşin payı vardır. Kalan tereke erkek çocuklarındır; baba ocağı en küçük oğula kalır.",
+     "uygula": "Ayrılmamış tek erkek çocuk küçük oğuldur.",
+     "sonuc": "Dul eş payını alır; kalan sürü ve ocak, ayrılmamış tek oğul olan küçük oğulundur. O da annesine bakar.",
+     "dikkat": "“Bütün mallar küçük oğula” yazma; dul eşin payını unutma."
     }
    ],
-   "akil": "Pay önceden alındıysa geriye dönülmez."
+   "akil": "Payı önceden alan geri dönmez."
   },
   {
    "id": "h4",
    "tur": "not",
-   "kaynak": "Ders notu · Kalın, levirat, sororat, evlatlık",
+   "kaynak": "Ders notu · Kalının hukuki mahiyeti",
    "b": "b4",
-   "baslik": "Kalın ve mehr",
+   "baslik": "Kalın: dört görüş",
    "olay": "",
    "sorular": [
     {
-     "s": "Kalını tanımla, amaçlarını yaz ve mehrle karşılaştır.",
+     "s": "Kalını tanımla; hukuki mahiyeti hakkındaki görüşleri değerlendir.",
      "cevap": [
-      "Kalın: evlenecek erkeğin kadının ailesine verdiği mal ya da para.",
-      "Amaçları: düğün masrafı, velayet hakkının intikali, kızın terbiyesi için yapılan masraf.",
-      "Kalın aileye verilir ve nikâhın şartıdır; belli hallerde iade edilir.",
-      "Mehr kadına verilir, onun mülküdür; nikâhın neticesidir, konuşulmasa da doğar; gerdekten önce evlilik bitse de iade edilmez."
+      "Kalın: evlenme anında erkeğin kızın ailesine yaptığı ödeme; düğün tamamı ödenince yapılır.",
+      "Satış bedeli: kadının kitabelerdeki saygın yeri buna karşıdır.",
+      "Masrafların iadesi: bir iki koyunluk kalını açıklayamaz.",
+      "Velayetin devri karşılığı: hiçbir emare yok.",
+      "**Nezaket hediyesi ve düğüne katkı:** yazarın daha muhtemel gördüğü görüş."
      ],
-     "dikkat": "“Şart – netice” kelimelerini mutlaka kullan."
+     "dikkat": "Dört görüşü yaz, sonra yazarın tercihini gerekçesiyle belirt."
     }
    ],
-   "akil": "Kalın aileye ve şart; mehr kadına ve netice."
+   "akil": "Satış, masraf, velayet, hediye: yazar hediye der."
   },
   {
    "id": "h5",
@@ -1133,39 +1284,40 @@
    "olay": "",
    "sorular": [
     {
-     "s": "Kut nedir? Hakanın başa gelişini ve yetkisinin sınırlarını açıkla.",
+     "s": "Kut nedir? Hakanın belirlenişini ve yetkilerini açıkla.",
      "cevap": [
-      "Kut: Allah'tan geldiğine inanılan siyasi hakimiyet; kut almış hanedana aittir.",
-      "Taht hanedanın bütün üyelerinin ortak malıdır. Başa geçiş: beylerin seçimi, evvelki beyin tayini, zor.",
-      "Hakan ordu kumandanı, kanun koyucu ve başhâkimdir; rejim meşruti monarşidir.",
-      "Sınırlar: töre ve şura (kurultay, kengeş, toy) kararları.",
-      "Halkını iyi idare etmezse kutun geri alındığı kabul edilir; baş kaldırmak meşru olur."
+      "Kut: Allah’ın hakana verdiği siyasi hâkimiyet. Teokratik değildir; hakan ulu ve mübarektir.",
+      "Hakanlık kurucu hanedanda irsidir; aile içinde belirli usul yoktur, liyakat önemlidir.",
+      "Halk ve beyler seçebilir; taht kavgaları da görülür.",
+      "Yetkiler: kumandanlık, yasama, yargı; yazara göre merkeziyetçi monarşi.",
+      "Boy beyleri, kurultay ve töre iktidarı sınırlamış olabilir."
      ],
-     "dikkat": "Avrupa farkını ekle: orada taht babadan oğula geçer."
+     "dikkat": "Kurultayın Bilge Kağan’ın teklifini reddetmesini örnek ver."
     }
    ],
-   "akil": "Kut verir, töre sınırlar."
+   "akil": "Kut verir; bey, kurultay, töre yumuşatır."
   },
   {
    "id": "h6",
    "tur": "not",
-   "kaynak": "Ders notu · Töre, kut, hakan, şura ve ceza",
-   "b": "b3",
+   "kaynak": "Ders notu · Ceza hukuku",
+   "b": "b8",
    "baslik": "Eski Türk ceza hukuku",
    "olay": "",
    "sorular": [
     {
-     "s": "Eski Türk ceza hukukunun özelliklerini yaz.",
+     "s": "Eski Türk ceza hukukunun esaslarını yazınız.",
      "cevap": [
-      "Ceza verme yetkisi devlete aittir.",
-      "Cezalar şahsidir.",
-      "Kan davasına rastlanmaz.",
-      "İhkak-ı hak yoktur: kimse hakkını devlete başvurmadan kendi eliyle alamaz."
+      "Cezalandırma yetkisi devlete geçmiştir.",
+      "İhkak-ı hak (hakkını kendin alma) kaldırılmıştır.",
+      "Suçlar ağır ve hafif diye ayrılır; öldürme, suçüstü hırsızlık gibi ağır suçlarda idam vardır.",
+      "Hafif suçlarda çoğu kez mali ceza verilir.",
+      "Yargılama süratlidir; Hunlarda on günü geçmez."
      ],
-     "dikkat": ""
+     "dikkat": "İdamlık suçlardan en az üçünü say."
     }
    ],
-   "akil": "Devlet, şahsi, kan yok, ihkak yok."
+   "akil": "Devlet cezalandırır, hızlı yargılar."
   },
   {
    "id": "h7",
@@ -1173,12 +1325,12 @@
    "kaynak": "Ders notu · Kalının iadesi",
    "b": "b5",
    "tur": "not",
-   "baslik": "Nişan bitince kalın: beş hal",
+   "baslik": "Nişanda kalın: altı hal",
    "olay": "",
    "sorular": [
     {
-     "s": "Nişan sona erince kalın hangi hallerde geri verilir?",
-     "dikkat": "“Kardeş yok” ile “kardeş kabul etmedi” farklıdır. Kardeş yoksa kalın iade edilir.",
+     "s": "Nişanlılık sona erince kalın hangi hallerde geri verilir?",
+     "dikkat": "“Kız tarafı istemiyor” ile “erkek kardeşler istemiyor” ters sonuç verir.",
      "tablo": {
       "bas": [
        "Olay",
@@ -1194,21 +1346,25 @@
         "İade edilir"
        ],
        [
-        "Erkek öldü, kardeşi kabul etmedi",
-        "İade edilmez"
-       ],
-       [
-        "Erkek öldü, kadın razı değil",
+        "Erkek öldü, kız tarafı kardeşi istemiyor",
         "İade edilir"
        ],
        [
-        "Kız öldü, kız kardeşi yok ya da istemiyor",
+        "Erkek öldü, kardeşlerin hiçbiri istemiyor",
+        "İade edilmez"
+       ],
+       [
+        "Kız öldü, kız kardeş geçti",
+        "İade yok, baldız kalını eklenir"
+       ],
+       [
+        "Kız öldü, kız kardeş geçmedi",
         "İade edilir"
        ]
       ]
      },
      "cevap": [
-      "Kural: evlilikten **kız tarafı** vazgeçerse kalın döner, **erkek tarafı** vazgeçerse dönmez."
+      "Vazgeçme kız tarafından gelirse kalın döner; erkek tarafından gelirse dönmez."
      ]
     }
    ],
@@ -1217,32 +1373,33 @@
   {
    "id": "h8",
    "yeni": 1,
-   "kaynak": "Ders notu · Şura meclisi",
-   "b": "b3",
+   "kaynak": "Ders notu · Kurultay ve töre",
+   "b": "b7",
    "tur": "not",
-   "baslik": "Şura ve töre",
+   "baslik": "Kurultay ve töre",
    "olay": "",
    "sorular": [
     {
-     "s": "Eski Türklerde şura nedir, ne iş yapar?",
+     "s": "Kurultay nedir, ne iş yapar?",
      "dikkat": "",
      "cevap": [
-      "Öteki adları **kurultay, kengeş, toy**dur.",
-      "Beyler, devlet ricali ve halkın ileri gelenleri katılır.",
-      "Danışır, karar alır, **töre düzenler**."
+      "Öteki adları **toy, kengeş, devlet meclisi**dir.",
+      "Hakan, görevliler, boy beyleri ve halkın önde gelenleri katılır.",
+      "Siyasi ve askeri işler görüşülür; dini tören ve şölen de yapılır.",
+      "Törede **değişiklik ve ilave** yapabilir."
      ]
     },
     {
      "s": "Töre hangi üç yoldan doğar?",
-     "dikkat": "Töre hakanı da bağlar. Töreye aykırı davranan hakan tahtından olabilirdi.",
+     "dikkat": "“İl gider töre kalır” sözüyle bitir.",
      "cevap": [
-      "Örf ve âdet",
+      "Örf ve âdetin hukukileşmesi",
       "Hakanın iradesi",
       "Kurultay kararı"
      ]
     }
    ],
-   "akil": "Töreyi halk, hakan ve kurultay kurar; hepsi ona uyar."
+   "akil": "Töreyi halk, hakan ve kurultay kurar."
   }
  ],
  "dene": [
@@ -1255,19 +1412,19 @@
    "s": "Eski Türk hukukuna göre kalın iade edilir mi?",
    "c": [
     {
-     "x": "Kalın iade edilmez. Nişanlı erkek ölünce kardeşi onun yerine geçebilir. Burada evliliği istemeyen erkek tarafıdır; kız tarafının bir vazgeçmesi yoktur. Bu yüzden kalın kızın ailesinde kalır.",
+     "x": "Kalın iade edilmez. Nişanlı erkek ölünce kardeşi onun yerine geçebilir. Burada evliliği istemeyen erkek tarafıdır; kız tarafının bir vazgeçmesi yoktur. Erkek kardeş razı olmayınca iade mecburiyeti kalkar.",
      "d": true,
-     "n": "Kardeşin reddini doğru sonuca bağlar: vazgeçen erkek tarafı, iade yok."
+     "n": "Kardeşin reddini doğru sonuca bağlar: iade mecburiyeti kalkar."
     },
     {
      "x": "Kalın iade edilir. Nişanlı erkek ölünce evlilik imkânsız hale gelir ve [[ölüm halinde kalın her durumda geri verilir]]. Kardeşin yerine geçmeyi kabul edip etmemesinin sonuca bir etkisi yoktur.",
      "d": false,
-     "n": "Ölümde sonuç kardeşe ve kızın rızasına göre değişir; tek bir iade kuralı yoktur."
+     "n": "Ölümde sonuç kardeşe ve kız tarafının rızasına göre değişir."
     },
     {
-     "x": "Kalın iade edilmez. Çünkü kalın, mehr gibi [[kadının kendi mülküdür]] ve nikâhın neticesidir. Kadına bir kez verildikten sonra evlilik gerdekten önce bitse bile kimse onu geri isteyemez.",
+     "x": "Kalın iade edilmez. Çünkü kalın [[kızın kendi malıdır]] ve ona bir kez verilmiştir. Evlilik düğünden önce sona erse bile kimse kızdan bu malı geri isteyemez; kardeşin reddi önemsizdir.",
      "d": false,
-     "n": "Sonuç doğru, gerekçe yanlış: kadının mülkü olan mehirdir; kalın aileye verilir."
+     "n": "Sonuç doğru, gerekçe yanlış: kalın kızın ailesine ödenir."
     }
    ]
   },
@@ -1298,26 +1455,26 @@
   },
   {
    "id": "t3",
-   "kaynak": "Ders notu · Kalın, levirat, sororat, evlatlık",
+   "kaynak": "Ders notu · Levirat",
    "b": "b4",
    "zor": 1,
    "olay": "",
-   "s": "Levirat ile sororatı ayırınız.",
+   "s": "Leviratın sebepleri nelerdir?",
    "c": [
     {
-     "x": "Leviratta [[karısı ölen erkek]] baldızıyla evlenir ve bu bir vazife sayılır. Sororatta kocası ölen kadın, kayınbiraderi ya da üvey oğluyla evlenir. İkisinin de amacı kalının geri verilmesini önlemektir.",
-     "d": false,
-     "n": "İki terim yer değiştirmiş."
-    },
-    {
-     "x": "Levirat, [[kabile dışından evlenme]] âdetidir. Sororat ise kabile içinden, umumiyetle baldızla evlenmeyi anlatır. İkisi de kocanın ya da kadının ölmesinden bağımsız olarak her evlilikte uygulanırdı.",
-     "d": false,
-     "n": "Kabile dışı evlenme egzogamidir; levirat ve sororat eşin ölümünden sonra uygulanır."
-    },
-    {
-     "x": "Leviratta koca ölür; kadın üvey oğlu, kayınbiraderi ya da onun oğluyla evlenir. Sororatta kadın ölür; erkek umumiyetle baldızıyla evlenir. İkincide teyzenin çocuklara iyi bir anne olması umulurdu.",
+     "x": "Levirat dul eşin ve çocukların bakımını sağlar, aile mülkünün bölünüp yabancıya gitmesini önler. Ayrıca dul eş aile içinde kalarak ölen kocanın ruhuna hizmet etmeye devam edebilir.",
      "d": true,
-     "n": "Kimin öldüğünü ve kiminle evlenildiğini doğru yazar."
+     "n": "Üç sebebi de verir."
+    },
+    {
+     "x": "Levirat [[kalının ailesine geri verilmesini sağlamak]] için vardır. Dul eş kocanın kardeşiyle evlenince daha önce ödenen kalın erkeğin ailesine döner ve aile mülkü böylece artar.",
+     "d": false,
+     "n": "Sebep kalının iadesi değil; bakım, mülk ve ruha hizmettir."
+    },
+    {
+     "x": "Levirat [[dıştan evlenme kuralını]] uygulamak için vardır. Dul eş aile dışından biriyle evlendirilir; böylece iki boy arasında bağ kurulur ve ölen kocanın ruhu huzura kavuşur.",
+     "d": false,
+     "n": "Leviratta dul eş ailenin içinde kalır."
     }
    ]
   },
@@ -1330,19 +1487,19 @@
    "s": "Hakanın yetkileri sınırsız mıdır?",
    "c": [
     {
-     "x": "Sınırsız değildir. Hakan kumandan, kanun koyucu ve başhâkimdir; ama töre ve şura kararları yetkisini sınırlar. Halkını iyi idare etmezse kutun geri alındığı düşünülür ve ona baş kaldırmak meşru sayılır.",
+     "x": "Geniş yetkileri vardır: kumandandır, kanun koyar, bazı davalara bakar. Yine de boy beyleri yapıyı yumuşatır; kurultay ve töre de sınır getirmiş olabilir. Bilge Kağan’ın bir teklifi mecliste reddedilmiştir.",
      "d": true,
-     "n": "Yetkiyi, iki sınırı ve kutun kaybını birlikte verir."
+     "n": "Yetkiyi ve sınırı örnekle birlikte verir."
     },
     {
-     "x": "Sınırsızdır. Kut Allah'tan geldiği için hakan yanılmaz sayılır; [[kut bir kez verildikten sonra geri alınmaz]]. Şura yalnız bir törendir, töre ise hakanı değil halkı bağlayan kaideler bütünüdür.",
+     "x": "Sınırsızdır. Hâkimiyet Allah’tan geldiği için [[hakan mukaddes sayılır]] ve kararları tartışılmaz. Kurultay yalnız bir şölendir; töre ise hakanı değil yalnız halkı bağlayan kurallardır.",
      "d": false,
-     "n": "Kut geri alınabilir; töre hakanı da bağlar."
+     "n": "Hakan mukaddes değil, ulu ve mübarektir."
     },
     {
-     "x": "Sınırsız değildir, çünkü eski Türklerde [[kuvvetler ayrılığı]] vardı. Kanunu kurultay yapar, davaya yalnız kadılar bakar, hakan ise sadece orduya kumanda ederdi. Bu yüzden rejime meşruti monarşi denir.",
+     "x": "Sınırlıdır, çünkü eski Türklerde [[kuvvetler ayrılığı]] vardı. Kanunu yalnız kurultay yapar, davaya yalnız hâkimler bakar, hakan ise sadece orduya kumanda eder ve meclise katılmazdı.",
      "d": false,
-     "n": "Rejimde tevhid-i kuvva (kuvvetler birliği) vardır; hakan kanun koyar ve dava dinler."
+     "n": "Hakanın yasama ve yargı yetkisi vardır; kurultaya da katılır."
     }
    ]
   },
@@ -1355,44 +1512,44 @@
    "s": "Kalan mallar nasıl paylaşılır?",
    "c": [
     {
-     "x": "Kalan mallar [[üç çocuk arasında eşit]] paylaşılır. Büyük oğulun önceden aldığı hisse ve kızın çeyizi birer hediyedir, mirastan düşülmez. İsteyen çocuk mirastan vazgeçebilir; o zaman payı ötekilere geçer.",
-     "d": false,
-     "n": "Eşit paylaşım yok; ayrıca mirastan vazgeçilemez."
-    },
-    {
-     "x": "Kalan malların tamamı küçük oğula geçer. Büyük oğul evlenirken hissesini alıp ayrılmıştır. Kızın da çeyizini aldığı için ayrıca miras hissesi yoktur. Küçük oğul bu mirastan vazgeçemez.",
+     "x": "Mal alıp ayrılan büyük oğul ve çeyizini alan kız pay alamaz. Dul eşin payı vardır. Kalan tereke erkek çocuklarındır; ayrılmamış tek oğul küçük oğul olduğu için ona düşer, baba ocağı da onundur.",
      "d": true,
-     "n": "Üç kişinin durumunu ayrı ayrı gerekçelendirir."
+     "n": "Ayrılan çocukları, ocağı ve dul eşi ayrı ayrı yazar."
     },
     {
-     "x": "Kalan malların tamamı [[büyük oğula]] geçer, çünkü ailenin reisliği ona intikal eder. Küçük oğul evlenirken hissesini ondan alır. Kızın çeyizini aldığı için ayrıca miras hissesi yoktur.",
+     "x": "Kalan mallar [[üç çocuk arasında eşit]] paylaşılır. Büyük oğulun önceden aldığı mal ve kızın çeyizi hediye sayılır, mirastan düşülmez. Baba ocağı da üçünün ortak malı olarak kalır.",
      "d": false,
-     "n": "Kalan mal küçük oğulundur; büyük oğul payını önceden alır."
+     "n": "Önceden mal ve çeyiz alanların payı yoktur."
+    },
+    {
+     "x": "Kalan malların tamamı ve ocak [[büyük oğula]] geçer, çünkü aile reisliği ona intikal eder. Küçük oğul evlenirken ağabeyinden hisse alır. Kız çeyiz aldığı için pay isteyemez.",
+     "d": false,
+     "n": "Ocak küçük oğulundur; büyük oğul payını evlenirken almıştır."
     }
    ]
   },
   {
    "id": "t6",
-   "kaynak": "Ders notu · Dönemler ve yedi kaynak",
+   "kaynak": "Ders notu · Kaynaklar ve sorunları",
    "b": "b1",
    "zor": 1,
    "olay": "",
-   "s": "Osmanlı kanunlarının Türkiye'de bir süre uygulanması neyle açıklanır?",
+   "s": "Uygur hukuk belgeleri sonraki dönemin ürünü olduğu halde neden çok değerlidir?",
    "c": [
     {
-     "x": "Türkiye [[Osmanlı'nın devamı olduğu için]] açıklanır. Devlet aynı kaldığından kanunlar kendiliğinden geçerliliğini korumuş, kaldırılmaları için ayrıca bir işlem yapılması da gerekmemiştir.",
-     "d": false,
-     "n": "Nota göre devamlılık değil varislik vardır."
-    },
-    {
-     "x": "Osmanlı kanunları [[devletle birlikte kendiliğinden sona ermiştir]]. Türkiye'deki uygulama bu kanunların yeniden çıkarılması sayesindedir; bir kanun ancak onu çıkaran devlet ayaktaysa uygulanabilir.",
-     "d": false,
-     "n": "Kanun, devlet değişse bile kaldırılana kadar uygulanır."
-    },
-    {
-     "x": "Kanunun kaldırılana kadar uygulanmasıyla açıklanır. Devlet değişse de yürürlükteki kural sürer. Türkiye Osmanlı'nın devamı değil varisidir; kurallar kaldırılıncaya kadar uygulanmıştır.",
+     "x": "Çünkü doğrudan hukuki işlemlere ait belgelerdir. Satım, kefalet, evlat edinme, trampa ve faizli ödünç gibi işlemleri gösterirler. Borçlar ve aile bilgimizin asıl dayanağı bunlardır.",
      "d": true,
-     "n": "Kuralı ve varislik ayrımını birlikte verir."
+     "n": "Doğrudan belge oluşu ve işlem örnekleri."
+    },
+    {
+     "x": "Çünkü [[İslamiyet öncesinin en eski kitabeleridir]]. Taşlara yazılmış bu metinler devlet teşkilatını ayrıntısıyla anlatır ve Hun dönemine kadar geri giden kanunları aynen korur.",
+     "d": false,
+     "n": "Bunlar kitabe değil, Doğu Türkistan hukuk belgeleridir."
+    },
+    {
+     "x": "Çünkü [[Çinli tarihçiler tarafından tarafsızca]] yazılmışlardır. Bu yüzden alfabe güçlüğü ve düşmanlık sorunu taşımazlar; ceza hukukunu baştan sona düzenli biçimde anlatırlar.",
+     "d": false,
+     "n": "Çin kaynakları ayrı bir gruptur ve ihtiyatla kullanılır."
     }
    ]
   },
@@ -1406,7 +1563,7 @@
    "s": "Bir öğrenci eski Türk aile hukukunu anlatıyor. Hangi cümlesi yanlış?",
    "c": [
     {
-     "x": "Kalın, kadının ailesine verilir.",
+     "x": "Kalın, kızın ailesine ödenir.",
      "d": false,
      "n": ""
     },
@@ -1416,12 +1573,12 @@
      "n": ""
     },
     {
-     "x": "Kalın, mehir gibi konuşulmasa da nikâhın sonucu olarak doğar.",
+     "x": "Evlenen oğullar baba evinde kalır; aile büyük ailedir.",
      "d": true,
-     "n": "Bu **mehrin** özelliğidir. Kalın evliliğin **şartıdır**; ödenmeden evlilik olmaz."
+     "n": "Evlenen oğul **ayrı ev kurar**; aile küçük ailedir."
     },
     {
-     "x": "Evlat edinmenin birinci sebebi ailenin devamıdır.",
+     "x": "Düğün, kalının tamamı ödenince yapılır.",
      "d": false,
      "n": ""
     }
@@ -1434,18 +1591,18 @@
    "kaynak": "Ders notu · Kalının iadesi",
    "b": "b5",
    "zor": 2,
-   "olay": "Nişanlı erkek (A) ölür. Kardeşi (B), (A)'nın yerine geçmeyi kabul etmez. Kız (C) evliliğe hazırdır.",
+   "olay": "Nişanlı erkek (A) ölür. Kardeşi (B), (A)’nın yerine geçmeyi kabul etmez. Kız (C) evliliğe hazırdır.",
    "s": "Temel olayda kalın iade edilmez. Hangi değişiklikte sonuç değişir?",
    "c": [
     {
-     "x": "(B) kabul ediyor, ama (C) razı olmuyor.",
+     "x": "(B) kabul ediyor, ama (C)’nin tarafı razı olmuyor.",
      "d": true,
-     "n": "Vazgeçen kız tarafıdır; kalın iade edilir."
+     "n": "Kız tarafı razı olmayınca kalın iade edilir."
     },
     {
-     "x": "(A)'nın hiç erkek kardeşi yok.",
+     "x": "Ölen (A) değil (C)’dir ve (C)’nin kız kardeşi yerine geçmiyor.",
      "d": true,
-     "n": "Kardeş yoksa kalın iade edilir."
+     "n": "Kız ölür, kız kardeş yerine geçmezse kalın iade edilir."
     },
     {
      "x": "(B) yerine geçiyor ve (C) ile evleniyor.",
@@ -1458,31 +1615,31 @@
   {
    "id": "t9",
    "yeni": 1,
-   "kaynak": "Ders notu · Eski Türk ceza hukuku",
-   "b": "b3",
+   "kaynak": "Ders notu · Ceza hukuku",
+   "b": "b8",
    "zor": 1,
    "olay": "",
-   "s": "Hangisi eski Türk ceza hukukunun özelliği değildir?",
+   "s": "Hangisi eski Türk ceza ve yargılama hukukuna aykırıdır?",
    "c": [
     {
-     "x": "Ceza yetkisi devletindir.",
+     "x": "Cezalandırma yetkisi devletindir.",
      "d": false,
-     "n": "Dört özellikten biridir."
+     "n": "İlk Türk devletlerinden beri böyledir."
     },
     {
-     "x": "Ceza şahsidir.",
+     "x": "Ağır suçlarda idam cezası verilir.",
      "d": false,
-     "n": "Dört özellikten biridir."
+     "n": "Öldürme, suçüstü hırsızlık gibi suçlarda idam vardır."
     },
     {
-     "x": "Öldürülenin ailesi kan davası güdebilir.",
+     "x": "Kişi hakkını kendi eliyle alabilir.",
      "d": true,
-     "n": "Kan davası yoktur; ceza yetkisi devletindir."
+     "n": "İhkak-ı hak kaldırılmıştır."
     },
     {
-     "x": "Kişi hakkını kendi eliyle alamaz.",
+     "x": "Yargılama süratlidir.",
      "d": false,
-     "n": "İhkak-ı hak yasaktır."
+     "n": "Hunlarda on günden fazla sürmezdi."
     }
    ],
    "tip": "test"
@@ -1490,26 +1647,26 @@
   {
    "id": "t10",
    "yeni": 1,
-   "kaynak": "Ders notu · Kut ve veraset",
+   "kaynak": "Ders notu · Hanedan ve veraset",
    "b": "b3",
    "zor": 3,
    "olay": "Hakan ölür. Büyük oğlu tahtın yalnız kendisine ait olduğunu söyler. Hakanın küçük oğlu ve kardeşi de taht ister.",
    "s": "Eski Türk anlayışına göre büyük oğlun iddiası doğru mudur?",
    "c": [
     {
-     "x": "Doğrudur. Kut yalnız hakana ve büyük oğluna verilir. [[Taht babadan büyük oğula geçer]], öteki hanedan üyeleri hak iddia edemez.",
-     "d": false,
-     "n": "Eski Türklerde büyük oğulu üstün tutan sabit bir veraset usulü yoktur."
-    },
-    {
-     "x": "Yanlıştır. Hakimiyet bütün halkındır. [[Hanedan dışından herkes de tahta geçebilir]]; şura en layık gördüğü kişiyi seçer.",
-     "d": false,
-     "n": "Hakanlık hanedan içinde geçer; kut kutalmış aileye verilmiştir."
-    },
-    {
-     "x": "Yanlıştır. Hakimiyet kutalmış ailenin ortak malıdır; bütün üyeleri hak sahibidir. Sabit veraset usulü yoktur, liyakat aranır.",
+     "x": "Yanlıştır. Hakanlık kurucu aile içinde irsidir, ama aile içinde kimin geçeceğini gösteren belirli bir usul yoktur. Halk ve beyler hak sahiplerinden birini seçebilir; liyakat önem taşır.",
      "d": true,
-     "n": "Ortak hak, usul yokluğu ve liyakat birlikte yazıldı."
+     "n": "Hanedan hakkı, usul yokluğu ve liyakat birlikte."
+    },
+    {
+     "x": "Doğrudur. Kut yalnız hakana ve büyük oğluna verilir. [[Taht daima büyük oğula geçer]]; küçük oğul ile kardeş hak iddia edemez, ederlerse töreye karşı gelmiş sayılır.",
+     "d": false,
+     "n": "Büyük oğulu üstün tutan sabit bir usul yoktur."
+    },
+    {
+     "x": "Yanlıştır. Hâkimiyet bütün halkındır. [[Hanedan dışından herkes tahta geçebilir]]; kurultay en layık gördüğü kişiyi seçer ve kurucu ailenin bir önceliği yoktur.",
+     "d": false,
+     "n": "Hakanlık kurucu aile içinde irsidir."
     }
    ]
   }
@@ -1518,265 +1675,466 @@
   {
    "id": "k1",
    "tur": "not",
-   "kaynak": "Ders notu · Dönemler ve yedi kaynak",
+   "kaynak": "Ders notu · Kaynaklar",
    "b": "b1",
-   "on": "İslamiyet öncesi 7 kaynak?",
+   "on": "Say: İslamiyet öncesi Türk hukukunun yazılı kaynakları?",
    "arka": [
-    "Lisan, edebiyat, örf ve âdet, kanunnameler, kitabeler, vesikalar, yabancı kaynaklar.",
-    "En geniş yabancı kaynak: Çin."
+    "**Çin** ve **İran** kaynakları; kitabe, belge, mezar taşları",
+    "**Orhun kitabeleri**, **Uygur hukuk belgeleri**",
+    "_Kutadgu Bilig_, _Divanü Lügati't-Türk_"
    ],
-   "hatirla": "LEÖ-KKH-Y"
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "not",
-   "kaynak": "Ders notu · Dönemler ve yedi kaynak",
+   "kaynak": "Ders notu · Kaynakların sorunu",
    "b": "b1",
-   "on": "Türkiye Osmanlı'nın devamı mı?",
+   "on": "Neden? Çin kaynakları çok dikkatli kullanılmalı.",
    "arka": [
-    "Hayır, varisi.",
-    "Kurallar kaldırılana kadar yürürlükte kaldığı için uygulandı."
+    "Yazanlar **hukukçu değil**",
+    "Çin **alfabesinin** güçlüğü",
+    "Çoğu kez Türklere **düşman** bir milletin eseri"
    ],
    "hatirla": ""
   },
   {
    "id": "k3",
    "tur": "not",
-   "kaynak": "Ders notu · Türk devletleri ve Gök Tanrı dini",
+   "kaynak": "Ders notu · Hun Devleti",
    "b": "b2",
-   "on": "Hunların ve Göktürklerin hukuk tarihindeki yeri?",
+   "on": "Hun Devleti’nin hukuk tarihindeki yeri?",
    "arka": [
-    "Hunlar: idare ve askeri teşkilatın kurucusu.",
-    "Göktürkler: Orhun abideleri; Bumin ve İstemi, Ötüken."
+    "Bilinen **ilk Türk devleti**",
+    "Yapısı sonraki Türk devletlerine **örnek** oldu"
    ],
    "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "not",
-   "kaynak": "Ders notu · Türk devletleri ve Gök Tanrı dini",
+   "kaynak": "Ders notu · “Türk” adı",
    "b": "b2",
-   "on": "Çalap, Uçmağ, Tamu, Yükünç, Uluğ gün, Yazuk?",
+   "on": "İlk/tek: “Türk” adını resmi devlet adı olarak ilk kullanan?",
    "arka": [
-    "Allah, cennet, cehennem, namaz, kıyamet, günah."
+    "**Göktürk** Devleti",
+    "Bilinen ilk Türk devleti ise Hun Devleti"
    ],
    "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "not",
-   "kaynak": "Ders notu · Töre, kut, hakan, şura ve ceza",
+   "kaynak": "Ders notu · Kut",
    "b": "b3",
-   "on": "Kut nedir, nasıl kaybedilir?",
+   "on": "Kut nedir? Hakanı kutsal yapar mı?",
    "arka": [
-    "Allah'tan geldiğine inanılan siyasi hakimiyet.",
-    "Halkını iyi idare etmeyenden geri alındığı düşünülür; baş kaldırmak meşru olur."
+    "Allah'ın hakana verdiği **siyasi hâkimiyet**",
+    "Yapmaz: hakan **ulu ve mübarek**tir, mukaddes değil",
+    "Teokratik anlam taşımaz"
    ],
    "hatirla": ""
   },
   {
    "id": "k6",
    "tur": "not",
-   "kaynak": "Ders notu · Töre, kut, hakan, şura ve ceza",
-   "b": "b3",
-   "on": "Şura meclisinin öteki adları ve işi?",
+   "kaynak": "Ders notu · Kurultay",
+   "b": "b7",
+   "on": "Makamı anlat: kurultayın öteki adları ve üç niteliği?",
    "arka": [
-    "Kurultay, kengeş, toy.",
-    "Danışma, mühim kararlar, töre düzenleme."
+    "Toy, kengeş, devlet meclisi",
+    "**Siyasi-askeri meclis**, **dini tören**, **şölen**"
    ],
    "hatirla": ""
   },
   {
    "id": "k7",
    "tur": "not",
-   "kaynak": "Ders notu · Töre, kut, hakan, şura ve ceza",
-   "b": "b3",
-   "on": "Eski Türk ceza hukukunun 4 özelliği?",
+   "kaynak": "Ders notu · Ceza hukuku",
+   "b": "b8",
+   "on": "Eski Türk ceza hukukunun iki temel esası?",
    "arka": [
-    "Yetki devletin.",
-    "Ceza şahsi.",
-    "Kan davası yok.",
-    "İhkak-ı hak yok."
+    "Cezalandırma yetkisi **devletin**",
+    "**İhkak-ı hak** yok"
    ],
    "hatirla": ""
   },
   {
    "id": "k8",
    "tur": "not",
-   "kaynak": "Ders notu · Kalın, levirat, sororat, evlatlık",
+   "kaynak": "Ders notu · Kalının mahiyeti",
    "b": "b4",
-   "on": "Kalının üç amacı?",
+   "on": "Say: kalının mahiyeti için dört görüş?",
    "arka": [
-    "Düğün masrafı.",
-    "Velayet hakkının intikali.",
-    "Kızın terbiyesi için yapılan masraf."
+    "Satış bedeli",
+    "Masrafların iadesi",
+    "Velayetin devrinin karşılığı",
+    "**Nezaket hediyesi ve düğüne katkı** (yazarın tercihi)"
    ],
-   "hatirla": ""
+   "hatirla": "Satış, masraf, velayet, hediye"
   },
   {
    "id": "k9",
    "tur": "not",
-   "kaynak": "Ders notu · Kalın, levirat, sororat, evlatlık",
+   "kaynak": "Ders notu · Kalının bölümleri",
    "b": "b4",
-   "on": "Kalın – mehr?",
+   "on": "Hangisi? Damat kızın annesine hediye veriyor: süt hakkı mı süt sevinci mi?",
    "arka": [
-    "Kalın aileye, nikâhın şartı, bazen iade edilir.",
-    "Mehr kadına, nikâhın neticesi, iade edilmez."
+    "**Süt hakkı** (kalının bölümü)",
+    "Süt sevinci: evlatlık karşılığında aileye verilen"
    ],
-   "hatirla": "Şart ↔ netice"
+   "hatirla": ""
   },
   {
    "id": "k10",
    "tur": "not",
-   "kaynak": "Ders notu · Kalın iade edilir mi? Nişan ve boşanma",
+   "kaynak": "Ders notu · Nişanlının ölümü",
    "b": "b5",
    "on": "Nişanlı erkek öldü: üç ihtimal?",
    "arka": [
-    "Kardeş geçerse ya da geçmek istemezse: iade yok.",
-    "Kadın razı değilse: iade.",
-    "Kardeş yoksa: iade."
+    "Kardeşi geçer: evlilik kurulur, iade yok",
+    "Kız tarafı razı değil: **iade**",
+    "Kardeşlerin hiçbiri razı değil: **iade yok**"
    ],
-   "hatirla": "Kim vazgeçerse bedelini o öder"
+   "hatirla": "Kim istemezse yük onda"
   },
   {
    "id": "k11",
    "tur": "not",
-   "kaynak": "Ders notu · Kalın, levirat, sororat, evlatlık",
+   "kaynak": "Ders notu · Evlat edinme",
    "b": "b4",
-   "on": "Süt sevinci nedir?",
+   "on": "Süt sevinci nedir; evlatlık nasıl kurulur?",
    "arka": [
-    "Evlatlık verene ödenen bedel.",
-    "Evlat edinmenin birinci sebebi ailenin devamı."
+    "Evlatlık karşılığında verilen **para ya da mal**",
+    "Evlat edinen ile verenin **antlaşmasıyla** kurulur"
    ],
    "hatirla": ""
   },
   {
    "id": "k12",
    "tur": "not",
-   "kaynak": "Ders notu · Sosyal sınıflar ve miras",
+   "kaynak": "Ders notu · Miras",
    "b": "b6",
-   "on": "Baba öldü; mal kime?",
+   "on": "Baba öldü; kalan tereke ve ocak kime?",
    "arka": [
-    "Küçük oğula.",
-    "Büyük oğul evlenirken payını alır; çeyizini alan kızın hissesi yok."
+    "Kalan tereke **erkek çocuklar** arasında",
+    "Baba ocağı **en küçük oğula**",
+    "**Dul eşin** payı vardır; oranı zamanla değişir"
    ],
    "hatirla": ""
   },
   {
    "id": "k13",
    "tur": "not",
-   "kaynak": "Ders notu · Sosyal sınıflar ve miras",
+   "kaynak": "Ders notu · Dul eş",
    "b": "b6",
-   "on": "Üç sosyal sınıf?",
+   "on": "Dul eşin mirastaki durumu?",
    "arka": [
-    "Asiller, hürler (yerleşik, göçebe), köleler.",
-    "Sınıflar kapalı değil."
+    "Miras payı **vardır**",
+    "Oranı zamanla değişir"
    ],
    "hatirla": ""
   },
   {
    "id": "k14",
-   "yeni": 1,
-   "kaynak": "Ders notu · Hakanın başa gelişi",
-   "b": "b3",
    "tur": "not",
-   "on": "Hakan başa hangi üç yolla gelir?",
+   "kaynak": "Ders notu · Hakanın belirlenmesi",
+   "b": "b3",
+   "on": "Hakan aile içinde nasıl belirlenir?",
    "arka": [
-    "Beylerin seçimi",
-    "Evvelki beyin tayini",
-    "Zor"
+    "Belirli bir **usul yok**",
+    "Halk ve beyler seçebilir; taht kavgası da çıkar",
+    "**Liyakat** önemli"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Töre",
-   "b": "b3",
    "tur": "not",
+   "kaynak": "Ders notu · Töre",
+   "b": "b7",
    "on": "Töre nedir?",
    "arka": [
-    "Halkta doğan, beğenilmiş kaide",
-    "Hakanı da bağlar"
+    "Sosyal ve hukuki kuralların **bütünü**",
+    "Devletten devlete geçen **örf ve âdet hukuku**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · Rejim",
-   "b": "b3",
    "tur": "not",
-   "on": "Eski Türklerde rejim ve yetkilerin durumu?",
+   "kaynak": "Ders notu · Yönetim",
+   "b": "b3",
+   "on": "Yazara göre Türk devletlerinde yönetimin niteliği?",
    "arka": [
-    "Meşruti monarşi",
-    "Yetkiler tek elde: **tevhid-i kuvva**"
+    "**Merkeziyetçi monarşi**",
+    "Boy beyleri, kurultay ve töre sınırlamış olabilir"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Levirat ve sororat",
-   "b": "b4",
    "tur": "not",
-   "on": "Levirat – sororat?",
+   "kaynak": "Ders notu · Levirat",
+   "b": "b4",
+   "on": "Hangisi? Koca ölür, kadın kayınbiraderiyle evlenir: levirat mı sororat mı?",
    "arka": [
-    "Levirat: **koca** ölür, kadın onun yakınıyla evlenir",
-    "Sororat: **kadın** ölür, erkek baldızıyla evlenir"
+    "**Levirat**",
+    "Sororat adı kitapta geçmez: karısı ölen erkeğin baldızla evlenmesi"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k18",
-   "yeni": 1,
+   "tur": "not",
    "kaynak": "Ders notu · Boşanma",
    "b": "b5",
-   "tur": "not",
-   "on": "Kadının boşanma sebepleri?",
+   "on": "Say: kadının boşanma sebepleri?",
    "arka": [
-    "Erkeğin zinası",
-    "İktidarsızlığı",
-    "Kötü muamelesi"
+    "Kocanın **fena muamelesi**",
+    "**Gayrimeşru ilişkisi**",
+    "**İktidarsızlığı**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k19",
-   "yeni": 1,
+   "tur": "not",
    "kaynak": "Ders notu · Boşanma",
    "b": "b5",
-   "tur": "not",
-   "on": "Erkek boşarsa kalını geri alabilir mi?",
+   "on": "Boşanmada kusur kalını nasıl etkiler?",
    "arka": [
-    "Hayır",
-    "Yalnız **kadının kusurunda** alabilir"
+    "Koca kusurlu: kadın **iade etmez**, çeyizini götürür",
+    "Kadın kusurlu: ailesi **iade eder**",
+    "Kimse kusurlu değil: **karşılıklı iade**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k20",
-   "yeni": 1,
+   "tur": "not",
    "kaynak": "Ders notu · Miras",
    "b": "b6",
-   "tur": "not",
-   "on": "Çeyizini alan kızın mirastaki durumu?",
+   "on": "Çeyizini alıp evlenen kızın mirastaki durumu?",
    "arka": [
-    "Ayrıca miras hissesi **yoktur**",
-    "Büyük oğul da payını evlenirken almıştır"
+    "Ana baba mirasında **payı yoktur**",
+    "Mal alıp ayrılmış oğul için de aynı"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k21",
+   "tur": "not",
+   "kaynak": "Ders notu · Siyasi teşkilat",
+   "b": "b3",
+   "on": "Say: aileden devlete siyasi basamaklar?",
+   "arka": [
+    "Aile grupları → **boy** → **bodun** → **il**",
+    "Bodun: boyların birliği"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k22",
+   "tur": "not",
+   "kaynak": "Ders notu · Hun Devleti",
+   "b": "b2",
+   "on": "Kim kimdir? Türk soyundan toplulukları tek bayrakta topladı; sonraki devletlere örnek oldu.",
+   "arka": [
+    "**Mete (Mo-tun)**, M.Ö. 209–174",
+    "Hun modeli sonraki devletlerin temelidir"
    ],
    "hatirla": ""
   },
   {
-   "id": "k21",
-   "yeni": 1,
-   "kaynak": "Ders notu · Siyasi basamaklar",
-   "b": "b3",
+   "id": "k23",
    "tur": "not",
-   "on": "Aileden devlete siyasi basamaklar?",
+   "kaynak": "Ders notu · Göktürk",
+   "b": "b9",
+   "on": "Kim kimdir? 552’de Göktürk Devleti’ni kurdu, batıyı kardeşine verdi.",
    "arka": [
-    "Aile, boy, bodun, il",
-    "Bodun: boyların birliği"
+    "**Bumin Kağan**",
+    "Kardeşi: **İstemi Kağan**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "tur": "not",
+   "kaynak": "Ders notu · Yargı",
+   "b": "b8",
+   "on": "Kim kimdir? Göktürk vezirliğinden ayrılınca hâkimlik yaptı.",
+   "arka": [
+    "**Bilge Tonyukuk**",
+    "Hâkimliğin itibarını gösterir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k25",
+   "tur": "not",
+   "kaynak": "Ders notu · Göktürk",
+   "b": "b9",
+   "on": "Kim kimdir? 682’de Göktürk’ü yeniden kurdu, İlteriş unvanını aldı.",
+   "arka": [
+    "**Kutluğ**",
+    "Müşaviri Tonyukuk"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "not",
+   "kaynak": "Ders notu · Uygur",
+   "b": "b9",
+   "on": "Kim kimdir? Uygurlarda Mani dinini kabul eden hakan.",
+   "arka": [
+    "**Bögü Hakan**",
+    "Din savaşçılığı zayıflattı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "tur": "not",
+   "kaynak": "Ders notu · İkili idare",
+   "b": "b3",
+   "on": "Kim kimdir? İkili idareye “koşulu kağanlık” dedi.",
+   "arka": [
+    "**Bahattin Ögel**",
+    "Koşulu: diğer tarafa bağlı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "not",
+   "kaynak": "Ders notu · Kalın",
+   "b": "b4",
+   "on": "Kim kimdir? Kalını kara mal, yelü, tüy mal, süt hakkı diye dörde ayırır.",
+   "arka": [
+    "**Hıfzı Timur**",
+    "Dört bölüm ayrı kişiye ve amaca gider"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "not",
+   "kaynak": "Ders notu · Kaynaklar",
+   "b": "b1",
+   "on": "Eser–yazar: _Kutadgu Bilig_ ve _Divanü Lügati't-Türk_ kimin?",
+   "arka": [
+    "_Kutadgu Bilig_: **Yusuf Has Hacib**",
+    "_Divanü Lügati't-Türk_: **Kaşgarlı Mahmud**",
+    "İkisi de XI. yüzyıl"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "tur": "not",
+   "kaynak": "Ders notu · Hanedan",
+   "b": "b3",
+   "on": "Say: Hun, Göktürk ve Uygur hakan aileleri?",
+   "arka": [
+    "Hun: **Tu-ku**",
+    "Göktürk: **Aşina**",
+    "Uygur: **Yağlakar**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "not",
+   "kaynak": "Ders notu · Siyasi teşkilat",
+   "b": "b3",
+   "on": "Hangisi? Boylar birleşti, hâkim boyun beyi “yabgu” unvanı aldı: boy mu bodun mu?",
+   "arka": [
+    "**Bodun**",
+    "Boy, aile gruplarından oluşan en küçük birimdir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "not",
+   "kaynak": "Ders notu · Vezirler",
+   "b": "b7",
+   "on": "Makamı anlat: eski Türklerde vezirler hangi adlarla anılır, sayıları?",
+   "arka": [
+    "**Aygucı, üge, buyruk**",
+    "Çin kaynaklarında **9**: 6 dış, 3 iç",
+    "Ünlüler: Tonyukuk, Kutlug"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "tur": "not",
+   "kaynak": "Ders notu · Kurultay",
+   "b": "b7",
+   "on": "Yanlışı bul: “Hun kurultayının sonbahar toplantısına gelmeyen bey isyan etmiş sayılırdı.”",
+   "arka": [
+    "Yanlış: **beşinci aydaki** ilkbahar toplantısı",
+    "Sonbahar toplantısı daha çok askeridir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k34",
+   "tur": "not",
+   "kaynak": "Ders notu · Siyasi teşkilat",
+   "b": "b3",
+   "on": "Neden? Eski Türk devletleri kolay kurulup kolay yıkılırdı.",
+   "arka": [
+    "**Boy ve bodunlar** devlet içinde varlığını sürdürürdü",
+    "Devlet yıkılınca yeniden bağımsız sahneye çıkarlardı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k35",
+   "tur": "not",
+   "kaynak": "Ders notu · Göktürk",
+   "b": "b9",
+   "on": "Göktürk kuvvetleri İslam ordularıyla ilk kimin döneminde karşılaştı?",
+   "arka": [
+    "**Kapgan Kağan**",
+    "İlteriş’in kardeşi"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "tur": "not",
+   "kaynak": "Ders notu · Borç evlatlığı",
+   "b": "b4",
+   "on": "Hangisi? Ödünce karşılık borçlunun çocuğu veriliyor: evlatlık mı insan rehni mi?",
+   "arka": [
+    "**İnsan rehni** (evlatlık diye anılsa da)",
+    "Konumu aşağıdır; alan onu çalıştırabilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k37",
+   "tur": "not",
+   "kaynak": "Ders notu · Borçlar",
+   "b": "b8",
+   "on": "Say: Uygur sözleşmelerinde yazılan unsurlar?",
+   "arka": [
+    "Taraflar, konu, ifa şekli",
+    "Şahitler, tarih, düzenleyen",
+    "İmza ya da mühür"
    ],
    "hatirla": ""
   }

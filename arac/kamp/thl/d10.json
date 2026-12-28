@@ -1,0 +1,1579 @@
+{
+ "id": "d10",
+ "no": "4b",
+ "sira": 4.3,
+ "ad": "Davayı kim görür? Kadı ve mahkemeler",
+ "alt": "Kadının tayinini, bağımsızlığını, görevlerini ve yardımcılarını yazacak, davanın hangi mercide görüleceğini bulacaksın.",
+ "dk": 45,
+ "agirlik": 3,
+ "konular": [],
+ "isinma": {
+  "kanca": {
+   "b": "Vali kızdı, kadı imzalamadı",
+   "x": "Sancakbeyi bir adamı suçlu sayıyor ve hemen cezalandırmak istiyor. Kadıya “hüccet ver” diye baskı yapıyor. Kadı sancakbeyinin memuru mu? Vermek zorunda mı?",
+   "c": "Hayır: aralarında astlık-üstlük yoktur ve kadı kararı olmadan ceza verilemez."
+  },
+  "resim": {
+   "tip": "agac",
+   "ad": "Davayı kim görür?",
+   "kok": "Osmanlı'da yargı",
+   "dal": [
+    {
+     "b": "Şer'iyye mahkemesi",
+     "x": "asıl merci",
+     "alt": [
+      "Kadı",
+      "Yardımcıları"
+     ]
+    },
+    {
+     "b": "Divanlar",
+     "x": "üstte",
+     "alt": [
+      "Divan-ı Hümayun",
+      "Veziriazam, kazasker"
+     ]
+    },
+    {
+     "b": "Sınırlı merciler",
+     "x": "yanda",
+     "alt": [
+      "Lonca",
+      "Konsolosluk, cemaat"
+     ]
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Osmanlı şer'iyye mahkemesinde genel uygulama tek hakimdir.",
+    "d": true,
+    "x": "Toplu hakim teoride mümkün olsa da uygulama genelde tek hakimlidir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Ölenin mallarını mirasçılara kadı adına kim paylaştırır?",
+    "o": [
+     "Naib",
+     "Kassam",
+     "Katip",
+     "Muhzırbaşı"
+    ],
+    "a": 1,
+    "x": "Kassam terekeyi feraiz esasına göre taksim eder.",
+    "b": "b5"
+   },
+   {
+    "id": "w3",
+    "t": "sira",
+    "s": "Kadılık süresinin kısalışını sırala",
+    "o": [
+     "3 yıl",
+     "2 yıl",
+     "1 yıl (mevleviyet)"
+    ],
+    "x": "XVI. yüzyıldan XVII. yüzyıl sonuna doğru süre kısaldı.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Divanı katılanıyla eşleştir",
+    "c": [
+     [
+      "Divan-ı Hümayun",
+      "Rumeli ve Anadolu kazaskerleri"
+     ],
+     [
+      "Çarşamba divanı",
+      "İstanbul'un dört kadısı"
+     ],
+     [
+      "Paşa divanı",
+      "Beylerbeyi başkanlığı"
+     ]
+    ],
+    "x": "Her divanın katılanı ayrıdır.",
+    "b": "b7"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Kadının görev bölgesi dışında verdiği hüküm ____ değildir.",
+    "a": "nâfiz",
+    "o": [
+     "nâfiz",
+     "mazul",
+     "müstakil"
+    ],
+    "x": "Nâfiz: geçerli, uygulanabilir.",
+    "b": "b3"
+   },
+   {
+    "id": "w6",
+    "t": "fazla",
+    "s": "Hangisi kadının görevlerinden değildir?",
+    "o": [
+     "Narh koymak",
+     "Tereke taksim etmek",
+     "Eyalet ordusuna komuta etmek",
+     "Vakıfları denetlemek"
+    ],
+    "a": 2,
+    "x": "Kadı ordu için lojistik sağlar ama komutan değildir.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Şühûdü'l-hâl, jüri gibi kararı kadıyla birlikte verir.",
+    "d": false,
+    "x": "Yalnız izler; etkisi dolaylıdır.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "sec",
+    "s": "Divan-ı Hümayun yargı bakımından ne değildir?",
+    "o": [
+     "Temyiz benzeri denetim yeri",
+     "Bazı davalarda ilk ve son derece mahkemesi",
+     "Sistematik ve zorunlu temyiz mahkemesi",
+     "Mezalim görevini üstlenen yer"
+    ],
+    "a": 2,
+    "x": "Sistematik bir temyiz usulü yoktur.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "dy",
+    "s": "Kadı merkeze yazmak isterse sancakbeyi aracılığıyla yazmak zorundadır.",
+    "d": false,
+    "x": "Doğrudan yazışır; bu bağımsızlığın göstergesidir.",
+    "b": "b2"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Şer'iyye mahkemesi: kimlerden oluşur?",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Şer'iyye mahkemesi, Tanzimat'a kadar her türlü hukuki uyuşmazlığın asıl çözüm yeridir: tek kadı ve yardımcıları.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Şer'iyye mahkemesi** (meclis-i şer'), devletin başlangıcından **Tanzimat**'a kadar her türlü hukuki uyuşmazlığın çözüldüğü mercidir."
+    },
+    {
+     "t": "p",
+     "x": "**Kadrosu:** bir **kadı** ve yerin büyüklüğüne göre sayısı değişen yardımcılar."
+    },
+    {
+     "t": "p",
+     "x": "Teoride toplu hakimli mahkeme mümkündü ve uygulamada az da olsa görüldü. Genel uygulama **tek hakimli** mahkemedir. Müftülerin görüşü ve **şühûdü'l-hâl** (yargılamayı izleyen gözlemciler) bu yapıyı zenginleştirir."
+    },
+    {
+     "t": "p",
+     "x": "**Kökeni:** Emevi, Abbasi, Selçuklu ve Memlük adli yapısından gelir; ama **kopya değildir**. Kadının görev ve yetkileri, mahkemenin işleyişi ve **kadılkudatlık** (başkadılık), **mezalim** (şikâyet yargısı), **hisbe** (çarşı denetimi), **şurta** (zabıta) gibi kurumların yerini alan yapılar Osmanlı'ya özgüdür."
+    },
+    {
+     "t": "sema",
+     "tip": "harita",
+     "ad": "Kadı ve çevresi",
+     "merkez": "Kadı (tek hakim)",
+     "kol": [
+      {
+       "b": "Naib",
+       "x": "vekil"
+      },
+      {
+       "b": "Şühûdü'l-hâl",
+       "x": "gözlemci"
+      },
+      {
+       "b": "Kassam",
+       "x": "miras taksimi"
+      },
+      {
+       "b": "Katip",
+       "x": "kayıt"
+      },
+      {
+       "b": "Müftü",
+       "x": "görüş verir"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Tek hakimli olmak, kadının yalnız çalışması demek değildir: yanında yardımcılar ve gözlemciler vardır."
+   ],
+   "kanca": "Bir kadı, çok yardımcı, tek merci.",
+   "sinav": "“Şer'iyye mahkemesinin yapısını anlatınız.”",
+   "yokla": {
+    "q": "Şer'iyye mahkemesi hangi döneme kadar bütün uyuşmazlıklara bakmıştır?",
+    "c": "Başlangıçtan Tanzimat'a kadar."
+   },
+   "ayrinti": [],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Kadı nasıl atanır, ne kadar kalır, kime bağlıdır?",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kadı süreyle atanır, bölgesindeki yöneticilerden bağımsızdır ve doğrudan merkeze karşı sorumludur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kadıyı kazasker ya da şeyhülislam tayin ederdi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dönem",
+      "Kadılık süresi"
+     ],
+     "sat": [
+      [
+       "XVI. yüzyıldan itibaren",
+       "**3 yıl**"
+      ],
+      [
+       "Daha sonra",
+       "**2 yıl**"
+      ],
+      [
+       "XVII. yüzyıl sonundan (mevleviyet: büyük kadılık)",
+       "**1 yıl**"
+      ],
+      [
+       "Küçük kadılıklar, sonraki yıllar",
+       "2 yıldan **20 aya**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Süre gerekçeleri:** kadı öğretimden (tedris) kopmasın; yöre halkını yakından tanıyıp **tarafsızlığını** yitirmesin; Osmanlı'ya özgü olarak medrese mezunlarına kadro yetmiyordu."
+    },
+    {
+     "t": "p",
+     "x": "Görevi biten (ma'zul) kadı yeni kadılığı İstanbul'da beklerdi. Yazara göre uzun işsizlik (**zaman-ı infisal**) bazılarını suiistimale itti; uygulamanın amacına ulaştığı şüphelidir."
+    },
+    {
+     "t": "p",
+     "x": "**Bağımsızlık:** kadı ile beylerbeyi, sancakbeyi arasında **astlık-üstlük yoktur**. Kadı merkezle doğrudan yazışır (**istiklal-i mehâkim**: mahkemelerin bağımsızlığı). Ehl-i örf sanığı **mahkemede hazır eder** ve hükmü infaz eder."
+    },
+    {
+     "t": "p",
+     "x": "**Divanlar aykırı mı?** Veziriazamın divanlarında davaları muhtemelen orada hep hazır bulunan **yetkili kadı** (kazasker ya da İstanbul kadıları) görürdü."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Ehl-i örfle **işbirliği** vardır, **hiyerarşi** yoktur."
+   ],
+   "kanca": "3, 2, 1: süre kısaldı. Ehl-i örf getirir, kadı hükmeder, ehl-i örf infaz eder.",
+   "sinav": "“Kadıların görev süreleri neden sınırlandırılmıştır? Sonuç ne olmuştur?”",
+   "yokla": {
+    "q": "Süreli tayinin Osmanlı'ya özgü sebebi nedir?",
+    "c": "Medrese mezunlarına yeterli kadılık kadrosu bulunamaması."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "XVII. yüzyıl başında bir kadının süresinin dolmasını bekleyen on kadar aday vardı; kadrosuzluğun boyutunu gösterir."
+    },
+    {
+     "t": "p",
+     "x": "Beylerbeyi ya da sancakbeyi, askeri denen görevlilerin bazı davalarında hazır bulunabilir ama yargılamaya karışmaz."
+    },
+    {
+     "t": "p",
+     "x": "Yargı yönetimden genelde ayrı olmuştur. İlk dönemlerde bazı idarecilerin kadılık da yapması istisnadır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Kadı hangi davaya bakar, hangisine bakmaz?",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kadı, görev yeri ve süresi içinde şer'i ve örfi, hukuk ve ceza davalarına bakar; yetkisi bazı konularda sınırlanmıştır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "En önemli görevi **yargı**dır. Görev **bölgesi ve süresi dışında** verdiği hüküm **geçerli (nâfiz) değildir**. **Şer'i ve örfi**, **hukuk ve ceza** davalarına bakar. Osmanlı'da örfi davalar için ayrı mahkeme **hiç olmamıştır**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Özel durum",
+      "Yetkili merci"
+     ],
+     "sat": [
+      [
+       "Askeri sınıfın bazı davaları",
+       "**Kazasker**"
+      ],
+      [
+       "Su hakları",
+       "Eyüp mahkemesi"
+      ],
+      [
+       "Terekesi beytülmale kalan kişiden 3000 akçeden fazla alacak",
+       "İstanbul, Divan"
+      ],
+      [
+       "Müstemen davaları",
+       "Konsolosluk mahkemesi"
+      ],
+      [
+       "Ruhani reislerle ilgili ceza",
+       "**Divan-ı Hümayun**"
+      ],
+      [
+       "Gayrimüslimlerin kendi aralarındaki bir kısım hukuk davaları",
+       "Cemaat mahkemesi"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bu sınırlama yargının yer, zaman ve konuyla **tahsis** edilebilmesine dayanır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Kısas, diyet gibi şahıs hakkı ağır suçta **mağdur şikâyet eder**; zina gibi kamu hakkı ağır suçta ehl-i örf de sanığı getirir.",
+      "**Kadı marifeti** olmadan ceza ya da salıverme yoktur.",
+      "Şikâyet edilen güçlü bir görevliyse kadı davayı **Divan'a havale** edebilir.",
+      "Taraflar vekil tutabilir; profesyonel avukatlık yoktur.",
+      "Kendi bölgesinin kadısına (toprak kadısı) başvurulur.",
+      "Yargı esas olarak **tek derecelidir**."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**Mezalim divanı** örfi hukuk mahkemesi değildir; özel yetkiyle yine İslam hukukunu uygular.",
+    "Şikâyet kadının kendisindense toprak kadısı kuralı işlemez: divanın gösterdiği kadı bakar."
+   ],
+   "kanca": "Yer, zaman, konu: kadının yetkisinin üç sınırı.",
+   "sinav": "“Kadının yargı yetkisinin sınırlarını ve istisnalarını yazınız.”",
+   "yokla": {
+    "q": "Görev süresi dolan kadının hükmü geçerli mi?",
+    "c": "Hayır; görev yeri ve süresi dışındaki hüküm nâfiz değildir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Osmanlı belgeleri hükmün “şer' ve kanuna uygun” verilmesini ister; fermanlar ve kanunnameler kadılara düzenli gönderilirdi. İlhanlılarda da iki tür davaya aynı hakim bakmıştır."
+    },
+    {
+     "t": "p",
+     "x": "Zimmilere din ve vicdan hürriyeti gereği kendi uyuşmazlıkları genelde bırakılmıştır. Ayrıntısı vize dışı gayrimüslimler konusundadır."
+    },
+    {
+     "t": "p",
+     "x": "Adaletnamelerin kadı marifeti ilkesini ısrarla işlemesi, ehl-i örfün onu fırsat buldukça çiğnediğini gösterir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Kadı yalnız hakim değil: idare, noterlik ve harç",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kadı belediye, denetim, noterlik ve nüfus işlerini de yürütür; yargı ile yürütme onda birleşir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Özellikle küçük yerlerde kadı, devletin doğrudan muhatap olduğu bir **idareci**dir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Alan",
+      "Görevler"
+     ],
+     "sat": [
+      [
+       "Belediye benzeri",
+       "Çarşı-pazar, mal ve fiyat denetimi, **narh** (resmi azami fiyat); yardımcısı **muhtesib** ya da ihtisab ağası"
+      ],
+      [
+       "İdari, mali",
+       "**Vakıf** ve vergi denetimi, imam, hatip, vaiz tayini, para ayarı, has ve tımar teftişi, sefer **lojistiği**"
+      ],
+      [
+       "Noterlik, nüfus",
+       "Vakıf senedi, köle azadı, vasiyetname, **tereke taksimi**, akitler, **nikâh**, boşanma tescili"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Böylece kadı **yargı ile yürütmeyi** kendinde birleştirir. Önemli nokta: birleşme yürütmeyi üstlenen kişide değil, **yargıyı üstlenen kişide** olmuştur. Yazar bunu **hukuk devleti** bakımından önemser."
+    },
+    {
+     "t": "p",
+     "x": "**Tanzimat**'tan sonra idari görevler **vali, kaymakam** ve diğer idarecilere geçti; kadıya yalnız **yargı** kaldı."
+    },
+    {
+     "t": "p",
+     "x": "Geçimi: yargı ve her hukuki işlem için taraflardan, miktarı kanunnamede belli **harç** alırdı."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Kadının görevleri",
+     "kok": "Kadı",
+     "dal": [
+      {
+       "b": "Yargı",
+       "x": "şer'i ve örfi"
+      },
+      {
+       "b": "Belediye",
+       "x": "narh, pazar"
+      },
+      {
+       "b": "İdare, maliye",
+       "x": "vakıf, vergi, tımar"
+      },
+      {
+       "b": "Noterlik",
+       "x": "akit, vasiyet, nikâh"
+      }
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kanunnamede geçen **harç** kadının geliridir; devletin ödediği maaş gibi yazma."
+   ],
+   "kanca": "Hakim + belediye başkanı + noter + nüfus memuru.",
+   "sinav": "“Kadının yargı dışındaki görevlerini anlatınız.”",
+   "yokla": {
+    "q": "Yargı ve yürütmenin kadıda birleşmesi hangi dönemden sonra sona erdi?",
+    "c": "Tanzimat'tan sonra."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "953/1546 tarihli bir kadı beratı: uyuşmazlık çözmek, küçükleri evlendirmek, nikâh kıymak, vasiyetleri yerine getirmek, miras taksimi, gaip ve yetim mallarını yönetmek, vasi atamak ve gerekirse azletmek."
+    },
+    {
+     "t": "p",
+     "x": "Görevler kadılık yapılan yere ve zamana göre artıp eksilmiştir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Kadının yardımcıları: naib, şühûdü'l-hâl, kassam, katip",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yargılamada kadıya yardım eden dört görevli vardır; şühûdü'l-hâl karar vermez, izler.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Naib:** kadının **belirli bir iş** (ör. keşif) ya da **belirli bir süre** için tayin ettiği vekil. O beldenin halkından olmamasına özen gösterilir. Tayini XIX. yüzyıla kadar kazaskerin, İstanbul'da İstanbul kadısının tasdikiyle tamamlanır."
+    },
+    {
+     "t": "p",
+     "x": "**Sakınca:** uzak yere gitmeyip İstanbul'da kalan kadı ya da arpalık (emekli kadıya maaş gibi verilen kaza) sahibi naib gönderirdi. Naib harçtan pay aktardığı için ehliyetsizlik ve suiistimal doğdu."
+    },
+    {
+     "t": "p",
+     "x": "**Şühûdü'l-hâl** (udûlü'l-müslimîn): bölgenin ileri gelenlerinden **5-6 ya da daha fazla gözlemci**. Davanın tanığı değil, **yargılamanın** tanığıdır."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Şühûdü'l-hâl ve jüri",
+     "sol": "Şühûdü'l-hâl",
+     "sag": "Jüri",
+     "sat": [
+      [
+       "Rolü",
+       "Yargılamayı izler",
+       "Karara katılır"
+      ],
+      [
+       "Karara etkisi",
+       "**Dolaylı**, müdahale etmez",
+       "**Doğrudan**"
+      ],
+      [
+       "Karar kimin?",
+       "Tek kadı",
+       "Jürinin etkisiyle"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Karar tek kadınındır; bu, **içtihadın ferdî** olması anlayışına bağlıdır. İsimleri sicilde kararın **altına** yazılır. Temyiz yolu olmadığından önemli **denetim** sağlar."
+    },
+    {
+     "t": "p",
+     "x": "**Kassam:** terekeyi **feraiz** (İslam miras hukuku) esasına göre mirasçılara paylaştırır. **Katip:** kararı sak usulüne göre deftere geçirir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**Naib** dava görür, **kassam** miras paylaştırır, **katip** yazar, **şühûdü'l-hâl** izler.",
+    "Suçluyu yakalayan ya da hükmü infaz eden beylerbeyi, sancakbeyi, subaşı, **muhzırbaşı** yargılama yardımcısı sayılmaz."
+   ],
+   "kanca": "Na-Şü-Ka-Ka: Naib, Şühûd, Kassam, Katip.",
+   "sinav": "“Şühûdü'l-hâl nedir? Jüriden farkını açıklayınız.”",
+   "yokla": {
+    "q": "Şühûdü'l-hâl karara nasıl etki eder?",
+    "c": "Müdahale etmez; yalnız varlığıyla kadıyı adil karar vermeye iter."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Şühûdü'l-hâl taraflara göre değişir: yeniçeri davasında bir iki yeniçeri, ulema davasında ulemadan bir iki kişi bulunur. Eski kadıların, hatta kazaskerlerin bu görevi yapması önemini gösterir. Kadı bu kişilerin danışmanlığından da yararlanırdı."
+    },
+    {
+     "t": "p",
+     "x": "Bir dipnota göre kurum Mez'e göre hicri dördüncü yüzyılda yerleşti; o dönemde bir tür hakim stajyerliği gibiydi."
+    },
+    {
+     "t": "p",
+     "x": "Askeri sınıfın miras taksimini **kazasker kassamları** yapar; kazaskere düşen harç resm-i kısmettir. Miras payı önemli gelir olduğu için kadı ile kazasker arasında yetki uyuşmazlığı çıkardı. Bazı kadıların köyleri dolaşıp (**devre**) istenmeden tereke taksim ederek harç alması suiistimaldi."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Divan-ı Hümayun mahkeme olunca",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Sistematik temyiz yoktur; Divan bazen temyiz mahkemesi, bazen ilk ve son derece mahkemesi olur.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Divan'da bir başvuru",
+     "adim": [
+      {
+       "b": "Başvuru",
+       "x": "dilekçe, bizzat ya da vekille"
+      },
+      {
+       "b": "İnceleme",
+       "x": "duruşmalı ya da duruşmasız"
+      },
+      {
+       "b": "Karar hukuka aykırıysa",
+       "x": "yeniden yargılanmak üzere iade"
+      },
+      {
+       "b": "Divan kesin hüküm verirse",
+       "x": "hızla infaz"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Temyiz benzeri denetim:** kadı kararlarını zaman zaman denetler.",
+      "**İlk ve son derece:** bazı davalar ile mahkemelerin kaçınıp Divan'a havale ettiği uyuşmazlıklar.",
+      "Hakimleri **Rumeli ve Anadolu kazaskerleri**dir. Davaya kural olarak **Rumeli kazaskeri** bakar; yoğun günlerde veziriazamın isteğiyle Anadolu kazaskeri de dinler.",
+      "Özellikle **örfi ceza** davalarında ve **kamu görevlisinin** taraf olduğu davalarda önemlidir; öteki İslam devletlerindeki **mezalim** mahkemelerinin işini üstlenmiştir."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Padişaha **Cuma selamlığında** verilen dilekçeler gereği için Divan'a gönderilir."
+    },
+    {
+     "t": "p",
+     "x": "Şikâyetin yoğun olduğu yere soruşturma için özel kadı, **mehayif müfettişi**, yollanır."
+    },
+    {
+     "t": "p",
+     "x": "Padişahın her an denetleyebildiği Divan, **kanun hakimiyetine** hizmet eder."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Divan'ın denetimi **sistematik temyiz** değildir: “zaman zaman” ve “gibi” de."
+   ],
+   "kanca": "Temyiz gibi, ilk ve son derece, mezalim görevi.",
+   "sinav": "“Divan-ı Hümayun'un yargı işlevini anlatınız.”",
+   "yokla": {
+    "q": "Divan'da davaya kural olarak kim bakar?",
+    "c": "Rumeli kazaskeri."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Kesin hükme bağlanmış davanın yeniden görülmesi padişahın açık iznine bağlıdır; Divan bu konuda genel olarak izinlidir."
+    },
+    {
+     "t": "p",
+     "x": "Divan bir kararı geri gönderirken bazen görüşünü de sezdirirdi (ihsas-ı rey)."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Öteki divanlar ve mahkemeler",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Veziriazam, kazasker ve başka kurumlar da yargılama yapar; ama asıl merci kadıdır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Divan",
+      "Kim bulunur?",
+      "Ne görür?"
+     ],
+     "sat": [
+      [
+       "**Cuma divanı** (huzur mürafaası)",
+       "Veziriazam, **kazaskerler**",
+       "Divan-ı Hümayun'da görülemeyen bazı uyuşmazlıklar"
+      ],
+      [
+       "**Çarşamba divanı**",
+       "Veziriazam; **İstanbul, Galata, Eyüp, Üsküdar** kadıları",
+       "İstanbul'da oturanların şikâyetleri"
+      ],
+      [
+       "**Rumeli kazaskeri divanı**",
+       "Kazasker ya da maiyetindeki **şeriyyatçı**",
+       "Başta askeriler, her sınıftan kişinin davası"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kazasker**, Abbasi'deki başkadılığın yerini alır. Kadıları atar: **Rumeli** kazaskeri Rumeli, Kuzey Afrika ve Kırım'ı; **Anadolu** kazaskeri Anadolu'yu. Büyük kadılıklara (mevleviyet) atama zamanla **şeyhülislama** geçti."
+    },
+    {
+     "t": "p",
+     "x": "**Görüş ayrılığı:** eski kanaate (Uzunçarşılı) göre iki kazasker de kendi divanında yargılardı. **Mustafa Şentop**'a göre Anadolu kazaskerinin yargıladığı yalnız son asır için görülür ve yanında şeriyyatçı yoktur."
+    },
+    {
+     "t": "p",
+     "x": "**Sınırlı yetkililer:** seyyar divanlar, paşa divanları (beylerbeyi), lonca idarecileri, tarikat şeyhleri, nakibü'l-eşraf (Peygamber soyundan gelenler için), defterdarlar, muhtesipler."
+    },
+    {
+     "t": "p",
+     "x": "Yazara göre Osmanlı'nın İslam yargı teşkilatındaki **en önemli değişikliği**, bu mercilerin sayısını ve etkisini azaltıp **kadıyı** en etkili merci yapmasıdır."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kazasker, adına bakıp yalnız **ordu kadısı** sanılmaz; görev alanı çok geniştir."
+   ],
+   "kanca": "Cuma kazasker, Çarşamba İstanbul kadıları.",
+   "sinav": "“Divan-ı Hümayun dışında veziriazam ve kazasker divanlarını anlatınız.”",
+   "yokla": {
+    "q": "Çarşamba divanına hangi kadılar katılır?",
+    "c": "İstanbul, Galata, Eyüp ve Üsküdar kadıları."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İlk dönemlerde kazaskerler padişahla sefere gidip ordu kadılığı da yapardı. Padişahlar sefere çıkmayı bırakınca sefere özgü bir ordu kadısı atandı."
+    },
+    {
+     "t": "p",
+     "x": "Seyyar divan: veziriazam ya da vezirler, çoğu kez seferde, geçtikleri yerde dava dinler; bölge kadısından yardım alır."
+    },
+    {
+     "t": "p",
+     "x": "Lonca idarecileri (kethüda, yiğitbaşı, kâhya) meslek içi ufak anlaşmazlıkları çözerdi. Bu mercilerin yetkisi sınırlı ya da hakem niteliğindedir."
+    },
+    {
+     "t": "p",
+     "x": "Veziriazam Cuma divanında gerek görürse davayı Rumeli kazaskerine, Çarşamba divanında kadılara dinletirdi. Bu divanların işleyişi hakkında ayrıntı azdır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "baslik": "Süreli kadılık",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kadıların görev süresi neden sınırlıydı, süre nasıl değişti?",
+     "cevap": [
+      "3 yıl, sonra 2 yıl, XVII. yüzyıl sonunda mevleviyetlerde 1 yıl.",
+      "Küçük kadılıklarda sonradan 2 yıldan 20 aya indi.",
+      "Gerekçe: öğretimden kopmamak, tarafsızlık, kadro yetersizliği.",
+      "Sonuç: açıkta bekleme suiistimale yol açtı; yazar amaca ulaşıldığından şüphelidir."
+     ],
+     "dikkat": "Teorik gerekçe ile pratik sonucu ayrı yaz."
+    }
+   ],
+   "akil": "İlim, tarafsızlık, kadro."
+  },
+  {
+   "id": "h2",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b3",
+   "baslik": "Başka yerin davası",
+   "olay": "Bir kazanın kadısı, tayin edildiği bölgenin dışında kalan bir köye gidip iki kişinin davasını karara bağlar.",
+   "sorular": [
+    {
+     "s": "Bu hüküm geçerli midir?",
+     "kural": "Kadı yargı görevini yalnız **tayin edildiği bölgede** ve **görevli olduğu sürece** yapar.",
+     "uygula": "Köy, kadının bölgesinin dışındadır.",
+     "sonuc": "Hüküm **nâfiz değildir**.",
+     "dikkat": "Süresi bittikten sonra verilen hüküm de aynı sonucu doğurur."
+    }
+   ],
+   "akil": "Yer ve süre dışı: geçersiz."
+  },
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b3",
+   "baslik": "Güçlü sanık",
+   "olay": "Halk, bölgenin güçlü bir kamu görevlisinden şikâyetçidir. Yetkili kadı, adil yargılamanın tehlikede olduğunu düşünür.",
+   "sorular": [
+    {
+     "s": "Kadı ne yapabilir?",
+     "kural": "Kadı yetkili olsa da davanın selameti için bazı ceza davalarını **Divan-ı Hümayun'a havale** edebilir.",
+     "uygula": "Sanık güçlü bir görevlidir; yerelde adalet zor görünür.",
+     "sonuc": "Davayı Divan'a gönderebilir; Divan **ilk ve son derece** mahkemesi olarak bakar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Güçlü sanık, yol Divan."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "baslik": "Uzaktaki kadı",
+   "olay": "Uzak bir kazaya tayin edilen kadı İstanbul'da kalır ve yerine birini gönderir. Gönderilen kişi topladığı harcın anlaştıkları kısmını kadıya verir.",
+   "sorular": [
+    {
+     "s": "Gönderilen kimdir ve uygulamanın sakıncası nedir?",
+     "kural": "**Naib**, kadının belirli iş ya da süre için tayin ettiği vekildir.",
+     "uygula": "Burada uzun süreli vekalet vardır ve asıl kadı gelirden pay alır.",
+     "sonuc": "Ehliyetsiz kişiler yargıçlık yapabilmiş, naibler suiistimale yönelmiş; kurum **yozlaşmıştır**.",
+     "dikkat": "Aynı durum **arpalık** kazalarında da görülür."
+    }
+   ],
+   "akil": "Pay veren vekil, yozlaşan kadılık."
+  },
+  {
+   "id": "h5",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "baslik": "Şühûdü'l-hâl",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Şühûdü'l-hâlin niteliğini ve işlevini yaz.",
+     "cevap": [
+      "Bölgenin ileri gelenlerinden 5-6 ya da daha fazla gözlemci.",
+      "Davanın değil yargılamanın tanıkları.",
+      "Karara karışmaz; varlıklarıyla dolaylı etki eder.",
+      "İsimleri sicilde kararın altındadır; denetim sağlar."
+     ],
+     "dikkat": "Jüriden farkını mutlaka ekle."
+    }
+   ],
+   "akil": "İzler, karışmaz, denetler."
+  },
+  {
+   "id": "h6",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b4",
+   "baslik": "Kadıda birleşen güçler",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kadının görev alanlarını say ve yargı-yürütme birleşmesini değerlendir.",
+     "cevap": [
+      "Yargı: şer'i ve örfi, hukuk ve ceza.",
+      "Belediye: pazar denetimi, narh.",
+      "İdari-mali: vakıf, vergi, tımar, lojistik.",
+      "Noterlik-nüfus: akit, vasiyet, tereke, nikâh.",
+      "Birleşme yargıyı üstlenen kişide olmuş; Tanzimat'ta ayrılmıştır."
+     ],
+     "dikkat": "Birleşmenin yargı kişisinde olduğunu vurgula."
+    }
+   ],
+   "akil": "Dört alan, bir kadı."
+  },
+  {
+   "id": "h7",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b6",
+   "baslik": "Kadıdan sonra nereye?",
+   "olay": "Kadının kararını hukuka aykırı bulan bir taraf, Cuma selamlığında padişaha dilekçe verir.",
+   "sorular": [
+    {
+     "s": "Dilekçe ne olur, Divan ne yapabilir?",
+     "kural": "Dilekçeler gereği için **Divan'a havale** edilir. Divan kadı kararlarını temyiz mahkemesi gibi denetleyebilir.",
+     "uygula": "Divan duruşmalı ya da duruşmasız inceler.",
+     "sonuc": "Karar aykırıysa çoğu kez aynı, bazen başka mahkemeye **geri gönderir**; kendi kesin hüküm verirse hızla infaz edilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Selamlık, Divan, iade ya da infaz."
+  },
+  {
+   "id": "h8",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "baslik": "Veziriazam divanları",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Cuma ve Çarşamba divanlarını karşılaştır.",
+     "cevap": [
+      "İkisine de veziriazam başkanlık eder.",
+      "Cuma: kazaskerler; Divan-ı Hümayun'da görülemeyen bazı davalar.",
+      "Çarşamba: İstanbul, Galata, Eyüp, Üsküdar kadıları; İstanbul'da oturanların şikâyetleri."
+     ],
+     "dikkat": "Hazır kadının bulunması yargı bağımsızlığıyla bağdaşmayı açıklar."
+    }
+   ],
+   "akil": "Cuma kazasker, Çarşamba dört kadı."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Sancakbeyi, kadıya emir vererek davada belli bir yönde hüküm kurmasını ister.",
+   "s": "Kadı bu emre uymak zorunda mı?",
+   "c": [
+    {
+     "x": "Zorundadır. Sancakbeyi [[bölgedeki en yüksek amir olduğu için kadının da üstüdür]]. Kadı merkeze ancak onun aracılığıyla yazabilir ve onun görüşüne göre karar verir.",
+     "d": false,
+     "n": "Astlık-üstlük yoktur; kadı merkeze doğrudan yazar."
+    },
+    {
+     "x": "Değildir. Kadı ile sancakbeyi arasında astlık-üstlük ilişkisi yoktur; ikisi işbirliği içinde ama bağımsız çalışır. Ehl-i örfün işi sanığı hazır bulundurmak ve hükmü infaz etmektir.",
+     "d": true,
+     "n": "Bağımsızlığı ve ehl-i örfün görevini yazar."
+    },
+    {
+     "x": "Değildir; çünkü [[sancakbeyinin mahkemeyle hiçbir ilgisi yoktur]]. Sanığı getirmek de hükmü infaz etmek de yalnız kadının ve katibinin görevidir.",
+     "d": false,
+     "n": "Sanığı getirmek ve infaz ehl-i örfün görevidir."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Şühûdü'l-hâl ile jüri arasındaki fark nedir?",
+   "c": [
+    {
+     "x": "Şühûdü'l-hâl yargılamanın gözlemcisidir. Karara müdahale etmez, yalnız varlığıyla dolaylı etki eder; kararı tek başına kadı verir. Jüri ise hakimin kararına doğrudan etki eder.",
+     "d": true,
+     "n": "Gözlemci, dolaylı etki, tek kadı."
+    },
+    {
+     "x": "Şühûdü'l-hâl [[uyuşmazlık konusu olayı gören tanıklardır]]. Taraflarca getirilir ve ifadeleri ispat aracıdır; jüri gibi karar vermezler ama davayı onlar ispatlar. Kararı birlikte imzalarlar.",
+     "d": false,
+     "n": "Davanın şahidi değil, yargılamanın gözlemcisidir."
+    },
+    {
+     "x": "Şühûdü'l-hâl [[kadıyla birlikte oy kullanan bir kuruldur]]. Çoğunluk sağlanmadan hüküm kurulamaz; bu yönüyle jüriden yalnız üye sayısıyla ayrılır.",
+     "d": false,
+     "n": "Oy kullanmaz; karar tek kadınındır."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Yargı ile yürütmenin kadıda birleşmesi neden özellikle vurgulanır?",
+   "c": [
+    {
+     "x": "Çünkü [[bu birleşme Tanzimat'la ilk kez kurulmuştur]]. Tanzimat'tan önce kadı yalnız davaya bakardı; idari görevler sonradan vali ve kaymakamdan alınıp ona verildi.",
+     "d": false,
+     "n": "Tam tersi: Tanzimat'tan sonra idari görevler kadıdan alındı."
+    },
+    {
+     "x": "Çünkü [[yöneticiler aynı zamanda hakimlik yapmaya başlamıştır]]. Vali hem idare eder hem davaya bakar; bu da idarenin üstünlüğünü sağladığı için hukuk devletine örnek sayılır.",
+     "d": false,
+     "n": "Birleşme valide değil kadıdadır."
+    },
+    {
+     "x": "Çünkü birleşme yürütmeyi üstlenen kişide değil, yargıyı üstlenen kişide gerçekleşmiştir. Yazar bunu hukuk devletinin gerçekleşmesi bakımından önemli görür. Durum Tanzimat'a kadar sürmüştür.",
+     "d": true,
+     "n": "Kimde birleştiğini ve önemini yazar."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Bir öğrenci “Her iki kazaskerin de bütün asırlarda kendi divanında yargılama yaptığı kesindir” der.",
+   "s": "Bu kanaat için ne söylenir?",
+   "c": [
+    {
+     "x": "Kesindir. [[Bütün araştırmacılar aynı görüştedir]]; Anadolu kazaskerinin ilk asırlardan beri mahkeme defterleri ve şeriyyatçı denen yardımcıları olduğu bilinmektedir. Bu konuda tartışma yoktur.",
+     "d": false,
+     "n": "Görüş ayrılığı vardır; Anadolu kazaskerliğinde şeriyyatçı bulunmadığı ortaya konmuştur."
+    },
+    {
+     "x": "Yanlıştır; çünkü [[hiçbir kazasker yargılama yapmamıştır]]. Kazaskerlik yalnız kadı tayin eden idari bir makamdır ve Divan'da da davaya bakmaz.",
+     "d": false,
+     "n": "Kazasker Divan'da ve özellikle Rumeli kazaskeri kendi divanında yargılar."
+    },
+    {
+     "x": "Kesin değildir. Eski kanaat iki kazaskerin de yargıladığı yönündedir. Mustafa Şentop'a göre Anadolu kazaskeri için yalnız son asırda bulgu vardır; önceki asırlarda rastlanmamıştır.",
+     "d": true,
+     "n": "İki görüşü sahibiyle yazar."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b6",
+   "zor": 1,
+   "olay": "",
+   "s": "Osmanlı'da temyiz yolu nasıl işlerdi?",
+   "c": [
+    {
+     "x": "Sistematik bir temyiz usulü yoktu. Divan-ı Hümayun yüksek mahkeme olarak zaman zaman kadı kararlarını denetler, hukuka aykırı bulursa yeniden yargılanmak üzere geri gönderirdi.",
+     "d": true,
+     "n": "Sistem yokluğunu ve Divan'ın rolünü birlikte verir."
+    },
+    {
+     "x": "Her kadı kararı [[kendiliğinden kazaskere temyize giderdi]]. Kazaskerin onayı olmadan hiçbir hüküm uygulanmazdı; Divan ise yargı işlerine hiç karışmazdı. Sistem bütün kazalarda aynıydı.",
+     "d": false,
+     "n": "Zorunlu, kendiliğinden bir temyiz yoktur."
+    },
+    {
+     "x": "Temyiz [[hiçbir biçimde mümkün değildi]]. Kadı kararı verildiği anda kesinleşir, Divan ancak vergi ve teşkilat işlerini görüşür, başvuru kabul etmezdi.",
+     "d": false,
+     "n": "Divan temyiz benzeri denetim yapardı."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci kadının yardımcılarını anlatıyor. Hangi cümle yanlış?",
+   "tip": "hata",
+   "c": [
+    {
+     "x": "Naib belirli bir iş ya da süre için tayin edilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kassam terekeyi feraiz esaslarına göre paylaştırır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Katip kararı sak usulüne göre deftere geçirir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Şühûdü'l-hâl karara oyuyla katılır.",
+     "d": true,
+     "n": "Karara hiç karışmaz; **gözlemci**dir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Kadı, görev bölgesinde ve süresi içinde, iki kişi arasındaki sıradan bir alacak davasına bakar.",
+   "s": "Temel olayda kadının hükmü geçerlidir. Hangi değişiklik sonucu bozar?",
+   "tip": "degis",
+   "c": [
+    {
+     "x": "Kadının görev süresi karardan önce dolmuştur.",
+     "d": true,
+     "n": "Süre dışında verilen hüküm nâfiz değildir."
+    },
+    {
+     "x": "Taraflardan biri davayı vekiliyle takip eder.",
+     "d": false,
+     "n": "Vekaletle takip mümkündür."
+    },
+    {
+     "x": "Kadı hükmü bölgesi dışında verir.",
+     "d": true,
+     "n": "Bölge dışı hüküm geçerli değildir."
+    },
+    {
+     "x": "Dava şer'i değil örfi hukuktan doğar.",
+     "d": false,
+     "n": "Kadı örfi davalara da bakar."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi yanlıştır?",
+   "tip": "test",
+   "c": [
+    {
+     "x": "Cuma divanına kazaskerler katılır.",
+     "d": false,
+     "n": "Doğru: huzur mürafaası da denir."
+    },
+    {
+     "x": "Çarşamba divanında İstanbul'un dört kadısı bulunur.",
+     "d": false,
+     "n": "Doğru: İstanbul, Galata, Eyüp, Üsküdar."
+    },
+    {
+     "x": "Paşa divanı veziriazamın başkanlığında İstanbul'da toplanır.",
+     "d": true,
+     "n": "Yanlış: paşa divanı eyalette **beylerbeyi** başkanlığındadır."
+    },
+    {
+     "x": "Lonca idarecileri meslek içi ufak anlaşmazlıkları çözer.",
+     "d": false,
+     "n": "Doğru: yetkileri sınırlıdır."
+    },
+    {
+     "x": "Nakibü'l-eşrafın seyyid ve şerifler üzerinde yargı yetkisi vardır.",
+     "d": false,
+     "n": "Doğru."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Halktan biri, kendi kazasının kadısına başvurarak komşusundan davacı olur.",
+   "s": "Temel olayda yetkili kendi bölgesinin kadısıdır. Hangi değişiklikte merci değişebilir?",
+   "tip": "degis",
+   "c": [
+    {
+     "x": "Dava Eyüp'te görülen bir su hakkı uyuşmazlığıdır.",
+     "d": true,
+     "n": "Eyüp mahkemesi su haklarında ihtisaslaşmış görünür."
+    },
+    {
+     "x": "Davacı kadındır ve bir yakını vekil olarak takip eder.",
+     "d": false,
+     "n": "Vekil tutmak mahkemeyi değiştirmez."
+    },
+    {
+     "x": "Şikâyet edilen bizzat o kadının kendisidir.",
+     "d": true,
+     "n": "Divanın göstereceği ya da görevlendireceği kadı bakar."
+    },
+    {
+     "x": "Davacı kendisi gelmek yerine vekil gönderir.",
+     "d": false,
+     "n": "Vekille de toprak kadısına başvurulur."
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b1",
+   "zor": 1,
+   "olay": "",
+   "s": "Şer'iyye mahkemesi anlatımında hangi cümle yanlış?",
+   "tip": "hata",
+   "c": [
+    {
+     "x": "Tanzimat'a kadar her türlü hukuki uyuşmazlığın mercidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Genel uygulama tek hakimli mahkemedir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Teşkilat öncekilerin hiç değişmemiş bir kopyasıdır.",
+     "d": true,
+     "n": "Büyük benzerlik vardır ama kendine has yapısı olduğu için **kopya değildir**."
+    },
+    {
+     "x": "Yardımcıların sayısı yerin büyüklüğüne göre değişir.",
+     "d": false,
+     "n": ""
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b1",
+   "on": "Tanzimat'a kadar her uyuşmazlığın asıl çözüm yeri?",
+   "arka": [
+    "**Şer'iyye mahkemesi** (meclis-i şer')"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "on": "Yazara göre Osmanlı'nın İslam yargı teşkilatındaki en önemli değişikliği?",
+   "arka": [
+    "Öteki yargı mercilerinin sayısını ve etkisini **azaltmak**",
+    "**Kadıyı** en etkili merci yapmak"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b1",
+   "on": "Kim kimdir? Mahkemenin tek hakimi; yardımcılarıyla şer'i ve örfi davaları görür.",
+   "arka": [
+    "**Kadı**",
+    "Osmanlı'da en etkili yargı mercii"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "on": "Kadıyı kim tayin eder?",
+   "arka": [
+    "**Kazasker** ya da **şeyhülislam**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "on": "Say: kadılık süresinin üç basamağı.",
+   "arka": [
+    "**3 yıl** (XVI. yüzyıldan)",
+    "**2 yıl**",
+    "**1 yıl** (XVII. yüzyıl sonu, mevleviyet)"
+   ],
+   "hatirla": "3, 2, 1"
+  },
+  {
+   "id": "k6",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "on": "Neden? Kadılık süreli tutuldu: üç gerekçe.",
+   "arka": [
+    "Öğretimden kopmamak",
+    "Tarafsızlığı korumak",
+    "Kadro yetersizliği"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "on": "Kim kimdir? Görev süresi dolmuş, İstanbul'da yeni kadılık bekleyen.",
+   "arka": [
+    "**Ma'zul kadı**",
+    "Bekleme süresi: zaman-ı infisal"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "on": "Kadı–ehl-i örf ilişkisi tek cümleyle?",
+   "arka": [
+    "**İşbirliği** var, **astlık-üstlük** yok",
+    "Kadı merkeze doğrudan yazar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b2",
+   "on": "Makamı anlat: davada ehl-i örfün esas görevi ne?",
+   "arka": [
+    "Sanığı **mahkemede hazır bulundurmak**",
+    "Hükmü **infaz** etmek"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b3",
+   "on": "Hangisi? Kadı bölgesi dışında hüküm verdi: nâfiz mi?",
+   "arka": [
+    "**Değil**",
+    "Yer ve süre sınırı vardır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b3",
+   "on": "Kim yargılar? Su hakkı davası; beytülmale kalan terekeden 3000 akçeyi aşan alacak.",
+   "arka": [
+    "Su hakkı: **Eyüp** mahkemesi",
+    "Büyük alacak: **İstanbul**, Divan-ı Hümayun"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b3",
+   "on": "Kim kimdir? Taraf kendi bölgesindeki bu hakime gitmek zorundadır.",
+   "arka": [
+    "**Toprak kadısı**",
+    "Şikâyet kadıdansa Divan başka kadı gösterir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b4",
+   "on": "Kim kimdir? Narh ve pazar denetiminde kadının en büyük yardımcısı.",
+   "arka": [
+    "**Muhtesib** ya da **ihtisab ağası**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b4",
+   "on": "Say: kadının noterlik benzeri işlerinden dördü.",
+   "arka": [
+    "Vakıf senedi",
+    "Vasiyetname",
+    "Tereke taksimi",
+    "Alım-satım, kira, vekalet, rehin, nikâh akitleri"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b4",
+   "on": "Kadı geçimini neyle sağlar?",
+   "arka": [
+    "Taraflardan aldığı **harç**; miktarı kanunnamede belli"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "on": "Hangisi? Kadı adına başka bir köyde keşif yapan: naib mi, kassam mı?",
+   "arka": [
+    "**Naib**",
+    "Kassam yalnız tereke taksim eder"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "on": "Kim kimdir? Ölenin terekesini feraize göre mirasçılara bölüştürür.",
+   "arka": [
+    "**Kassam**",
+    "Askerinin mirasında kazasker kassamı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "on": "Kim kimdir? Yargılamayı izleyen, karara karışmayan bölge ileri gelenleri.",
+   "arka": [
+    "**Şühûdü'l-hâl** (udûlü'l-müslimîn)",
+    "Sicilde adları kararın altındadır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "on": "Kim kimdir? Kararı sak usulüne göre deftere geçirir.",
+   "arka": [
+    "**Katip**",
+    "Aynı tür dava aynı biçimde yazılır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "on": "Arpalık nedir?",
+   "arka": [
+    "Emekli kadıya maaş gibi verilen **kaza bölgesi**",
+    "Kadı gitmez, naib gönderir, harçtan pay alır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b5",
+   "on": "Kim kimdir? Suçluyu yakalama ve infazda rol alan, yargılama yardımcısı sayılmayanlar.",
+   "arka": [
+    "**Beylerbeyi, sancakbeyi, subaşı, muhzırbaşı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b6",
+   "on": "Divan-ı Hümayun'un iki yargı rolü?",
+   "arka": [
+    "**Temyiz benzeri** denetim",
+    "Bazı davalarda **ilk ve son derece**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b6",
+   "on": "Makamı anlat: Rumeli kazaskeri Divan'da ne yapar?",
+   "arka": [
+    "Davalara **kural olarak o bakar**",
+    "Yoğun günlerde Anadolu kazaskeri de dinler"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b6",
+   "on": "Kim kimdir? Şikâyetin yoğun olduğu yere soruşturmaya giden özel kadı.",
+   "arka": [
+    "**Mehayif müfettişi**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k25",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "on": "Huzur mürafaası hangi divanın adıdır?",
+   "arka": [
+    "**Cuma divanı**",
+    "Veziriazam ve kazaskerler"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "on": "Kim kimdir? Rumeli kazaskeri divanında çoğu zaman yargılamayı yapan üst derece görevli.",
+   "arka": [
+    "**Şeriyyatçı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "on": "Kim kimdir? Seyyid ve şerifler üzerinde yargı yetkisi olan.",
+   "arka": [
+    "**Nakîbü'l-eşraf**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "on": "Say: sınırlı yargı yetkili mercilerden dördü.",
+   "arka": [
+    "Paşa divanı",
+    "Lonca idarecileri",
+    "Nakîbü'l-eşraf",
+    "Muhtesip (ayrıca defterdar, tarikat şeyhi)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b7",
+   "on": "Kim kimdir? İki kazaskerin de konağında yargıladığı eski kanaatini savunan; buna karşı yeni araştırmayı yapan.",
+   "arka": [
+    "Eski kanaat: **Uzunçarşılı**",
+    "Yeni bulgu: **Mustafa Şentop**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 2 Mahkemeler",
+   "b": "b4",
+   "on": "Yanlışı bul: “Kadının idari görevleri Tanzimat'tan sonra daha da artmıştır.”",
+   "arka": [
+    "Yanlış: **vali, kaymakam** ve diğerlerine geçti",
+    "Kadıya yargı kaldı"
+   ],
+   "hatirla": ""
+  }
+ ]
+}

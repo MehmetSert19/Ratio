@@ -6,7 +6,7 @@ KOK = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 VIZE = {'medeni': 'g1 g2 g3 k1 k2 k3 k4 k5 k6 k7 k8 k9 k10 k11 k12', 'borclar': ' '.join(f'b{i}' for i in range(1, 23)) + ' k41 k42 k43 k44 k45 k5',
         'umumi': 'k0 k1 k2 k3 k41 k42 k43 k44 k45 k46 k47 k48 k5 m11 m12 m21 m22', 'idare': 'k1 k2 k3 k6', 'roma': 'r0 r1 r2a r2b r2c r3 r4 r5 r6 r7 r8 r9 r10 r11 r12 r13 r14 pa pb pc',
         'ceza': 'k1 k2 k3_1 k3_2 k3_3 k3_4 k3_5 k3_6 k3_7 k3_8 k3_16', 'genel-kamu': 'g k11 k12', 'anayasa': ' '.join(f'a{i}' for i in range(1, 15)), 'deniz': 'k1 k2 k3a k3b k3c k3d k3e k45 k6',
-        'thl': 'g b0 b1 b2 b3 b4 b5 b6', 'hukuk-felsefesi': 'u1 u2 u3 u4 u5 u6'}
+        'thl': 'g b0 b1 b2 b3 b4', 'hukuk-felsefesi': 'u1 u2 u3 u4 u5 u6'}
 TR = str.maketrans({'İ': 'i', 'I': 'ı', 'Ş': 'ş', 'Ğ': 'ğ', 'Ü': 'ü', 'Ö': 'ö', 'Ç': 'ç', 'â': 'a', 'î': 'i', 'û': 'u', 'Â': 'a', 'Î': 'i', 'Û': 'u'})
 def n(s): return re.sub(r'\s+', ' ', re.sub(r'[^a-zçğıöşü0-9 ]+', ' ', s.translate(TR).lower())).strip()
 def metin(o):

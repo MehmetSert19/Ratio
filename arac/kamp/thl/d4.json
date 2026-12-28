@@ -2,8 +2,8 @@
  "id": "d4",
  "no": 4,
  "ad": "Padişah kanun koyar mı? Örfi hukuk ve mevzuat",
- "alt": "Örfi hukukun alanını ve sınırını yazacak, zimmi davasının hangi mahkemede görüleceğini bulacak, kanunnamenin yolunu ve türlerini sayacaksın.",
- "dk": 40,
+ "alt": "Örfi hukuku tanımlayacak, doğuş sebeplerini sayacak, kanunnamenin yolunu ve şer'i hukukla ilişkisini yazacaksın.",
+ "dk": 50,
  "agirlik": 3,
  "konular": [
   15,
@@ -12,37 +12,29 @@
  ],
  "isinma": {
   "kanca": {
-   "b": "İki komşu, iki mahkeme",
-   "x": "Osmanlı şehrinde Ermeni iki tüccar alacak yüzünden kavgalı. Kendi ruhani meclislerine gidip davayı orada bitirebilirler. Biri ötekini bıçaklasa artık gidemezler. Neyi değiştirdi o bıçak?",
-   "c": "Davayı ceza davası yaptı: ceza davasına İslam mahkemesi bakar."
+   "b": "Padişah öldü, kanun ne oldu?",
+   "x": "Bir sancakta vergi yıllardır aynı kanuna göre alınıyor. Padişah ölüyor, yerine oğlu geçiyor. Vergi memuru “eski kanun artık yenilenmeli” diyor. Haklı mı?",
+   "c": "Evet: örfi kanun esas olarak koyan padişahın ömrüyle sınırlıdır; yürümesi istenen kanun yenilenir."
   },
   "resim": {
    "tip": "agac",
-   "ad": "Osmanlı hukukunun parçaları",
+   "ad": "Osmanlı hukukunun iki katmanı",
    "kok": "Osmanlı hukuku",
    "dal": [
     {
      "b": "Şer'i hukuk",
-     "x": "asli hukuk",
+     "x": "asıl yapı",
      "alt": [
       "Fıkıh kitapları",
-      "Fetva kitapları"
+      "Müçtehit içtihadı"
      ]
     },
     {
      "b": "Örfi hukuk",
-     "x": "hükümdarın kuralı",
+     "x": "padişah iradesi",
      "alt": [
-      "Kanunnameler"
-     ]
-    },
-    {
-     "b": "İstisnai tatbikat",
-     "x": "ayrı uygulama",
-     "alt": [
-      "Cemaatler",
-      "Ecnebiler",
-      "Mahalli hukuk"
+      "Ferman, berat",
+      "Kanunname"
      ]
     }
    ]
@@ -51,9 +43,9 @@
    {
     "id": "w1",
     "t": "dy",
-    "s": "Örfi hukuk ile örf-âdet aynı şeydir.",
+    "s": "Örfi hukuk, halkın örf ve adetlerinden kendiliğinden doğan hukuktur.",
     "d": false,
-    "x": "Örf-âdet fer'i kaynaktır; örfi hukuk hükümdarın koyduğu, genellikle yazılı kurallardır.",
+    "x": "Kuralı zorunlu kılan padişahın irade ve fermanıdır; bu yüzden kanun hukukudur.",
     "b": "b1"
    },
    {
@@ -67,8 +59,8 @@
      "Miras ayetlerini"
     ],
     "a": 1,
-    "x": "Tazir, şer'i hukukun hükümdara bıraktığı alandır.",
-    "b": "b1"
+    "x": "Ta'zir, devlet başkanının takdirine bırakılan alandır.",
+    "b": "b7"
    },
    {
     "id": "w3",
@@ -76,23 +68,23 @@
     "s": "Grubu tarifiyle eşleştir",
     "c": [
      [
-      "Ehl-i şer",
-      "Hükmü tespit eden"
+      "Ehl-i şer'",
+      "Şeyhülislam, kadı, müftü"
      ],
      [
       "Ehl-i örf",
-      "Hükmü otoriteyle uygulayan"
+      "Beylerbeyi, sancakbeyi, subaşı"
      ],
      [
       "Askeri",
-      "İdareciler"
+      "Hazineden ücret alan görevliler"
      ],
      [
-      "Reaya",
-      "İdare edilen halk"
+      "Müftî-i kanun",
+      "Nişancı"
      ]
     ],
-    "x": "Askeri sınıf yalnız ordu demek değildir.",
+    "x": "Askeri yalnız ordu demek değildir; müftî-i kanun müftü değil nişancıdır.",
     "b": "b2"
    },
    {
@@ -100,194 +92,249 @@
     "t": "dy",
     "s": "Şer'i davalar ve örfi davalar iki ayrı mahkemede görülürdü.",
     "d": false,
-    "x": "Her ihtilaf aynı mahkemede çözülürdü.",
-    "b": "b2"
+    "x": "Örfi hukuk için ayrı mahkeme kurulmadı; ikisini de kadı uyguladı.",
+    "b": "b8"
    },
    {
     "id": "w5",
     "t": "sec",
-    "s": "İki zimmi (gayrimüslim vatandaş) arasındaki alacak davası; ikisi de ruhani meclise razı. Kim bakar?",
+    "s": "Ehl-i şer' ile ehl-i örfün mücadelesi yazara göre aslında neyin mücadelesidir?",
     "o": [
-     "Yalnız İslam mahkemesi",
-     "Ruhani meclis bakabilir",
-     "Konsolosluk",
-     "Divan-ı Hümayun"
+     "İki hukuk sisteminin",
+     "Yargı ile yürütmenin",
+     "Merkez ile ruhani meclislerin",
+     "İki mezhebin"
     ],
     "a": 1,
-    "x": "Taraflar razı, ikisi de zimmi, konu ceza değil.",
-    "b": "b3"
+    "x": "Çekişme yetki alanını genişletme çekişmesidir: yargı ile yürütme.",
+    "b": "b2"
    },
    {
     "id": "w6",
     "t": "fazla",
-    "s": "Hangisi istisnai tatbikat değildir?",
+    "s": "Hangisi örfi hukukun doğuş sebebi değildir?",
     "o": [
-     "Cemaat hukuku",
-     "Ecnebi hukuku",
-     "Mahalli hukuk",
-     "Tazir kanunnamesi"
+     "İçtihat faaliyetinin durgunlaşması",
+     "Türk devlet geleneği",
+     "Devlet başkanının takdir yetkisi",
+     "Hanefi mezhebinin resmileşmesi"
     ],
     "a": 3,
-    "x": "Kanunname örfi hukuktur.",
-    "b": "b3"
+    "x": "Resmi mezhep ayrı bir konudur; altı sebep arasında yoktur.",
+    "b": "b7"
    },
    {
     "id": "w7",
     "t": "sira",
-    "s": "Kanunnamenin yolunu diz",
+    "s": "Örfi bir kanunun yolunu diz",
     "o": [
-     "Padişahın emri",
-     "Nişancı hazırlar",
-     "Şeyhülislam uygunluğu kabul eder",
-     "Divanda görüşülür",
-     "Padişaha arz"
+     "Divan-ı Hümayun'da görüşme ve nişancının çalışması",
+     "Padişahın tasdiki",
+     "Uygulamaya girme",
+     "Yeni padişah döneminde yenileme"
     ],
-    "x": "Emir de son söz de padişahındır.",
+    "x": "Tasdik olmadan kanun olmaz; padişah değişince yenilenmek gerekir.",
     "b": "b5"
    },
    {
     "id": "w8",
     "t": "bosluk",
-    "s": "Zor anlaşılan Dürerü'l-hükkâm'ın yerini ____ aldı.",
+    "s": "Kanuni devrinden itibaren Dürer'in yerini ____ aldı.",
     "a": "Mülteka",
     "o": [
      "Mülteka",
      "Mecelle",
-     "el-Ümm"
+     "Hidaye"
     ],
-    "x": "Dürer'i Molla Hüsrev yazdı.",
+    "x": "İbrahim el-Halebi'nin küçük hacimli, kullanımı kolay eseri yaygınlaştı.",
     "b": "b4"
    },
    {
     "id": "w9",
     "t": "sec",
-    "s": "Kadı hükmü sicile yazarken en az kaç şahit tutar?",
+    "s": "Kanunname yayımlamada asıl hedef kimin kurala uymasını sağlamaktı?",
     "o": [
-     "1",
-     "2",
-     "4",
-     "8"
+     "Yalnız köylülerin",
+     "Kamu görevlilerinin",
+     "Yabancı tüccarların",
+     "Medrese öğrencilerinin"
     ],
     "a": 1,
-    "x": "En az iki şahit.",
-    "b": "b5"
+    "x": "Ehl-i örfün keyfi ceza, vergi ve cerimesi engellenmek istendi.",
+    "b": "b6"
    }
   ]
  },
  "tekrar": [
   {
    "id": "b1",
-   "ad": "Örfi hukuk: alanı ve sınırı",
+   "ad": "Örfi hukuk nedir? Şer'i hukukun yanına ne eklendi?",
    "k": [
     15
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Şer'i hukukun boş bıraktığı alanı hükümdar doldurur; ama İslam hukukuna aykırı kural koyamaz.",
+   "oz": "Osmanlı yeni bir hukuk icat etmedi: İslam hukukunu devraldı, padişah iradesiyle örfi hukuku ekledi.",
    "blocks": [
     {
      "t": "p",
-     "x": "**Örfi hukuk**: hükümdarın koyduğu, genellikle **yazılı** kurallar. Yazılı haline **kanunname** denir."
+     "x": "Osmanlı, önceki Türk ve İslam devletlerinin hukuk yapısını **devraldı**; esas yine **İslam hukuku**dur. Gerektiğinde, devlet başkanına tanınan **takdir yetkisiyle** ilaveler yaptı."
+    },
+    {
+     "t": "p",
+     "x": "**Örfi hukuk**: şer'i hukukun yanında padişahın **irade ve fermanlarıyla** oluşan hukuk. Adları: örf-i padişahî, örf-i münîf-i sultanî, **siyaset-i sultanî**, yasağ-ı padişahî. Terime ilk kez **Fatih** döneminde, tarihçi **Tursun Bey**'de rastlanır."
+    },
+    {
+     "t": "p",
+     "x": "Örfi hukuk örf ve adet hukuku **değildir**, **kanun hukukudur**. Kuralları koyarken örf ve adet dikkate alınabilir. Ama mahkemede zorunlu kılan şey **padişahın iradesi**dir."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki katman",
+     "sol": "Şer'i hukuk",
+     "sag": "Örfi hukuk",
+     "sat": [
+      [
+       "Kaynağı",
+       "Müçtehit içtihatları",
+       "Padişah irade ve fermanı"
+      ],
+      [
+       "Devletin rolü",
+       "Oluşuma karışmaz",
+       "Doğrudan koyar"
+      ],
+      [
+       "Nerede?",
+       "Fıkıh kitapları",
+       "Ferman, berat, kanunname"
+      ],
+      [
+       "Niteliği",
+       "İçtihat hukuku",
+       "Kanun hukuku"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Örfi hukuk ≠ örf ve adet hukuku: adı benzer, bağlayıcılığı padişah iradesinden gelir.",
+    "Müçtehit (kendi başına hüküm çıkaran hukukçu) şer'i hukuku yapar; örfi hukuku padişah koyar."
+   ],
+   "kanca": "Şer'i hukuku müçtehit, örfi hukuku padişah yapar.",
+   "sinav": "“Osmanlı örfi hukuku neden örf ve adet hukuku değil de kanun hukuku sayılır?”",
+   "yokla": {
+    "q": "Örfi hukuk neden kanun hukukudur?",
+    "c": "Kuralı mahkemede zorunlu kılan örf ve adet değil, padişahın irade ve fermanıdır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Osmanlı'ya has değildir**, ortaya çıkışı daha eskidir. Başka devletlerden örnekler: Cengiz Yasası, Timur Tüzükatı, Uzun Hasan ve Alâüddevle Bey kanunları, Babürlü Âlemgir'in ceza kanunnamesi."
+    },
+    {
+     "t": "p",
+     "x": "Tursun Bey'e göre salt akla dayanarak dünya düzeni için konan (Cengiz Han usulü gibi) kurala siyaset-i sultanî ve yasağ-ı padişahî denir; “bizim örfümüzde” adı örftür."
+    },
+    {
+     "t": "p",
+     "x": "İkilik başka yerlerde de görülür: sak (mahkeme belgesi yazım usulü) şer'i sak ve kanunî sak diye; vergiler tekalif-i şer'iyye ve tekalif-i örfiyye diye ikiye ayrılır."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Örfi hukuk neden doğdu? Altı sebep",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kamu hukukundaki boşluk, devlet tecrübesi, içtihat durgunluğu ve ihtiyaçlar, padişaha tanınan takdir yetkisiyle birleşti.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sebepler hem İslam hukukunun oluşma biçimiyle hem Osmanlı'nın siyasi, idari ve hukuki şartlarıyla ilgilidir. **Altı sebep** vardır:"
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**Kamu hukukunun gelişememesi**: Emeviler hilafeti saltanata çevirip fiilî (de facto) bir durum yarattı. Hukukçular uygulanabilecek alanlara, özellikle özel hukuka yöneldi. Esas teşkilat ve idare geri kaldı.",
+      "**Devlet adamlarının tercihi**: kendilerini sınırlayacak ya da teorik kalacak çözümler yerine kendi tecrübeleriyle düzenleme isteği.",
+      "**Türk devlet geleneği**: önceki Türk devletlerinden devralınan idare tecrübesi.",
+      "**İçtihat durgunluğu**: “içtihat kapısı kapandı” kanaati yayıldı; boşluğu örf ve devlet adamlarının emirleri doldurdu.",
+      "**Mali, askeri, idari şartlar**: örfi vergiler, arazi düzeni, ağır ceza politikası.",
+      "**Takdir yetkisi** (hukuki zemin): **ta'zir** suçlarını ve yeni vergileri belirlemek devlet başkanına bırakılmıştır."
+     ]
     },
     {
      "t": "sema",
      "tip": "harita",
-     "ad": "Örfi hukukun alanı",
-     "merkez": "Kanunname",
+     "ad": "Altı sebep",
+     "merkez": "Örfi hukuk",
      "kol": [
       {
-       "b": "Teşkilat",
-       "x": "Devlet teşkilatı ve protokol"
+       "b": "Kamu hukuku",
+       "x": "gelişemedi"
       },
       {
-       "b": "Arazi",
-       "x": "Arazi rejimi"
+       "b": "Devlet adamları",
+       "x": "tercih etti"
       },
       {
-       "b": "Vergi",
-       "x": "Tahsil usulleri"
+       "b": "Türk geleneği",
+       "x": "devralındı"
       },
       {
-       "b": "Tazir",
-       "x": "Suç ve cezalar"
+       "b": "İçtihat",
+       "x": "durgunlaştı"
       },
       {
-       "b": "Ayrıntı",
-       "x": "Üniforma kuralı gibi"
+       "b": "Şartlar",
+       "x": "mali, askeri, idari"
+      },
+      {
+       "b": "Takdir",
+       "x": "ta'zir ve vergi"
       }
      ]
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Amaç** ikidir: **ehl-i örfü frenlemek** ve hukuki **boşluğu doldurmak**.",
-      "Meşruluk temeli **şer'i hukuktur**; bu yüzden şeriatın dışında sayılmaz.",
-      "Şer'i hukuka alternatif değildir, onu **değiştiremez**, ona **aykırı olamaz**.",
-      "Şer'i hukuk şartları söyleyip **cezayı söylemediğinde** kanun konabilir.",
-      "Metni **müftî-i kanun** veya **nişancı** hazırlar; uygunluk için **şeyhülislam fetvası** alınır."
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Şer'i ya da örfi her ihtilaf **aynı mahkemede** görülür. İslam hukuku her zaman **asli hukuktur**."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Örf-âdet: ümmetin güzel gördüğü şey, fer'i kaynak. Örfi hukuk: hükümdarın kuralı. İsim benzer, kurum farklı."
+    "Had ve kısas cezaları nassla (ayet ve hadis metniyle) bellidir; padişahın serbest alanı ta'zirdir.",
+    "İlk beşi ihtiyacı anlatır; altıncısı padişaha hukuki dayanak verir."
    ],
-   "kanca": "Boşluğu doldurur, şer'i bozmaz.",
-   "sinav": "“Örfi hukuk nedir? Şer'i hukukla ilişkisini açıklayınız.”",
+   "kanca": "Ka-De-Tü-İç-Şa-Ta: Kamu, Devlet adamı, Türk geleneği, İçtihat, Şartlar, Takdir.",
+   "sinav": "“Osmanlı'da örfi hukukun doğuş sebeplerini sayıp açıklayınız.”",
    "yokla": {
-    "q": "Örfi hukukun iki amacı?",
-    "c": "Ehl-i örfü frenlemek ve hukuki boşluğu doldurmak."
+    "q": "Padişahın kanun koymasının hukuki zemini nedir?",
+    "c": "Devlet başkanının takdir yetkisi: ta'zir suçları ve şer'i vergiler dışında yeni vergi."
    },
    "ayrinti": [
     {
-     "t": "tablo",
-     "bas": [
-      "",
-      "Şer'i hukuk",
-      "Örfi hukuk"
-     ],
-     "sat": [
-      [
-       "Oluşum",
-       "Müctehid içtihatları; devletten bağımsız",
-       "Padişah emir ve fermanları"
-      ],
-      [
-       "Öteki adları",
-       "Şer', şeriat",
-       "Örf-i padişahî, **siyaset-i sultanî**, yasağ-ı padişahî"
-      ],
-      [
-       "Vergide",
-       "Tekalif-i şer'iyye (zekat, öşür, haraç, cizye)",
-       "Tekalif-i örfiyye"
-      ],
-      [
-       "Yoğun olduğu alan",
-       "Özel hukuk: aile, miras, borçlar",
-       "Kamu hukuku: teşkilat, ceza, vergi, arazi"
-      ]
-     ]
+     "t": "p",
+     "x": "**Mali:** zekât, öşür, haraç, cizye giderlere yetmeyince örfi vergiler kondu."
     },
     {
      "t": "p",
-     "x": "Terim ilk kez **Fatih** döneminde, tarihçi **Tursun Bey**'de görülür. Örfi hukuk örf ve adet hukuku değil, **kanun hukukudur**: kuralı zorunlu kılan padişah iradesidir. Osmanlı'ya has da değildir: Cengiz Yasası, Timur Tüzükatı, Uzun Hasan kanunları."
+     "x": "**Arazi:** toprağın tek elde toplanmasını ya da küçük parçalara bölünmesini önleyip çiftçilere dağıtmak ve bu yapıyı korumak gerekti."
     },
     {
      "t": "p",
-     "x": "**Doğuş sebepleri**: (1) kamu hukukunun gelişmemişliği: Emevilerden sonra fiilî (_de facto_) yönetim, esas teşkilat ve idari yapının geri kalması; (2) devlet adamlarının tercihi; (3) Türk devlet geleneği; (4) **içtihat durgunluğu**; (5) mali, askeri, idari şartlar: örfi vergi, ağır ceza politikası, kürek cezası; (6) devlet başkanına tanınan **takdir yetkisi**."
+     "x": "**Ceza:** geniş ülkede asayiş ağır ceza politikası istedi; mali darlıkta para cezası, donanmada kürekçi gerekince kürek cezası ağırlık kazandı."
     },
     {
      "t": "p",
-     "x": "**İlişki rekabet değil uyumdur**; şer'i hukukla çatışmamasına özen gösterilir. Osman Gazi, ilk örfi vergi olan pazar vergisine (**baç**) önce karşı çıkmış, şer'e aykırı olmadığını anlayınca kabul etmiştir. Uyumu sağlayan mekanizmalar: şeyhülislam denetimi, medrese kökenli nişancılar, divandaki kazaskerler, ehl-i şer'in itirazı, tek mahkeme. Ebussuud: “Nâ meşru olan nesneye emr-i sultanî olmaz.”"
-    },
-    {
-     "t": "p",
-     "x": "Yine de tam uyum yoktur: tazir adı altında suç–ceza dengesini aşan ağır cezalar konabilmiştir. Özel hukukta da örfi kural vardır: nikahın kadı izniyle kıyılması, **miri arazinin mirasçılara intikali**."
+     "x": "Rey ekolünün (ehlü'r-re'y: akıl yürütmeyi çok kullanan hukukçular) farazi meselelere çözüm üretmesi bir süre yeni içtihat ihtiyacını azalttı. Kanunnamelerin önemli bir bölümü ceza ve vergi kurallarına ayrılmıştır."
     }
    ],
    "notlar": [
@@ -298,373 +345,82 @@
    ]
   },
   {
-   "id": "b2",
-   "ad": "Ehl-i şer, ehl-i örf; askeri, reaya",
-   "k": [
-    15
-   ],
-   "et": "not",
-   "onem": 2,
-   "oz": "Hükmü tespit edenle uygulayan ayrıdır; halk da idare eden ve edilen diye ayrılır.",
-   "blocks": [
-    {
-     "t": "sema",
-     "tip": "kars",
-     "ad": "Kim ne yapar?",
-     "sol": "Ehl-i şer",
-     "sag": "Ehl-i örf",
-     "sat": [
-      [
-       "Kimler?",
-       "Din, hukuk, ilim adamları",
-       "Vezir, vali, yeniçeri"
-      ],
-      [
-       "İş",
-       "Şer'i hükmü tayin ve tespit eder",
-       "Hükmü tatbik eder"
-      ],
-      [
-       "Araç",
-       "Bilgi",
-       "Otorite gücü"
-      ]
-     ]
-    },
-    {
-     "t": "sema",
-     "tip": "agac",
-     "ad": "Osmanlı halkı",
-     "kok": "Sosyal ayrım",
-     "dal": [
-      {
-       "b": "Askeri",
-       "x": "ordu değil: idare edenler",
-       "alt": [
-        "İdareciler",
-        "Patrikler"
-       ]
-      },
-      {
-       "b": "Reaya",
-       "x": "idare edilen halk",
-       "alt": [
-        "Müslüman",
-        "Gayrimüslim"
-       ]
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Ehl-i örf** gücü elinde tutar. **Örfi hukuk** bu gücü kurala bağlayıp **frenler**. **Askeri** sınıf yalnız ordu değildir; gayrimüslim cemaatin başı olan **patrikler** de askeri sayılır. **Reaya**ya hem Müslümanlar hem gayrimüslimler girer."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Askeri – reaya ayrımı din ayrımı değildir."
-   ],
-   "kanca": "Şer tespit eder, örf tatbik eder.",
-   "sinav": "“Ehl-i şer ile ehl-i örfü ayırınız.”",
-   "yokla": {
-    "q": "Patrik hangi sınıftadır?",
-    "c": "Askeri; çünkü bu sınıf orduyu değil idare edenleri anlatır."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "**Ehl-i şer' – ehl-i örf mücadelesi** iki hukuk arasında değil, **yürütme ile yargı arasındadır**. Ehl-i örf ağır ceza ister; ama suçluluğu kadı tespit eder. Bu yüzden kadıya hüccet (belge) için baskı yapar. XVI. yüzyıldan itibaren ehl-i şer' ağır basmaya başlar."
-    },
-    {
-     "t": "p",
-     "x": "İlke: “**kadı marifeti olmadan kimse cezalandırılmaz**.” Kanunname ve adaletnamelerde tekrarlanır. Kadı ile beylerbeyi arasında astlık-üstlük yoktur (_istiklal-i mehakim_: mahkemelerin bağımsızlığı)."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Kadının yardımcısı",
-      "İşi"
-     ],
-     "sat": [
-      [
-       "**Naib**",
-       "Belirli süre ya da iş için vekil. Uzaktaki kadılığa naib göndermek yozlaşmaya yol açtı"
-      ],
-      [
-       "**Şühûdü'l-hal** (udûlü'l-müslimîn)",
-       "Yargılamanın gözlemcisi 5-6 kişi; karara karışmaz, jüri değildir"
-      ],
-      [
-       "**Kassam**",
-       "Terekeyi taksim eder"
-      ],
-      [
-       "**Katip**",
-       "Kararı sak usulüne göre yazar"
-      ]
-     ]
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Kadılık süresi**: XVI. yüzyılda 3, sonra 2 yıl, XVII. yüzyıl sonunda **1 yıl** (büyük kadılık: mevleviyet). Gerekçe: tarafsızlık, ilimden kopmama, kadro yetersizliği. Boşta bekleme süresi (zaman-ı infisal) süistimale yol açtı.",
-      "Kadının **idari işleri**: narh (azami fiyat; yardımcısı muhtesib, ihtisab ağası), vakıf ve tımar denetimi, seferde lojistik, noterlik ve nüfus benzeri işler. Geçimi **harçlardandır**.",
-      "Yargı ile yürütme, yargı fonksiyonunu üstlenen kişide birleşmiştir; Tanzimat'tan sonra ayrılır.",
-      "Yargı esasen **tek derecelidir**. Vekalet vardır, avukatlık kurumu yoktur."
-     ]
-    }
-   ],
-   "notlar": [
-    {
-     "p": "thl-b3",
-     "ad": "Osmanlı hukukunun yapısı"
-    }
-   ]
-  },
-  {
-   "id": "b3",
-   "ad": "İstisnai tatbikatlar",
-   "k": [
-    16
-   ],
-   "et": "not",
-   "onem": 3,
-   "oz": "Cemaatler, ecnebiler ve mahalli hukuk; üçü de şer'i ve örfi hukukun yanında yaşar.",
-   "blocks": [
-    {
-     "t": "tablo",
-     "bas": [
-      "",
-      "Kim / ne?",
-      "Kural"
-     ],
-     "sat": [
-      [
-       "**Cemaatler**",
-       "**Zimmiler**: gayrimüslim vatandaş",
-       "Kendi meselesini **hakem** sıfatıyla **ruhani meclise** götürebilir; orada kendi dini hükmü uygulanır"
-      ],
-      [
-       "**Ecnebiler**",
-       "İzinle gelen yabancı",
-       "Zimmiyle aynı statü; anlaşma varsa ona göre. Kendi aralarında **konsoloslukta**, kendi hukukuyla"
-      ],
-      [
-       "**Mahalli hukuk**",
-       "Fethedilen beldenin yerel kanunu",
-       "Şer'i hukuka **aykırı değilse** ilga edilmez (kaldırılmaz); bir kısmı yazısız örf"
-      ]
-     ]
-    },
-    {
-     "t": "sema",
-     "tip": "karar",
-     "ad": "Zimmi davasına kim bakar?",
-     "adim": [
-      {
-       "s": "İki taraf da zimmi mi?",
-       "e": "devam",
-       "h": "İslam mahkemesi"
-      },
-      {
-       "s": "Dava ceza dışı mı?",
-       "e": "devam",
-       "h": "İslam mahkemesi"
-      },
-      {
-       "s": "İki taraf da razı mı?",
-       "e": "Ruhani meclis bakabilir",
-       "h": "İslam mahkemesi"
-      }
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Şarap içen **gayrimüslime** ceza verilmez. Mahalli hukukun korunması, halkın yabancı bir hukukla baş başa kalmasını önler."
-    },
-    {
-     "t": "p",
-     "x": "Formül: Osmanlı hukuku = şer'i + örfi + mahalli + ecnebi + cemaat."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Zimmi gayrimüslim vatandaştır (Ortodoks, Ermeni, Yahudi); ecnebi izinle gelen yabancıdır.",
-    "Kapsamlı not: konsolosluk yargısı 1535'te Fransa'ya verilen kapitülasyonla başlar."
-   ],
-   "kanca": "Razı, zimmi, ceza değil.",
-   "sinav": "Olay: iki zimmi, sonra bir Müslüman davacı; yetkili merci değişir mi?",
-   "yokla": {
-    "q": "Ruhani meclis için üç şart?",
-    "c": "Taraflar razı, ikisi de zimmi, dava ceza dışı."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "Genel prensip **mülkiliktir**: ülkedeki herkese İslam hukuku uygulanır. Hukuki ve kazai otonomi istisnadır; dayanağı din ve vicdan hürriyetidir: “Onlara ve din olarak benimsediklerine **dokunmamakla emrolunduk**.”"
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Kapsam zamanla daraldı**: ceza alanından medeni hukuka, oradan **ahval-i şahsiyeye** (nikah, boşanma, miras, vasiyet).",
-      "**Niteliği**: cemaat mahkemesi mecburi kaza değildir, bir nevi hakemdir. Zimmi isterse şer'iyye mahkemesine gider.",
-      "Şer'iyye bu başvuruyu kabul etmek **zorunda mı**? Hanefiler: evet. Maliki ve Hanbeliler: mahkeme muhayyerdir."
-     ]
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Dava",
-      "Yetkili merci"
-     ],
-     "sat": [
-      [
-       "Müstemenlerin kendi davası",
-       "Konsolosluk mahkemesi (1535'ten sonra)"
-      ],
-      [
-       "Gayrimüslim din adamının ceza davası",
-       "Divan-ı Hümayun"
-      ],
-      [
-       "Diğer gayrimüslimlerin ceza davası",
-       "Şer'iyye mahkemesi"
-      ],
-      [
-       "Askeri sınıfın bazı davaları",
-       "Kazaskerler"
-      ],
-      [
-       "Beytülmale kalan terekeden 3000 akçeden fazla alacak",
-       "İstanbul / Divan"
-      ],
-      [
-       "Su hakları",
-       "Eyüp mahkemesi"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Müstemen ile Osmanlı tebaası arasında kural olarak **Osmanlı mahkemesi** yetkilidir. Kapitülasyonlar 1914'te tek taraflı kaldırıldı, Batılılar kabul etmedi. **Lozan** cemaat ve konsolosluk mahkemelerinin kaza yetkisine son verdi; karşılığında hukuk reformu taahhüt edildi, sonra Batı hukukunun toptan resepsiyonuna (alınmasına) gidildi. Gayrimüslim azınlıklar da hukuki imtiyazlarından vazgeçti."
-    }
-   ],
-   "notlar": [
-    {
-     "p": "thl-b3",
-     "ad": "Osmanlı hukukunun yapısı"
-    },
-    {
-     "p": "thl-b5",
-     "ad": "Gayrimüslimler"
-    }
-   ]
-  },
-  {
-   "id": "b4",
-   "ad": "Fıkıh ve fetva kitapları",
+   "id": "b6",
+   "ad": "Kanunname neden hazırlandı? Kanun hakimiyeti",
    "k": [
     17
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Kadı önce Hanefi fıkıh kitaplarına, orada bulamazsa fetva kitaplarına bakar.",
+   "oz": "Amaç adalet ve kanun hakimiyetidir: kural belli olsun, görevli de halk da onu bilsin.",
    "blocks": [
     {
+     "t": "p",
+     "x": "Padişahlar kanun koyup topladı; çünkü **adalet ve kanun hakimiyeti** istiyorlardı. **Kabusname** (XI. yüzyıl) bunu zincirle anlatır: hükümdar askerle, asker altınla güçlenir; altın bayındırlıkla, bayındırlık **adaletle** gelir."
+    },
+    {
+     "t": "p",
+     "x": "Hedef halktan çok **kamu görevlileri**dir. **Ehl-i örf**ün keyfi ceza vermesi, dilediği vergiyi koyması ve **cerime** (para cezası) toplaması engellenmek istenir."
+    },
+    {
+     "t": "p",
+     "x": "**En önemli sebep:** kurallar **belirgin** olsun ve hem görevliler hem halk tarafından **bilinsin**; uygulama kanun içinde kalsın."
+    },
+    {
      "t": "sema",
-     "tip": "akis",
-     "ad": "Kadı nereye bakar?",
-     "adim": [
+     "tip": "agac",
+     "ad": "Kanunname ne işe yarar?",
+     "kok": "Kanun hakimiyeti",
+     "dal": [
       {
-       "b": "Hanefi fıkıh kitabı",
-       "x": "önce"
+       "b": "Belirginlik",
+       "x": "kural açıkça yazılır"
       },
       {
-       "b": "Fetva kitabı",
-       "x": "bulamazsa"
+       "b": "Sınır",
+       "x": "ehl-i örfün keyfiliği durur"
       },
       {
-       "b": "Kanunname",
-       "x": "örfi alanda"
+       "b": "Bilgi",
+       "x": "halk hakkını arar"
       },
       {
-       "b": "Şer'iyye sicili",
-       "x": "hüküm yazılır"
+       "b": "Denetim",
+       "x": "kadı izler, merkeze bildirir"
       }
      ]
     },
     {
-     "t": "tablo",
-     "bas": [
-      "",
-      "Fıkıh kitapları",
-      "Fetva kitapları"
-     ],
-     "sat": [
-      [
-       "Ne?",
-       "Mezhebin **en sahih** hükümlerinin özeti; bugünkü **kanun metni** yerinde",
-       "**Soru-cevap**; rastlanan meseleler"
-      ],
-      [
-       "Bilgi",
-       "Molla Hüsrev'in **_Dürerü'l-hükkâm_**'ı en önemlisi; zor anlaşıldığı için yerini **_Mülteka_** aldı",
-       "Fetvaya uyulmazsa kadının hükmü **bozulur**"
-      ]
-     ]
-    },
-    {
      "t": "p",
-     "x": "Kapsamlı nota göre Dürer **Fatih** devrinden, İbrahim el-Halebi'nin Mülteka'sı **Kanuni** devrinden itibaren esas alındı."
+     "x": "Halk da kanunname ister: **Kefalonya** halkı vergi memurlarından şikâyet edip istemiş, **II. Bayezid** döneminde gönderilmiştir. **Semendire Eflakları** kanunnamesi de sancakbeyleri ve voyvodalardan şikâyet üzerine çıkmıştır."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Fetva kendi başına bağlayıcı değildir (3. durak); burada fetva kitabındaki yerleşik çözüme aykırı hükmün bozulduğu anlatılır."
+    "Kanunname önce halkı uydurmak için değil, görevliyi kurala bağlamak için hazırlanır."
    ],
-   "kanca": "FFKS: Fıkıh, Fetva, Kanunname, Sicil.",
-   "sinav": "“Osmanlı kadısının başvurduğu kaynakları sırasıyla yazınız.”",
+   "kanca": "Kural belli, görevli bağlı, halk bilgili, kadı bekçi.",
+   "sinav": "“Osmanlı'da kanunnameler hangi amaçla hazırlanmıştır?”",
    "yokla": {
-    "q": "Dürer'in yerini neden Mülteka aldı?",
-    "c": "Dürer zor anlaşılıyordu."
+    "q": "Kanunnameler daha çok kimi kurala uydurmak ister?",
+    "c": "Kamu görevlilerini (ehl-i örf)."
    },
    "ayrinti": [
     {
      "t": "p",
-     "x": "Mecelle'ye kadar şer'i alanda **resmi yürürlük kaynağı** yoktu; kitaplar **bilgi kaynağıydı**. Kitaba göre ilk dönemde resmi tedvinin olmaması müsbettir (olumlu): erken tedvin gelişmeyi engellerdi. Kaynaklar kendine has sistematiğiyle kullanışlıydı; dağınıklıktan söz edilemez. Kadılar dayandıkları kaynağı genellikle **açıkça belirtmezdi**."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Dönem",
-      "Başvuru kitabı"
-     ],
-     "sat": [
-      [
-       "Fatih'e kadar",
-       "Merginânî _el-Hidaye_, Nesefî _Kenzü'd-Dekaik_, Kudûrî _el-Muhtasar_, _el-Vikaye_"
-      ],
-      [
-       "Fatih'ten itibaren",
-       "Molla Hüsrev, **_Dürerü'l-Hükkam_** (Gürer'in şerhi)"
-      ],
-      [
-       "Kanuni'den itibaren",
-       "İbrahim el-Halebi, **_Mültekâ'l-Ebhur_**"
-      ]
-     ]
+     "x": "Adalet için iki tedbir öne çıkar: hükümdarın bizzat yargılaması ya da şikâyet dinlemesi (Büyük Selçuklu'da sultan haftada iki gün dinlerdi) ve kuralların tespit edilip halka duyurulması."
     },
     {
      "t": "p",
-     "x": "Son iki eser adeta kanun mecmuası gibi hizmet gördü."
+     "x": "Açık ifadeler: II. Selim dönemi Biga sancağı kanunnamesi kanunun bilinmesi için defterin başına yazılmasını ister. 1502 Bursa İhtisab Kanunnamesi gerektiğinde başvurmak üzere derlendiğini söyler."
     },
     {
      "t": "p",
-     "x": "**Fetva mecmuaları**: Ebussuud fetvaları, Fetava-yı Ali Efendi, Fetava-yı Feyziyye, Behçetü'l-Fetava, Neticetü'l-Fetava. Kadı, kararı Divan'dan dönmesin diye de şeyhülislam fetvasına dayanmak isterdi."
+     "x": "II. Bayezid dönemine ait bir kanunname, kadılara görevlileri izleyip uymayanı merkeze bildirmeyi emreder; bildirmezlerse kadılar sorumlu tutulur."
     },
     {
      "t": "p",
-     "x": "Kitabın genel tespiti: Osmanlı hukuku esas itibariyle İslam hukukudur; önceki Türk ve İslam devletlerinden devralınmış, altı asırda ilavelerle gelişmiştir. Diğer İslam devletleriyle paralellik hep sürmüştür."
+     "x": "İslam hukuk çevrelerinde bu ihtiyaç şahısların yazdığı fıkıh kitaplarıyla karşılanmıştı; örfi hukukta kanunnameler karşıladı."
     }
    ],
    "notlar": [
@@ -676,122 +432,81 @@
   },
   {
    "id": "b5",
-   "ad": "Kanunname ve sicil",
+   "ad": "Kanun nasıl doğar, ne kadar yaşar?",
    "k": [
     17
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Kanunname padişahtan başlayıp padişahta biter; sicil kadının defteridir.",
+   "oz": "Divan ve nişancı şekillendirir, padişah tasdik eder; kanun padişahın ömrüyle sınırlıdır.",
    "blocks": [
     {
      "t": "sema",
      "tip": "akis",
-     "ad": "Kanunnamenin yolu",
+     "ad": "Örfi kanunun yolu",
      "adim": [
       {
-       "b": "Padişah",
-       "x": "emreder"
+       "b": "Divan-ı Hümayun",
+       "x": "görüşülür"
       },
       {
        "b": "Nişancı",
-       "x": "hazırlar"
-      },
-      {
-       "b": "Şeyhülislam",
-       "x": "şeriata uygunluğu kabul eder"
-      },
-      {
-       "b": "Divan",
-       "x": "görüşür"
+       "x": "kuralı şekillendirir"
       },
       {
        "b": "Padişah",
-       "x": "arz edilir"
+       "x": "tasdik eder"
+      },
+      {
+       "b": "Yürürlük",
+       "x": "padişahın ömrü boyunca"
       }
      ]
     },
     {
-     "t": "tablo",
-     "bas": [
-      "Tür",
-      "Kapsam",
-      "İçerik"
-     ],
-     "sat": [
-      [
-       "**Umumi**",
-       "Bütün ülke, bütün **tebaa** (uyruklar)",
-       "Cezalar, arazi ve vergi rejimi, askeri ve idari teşkilat"
-      ],
-      [
-       "**Hususi**",
-       "Memleketin **bir kısmı**",
-       "Mahalli arazi ve vergi rejimi"
-      ],
-      [
-       "**Muayyen hususta**",
-       "**Ferman, nişan** şeklinde",
-       "Maden, tuzla, para tedavülü"
-      ]
-     ]
+     "t": "p",
+     "x": "Tecrübeli devlet adamlarından oluşan Divan ve özellikle örfi hukuktan sorumlu **nişancı** (**müftî-i kanun**) rol oynar. Esaslar **padişahın tasdikiyle** kanun olur."
     },
     {
      "t": "p",
-     "x": "**Şer'iyye sicili**: kadının gördüğü bütün davaların hükmünü **en az 2 şahitle** yazdığı defter. Merkezden gelen hüküm, kanunname ve **fermanlar** da buraya kaydedilir. Notta **istisnai kaynak** diye geçer."
+     "x": "Süre esas olarak **padişahın hayatıyla** sınırlıdır: yeni padişah, yürümesini istediği kanun ve imtiyazları **yeniler**."
+    },
+    {
+     "t": "p",
+     "x": "Hükümdarın koyduğu esasların **genel kanunname** halinde toplanması bilindiği kadarıyla ilk kez Osmanlı'da görülür. Resmi genel kanunnameler: **Fatih, II. Bayezid, Yavuz, Kanuni**. Resmi nüshası günümüze gelenler: **II. Bayezid ve Kanuni**."
+    },
+    {
+     "t": "p",
+     "x": "**Tanzimat'a kadar** bir hukuk dalının bütününü kapsayan kanunlaştırma yoktur. Sebepler: örfi alan sürekli değişime açıktı; kısmi tedvinler (derlemeler) acil ihtiyacı giderdi; XVI. yüzyıldan sonra bunu yapacak çok hukukçu yetişmedi."
+    },
+    {
+     "t": "p",
+     "x": "Kısaca üç grup: **belli konuda** (ferman, berat), **sancak (liva)** ve **genel** kanunname. Gruplar ve şer'iyye sicili 4c durağında."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Hazırlayan nişancı, uygunluğu kabul eden şeyhülislam; ikisini yer değiştirme."
+    "Müftî-i kanun bir müftü değil, **nişancı**nın unvanıdır.",
+    "Şer'i hüküm padişah değişince değişmez; örfi kanun yenilenmek ister."
    ],
-   "kanca": "Padişah, Nişancı, Şeyhülislam, Divan, Padişah.",
-   "sinav": "“Kanunname nasıl hazırlanır, kaç türdür?”",
+   "kanca": "Divan görüşür, nişancı yazar, padişah onaylar, ölünce yenilenir.",
+   "sinav": "“Resmi genel kanunname hangi padişahlar döneminde hazırlanmıştır? Nüshası ulaşanlar hangileridir?”",
    "yokla": {
-    "q": "Üç kanunname türü?",
-    "c": "Umumi, hususi, muayyen hususta."
+    "q": "Örfi kanunun yürürlük süresi neyle sınırlıdır?",
+    "c": "Koyan padişahın hayatıyla; yeni padişah yeniler."
    },
    "ayrinti": [
     {
      "t": "p",
-     "x": "Kanunnameyi hazırlayan çevre, yıllarca tecrübe kazanmış devlet adamlarından oluşan Divan ve nişancılardır. Kanun esasen **koyan padişahın hayatıyla sınırlıdır**; her padişahta yenilenir."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Kapsamlı notun üçlüsü",
-      "Örnek"
-     ],
-     "sat": [
-      [
-       "Belli konuda hüküm",
-       "Ferman, berat"
-      ],
-      [
-       "**Liva (sancak) kanunları**",
-       "Arazi ve vergi; tahrir (sayım) defterinin başına yazılır"
-      ],
-      [
-       "**Genel kanunnameler**",
-       "Fatih, II. Bayezid, Yavuz, Kanuni; ilk örneği Fatih'e bağlanır"
-      ]
-     ]
+     "x": "Arazi ve vergide tek kanun yerine her bölgenin şartına uygun **liva kanunları** yapıldı ve o bölgenin tahrir (arazi ve vergi tespit) defterinin başına yazıldı."
     },
     {
      "t": "p",
-     "x": "**Neden kanunname?** En çok kamu görevlilerinin (ehl-i örf) keyfi ceza, vergi ve cerime (para cezası) toplamasını önlemek için: bugünkü dille **kanun hakimiyeti**. Kefalonya halkı memurlardan şikâyet edip kanunname istemiştir; Semendire Eflakları kanunnamesi de şikâyet üzerine çıkmıştır. XI. yüzyılda _Kabusname_ aynı fikri adalet zinciriyle anlatır."
+     "x": "Özel tedvin yapanlar: Tevkiî Abdurrahman Paşa, Sofyalı Ali Çavuş, Aynî Ali Efendi, Hezarfen Hüseyin Efendi. Resmen çıkmış kanunları topladıkları için kadılara kolaylık sağladılar."
     },
     {
      "t": "p",
-     "x": "Tanzimat'a kadar bir hukuk dalının bütününü kapsayan kanunlaştırma yoktur."
-    },
-    {
-     "t": "p",
-     "x": "**Sicil**: ilk örnekler Emeviler döneminde Mısır'dadır (kadı Süleym b. Itr). Amaç hükmü ve evlenme, satış, vakıf gibi işlemleri ispattır. Görevi biten kadı defteri götüremez."
-    },
-    {
-     "t": "p",
-     "x": "**Denetim**: Sistematik bir **temyiz usulü yoktur**; Divan bazen temyiz mahkemesi gibi davranır. Şikâyetin çok olduğu yere **mehayif müfettişi** (özel kadı) gönderilir. Asıl yargı mercii şer'iyye mahkemeleridir; paşa divanları, lonca, nakibü'l-eşraf ve muhtesipler sınırlı yetkilidir."
+     "x": "İnalcık'a dayanan bir nota göre bu biçimde tedvin edilmiş kanunname yayımlayan ilk İslam hükümdarının Fatih olduğu söylenir."
     }
    ],
    "notlar": [
@@ -800,149 +515,533 @@
      "ad": "Osmanlı hukukunun yapısı"
     }
    ]
+  },
+  {
+   "id": "b8",
+   "ad": "Şer'i ve örfi hukuk: uyum mu, çatışma mı?",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İlişki rekabet değil uyumdur; ama uyum her zaman tam değildir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Örfi hukuk şer'i hükmü **kaldırmak ya da değiştirmek** iddiasında değildir. Ya şer'i hukukun tanıdığı yetkiyle ya da onun **düzenlemediği alanda** hüküm koyar."
+    },
+    {
+     "t": "p",
+     "x": "Örnek: **Osman Gazi**, ilk örfi vergi olan pazar vergisine (**bac**) karşı çıkmış, şer'i esaslara aykırı olmadığını anlayınca kabul etmiştir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Aşama",
+      "Uyumu sağlayan"
+     ],
+     "sat": [
+      [
+       "Hazırlık",
+       "**Nişancılar** XVI. yüzyıla kadar hemen hep medrese kökenli; Divan'da **iki kazasker**"
+      ],
+      [
+       "Uygulama",
+       "**Ehl-i şer'**in itirazı; örfi hukukun da **şer'iyye mahkemesinde** uygulanması; şer' ve kanunun **birlikte** anılması"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Şeyhülislam denetimi var mıydı? Görüş ayrılığı:** Hammer, D'Ohsson, Gibb ve Bowen'ın aktardığı rivayete göre vardı; kimi araştırmacılar reddeder. Yazara göre tamamen **ihtimal dışı değildir**."
+    },
+    {
+     "t": "p",
+     "x": "**Ebussuud**, müstemenlerin (izinle gelen yabancıların) şahitliğinin kabulüne karşı çıktı: “**Nâ meşru olan nesneye emr-i sultanî olmaz.**”"
+    },
+    {
+     "t": "p",
+     "x": "**Tam uyum yoktu**: özellikle cezada ta'zir adı altında suç ve ceza dengesini gözetmeyen ağır cezalar kondu. Uygunluk bazen yalnız **şeklen** sağlandı."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Denetim kesin bilgi değil, **tartışmalı** bir rivayettir; “her kanunname şeyhülislamdan geçerdi” yazma."
+   ],
+   "kanca": "Hazırlıkta nişancı ve kazasker, uygulamada ehl-i şer' ve tek mahkeme.",
+   "sinav": "“Şer'i ve örfi hukukun birbiriyle ilişkisini açıklayınız.”",
+   "yokla": {
+    "q": "Hazırlık aşamasındaki iki uyum mekanizması?",
+    "c": "Medrese kökenli nişancılar ve Divan'daki Rumeli ile Anadolu kazaskerleri."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Yazarın delilleri: bazı hatt-ı hümayunlar şeyhülislam görüşünü gerekli sayar; Arazi Kanunnamesi ve Mecelle şeyhülislamlığa gönderilmiştir; 1809 tarihli bir telhiste padişah, firarilerin siyaseten idamında fermandan önce fetva ister."
+    },
+    {
+     "t": "p",
+     "x": "XVI. yüzyıldan sonra ehl-i şer' güçlenince bazı kanunname maddeleri şer'i hukuka uymadığı için değiştirildi: “emr-i şer' muteberdir, kanunu yoktur.”"
+    },
+    {
+     "t": "p",
+     "x": "977/1569 tarihli Ağrıboz Livası Kanunu “şer'-i şerif ve kanun-ı münife” uyularak vergi alınmasından söz eder."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "ad": "Hangi alanda hangisi ağır basar?",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kesin sınır yoktur; özel hukukta şer'i hukuk hakimdir, kamu hukukunda örfi hukukun payı artar.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İki hukuk alanları paylaşmış değildir; **hemen her sahada yan yana** durur. Yalnız belli alanlarda yoğunlaşırlar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Alan",
+      "Ağırlık",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "Şahıs, aile, miras",
+       "**Şer'i**",
+       "Nikâhın kadı izniyle kıyılması örfidir"
+      ],
+      [
+       "Eşya, borçlar, ticaret",
+       "**Şer'i**",
+       "Vakıf ve miri arazi kuralları örfidir"
+      ],
+      [
+       "Esas teşkilat, idare",
+       "**Örfi** payı büyük",
+       "Türk geleneği ile İslami mirasın sentezi"
+      ],
+      [
+       "Ceza",
+       "Şer'i + örfi",
+       "**Had ve kısas** şer'i; **ta'zir** örfi"
+      ],
+      [
+       "Vergi",
+       "Şer'i + örfi",
+       "**Tekalif-i şer'iyye** ve **tekalif-i örfiyye**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Özel hukukta örfi örnekler: nikâhın mahkemece ya da **kadı izniyle** din adamınca kıyılması; **icareteynli ve mukataalı vakıfların** tasarruf ve intikali; **miri arazinin** mutasarrıfın (kullananın) mirasçılarına geçmesi ve başkasına devri."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "“Özel hukuk şer'i, kamu hukuku örfi” diye kesin ayırma; ikisinde de iki hukuk vardır."
+   ],
+   "kanca": "Evde şer'i ağır, devlette örfi payı büyür.",
+   "sinav": "“Şer'i ve örfi hukukun sahalarını örneklerle açıklayınız.”",
+   "yokla": {
+    "q": "Cezada şer'i ve örfi hukuk nasıl paylaşır?",
+    "c": "Had ve kısas şer'i; ta'zir alanında örfi ceza hukuku."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Vergide şer'i vergiler sayıca sınırlıdır (zekât, öşür, haraç, cizye). Yeni kaynak ihtiyacı çok sayıda örfi vergi doğurmuştur."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Ehl-i şer', ehl-i örf ve askeri",
+   "k": [
+    15
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Aralarındaki mücadele iki hukukun değil, yargı ile yürütmenin mücadelesidir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Kim kimdir?",
+     "sol": "Ehl-i şer'",
+     "sag": "Ehl-i örf",
+     "sat": [
+      [
+       "Kimin temsilcisi?",
+       "Şer'i hukuk",
+       "Örfi hukuk"
+      ],
+      [
+       "Kimler?",
+       "Şeyhülislam, kadı, müftü",
+       "Beylerbeyi, sancakbeyi, subaşı, sipahi"
+      ],
+      [
+       "Güç alanı",
+       "Yargı",
+       "Yürütme"
+      ],
+      [
+       "İstediği",
+       "İcraat hukuk içinde kalsın",
+       "Ağır örfi ceza, serbest hareket"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "İki grup sürekli çekişti; **XVI. yüzyıldan itibaren ehl-i şer' ağır basmaya başladı**. Yazara göre bu, iki hukuk sistemi arasında değil, **yargı ile yürütme** arasındadır."
+    },
+    {
+     "t": "p",
+     "x": "**Mekanizma:** suç kadı tarafından sabit olmadan ehl-i örf ceza veremez. Bu yüzden istediği **hüccet** (kadının hüküm belgesi) için kadıya **baskı** yapar; kadı gücü yettiğince direnir."
+    },
+    {
+     "t": "p",
+     "x": "Kanunname ve **adaletname**ler aynı şeyi tekrarlar: **kadı marifeti** (kadı kararı) olmadan kimse cezalandırılmaz ve salıverilmez."
+    },
+    {
+     "t": "p",
+     "x": "**Askeri**: yalnız ordu değil, **ücretini devlet hazinesinden alan bütün kamu görevlileri**."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Bu çekişmeyi “şeriat ile kanun çatışması” diye yazma; yetki mücadelesidir."
+   ],
+   "kanca": "Kadı hükmeder, ehl-i örf yakalar ve uygular.",
+   "sinav": "“Ehl-i şer' ile ehl-i örf arasındaki mücadelenin yazara göre gerçek mahiyeti nedir?”",
+   "yokla": {
+    "q": "Ehl-i örf kadıdan neden hüccet ister?",
+    "c": "Çünkü suç kadı tarafından sabit olmadan ceza veremez."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Sipahilerin suçluları kadı kararı olmadan cezalandırdığı ya da para karşılığı saldığı olurdu. Adaletnamelerin bunu ısrarla işlemesi ihlallerin sürdüğünü gösterir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Kadı hükmü nereden bulur? Kısa bakış",
+   "k": [
+    17
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Fıkıh kitapları, fetva mecmuaları, kanunnameler ve şer'iyye sicilleri.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Dört kaynak",
+     "kok": "Kadının kaynakları",
+     "dal": [
+      {
+       "b": "Fıkıh kitapları",
+       "x": "Dürer, sonra Mülteka"
+      },
+      {
+       "b": "Fetva mecmuaları",
+       "x": "soru ve cevap"
+      },
+      {
+       "b": "Kanunnameler",
+       "x": "örfi alan"
+      },
+      {
+       "b": "Şer'iyye sicili",
+       "x": "ferman ve hükümler"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Şer'i hukukta **Mecelle**'ye kadar resmi **tedvin** (kuralları toplu metne dökme) yoktur; örfi alanda ise resmi kanunnameler hazırlanmıştır. Bu, **dağınıklık** demek değildir: kadı aradığını düzenli kitaplardan ve kısa kanunnamelerden kolayca bulurdu."
+    },
+    {
+     "t": "p",
+     "x": "Şer'i alanda en dikkat çeken kitaplar: **Fatih** devrinden itibaren **Molla Hüsrev**'in **_Dürer_**'i; **Kanuni** devrinden itibaren **İbrahim el-Halebi**'nin **_Mülteka_**'sı."
+    },
+    {
+     "t": "p",
+     "x": "**Bilgi kaynağı** yol gösterir ama kendiliğinden bağlamaz. **Yürürlük kaynağı** uygulanması zorunlu kuralı taşır. Ayrıntı 4c durağındadır."
+    },
+    {
+     "t": "p",
+     "x": "Kadılar dayandıkları kaynağı kararda çoğu zaman yazmaz. Fetva mecmualarına ise hem sık karşılaşılan meseleler için hem de kararın Divan'dan dönmemesi için başvururlardı."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Fıkıh kitabı bilgi kaynağıdır; kanunname örfi alanda yürürlük kaynağıdır."
+   ],
+   "kanca": "Fı-Fe-Ka-Si: Fıkıh, Fetva, Kanunname, Sicil.",
+   "sinav": "",
+   "yokla": {
+    "q": "Kanuni devrinden itibaren Dürer'in yerini hangi kitap aldı?",
+    "c": "İbrahim el-Halebi'nin Mülteka'sı."
+   },
+   "ayrinti": [],
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Herkes aynı kadıya mı gider? Özel durumlar",
+   "k": [
+    16
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Asıl merci şer'iyye mahkemesidir; yabancıların ve gayrimüslimlerin bazı davaları başka yerde görülür.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Asıl ilke **mülkilik**tir: ülkede yaşayan herkese İslam hukuku şer'iyye mahkemesinde uygulanır. **Zimmi**lere (gayrimüslim tebaaya) din ve vicdan hürriyeti gereği kendi uyuşmazlıkları genelde bırakılmıştır."
+    },
+    {
+     "t": "p",
+     "x": "Kadının yargı yetkisi yer, zaman ve konu bakımından sınırlanabilir (**tahsis**). Bazı davaların başka mercie bırakılması bu imkâna dayanır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dava",
+      "Nerede?"
+     ],
+     "sat": [
+      [
+       "Gayrimüslimlerin kendi aralarındaki bir kısım hukuk davaları",
+       "**Cemaat mahkemesi**"
+      ],
+      [
+       "Ruhani reis olmayan gayrimüslimin ceza davası",
+       "**Şer'iyye mahkemesi**"
+      ],
+      [
+       "Ruhani reisle ilgili ceza davası",
+       "**Divan-ı Hümayun**"
+      ],
+      [
+       "**Müstemen** (izinle gelen yabancı) davası",
+       "Kapitülasyon gereği **konsolosluk**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Fethedilen ülkelerin hukuki örf ve adetleri hemen kaldırılmadı; **belli bir süre** yürürlükte bırakılıp zamanla Osmanlı hukukuyla **bütünleştirildi**."
+    },
+    {
+     "t": "p",
+     "x": "Gayrimüslimler konusu ayrıca işlenir ve bu kampın vize kapsamında değildir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Zimmi Osmanlı tebaasıdır; müstemen Osmanlı tebaası olmayan yabancıdır."
+   ],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Ruhani reisin ceza davasına kim bakar?",
+    "c": "Divan-ı Hümayun."
+   },
+   "notlar": [
+    {
+     "p": "thl-b3",
+     "ad": "Osmanlı hukukunun yapısı"
+    },
+    {
+     "p": "thl-b5",
+     "ad": "Gayrimüslimler"
+    }
+   ]
   }
  ],
  "hap": [
   {
    "id": "h1",
    "tur": "not",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · 2.3 § 2 Yargı görevleri",
    "b": "b3",
-   "baslik": "Bıçaklı kavga",
-   "olay": "Ortodoks iki Osmanlı vatandaşı, Yorgo ile Niko, bir alacak yüzünden anlaşamaz. İkisi de davayı ruhani meclise götürmek ister. Dava sürerken Yorgo, Niko'yu yaralar.",
+   "baslik": "Alacak ve yaralama",
+   "olay": "Ortodoks iki Osmanlı tebaası, Yorgo ile Niko, bir alacak yüzünden anlaşamaz. Sonra Yorgo, Niko'yu yaralar.",
    "sorular": [
     {
-     "s": "Alacak davasına ruhani meclis bakabilir mi?",
-     "kural": "Taraflar razı, ikisi de zimmi ve dava ceza dışıysa ruhani meclis hakem sıfatıyla bakar.",
-     "uygula": "Üç şart da vardır.",
-     "sonuc": "Bakabilir; kendi dini hükümlerini uygular.",
+     "s": "Alacak davası cemaat mahkemesinde görülebilir mi?",
+     "kural": "Gayrimüslimlerin **kendi aralarındaki** bir kısım hukuk davaları cemaat mahkemelerine bırakılmıştır.",
+     "uygula": "İki taraf da zimmidir, dava alacak davasıdır.",
+     "sonuc": "Cemaat mahkemesinde görülebilir.",
      "dikkat": ""
     },
     {
      "s": "Yaralama davasına kim bakar?",
-     "kural": "Ceza davasında yetkili merci İslam mahkemesidir.",
-     "uygula": "Yaralama ceza davasıdır.",
-     "sonuc": "İslam mahkemesi, şer'i hukuku uygulayarak bakar.",
-     "dikkat": "Taraflardan biri Müslüman olsaydı ya da razı olmasaydı alacak davası da İslam mahkemesine giderdi."
+     "kural": "Ruhani reis olmayan gayrimüslimlerin ceza davalarına **şer'iyye mahkemesi** bakar.",
+     "uygula": "Yorgo ruhani reis değildir.",
+     "sonuc": "Kadı bakar.",
+     "dikkat": "Fail ruhani reis olsaydı **Divan-ı Hümayun** yetkili olurdu."
     }
    ],
-   "akil": "Razı + zimmi + ceza değil."
+   "akil": "Kendi aralarında hukuk: cemaat olabilir. Ceza: kadı.",
+   "yeni": 1
   },
   {
    "id": "h2",
    "tur": "not",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · 2.3 § 2 Yargı görevleri",
    "b": "b3",
-   "baslik": "Şarap içen zimmi, yabancı tüccarlar",
-   "olay": "Bir Ermeni vatandaş evinde şarap içer. Aynı günlerde izinle gelmiş iki Fransız tüccar kendi aralarında bir mal davasına tutuşur.",
+   "baslik": "Yabancı tüccarlar ve su kavgası",
+   "olay": "İzinle gelmiş yabancı (müstemen) bir tüccarın davası gündeme gelir. Aynı günlerde İstanbul'da iki komşu bir su hakkı yüzünden davalıktır.",
    "sorular": [
     {
-     "s": "Şarap içen zimmiye ceza verilir mi?",
-     "kural": "Dininin izin verdiği şaraptan dolayı gayrimüslime ceza verilmez.",
-     "uygula": "Fail zimmidir.",
-     "sonuc": "Verilmez.",
+     "s": "Müstemenin davasına kural olarak kim bakar?",
+     "kural": "Kapitülasyonlar gereği müstemenlerin davalarına **konsolosluk mahkemeleri** bakar.",
+     "uygula": "Tüccar Osmanlı tebaası değildir.",
+     "sonuc": "Osmanlı mahkemesi değil, kendi konsolosluk mahkemesi bakar.",
      "dikkat": ""
     },
     {
-     "s": "Tüccarların davası nerede görülür?",
-     "kural": "Ecnebiler kendi aralarındaki ihtilafı konsolosluklarında, kendi hukuklarına göre halledebilir.",
-     "uygula": "İki taraf da ecnebidir.",
-     "sonuc": "Konsoloslukta, kendi hukuklarıyla.",
+     "s": "Su hakkı davasında hangi mahkeme ihtisaslaşmıştır?",
+     "kural": "Bazı kadılıklar ihtisas mahkemesi gibidir.",
+     "uygula": "Uyuşmazlık su hakkındadır.",
+     "sonuc": "**Eyüp mahkemesi** bu konuda ihtisaslaşmış görünür.",
      "dikkat": ""
     }
    ],
-   "akil": "Zimmi → meclis; ecnebi → konsolosluk."
+   "akil": "Yabancı konsolosa, su Eyüp'e.",
+   "yeni": 1
   },
   {
    "id": "h3",
    "tur": "not",
-   "kaynak": "Ders notu · Örfi hukuk: alanı ve sınırı",
+   "kaynak": "Ders notu · 2.3 § 1 Örfi hukuk",
    "b": "b1",
    "baslik": "Örfi hukuk",
    "olay": "",
    "sorular": [
     {
-     "s": "Örfi hukuku tanımla; alanını, amacını ve şer'i hukukla ilişkisini yaz.",
+     "s": "Örfi hukuku tanımla; neden kanun hukuku sayıldığını yaz.",
      "cevap": [
-      "Tanım: şer'i hukukun bıraktığı boşlukta hükümdarın koyduğu, genellikle yazılı kurallar.",
-      "Alan: devlet teşkilatı ve protokol, arazi rejimi, vergi tahsil usulleri, tazir suç ve cezaları.",
-      "Amaç: ehl-i örfü frenlemek ve boşluğu doldurmak.",
-      "İlişki: meşruluğunu şer'i hukuktan alır; ona alternatif değildir, onu değiştiremez, ona aykırı olamaz.",
-      "Denetim: şeyhülislam fetvası. Yargı: aynı mahkeme."
+      "Tanım: şer'i hukukun yanında padişahın irade ve fermanlarıyla oluşan hukuk.",
+      "Terim ilk kez Fatih döneminde, Tursun Bey'de görülür.",
+      "Örf ve adet dikkate alınabilir; ama zorunlu kılan padişah iradesidir: **kanun hukuku**.",
+      "Şer'i hükmü kaldırma iddiası yoktur."
      ],
-     "dikkat": "Örf-âdetten farkını bir cümleyle ekle."
+     "dikkat": "Örf ve adet hukuku demediğini açıkça yaz."
     }
    ],
-   "akil": "Boşluk + sınır + denetim."
+   "akil": "İrade ve ferman = kanun hukuku.",
+   "yeni": 1
   },
   {
    "id": "h4",
    "tur": "not",
-   "kaynak": "Ders notu · Kanunname ve sicil",
+   "kaynak": "Ders notu · 2.3 § 1 Kanun hazırlanışı",
    "b": "b5",
    "baslik": "Kanunname",
    "olay": "",
    "sorular": [
     {
-     "s": "Kanunnamenin hazırlanışını ve türlerini yaz.",
+     "s": "Örfi kanunların hazırlanışını ve yürürlük süresini yaz.",
      "cevap": [
-      "Yol: padişah emreder, nişancı hazırlar, şeyhülislam şeriata uygunluğu kabul eder, divan görüşür, padişaha arz edilir.",
-      "Umumi: bütün ülke ve tebaa; ceza, arazi, vergi, teşkilat.",
-      "Hususi: memleketin bir kısmı; mahalli arazi ve vergi rejimi.",
-      "Muayyen hususta: ferman, nişan; maden, tuzla, para."
+      "Divan-ı Hümayun'da görüşülür; örfi hukuktan sorumlu nişancının rolü büyüktür.",
+      "Padişahın tasdikiyle kanun olur.",
+      "Süre koyan padişahın hayatıyla sınırlıdır.",
+      "Yeni padişah, yürümesini istediği kanunu yeniler."
      ],
-     "dikkat": ""
+     "dikkat": "Şeyhülislam denetimini kesin basamak gibi yazma; tartışmalıdır."
     }
    ],
-   "akil": "Üç tür: herkes, bölge, konu."
+   "akil": "Divan, nişancı, tasdik, ömür.",
+   "yeni": 1
   },
   {
    "id": "h5",
    "tur": "not",
-   "kaynak": "Ders notu · Fıkıh ve fetva kitapları",
+   "kaynak": "Ders notu · 2.3 § 5 Kaynaklar",
    "b": "b4",
-   "baslik": "Osmanlı mevzuatı",
+   "baslik": "Osmanlı hukukunun kaynakları",
    "olay": "",
    "sorular": [
     {
-     "s": "Osmanlı hukuk mevzuatının unsurlarını yaz.",
+     "s": "Kadının başvurduğu kaynakları yaz.",
      "cevap": [
-      "Fıkıh kitapları: kanun metni yerinde; Dürerü'l-hükkâm, sonra Mülteka.",
-      "Fetva kitapları: soru-cevap; fetvaya uyulmazsa hüküm bozulur.",
-      "Kanunnameler: umumi, hususi, muayyen hususta.",
-      "Şer'iyye sicilleri: bütün davalar, en az 2 şahit; merkezden gelen emirler."
+      "Fıkıh kitapları: Dürer, sonra Mülteka.",
+      "Fetva mecmuaları: en çok karşılaşılan meseleler ve hakim görüş.",
+      "Kanunnameler: örfi alanda yürürlük ve bilgi kaynağı.",
+      "Şer'iyye sicilleri: kayıtlı ferman, irade ve hükümler."
      ],
-     "dikkat": "Kadı ve müftü önce Hanefi fıkhına bakar."
+     "dikkat": "Resmi tedvin yokluğunun dağınıklık demek olmadığını ekle."
     }
    ],
-   "akil": "FFKS"
+   "akil": "Fı-Fe-Ka-Si.",
+   "yeni": 1
   },
   {
    "id": "h6",
    "tur": "not",
-   "kaynak": "Ders notu · İstisnai tatbikatlar",
-   "b": "b3",
-   "baslik": "Üç istisnai tatbikat",
+   "kaynak": "Ders notu · 2.3 § 1 Doğuş sebepleri",
+   "b": "b7",
+   "baslik": "Örfi hukuk neden doğdu?",
    "olay": "",
    "sorular": [
     {
-     "s": "İstisnai tatbikatları açıkla.",
+     "s": "Örfi hukukun doğuş sebeplerini say.",
      "cevap": [
-      "Cemaatler hukuku: zimmiler, ruhani meclis, hakem.",
-      "Ecnebiler hukuku: izinle gelenler, konsolosluk, anlaşma.",
-      "Mahalli hukuk: fethedilen beldenin şer'e aykırı olmayan kanunu ilga edilmez."
+      "Kamu hukukunun gelişememesi.",
+      "Devlet adamlarının tercihi.",
+      "Türk devlet geleneği.",
+      "İçtihat durgunluğu.",
+      "Mali, askeri ve idari şartlar.",
+      "Devlet başkanının takdir yetkisi: ta'zir ve yeni vergi."
      ],
-     "dikkat": "Ruhani meclisin üç şartını yaz."
+     "dikkat": "Altısını da yaz; her birine bir cümle ekle."
     }
    ],
-   "akil": "Cemaat, ecnebi, mahalli."
+   "akil": "Ka-De-Tü-İç-Şa-Ta.",
+   "yeni": 1
   },
   {
    "id": "h7",
-   "yeni": 1,
-   "kaynak": "Ders notu · Şer'i ve örfi hukuk",
-   "b": "b1",
    "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1 İlişki",
+   "b": "b8",
    "baslik": "Şer'i ve örfi hukuk yan yana",
    "olay": "",
    "sorular": [
@@ -958,44 +1057,47 @@
       "sat": [
        [
         "Oluşum",
-        "Müctehid içtihatları",
-        "Padişah emir ve fermanı"
+        "Müçtehit içtihatları",
+        "Padişah irade ve fermanı"
        ],
        [
-        "Yoğun alan",
-        "Aile, miras, borçlar",
-        "Teşkilat, ceza, vergi, arazi"
+        "Bulunduğu yer",
+        "Fıkıh kitapları",
+        "Ferman, berat, kanunname"
        ],
        [
-        "Yeri",
-        "Asli hukuk",
-        "Boşluğu doldurur"
+        "Niteliği",
+        "İçtihat hukuku",
+        "Kanun hukuku"
        ],
        [
         "Mahkeme",
-        "Aynı mahkeme",
-        "Aynı mahkeme"
+        "Şer'iyye",
+        "Şer'iyye"
        ]
       ]
      },
      "cevap": [
-      "Örfi hukuk şer'i hukuku **değiştiremez**, ona **aykırı olamaz**."
+      "İlişki **uyum** ilişkisidir; örfi hukuk şer'i hükmü kaldırmak iddiasında değildir."
      ]
     },
     {
-     "s": "Uygunluğu kim denetler?",
-     "dikkat": "",
+     "s": "Uygunluğu ne sağlardı?",
      "cevap": [
-      "Metni **nişancı** hazırlar, uygunluk için **şeyhülislam fetvası** alınır."
-     ]
+      "Medrese kökenli nişancılar ve Divan'daki iki kazasker.",
+      "Ehl-i şer'in itirazı ve tek mahkeme.",
+      "Şeyhülislam denetimi rivayeti tartışmalıdır."
+     ],
+     "dikkat": ""
     }
    ],
-   "akil": "Şer'i hukuk asıl, örfi hukuk boşluk doldurur."
+   "akil": "Uyum var, tam değil.",
+   "yeni": 1
   },
   {
    "id": "h8",
    "yeni": 1,
-   "kaynak": "Ders notu · Ehl-i şer ve ehl-i örf",
+   "kaynak": "Ders notu · 2.3 § 1 Ehl-i şer' ve ehl-i örf",
    "b": "b2",
    "tur": "not",
    "baslik": "Validen gelen ceza",
@@ -1003,10 +1105,10 @@
    "sorular": [
     {
      "s": "Vali bunu yapabilir mi?",
-     "dikkat": "Kadı ile beylerbeyi arasında astlık-üstlük yoktur.",
+     "dikkat": "Kadı ile ehl-i örf arasında astlık-üstlük yoktur.",
      "kural": "İlke: **kadı marifeti olmadan kimse cezalandırılmaz**.",
-     "uygula": "Vali ehl-i örftür; hükmü uygular. Suçluluğu tespit eden kadıdır, yani ehl-i şer'dir.",
-     "sonuc": "Vali önce kadının hükmünü beklemelidir."
+     "uygula": "Vali ehl-i örftür: sanığı getirir ve hükmü infaz eder. Suçu sabit görecek olan kadıdır.",
+     "sonuc": "Yapamaz; kadının kararını beklemelidir."
     }
    ],
    "akil": "Kadı hükmeder, ehl-i örf uygular."
@@ -1015,177 +1117,183 @@
  "dene": [
   {
    "id": "t1",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · 2.3 § 2 Yargı görevleri",
    "b": "b3",
-   "zor": 3,
-   "olay": "Yahudi bir Osmanlı vatandaşı ile Müslüman bir tüccar arasında alacak davası çıkar. İkisi de davanın hahamlık meclisinde görülmesini kabul eder.",
-   "s": "Ruhani meclis bu davaya bakabilir mi?",
+   "zor": 2,
+   "olay": "Yahudi bir Osmanlı tebaası ile Müslüman bir tüccar arasında alacak davası çıkar. İkisi de davanın cemaat mahkemesinde görülmesini ister.",
+   "s": "Bu dava nerede görülmelidir?",
    "c": [
     {
-     "x": "Bakamaz. Ruhani meclis için taraflar razı olmalı, ikisi de zimmi olmalı ve dava ceza dışında kalmalıdır. Burada taraflardan biri Müslüman olduğundan davaya İslam mahkemesi bakar.",
+     "x": "Cemaat mahkemesinde. Dava ceza davası değildir ve [[tarafların birlikte istemesi yeterlidir]]. Gayrimüslim tarafın din hürriyeti bulunduğu için Müslüman tüccar da o hukuka tabi olur.",
+     "d": false,
+     "n": "Bırakılan davalar gayrimüslimlerin kendi aralarındadır."
+    },
+    {
+     "x": "Şer'iyye mahkemesinde. Cemaat mahkemelerine yalnız gayrimüslimlerin kendi aralarındaki bir kısım hukuk davaları bırakılmıştır. Burada taraflardan biri Müslümandır; asıl kural uygulanır.",
      "d": true,
-     "n": "Eksik şartı bulur ve yetkili mercii söyler."
+     "n": "Cemaat mahkemesine bırakılan davaların sınırını bulur."
     },
     {
-     "x": "Bakabilir. Dava ceza davası değildir ve [[tarafların razı olması tek başına yeterlidir]]. Meclis hakem sıfatıyla karar verir ve Yahudi hukukunu uygular; tarafların dini sonucu değiştirmez.",
+     "x": "Divan-ı Hümayun'da. Çünkü [[bir tarafı gayrimüslim olan her dava]] Divan'da ilk ve son derece görülür. Kadı bu tür hukuk davalarına bakmaktan yasaklanmıştır.",
      "d": false,
-     "n": "Rıza yetmez; iki tarafın da zimmi olması gerekir."
-    },
-    {
-     "x": "Bakamaz. Çünkü [[zimmiler hiçbir davayı ruhani meclise götüremez]]; bu imkân yalnız izinle gelen ecnebilere tanınmıştır. Dava, tarafların isteğine bakılmadan konsoloslukta görülür.",
-     "d": false,
-     "n": "Sonuç doğru, gerekçe yanlış: ruhani meclis zimmiler, konsolosluk ecnebiler içindir."
+     "n": "Divan'a özgülenen, ruhani reislerin ceza davasıdır; her karma dava değil."
     }
-   ]
+   ],
+   "yeni": 1
   },
   {
    "id": "t2",
-   "kaynak": "Ders notu · Örfi hukuk: alanı ve sınırı",
-   "b": "b1",
+   "kaynak": "Ders notu · 2.3 § 1 İlişki",
+   "b": "b8",
    "zor": 2,
    "olay": "",
-   "s": "Padişah kanunnameyle hadd cezasını azaltabilir mi?",
+   "s": "Padişah kanunnameyle had cezasını kaldırabilir mi?",
    "c": [
     {
-     "x": "Azaltabilir. Örfi hukuk şer'i hukuka alternatif bir düzendir ve [[padişah şer'i hükmü değiştirebilir]]. Yeter ki şeyhülislamdan fetva alsın ve kanunnameyi divanda görüştürmüş olsun.",
-     "d": false,
-     "n": "Örfi hukuk alternatif değildir ve şer'i hükmü değiştiremez."
-    },
-    {
-     "x": "Azaltamaz. Padişah yalnız şer'i hukukun bıraktığı boşlukta kural koyabilir. Örfi hukuk şer'i hukuku değiştiremez ve ona aykırı olamaz. Hadd cezası nassla sabittir; tazirde ise düzenleme yapabilir.",
+     "x": "Bu, örfi hukukun çerçevesi dışındadır. Örfi hukuk şer'i hükmü kaldırmak iddiasıyla doğmamıştır; padişah ayrıntılı düzenlenen alanda kanun koymamaya özen gösterir. Takdir alanı ta'zir ve vergidir.",
      "d": true,
      "n": "Sınırı ve serbest alanı birlikte gösterir."
     },
     {
-     "x": "Azaltamaz. Zaten padişahın [[hiçbir konuda kural koyma yetkisi yoktur]]. Kanunnameler yalnız fıkıh kitaplarındaki hükümlerin tekrarıdır; ceza, arazi ve vergi alanında yeni kural getiremezler.",
+     "x": "Kaldırabilir. Örfi hukuk şer'i hukukun yanında bağımsız bir düzendir ve [[padişah iradesi şer'i hükmün üstündedir]]. Divan'da görüşülüp tasdik edilen kural her alanda geçerli olur. Başka bir onay da aranmaz.",
      "d": false,
-     "n": "Sonuç doğru; ama padişah boş alanda (tazir, arazi, vergi) kural koyar."
+     "n": "Örfi hukuk şer'i hükmün üstünde değildir."
+    },
+    {
+     "x": "Kaldıramaz; çünkü [[padişahın hiçbir alanda kural koyma yetkisi yoktur]]. Kanunnameler yalnız fıkıh kitaplarını tekrar eder; ceza, arazi ve vergi alanında yeni hüküm getirmez.",
+     "d": false,
+     "n": "Sonuç yakın, gerekçe yanlış: ta'zir, arazi ve vergide kural konur."
     }
-   ]
+   ],
+   "yeni": 1
   },
   {
    "id": "t3",
-   "kaynak": "Ders notu · Kanunname ve sicil",
+   "kaynak": "Ders notu · 2.3 § 1 Kanun hazırlanışı",
    "b": "b5",
    "zor": 2,
    "olay": "",
-   "s": "Bir kanunname hangi yoldan geçerek yürürlüğe hazırlanır?",
+   "s": "Örfi bir kanun hangi yoldan geçerek yürürlüğe girer?",
    "c": [
     {
-     "x": "Padişahın emriyle [[şeyhülislam metni hazırlar, nişancı şeriata uygunluğunu]] kabul eder. Ardından metin divanda görüşülür ve padişaha arz edilir. Kazaskerin imzası olmadan yürürlüğe girmez.",
+     "x": "Metni [[kadılar hazırlayıp sicile yazar]] ve kanun o anda yürürlüğe girer. Divan sonradan bilgi alır; padişahın onayı yalnız vergi kurallarında aranır. Kanun sürekli kalır. Yenilenmesi de gerekmez.",
      "d": false,
-     "n": "Nişancı ile şeyhülislamın işi yer değiştirmiş."
+     "n": "Sicil kayıt yeridir; kanun padişahın tasdikiyle doğar."
     },
     {
-     "x": "Metni [[kadılar hazırlayıp şer'iyye siciline yazar]]. Divan bu metni bir araya getirir, nişancı tuğra çeker. Padişahın rolü yoktur, çünkü mutlak kanun koyucu Allah ve Peygamberdir.",
+     "x": "Müftüler metni hazırlar ve [[fetva vermeleri kanun için yeterlidir]]. Nişancı yalnız tuğra çeker. Kanun bir kez yürürlüğe girince padişah değişse de yenilenmeden sürer.",
      "d": false,
-     "n": "Kadı kanunname hazırlamaz; sicile hüküm ve gelen fermanları yazar."
+     "n": "Fetva tek başına kanun yapmaz; kanun padişah değişince yenilenir."
     },
     {
-     "x": "Padişahın emriyle nişancı metni hazırlar. Şeyhülislam şeriata uygunluğunu kabul eder. Metin divanda görüşülür ve padişaha arz edilir. Yolun başında da sonunda da padişah vardır.",
+     "x": "Divan-ı Hümayun'daki görüşmeler ve örfi hukuktan sorumlu nişancının çalışmasıyla esaslar şekillenir. Padişahın tasdikiyle kanun olur ve uygulamaya girer. Süresi padişahın ömrüyle sınırlıdır.",
      "d": true,
-     "n": "Beş basamak sırasıyla."
+     "n": "Organları, tasdiki ve süreyi verir."
     }
-   ]
+   ],
+   "yeni": 1
   },
   {
    "id": "t4",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · 2.3 § 2 Kazasker divanları",
    "b": "b2",
    "zor": 2,
-   "olay": "Rum Ortodoks patriği için bir görevli “reayadandır” der; çünkü patrik asker değildir ve gayrimüslimdir.",
-   "s": "Değerlendirme doğru mudur?",
+   "olay": "Bir öğrenci “Kazaskerin baktığı askeri sınıf davaları yalnız ordu mensuplarının davalarıdır” der.",
+   "s": "Bu cümle doğru mu?",
    "c": [
     {
-     "x": "Yanlıştır. Askeri sınıf orduyu değil idare edenleri anlatır ve patrikler de bu sınıftandır. Ayrım din ayrımı değildir; reaya içinde hem Müslümanlar hem gayrimüslimler bulunur.",
+     "x": "Yanlıştır. Askeri terimi [[vergi veren bütün Müslümanları]] anlatır. Bu yüzden şehirdeki tüccar ve köylü de kazaskerin yargısına girer; gayrimüslimler ise dışarıda kalır.",
+     "d": false,
+     "n": "Ölçüt vergi ya da din değil, hazineden ücret alan görevli olmaktır."
+    },
+    {
+     "x": "Yanlıştır. Askeri terimi Osmanlı'da ordu mensuplarıyla birlikte ücretini devlet hazinesinden alan bütün kamu görevlilerini kapsar. Bu yüzden sivil görevliler de bu sınıftadır.",
      "d": true,
-     "n": "Askeri teriminin anlamını ve dinin ölçüt olmadığını yazar."
+     "n": "Askeri teriminin kapsamını verir."
     },
     {
-     "x": "Doğrudur. Askeri sınıf yalnız [[ordu mensuplarından]] oluşur. Patrik silah taşımadığı ve gayrimüslim olduğu için reayadandır; bütün gayrimüslimler gibi idare edilen halk içinde yer alır.",
+     "x": "Doğrudur. Askeri sınıf [[yalnız silah taşıyanlardan]] oluşur ve kazasker adından da anlaşıldığı gibi ordu kadısıdır. Sivil görevlilerin davaları her zaman mahalle kadısına gider.",
      "d": false,
-     "n": "Askeri sınıf ordu değil, idare edenlerdir."
-    },
-    {
-     "x": "Yanlıştır. Patrik [[ehl-i örften]] sayılır; çünkü vezir ve vali gibi otorite gücünü kullanarak şer'i hükümleri tatbik eder. Reaya ise yalnız Müslüman köylülere verilen addır.",
-     "d": false,
-     "n": "Ehl-i örf vezir, vali, yeniçeridir; reaya gayrimüslimleri de kapsar."
+     "n": "Askeri sınıf ordudan geniştir; kazasker de yalnız ordu kadısı değildir."
     }
-   ]
+   ],
+   "yeni": 1
   },
   {
    "id": "t5",
-   "kaynak": "Ders notu · Fıkıh ve fetva kitapları",
+   "kaynak": "Ders notu · 2.3 § 5 Kaynaklar",
    "b": "b4",
    "zor": 1,
    "olay": "",
-   "s": "Kadı bir meselenin hükmünü hangi sırayla arar?",
+   "s": "Şer'i hukukta resmi tedvin olmaması Osmanlı kadısının işini ne hale getirmiştir?",
    "c": [
     {
-     "x": "Önce [[kanunnamelere]], sonra şer'iyye sicillerine bakar. Fıkıh kitapları yalnız medresede okutulur, mahkemede kullanılmaz. Fetva kitaplarına aykırı hüküm vermesinin ise bir sonucu olmaz.",
+     "x": "Kadılar sorun yaşamamıştır; çünkü [[Fetâvâ-yı Hindiyye mecburi kanun olarak]] bütün Osmanlı mahkemelerinde uygulanmıştır. Başka kaynağa bakmaları yasaklanmıştı.",
      "d": false,
-     "n": "İlk kaynak Hanefi fıkıh kitaplarıdır; fetvaya aykırı hüküm bozulur."
+     "n": "Hindiyye mecburi kanun değil, yardımcı ilmi eserdir."
     },
     {
-     "x": "Önce Hanefi fıkıh kitaplarına, orada çözüm yoksa fetva kitaplarına bakar. Dürerü'l-hükkâm ve sonra Mülteka esas alınmıştır. Fetvaya uyulmadan verilen hüküm ise bozulur.",
+     "x": "Kadılar büyük bir dağınıklık içinde kalmıştır. [[Başvurabilecekleri yazılı kaynak bulunmadığı için]] her davada kendi içtihatlarıyla yeni kural koymuş, hukuk birliği hiç sağlanamamıştır. Bu durum Mecelle'ye kadar sürmüştür.",
+     "d": false,
+     "n": "Yazılı bilgi kaynakları hep vardı."
+    },
+    {
+     "x": "Dağınıklığa yol açtığı söylenemez. Kadılar sistemli fıkıh kitaplarından, fetva mecmualarından ve kısa kanunnamelerden aradıkları hükmü kolayca bulabiliyordu. Örfi alanda yürürlük kaynağı da vardı.",
      "d": true,
-     "n": "Sıra, kitaplar ve yaptırım."
-    },
-    {
-     "x": "Önce [[Mecelle'ye]] bakar. Orada bulamazsa dört mezhebin kitaplarından dilediğini seçer. Dürerü'l-hükkâm kolay anlaşıldığı için Mülteka'nın yerini almış ve kadıların tek kaynağı olmuştur.",
-     "d": false,
-     "n": "Sıra yanlış; zor anlaşılan Dürer'in yerini Mülteka aldı."
+     "n": "İddiayı reddedip kaynakları gösterir."
     }
-   ]
+   ],
+   "yeni": 1
   },
   {
    "id": "t6",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · 2.3 § 1 Örfi hukukun niteliği",
    "b": "b3",
    "zor": 1,
-   "olay": "Bir belde fethedilir. Halkın, şer'i hukuka aykırı olmayan yerel bir toprak kanunu vardır.",
-   "s": "Bu kanunun akıbeti ne olur?",
+   "olay": "Osmanlı bir ülkeyi fethetmiştir. Halkın alıştığı hukuki örf ve adetler vardır.",
+   "s": "Osmanlı bu örf ve adetlere karşı nasıl bir yol izlemiştir?",
    "c": [
     {
-     "x": "Kanun fetihle birlikte [[kendiliğinden kalkar]]. Osmanlı ülkesinde yalnız şer'i ve örfi hukuk uygulanabilir. Halk alışana kadar kadılar davaları divana gönderir ve oradan çıkan hükmü beklerler.",
-     "d": false,
-     "n": "Şer'e aykırı olmayan yerel kanun kaldırılmaz."
-    },
-    {
-     "x": "Kanun yürürlükte kalır, ama [[yalnız gayrimüslimler için]]. Bu uygulamaya cemaatler hukuku denir. Beldedeki Müslümanlar ise fetih gününden itibaren konsolosluk hukukuna tabi tutulur.",
-     "d": false,
-     "n": "Bu mahalli hukuktur; belde halkına uygulanır, cemaatler hukuku ayrı bir istisnadır."
-    },
-    {
-     "x": "Kanun ilga edilmez, uygulanmaya devam eder. Mahalli hukuk istisnai tatbikatlardandır ve tek şartı şer'i hukuka aykırı olmamasıdır. Böylece halk yabancı bir hukukla baş başa kalmaz.",
+     "x": "Birden değiştirmek yerine belli bir süre yürürlükte bırakmış, zamanla Osmanlı hukukuyla bütünleştirmiştir. Böylece halk tamamen yabancı bir hukukla baş başa kalmamıştır.",
      "d": true,
-     "n": "Kuralı, şartı ve gerekçeyi verir."
+     "n": "Yolu ve gerekçeyi verir."
+    },
+    {
+     "x": "Örf ve adetleri [[süresiz ve değişmeden korumuştur]]. Bu kurallar padişah iradesinden bağımsız olarak bağlayıcıdır; Osmanlı hukukuyla hiçbir zaman birleştirilmemiştir.",
+     "d": false,
+     "n": "Zamanla bütünleştirildi; bağlayıcılık padişah iradesine dayanır."
+    },
+    {
+     "x": "Fetih günü [[bütün örf ve adetleri kaldırmıştır]]. Yerine tek bir genel kanunname koymuş, halkın alışması beklenmeden her davada yalnız yeni kurallar uygulanmıştır.",
+     "d": false,
+     "n": "Birden değiştirme yolu seçilmedi."
     }
-   ]
+   ],
+   "yeni": 1
   },
   {
    "id": "t7",
    "yeni": 1,
-   "kaynak": "Ders notu · Osmanlı mevzuatı",
-   "b": "b4",
+   "kaynak": "Ders notu · 2.3 Genel",
+   "b": "b8",
    "zor": 2,
    "olay": "",
    "s": "Bir öğrenci Osmanlı hukukunu anlatıyor. Hangi cümlesi yanlış?",
    "c": [
     {
-     "x": "Kadı önce Hanefi fıkıh kitaplarına bakar.",
+     "x": "Örfi hukukta asıl bağlayıcılık padişah iradesinden gelir.",
      "d": false,
      "n": ""
     },
     {
-     "x": "Askeri sınıfa patrikler de girer.",
+     "x": "Askeri sınıf yalnız ordu mensupları demek değildir.",
      "d": false,
      "n": ""
     },
     {
      "x": "Örfi hukuka giren davalar şer'i davalardan ayrı mahkemelerde görülür.",
      "d": true,
-     "n": "Şer'i ya da örfi her ihtilaf **aynı mahkemede** görülür."
+     "n": "Örfi hukuka bakan ayrı mahkeme **hiç olmamıştır**; kadı ikisine de bakar."
     },
     {
      "x": "Şer'iyye siciline fermanlar da kaydedilir.",
@@ -1198,283 +1306,301 @@
   {
    "id": "t8",
    "yeni": 1,
-   "kaynak": "Ders notu · Cemaat mahkemesi",
-   "b": "b3",
+   "kaynak": "Ders notu · 2.3 § 1 Takdir yetkisi",
+   "b": "b7",
    "zor": 2,
-   "olay": "İki zimmi, (A) ve (B), aralarındaki alacak davasını birlikte ruhani meclise götürür.",
-   "s": "Temel olayda ruhani meclis davaya bakabilir. Hangi değişiklikte bakamaz?",
+   "olay": "Padişah, şer'i hukukun ayrıntılı düzenlemediği bir fiili ta'zir suçu sayıp cezasını kanunnameyle belirler.",
+   "s": "Temel olayda kanun takdir yetkisine dayanır. Hangi değişiklikte bu dayanak kalmaz?",
+   "tip": "degis",
    "c": [
     {
-     "x": "(B) ruhani meclise gitmek istemiyor.",
+     "x": "Kanun, cezası nassla belli bir had suçunun cezasını kaldırıyor.",
      "d": true,
-     "n": "Meclis hakem gibidir; iki tarafın da rızası gerekir. Dava İslam mahkemesine gider."
+     "n": "Had cezası nassla bellidir; takdir alanı değildir."
     },
     {
-     "x": "Dava alacak değil, yaralama hakkındadır.",
-     "d": true,
-     "n": "Ceza davası ruhani mecliste görülemez."
-    },
-    {
-     "x": "Dava alacak değil, miras hakkındadır.",
+     "x": "Kanun ceza yerine şer'i vergiler dışında yeni bir vergi koyuyor.",
      "d": false,
-     "n": "Ceza dışı bir davadır; iki zimmi de razıysa meclis bakabilir."
+     "n": "Yeni vergi de devlet başkanının takdir yetkisindedir."
     },
     {
-     "x": "(B) Müslümandır.",
+     "x": "Kanun, kısas cezasının yerine başka bir ceza zorunlu kılıyor.",
      "d": true,
-     "n": "Taraflardan biri Müslümansa İslam mahkemesi bakar."
+     "n": "Kısas, had gibi, ta'zirin dışında kalır."
+    },
+    {
+     "x": "Kanun aynı ta'zir suçunun cezasını ağırlaştırıyor.",
+     "d": false,
+     "n": "Ta'zir cezasını belirlemek yine devlet başkanına bırakılmıştır; ölçüsüzlük ayrı bir eleştiridir."
     }
-   ],
-   "tip": "degis"
+   ]
   },
   {
    "id": "t9",
    "yeni": 1,
-   "kaynak": "Ders notu · Örfi hukuk",
+   "kaynak": "Ders notu · 2.3 § 1 Örfi hukuk",
    "b": "b1",
    "zor": 1,
    "olay": "",
    "s": "Örfi hukuk için hangisi yanlıştır?",
    "c": [
     {
-     "x": "Hükümdarın koyduğu, genellikle yazılı kurallardır.",
+     "x": "Padişahın emir ve fermanlarıyla oluşur.",
      "d": false,
-     "n": "Doğru: yazılı haline kanunname denir."
+     "n": "Doğru: tanımın kendisi budur."
     },
     {
-     "x": "Ehl-i örfün keyfiliğini frenlemeyi amaçlar.",
+     "x": "Osmanlı'dan önceki devletlerde de görülür.",
      "d": false,
-     "n": "Doğru: iki amacından biridir."
+     "n": "Doğru: Cengiz Yasası, Timur Tüzükatı gibi."
     },
     {
-     "x": "Halk arasında yerleşen âdetlerden kendiliğinden doğar.",
+     "x": "Halk arasında yerleşen âdetlerden kendiliğinden bağlayıcılık kazanır.",
      "d": true,
-     "n": "Yanlış ifade budur; bu örf-âdettir. Örfi hukuku padişah iradesi kurar."
+     "n": "Yanlış ifade budur: bağlayıcılık padişah iradesinden gelir."
     },
     {
-     "x": "Şer'i hukuka aykırı olamaz.",
+     "x": "Terimine ilk kez Fatih döneminde rastlanır.",
      "d": false,
-     "n": "Doğru: meşruluğunu şer'i hukuktan alır."
+     "n": "Doğru: Tursun Bey."
     }
    ],
    "tip": "test"
   },
   {
    "id": "t10",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kanunname türleri",
+   "kaynak": "Ders notu · 2.3 § 5 Kanunnameler",
    "b": "b5",
    "zor": 2,
-   "olay": "Padişah, yalnız bir sancaktaki arazi ve vergi düzenini belirleyen bir kanunname çıkarır. Komşu sancaktaki sipahi, aynı kuralın kendi köylüsüne de uygulanmasını ister.",
-   "s": "Bu kanunname hangi türdendir, istek yerinde midir?",
+   "olay": "Bir sancağın arazi ve vergi kurallarını toplayan metin o sancağın tahrir defterinin başına yazılmıştır. Komşu sancaktaki sipahi aynı kuralı kendi köylüsüne uygulamak ister.",
+   "s": "Metin hangi gruptandır, istek yerinde mi?",
    "c": [
     {
-     "x": "Umumi kanunnamedir. [[Padişahtan çıkan her kanunname bütün ülkede uygulanır]]; bu yüzden komşu sancaktaki köylü de aynı kurala tabi olur, istek yerindedir.",
+     "x": "Genel kanunnamedir. [[Deftere yazılan her kanun bütün imparatorlukta]] geçerli olur; arazi ve vergi kuralları için bölge farkı gözetilmez. Sipahinin isteği yerindedir.",
      "d": false,
-     "n": "Kapsamı bütün ülke değil, bir bölgedir."
+     "n": "Genel kanunname ayrı bir gruptur; liva kanunu bölgeseldir."
     },
     {
-     "x": "Hususi kanunnamedir. Memleketin bir kısmındaki arazi ve vergi rejimini düzenler. Komşu sancakta uygulanmaz; istek yerinde değildir.",
+     "x": "Vilayet ya da sancak (liva) kanunnamesidir. Belli bir bölgede yürürlükteki, daha çok arazi ve vergi kurallarını toplar. Bu yüzden komşu sancakta doğrudan uygulanmaz.",
      "d": true,
-     "n": "Tür, kapsam ve sonuç doğru."
+     "n": "Grubu, kapsamı ve sonucu verir."
     },
     {
-     "x": "[[Muayyen hususta kanunnamedir]]. Maden, tuzla ya da para tedavülü gibi tek bir konuyu düzenler. Komşu sancakta uygulanmaz; istek yerinde değildir.",
+     "x": "Belli konuda hüküm içeren kanunnamedir. [[Yalnız tek bir kişiye verilmiş berat]] olduğu için kimseyi bağlamaz; tahrir defteriyle de ilgisi yoktur. İstek yerinde değildir.",
      "d": false,
-     "n": "Muayyen hususta olan ferman ve nişandır; burada mahalli arazi ve vergi rejimi var."
+     "n": "Tahrir defterinin başındaki metin sancak kanunnamesidir."
     }
-   ]
+   ],
+   "yeni": 1
   }
  ],
  "kartlar": [
   {
    "id": "k1",
    "tur": "not",
-   "kaynak": "Ders notu · Örfi hukuk: alanı ve sınırı",
-   "b": "b1",
-   "on": "Örfi hukukun alanı?",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b9",
+   "on": "Örfi hukukun payı hangi alanlarda büyüktür?",
    "arka": [
-    "Devlet teşkilatı ve protokol, arazi rejimi, vergi tahsil usulleri, tazir suç ve cezaları."
+    "**Esas teşkilat, idare, ceza, vergi**",
+    "Arazide de liva kanunları yapılmıştır"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k2",
    "tur": "not",
-   "kaynak": "Ders notu · Örfi hukuk: alanı ve sınırı",
-   "b": "b1",
-   "on": "Örfi hukukun sınırı?",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b8",
+   "on": "Örfi hukuk şer'i hukuk karşısında nerede durur?",
    "arka": [
-    "Şer'i hukuku değiştiremez, ona aykırı olamaz.",
-    "Uygunluk: şeyhülislam fetvası."
+    "Onu kaldırmak ya da değiştirmek iddiasında değildir",
+    "Tanınan yetkiyle ya da **boş alanda** hüküm koyar"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k3",
    "tur": "not",
-   "kaynak": "Ders notu · Örfi hukuk: alanı ve sınırı",
+   "kaynak": "Ders notu · 2.3 § 1",
    "b": "b1",
-   "on": "Örf-âdet ≠ örfi hukuk?",
+   "on": "Hangisi? Halkın alışkanlığı olduğu için değil, padişah emrettiği için mahkemeyi bağlıyor: örf-adet hukuku mu, örfi hukuk mu?",
    "arka": [
-    "Örf-âdet: ümmetin güzel gördüğü, fer'i kaynak.",
-    "Örfi hukuk: hükümdarın yazılı kuralı."
+    "**Örfi hukuk**",
+    "Bu yüzden kanun hukukudur"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k4",
    "tur": "not",
-   "kaynak": "Ders notu · Ehl-i şer, ehl-i örf; askeri, reaya",
+   "kaynak": "Ders notu · 2.3 § 1",
    "b": "b2",
-   "on": "Ehl-i şer – ehl-i örf?",
+   "on": "Kim kimdir? Beylerbeyi, sancakbeyi, subaşı, sipahi.",
    "arka": [
-    "Şer: hükmü tayin ve tespit eder.",
-    "Örf (vezir, vali, yeniçeri): otoriteyle tatbik eder."
+    "**Ehl-i örf**",
+    "Örfi hukukun temsilcileri; yürütme gücü ellerindedir"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k5",
    "tur": "not",
-   "kaynak": "Ders notu · Ehl-i şer, ehl-i örf; askeri, reaya",
+   "kaynak": "Ders notu · 2.3 § 2",
    "b": "b2",
    "on": "Askeri sınıf kimler?",
    "arka": [
-    "Orduyla sınırlı değil: idareciler, patrikler.",
-    "Karşısı reaya."
+    "Ordu mensupları",
+    "Ücretini **hazineden** alan bütün kamu görevlileri"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k6",
    "tur": "not",
-   "kaynak": "Ders notu · İstisnai tatbikatlar",
+   "kaynak": "Ders notu · 2.3 § 2",
    "b": "b3",
-   "on": "Ruhani meclisin üç şartı?",
+   "on": "Gayrimüslimlerin hangi davaları cemaat mahkemesine bırakılmıştır?",
    "arka": [
-    "Taraflar razı.",
-    "İkisi de zimmi.",
-    "Dava ceza dışı."
+    "**Kendi aralarındaki** bir kısım **hukuk** davaları"
    ],
-   "hatirla": "Biri eksikse İslam mahkemesi"
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k7",
    "tur": "not",
-   "kaynak": "Ders notu · İstisnai tatbikatlar",
+   "kaynak": "Ders notu · 2.3 § 2",
    "b": "b3",
-   "on": "Ecnebiler kendi aralarındaki davayı nerede çözer?",
+   "on": "Kim yargılar? Kapitülasyon gereği müstemenin davası.",
    "arka": [
-    "Konsoloslukta, kendi hukuklarıyla.",
-    "Statü zimmiyle aynı; anlaşma varsa ona göre."
+    "Kendi **konsolosluk mahkemesi**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k8",
    "tur": "not",
-   "kaynak": "Ders notu · İstisnai tatbikatlar",
+   "kaynak": "Ders notu · 2.3 § 1",
    "b": "b3",
-   "on": "Mahalli hukuk ne zaman yaşar?",
+   "on": "Fethedilen ülkenin hukuki örf ve adetleri ne oldu?",
    "arka": [
-    "Şer'i hukuka aykırı değilse ilga edilmez."
+    "Belli bir süre yürürlükte kaldı",
+    "Zamanla Osmanlı hukukuyla **bütünleşti**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k9",
    "tur": "not",
-   "kaynak": "Ders notu · Fıkıh ve fetva kitapları",
+   "kaynak": "Ders notu · 2.3 § 5",
    "b": "b4",
-   "on": "Mevzuatın dört unsuru?",
+   "on": "Kadının dört kaynağını say.",
    "arka": [
-    "Fıkıh kitapları, fetva kitapları, kanunnameler, şer'iyye sicilleri."
+    "Fıkıh kitapları",
+    "Fetva mecmuaları",
+    "Kanunnameler",
+    "Şer'iyye sicilleri"
    ],
-   "hatirla": "FFKS"
+   "hatirla": "Fı-Fe-Ka-Si",
+   "yeni": 1
   },
   {
    "id": "k10",
    "tur": "not",
-   "kaynak": "Ders notu · Fıkıh ve fetva kitapları",
-   "b": "b4",
-   "on": "Fetvaya aykırı kadı hükmü?",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b8",
+   "on": "Kim kimdir? “Nâ meşru olan nesneye emr-i sultanî olmaz” diyen.",
    "arka": [
-    "Bozulur."
+    "**Ebussuud Efendi**",
+    "Şeyhülislamların padişah uygulamasına itiraz edebildiğini gösterir"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k11",
    "tur": "not",
-   "kaynak": "Ders notu · Kanunname ve sicil",
+   "kaynak": "Ders notu · 2.3 § 1",
    "b": "b5",
-   "on": "Kanunnamenin yolu?",
+   "on": "Örfi kanunun yolu?",
    "arka": [
-    "Padişah, nişancı, şeyhülislam, divan, padişah."
+    "Divan görüşmesi ve nişancının çalışması",
+    "**Padişahın tasdiki**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k12",
    "tur": "not",
-   "kaynak": "Ders notu · Kanunname ve sicil",
+   "kaynak": "Ders notu · 2.3 § 5",
    "b": "b5",
-   "on": "Kanunname türleri?",
+   "on": "Kanunnameler hangi üç gruptur?",
    "arka": [
-    "Umumi: bütün ülke.",
-    "Hususi: bir bölge.",
-    "Muayyen hususta: ferman, nişan (maden, tuzla, para)."
+    "**Belli konuda** (ferman, berat)",
+    "**Vilayet / sancak**",
+    "**Genel**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k13",
    "tur": "not",
-   "kaynak": "Ders notu · Kanunname ve sicil",
-   "b": "b5",
-   "on": "Şer'iyye siciline ne yazılır?",
+   "kaynak": "Ders notu · 2.3 § 5",
+   "b": "b4",
+   "on": "Şer'iyye siciline kadının kendi hükümleri dışında ne kaydedilir?",
    "arka": [
-    "Bütün davalar, en az 2 şahitle.",
-    "Merkezden gelen hüküm, kanunname, ferman."
+    "Merkezden gelen **irade, ferman ve hükümler**",
+    "Gerektiğinde başvurmak için"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k14",
    "tur": "not",
-   "kaynak": "Ders notu · Örfi hukuk: alanı ve sınırı",
-   "b": "b1",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b7",
    "on": "Örfi hukukun altı doğuş sebebi?",
    "arka": [
-    "Kamu hukukunun gelişmemesi; devlet adamlarının tercihi; Türk devlet geleneği.",
-    "İçtihat durgunluğu; mali, askeri, idari şartlar; devlet başkanının takdir yetkisi (tazir, vergi)."
+    "Kamu hukukunun gelişememesi; devlet adamlarının tercihi; Türk devlet geleneği",
+    "İçtihat durgunluğu; mali, askeri, idari şartlar; takdir yetkisi"
    ],
-   "hatirla": ""
+   "hatirla": "Ka-De-Tü-İç-Şa-Ta",
+   "yeni": 1
   },
   {
    "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Örfi hukukun amacı",
-   "b": "b1",
    "tur": "not",
-   "on": "Örfi hukukun iki amacı?",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b6",
+   "on": "Kanunname hazırlamanın en önemli sebebi?",
    "arka": [
-    "Ehl-i örfü **frenlemek**",
-    "Hukuki **boşluğu** doldurmak"
+    "Kurallar **belirgin** olsun",
+    "Görevli ve halk **bilsin**, uygulama kanun içinde kalsın"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k16",
    "yeni": 1,
    "kaynak": "Ders notu · Tek mahkeme",
-   "b": "b1",
+   "b": "b8",
    "tur": "not",
    "on": "Şer'i ve örfi davalar nerede görülür?",
    "arka": [
-    "**Aynı mahkemede**",
-    "İslam hukuku her zaman asli hukuktur"
+    "**Aynı mahkemede**: şer'iyye mahkemesi",
+    "Örfi hukuk için ayrı mahkeme kurulmadı"
    ],
    "hatirla": ""
   },
@@ -1486,62 +1612,221 @@
    "tur": "not",
    "on": "Osmanlı'da kadı marifeti ilkesi?",
    "arka": [
-    "Kadı marifeti olmadan kimse cezalandırılmaz"
+    "**Kadı marifeti** (kadı kararı) olmadan kimse cezalandırılmaz ve salıverilmez",
+    "Kanunname ve adaletnameler tekrarlar"
    ],
    "hatirla": ""
   },
   {
    "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Zimmi ve ecnebi",
-   "b": "b3",
    "tur": "not",
-   "on": "Zimmi – ecnebi?",
+   "kaynak": "Ders notu · 2.3 § 2",
+   "b": "b3",
+   "on": "Hangisi? Osmanlı tebaası gayrimüslim mi, tebaa olmayan yabancı mı: zimmi ve müstemen.",
    "arka": [
-    "Zimmi: gayrimüslim **vatandaş**",
-    "Ecnebi: **izinle** gelen yabancı"
+    "**Zimmi**: gayrimüslim tebaa",
+    "**Müstemen**: Osmanlı tebaası olmayan yabancı"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · İstisnai tatbikatlar",
-   "b": "b3",
    "tur": "not",
-   "on": "Üç istisnai tatbikat?",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b9",
+   "on": "Özel hukukta örfi düzenlemeye üç örnek say.",
    "arka": [
-    "Cemaatler hukuku",
-    "Ecnebiler hukuku",
-    "Mahalli hukuk"
+    "Nikâhın **kadı izniyle** kıyılması",
+    "İcareteynli ve mukataalı vakıfların intikali",
+    "**Miri arazinin** mirasçılara geçmesi"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Fıkıh kitapları",
-   "b": "b4",
    "tur": "not",
-   "on": "Osmanlı kadısının iki temel fıkıh kitabı?",
+   "kaynak": "Ders notu · 2.3 § 5",
+   "b": "b4",
+   "on": "Mülteka neden bu kadar yaygınlaştı?",
    "arka": [
-    "**Dürerü'l-hükkâm** (Molla Hüsrev)",
-    "Yerini **Mülteka** aldı"
+    "Hacmi **küçük**, kullanımı **kolay**",
+    "Kadılar Kanuni devrinden itibaren hemen hep ona göre karar verdi"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k21",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kanunname",
-   "b": "b5",
    "tur": "not",
-   "on": "Kanunnamede nişancı ve şeyhülislam ne yapar?",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b5",
+   "on": "Makamı anlat: Nişancı örfi hukukta ne yapar?",
    "arka": [
-    "Nişancı: metni **hazırlar**",
-    "Şeyhülislam: şeriata **uygunluğu** kabul eder"
+    "Örfi hukuktan sorumludur; kanunun hazırlanmasında önemli rol oynar",
+    "Unvanı: **müftî-i kanun**"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k22",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b1",
+   "on": "Kim kimdir? Şer'i hukukun yanında örfi hukuktan söz eden Fatih dönemi tarihçisi.",
+   "arka": [
+    "**Tursun Bey**",
+    "Örfi hukuk terimine ilk bu dönemde rastlanır"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k23",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b8",
+   "on": "Kim kimdir? İlk örfi vergi bac'a önce karşı çıkan, şer'e aykırı olmadığını anlayınca kabul eden.",
+   "arka": [
+    "**Osman Gazi**",
+    "Örfi hukukun şer'e uyumuna özen gösterildiğinin örneği"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k24",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b5",
+   "on": "Resmi genel kanunnameleri hangi padişahlar döneminde hazırlandı? Hangilerinin resmi nüshası ulaştı?",
+   "arka": [
+    "**Fatih, II. Bayezid, Yavuz, Kanuni**",
+    "Nüshası ulaşan: **II. Bayezid, Kanuni**"
+   ],
+   "hatirla": "Dört hazırladı, ikisi ulaştı",
+   "yeni": 1
+  },
+  {
+   "id": "k25",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b5",
+   "on": "Tanzimat'a kadar kapsamlı kanunlaştırma neden yapılmadı? Üç sebep.",
+   "arka": [
+    "Örfi alan sürekli değişime açıktı",
+    "Kısmi tedvinler yetti, acil ihtiyaç doğmadı",
+    "XVI. yüzyıldan sonra bunu yapacak çok hukukçu yetişmedi"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k26",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b6",
+   "on": "Kanunname halkın isteğiyle gönderildi: iki örnek.",
+   "arka": [
+    "**Kefalonya** (II. Bayezid)",
+    "**Semendire Eflakları**"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k27",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b6",
+   "on": "Eser–yazar: Hükümdar, asker, altın, bayındırlık, adalet zincirini anlatan XI. yüzyıl eseri hangisi?",
+   "arka": [
+    "**Kabusname**",
+    "Benzer ifade Kutadgu Bilig'de de vardır"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k28",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b1",
+   "on": "Say: Osmanlı dışındaki kanun koyma örneklerinden dördü.",
+   "arka": [
+    "Cengiz Yasası",
+    "Timur Tüzükatı",
+    "Uzun Hasan kanunları",
+    "Alâüddevle Bey kanunları"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k29",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b7",
+   "on": "Neden? Emevilerle birlikte kamu hukuku neden geri kaldı?",
+   "arka": [
+    "Hilafet saltanata çevrildi, **fiilî** durum doğdu",
+    "Hukukçular uygulanabilen alanlara yöneldi"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k30",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b8",
+   "on": "Yanlışı bul: “Şeyhülislamın kanunnameleri denetlediği bütün araştırmacılarca kabul edilir.”",
+   "arka": [
+    "Yanlış: konu **tartışmalıdır**",
+    "Kimi araştırmacılar reddeder; yazar ihtimal dışı saymaz"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k31",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b5",
+   "on": "Kim kimdir? Osmanlı'da belli konulardaki kuralları özel tedvinle toplayanlar.",
+   "arka": [
+    "**Tevkiî Abdurrahman Paşa, Sofyalı Ali Çavuş, Aynî Ali Efendi, Hezarfen Hüseyin Efendi**"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k32",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b9",
+   "on": "Hangisi? Zekât ve cizye ile sonradan padişahça konan vergi: iki grubun adı.",
+   "arka": [
+    "**Tekalif-i şer'iyye**: zekât, öşür, haraç, cizye",
+    "**Tekalif-i örfiyye**: padişahın koyduğu vergiler"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k33",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.3 § 1",
+   "b": "b8",
+   "on": "Makamı anlat: Divan'daki iki kazasker örfi hukuk bakımından neden önemli?",
+   "arka": [
+    "Şer'i hukukun temsilcisidirler",
+    "Kanun daha **hazırlanırken** uyum gözetilir"
+   ],
+   "hatirla": "",
+   "yeni": 1
   }
  ]
 }

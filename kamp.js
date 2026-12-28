@@ -1012,14 +1012,16 @@ function vDefter() {
     ${L.length ? `<p class="km-bosluk"><button class="btn pri" data-act="km-defter-coz" data-d="${esc(ds)}">${L.length > 15 ? 'İlk 15 tanesini çöz' : L.length + ' soruyu çöz'}</button></p>` : ''}${eks.length ? '<p class="muted" role="status">Sorular yükleniyor…</p>' : ''}
     ${Object.keys(gr).sort((a, b) => a.localeCompare(b, 'tr', { numeric: true })).map(g => `<section class="km-dfg"><h2>${ad(g)}</h2><ul class="km-ylist">${gr[g].map(([k, B]) => `<li><button data-act="km-tek" data-k="${k}"><span><span class="km-tipi">${TIP_AD[B.tip]}${R.o[k].s ? ' · bir doğru daha' : ''}</span><b>${mt(ogeAd(B).replace(/_{3,}/, '…'))}</b></span>${IC('ileri')}</button></li>`).join('')}</ul></section>`).join('')}</section>`;
 }
+/* kişi ve makam kartları: ön yüzü bu kalıplardan biriyle başlar (THT); en az 10 tane varsa ayrı satır açılır */
+const kimK = k => /^(Kim kimdir|Makamı anlat|Bu iş kime gider|Kim yargılar|Eser–yazar)/.test(k.on);
 function vKartlar(e, p) {
-  const hep = asil(p).flatMap(o => o.kartlar.map(k => [`${e.id}/${o.id}/${k.id}`, k])), v = vadeliler(e.id), z = hep.filter(([k]) => (R.o[k] || {}).g < 3), yn = hep.filter(([k]) => !(R.o[k] || {}).v), ok = hep.filter(([, k]) => k.tur === 'okul' || k.tur === 'cikmis');
+  const hep = asil(p).flatMap(o => o.kartlar.map(k => [`${e.id}/${o.id}/${k.id}`, k])), v = vadeliler(e.id), z = hep.filter(([k]) => (R.o[k] || {}).g < 3), yn = hep.filter(([k]) => !(R.o[k] || {}).v), ok = hep.filter(([, k]) => k.tur === 'okul' || k.tur === 'cikmis'), km = hep.filter(([, k]) => kimK(k));
   const s = (id, a, x, n) => `<li><button data-act="km-deste" data-v="${id}"${n ? '' : ' disabled'}><span><b>${a}</b><span>${x}</span></span><span class="tnum km-des">${n}</span></button></li>`;
-  return `<section class="km col">${geri('#kamp-' + e.id, p.kisa)}<h1 class="title">Bütün kartlar</h1><p class="lead">${hep.length} hap cevap. Oturumlar en çok 25 kart; vadesi gelenler önce.</p><ul class="km-ylist km-bosluk">${s('vade', 'Vadesi gelenler', 'Bugün tekrar edilecekler', v.length)}${s('zor', 'Zorlandıkların', 'Son notu “Bilemedim” ya da “Zor” olanlar', z.length)}${s('sinav', 'Okul pratiği ve çıkmışlar', 'Sınava en yakın sorular', ok.length)}${s('yeni', 'Hiç bakmadıkların', 'Durakta henüz gelmeyenler', yn.length)}${s('hep', 'Hepsi, karışık', 'Bütün duraklardan', hep.length)}</ul></section>`;
+  return `<section class="km col">${geri('#kamp-' + e.id, p.kisa)}<h1 class="title">Bütün kartlar</h1><p class="lead">${hep.length} hap cevap. Oturumlar en çok 25 kart; vadesi gelenler önce.</p><ul class="km-ylist km-bosluk">${km.length > 9 ? s('kim', 'Kim kimdir?', 'Kişi, makam ve eser kartları', km.length) : ''}${s('vade', 'Vadesi gelenler', 'Bugün tekrar edilecekler', v.length)}${s('zor', 'Zorlandıkların', 'Son notu “Bilemedim” ya da “Zor” olanlar', z.length)}${s('sinav', 'Okul pratiği ve çıkmışlar', 'Sınava en yakın sorular', ok.length)}${s('yeni', 'Hiç bakmadıkların', 'Durakta henüz gelmeyenler', yn.length)}${s('hep', 'Hepsi, karışık', 'Bütün duraklardan', hep.length)}</ul></section>`;
 }
 function deste(v) {
   const e = dersE(Y.ders), p = P[Y.ders], hep = asil(p).flatMap(o => o.kartlar.map(k => [`${e.id}/${o.id}/${k.id}`, k])), r = k => R.o[k] || {};
-  let L = v === 'vade' ? vadeliler(e.id) : hep.filter(([k, x]) => v === 'zor' ? r(k).g < 3 : v === 'sinav' ? x.tur === 'okul' || x.tur === 'cikmis' : v === 'yeni' ? !r(k).v : true).map(x => x[0]);
+  let L = v === 'vade' ? vadeliler(e.id) : hep.filter(([k, x]) => v === 'zor' ? r(k).g < 3 : v === 'sinav' ? x.tur === 'okul' || x.tur === 'cikmis' : v === 'kim' ? kimK(x) : v === 'yeni' ? !r(k).v : true).map(x => x[0]);
   if (v !== 'vade') { shuffle(L, Date.now()); L.sort((a, b) => (vadeli(b) ? 1 : 0) - (vadeli(a) ? 1 : 0) || gunBas(r(a).t || 0) - gunBas(r(b).t || 0)); }   // en uzun süredir görülmeyen önce
   turBasla(p.kisa + ' kartları', `#kamp-${e.id}-kartlar`, L.slice(0, 25));
 }

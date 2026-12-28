@@ -2,7 +2,7 @@
  "id": "d2",
  "no": 2,
  "ad": "Hüküm nereden bulunur? İslam hukukunun kaynakları",
- "alt": "On bir kaynağı sırasıyla sayacak, bir meselede kıyas mı istihsan mı kullanıldığını ayırt edecek ve altı hususiyeti yazacaksın.",
+ "alt": "Dört temel kaynaktan istihsana kadar kaynakları ayıracak, bir meselede kıyas mı istihsan mı kullanıldığını söyleyecek ve üç ayırt edici özelliği yazacaksın.",
  "dk": 50,
  "agirlik": 3,
  "konular": [
@@ -14,9 +14,9 @@
  ],
  "isinma": {
   "kanca": {
-   "b": "Tarladaki ekin kimin?",
-   "x": "Ali tarlasını, ürünü paylaşmak üzere Veli'ye bırakır. Veli eker, sular; ekin boy verirken Ali ölür. Akit kira sayılırsa ölümle biter ve Veli'nin bütün emeği boşa gider. Hukukçu kuralı mı uygulasın, haksızlığı mı önlesin?",
-   "c": "Haksızlığı önler: istihsan yoluyla bu akit kiraya değil şirkete benzetilir ve hemen sona ermez."
+   "b": "Tarla vakfedildi; yol ve su hakkı ne olacak?",
+   "x": "Bir kişi tarlasını vakfeder, ama tarlanın su ve geçiş (irtifak) haklarından söz etmez. Vakıf satışa benzetilirse bu haklar ayrıca yazılmadıkça dışarıda kalır. O zaman vakfedilen tarla işe yaramaz. Hukukçu bu benzetmede ısrar etmeli mi?",
+   "c": "Etmez: istihsanla vakıf kiraya benzetilir ve irtifak hakları yazılmasa da vakfa girer."
   },
   "resim": {
    "tip": "karar",
@@ -56,59 +56,55 @@
      "Tarafsız kaldılar"
     ],
     "a": 1,
-    "x": "“Düşmanımın düşmanı dostumdur” diyerek Müslümanların safında çarpıştılar.",
+    "x": "751’de Çin ordusu Arap ve Türk kuvvetlerince birlikte durduruldu.",
     "b": "b1"
    },
    {
     "id": "w2",
     "t": "dy",
-    "s": "Fetva mecmuası, alimlerin devlet adamlarına verdiği nasihatlerin kitabıdır.",
+    "s": "Kur'an, maddeleri sıraya dizilmiş sistematik bir kanun kitabıdır.",
     "d": false,
-    "x": "O siyasetnamedir. Fetva mecmuası müftülerin fetvalarını toplar.",
-    "b": "b2"
+    "x": "Bir kanun kitabı değildir; hukuki hükümlerin az bir kısmı ayrıntılıdır.",
+    "b": "b4"
    },
    {
     "id": "w3",
     "t": "esle",
-    "s": "Hususiyeti anlamıyla eşleştir",
+    "s": "Özelliği sonucuyla eşleştir",
     "c": [
      [
-      "Dini menşeili",
-      "Hükümler ilahi"
+      "Dini menşeli",
+      "Dünyevi ve uhrevi müeyyide"
      ],
      [
-      "Cihanşümul",
-      "Herkese uygulanabilir"
+      "Ferdi içtihat",
+      "Devletin değil hukukçuların geliştirmesi"
      ],
      [
-      "Kazuistik",
-      "Her mesele ayrı hükümde"
-     ],
-     [
-      "Devamlı",
-      "Başka otorite değiştiremez"
+      "Kazüistik",
+      "Külli kaideler"
      ]
     ],
-    "x": "Altı hususiyetin kalan ikisi: müstakil ve hukukçular hukuku.",
+    "x": "Kitap üç ayırt edici özellik sayar.",
     "b": "b3"
    },
    {
     "id": "w4",
     "t": "bosluk",
-    "s": "Başkasının malını telef edenin tazminat ödemesi hükmün ____ yönüdür.",
-    "a": "kazaen",
+    "s": "Zinaya dünyada verilen ceza, hükmün ____ müeyyidesidir.",
+    "a": "dünyevi",
     "o": [
-     "kazaen",
-     "diyaneten",
-     "örfen"
+     "dünyevi",
+     "uhrevi",
+     "manevi"
     ],
-    "x": "Kazaen: dünyevi müeyyide. Diyaneten: uhrevi müeyyide.",
+    "x": "Öteki dünyada görülecek azap ise uhrevi müeyyidedir.",
     "b": "b3"
    },
    {
     "id": "w5",
     "t": "sira",
-    "s": "Asli kaynakları sıraya diz",
+    "s": "Dört temel kaynağı sıraya diz",
     "o": [
      "Kur'an",
      "Sünnet",
@@ -121,15 +117,15 @@
    {
     "id": "w6",
     "t": "sec",
-    "s": "Hz. Peygamberin ordu kumandanı olarak yaptığı bir tercih, başkalarını bağlar mı?",
+    "s": "Hz. Peygamber’in hangi davranışı hukuk kaynağı sayılmaz?",
     "o": [
-     "Bağlar, sünnettir",
-     "Bağlamaz, sünnet-i zevaiddir",
-     "Bağlar, icmadır",
-     "Yalnız askerleri bağlar"
+     "Ordu sevk ve idaresindeki tecrübesi",
+     "Kur’an hükmünü açıklayan sözü",
+     "Gördüğü bir davranışı onaylaması",
+     "Nasıl ibadet edileceğini göstermesi"
     ],
-    "a": 1,
-    "x": "İnsanlık icabı ya da kumandan sıfatıyla yapılanlar sünnet-i zevaiddir, bağlamaz.",
+    "a": 0,
+    "x": "İnsan ve tecrübe sahibi olarak yaptıkları (yeme-içme, ordu sevki) kaynak değildir.",
     "b": "b4"
    },
    {
@@ -137,35 +133,43 @@
     "t": "dy",
     "s": "Kıyas için iki mesele arasında ortak bir illet bulunması gerekir.",
     "d": true,
-    "x": "İlleti bilinmeyen hükümde ve birbirine benzemeyen şeylerde kıyas olmaz.",
+    "x": "İllet hükmün bağlandığı ortak gerekçedir.",
     "b": "b5"
    },
    {
     "id": "w8",
     "t": "fazla",
-    "s": "Hangisi fer'i kaynak değildir?",
+    "s": "Hangisi dört temel kaynaktan biri değildir?",
     "o": [
-     "İstihsan",
-     "Maslahat",
+     "Kitap",
+     "Sünnet",
      "İcma",
-     "Zaruret"
+     "İstihsan"
     ],
-    "a": 2,
-    "x": "İcma asli kaynaktır.",
-    "b": "b6"
+    "a": 3,
+    "x": "İstihsan öteki delillerdendir.",
+    "b": "b2"
    },
    {
     "id": "w9",
     "t": "sec",
-    "s": "Üzüm satmak helal, ama alıcı şarap yapacaksa mekruh. Bu hangi ilke?",
+    "s": "Âhâd hadisi “Medinelilerin uygulamasına aykırı olmaması” şartıyla kabul eden mezhep?",
     "o": [
-     "Hile-i şer'iyye",
-     "Sedd-i zerai",
-     "Zaruret",
-     "Sahabi kavli"
+     "Hanefiler",
+     "Malikiler",
+     "Şafiiler",
+     "Hanbeliler"
     ],
     "a": 1,
-    "x": "Helalin kötülüğe giden yolunu kapatmak: sedd-i zerai.",
+    "x": "Medine ameli Malikilerin ayırt edici ölçüsüdür.",
+    "b": "b4"
+   },
+   {
+    "id": "w10",
+    "t": "dy",
+    "s": "İstihsan, delile dayanmadan kişinin beğendiği hükmü vermesidir.",
+    "d": false,
+    "x": "Daha güçlü bir delile dayanarak genel kuraldan ayrılmaktır.",
     "b": "b6"
    }
   ]
@@ -173,126 +177,98 @@
  "tekrar": [
   {
    "id": "b1",
-   "ad": "Türkler ve İslamiyet",
+   "ad": "Türklerin Müslüman olması: süreç",
    "k": [
     6
    ],
    "et": "not",
-   "onem": 1,
-   "oz": "Türkler İslamiyet'i dört sebeple kabul etti; dönüm noktası Talas'tır.",
+   "onem": 3,
+   "oz": "Karşılaşma Hz. Ömer döneminde başlar; asıl dönüşüm Karahanlılarla olur.",
    "blocks": [
     {
      "t": "sema",
      "tip": "akis",
-     "ad": "Karşılaşmadan yayılmaya",
+     "ad": "Beş durak",
      "adim": [
       {
+       "b": "Hz. Ömer",
+       "x": "ilk karşılaşma"
+      },
+      {
        "b": "Emeviler",
-       "x": "notta: 6 halifeden sonra, 100 sene"
+       "x": "Kuteybe b. Müslim fethi"
       },
       {
-       "b": "Kuteybe bin Müslim",
-       "x": "Türklerle ilk karşılaşma"
+       "b": "751 Talas",
+       "x": "dönüm noktası"
       },
       {
-       "b": "Talas",
-       "x": "Müslümanlar – Çin; Türkler Müslümanların safında"
+       "b": "Abbasiler",
+       "x": "Me'mun, Mu'tasım"
       },
       {
-       "b": "Maveraünnehir",
-       "x": "İslamiyet yayılmaya başlar"
+       "b": "Karahanlılar",
+       "x": "devlet İslam’ı benimser"
       }
      ]
     },
     {
      "t": "tablo",
      "bas": [
-      "Sebep",
-      "Açıklama"
+      "Dönem",
+      "Ne oldu?"
      ],
      "sat": [
       [
-       "**Din**",
-       "İnanç ve yaşayış yakındı"
+       "**Hz. Ömer**",
+       "Araplar Türklerle **ilk** kez karşılaştı"
       ],
       [
-       "**Ekonomik**",
-       "Yerli halkla ticaret gelişti"
+       "Emeviler",
+       "**Kuteybe b. Müslim**: **Maveraünnehir**’in **gerçek fatihi** (Semerkand dahil)"
       ],
       [
-       "**Sosyal**",
-       "Müslüman tacirlerin ahlakı"
+       "**751 Talas**",
+       "Çin ordusunu Arap ve Türk kuvvetleri birlikte durdurdu"
       ],
       [
-       "**Siyasi-askeri**",
-       "Türklere teveccüh: **Samarra** kuruldu, ordu verildi"
+       "Abbasiler",
+       "**Me'mun** ve özellikle **Mu'tasım** döneminden itibaren Türkler askeri ve idari kadrolarda giderek daha çok yer aldı"
+      ],
+      [
+       "Halifelik sınırları",
+       "**Tolunoğulları** (Ahmed b. Tolun, Mısır 880): Müslüman Türklerin **ilk** devleti; sonra **İhşidoğulları**"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "Sekiz Müslüman Türk devleti: Tolunoğulları ve İhşitler, Bulgar hanlığı, **Karahanlılar**, Gazneliler, Selçuklular, Müslüman Moğollar, Memlükler, Osmanlılar."
+     "x": "**Talas’ın iki sonucu:** Çin Batı Türkistan’dan uzaklaştı; **Müslüman–Türk yakınlaşması** başladı. **Tacirler** de İslam’ı yaydı."
     },
     {
      "t": "p",
-     "x": "Türklerin İslam'a kazandırdığı itibar: İstanbul'un fethi, İslam'ın Avrupa'ya taşınması, Moğol ve Haçlılarla mücadele. Ders **Osmanlı hukuku** esas alınarak işlenir."
+     "x": "**Karahanlılar** en önemli aşamadır. Batı kolu **X. yüzyıl başında** İslam’ı resmen kabul etti: **Satuk Buğra Han**. Doğu kolu biraz sonra, **Baytaş (Musa)** zamanında. X–XI. yüzyıllarda İslam Türkler arasında **hızla** yayıldı. Az sayıda Şaman, Musevi ve Hristiyan Türk kaldı."
     }
    ],
    "kanun": [],
-   "karistirma": [],
-   "kanca": "DESS: Din Ekonomiyle Sosyalleşip Siyasete girdi.",
-   "sinav": "“Türklerin İslamiyet'i kabul sebeplerini açıklayınız.”",
+   "karistirma": [
+    "İlk karşılaşma Hz. Ömer dönemindedir; gerçek fatih Emevi komutanı Kuteybe’dir.",
+    "Müslüman Türklerin kurduğu **ilk** devlet Tolunoğulları’dır (Mısır, 880); Türklerin Müslüman olmasında **en önemli aşama** Karahanlılardır."
+   ],
+   "kanca": "Ömer tanışır, Kuteybe fetheder, Talas yakınlaştırır, Satuk benimser.",
+   "sinav": "Sınavda böyle sorulabilir: “Türklerin Müslüman olma sürecini yazınız.”",
    "yokla": {
-    "q": "Kabulün dört sebebi?",
-    "c": "Din, ekonomik, sosyal, siyasi-askeri."
+    "q": "Talas savaşının iki sonucu nedir?",
+    "c": "Çin Batı Türkistan’dan uzaklaştı; Müslüman–Türk yakınlaşması başladı."
    },
    "ayrinti": [
     {
-     "t": "sema",
-     "tip": "zaman",
-     "ad": "İslamlaşma süreci",
-     "nokta": [
-      {
-       "z": "Hz. Ömer",
-       "b": "İlk karşılaşma",
-       "x": "Horasan, Maveraünnehir; ciddi direniş"
-      },
-      {
-       "z": "Emeviler",
-       "b": "Kuteybe b. Müslim",
-       "x": "Maveraünnehir'in gerçek fatihi; hızlı yayılma yok"
-      },
-      {
-       "z": "751",
-       "b": "Talas",
-       "x": "Arap ve Türk kuvvetleri Çin'i durdurdu"
-      },
-      {
-       "z": "880",
-       "b": "Tolunoğulları",
-       "x": "Müslüman Türklerin kurduğu ilk devlet; ardından İhşidiler"
-      },
-      {
-       "z": "X. yy başı",
-       "b": "Karahanlılar",
-       "x": "Satuk Buğra Han; en önemli merhale"
-      }
-     ]
+     "t": "p",
+     "x": "İlk ilişkiler düşmancaydı; İslam bu dönemde hızla yayılmadı. Ziyad b. Ebihi’nin Irak valiliğinde sınır Ceyhun nehrine dayandı. Tolunoğulları’nın 880’de Mısır’da kurulması, Türklerin Abbasi devlet kadrolarına ne ölçüde girdiğini gösterir."
     },
     {
      "t": "p",
-     "x": "Vize notu Türklerle ilk karşılaşmayı Kuteybe'ye bağlar; kapsamlı not Hz. Ömer dönemine kadar geri götürür. Abbasiler döneminde ilişkiler dostanedir; Mu'tasım'dan itibaren Türkler askeri kadrolarda yükselir."
-    },
-    {
-     "t": "p",
-     "x": "**Önemi**: Türkler Selçuklu, Osmanlı, Gazneli, Babürlü gibi büyük devletler kurdu; Haçlı tehdidini bertaraf etti; Anadolu ve Balkanların İslamlaşmasını sağladı; Sünni Müslümanlığı Buveyhi ve Fatımi tehdidine karşı korudu."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Selçuklu**: Selçuk Bey, Oğuzların Kınık boyundan; Cend'de Müslüman oldu. Asıl gücü Çağrı ve Tuğrul Beyler, Dandanakan zaferi. Alparslan 1071 Malazgirt; Süleyman Şah İznik'te Anadolu Selçuklu. Melikşah ve Nizamülmülk'ün ölümünden sonra dörde bölündü.",
-      "**Osmanlı**: Osman Bey, 1299. Uzun ömrünün sebebi: Ankara Savaşı sonrası Fetret Devri hariç ülke hanedan arasında **hiç paylaşılmadı**."
-     ]
+     "x": "**Kitapta yok, başka nottan:** Kabulün dört sebebi sayılır: dini (tek tanrı ve cihad anlayışı), ekonomik, sosyal ve siyasi-askeri; Abbasilerin Türkler için Samarra şehrini kurduğu yazar."
     }
    ],
    "notlar": [
@@ -307,133 +283,210 @@
    ]
   },
   {
+   "id": "b7",
+   "ad": "Önemi; Selçuklu ve Osmanlı",
+   "k": [
+    6
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Müslüman olmak hem Türk hem İslam tarihini değiştirdi; iki büyük örnek Selçuklu ve Osmanlı’dır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki yönlü önem",
+     "sol": "Türk tarihi için",
+     "sag": "İslam tarihi için",
+     "sat": [
+      [
+       "Din",
+       "Yapılarına uyan bir din buldular",
+       "Yeni ve güçlü bir unsur kazandı"
+      ],
+      [
+       "Devlet",
+       "Selçuklu, Osmanlı, Gazneli, Babürlü",
+       "Haçlılara karşı savunma"
+      ],
+      [
+       "Coğrafya",
+       "Büyük deniz devleti olma",
+       "Avrupa içleri, Anadolu ve Balkanlar"
+      ],
+      [
+       "Kimlik",
+       "Müslüman olmayan Türklerin çoğu kimliğini yitirdi",
+       "Büveyhi ve Fatımilere karşı **Sünniliğin** korunması"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Selçuklu",
+      "Osmanlı"
+     ],
+     "sat": [
+      [
+       "Kurucu ve boy",
+       "**Selçuk Bey**, Oğuz **Kınık** boyu",
+       "**Osman Bey**, **Kayı** boyu; **1299**"
+      ],
+      [
+       "Paylaşma",
+       "Üçe, sonra dörde bölündü",
+       "Fetret dışında **paylaşılmadı**"
+      ],
+      [
+       "Yapı",
+       "**Eski Türk geleneğine** uygun paylaşım; sonraki bölünmelere zemin",
+       "**Merkeziyetçi**"
+      ],
+      [
+       "Son",
+       "Anadolu Selçuklu: **XIV.** yüzyıl başı",
+       "**XX.** yüzyıl başı: yerini Cumhuriyet’e bıraktı"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Selçuklu’nun katkısı: **Anadolu’yu Türk yurdu** yaptı. Osmanlı merkeziyetçi yapısıyla en uzun ömürlü devlet oldu."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Selçuklu paylaşıldı ve parçalandı; Osmanlı merkeziyetçi kaldı ve uzun yaşadı."
+   ],
+   "kanca": "Kınık böler, Kayı toplar.",
+   "sinav": "Sınavda böyle sorulabilir: “Türklerin Müslüman olmasının Türk ve İslam tarihi bakımından önemini yazınız.”",
+   "yokla": {
+    "q": "Müslüman olmanın İslam tarihine katkılarından üçünü say.",
+    "c": "Haçlılara karşı savunma; İslam’ın Avrupa içlerine yayılması; Anadolu ve Balkanların İslamlaşması; Sünniliğin korunması."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Selçuk Bey Cend’e gelip Müslüman oldu; haraç isteyen Oğuz elçilerini kovarak bağımsızlığını ilan etti. Dandanakan’da Gazneliler yenilince Türk dünyasının liderliği Selçuklulara geçti, Tuğrul Bey hakan oldu. Ülke paylaşıldı: Ceyhun–Gazne Çağrı’ya, Büst–Sistan Musa’ya, Nişabur ve batısı ile Irak Tuğrul’a."
+    },
+    {
+     "t": "p",
+     "x": "Malazgirt (1071) Anadolu’yu açtı; İznik 1075’te merkez oldu. Melikşah ve Nizamülmülk’ten sonra devlet dört kola ayrıldı."
+    },
+    {
+     "t": "p",
+     "x": "**Yazar neden bu ikisini seçer?** Bugün yaşadığımız topraklarda kuruldular ya da bu toprakların büyük kısmına hâkim oldular."
+    }
+   ]
+  },
+  {
    "id": "b2",
-   "ad": "On iki kaynak, üç unsur",
+   "ad": "İslam hukukuna genel bakış ve şer’i deliller",
    "k": [
     7
    ],
    "et": "not",
    "onem": 2,
-   "oz": "İslamiyet sonrası Türk hukukunun 12 kaynağı, Müslüman Türk devletlerindeki hukukun 3 unsuru vardır.",
+   "oz": "İslam hukuku kaynakları ve oluşumu bakımından kendine özgüdür (sui generis); delilleri dörtle sınırlı değildir.",
    "blocks": [
     {
-     "t": "tablo",
-     "bas": [
-      "Grup",
-      "Kaynaklar"
-     ],
-     "sat": [
-      [
-       "Hukuku doğrudan gösteren",
-       "**Fıkıh kitapları** (mahkemede kanun gibi), **fetva mecmuaları** (ücretsiz hizmet veren müftüler), mahkeme sicili, kanun mecmuaları"
-      ],
-      [
-       "Ortamı gösteren",
-       "Arşiv vesikaları (büyük tahribat), kronik, hatırat, **siyasetname** (alimlerin devlet adamlarına nasihati), seyahatname"
-      ],
-      [
-       "Yardımcı",
-       "Biyografi, monografi, müracaat kitapları"
-      ]
-     ]
+     "t": "p",
+     "x": "Öteki sistemler genellikle dört temele dayanır: **örf-âdet**, devlet başkanlarının **emir ve fermanları**, **ilmi ve kazai içtihatlar**, **meclisin yasaması**. İslam hukuku **sui generis**tir (kendine özgü). Sebep **kaynakları ve oluşumu**dur; içeriği değil."
+    },
+    {
+     "t": "p",
+     "x": "Kaynaklara **edille-i şer’iyye** (şer’i deliller) denir. İlk dört delil **Kitap, sünnet, icma, kıyas**tır. Liste **dörtle sınırlı değildir**."
     },
     {
      "t": "sema",
-     "tip": "agac",
-     "ad": "Hukukun üç unsuru",
-     "kok": "Müslüman Türk devletinde hukuk",
-     "dal": [
+     "tip": "harita",
+     "ad": "Şer’i deliller",
+     "merkez": "Edille-i şer’iyye",
+     "kol": [
       {
-       "b": "Şer'i hukuk",
-       "x": "dinden gelen esas hukuk",
-       "alt": [
-        "Hususiyet, kaynak, devir, takdir"
-       ]
+       "b": "Dört temel",
+       "x": "Kur'an, sünnet, icma, kıyas"
       },
       {
-       "b": "Örfi hukuk",
-       "x": "hükümdarın koyduğu",
-       "alt": [
-        "Sahası; şer'iyle münasebeti"
-       ]
+       "b": "İstihsan",
+       "x": "kuraldan güçlü delille ayrılma"
       },
       {
-       "b": "İstisnai tatbikat",
-       "x": "ayrı uygulamalar",
-       "alt": [
-        "Cemaat, ecnebi, mahalli"
-       ]
+       "b": "Maslahat",
+       "x": "kamu yararı"
+      },
+      {
+       "b": "Örf",
+       "x": "sahih ve fasit"
+      },
+      {
+       "b": "Sahabe fetvası",
+       "x": "ittifak varsa bağlar"
+      },
+      {
+       "b": "Ötekiler",
+       "x": "önceki şeriatlar, sedd-i zerai, istishab"
       }
      ]
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Şeriat**: peygamberin getirdiği din (inanç, ibadet, ahlak, hukuk).",
-      "**Fıkıh**: “derin anlamak”; şeriatı bildiren ilim.",
-      "**Fakih**: fıkıhta derinleşen kişi."
-     ]
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Şeriat dinin bütünü, fıkıh onu bildiren ilimdir. Pozitif hukuk için şeriat ve kanun, hukuk ilmi için fıkıh denir."
-   ],
-   "kanca": "",
-   "sinav": "“Müslüman Türk devletlerinde hukukun unsurlarını şemayla gösteriniz.”",
-   "yokla": {
-    "q": "Hukukun üç unsuru?",
-    "c": "Şer'i hukuk, örfi hukuk, istisnai tatbikatlar."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "İslam hukukunun kaynakları ve meydana geliş şekli başka sistemlerden farklıdır; bu onu **_sui generis_** (kendine özgü) kılar. Klasik metinlerde kaynağa **şer'i delil** denir."
     },
     {
      "t": "tablo",
      "bas": [
       "Kaynak",
-      "Mezheplerin tutumu"
+      "Hanefi ve Maliki",
+      "Şafii",
+      "Hanbeli"
      ],
      "sat": [
       [
-       "Kitap, Sünnet",
-       "Herkesçe birinci; büyük çoğunlukça ikinci"
+       "Âhâd hadis",
+       "Şartla kabul",
+       "Kabul",
+       "Kabul"
       ],
       [
        "İcma",
-       "Malik: Medine halkı; Ahmed: sahabe; Şia: Ehl-i Beyt icmaı"
-      ],
-      [
-       "Kıyas",
-       "Çoğunluk kabul; Şiî-İmamiler, Nazzamiler, Zahiriler reddeder"
+       "Hanefi kabul eder; Maliki için Medinelilerin ittifakı yeter",
+       "Kabul; sükutiyi etmez",
+       "Sahabe ya da dört halife yeter"
       ],
       [
        "İstihsan",
-       "Hanefi, Maliki, Hanbeli kabul; **Şafii reddeder**"
+       "Kabul",
+       "Genel kanaate göre ret",
+       "Kabul"
       ],
       [
        "Maslahat",
-       "Maliki ve Hanbelide ayrı kaynak; Hanefi “istihsan” içinde kullanır; Şafii reddeder"
+       "Hanefi istihsan adıyla; Maliki ayrı kaynak",
+       "Ret",
+       "Ayrı kaynak"
       ],
       [
-       "Örf",
-       "Hanefi: örf sebebiyle istihsan; Maliki: Medine halkının ameli"
-      ],
-      [
-       "Sahabe fetvası",
-       "İttifak varsa bağlayıcı; münferit görüşte ihtilaf"
+       "**Medine ameli**",
+       "Maliki özel önem verir",
+       "Ret",
+       "Belirtilmez"
       ]
      ]
-    },
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Sui generis denmesi hükümlerin içeriğinden değil, kaynak ve oluşumdan gelir."
+   ],
+   "kanca": "Dört temel var, kapı dörtte kapanmaz.",
+   "sinav": "Sınavda böyle sorulabilir: “İslam hukuku neden kendine özgü (sui generis) sayılır?”",
+   "yokla": {
+    "q": "Öteki hukuk sistemlerinin dayandığı dört temel nedir?",
+    "c": "Örf-âdet, emir ve fermanlar, ilmi ve kazai içtihatlar, meclisin yasaması."
+   },
+   "ayrinti": [
     {
      "t": "p",
-     "x": "Kaynak sırasının dayanağı **Muaz b. Cebel hadisi**dir: “Kitapla, bulamazsam Sünnetle, onda da bulamazsam içtihadımla hükmederim.”"
-    },
-    {
-     "t": "p",
-     "x": "Mecelle m. 14 de aynı fikri kurala çevirir: nassın bulunduğu yerde içtihada mesağ (izin) yoktur."
+     "x": "**Kitapta yok, başka nottan:** Kaynaklar on iki olarak sayılır (dört asli, öteki sekiz fer’i); hukukun üç unsuru ilahi kaynak, müctehid yorumu ve örf diye verilir; şeriat ilahi hükümler, fıkıh ise bunlardan anlaşılan bilgi, fakih de bu bilginin sahibi olarak tanımlanır."
     }
    ],
    "notlar": [
@@ -445,90 +498,100 @@
   },
   {
    "id": "b3",
-   "ad": "İslam hukukunun altı hususiyeti",
+   "ad": "İslam hukukunun üç ayırt edici özelliği",
    "k": [
     8
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Dini menşeili, müstakil, devamlı, cihanşümul, hukukçular hukuku ve kazuistik.",
+   "oz": "Dini kaynaklıdır, ferdi içtihatla oluşmuştur, kazüistik (meseleci) metotla gelişmiştir.",
    "blocks": [
     {
-     "t": "tablo",
-     "bas": [
-      "Hususiyet",
-      "Anlamı"
-     ],
-     "sat": [
-      [
-       "**Dini menşeili**",
-       "Hükümler ilahi; esas **nass** (Kur'an ve sünnet). Müeyyide hem dünyevi hem uhrevi"
-      ],
-      [
-       "**Müstakil**",
-       "Bağımsız. Yahudi hukukuna benzerlik, ikisinin de ilahi olmasından"
-      ],
-      [
-       "**Devamlı**",
-       "Başka otorite değiştiremez; nass değişmez, **tefsir değişebilir**"
-      ],
-      [
-       "**Cihanşümul**",
-       "Herkese uygulanabilir; ama **darülharbde** (şeriatın hâkim olmadığı ülke) uygulanamaz: merci ve mahkeme yok"
-      ],
-      [
-       "**Hukukçular hukuku**",
-       "Müctehidler (hüküm çıkarabilen hukukçular) nassı usulle norma çevirir"
-      ],
-      [
-       "**Kazuistik**",
-       "Her müessese ayrı hükümde; genel ilkelere **kavaid-i külliye** denir"
-      ]
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Üç ayırt edici özellik",
+     "kok": "İslam hukuku",
+     "dal": [
+      {
+       "b": "Dini menşeli",
+       "x": "kaynağı vahiy; iki müeyyide"
+      },
+      {
+       "b": "Ferdi içtihat",
+       "x": "hukukçuların görüşleriyle oluştu"
+      },
+      {
+       "b": "Kazüistik",
+       "x": "her mesele ayrı ayrı çözülür"
+      }
      ]
+    },
+    {
+     "t": "p",
+     "x": "**1) Dini menşeli:** Temel esaslar Allah ve Peygamber’den gelir; Mecelle **md. 14** nas varken içtihat yapılamayacağını söyler. Kur’an **vahy-i metlüv** (anlamı da sözü de Allah’ın), sünnet **gayr-ı metlüv** (anlamı Allah’ın, sözü Peygamber’in) sayılır. **İkili müeyyide** vardır: zinaya dünyada **ceza**, ahirette **azap**. Bu yüzden hükümlere gönüllü ve titiz uyulmuştur."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Beşeri katkı** vardır: bütün hükümler ilahi değildir; ayrıntıyı hukukçular kurdu.",
+      "İçtihada dayanan hükümler **kutsal ve değişmez değildir**.",
+      "Sistem **teokratik** değildir; kilise (kanonik) hukukundan ayrılır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**2) Ferdi içtihat:** Hukuku devlet değil **müctehid hukukçular** geliştirdi (**dört halife** dönemi ayrı). Devlet başkanına yasama yetkisi tanınır, ama **müctehid** olması şart koşulur. **Menfi sonuç:** kimi hukukçu nazari (teorik) meselelerle fazla uğraştı; uygulama sorunları ise normal gelişimin dışında çözüldü."
+    },
+    {
+     "t": "p",
+     "x": "**3) Kazüistik:** Soyut genel kural yerine **tek tek olaylar** çözüldü. **H. III. asırdan** itibaren **külli kaideler** (genel ilkeler) derlendi; Mecelle’nin ilk **100 maddesi** bunlardandır. Ama akit, borç, suç için **genel hükümler** (genel kısım) yazılmadı."
     },
     {
      "t": "sema",
      "tip": "kars",
-     "ad": "Malı telef eden kişi",
-     "sol": "Diyaneten",
-     "sag": "Kazaen",
+     "ad": "Meseleci ve soyut metot",
+     "sol": "Kazüistik",
+     "sag": "Mücerret (soyut)",
      "sat": [
       [
-       "Müeyyide",
-       "Uhrevi",
-       "Dünyevi"
+       "Yol",
+       "Olaydan olaya çözüm",
+       "Genel kural konur, olaya uygulanır"
       ],
       [
-       "Sonuç",
-       "Ahirette karşılığını görür",
-       "Tazminat öder"
+       "Artısı ve eksisi",
+       "Dakik ve adil; ama kuşatmak güç",
+       "Kavramak kolay"
       ]
      ]
     }
    ],
    "kanun": [],
    "karistirma": [
-    "“Devamlı” hiç değişmez demek değildir: nass sabit, tefsir zamana ve zemine göre değişebilir."
+    "Dini menşeli olmak, teokratik olmak ya da her hükmün vahiy olması demek değildir."
    ],
-   "kanca": "Di-Mü-De-Ci-Hu-Ka: Din Müstakil Devam eder, Cihana Hukukçularla Kazuistik yayılır.",
-   "sinav": "“İslam hukukunun hususiyetlerini sayıp açıklayınız.”",
+   "kanca": "Din, içtihat, mesele.",
+   "sinav": "Sınavda böyle sorulabilir: “İslam hukukunu öteki hukuk sistemlerinden ayıran özellikleri yazınız.”",
    "yokla": {
-    "q": "Cihanşümul ama darülharbde uygulanmaz: neden?",
-    "c": "Orada onu tatbik edecek resmi merci ve mahkeme yoktur."
+    "q": "Ferdi içtihat özelliğinin olumsuz sonucu nedir?",
+    "c": "Bazı hukukçular nazari meselelerle fazla uğraştı; uygulama sorunları normal gelişim dışında çözüldü."
    },
    "ayrinti": [
     {
-     "t": "ul",
-     "items": [
-      "**Dini menşe**: Kur'an vahy-i metluvdur (lafzı ve anlamı Allah'a ait), Sünnet vahy-i gayr-ı metluv (anlamı ilahi, sözü Peygambere ait). Ama hükümlerin hepsi ilahi değildir; ayrıntıyı hukukçular kurmuştur. Bu yönüyle **kanonik (kilise) hukukundan** ayrılır.",
-      "**Çifte müeyyide**: dini (uhrevi azap) ve hukuki (dünyevi ceza). Hükümlerin gönüllü uygulanmasını sağlamıştır.",
-      "**Ferdî içtihat**: Dört halife dönemi dışında devletin doğrudan rolü olmamıştır. Olumsuz sonucu, bazı hukukçuların nazari problemlerle aşırı uğraşmasıdır.",
-      "**Kazuistik metot**: Klasik eserlerde her işlem ve olay ayrı ayrı ele alınır. Faydası dakik ve adil çözüm, zorluğu bilgiyi kavramanın güçlüğüdür."
-     ]
+     "t": "p",
+     "x": "Emevilerden itibaren halifeler, Ömer b. Abdülaziz dışında, hukukun oluşumundan uzak durdu: kendilerini yetersiz gördüler, hukukçular da karışmalarını istemedi. Me’mun’un halku’l-Kur’an müdahalesi sert tepki doğurdu."
     },
     {
      "t": "p",
-     "x": "Hukukçular zamanla mücerret (soyut) ya da karma metoda yöneldi. H. III. asırdan sonra **küllî kaideler** derlendi: Hanefilerde Kerhî, Debûsî, **İbn Nüceym**; Şafiilerde Suyutî. Mecelle'nin mukaddimesi bu kaideleri **100 maddede** toplar. Yine de akitler, haksız fiiller ve suçlar için genel hükümler (genel teori) kurulmamıştır."
+     "x": "Genel hükümlerin yazılmaması hicri IV. asırdan itibaren başlayan duraklamaya bağlanır. Sünnet de ilahi iradeyi yansıtır: aykırı davranış vahiyle düzeltilmiştir."
+    },
+    {
+     "t": "p",
+     "x": "Külli kaideleri derleyenler: Hanefilerden Debbas, Kerhi, Debusi, İbn Nüceym; Şafiilerden Cüveyni, İzzeddin b. Abdisselam, Süyuti; Malikilerden Karafi; Hanbelilerden İbn Receb."
+    },
+    {
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** Müstakil (bağımsız), devamlı ve cihanşümul (evrensel) oluşu da sayılıp altı özellik denir. Hoca altı isterse bunları ekle."
     }
    ],
    "notlar": [
@@ -546,131 +609,167 @@
    ],
    "et": "not",
    "onem": 3,
-   "oz": "İlk iki asli kaynak nasstır; sünnetin yalnız hüda kısmı başkalarını bağlar.",
+   "oz": "Kur'an ilk kaynaktır ama kanun kitabı değildir; sünnet onu pekiştirir, açıklar, sınırlar ve yeni hüküm koyar.",
    "blocks": [
     {
      "t": "p",
-     "x": "**Kur'an**'ın içeriği: **ahkâm** (hükümler), **ahbar** (Allah'ın sıfatları, yaratılış), **haber** (kıssalar). Ayetin iniş sebebini, yani **esbab-ı nüzulü** bilmek gerekir."
+     "x": "**Kur'an:** **23 yılda** indi. **Hz. Ebu Bekir** döneminde **Zeyd b. Sabit**’li heyet topladı, **Hz. Osman** döneminde çoğaltıldı. **Kanun mecmuası değildir**; öteki kaynaklara ihtiyaç bundandır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kur'an'da hüküm türü",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Genel prensip**",
+       "Şura, adaletle hükmetme, suç-ceza dengesi, ahde bağlılık"
+      ],
+      [
+       "**Özet** hüküm",
+       "Had, kısas, zekât, alışveriş helal ve faiz haram"
+      ],
+      [
+       "**Ayrıntılı** hüküm (az)",
+       "Evlenme yasakları, boşanma, miras"
+      ]
+     ]
     },
     {
      "t": "p",
-     "x": "**Sünnet**: Peygamberin yaptığı, övdüğü ya da görüp ses etmediği şey. Onu nakleden söz **hadis**tir; hadis **sened** (raviler, yani nakledenler) ve metinden oluşur."
+     "x": "**Sünnet:** Hz. Peygamber’in sözleri (**kavli**), davranışları (**fiili**) ve onayları (**takriri**). Kaynak sayılmayanlar: insan olarak yaptıkları (yeme-içme), ordu sevki gibi tecrübeler, kendine özgü hükümler (aralıksız oruç). Kitap ve sünnete **nas** denir; nas varken içtihat yapılmaz (Mecelle **md. 14**)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Sünnetin görevi",
+      "Anlamı",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**Tekit**",
+       "Hükmü pekiştirir",
+       "Başkasının malını haksız alma yasağı"
+      ],
+      [
+       "**Tafsil**",
+       "Özet hükmü açıklar",
+       "Zekâtın hangi maldan, ne kadar"
+      ],
+      [
+       "**Tahsis**",
+       "Genel hükmü daraltır",
+       "Ölü eti yasağından deniz canlıları ayrılır"
+      ],
+      [
+       "**Takyid**",
+       "Mutlak hükmü kayda bağlar",
+       "Vasiyet 1/3 ile sınırlanır"
+      ],
+      [
+       "**Yeni hüküm**",
+       "Kur’an’da olmayanı koyar",
+       "Nineye 1/6 miras"
+      ]
+     ]
     },
     {
      "t": "tablo",
      "bas": [
       "Hadis türü",
-      "Ravi"
+      "Tanım"
      ],
      "sat": [
       [
-       "**Sahih**",
-       "Adil, bilgili, hafızası güçlü; kesintisiz"
+       "**Mütevatir**",
+       "III. asra kadar her nesilde, yalanda birleşemeyecek çok ravi"
       ],
       [
-       "**Hasen**",
-       "Daha ortalama"
+       "**Meşhur**",
+       "İlk iki nesilde bir iki kişi, sonra çok kişi"
       ],
       [
-       "**Zayıf**",
-       "Hafızası ya da adaleti gevşek"
+       "**Âhâd**",
+       "Her nesilde bir ravi; hukuk hadislerinin çoğu"
       ],
       [
-       "**Mevzu**",
-       "Uydurma"
+       "**Muttasıl**",
+       "Senette (ravi zincirinde) kopukluk yok"
+      ],
+      [
+       "**Munkatı**",
+       "Senette kopukluk var"
+      ],
+      [
+       "**Mürsel**",
+       "Munkatının özel türü: Peygamber’den duyan sahabi anılmaz"
       ]
      ]
     },
     {
      "t": "tablo",
      "bas": [
-      "Sünnet kısmı",
-      "Ne?",
-      "Bağlar mı?"
+      "İmam ya da mezhep",
+      "Âhâd hadis",
+      "Mürsel hadis"
      ],
      "sat": [
       [
-       "**Zevaid**",
-       "İnsanlık icabı, kumandanlık",
-       "Hayır"
+       "**Hanefi**",
+       "**Ağır şartla**",
+       "Muttasıl gibi kabul"
       ],
       [
-       "**Hasais-i nebi**",
-       "Ona mahsus: 4'ten fazla evlilik, mehrsiz evlilik, zekat malı almamak, miras bırakmamak",
-       "Başkasına caiz değil"
+       "**Maliki**",
+       "Medine ameline aykırı değilse",
+       "Muttasıl gibi kabul"
       ],
       [
-       "**Hüda**",
-       "Diğer sünnetler",
-       "Evet"
+       "**Şafii**",
+       "Kabul",
+       "Şartlı kabul"
+      ],
+      [
+       "**Hanbeli**",
+       "Kabul",
+       "Yalnız zaruret halinde"
       ]
      ]
+    },
+    {
+     "t": "p",
+     "x": "**Hanefi şartları:** ravi kendi rivayetine aykırı davranmamalı; hadis herkesin bilmesi gereken sık bir olaya ilişkin olmamalı; ravi hukukçu değilse kıyasa ve hukuk esaslarına aykırı düşmemeli."
+    },
+    {
+     "t": "p",
+     "x": "**Senet + metin**. Resmi derleme: **Ömer b. Abdülaziz** (Zühri). **Muaz hadisi:** Kitap, sünnet, içtihat."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Sınavda şunu yaz: Kur'an Hz. Ebu Bekir döneminde, Zeyd b. Sabit başkanlığındaki heyetçe kitap haline getirildi; Hz. Osman döneminde çoğaltıldı. Vize notundaki “Hz. Ömer kitaplaştırdı” cümlesi kapsamlı nota uymaz."
+    "Tahsis genel hükmü, takyid mutlak hükmü daraltır.",
+    "Mütevatir–meşhur–âhâd ravi sayısıyla; muttasıl–munkatı–mürsel senetle ilgilidir."
    ],
-   "kanca": "Sahih, Hasen, Zayıf, Mevzu: güven azalır.",
-   "sinav": "“Sünneti tanımlayıp bağlayıcılık bakımından kısımlarını yazınız.”",
+   "kanca": "Sünnet: pekiştir, açıkla, sınırla, kayda bağla, ekle.",
+   "sinav": "Sınavda böyle sorulabilir: “Sünnetin Kur’an karşısındaki işlevlerini örnekle yazınız.”",
    "yokla": {
-    "q": "Bağlayıcılık bakımından sünnetin üç kısmı?",
-    "c": "Zevaid (bağlamaz), hasais-i nebi (ona mahsus), hüda (bağlar)."
+    "q": "Kur'an hangi halife döneminde toplandı, hangisinde çoğaltıldı?",
+    "c": "Hz. Ebu Bekir döneminde toplandı, Hz. Osman döneminde çoğaltıldı."
    },
    "ayrinti": [
     {
      "t": "p",
-     "x": "Kur'an **23 yılda** bölüm bölüm geldi. Hukuki esasları üç türdür: **genel prensipler** (şura, adalet), **özet hükümler** (hadd, kısas, zekat), az sayıda **ayrıntılı hüküm** (evlenme yasakları, miras taksimi)."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Sünnetin Kur'an karşısındaki işi",
-      "Örnek"
-     ],
-     "sat": [
-      [
-       "**Teyit**: hükmü tekrarlar",
-       "Başkasının malını haksız yememe"
-      ],
-      [
-       "**Tafsil, tahsis, takyid**: açıklar, daraltır, kayıtlar",
-       "Zekat oranları; leş yasağında deniz ölüsü istisnası; **vasiyetin 1/3 ile sınırlanması**"
-      ],
-      [
-       "**Yeni hüküm** koyar",
-       "Nineye torunun terekesinden **1/6** pay"
-      ]
-     ]
+     "x": "Kur’an’a karışır diye sünnet Peygamber’in sağlığında Kur’an ölçüsünde yazılmadı; bir ara yazılması yasaklandı."
     },
     {
      "t": "p",
-     "x": "Sünnetin türleri: sözlü, fiilî, **takrirî** (onay). Kaynak olmayan davranışlar: yeme-içme tarzı, ordu sevki, ona özgü hükümler (savm-ı visal: aralıksız oruç)."
+     "x": "Eserler: İmam Malik’in Muvatta’sı (II. asır), Ahmed b. Hanbel’in Müsned’i (III. asır) ve kütüb-i sitte: Buhari, Müslim, Ebu Davud, İbn Mace, Tirmizi, Nesai."
     },
     {
      "t": "p",
-     "x": "**Yazıya geçirilmesi**: Başta Kur'an'a karışmasın diye yasaklandı. Hicri I. asrın sonunda halife **Ömer b. Abdülaziz** toplanmasını emretti; İbn Şihab ez-Zührî topladı. Sonra Muvatta, Müsned ve **Kütüb-i Sitte** (altı hadis kitabı) geldi."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Ölçüt",
-      "Hadis türleri"
-     ],
-     "sat": [
-      [
-       "Ravi sayısı",
-       "**Mütevatir** (yalanda birleşmesi imkânsız çoklukta), **meşhur**, **ahad** (hukuk hadislerinin çoğu)"
-      ],
-      [
-       "Senette kopukluk",
-       "**Muttasıl** (yok), **munkatı'** (var), **mürsel** (sahabinin adı yok)"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "Ahad hadisi Şafii ve Hanbeliler kabul eder; Hanefiler ve Malikiler şartlı kabul eder."
+     "x": "**Kitapta yok, başka nottan:** Sünnet zevaid, hasaisü’n-nebi ve hüda diye; hadis sahih, hasen, zayıf, mevzu diye ayrılır; ayetin iniş sebebine esbab-ı nüzul denir."
     }
    ],
    "notlar": [
@@ -688,112 +787,96 @@
    ],
    "et": "not",
    "onem": 3,
-   "oz": "İcma müctehidlerin ittifakı, kıyas illet üzerinden benzer meseleye varmaktır.",
+   "oz": "İcma müctehidlerin ittifakıdır; kıyas, ortak illetle hükmü benzer meseleye taşır.",
    "blocks": [
     {
-     "t": "sema",
-     "tip": "kars",
-     "ad": "İcma mı, kıyas mı?",
-     "sol": "İcma-i ümmet",
-     "sag": "Kıyas-ı fukaha",
+     "t": "p",
+     "x": "**İcma:** bir dönemdeki **müctehidlerin** bir meselenin hükmünde **ittifakı**. Kitap, sünnet ya da kıyasa **dayanmalıdır**; dayandığı yoruma **kesinlik** kazandırır. İlk iki halife döneminde gerçekleşti. Örnek: nineye **1/6**, Kur’an’ın kitaplaştırılması, Irak topraklarının fatihlere dağıtılmaması."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kimin ittifakı yeter?",
+      "Görüş"
+     ],
      "sat": [
       [
-       "Öz",
-       "Bir asırdaki müctehidlerin ittifakı",
-       "Benzer meselenin hükmünü uygulamak"
+       "**Bütün** müctehidlerin",
+       "Genel görüş"
       ],
       [
-       "Neye dayanır?",
-       "Kişilerin birleşmesine",
-       "İki meselenin ortak illetine"
+       "Medine müctehidlerinin",
+       "**Malik**"
       ],
       [
-       "Kullanım",
-       "İlk senelerde çok, sonra kullanılmadı",
-       "Nassta hüküm olmayan yeni mesele"
+       "Sahabe / dört halife",
+       "**Ahmed b. Hanbel**"
+      ],
+      [
+       "Ehl-i Beyt’in ya da on iki imamdan **birinin** katıldığı icma",
+       "**Şia**"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "**İcma**: bir **asırda** bulunan **müctehidlerin** bir hükümde **ittifakı**. Kur'an icmaya uyulmasını emreder."
+     "x": "**Sarih** icma: herkes görüşünü söyler. **Sükuti** icma: bir kısmı susar. Hanefilerin çoğu sükutiyi kabul eder; **Şafii etmez**."
     },
     {
      "t": "p",
-     "x": "**Kıyas**: nassta hükmü olmayan meseleye, benzerinin hükmünü **illet** (ortak gerekçe) üzerinden uygulamak."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**İlleti bilinmeyen** hükümde kıyas yapılmaz.",
-      "**Birbirine benzemeyen** şeyler kıyaslanmaz.",
-      "İllet bazen **nassta açıkça** belirtilir."
-     ]
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "İcma kişilerin birleşmesidir, kıyas meselelerin benzemesidir. Tek hukukçu kıyas yapabilir, icma yapamaz."
-   ],
-   "kanca": "KSİK: Kur'an Sünnetle İcma Kurar.",
-   "sinav": "“İcma ve kıyası tanımlayıp ayırınız.”",
-   "yokla": {
-    "q": "Kıyasın yapılamadığı iki hal?",
-    "c": "İllet bilinmiyorsa; meseleler birbirine benzemiyorsa."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "İcma bir kaynağa dayanmak zorundadır. İşlevi, yorumun **kesinliğini** göstermek ve zannî (kesin olmayan) kaynağa katiyet kazandırmaktır."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Sarih (açık) icma**: bütün hukukçular açıkça aynı görüşte birleşir.",
-      "**Sükûtî (zımnî) icma**: bazıları görüş bildirir, ötekiler susar. Çoğu Hanefi kabul eder, Şafii etmez.",
-      "Örnekler: Kur'an'ın kitap haline getirilmesi, nineye 1/6 pay, Irak topraklarının fatihlere dağıtılmaması.",
-      "İlk iki halife döneminde mümkündü, çünkü müctehidlerin neredeyse tamamı Medine'deydi."
-     ]
+     "x": "**Kıyas:** nassta hükmü olmayan meseleye, **ortak illet** yüzünden benzerinin hükmünü vermek. Dört unsur: **asıl** (makisün aleyh), **fer’** (makis), **illet**, **hüküm**. Çoğunluk **kıyasa kıyası** reddeder. Kimi onu kaynak değil **yöntem** sayar; çoğunluk kaynak sayar."
     },
     {
      "t": "sema",
-     "tip": "agac",
-     "ad": "Kıyasın dört unsuru",
-     "kok": "Kıyas",
-     "dal": [
+     "tip": "akis",
+     "ad": "Örnek: vasiyet edeni öldüren",
+     "adim": [
       {
        "b": "Asıl",
-       "x": "hükmü bilinen mesele",
-       "alt": [
-        "Katil mirasçı olamaz"
-       ]
+       "x": "katil mirasçı olamaz (nas)"
       },
       {
-       "b": "Fer'",
-       "x": "hükmü bilinmeyen mesele",
-       "alt": [
-        "Vasiyet edeni öldüren"
-       ]
+       "b": "Fer’",
+       "x": "vasiyet edeni öldüren"
       },
       {
        "b": "İllet",
-       "x": "ortak gerekçe",
-       "alt": [
-        "Mala bir an önce kavuşma arzusu"
-       ]
+       "x": "mala bir an önce kavuşma isteği"
       },
       {
        "b": "Hüküm",
-       "x": "varılan sonuç",
-       "alt": [
-        "Vasiyet lehdarı da mahrum kalır"
-       ]
+       "x": "vasiyetten de yararlanamaz"
       }
      ]
     },
     {
      "t": "p",
-     "x": "Kıyasa dayanan kıyas çoğunlukça kabul edilmez. Kıyası Şiî-İmamiler, Nazzamiler ve Zahiriler reddeder. Hanefiler **hadd ve kısasta** kıyas yapmaz, yalnız tazirde yapar. Hz. Ömer'in Ebu Musa el-Eş'arî'ye mektubu kıyasın delillerindendir."
+     "x": "**Reddedenler:** Şii-İmamiler, Nazzamiler, Zahiriler: hükümlerin illeti bilinemez. Çoğunluk: hukuki hükümlerin illeti bilinebilir. **Delil:** nas örnekleri, sahabe icması, Hz. Ömer’in Ebu Musa’ya mektubu."
+    },
+    {
+     "t": "p",
+     "x": "**Had ve kısas:** **Hanefiler** kıyası yalnız **tazirde** kabul eder; **Şafiiler** kimi had ve kısasta da yapar."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "İcma kişilerin birleşmesine, kıyas meselelerin benzerliğine dayanır.",
+    "İcma halkın çoğunluğu değil, müctehidlerin ittifakıdır."
+   ],
+   "kanca": "Asıl, fer’, illet, hüküm: dörtsüz kıyas olmaz.",
+   "sinav": "Sınavda böyle sorulabilir: “Kıyasın unsurlarını bir örnekle açıklayınız.”",
+   "yokla": {
+    "q": "Sükuti icma nedir, kim kabul etmez?",
+    "c": "Müctehidlerin bir kısmının görüş bildirip diğerlerinin susmasıdır; Şafii kabul etmez."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İcmanın örneği olarak sahabenin ortak kararları verilir; uygulamaya dayanan (ameli) icma da anılır. Sonraki dönemlerde icmanın gerçekleşmediği söylenir."
+    },
+    {
+     "t": "p",
+     "x": "Zahiriler de sonunda bir ölçüde kıyas yapmış, buna nassın delaleti demiştir. İcmayla sabit hüküm asıl olabilir; bir kısım hukukçu buna karşı çıkar. Livatayı Hanefiler ayrı bir tazir suçu, Şafiiler kıyasla zina türü sayar. Âmidi sükuti icmayı zanni kaynak sayar."
     }
    ],
    "notlar": [
@@ -805,133 +888,120 @@
   },
   {
    "id": "b6",
-   "ad": "Yedi fer'i kaynak",
+   "ad": "İstihsan, maslahat, örf, sahabe fetvası",
    "k": [
     10
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Asli kaynaklar yetmezse sahabi kavli, istihsan, örf-âdet, maslahat, zaruret, önceki şeriatlar ve hukuki çarelere gidilir.",
+   "oz": "İstihsan kuraldan güçlü delille ayrılır; maslahat ve örf şartlarla, sahabe fetvası ittifakla bağlar.",
    "blocks": [
+    {
+     "t": "p",
+     "x": "**İstihsan:** açık kıyasla varılan hükmü bırakıp **gizli (kuvvetli) kıyasa** başvurmak ya da özel bir meselede **genel kuraldan ayrılmak**. Bunu gerektiren bir delil bulunmalıdır: Kitap, sünnet, icma, örf, maslahat, zaruret."
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Arazi vakfında irtifak hakları",
+     "sol": "Açık kıyas",
+     "sag": "İstihsan",
+     "sat": [
+      [
+       "Neye benzetilir?",
+       "Satışa",
+       "Kiraya"
+      ],
+      [
+       "İrtifak hakları",
+       "Yazılmadıkça geçmez",
+       "Yazılmasa da vakfa girer"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Başka örnekler: **kitap vakfı, selem** (parası peşin, malı sonra satış), **istisna** akdi (sipariş üzerine yapım), **para vakfı**. Hanefi, Maliki, Hanbeli kabul eder. **Şafii** “istihsan yapan kendi din koymuş olur” diye reddeder; yazara göre karşı çıktığı keyfi hükümdür."
+    },
     {
      "t": "tablo",
      "bas": [
       "Kaynak",
-      "Tanım",
-      "Örnek"
+      "Özü ve şartı"
      ],
      "sat": [
       [
-       "**Sahabi kavli**",
-       "Peygamberi mümin olarak görenin fetvası",
-       "Baba yoksa dede geçer"
+       "**Maslahat** (mesalih-i mürsele)",
+       "Nassın ne onayladığı ne reddettiği yarar; **gerçek ve genel** olmalı, nass ve icmaya aykırı olmamalı"
       ],
       [
-       "**İstihsan**",
-       "Kıyas çözemeyince örf, zaruret, maslahatla **istisnai hüküm**",
-       "Müzaraa, kitap vakfı, yetim malı"
+       "**Örf**",
+       "**Sahih** (geçerli) ve **fasit**; Mecelle **md. 39**: zamanla hükümler değişir"
       ],
       [
-       "**Örf-âdet**",
-       "Ümmetin güzel gördüğü",
-       "Örfle verilen hüküm örfle değişir"
+       "**Sahabe fetvası**",
+       "**İttifak** varsa bağlar (icmadır). Tek görüş: kimine göre bağlar, kimine göre tercih edilir. Farklı görüş varsa biri seçilir"
       ],
       [
-       "**Maslahat**",
-       "Umumun menfaati",
-       "Çoğun menfaati aza tercih"
-      ],
-      [
-       "**Zaruret**",
-       "Elde olmayan zorunluluk",
-       "Ölüm tehdidi; ölçülü olunur"
-      ],
-      [
-       "**Önceki şeriatlar**",
-       "Kur'an'da geçen, **neshedilmemiş** (kaldırılmamış) hüküm",
-       "Delildir"
-      ],
-      [
-       "**Hile-i şer'iyye**",
-       "Kaçınılmaz durumda meşru çare",
-       "Kıymaya önceki parçanın karışması"
-      ]
-     ]
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "İstihsan misali",
-      "Kıyas ne derdi?",
-      "İstihsan"
-     ],
-     "sat": [
-      [
-       "Müzaraa (ürün ortaklığı)",
-       "Kira gibi ölümle biter",
-       "**Şirkete** benzetildi (maslahat)"
-      ],
-      [
-       "Kitap vakfı",
-       "Menkul vakfedilemez",
-       "Makul görüldü (zaruret)"
-      ],
-      [
-       "Yetim ve vakıf malının gaspı",
-       "Menfaat mal değil, tazmin yok",
-       "Menfaat **tazmin** edilir (maslahat)"
+       "Ötekiler",
+       "Önceki şeriatlar, **sedd-i zerai**, **istishab**"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "Örfün şartları: **geçerli**, kesintisiz ve uzun süreli, **sahih** (meşru ve akla uygun). Nassla çatışırsa **nass** üstündür. **Sedd-i zerai**: helalin kötülüğe giden yolunu kapatmak."
+     "x": "Maslahat örnekleri: **Kur’an’ın toplanması**; bir kişiyi birlikte öldürenlerin **hepsine kısas**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Örf ayrımı",
+      "Türleri"
+     ],
+     "sat": [
+      [
+       "Hukuka uygunluk (en önemlisi)",
+       "**Sahih**: aykırı değil · **fasit**: aykırı, kaynak olamaz"
+      ],
+      [
+       "Kapsam",
+       "**Genel**: herkes · **özel**: bölge ya da zümre"
+      ],
+      [
+       "Biçim",
+       "**Sözlü** · **ameli** (uygulamaya dayanan)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Maslahatta mezhepler:** Maliki ve Hanbeliler ayrı kaynak sayar. Hanefiler “maslahat sebebiyle **istihsan**” der. Şafiiler Kitap ve sünnetin çerçevesi dışında kalanı kaynak saymaz."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Hile-i şer'iyye meşru çare, hile-i batıla kanuna karşı hiledir.",
-    "Bazı mezhepler kıyası sahabi kavlinden üstün tutar."
+    "Mesalih-i mürsele nassta hiç anılmayan yarardır; nassın tanıdığı yarara muteber maslahat denir.",
+    "İstihsan keyfi beğenme değildir; delile dayanır.",
+    "Mecelle **md. 39** (zamanla hüküm değişir) örfe dayalı hükümler içindir; nassın açık hükmünde **md. 14** (nas varken içtihat yok) geçerlidir."
    ],
-   "kanca": "SİÖ-MZ-ÖH: Sahabe İstihsanla Örfe Maslahat Zorla Önceki Hileyi.",
-   "sinav": "“İstihsanı tanımlayıp iki misal veriniz.”",
+   "kanca": "İstihsan ayrılır, maslahat yarar, örf alışkı, sahabe ittifak.",
+   "sinav": "Sınavda böyle sorulabilir: “İstihsan nedir? Kıyastan farkını örnekle açıklayınız.”",
    "yokla": {
-    "q": "Yedi fer'i kaynak?",
-    "c": "Sahabi kavli, istihsan, örf-âdet, maslahat, zaruret, önceki şeriatlar, hukuki çareler."
+    "q": "Maslahatın delil olması için iki temel şart nedir?",
+    "c": "Yararın gerçek ve genel olması, nass ve icmaya aykırı düşmemesi."
    },
    "ayrinti": [
     {
-     "t": "tablo",
-     "bas": [
-      "İstihsan türü",
-      "Örnek"
-     ],
-     "sat": [
-      [
-       "Açık kıyastan **gizli kıyasa** dönme",
-       "Arazi vakfı satışa değil **kiraya** benzetilir; böylece irtifak hakları (geçit, su gibi) vakfa dahil sayılır"
-      ],
-      [
-       "Genel kurala **istisna**",
-       "Kitap vakfı, selem akdi (peşin parayla veresiye mal), istisna akdi (sipariş), **para vakfı**"
-      ]
-     ]
+     "t": "p",
+     "x": "Ebu Zehra’ya göre de Şafii istihsanın önemli bir kısmına karşı değildir; yine de er-Risale’de istihsanı reddeden ayrı bir bölüm vardır. Maslahat, bir emrin vücub mu nedb mi (zorunlu mu tavsiye mi) olduğunu yorumlarken de rol oynar."
     },
     {
      "t": "p",
-     "x": "Şafii, er-Risale'de istihsanı reddeder: “istihsan yapan kendi başına din koymuş olur.” Kastı, şahsi arzuyla hüküm koymaktır."
+     "x": "Hanefiler örfte de “örf sebebiyle istihsan” der. Şafii’nin Mısır’daki yeni görüşleri ve Malikilerin Medine örfüne verdiği önem örfün etkisini gösterir."
     },
     {
      "t": "p",
-     "x": "**Maslahat**: kaynak olan, nassın işaret etmediği (**mürsel**) maslahattır; fayda ve yararlılığa bakar. Örnekler: Kur'an'ın toplanması; birlikte kasten öldüren **bütün katillere kısas**. Şartı gerçek, genel ve nassa aykırı olmamasıdır. Şafiiler sübjektif ve takdiri bulur."
-    },
-    {
-     "t": "p",
-     "x": "**Örf** türleri: özel–genel, sözlü–amelî, **sahih–fasit**. Genel esaslara aykırı (fasit) örf kaynak olamaz. Şafii Mısır'a gelince içtihatlarını değiştirdi (**eski/yeni mezhep**). Mecelle m. 39: zaman değişince hükümler de değişir."
-    },
-    {
-     "t": "p",
-     "x": "**Sahabe fetvası**: görüşleri Sünnete dayanıyor olabilir ve isabet ihtimalleri yüksektir. Münferit görüş bazılarına göre bağlayıcı değildir ama tercih edilir. Diğer kaynaklar arasında **istishab** da sayılır."
+     "x": "**Kitapta yok, başka nottan:** Zaruret ve hile-i şer’iyye ayrı kaynak sayılır; sedd-i zerai “helalin kötülüğe giden yolunu kapatmak” diye tanımlanır; batıl hile ayrımı ve örfün süreklilik şartları anlatılır."
     }
    ],
    "notlar": [
@@ -948,25 +1018,25 @@
    "tur": "not",
    "kaynak": "Ders notu · kurgu olay",
    "b": "b6",
-   "baslik": "Tarla sahibinin ölümü",
-   "olay": "Ali tarlasını, mahsul paylaşılmak üzere Veli'ye ekmesi için bırakır. Mahsul yetişmeden Ali ölür. Mirasçılar akdin bittiğini söyleyip Veli'yi çıkarmak ister.",
+   "baslik": "Vakfedilen tarlanın su yolu",
+   "olay": "(A) tarlasını vakfeder. Vakıf senedinde tarlanın su alma ve geçiş hakkı yazılı değildir. Vârisi, “vakıf satış gibidir, bu haklar bizde kaldı” der.",
    "sorular": [
     {
-     "s": "Kıyasa göre sonuç ne olurdu?",
-     "kural": "Kira, taraflardan birinin ölümüyle sona erer; müzaraa kiraya kıyas edilirse aynı sonuç doğar.",
-     "uygula": "Ali mahsulden önce ölmüştür.",
-     "sonuc": "Akit biterdi ve Veli zarar görürdü.",
+     "s": "Açık kıyasa göre sonuç ne olur?",
+     "kural": "Açık kıyas vakfı satışa benzetir; satışta irtifak hakları ayrıca yazılmadıkça geçmez.",
+     "uygula": "Senette su ve geçiş hakkı yoktur.",
+     "sonuc": "Haklar vakfa girmemiş olur.",
      "dikkat": ""
     },
     {
-     "s": "Hangi kaynakla farklı çözülür?",
-     "kural": "İstihsan: kıyas bırakılır, maslahat sebebiyle istisnai hüküm alınır.",
-     "uygula": "Müzaraa kiraya değil şirkete kıyas edilir.",
-     "sonuc": "Akit ölümle hemen sona ermez.",
-     "dikkat": "Sebebi yaz: maslahat."
+     "s": "İstihsan hangi sonuca götürür?",
+     "kural": "İstihsanla vakıf kiraya benzetilir; kirada yararlanma için gerekli haklar yazılmasa da geçer.",
+     "uygula": "Vakfın amacı tarladan yararlanmaktır.",
+     "sonuc": "İrtifak hakları vakfa girer; vâris haklı değildir.",
+     "dikkat": "Açık kıyası bırakıp gizli (güçlü) kıyası alma istihsandır."
     }
    ],
-   "akil": "Kıyas zarar doğurdu → istihsan."
+   "akil": "Satış gibi değil, kira gibi."
   },
   {
    "id": "h2",
@@ -978,99 +1048,94 @@
    "sorular": [
     {
      "s": "Kitap vakfı geçerli midir?",
-     "kural": "Kıyasa göre menkul mal vakfedilemez; istihsan zaruret sebebiyle istisna getirir.",
-     "uygula": "Kitap menkuldür, ama kitap vakfı kıyasa aykırı olsa da makul görülmüştür.",
+     "kural": "Genel kural: vakıf süresizdir, bu yüzden taşınmaz mal gerekir. Zaruret sebebiyle istihsanla istisna yapılır.",
+     "uygula": "Kitap taşınır maldır.",
      "sonuc": "Geçerlidir; dayanağı istihsandır.",
-     "dikkat": ""
+     "dikkat": "Genel kuralı yaz, sonra istisnayı yaz."
     }
    ],
-   "akil": "Menkul + kitap = istihsan (zaruret)."
+   "akil": "Taşınır + kitap vakfı = istihsan."
   },
   {
    "id": "h3",
    "tur": "not",
-   "kaynak": "Ders notu · İslam hukukunun altı hususiyeti",
+   "kaynak": "Ders notu · Üç ayırt edici özellik",
    "b": "b3",
-   "baslik": "Altı hususiyet",
+   "baslik": "Üç ayırt edici özellik",
    "olay": "",
    "sorular": [
     {
-     "s": "İslam hukukunun hususiyetlerini yaz.",
+     "s": "İslam hukukunun ayırt edici özelliklerini yazınız.",
+     "dikkat": "",
      "cevap": [
-      "Dini menşeili: esası nass; müeyyide dünyevi ve uhrevi.",
-      "Müstakil: Yahudi hukukuna benzerlik ikisinin de ilahi olmasından.",
-      "Devamlı: nass değişmez, tefsir değişebilir.",
-      "Cihanşümul: herkese uygulanabilir; darülharbde tatbik edilemez.",
-      "Hukukçular hukuku: müctehidler nassı norma çevirir.",
-      "Kazuistik: her müessese ayrı hükümde; genel ilkeler kavaid-i külliye."
-     ],
-     "dikkat": "Her hususiyete en az bir açıklama ekle; yalnız ad saymak eksik kalır."
+      "**Dini menşeli:** ilkeler vahye dayanır; dünyevi ve uhrevi müeyyide vardır.",
+      "**Ferdi içtihat:** hukuku devlet değil hukukçular geliştirdi (dört halife dönemi ayrı).",
+      "**Kazüistik:** olay olay çözüm; sonradan külli kaideler."
+     ]
     }
    ],
-   "akil": "Di-Mü-De-Ci-Hu-Ka"
+   "akil": "Din, içtihat, mesele."
   },
   {
    "id": "h4",
    "tur": "not",
-   "kaynak": "Ders notu · İcma ve kıyas",
-   "b": "b5",
-   "baslik": "Asli kaynaklar",
+   "kaynak": "Ders notu · Şer’i deliller",
+   "b": "b2",
+   "baslik": "Dört temel kaynak",
    "olay": "",
    "sorular": [
     {
-     "s": "İslam hukukunun asli kaynaklarını sırasıyla açıkla.",
+     "s": "İslam hukukunun dört temel kaynağını kısaca tanımlayınız.",
+     "dikkat": "Delillerin dörtle sınırlı olmadığını da yaz.",
      "cevap": [
-      "Kur'an: hukukun esası; ahkâm, ahbar, haber.",
-      "Sünnet: Peygamberin yaptığı, övdüğü, görüp ses etmediği.",
-      "İcma: bir asırdaki müctehidlerin bir hükümde ittifakı.",
-      "Kıyas: nassta olmayan meseleye benzerinin hükmünü illet üzerinden uygulamak."
-     ],
-     "dikkat": "Kur'an ve sünnete birlikte nass denir."
+      "**Kur'an:** ilk kaynak; kanun kitabı değildir.",
+      "**Sünnet:** söz, davranış ve onaylar.",
+      "**İcma:** bir asırdaki müctehidlerin ittifakı.",
+      "**Kıyas:** ortak illetle hükmü benzer meseleye taşımak."
+     ]
     }
    ],
-   "akil": "KSİK"
+   "akil": "KSİK."
   },
   {
    "id": "h5",
    "tur": "not",
-   "kaynak": "Ders notu · Kur'an ve sünnet",
+   "kaynak": "Ders notu · Sünnet",
    "b": "b4",
-   "baslik": "Sünnetin bağlayıcılığı",
-   "olay": "",
+   "baslik": "Her davranış sünnet midir?",
+   "olay": "Bir kişi, Hz. Peygamber’in sevdiği bir yemeği yemeyen arkadaşını “sünnete aykırı davrandın” diye kınar.",
    "sorular": [
     {
-     "s": "Her sünnet bağlayıcı mıdır?",
-     "cevap": [
-      "Hayır, üç kısma ayrılır.",
-      "Sünnet-i zevaid: insanlık icabı ya da kumandan sıfatıyla yapılan; bağlamaz.",
-      "Hasais-i nebi: yalnız ona mahsus; başkasına caiz değil (dörtten fazla evlilik, mehrsiz evlilik, miras bırakmamak).",
-      "Sünnet-i hüda: diğer sünnetler; bağlar."
-     ],
-     "dikkat": ""
+     "s": "Kınama hukuken haklı mıdır?",
+     "kural": "Hz. Peygamber’in insan olarak yaptığı davranışlar (yeme-içme gibi) hukuk kaynağı sayılmaz.",
+     "uygula": "Yemek tercihi insan olarak yapılan bir davranıştır.",
+     "sonuc": "Haklı değildir; bağlayıcı bir hüküm doğmaz.",
+     "dikkat": "Ordu sevki tecrübesi ve kendine özgü ibadet de aynı gruptadır."
     }
    ],
-   "akil": "Zevaid – hasais – hüda."
+   "akil": "Peygamber olarak mı, insan olarak mı?"
   },
   {
    "id": "h6",
    "tur": "not",
    "kaynak": "Ders notu · Türkler ve İslamiyet",
    "b": "b1",
-   "baslik": "Kabul sebepleri",
+   "baslik": "Müslüman olma süreci",
    "olay": "",
    "sorular": [
     {
-     "s": "Türklerin İslamiyet'i kabul etme sebeplerini yaz.",
+     "s": "Türklerin Müslüman olma sürecini yazınız.",
+     "dikkat": "Karahanlıları “en önemli aşama” diye yaz.",
      "cevap": [
-      "Din: inanç ve yaşayış yakınlığı.",
-      "Ekonomik: fetihlerle gelişen ticaret.",
-      "Sosyal: Müslüman tacirlerin güzel ahlakı.",
-      "Siyasi-askeri: Türklere teveccüh; Samarra'nın kurulması, ordu verilmesi."
-     ],
-     "dikkat": "Talas'ı başlangıç noktası olarak an."
+      "Hz. Ömer döneminde ilk karşılaşma.",
+      "Emevilerde Kuteybe’nin fethi.",
+      "**751 Talas:** Müslüman–Türk yakınlaşması.",
+      "Abbasi ordusunda Türkler; Tolunoğulları, İhşidoğulları.",
+      "**Karahanlılar:** Satuk Buğra Han, devletçe kabul."
+     ]
     }
    ],
-   "akil": "DESS"
+   "akil": "Ömer, Kuteybe, Talas, Abbasi, Karahanlı."
   },
   {
    "id": "h7",
@@ -1094,75 +1159,75 @@
   {
    "id": "h8",
    "yeni": 1,
-   "kaynak": "Ders notu · İstihsan, örf, maslahat, zaruret",
+   "kaynak": "Ders notu · Öteki şer’i deliller",
    "b": "b6",
    "tur": "not",
-   "baslik": "Dört fer'i kaynağı ayır",
+   "baslik": "Dört delili ayır",
    "olay": "",
    "sorular": [
     {
-     "s": "İstihsan, örf-âdet, maslahat ve zaruret nasıl ayrılır?",
+     "s": "İstihsan, maslahat, örf ve sahabe fetvası nasıl ayrılır?",
      "dikkat": "",
      "tablo": {
       "bas": [
-       "Kaynak",
+       "Delil",
        "Özü",
-       "Sınırı ya da örneği"
+       "Şartı ya da örneği"
       ],
       "sat": [
        [
         "İstihsan",
-        "Kıyas yetmeyince istisnai hüküm",
-        "Müzaraa, kitap vakfı"
-       ],
-       [
-        "Örf-âdet",
-        "Ümmetin güzel gördüğü",
-        "Nassla çatışırsa nass üstün"
+        "Güçlü delille kuraldan ayrılma",
+        "Para vakfı, selem"
        ],
        [
         "Maslahat",
-        "Umumun menfaati",
-        "Çoğun menfaati aza tercih edilir"
+        "Nassta anılmayan kamu yararı",
+        "Gerçek, genel; nassa aykırı değil"
        ],
        [
-        "Zaruret",
-        "Elde olmayan zorunluluk",
-        "Ölçülü olunur"
+        "Örf",
+        "Toplumun yerleşik uygulaması",
+        "Fasit örf geçmez"
+       ],
+       [
+        "Sahabe fetvası",
+        "Sahabi görüşü",
+        "İttifak varsa bağlar"
        ]
       ]
      },
      "cevap": [
-      "Kıyas çözümünden ayrılıp istisnai hüküm veriliyorsa **istihsan** yaz."
+      "Açık kuraldan ayrılıp istisna yapılıyorsa **istihsan** yaz."
      ]
     }
    ],
-   "akil": "İstihsan istisna, örf alışkanlık, maslahat menfaat, zaruret mecburiyet."
+   "akil": "Ayrılış, yarar, alışkı, sahabi."
   }
  ],
  "dene": [
   {
    "id": "t1",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · İstihsan",
    "b": "b6",
    "zor": 2,
-   "olay": "Bir kişi, bir yetimin evini haksız yere bir yıl kullanır. Ev zarar görmemiştir. Kıyasa göre menfaat (kullanma) mal sayılmaz.",
-   "s": "Kullanımın karşılığı istenebilir mi?",
+   "olay": "Bir kişi nakit parasını, geliri hayır işine harcansın diye vakfetmek ister. Genel kural ise vakfın sürekli kalacak bir mal üzerinde kurulmasını ister.",
+   "s": "Bu vakfa geçerlilik tanınırsa hangi yol izlenmiş olur?",
    "c": [
     {
-     "x": "İstenebilir. Kıyasa göre menfaat mal sayılmadığı için tazmin gerekmezdi. Ama yetim ve vakıf malında bu kural bırakılmış, istihsan yoluyla menfaatin tazmini meşru görülmüştür. Dayanak maslahattır.",
+     "x": "İstihsan. Genel kural paranın vakfedilmesine elverişli değildir; daha güçlü bir gerekçeyle bu kuraldan istisna yapılır. Para vakfı, kitap vakfı gibi istihsanın örneklerindendir.",
      "d": true,
-     "n": "Kıyasın sonucunu ve istihsanın gerekçesini birlikte yazar."
+     "n": "Genel kuraldan istisna: istihsan."
     },
     {
-     "x": "İstenemez. Kıyasa göre menfaat mal değildir ve [[kıyas, istihsandan her zaman üstündür]]. Ev de zarar görmediğine göre kullanan kişi yalnız ahirette sorumlu olur; tazminat gerekmez.",
+     "x": "Kıyas. Para ile taşınmaz arasında [[ortak bir illet kurulur]] ve satış hükümleri paraya uygulanır. Bu yolda genel kuraldan ayrılmaya gerek yoktur, çünkü nas paradan açıkça söz eder.",
      "d": false,
-     "n": "İstihsan tam da kıyasın zarar doğurduğu yerde uygulanır; yetim malında tazmin vardır."
+     "n": "Burada benzetme değil, kuraldan ayrılma vardır."
     },
     {
-     "x": "İstenebilir. Çünkü bu konuda [[örf-âdet nassı değiştirmiştir]]. Ümmetin güzel gördüğü bir uygulama açık nassın önüne geçer. Yetimin vasisi bu yüzden kullanım bedelini talep edebilir.",
+     "x": "İcma. Müslüman halkın çoğunluğu böyle yaptığı için [[hüküm kendiliğinden kesinleşir]]. Müctehidlerin görüş bildirmesine ve Kitap ya da sünnete dayanmaya gerek kalmaz.",
      "d": false,
-     "n": "Örf nassla çatışırsa nass üstündür; burada dayanak istihsandır."
+     "n": "İcma müctehidlerin ittifakıdır ve bir delile dayanır."
     }
    ]
   },
@@ -1175,17 +1240,17 @@
    "s": "İcma ile kıyas nasıl ayrılır?",
    "c": [
     {
-     "x": "İcma, [[halkın çoğunluğunun]] bir uygulamayı güzel görmesidir. Kıyas ise bir asırdaki müctehidlerin aynı hükümde birleşmesidir. İkisi de nassta hüküm bulunduğu zaman onu değiştirmek için kullanılır.",
+     "x": "İcma, [[halkın çoğunluğunun]] bir uygulamayı güzel görmesidir. Kıyas ise bir dönemdeki müctehidlerin aynı hükümde birleşmesidir. İkisi de nassta hüküm bulunduğu zaman onu değiştirmek için kullanılır.",
      "d": false,
      "n": "İcma müctehidlerin ittifakıdır; kıyas benzerlik kurmaktır; ikisi de nassı değiştirmez."
     },
     {
-     "x": "İcma, bir asırdaki müctehidlerin bir hükümde ittifakıdır; kişilere bakar. Kıyas, nassta olmayan meseleye benzerinin hükmünü ortak illet üzerinden uygulamaktır; meseleler arasındaki benzerliğe bakar.",
+     "x": "İcma, bir dönemdeki müctehidlerin bir hükümde ittifakıdır; kişilere bakar. Kıyas, nassta olmayan meseleye benzerinin hükmünü ortak illet üzerinden uygulamaktır; meseleler arasındaki benzerliğe bakar.",
      "d": true,
-     "n": "Ayrımı doğru eksende kurar: kişiler – meseleler."
+     "n": "Ayrımı doğru eksende kurar: kişiler ve meseleler."
     },
     {
-     "x": "İcma ve kıyas asli kaynaktır. Kıyasta önemli olan [[illet değil, müctehid sayısıdır]]; hüküm ancak bütün müctehidler katılırsa çıkar. İcmada ise iki mesele arasındaki benzerlik araştırılır.",
+     "x": "İcma ve kıyas temel kaynaktır. Kıyasta önemli olan [[illet değil, müctehid sayısıdır]]; hüküm ancak bütün müctehidler katılırsa çıkar. İcmada ise iki mesele arasındaki benzerlik araştırılır.",
      "d": false,
      "n": "Unsurlar ters: illet kıyasın, müctehidlerin birleşmesi icmanın unsurudur."
     }
@@ -1193,101 +1258,101 @@
   },
   {
    "id": "t3",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · Sünnet",
    "b": "b4",
    "zor": 2,
-   "olay": "Bir alim, Hz. Peygamberin miras bırakmamasını örnek göstererek kendi malının da mirasçılara geçmeyeceğini söyler.",
-   "s": "Bu iddia doğru mudur?",
+   "olay": "",
+   "s": "Hz. Peygamber’in yeme-içme tarzı neden hukuk kaynağı sayılmaz?",
    "c": [
     {
-     "x": "Doğrudur. Miras bırakmamak [[sünnet-i hüda]] kapsamındadır ve diğer sünnetler gibi herkesi bağlar. Peygamberin yaptığı her davranış başkaları için de uyulması gereken bir hükümdür.",
-     "d": false,
-     "n": "Bu örnek hasais-i nebidir, ona mahsustur."
-    },
-    {
-     "x": "Yanlıştır. Miras bırakmamak [[sünnet-i zevaid]] sayılır. İnsanlık icabı yapılan bir davranış olduğundan isteyen uyar, isteyen uymaz. Alim dilerse malını mirasçılardan esirgeyebilir.",
-     "d": false,
-     "n": "Zevaid insanlık icabı davranışlardır; miras bırakmamak hasais-i nebidendir ve başkasına caiz değildir."
-    },
-    {
-     "x": "Yanlıştır. Miras bırakmamak hasais-i nebidendir; yalnız Hz. Peygambere mahsustur. Dörtten fazla evlenmek ve mehrsiz evlenmek gibi bu davranış da başkaları için caiz değildir.",
+     "x": "Çünkü bunlar insan olarak yaptığı davranışlardır. Kaynak sayılan sünnet, peygamberlik göreviyle ilgili söz, davranış ve onaylarıdır. Ordu sevki tecrübesi ve kendine özgü ibadetleri de bu yüzden bağlamaz.",
      "d": true,
-     "n": "Doğru kısmı ve başka örnekleri verir."
+     "n": "Ayrımı insan davranışı ile peygamberlik görevi arasında kurar."
+    },
+    {
+     "x": "Çünkü [[davranışlar hiçbir zaman sünnet sayılmaz]]; yalnız sözler hukuk kaynağıdır. Bu nedenle Hz. Peygamber’in yaptığı ve onayladığı işlerden herhangi bir hüküm çıkarılamaz.",
+     "d": false,
+     "n": "Davranış ve onay da sünnettir."
+    },
+    {
+     "x": "Çünkü bu davranışlar [[hadis kitaplarında hiç nakledilmemiştir]]. Yazıya geçmeyen bir davranışın senedi ve metni olmadığı için onun hakkında hüküm de verilemez.",
+     "d": false,
+     "n": "Sorun nakil değil, davranışın niteliğidir."
     }
    ]
   },
   {
    "id": "t4",
-   "kaynak": "Ders notu · İslam hukukunun altı hususiyeti",
+   "kaynak": "Ders notu · Kazüistik metot",
    "b": "b3",
    "zor": 2,
    "olay": "",
-   "s": "İslam hukuku cihanşümul ise darülharbde neden uygulanmaz?",
+   "s": "İslam hukukunun kazüistik olması ne demektir, sonradan ne değişti?",
    "c": [
     {
-     "x": "Cihanşümul olmak herkese uygulanabilir olmak demektir. Ancak darülharb, şeriatın hâkim olmadığı ülkedir. Orada hükümleri tatbik edecek resmi merci veya mahkeme bulunmadığı için uygulanamaz.",
+     "x": "Soyut genel kurallar yerine tek tek olaylar için çözüm üretilmiştir; genel hükümler ayrıca yazılmamıştır. Sonradan olaylardan külli kaideler derlenmiş, Mecelle’nin ilk yüz maddesine bunlar alınmıştır.",
      "d": true,
-     "n": "Kavramı ve istisnanın sebebini doğru bağlar."
+     "n": "Meseleci metot ve külli kaideler birlikte."
     },
     {
-     "x": "Cihanşümul olmak [[yalnız Müslümanlara uygulanmak]] demektir. Darülharbde gayrimüslimler yaşadığından hükümler onları bağlamaz. Orada mahkeme bulunsa bile sonuç değişmez.",
+     "x": "Bütün hükümler [[önce soyut maddeler halinde konmuş]], olaylar sonra bunlara bağlanmıştır. Sonradan bu maddeler bırakılmış ve her olay için ayrı bir kanun çıkarılması usulü benimsenmiştir.",
      "d": false,
-     "n": "Cihanşümul, bütün insanlara tatbik edilebilir demektir."
+     "n": "Sıra ters: önce olaylar, sonra ilkeler."
     },
     {
-     "x": "Aslında uygulanır. İslam hukuku cihanşümul olduğundan [[darülharbde de aynen tatbik edilir]]. Yalnız kazuistik yapısı yüzünden oradaki her mesele için ayrıca icma yapılması gerekir.",
+     "x": "Hukuk [[yalnız devlet başkanının emirleriyle]] gelişmiştir. Sonradan hukukçuların görüşleri yasaklanmış, Mecelle de bu emirlerin yüz maddelik özeti olarak hazırlanmıştır.",
      "d": false,
-     "n": "Notun açık hükmü tersinedir: darülharbde tatbik edilemez."
+     "n": "Hukuku asıl hukukçuların içtihatları geliştirdi."
     }
    ]
   },
   {
    "id": "t5",
-   "kaynak": "Ders notu · Yedi fer'i kaynak",
-   "b": "b6",
+   "kaynak": "Ders notu · Kıyas",
+   "b": "b5",
    "zor": 1,
    "olay": "",
-   "s": "Hile-i şer'iyye ile hile-i batılanın farkı nedir?",
+   "s": "Hanefilere göre had ve kısas cezalarında kıyasın durumu nedir?",
    "c": [
     {
-     "x": "İkisi de kanunu dolanmaktır ve ikisi de yasaktır. [[Hile-i şer'iyye mahkemede]], hile-i batıla ise mahkeme dışında yapılır. Kasaptaki kıyma örneği hile-i batılaya verilen klasik örnektir.",
-     "d": false,
-     "n": "Hile-i şer'iyye meşrudur; kıyma örneği ona aittir."
-    },
-    {
-     "x": "Hile-i şer'iyye, kaçınılmaz bir durumda hukukun gösterdiği meşru çaredir. Kıymaya önceki parçanın karışmasının affedilmesi böyledir. Hile-i batıla ise kanuna karşı yapılan hiledir.",
+     "x": "Hanefiler had ve kısas suçlarında kıyası mümkün görmez, yalnız tazir suçlarında kabul eder. Şafiiler ise bazı bakımlardan had ve kısasta da kıyas yapar.",
      "d": true,
-     "n": "Meşru – gayrimeşru ayrımını örnekle kurar."
+     "n": "Kıyasın sınırını doğru çizer."
     },
     {
-     "x": "Hile-i şer'iyye, [[helal bir şeyin kötülüğe giden yolunu kapatmaktır]]. Şarap yapacak kişiye üzüm satmanın mekruh olması buna örnektir. Hile-i batıla ise kanuna karşı yapılan hiledir.",
+     "x": "Had ve kısas [[yalnız kıyasla belirlenir]]; çünkü nassta bu cezalardan söz edilmez. Hâkim benzer bir suç bulur ve cezayı kendi takdirine göre artırıp azaltabilir.",
      "d": false,
-     "n": "Bu tanım ve örnek sedd-i zeraiye aittir."
+     "n": "Kıyas nasstaki cezaları kuramaz ya da değiştiremez."
+    },
+    {
+     "x": "Hanefiler kıyası [[bütün konularda reddeder]]; yalnız Kur’an ve sünnetin sözüne bakarlar. Bu yüzden had ve kısas dışında da hiçbir meselede benzetme yapmazlar.",
+     "d": false,
+     "n": "Kıyası reddedenler Zahiriler, Nazzamiler ve Şii-İmamilerdir."
     }
    ]
   },
   {
    "id": "t6",
-   "kaynak": "Ders notu · On iki kaynak, üç unsur",
-   "b": "b2",
+   "kaynak": "Ders notu · Hadis türleri",
+   "b": "b4",
    "zor": 1,
    "olay": "",
-   "s": "Müslüman Türk devletlerinde hukukun unsurlarını yazınız.",
+   "s": "Mürsel hadis nedir, hükmü nasıldır?",
    "c": [
     {
-     "x": "Üç unsur vardır: [[Kur'an, sünnet ve icma]]. Bunlara asli hukuk denir. Hükümdarın koyduğu kurallar hukukun unsuru sayılmaz; cemaat ve ecnebi uygulamaları ise hukuk dışında kalır.",
-     "d": false,
-     "n": "Bunlar kaynaktır; unsurlar şer'i, örfi ve istisnaidir."
-    },
-    {
-     "x": "İki unsur vardır: [[şer'i hukuk ve örf-âdet]]. Örf-âdet hükümdarın koyduğu yazılı kanunlardır. Cemaat, ecnebi ve mahalli uygulamalar şer'i hukukun içinde yer alır, ayrı bir unsur oluşturmaz.",
-     "d": false,
-     "n": "Unsur üçtür; hükümdarın kanunu örf-âdet değil örfi hukuktur."
-    },
-    {
-     "x": "Üç unsur vardır: şer'i hukuk, örfi hukuk ve istisnai tatbikatlar. Şer'i hukuk dinden gelen esas hukuktur. Örfi hukuku hükümdar koyar. İstisnalar cemaat, ecnebi ve mahalli hukuktur.",
+     "x": "Peygamber’den doğrudan duyan sahabinin adı anılmayan hadistir. Ebu Hanife ve Malik kabul eder; Şafii şart arar; Ahmed yalnız zaruret halinde kullanır.",
      "d": true,
-     "n": "Üç unsuru ve istisnaların içini sayar."
+     "n": "Senet kopukluğu ve görüş ayrılığı."
+    },
+    {
+     "x": "Her nesilde [[yalanda birleşmesi imkânsız]] bir topluluğun aktardığı hadistir. Bu yüzden kesin bilgi verir ve bütün mezhepler hiçbir şart aramadan onunla hüküm kurar.",
+     "d": false,
+     "n": "Bu tanım mütevatir hadise aittir."
+    },
+    {
+     "x": "Hz. Peygamber’e ait olmadığı [[kesin bilinen uydurma]] sözdür. Senedi tam olsa da hiçbir mezhep onu hiçbir konuda dikkate almaz.",
+     "d": false,
+     "n": "Mürsel hadis uydurma demek değildir."
     }
    ]
   },
@@ -1301,7 +1366,7 @@
    "s": "Bir öğrenci kaynakları özetliyor. Hangi cümlesi yanlış?",
    "c": [
     {
-     "x": "Kur'an ve sünnete nass denir.",
+     "x": "Kur’an ve sünnete nass denir.",
      "d": false,
      "n": ""
     },
@@ -1313,10 +1378,10 @@
     {
      "x": "İcma, bir asırdaki bütün Müslümanların bir hükümde birleşmesidir.",
      "d": true,
-     "n": "İcma bütün halkın değil, bir asırdaki **müctehidlerin** ittifakıdır."
+     "n": "İcma bütün halkın değil, **müctehidlerin** ittifakıdır."
     },
     {
-     "x": "Örf nassla çatışırsa nass üstündür.",
+     "x": "Fasit örf hüküm kaynağı olmaz.",
      "d": false,
      "n": ""
     }
@@ -1326,26 +1391,26 @@
   {
    "id": "t8",
    "yeni": 1,
-   "kaynak": "Ders notu · Sünnetin kısımları",
+   "kaynak": "Ders notu · Sünnetin kaynak değeri",
    "b": "b4",
    "zor": 2,
-   "olay": "Bir kişi, Hz. Peygamber'in giyim tarzına uymadığı için kınanır. Bu davranış zevaid sünnettir.",
-   "s": "Temel örnekte sünnet bağlayıcı değildir. Hangi değişiklikte bağlayıcı olur?",
+   "olay": "Hz. Peygamber’in bir davranışı, insan olarak yaptığı tercih olduğu için bağlayıcı sayılmamıştır.",
+   "s": "Hangi değişiklikte davranış hukuk kaynağı olur?",
    "c": [
     {
-     "x": "Söz konusu olan, onun kumandan olarak aldığı bir savaş kararıdır.",
+     "x": "Davranış bir ordu kumandanı tecrübesi olarak yapılmıştır.",
      "d": false,
-     "n": "Kumandanlık gereği yapılanlar da zevaiddir; bağlamaz."
+     "n": "Tecrübeye dayanan ordu sevki de kaynak sayılmaz."
     },
     {
-     "x": "Söz konusu olan mehrsiz evliliktir.",
+     "x": "Davranış yalnız ona özgü aralıksız oruçtur.",
      "d": false,
-     "n": "Ona mahsus bir hükümdür (hasais-i nebi); başkasına caiz değildir."
+     "n": "Ona özgü davranış başkasını bağlamaz."
     },
     {
-     "x": "Söz konusu olan, bu iki kısma girmeyen bir sünnettir.",
+     "x": "Davranış peygamberlik göreviyle bir hükmü göstermek için yapılmıştır.",
      "d": true,
-     "n": "Hüda sünnettir; başkalarını bağlar."
+     "n": "Bu durumda sünnet olarak bağlar."
     }
    ],
    "tip": "degis"
@@ -1353,7 +1418,7 @@
   {
    "id": "t9",
    "yeni": 1,
-   "kaynak": "Ders notu · Altı hususiyet",
+   "kaynak": "Ders notu · Üç ayırt edici özellik",
    "b": "b3",
    "zor": 2,
    "olay": "",
@@ -1372,7 +1437,7 @@
     {
      "x": "I ve II",
      "d": true,
-     "n": "III yanlış: nass değişmez ama tefsir zamana ve zemine göre değişebilir."
+     "n": "III yanlış: hükümlerin hepsi ilahi değildir; içtihadi hükümler değişebilir."
     },
     {
      "x": "I ve III",
@@ -1387,34 +1452,34 @@
    ],
    "tip": "test",
    "on": [
-    "Hukukçuların içtihatlarıyla gelişmiştir.",
-    "Her mesele ayrı hükümde ele alınır; kazuistiktir.",
-    "Devamlı olduğu için tefsiri de hiç değişmez."
+    "Temel esaslar Allah ve Peygamber’den gelir.",
+    "Dört halife dışında devlet hukukun oluşumunda doğrudan rol oynamamıştır.",
+    "Bütün hükümler vahiydir ve hiçbiri değişmez."
    ]
   },
   {
    "id": "t10",
    "yeni": 1,
-   "kaynak": "Ders notu · Şeriat, fıkıh ve müeyyide",
+   "kaynak": "Ders notu · Dini menşe",
    "b": "b3",
    "zor": 2,
-   "olay": "(A), komşusunun malını telef eder. Mahkemede tazminat öder ve “artık hiçbir sorumluluğum kalmadı” der.",
-   "s": "İslam hukukunun müeyyide anlayışına göre (A) haklı mıdır?",
+   "olay": "",
+   "s": "Dünyevi ve uhrevi müeyyide ayrımını hangisi doğru anlatır?",
    "c": [
     {
-     "x": "Haklı değildir. Müeyyide hem dünyevi hem uhrevidir. Tazminat kazaen verilen dünyevi sonuçtur; fiilin diyaneten de karşılığı vardır.",
+     "x": "Aynı davranışın iki karşılığı vardır. Zina eden kişiye dünyada ceza verilir; ayrıca ahirette azap göreceğine inanılır. İkinci müeyyide hukukun dini kaynağından gelir.",
      "d": true,
-     "n": "İki müeyyide ve kazaen–diyaneten ayrımı birlikte kuruldu."
+     "n": "İki müeyyide birlikte."
     },
     {
-     "x": "Haklıdır. İslam hukukunda müeyyide [[yalnız dünyevidir]]. Mahkeme tazminata hükmedip borç ödenince sorumluluk bütünüyle sona erer, geriye bir sonuç kalmaz.",
+     "x": "Uhrevi müeyyide, [[kadının vereceği para cezasıdır]]; dünyevi müeyyide ise yalnız vicdana bırakılır. Kadı ikisinden birini seçer, ikisi aynı olayda birlikte bulunmaz.",
      "d": false,
-     "n": "Dini menşe yüzünden uhrevi müeyyide de vardır."
+     "n": "Tanımlar ters çevrilmiş."
     },
     {
-     "x": "Haklı değildir. İslam hukukunda müeyyide [[yalnız uhrevidir]]. Bu yüzden mahkemenin tazminata hükmetmesi de gereksizdir; karşılık ahirette görülür.",
+     "x": "İslam hukukunda [[yalnız uhrevi karşılık vardır]]. Dünyada ceza verilmez, çünkü hükümler dinidir; devlet ya da hâkim bunlara hiçbir şekilde karışamaz.",
      "d": false,
-     "n": "Dünyevi müeyyide de vardır; malı telef eden tazminat öder."
+     "n": "Had ve kısas gibi dünyevi cezalar vardır."
     }
    ]
   }
@@ -1425,165 +1490,170 @@
    "tur": "not",
    "kaynak": "Ders notu · Türkler ve İslamiyet",
    "b": "b1",
-   "on": "İslamiyet'i kabulün 4 sebebi?",
+   "on": "Say: Müslüman olma sürecinin beş durağı?",
    "arka": [
-    "Din, ekonomik, sosyal, siyasi-askeri.",
-    "Samarra: siyasi-askeri sebebe örnek."
+    "Hz. Ömer → Kuteybe (Emevi)",
+    "**751 Talas** → Abbasi ordusu",
+    "**Karahanlılar**"
    ],
-   "hatirla": "DESS"
+   "hatirla": "Ömer, Kuteybe, Talas, Abbasi, Karahanlı"
   },
   {
    "id": "k2",
    "tur": "not",
    "kaynak": "Ders notu · Türkler ve İslamiyet",
    "b": "b1",
-   "on": "Türklerle ilk karşılaşan Emevi komutanı?",
+   "on": "Araplar Türklerle ilk kimin döneminde karşılaştı? Gerçek fatih kim?",
    "arka": [
-    "Kuteybe bin Müslim.",
-    "Talas'ta Türkler Müslümanların safında."
+    "İlk karşılaşma: **Hz. Ömer** dönemi",
+    "Gerçek fatih: **Kuteybe b. Müslim** (Emevi)"
    ],
    "hatirla": ""
   },
   {
    "id": "k3",
    "tur": "not",
-   "kaynak": "Ders notu · On iki kaynak, üç unsur",
+   "kaynak": "Ders notu · Genel bakış",
    "b": "b2",
-   "on": "Hukukun 3 unsuru?",
+   "on": "Say: öteki hukuk sistemlerinin dört temeli?",
    "arka": [
-    "Şer'i hukuk.",
-    "Örfi hukuk.",
-    "İstisnai tatbikatlar: cemaat, ecnebi, mahalli."
+    "Örf-âdet; emir ve fermanlar",
+    "İlmi ve kazai içtihatlar; meclis yasaması"
    ],
    "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "not",
-   "kaynak": "Ders notu · On iki kaynak, üç unsur",
+   "kaynak": "Ders notu · Genel bakış",
    "b": "b2",
-   "on": "Şeriat, fıkıh, fakih?",
+   "on": "Neden? İslam hukuku sui generis sayılır.",
    "arka": [
-    "Şeriat: peygamberin getirdiği din.",
-    "Fıkıh: şeriatı bildiren ilim.",
-    "Fakih: fıkıhta derinleşen."
+    "**Kaynakları ve oluşumu** farklıdır",
+    "İçeriğinden dolayı değil"
    ],
    "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "not",
-   "kaynak": "Ders notu · İslam hukukunun altı hususiyeti",
+   "kaynak": "Ders notu · Ayırt edici özellikler",
    "b": "b3",
-   "on": "İslam hukukunun 6 hususiyeti?",
+   "on": "Say: kitaba göre üç ayırt edici özellik?",
    "arka": [
-    "Dini menşeili, müstakil, devamlı, cihanşümul, hukukçular hukuku, kazuistik."
+    "**Dini menşeli**",
+    "**Ferdi içtihatla** oluşmuş",
+    "**Kazüistik** metot"
    ],
-   "hatirla": "Di-Mü-De-Ci-Hu-Ka"
+   "hatirla": "Din, içtihat, mesele"
   },
   {
    "id": "k6",
    "tur": "not",
-   "kaynak": "Ders notu · İslam hukukunun altı hususiyeti",
+   "kaynak": "Ders notu · Müeyyide",
    "b": "b3",
-   "on": "Diyaneten ve kazaen?",
+   "on": "İkili müeyyide nedir? Örnek ver.",
    "arka": [
-    "Diyaneten: uhrevi müeyyide.",
-    "Kazaen: dünyevi müeyyide (tazminat)."
+    "**Dünyevi** ve **uhrevi** karşılık",
+    "Zina: dünyada ceza, ahirette azap"
    ],
    "hatirla": ""
   },
   {
    "id": "k7",
    "tur": "not",
-   "kaynak": "Ders notu · Kur'an ve sünnet",
+   "kaynak": "Ders notu · Sünnet",
    "b": "b4",
-   "on": "Sünnet nedir; hadis hangi iki kısımdan oluşur?",
+   "on": "Sünnet nedir, hadis neyden oluşur?",
    "arka": [
-    "Peygamberin yaptığı, övdüğü, görüp ses etmediği.",
-    "Hadis: sened + metin."
+    "Hz. Peygamber’in **söz, davranış, onayları**",
+    "Hadis: **senet** + **metin**"
    ],
    "hatirla": ""
   },
   {
    "id": "k8",
    "tur": "not",
-   "kaynak": "Ders notu · Kur'an ve sünnet",
+   "kaynak": "Ders notu · Hadis",
    "b": "b4",
-   "on": "Hadis türleri?",
+   "on": "Hangisi? Ravi sayısına göre hadis türleri nelerdir?",
    "arka": [
-    "Sahih, hasen, zayıf, mevzu (uydurma)."
+    "**Mütevatir**, **meşhur**, **âhâd**",
+    "Muttasıl–munkatı–mürsel ise senede göredir"
    ],
    "hatirla": ""
   },
   {
    "id": "k9",
    "tur": "not",
-   "kaynak": "Ders notu · İcma ve kıyas",
+   "kaynak": "Ders notu · İcma",
    "b": "b5",
-   "on": "İcma?",
+   "on": "İcma nedir, neye dayanmalıdır?",
    "arka": [
-    "Bir asırdaki müctehidlerin bir hükümde ittifakı.",
-    "İlk senelerde çok, sonra kullanılmadı."
+    "Bir asırdaki **müctehidlerin ittifakı**",
+    "**Kitap, sünnet ya da kıyasa**"
    ],
    "hatirla": ""
   },
   {
    "id": "k10",
    "tur": "not",
-   "kaynak": "Ders notu · İcma ve kıyas",
+   "kaynak": "Ders notu · Kıyas",
    "b": "b5",
-   "on": "Kıyas ne zaman yapılamaz?",
+   "on": "Kıyas üzerine kıyas yapılabilir mi?",
    "arka": [
-    "İllet bilinmiyorsa.",
-    "Meseleler birbirine benzemiyorsa."
+    "Çoğunluk: **yapılamaz**",
+    "Asıl, hükmü nassla (ya da icmayla) bilinen olmalı"
    ],
    "hatirla": ""
   },
   {
    "id": "k11",
    "tur": "not",
-   "kaynak": "Ders notu · Yedi fer'i kaynak",
-   "b": "b6",
-   "on": "7 fer'i kaynak?",
+   "kaynak": "Ders notu · Şer’i deliller",
+   "b": "b2",
+   "on": "Say: dört temel dışındaki delillerden beşi?",
    "arka": [
-    "Sahabi kavli, istihsan, örf-âdet, maslahat, zaruret, önceki şeriatlar, hukuki çareler."
+    "İstihsan, maslahat, örf",
+    "Sahabe fetvası, önceki şeriatlar",
+    "Sedd-i zerai, istishab"
    ],
-   "hatirla": "SİÖ-MZ-ÖH"
+   "hatirla": ""
   },
   {
    "id": "k12",
    "tur": "not",
-   "kaynak": "Ders notu · Yedi fer'i kaynak",
+   "kaynak": "Ders notu · İstihsan",
    "b": "b6",
-   "on": "İstihsan ve üç misali?",
+   "on": "Say: istihsan örnekleri?",
    "arka": [
-    "Kıyas çözemeyince örf, zaruret, maslahatla istisnai hüküm.",
-    "Müzaraa, kitap vakfı, yetim malında menfaat tazmini."
+    "Arazi vakfında irtifak",
+    "Kitap vakfı, para vakfı",
+    "Selem, istisna akdi"
    ],
    "hatirla": ""
   },
   {
    "id": "k13",
    "tur": "not",
-   "kaynak": "Ders notu · Yedi fer'i kaynak",
+   "kaynak": "Ders notu · Örf",
    "b": "b6",
-   "on": "Örf nassla çatışırsa?",
+   "on": "Fasit örf hüküm kaynağı olur mu?",
    "arka": [
-    "Nass tercih edilir.",
-    "Örfle verilen hüküm yine örfle değişir."
+    "**Olmaz**",
+    "Yalnız **sahih örf** dikkate alınır"
    ],
    "hatirla": ""
   },
   {
    "id": "k14",
    "tur": "not",
-   "kaynak": "Ders notu · Yedi fer'i kaynak",
+   "kaynak": "Ders notu · Sahabe fetvası",
    "b": "b6",
-   "on": "Sedd-i zerai?",
+   "on": "Sahabe fetvası ne zaman bağlar?",
    "arka": [
-    "Helalin kötülüğe giden yolunu kapatmak.",
-    "Şarap için üzüm satmak mekruh."
+    "Sahabe o konuda **ittifak** etmişse",
+    "Tek sahabinin görüşü: kimine göre bağlar, kimine göre yalnız tercih edilir"
    ],
    "hatirla": ""
   },
@@ -1615,69 +1685,297 @@
   },
   {
    "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Sünnetin kısımları",
-   "b": "b4",
    "tur": "not",
-   "on": "Sünnetin üç kısmı ve bağlayıcılığı?",
+   "kaynak": "Ders notu · Sünnet",
+   "b": "b4",
+   "on": "Hangisi? Peygamber’in yemek tercihi hukuk kaynağı mı?",
    "arka": [
-    "Zevaid: bağlamaz",
-    "Hasais-i nebi: ona mahsus",
-    "Hüda: **bağlar**"
+    "**Değil**",
+    "Yeme-içme, ordu sevki, aralıksız oruç bağlamaz"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Asli kaynaklar",
-   "b": "b5",
    "tur": "not",
-   "on": "Dört asli kaynak hangi sırayla aranır?",
+   "kaynak": "Ders notu · Temel kaynaklar",
+   "b": "b2",
+   "on": "Dört temel kaynağı sırayla say.",
    "arka": [
-    "Kur'an",
-    "Sünnet",
-    "İcma",
-    "Kıyas"
+    "**Kur'an, sünnet, icma, kıyas**"
    ],
-   "hatirla": ""
+   "hatirla": "KSİK",
+   "yeni": 1
   },
   {
    "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kazuistik metot",
-   "b": "b3",
    "tur": "not",
-   "on": "Kazuistik ne demek, genel ilkelere ne denir?",
+   "kaynak": "Ders notu · Kazüistik",
+   "b": "b3",
+   "on": "Kazüistik metot nedir, sonradan ne derlendi?",
    "arka": [
-    "Her müessese ayrı hükümde ele alınır",
-    "Genel ilkeler: **kavaid-i külliye**"
+    "Olay olay çözüm",
+    "**Külli kaideler**; Mecelle’nin ilk 100 maddesi"
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "yeni": 1
   },
   {
    "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kur'an'ın içeriği",
-   "b": "b4",
    "tur": "not",
-   "on": "Ahkâm ve esbab-ı nüzul?",
+   "kaynak": "Ders notu · Kur'an",
+   "b": "b4",
+   "on": "Say: Kur'an'daki hukuki hükümlerin üç grubu?",
    "arka": [
-    "Ahkâm: Kur'an'daki hükümler",
-    "Esbab-ı nüzul: ayetin **iniş sebebi**"
+    "**Genel prensipler**",
+    "**Özet** hükümler",
+    "**Ayrıntılı** hükümler (az)"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k21",
+   "tur": "not",
+   "kaynak": "Ders notu · Örf",
+   "b": "b6",
+   "on": "Sahih örf ve fasit örf ayrımı?",
+   "arka": [
+    "**Sahih:** İslam hukukunun hükmüne aykırı olmayan",
+    "**Fasit:** aykırı olan; ne kadar yerleşik olsa da kaynak olmaz"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k22",
+   "tur": "not",
+   "kaynak": "Ders notu · İlk Türk devletleri",
+   "b": "b1",
+   "on": "Kim kimdir? Mısır’da 880’de Halifelik içinde Türk devleti kurdu.",
+   "arka": [
+    "**Ahmed b. Tolun**",
+    "Tolunoğulları"
    ],
    "hatirla": ""
   },
   {
-   "id": "k21",
-   "yeni": 1,
-   "kaynak": "Ders notu · Hile-i şer'iyye",
-   "b": "b6",
+   "id": "k23",
    "tur": "not",
-   "on": "Hile-i şer'iyye – hile-i batıla?",
+   "kaynak": "Ders notu · Karahanlılar",
+   "b": "b1",
+   "on": "Kim kimdir? Karahanlıların batı kolunda İslam’ı kabul eden hükümdar.",
    "arka": [
-    "Şer'iyye: kaçınılmaz durumda **meşru** çare",
-    "Batıla: kanuna karşı hile"
+    "**Satuk Buğra Han**",
+    "X. yüzyıl başı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "tur": "not",
+   "kaynak": "Ders notu · Emeviler",
+   "b": "b1",
+   "on": "Kim kimdir? Maveraünnehir’in gerçek fatihi sayılan Emevi komutanı.",
+   "arka": [
+    "**Kuteybe b. Müslim**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k25",
+   "tur": "not",
+   "kaynak": "Ders notu · Kur'an",
+   "b": "b4",
+   "on": "Kim kimdir? Kur'an'ı Hz. Ebu Bekir döneminde toplayan sahabi.",
+   "arka": [
+    "**Zeyd b. Sabit**",
+    "Hz. Osman döneminde çoğaltmada da görev aldı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "not",
+   "kaynak": "Ders notu · Hadis",
+   "b": "b4",
+   "on": "Kim kimdir? Hadislerin resmi olarak derlenmesini başlatan halife.",
+   "arka": [
+    "**Ömer b. Abdülaziz**",
+    "Görevlendirilen: **Zühri**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "tur": "not",
+   "kaynak": "Ders notu · Muaz hadisi",
+   "b": "b4",
+   "on": "Kim kimdir? Yemen’e gönderilirken sırayla Kitap, sünnet, içtihat diyen sahabi.",
+   "arka": [
+    "**Muaz b. Cebel**",
+    "İçtihadın dayanağı sayılır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "not",
+   "kaynak": "Ders notu · İstihsan",
+   "b": "b6",
+   "on": "Kim kimdir? İstihsanı “din koymak” sayıp reddeden imam.",
+   "arka": [
+    "**İmam Şafii**",
+    "Yazar: karşı çıktığı keyfi istihsandır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "not",
+   "kaynak": "Ders notu · Hadis eserleri",
+   "b": "b4",
+   "on": "Eser–yazar: Muvatta ve Müsned kimin?",
+   "arka": [
+    "_Muvatta_: **İmam Malik**",
+    "_Müsned_: **Ahmed b. Hanbel**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "tur": "not",
+   "kaynak": "Ders notu · Kıyas",
+   "b": "b5",
+   "on": "Hangisi? Katil mirasçı olamaz hükmü vasiyet edeni öldürene uygulandı.",
+   "arka": [
+    "**Kıyas**",
+    "Ortak illet: mala erken kavuşma isteği"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "not",
+   "kaynak": "Ders notu · İstihsan",
+   "b": "b6",
+   "on": "Hangisi? Vakfedilen tarlanın su yolu yazılmasa da vakfa girdi sayıldı.",
+   "arka": [
+    "**İstihsan**",
+    "Satış yerine kiraya benzetme"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "not",
+   "kaynak": "Ders notu · Maslahat",
+   "b": "b6",
+   "on": "Hangisi? Bir kişiyi birlikte öldüren herkese kısas uygulandı.",
+   "arka": [
+    "**Maslahat**",
+    "Gerekçe **kamu yararı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "tur": "not",
+   "kaynak": "Ders notu · Talas",
+   "b": "b1",
+   "on": "Yanlışı bul: “Talas’ta Çin ordusunu yalnız Araplar durdurdu.”",
+   "arka": [
+    "Yanlış: **Arap ve Türk** kuvvetleri birlikte",
+    "Sonuç: Müslüman–Türk yakınlaşması"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k34",
+   "tur": "not",
+   "kaynak": "Ders notu · İcma",
+   "b": "b5",
+   "on": "Say: icmada kimin ittifakının yeteceğine dair görüşler?",
+   "arka": [
+    "Bütün müctehidler (genel)",
+    "Malik: Medine; Ahmed: sahabe/dört halife",
+    "Şia: Ehl-i Beyt’in ya da on iki imamdan **birinin** katıldığı icma"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k35",
+   "tur": "not",
+   "kaynak": "Ders notu · Maslahat",
+   "b": "b6",
+   "on": "Hangisi? Hanefiler maslahata dayanırken ona hangi adı verir?",
+   "arka": [
+    "**Maslahat sebebiyle istihsan**",
+    "Maliki ve Hanbeliler ise ayrı kaynak sayar"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "tur": "not",
+   "kaynak": "Ders notu · Türkler ve İslamiyet",
+   "b": "b1",
+   "on": "Hangisi ilk Müslüman Türk devleti, hangisi en önemli aşama: Karahanlılar mı, Tolunoğulları mı?",
+   "arka": [
+    "İlk devlet: **Tolunoğulları** (Mısır, 880)",
+    "En önemli aşama: **Karahanlılar**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k39",
+   "tur": "not",
+   "kaynak": "Ders notu · Kur'an",
+   "b": "b4",
+   "on": "Neden? Kur’an dışında kaynaklara ihtiyaç duyulur.",
+   "arka": [
+    "Hukuki hükümlerin çoğu **genel prensip** ve **özet** hükümdür",
+    "**Ayrıntılı** hüküm çok azdır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k40",
+   "tur": "not",
+   "kaynak": "Ders notu · Hadis",
+   "b": "b4",
+   "on": "Say: mürsel hadiste dört imamın tutumu?",
+   "arka": [
+    "Ebu Hanife, Malik: **muttasıl gibi** kabul",
+    "Şafii: **şartlı**",
+    "Ahmed: **zaruret** halinde"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k37",
+   "tur": "not",
+   "kaynak": "Ders notu · Müslümanlığın önemi",
+   "b": "b7",
+   "on": "Say: Türklerin İslam tarihine dört katkısı?",
+   "arka": [
+    "Haçlılara karşı savunma",
+    "Avrupa içlerine yayılma",
+    "Anadolu ve Balkanlar",
+    "Sünniliğin korunması"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k38",
+   "tur": "not",
+   "kaynak": "Ders notu · Selçuklu ve Osmanlı",
+   "b": "b7",
+   "on": "Neden? Osmanlı Selçuklu’dan uzun yaşadı.",
+   "arka": [
+    "**Merkeziyetçi** yapı; fetret dışında paylaşılmadı",
+    "Selçuklu hanedan arasında paylaşılıp bölündü"
    ],
    "hatirla": ""
   }

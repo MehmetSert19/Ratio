@@ -1,8 +1,8 @@
 {
  "id": "d5",
  "no": 5,
- "ad": "Devlet, haklar ve halife",
- "alt": "Osmanlı'nın neden teokratik sayılmadığını yazacak, hakları üç grupta sayacak, bir halifeliğin sahih olup olmadığını şartlarıyla çözeceksin.",
+ "ad": "Devlet başkanı, vezir, divan",
+ "alt": "Halifenin nasıl belirlendiğini, hangi nitelikleri taşıdığını ve aşırıya giderse ne olacağını yazacak, vezirlik ile divanı anlatacaksın.",
  "dk": 50,
  "agirlik": 3,
  "konular": [
@@ -12,28 +12,32 @@
  ],
  "isinma": {
   "kanca": {
-   "b": "Tahtı zorla alan komutan",
-   "x": "Bir komutan başkenti ele geçirip kendini halife ilan ediyor. Halk korkudan biat ediyor. Ama asıl halife hâlâ hayatta. Bir yıl sonra o da eceliyle ölüyor. Komutan dün halife değildi; bugün halife mi?",
-   "c": "Evet: meşru halife varken halifeliği sahih değildi; o ölünce, şartları taşıyor ve gücü elinde tutuyorsa sahih olur."
+   "b": "Kimsenin seçmediği halife",
+   "x": "Bir komutan ordusuyla başkenti ele geçirip kendini devlet başkanı ilan eder. Onu kimse seçmemiş, kimse veliaht göstermemiştir. Ama ülkeyi dine ve adalete uygun yönetir. Bu başkanlık meşru sayılabilir mi?",
+   "c": "İbn Haldun'a göre evet: dine ve adalete uygun yönetirse meşru, yönetmezse gayrimeşrudur."
   },
   "resim": {
-   "tip": "karar",
-   "ad": "Halifelik sahih mi?",
-   "adim": [
+   "t": "sema",
+   "tip": "agac",
+   "ad": "Devlet başkanı nasıl belirlenir?",
+   "kok": "Halifenin belirlenmesi",
+   "dal": [
     {
-     "s": "Biat, ahd ya da şura ile mi geldi?",
-     "e": "Sahih",
-     "h": "devam: kahriyye (zorla)"
+     "b": "Sünni görüş",
+     "x": "iki ana yol",
+     "alt": [
+      "Seçim (biat)",
+      "Ahd (veliaht)",
+      "Zorla (bazı sonraki hukukçular)"
+     ]
     },
     {
-     "s": "Ortada meşru halife var mı?",
-     "e": "Sahih değil",
-     "h": "devam"
+     "b": "İmamiyye",
+     "x": "tayin (nas)"
     },
     {
-     "s": "Başa geçen şartları taşıyor mu?",
-     "e": "Sahih",
-     "h": "Sahih değil"
+     "b": "Zeydiyye",
+     "x": "ehl-i beytten seçim"
     }
    ]
   },
@@ -41,124 +45,119 @@
    {
     "id": "w1",
     "t": "dy",
-    "s": "İslam devletinde halife, papa gibi yanılmaz sayılır.",
+    "s": "İslam devletinde halife, Allah'ın yeryüzündeki temsilcisi sayılır.",
     "d": false,
-    "x": "Halife yanılmaz değildir; günah affetme yetkisi de yoktur. Bu yüzden devlet teokratik sayılmaz.",
+    "x": "Halife temsilci ya da yanılmaz değildir. Bu yüzden devlet Batılı anlamda teokratik sayılmaz.",
     "b": "b1"
    },
    {
     "id": "w2",
     "t": "sec",
-    "s": "Notta “bilinen en eski anayasa” diye geçen belge?",
+    "s": "Alimlerin çoğunluğuna göre devlet başkanlığı kurumunun gerekliliği nasıl bir gerekliliktir?",
     "o": [
-     "Kanun-i Esasi",
-     "Mecelle",
-     "Muahede (el-Vesika)",
-     "Tevke Han kanunu"
+     "Dini",
+     "Yalnız akli",
+     "Yalnız örfi",
+     "Gerekli değildir"
     ],
-    "a": 2,
-    "x": "Kanun-i Esasi, İslam dünyasının ilk modern anayasasıdır.",
+    "a": 0,
+    "x": "Çoğunluk dini der; Mutezile akli der; Hariciler vacip saymaz.",
     "b": "b1"
    },
    {
     "id": "w3",
     "t": "esle",
-    "s": "Hakkı grubuyla ya da örneğiyle eşleştir",
+    "s": "Görüşü sahibiyle eşleştir",
     "c": [
      [
-      "Angarya yasağı",
-      "Emsal ücret"
+      "İmamiyye",
+      "Tayin (nas)"
      ],
      [
-      "Cemiyet kurma",
-      "Esnaf teşekkülü"
+      "Zeydiyye",
+      "Ehl-i beytten seçim"
      ],
      [
-      "Mülkiyet",
-      "İstimlak bedeli"
-     ],
-     [
-      "Mesken masuniyeti",
-      "İzinsiz eve girilmez"
+      "Sünniler",
+      "Seçim ve ahd"
      ]
     ],
-    "x": "İlk, ikinci ve dördüncü şahsi haktır; mülkiyet sosyal haktır.",
-    "b": "b2"
+    "x": "Şii mezhepler Peygamber soyunu şart koşar; Sünniler koşmaz.",
+    "b": "b8"
    },
    {
     "id": "w4",
     "t": "fazla",
-    "s": "Hangisi siyasi hak değildir?",
+    "s": "Hangisi halifede ittifakla aranan niteliklerden değildir?",
     "o": [
-     "Vatandaşlık",
-     "Parti kurma",
-     "Mesken masuniyeti",
-     "Milli müdafaa"
+     "Adalet",
+     "Yeterlilik (kifayet)",
+     "Uzuvların tam olması",
+     "Kureyşli olmak"
     ],
-    "a": 2,
-    "x": "Mesken masuniyeti (evin dokunulmazlığı) şahsi haktır.",
-    "b": "b3"
+    "a": 3,
+    "x": "Kureyşlilik tartışmalıdır: Hariciler ve İbn Teymiyye kabul etmez.",
+    "b": "b5"
    },
    {
     "id": "w5",
     "t": "bosluk",
-    "s": "Halifenin, şartları taşıyan birini yerine vasiyet etmesine ____ denir.",
+    "s": "Görevdeki halifenin yerine geçecek kişiyi belirlemesine ____ denir.",
     "a": "ahd",
     "o": [
      "ahd",
-     "şura",
-     "kahriyye"
+     "biat",
+     "tenfiz"
     ],
-    "x": "Örnek: Hz. Ebubekir'in Hz. Ömer'i tayini.",
-    "b": "b4"
+    "x": "Belirlenen kişiye veliaht denir.",
+    "b": "b7"
    },
    {
     "id": "w6",
     "t": "sec",
-    "s": "Hz. Ebubekir hangi usulle halife oldu?",
+    "s": "Hz. Ebu Bekir hangi yolla halife oldu?",
     "o": [
      "Ahd",
-     "Biat",
-     "Kahriyye",
-     "Şura"
+     "Seçim (biat)",
+     "Zorla ele geçirme",
+     "Tayin (nas)"
     ],
     "a": 1,
-    "x": "Ehil kimselerin tanıyıp itaat sözü vermesi: biat.",
+    "x": "İlk halife seçimle gelmiştir.",
     "b": "b4"
    },
    {
     "id": "w7",
     "t": "dy",
-    "s": "Halife, istişarede çıkan çoğunluk görüşüne uymak zorundadır.",
-    "d": false,
-    "x": "İstişare emredilmiştir ama halife çıkan görüşlerle bağlı değildir.",
-    "b": "b5"
+    "s": "Divan kurumu genel olarak Hz. Ömer dönemine kadar uzanır.",
+    "d": true,
+    "x": "İlk divan Divanü'l-cünd'dür.",
+    "b": "b9"
    },
    {
     "id": "w8",
     "t": "sira",
-    "s": "Adalet dairesini diz",
+    "s": "Divan sözcüğünün anlam yolculuğunu sırala",
     "o": [
-     "Devlet ordusuz olmaz",
-     "Ordu malsız olmaz",
-     "Mal tebaasız olmaz",
-     "Tebaa adaletsiz olmaz"
+     "Gelirden pay alanların yazıldığı defter",
+     "Defterlerin saklandığı yer",
+     "Bu işle ilgili devlet birimi"
     ],
-    "x": "Zincirin sonunda adalet vardır; o yıkılırsa devlet de yıkılır.",
-    "b": "b5"
+    "x": "Sonra devletin başka işlerini gören birimlere de divan dendi.",
+    "b": "b9"
    },
    {
     "id": "w9",
     "t": "sec",
-    "s": "Ehl-i sünnete göre zalim halife ne zaman azledilir?",
+    "s": "Sünni alimler fasık halife konusunda neyde ayrılır?",
     "o": [
-     "Hiçbir zaman",
-     "İlk zulmünde kendiliğinden",
-     "Cidden zalim, fitne çıkmayacak ve adil biri varsa",
-     "Halk isterse her zaman"
+     "Değiştirilmesi gerekip gerekmediğinde",
+     "Hangi yolla değiştirileceğinde",
+     "Fasık olup olamayacağında",
+     "Hukuka aykırı emrin dinlenip dinlenmeyeceğinde"
     ],
-    "a": 2,
-    "x": "Üç şart birlikte aranır.",
+    "a": 1,
+    "x": "Değiştirilmesi gerektiğinde birleşirler; yöntemde ayrılırlar.",
     "b": "b6"
    }
   ]
@@ -166,499 +165,358 @@
  "tekrar": [
   {
    "id": "b1",
-   "ad": "Devlet, hilafet ve teokrasi tartışması",
+   "ad": "Üç kurum ve hilafet: tanım, gereklilik",
    "k": [
     18
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Devlet gereklidir ama kutsal değildir; dini esaslara dayanan devlet, teokratik devlet demek değildir.",
+   "oz": "İslam devletinin siyasi yapısı devlet başkanlığı, vezirlik ve divan üzerine kuruludur; en önemlisi ilkidir.",
    "blocks": [
-    {
-     "t": "p",
-     "x": "**Amme hukuku** (kamu hukuku) şunlardan oluşur: anayasa ve idare, mali hukuk, devletler hukuku, vatandaşlık hukuku, ceza hukuku, adliye ve muhakeme usulleri."
-    },
-    {
-     "t": "ul",
-     "items": [
-      "Devlet **adaletin tecellisi** (gerçekleşmesi) ve halkın huzuru için gereklidir; ona **kutsiyet atfedilmez**. Rejimin adı **hilafet**tir.",
-      "Temel haklar **nasslarla** teminattadır; devlet teşkilatı **hükümdara** havale edilmiştir. Esas, **ashabın tatbikatıdır**.",
-      "“Sultan yeryüzünde Allah'ın gölgesidir”: adaletle görevli demektir.",
-      "En eski anayasa **Muahede (el-Vesika)**; ilk modern anayasa **Kanun-i Esasi**."
-     ]
-    },
     {
      "t": "sema",
-     "tip": "kars",
-     "ad": "Osmanlı devletinin iki yüzü",
-     "sol": "Seküler",
-     "sag": "Dini",
-     "sat": [
-      [
-       "Kim?",
-       "İdareci din adamı olmak zorunda değil",
-       "—"
-      ],
-      [
-       "İcraat",
-       "Beşeridir",
-       "Şeriata aykırı olamaz"
-      ]
+     "tip": "agac",
+     "ad": "Devletin üç kurumu",
+     "kok": "İslam devleti",
+     "dal": [
+      {
+       "b": "Devlet başkanlığı",
+       "x": "hilafet; en önemlisi"
+      },
+      {
+       "b": "Vezaret",
+       "x": "vezirlik; halifelikten sonra gelir"
+      },
+      {
+       "b": "Divan",
+       "x": "devlet işlerini gören kurul"
+      }
      ]
     },
     {
      "t": "p",
-     "x": "**Neden teokratik değil?** Halife papa gibi **yanılmaz** değildir; dine alıp çıkarma ve **günah affetme** yetkisi yoktur."
-    },
-    {
-     "t": "p",
-     "x": "**Laiklik**: ilahi irade yerine **beşeri iradenin** konduğu, bütün dinlere eşit davranan sistem."
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Dini esaslara dayanmak ≠ teokrasi. Osmanlı'da icraat seküler, kanun şeriata uygun."
-   ],
-   "kanca": "Yanılmaz değil, affedemez, aforoz edemez.",
-   "sinav": "“Osmanlı devleti teokratik midir? Tartışınız.”",
-   "yokla": {
-    "q": "İslam devleti neden teokrasi örneği değildir?",
-    "c": "Halife yanılmaz değildir; dine alma-çıkarma ve günah affetme yetkisi yoktur."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "İslam hukuk tarihinde yazılı anayasa geleneği yoktur. İki sebep: resmi kanun metni yoktur; nasla konan esaslar **zaten anayasa niteliğindedir**."
-    },
-    {
-     "t": "p",
-     "x": "İstisna **Medine Anayasası** (sahife): Akabe biatı ve 622 hicretten sonra, Müslümanlarla Evs, Hazrec ve Yahudiler arasında yapıldı. Yeni devletin kuruluş belgesi sayılır."
+     "x": "**Hilafet**: din ve dünya işlerini görmek için **Resulullah'a halef olmak** (ardından gelip yerini tutmak). Hukukçuların “devlet başkanlığı” derken asıl kastettiği **devletin kendisidir**."
     },
     {
      "t": "tablo",
      "bas": [
-      "Esas",
-      "Madde"
+      "Kim?",
+      "Devlet başkanlığı gerekli mi?"
      ],
      "sat": [
       [
-       "Medine siyasi bir bütündür",
-       "1, 2, 25"
+       "Alimlerin çoğunluğu",
+       "Evet, **dini** bir gereklilik"
       ],
       [
-       "Diyet ve kurtuluş akçesi grup içinde ödenir",
-       "3–11"
+       "**Mutezile**",
+       "Evet, **akli** bir gereklilik"
       ],
       [
-       "İç düzeni bozanlara karşı dayanışma; dışa karşı birlik",
-       "13, 18, 37, 39, 44"
+       "**Hariciler**",
+       "Vacip (zorunlu) değil"
       ],
       [
-       "Uyuşmazlıklarda yargı ve savaşta kumanda Hz. Peygamberde",
-       "23, 36, 42"
-      ],
-      [
-       "Yahudilerin din hürriyeti",
-       "25"
+       "**Ali Abdurrazık** (çağdaş)",
+       "Vacip değil; _el-İslam ve Usulü'l-Hükm_ eseri büyük tartışma açtı"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "Pratik değerini kısa sürede yitirdi. Türk tarihinde **Fatih'in Teşkilat Kanunnamesi** ve 1876 **Kanun-i Esasi** (Midhat Paşa) anılır; ikincisi meşruti idareyi kuramadı."
+     "x": "Sünniler daha çok **hilafet**, Şiiler **imamet** der. Şiiler Sünni başkanlar için de “halife” derler; bununla hukuken (**de jure**) değil fiilen (**de facto**) başkanı anlatırlar: o kişi imam değildir."
     },
     {
      "t": "p",
-     "x": "**Teokrasi tartışması**: Hz. Ebu Bekir “halifetüllah” (Allah'ın halifesi) denmesini istememiş, “**Resulullah'ın halifesi**”ni seçmiştir. Emevi ve Abbasilerin “zıllullah fi'l-arz” gibi sözleri alimlerce tasvip edilmez; kapsamlı not “Sultan Allah'ın gölgesidir” sözünün hadis olarak uydurma olduğunu yazar. Halifenin yorumu **dogma değildir**: Hz. Ömer mehir sınırından bir kadının itirazıyla vazgeçti. Lambton'a göre devlet dini ideolojiye dayanır; bu teokrasi demek değildir."
+     "x": "Hukukçular gereklilikten başka **belirlenme yolunu, nitelikleri, yetki ve görevleri** inceler. Belirlenmede örnek **dört halife dönemidir**, çünkü **Kur'an'da** hüküm de, Peygamber'den bu konuda **sünnet** de yoktur. Sahabenin o usullere itiraz etmemesi **sükuti icma** (susarak oluşan görüş birliği) sayılır."
     },
     {
      "t": "p",
-     "x": "**Şura prensibi**: Peygamber Uhud'da çoğunluğa uydu. Saltanat, şuranın **kurumlaşmasını önledi**; Osmanlı'da izi divan ve meşveret meclisleridir."
+     "x": "Halife Allah'ın temsilcisi ya da yanılmaz biri değildir; günah affedemez, aforoz edemez. Devlet bu yüzden **teokratik sayılmaz** (ayrıntısı 5b durağında)."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**De jure** hukuken, **de facto** fiilen demektir. Şiiler Sünni başkana halife derken yalnız fiili başkanlığı kabul eder."
+   ],
+   "kanca": "Gerekli mi? Çoğunluk “din”, Mutezile “akıl”, Harici “hayır”.",
+   "sinav": "“Hilafeti tanımlayınız ve devlet başkanlığının gerekliliği hakkındaki görüşleri yazınız.”",
+   "yokla": {
+    "q": "Gereklilik konusunda üç tutum nedir?",
+    "c": "Çoğunluk: dini. Mutezile: akli. Hariciler (ve Ali Abdurrazık): vacip değil."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** kamu hukuku anayasa, idare, mali hukuk, devletler hukuku, vatandaşlık, ceza, adliye ve muhakeme usulünden oluşur; devlet gereklidir ama ona kutsiyet atfedilmez; temel haklar nasslarla teminattadır, teşkilat hükümdara bırakılmıştır; Medine belgesine “Muahede (el-Vesika)” de denir; laiklik, ilahi irade yerine beşeri iradenin konduğu ve dinlere eşit davranan sistemdir; Osmanlı'da icraat seküler (beşeri), kanun ise şeriata uygundur."
     }
    ],
    "notlar": [
     {
      "p": "thl-b4",
      "ad": "Devletin yapısı ve işleyişi"
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "ad": "Hak kavramı ve şahsi haklar",
-   "k": [
-    19
-   ],
-   "et": "not",
-   "onem": 2,
-   "oz": "Hak halkı hükümdara karşı korur; şahsi haklar 10 başlık ve ayrıca seyahattir.",
-   "blocks": [
-    {
-     "t": "p",
-     "x": "**Hak**: Allah ve insan için başkasına karşı sabit hukuki statü. **Hürriyet**: **ilahi prensiplere** dikkat ederek bütün fikir ve hareketlerde hür olmak. **Eşitlik**: ırk, din, cinsiyete bakılmadan hukuk önünde eşitlik."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Şahsi hak",
-      "Notta öne çıkan"
-     ],
-     "sat": [
-      [
-       "1 **Şahıs masuniyeti** (dokunulmazlık)",
-       "Meşru sebep ya da mahkeme kararı olmadan cana, mala dokunulmaz"
-      ],
-      [
-       "2 **Angarya yasağı**",
-       "Zorla çalıştırılan **emsal ücrete** hak kazanır"
-      ],
-      [
-       "3 Hususi hayatın gizliliği",
-       "Başkasının hayatı araştırılmaz"
-      ],
-      [
-       "4 **Mesken masuniyeti**",
-       "İzinsiz eve girilmez"
-      ],
-      [
-       "5 Din ve vicdan",
-       "Dinde zorlama yok"
-      ],
-      [
-       "6 **Fikir beyanı**",
-       "Silahlı faaliyete varmadıkça serbest"
-      ],
-      [
-       "7 İlim ve sanat",
-       "Ferdi iş; devlet eliyle eğitim kurumu yok"
-      ],
-      [
-       "8 Toplantı",
-       "Silahsız, karışıklıksız"
-      ],
-      [
-       "9 **Cemiyet kurma**",
-       "En tipik örnek esnaf teşekkülleri"
-      ],
-      [
-       "10 **Hak arama**",
-       "Hükümete müracaat; devletin varlık sebebi"
-      ],
-      [
-       "+ Seyahat ve yerleşme",
-       "İstisna: salgın hastalık gibi"
-      ]
-     ]
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Notta şahsi haklar “10” diye anılır ama listede 11 satır vardır: seyahat ayrıca eklenmiştir."
-   ],
-   "kanca": "10 + 6 + 6.",
-   "sinav": "“Şahsi hak ve hürriyetleri sayıp üçünü açıklayınız.”",
-   "yokla": {
-    "q": "Haklar kaç gruptur, kaçar tane?",
-    "c": "Şahsi 10 (+ seyahat), sosyal 6, siyasi 6."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "Vize notundaki hak listesinin gayrimüslimler için nasıl işlediğini kapsamlı not ayrıntılı anlatır. Dayanak: “Dinde zorlama yoktur” (Bakara 2/256; ayrıca Yunus 10/99)."
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Din ve vicdan hürriyetinin parçası",
-      "İçerik"
-     ],
-     "sat": [
-      [
-       "**İnanç**",
-       "İnancını koruma ve ifade etme; çocuğun ana-babanın dinini benimsemesi"
-      ],
-      [
-       "**Ayin ve ibadet**",
-       "Kilise, havra, manastır korunur; çan çalınır, ama namaz vakitlerinde çalınmaz"
-      ],
-      [
-       "**Öğretme**",
-       "Çocuklarına dinlerini öğretme"
-      ]
-     ]
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Şehir (fetih şekli)",
-      "Mevcut mabet",
-      "Yeni mabet"
-     ],
-     "sat": [
-      [
-       "Sulhla alınan",
-       "Dokunulmaz",
-       "Anlaşmada varsa"
-      ],
-      [
-       "Savaşla alınan",
-       "Tahrip edilmez; mabet kalması tartışmalı",
-       "Genelde karşı çıkılır"
-      ],
-      [
-       "Müslümanların kurduğu",
-       "—",
-       "Çoğunluk karşı"
-      ]
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Can ve mal güvenliği**: zimmet izni tam güvenlik demektir. Hanefilere göre Müslüman, zimmiyi kasten öldürürse **kısas** edilir. **Şarap ve domuz** Müslüman için **gayrimütekavvim** (hukuken değersiz), gayrimüslim için **mütekavvim** maldır ve korunur."
-    },
-    {
-     "t": "ornek",
-     "x": "1453 Galata zimmileriyle antlaşma: kiliseler mescide çevrilmeyecek, hiçbir zimmi zorla Müslüman yapılmayacak."
-    }
-   ],
-   "notlar": [
-    {
-     "p": "thl-b5",
-     "ad": "Gayrimüslimler"
-    }
-   ]
-  },
-  {
-   "id": "b3",
-   "ad": "Sosyal ve siyasi haklar",
-   "k": [
-    19
-   ],
-   "et": "not",
-   "onem": 2,
-   "oz": "Altı sosyal, altı siyasi hak vardır; mülkiyete ancak maslahat ve bedelle el konur.",
-   "blocks": [
-    {
-     "t": "tablo",
-     "bas": [
-      "Sosyal hak",
-      "Notta"
-     ],
-     "sat": [
-      [
-       "Aile",
-       "Evlenmek, çocuk, **nesebe** (soya) katmak"
-      ],
-      [
-       "**Mülkiyet**",
-       "En mühim hak. **Maslahat** (umumun menfaati) icap eder ve **bedel** ödenirse el konur: **istimlak**"
-      ],
-      [
-       "Çalışma",
-       "Sendika, grev, kıdem tazminatı hizmet akdine aykırı; ücret beğenilmediği için **grev yok**"
-      ],
-      [
-       "Sağlık",
-       "Notta açıklama yok"
-      ],
-      [
-       "Sosyal güvenlik",
-       "Önce **aile**, sonra yardım sandıkları"
-      ],
-      [
-       "Çevre",
-       "“Sakın bu dengeyi bozmayın”"
-      ]
-     ]
-    },
-    {
-     "t": "tablo",
-     "bas": [
-      "Siyasi hak",
-      "Notta"
-     ],
-     "sat": [
-      [
-       "**Vatandaşlık**",
-       "Bütün Müslüman ve gayrimüslimler; devlet bağı **tek taraflı** koparamaz"
-      ],
-      [
-       "Parti kurma",
-       "İnanç yüzünden ayrılmak yasak; halife seçiminden önce gruplar olabilir"
-      ],
-      [
-       "Seçme-seçilme",
-       "Hilafette modern seçim yok"
-      ],
-      [
-       "**Amme hizmeti**",
-       "**Ehil** olana; gayrimüslim **müstakil karar merciine** getirilemez"
-      ],
-      [
-       "Milli müdafaa",
-       "İçte ve dışta koruma"
-      ],
-      [
-       "Adil vergilendirme",
-       "**Beytülmal** (hazine) yetmezse ayrıca vergi caiz"
-      ]
-     ]
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Ücreti beğenmeme grev sebebi değildir; ücretin zamanında ödenmemesi gibi sebeplerle iş bırakılabileceği notta ayrıca yazar."
-   ],
-   "kanca": "",
-   "sinav": "“Mülkiyet hakkına ne zaman müdahale edilebilir?”",
-   "yokla": {
-    "q": "İstimlakin iki şartı?",
-    "c": "Maslahat icap etmeli ve bedel ödenmeli."
-   },
-   "ayrinti": [
-    {
-     "t": "p",
-     "x": "Vize notunun hak tanımlarına eklenen ayrıntılar:"
-    },
-    {
-     "t": "ul",
-     "items": [
-      "**Aile hakkı**: evlenmek, çocuk sahibi olmak, çocuğu nesebine katmak.",
-      "**Mülkiyet**: başkasına zarar vermemek kaydıyla dilediği gibi kullanma.",
-      "**Çalışma**: hizmet akdi karşılıklı rızayla kurulur, karşılıklı rızayla ya da sürenin bitmesiyle sona erer. Ücretin **zamanında ödenmemesi** gibi sebeplerle iş bırakılabilir.",
-      "**Vatandaşlık**: kişi izinsiz yurt dışına çıkmadıkça devlet bağı tek taraflı koparamaz.",
-      "**Parti**: halife seçiminden önce siyasi gruplar kurulup namzet gösterilebilir.",
-      "**Amme hizmeti**: tayin hakkı halifenindir.",
-      "**Adil vergilendirme**: vergi beytülmale konur, harcama yeri bellidir."
-     ]
-    },
-    {
-     "t": "p",
-     "x": "**Kapsamlı notun çerçevesi**: devletin bu alanlardaki düzenleme yetkisi vardır. Kamu yararı için yeni vergi konabilir; Mecelle m. 58'e göre halifenin tebaa üzerindeki tasarrufu **maslahatla sınırlıdır**. Hak ve yetki böylece aynı ölçüye bağlanır: umumun menfaati."
-    },
-    {
-     "t": "p",
-     "x": "Gayrimüslimlerin hukuki farkları da burada sorulabilir: Müslüman aleyhine şahitlikleri kural olarak kabul edilmez; gayrimüslim Müslümana **veli** olamaz."
-    }
-   ],
-   "notlar": [
-    {
-     "p": "thl-b4",
-     "ad": "Devletin yapısı ve işleyişi"
-    },
-    {
-     "p": "thl-b5",
-     "ad": "Gayrimüslimler"
     }
    ]
   },
   {
    "id": "b4",
-   "ad": "Halife nasıl başa gelir?",
+   "ad": "Halife nasıl belirlenir? Seçim ve biat",
    "k": [
     20
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Dört usul: biat, ahd, şura, kahriyye. Kur'an usul koymaz; sahabenin farklı usulleri icma ile meşrudur.",
+   "oz": "Sünni görüşte iki ana yol vardır: seçim ve ahd; seçimi ehlü'l-hal ve'l-akd yapar.",
    "blocks": [
     {
      "t": "p",
-     "x": "Halifenin varlığı **zaruridir**. Hilafet, halife ile halk arasında **şuri bir akittir** (danışmaya dayalı sözleşme); bir nevi **sosyal kontrat**."
+     "x": "Sünni hukukçular başlıca **iki yol** gösterir: **seçim** ve **ahd**. İlk halife **Hz. Ebu Bekir** seçimle geldi; **Hz. Ali** de seçimle gelmiş sayılabilir. Bugünkü sandığı düşünme: Medine'de bulunan ve isteyen katıldı."
+    },
+    {
+     "t": "p",
+     "x": "**Biat** (sözlükte sözleşme): seçenlerin sağ elini halifenin sağ eli üstüne koyması. **Karşılıklı borç** doğurur: seçenler onu seçtiklerini ve **hukuk çerçevesinde itaat** edeceklerini, halife de **hukuka uygun yöneteceğini** söyler. İslam öncesi Arap kabilelerinde de vardı."
+    },
+    {
+     "t": "p",
+     "x": "**Ehlü'l-hal ve'l-akd** (çözme ve bağlama ehli) ya da **ehlü'l-ihtiyar** (seçme ehli): halifeyi **seçen ve gerektiğinde azleden** heyet."
     },
     {
      "t": "tablo",
      "bas": [
-      "Usul",
-      "İçerik",
-      "Örnek"
+      "Kim ne diyor?",
+      "En az kaç seçmen?"
      ],
      "sat": [
       [
-       "**Biat**",
-       "Ehil kimseler tanır, itaat sözü verir: **in'ikat biatı** (kuran, gerekli olan). Halkın sözü: **itaat biatı**",
-       "Hz. Ebubekir"
+       "Eş'ari ve bazı Eş'ariler",
+       "**Bir** kişi yeter"
       ],
       [
-       "**Ahd** (istihlaf)",
-       "Halife şartları taşıyanı **vasiyet** eder; biate gerek yok",
-       "Ebubekir'in Ömer'i tayini"
+       "Ara görüşler",
+       "2, 3, 5 kişi; halifenin şehrindekiler; toplumun çoğunluğu"
       ],
       [
-       "**Şura**",
-       "Halife seçmez; **namzetler heyeti** kendi arasından seçer",
-       "Hz. Osman: Hz. Ömer'in belirlediği altı aday arasından"
+       "Bazı Mürcii, Kerrami, Mutezili (Ebu Bekr el-Esam)",
+       "**Bütün ümmetin** icmaı; o gün uygulanamazdı"
       ],
       [
-       "**Kahriyye** (istila)",
-       "Güçle; **halife yoksa** ve **şartları taşıyorsa** sahih",
-       "—"
+       "Dört halife uygulaması",
+       "**Hilafet merkezindekiler**; yazara göre en makulü"
       ]
      ]
     },
     {
-     "t": "ul",
-     "items": [
-      "Meşru halife varken zorla başa geçen sahih olmaz. Önceki halife **ölünce**, güç de elindeyse sahih olur.",
-      "Bir beldede aynı anda **iki halife olmaz**: **ilk biat edilen** muteberdir.",
-      "Her yerden söz birliği gerekmez."
-     ]
+     "t": "p",
+     "x": "**Mâverdî ve Ebu Ya'la (Ferrâ)** seçmende **üç vasıf** arar: **adalet**, **ilim**, **rey ve tedbir** (devlet işinde bilgi ve tecrübe). Bazıları komutanları ve ileri gelenleri de katar; bazıları heyeti **müçtehitler** sayar."
     },
     {
      "t": "p",
-     "x": "**Şia**: İmamiyye hilafete **imamet** der, Hz. Ali'nin tayin edildiğini ve **12 imamı** savunur. Zeydiyye'de halife biatla gelir ama **ehl-i beytten** (Peygamber ailesinden) olmalıdır."
+     "x": "Yazara göre bu vasıflar **değişebilir**: Hz. Ebu Bekir seçilirken katılanlarda özel nitelik aranmadı. Beni Saide toplantısı (yazar ve Senhûrî'ye göre) yalnız **aday belirlemedir**. Seçmen sayısı olabildiğince **geniş** tutulmalıdır."
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Ahdde halife halefini kendisi belirler; şurada yalnız heyeti belirler.",
-    "İn'ikat biatı halifeliği kurar, itaat biatı kurulmuş halifeliğe bağlılıktır."
+    "Seçim **biatı** halifeyi seçen sözleşmedir. Hz. Peygamber'in aldığı **bağlılık biatı** kimseyi seçmez; önemli olaylar öncesinde dayanışmayı pekiştirir."
    ],
-   "kanca": "BAŞK: Biat Ahdi Şuraya Kahreder.",
-   "sinav": "“Halifenin başa geliş usullerini açıklayınız.”",
+   "kanca": "Biat iki taraflı sözdür: “seçtim, itaat ederim” karşılığında “hukuka uyarım”.",
+   "sinav": "“Biat ile ehlü'l-hal ve'l-akd kavramlarını açıklayınız.”",
    "yokla": {
-    "q": "Kahriyye ne zaman sahihtir?",
-    "c": "Ortada halife yoksa ve başa geçen hilafet şartlarını taşıyorsa."
+    "q": "Seçmende aranan üç vasıf nedir, kim sayar?",
+    "c": "Adalet, ilim, rey ve tedbir; Mâverdî ve Ebu Ya'la (Ferrâ)."
    },
    "ayrinti": [
     {
-     "t": "p",
-     "x": "Hilafetin tanımı: “Din ve dünya işlerini görmek için Resûlüllah'a **halef olmak**.” Gerekliliği çoğunluğa göre dini, **Mutezile**'ye göre aklîdir; Hariciler vacip saymaz. Çağdaş yazar **Ali Abdülrazık** da vacip olmadığını savundu."
+     "t": "ul",
+     "items": [
+      "Hz. Ali, Medine dışından biat almadan halifeliği kabul ettiği için oğlu Hz. Hasan'ca eleştirildi; bunun yalnız merkezdekilerin hakkı olduğunu söyledi.",
+      "Abbasi halifesi Vâsık 847'de veliaht bırakmadan ölünce kadı, vezir ve birkaç Türk komutandan oluşan heyet Mütevekkil'i seçti.",
+      "Yazara göre az sayıda seçmeni yeterli sayan görüşün asıl kaynağı, sonraki dönemde merkezdeki birkaç idarecinin yaptığı seçimleri meşru gösterme çabasıdır."
+     ]
     },
     {
      "t": "p",
-     "x": "Kaynak yöntem **dört halife dönemi tatbikatıdır**; kimsenin itiraz etmemesi **sükûtî icma** sayılır."
-    },
+     "x": "**Kitapta yok, başka nottan:** halifenin usulü dörttür (biat, ahd, şura, kahriyye); in'ikat biatı halifeliği kurar, itaat biatı halkın bağlılık sözüdür; hilafet şuri bir akittir (sosyal kontrat); bir beldede iki halife olmaz, ilk biat edilen geçerlidir; her yerden söz birliği gerekmez."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b4",
+     "ad": "Devletin yapısı ve işleyişi"
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "ad": "Ahd (istihlaf) ve zorla ele geçirme",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Ahd, görevdeki halifenin veliaht belirlemesidir; ayrıca biat gerekip gerekmediği tartışılır.",
+   "blocks": [
     {
      "t": "p",
-     "x": "**Ehlü'l-hal ve'l-akd**: halifeyi seçen ve gerektiğinde azleden heyet. Sayısı tartışmalı: Eş'arî bir kişiyi yeterli görür, bazıları bütün ümmeti ister. Seçmende adalet, ilim, re'y ve tedbir aranır. İlk dört seçim, hilafet merkezindekilerin katılımıyla yapıldı."
+     "x": "**Ahd** ya da **istihlaf**: görevdeki halifenin yerine geçecek kişiyi belirlemesi; belirlenen **veliahttır**. Hz. Ebu Bekir **Hz. Ömer**'i belirledi; Hz. Ömer **altı aday** gösterip aralarından birinin seçilmesini istedi. İtiraz olmadı; Emevilerden itibaren çok kullanıldı."
     },
     {
      "t": "tablo",
      "bas": [
-      "Ahdin hukuki niteliği",
-      "Biat gerekir mi?"
+      "Ölçüt",
+      "İlk iki halife",
+      "Emevi ve sonrası"
      ],
      "sat": [
       [
-       "**Maverdî**: tayin işlemi",
-       "Hayır; veliaht baba ya da oğulsa evet"
+       "Kim istedi?",
+       "Yönetilenlerden **talep** geldi",
+       "Halife **kendi inisiyatifiyle** yaptı"
       ],
       [
-       "**Ferra**: aday gösterme, önseçim",
-       "Evet, heyetin kabulü gerekir"
+       "Aday kim?",
+       "**Çocuk ve akraba değil**",
+       "Hep **yakınları**"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "İlk iki halife bu yola **yönetilenlerin talebiyle** gitti ve halefini kendi çocuk ve akrabalarından seçmedi. Sonrakiler hep yakınlarını seçti; hilafet böyle saltanata dönüştü. İslam hukuku hilafetin **verasetle** geçmesini kabul etmemiştir."
+     "x": "Hilafet, ilk örneklere uyulduğu için değil onlardan **sapıldığı** için saltanata döndü. İslam hukuku **verasetle** intikali hiç kabul etmemiştir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Görüş",
+      "Ayrıca biat gerekir mi?",
+      "İşlemin niteliği"
+     ],
+     "sat": [
+      [
+       "**Mâverdî**",
+       "Gerekmez; veliaht **baba ya da oğul** gibi yakınsa **gerekir**",
+       "Yakın değilse **tayin**"
+      ],
+      [
+       "**Ferrâ**",
+       "Gerekir: heyet **kabul** etmeli",
+       "**Aday belirleme** (önseçim)"
+      ],
+      [
+       "Yazar",
+       "Görüşleri tartar",
+       "Ahd, seçimin **değişik bir şekli**"
+      ]
+     ]
     },
     {
      "t": "p",
-     "x": "**İbn Haldun**: zorla başa geçen, din ve adalete uygun yönetirse meşrudur. Hz. Ömer işi **altı kişilik heyete** bırakmıştır."
+     "x": "Halife olan **Ömer b. Abdülaziz** veliaht gösterilmesini yalnız **adaylık** saydı ve isterlerse başkasını seçebileceklerini söyledi."
+    },
+    {
+     "t": "p",
+     "x": "**Üçüncü yol**: bazı sonraki hukukçular **zorla ele geçirmeyi** ekler; fiili durumu yok sayıp her işlemi geçersiz tutmak işi çıkmaza sokar. **İbn Haldun**: din ve adalete uygun yönetirse **meşru**, aksi halde gayrimeşrudur."
     }
    ],
+   "kanun": [],
+   "karistirma": [
+    "“Ahd saltanatı doğurdu” yazma. Saltanat, ilk iki halifenin ahd örneğinden **sapılınca** doğdu."
+   ],
+   "kanca": "İlk iki halife: istenince yaptı, evladına vermedi.",
+   "sinav": "“Ahd yoluyla belirlenen veliahdın halife olması için biat gerekir mi?”",
+   "yokla": {
+    "q": "Mâverdî'ye göre ne zaman biat de gerekir?",
+    "c": "Veliaht, halifenin baba ya da oğlu gibi bir yakınıysa."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Hz. Ömer isteksizdi: birini bırakırsa Hz. Ebu Bekir'e, bırakmazsa Hz. Peygamber'e uymuş olacağını söyledi.",
+      "Oğlu Abdullah'ın, anlaşmazlığı çözmek için heyete katılmasını ama seçilmemesini şart koştu; akrabası Said b. Zeyd'i adaylar arasına almadı.",
+      "Emevi ve Abbasi'de soy dışı veliahtın tek istisnası: Memun'un Ali b. Mûsâ er-Rızâ'yı göstermesi. Aile itiraz etti; Ali Rıza'nın ölümü meseleyi kapattı.",
+      "Bazı Batılı yazarlar (Tyan) verasetle intikali ayrı bir usul gösterir; bu fiili duruma dayanır."
+     ]
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b4",
+     "ad": "Devletin yapısı ve işleyişi"
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "ad": "Şii görüş: İmamiyye ve Zeydiyye",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İmamiyye tayin, Zeydiyye seçim der; ikisi de halifenin Peygamber soyundan olmasını ister.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Sünniler",
+      "İmamiyye",
+      "Zeydiyye"
+     ],
+     "sat": [
+      [
+       "Yol",
+       "Seçim ve ahd",
+       "**Tayin (nas)**",
+       "**Seçim**"
+      ],
+      [
+       "Soy",
+       "Ehl-i beyt şartı yok",
+       "**Ehl-i beyt**",
+       "**Ehl-i beyt**"
+      ],
+      [
+       "Masum mu?",
+       "Hayır",
+       "**Evet**",
+       "Belirtilmiyor"
+      ],
+      [
+       "İlk üç halife",
+       "Meşru",
+       "**Gayrimeşru**",
+       "Belirtilmiyor"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Nas** (tayin) gerekçesi: imam **masum** (günahsız) olmalıdır; masumu seçim ya da ahd belirleyemez, ancak **başka bir masum** belirler. Zincirin başı Hz. Peygamber'dir."
+    },
+    {
+     "t": "p",
+     "x": "Silsile: Peygamber **Ali**'yi, Ali **Hasan**'ı, o da **Hüseyin**'i belirler; dizi **12. imam Muhammed b. el-Hasan**'a kadar gider. Onun kaybolduğuna, **mehdi** olarak döneceğine inanılır."
+    },
+    {
+     "t": "p",
+     "x": "**Yazarın eleştirisi**: Peygamber'in Ali'yi tayin ettiğine dair **bilgi yok**; Ali ilk seçimlerde böyle bir **iddia ileri sürmedi**; Abbas, Peygamber'e sormayı teklif edince **Ali karşı çıktı**; Ali de Hasan'ı tayin etmedi: “tavsiye de etmem, red de etmem.”"
+    },
+    {
+     "t": "p",
+     "x": "**Neden tayin?** Seçim ve ahdle ilk üç halife gelmişti; **miras** yolu seçilse hak Ali'ye değil amca **Abbas**'a geçerdi. Geriye tayin kalıyordu."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**Zeydiyye** seçim ister ama aday **ehl-i beytten** olmalıdır; Sünni seçimden farkı budur."
+   ],
+   "kanca": "İmamiyye “tayin”, Zeydiyye “seçim ama soydan”.",
+   "sinav": "“Halifenin belirlenmesinde Sünni ve Şii görüşleri karşılaştırınız.”",
+   "yokla": {
+    "q": "İmamiyye neden seçim değil tayin der?",
+    "c": "İmam masum olmalı, masumu ancak masum belirler. Seçim, ahd ve miras yolları da Ali'yi ilk halife yapmaz."
+   },
    "notlar": [
     {
      "p": "thl-b4",
@@ -668,104 +526,79 @@
   },
   {
    "id": "b5",
-   "ad": "Vasıf, vazife, esas ve haklar",
+   "ad": "Halifede aranan nitelikler ve görevleri",
    "k": [
     20
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Üç zorunlu vasıf, dört vazife, iki esas, dört hak.",
+   "oz": "Üç nitelik ittifakla, dört nitelik tartışmalı olarak aranır; görevler iki gruptur.",
    "blocks": [
     {
-     "t": "sema",
-     "tip": "harita",
-     "ad": "Halife",
-     "merkez": "3–4–2–4",
-     "kol": [
-      {
-       "b": "3 vasıf",
-       "x": "Müslüman, erkek, vücutça ve akılca sağlam"
-      },
-      {
-       "b": "4 vazife",
-       "x": "Cihat, Cuma'da imamlık, fey (vergi), hüküm"
-      },
-      {
-       "b": "2 esas",
-       "x": "Adalet dairesi, istişare"
-      },
-      {
-       "b": "4 hak",
-       "x": "İtaat, mahdut teşri, maaş, vekil tayini"
-      }
-     ]
-    },
-    {
      "t": "p",
-     "x": "Bazılarına göre **adillik, ilim, fazilet, Kureyşilik** de aranır; bunlar üzerinde birlik yoktur."
+     "x": "**İttifakla** üç nitelik: **adalet**, **kifayet** (yeterlilik), **duyu organlarının ve uzuvların tam** olması. Tartışmalı dört nitelik: **ilim, Kureyşlilik, en faziletli olmak, erkeklik**."
     },
-    {
-     "t": "ul",
-     "items": [
-      "**Adalet dairesi**: halife hukuka uyar; **boşlukta bile keyfi olamaz**. “Ordusuz devlet, malsız ordu, tebaasız mal, adaletsiz de tebaa olmaz.”",
-      "**Adalet** tam tartmaktır; **ihsan** biraz fazla vermektir.",
-      "**İstişare** emredilmiştir; ama halife görüşlerle **bağlı değildir**.",
-      "**İtaat** meşru emredir. Meşru olmayana uyulmaz ama **isyan edilmez**.",
-      "**Mahdut teşri** (sınırlı yasama) üç yolla: **tedvin**, maslahatla **tercih**, **boşlukta** hüküm."
-     ]
-    }
-   ],
-   "kanun": [],
-   "karistirma": [
-    "Kureyşilik zorunlu üç vasıftan değildir; yalnız bazılarınca aranır."
-   ],
-   "kanca": "Vazife: Cihat, Cuma, Fey, Hüküm.",
-   "sinav": "“Halifenin haklarını ve uyması gereken esasları yazınız.”",
-   "yokla": {
-    "q": "Mahdut teşrinin üç yolu?",
-    "c": "Şer'i hükümleri tedvin; içtihatlardan birini maslahatla tercih; boşlukta hüküm koyma."
-   },
-   "ayrinti": [
     {
      "t": "tablo",
      "bas": [
       "Nitelik",
-      "Görüşler"
+      "Arayanlar ve dayanak",
+      "Karşı görüş ya da yumuşama"
      ],
      "sat": [
       [
-       "İttifakla aranan",
-       "Adalet, yeterlilik (kifayet), duyu organlarının ve uzuvların tam olması"
-      ],
-      [
-       "**İlim**",
-       "Müctehid derecesi; sonra yumuşatıldı"
+       "**İlim** (müçtehitlik)",
+       "Genel görüş: dört halife müçtehitti; yargı, yürütme ve sınırlı yasama bunu ister",
+       "Güç bir şart; **danışmanlar** karşılar, başka bilgi de gerekir"
       ],
       [
        "**Kureyşli olmak**",
-       "Hariciler ve İbn Teymiyye karşı. İbn Haldun: sebep Kureyş'in o günkü **asabiyetidir** (dayanışma gücü)"
+       "Hadisler; Hz. Ebu Bekir'in **Beni Saide** sözü",
+       "**Hariciler, İbn Teymiyye**: eşitliğe aykırı; Hz. Ömer'in **Salim** sözü"
       ],
       [
        "**En faziletli** (efdal)",
-       "Sünni çoğunluk: fitne çıkacaksa daha az faziletli (mefdul) seçilebilir"
+       "Zeydiler dışındaki **Şiiler ve Hariciler**: mutlak şart",
+       "**Sünniler ve Zeydiler**: tespit edilemez ya da **fitne** çıkarsa az faziletli (**mefdul**) olur"
       ],
       [
-       "Erkek olmak",
-       "Hariciler dışında görüş birliği; Hamidullah açık yasak bulunmadığını söyler"
+       "**Erkek olmak**",
+       "Hariciler dışındaki mezhepler: hadis; namaz kıldırma görevi",
+       "**Hariciler**; **Hamidullah**: açık bir yasak yok"
       ]
      ]
     },
     {
      "t": "p",
-     "x": "**Görevler** iki gruptur: dini hükümleri hâkim kılmak, devlet işlerini yürütmek. İktidar sınırlıdır: halife kendi dışında oluşan bir hukuk sistemine tabidir."
+     "x": "**İbn Haldun**: Kureyş şartının sebebi o günkü **asabiyettir** (toplumu çevresinde toplayan güç). Kureyş bunu yitirince aynı güce sahip başka kabileden halife olabilir."
     },
     {
      "t": "p",
-     "x": "**Vezirlik** (vezaret): menşei tartışmalıdır. Sasanilerden geldiği söylenir; Goitein ve **Sourdel** buna karşı çıkar, kelime Arapçadır. İki tür: **vezir-i tefviz** (geniş yetkili), **vezir-i tenfiz** (yalnız verilen işi yapar)."
+     "x": "**Görevler** iki gruptur: **dini hükümleri hâkim kılmak** ve **devlet işlerini yerine getirmek**. Mâverdî ve Ferrâ on kadar görev sayar; görevler zamana ve yere göre değişir."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**Kureyşlilik ve erkeklik ittifakla aranan nitelikler değildir**; tartışmalı olanlardandır."
+   ],
+   "kanca": "Kesin üç: adil, yeterli, sağlam. Tartışmalı dört: bilgin, Kureyşli, en üstün, erkek.",
+   "sinav": "“Devlet başkanında aranan nitelikleri, tartışmalı olanları gerekçeleriyle yazınız.”",
+   "yokla": {
+    "q": "İttifakla aranan üç nitelik nedir?",
+    "c": "Adalet, yeterlilik (kifayet), duyu organlarının ve uzuvların tam olması."
+   },
+   "ayrinti": [
+    {
+     "t": "ul",
+     "items": [
+      "Sünnilerde ilk dört halifenin fazilet sırası geliş sırasıdır; İmamiyye Hz. Ali'yi ilk sayar, bu yüzden öncekileri kabul etmez.",
+      "Hamidullah: Kur'an Sebe melikesinden olumsuz söz etmez; hadis, Peygamber'in mektubunu yırtan Sasani hükümdarının yerine kızının geçmesi olayıyla ilgilidir.",
+      "Hz. Ömer, Huzeyfe'nin azatlısı Salim sağ olsaydı onu yerine bırakacağını söylemiştir; Salim Kureyşli değildir."
+     ]
     },
     {
      "t": "p",
-     "x": "**Divan**: kökeni Hz. Ömer'in gelir defteri, **Divânü'l-cünd**. Sonra devletin genel yönetiminden sorumlu kurul oldu: Selçuklu divan-ı sultan, İlhanlı divan-ı kebîr-i ilhanî, Osmanlı Divan-ı Hümayun."
+     "x": "**Kitapta yok, başka nottan:** zorunlu vasıflar Müslüman, erkek, sağlam olmak; dört vazife cihat, Cuma imamlığı, fey, hüküm; iki esas adalet dairesi ve istişare (halife görüşlerle bağlı değildir; kitap ise bu noktanın kesinleşmediğini söyler); dört hak itaat, mahdut teşri (sınırlı yasama), maaş, vekil tayini."
     }
    ],
    "notlar": [
@@ -777,123 +610,301 @@
   },
   {
    "id": "b6",
-   "ad": "Halifeliğin sona ermesi, zalim halife",
+   "ad": "Sınır aşılırsa: fasık halife",
    "k": [
     20
    ],
    "et": "not",
    "onem": 3,
-   "oz": "Halifelik ölüm, feragat ya da üç sebeple azil ile biter; zulümde görüşler ayrılır.",
+   "oz": "Hukuku çiğneyen halife fasık olur; Sünniler değiştirilmesinde birleşir, yolunda ayrılır.",
    "blocks": [
     {
      "t": "p",
-     "x": "Halifelik süreye bağlı değildir. **Ölüm** ya da **feragat** (vazgeçme) ile biter. Şartları taşıdığı sürece **azledilemez**."
-    },
-    {
-     "t": "ol",
-     "items": [
-      "**Dinden çıkma**",
-      "**Akıl hastalığı**",
-      "**Düşman elinde** kurtulma ümidinin kalmaması"
-     ]
+     "x": "Halife sınırını aşarsa **hukuku çiğnemiş** ve **fasık** (adaletten sapmış) olur. **Hukuka aykırı emri dinlenmez**. Hz. Ebu Bekir seçildiği gün, Allah'ın ve Peygamber'in yolundan ayrılırsa kimsenin kendisine **itaat borcu** kalmayacağını söyledi."
     },
     {
      "t": "p",
-     "x": "Bu üçü azlin meşru sebepleridir. Zulümde ise görüşler farklıdır:"
+     "x": "Halifeyi seçen heyet, **ehlü'l-hal ve'l-akd**, gerektiğinde azle de yetkilidir. **Sünni** alimler fasık halifenin **değiştirilmesi gerektiğinde birleşir**; **hangi yolla** olacağında ayrılır."
     },
     {
      "t": "tablo",
      "bas": [
-      "Görüş",
-      "Zalim halife"
+      "Kim?",
+      "Fasık halife karşısında"
      ],
      "sat": [
       [
-       "İsyancılar",
-       "**Azledilir**"
+       "**Hariciler**",
+       "Gerekirse **silahla** azledilir"
       ],
       [
-       "**İmamiyye**",
-       "**Azledilmez**; sabır"
+       "**Mürciiler**",
+       "Yalnız **uyarılır**"
       ],
       [
-       "**Ehl-i sünnet**",
-       "**Cidden zalim**se, **fitne** çıkmayacaksa ve yerine **adil biri** varsa azledilir"
+       "**Hanefiler**",
+       "**Fitne** çıkmayacaksa değiştirilir; çıkacaksa iki zarardan **ehveni** (hafifi) seçilir, değiştirilmez"
+      ],
+      [
+       "**Şafiiler**",
+       "Fasıklıkla görevi **kendiliğinden biter** (tam görüş birliği yok)"
+      ],
+      [
+       "**Gazzali** (Şafii)",
+       "**Hanefiler gibi** düşünür"
+      ],
+      [
+       "**Ahmed b. Hanbel**",
+       "**İtaat edilmez**; silahlı isyandan söz etmez"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Sünni hukukçular **silahla** değiştirmeye sıcak bakmaz; çünkü ilk dönem olaylarında **çok kan** dökülmüştür. İki uç: silah diyen **Hariciler**, yalnız uyarı diyen **Mürciiler**."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "**Gazzali** Şafii'dir ama burada Hanefiler gibi düşünür."
+   ],
+   "kanca": "Harici vurur, Mürcii uyarır, Hanefi tartar, Şafii düşürür, Hanbeli uymaz.",
+   "sinav": "“Fasık halife karşısında mezheplerin tutumunu yazınız.”",
+   "yokla": {
+    "q": "Sünni alimler neyde birleşir, neyde ayrılır?",
+    "c": "Fasık halifenin değiştirilmesi gerektiğinde birleşir; yönteminde ayrılır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** halifelik süreye bağlı değildir; ölüm ve feragatle biter. Azil sebepleri üçtür: dinden çıkma, akıl hastalığı, düşman elinde kurtulma ümidinin kalmaması. Zalim halifede isyancılar azledilir der; İmamiyye azledilmez, sabredilir der; Ehl-i sünnet cidden zalim, fitne çıkmayacak ve adil aday varsa azledilir der."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b4",
+     "ad": "Devletin yapısı ve işleyişi"
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "ad": "Vezirlik ve divan",
+   "k": [
+    18
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Vezirlik halifelikten sonra gelen kurumdur; divan bir defterden devletin yönetim kuruluna dönüşür.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Vezirlik** halifelikten sonra **en önemli** kurumdur; bu adla ilk kez **Abbasilerde** görülür. “Sözcük Pehlevice, kurum Sasani” görüşüne yazar katılmaz: **Goitein**'e göre Abbasiler Sasanilerden **100 yılı aşkın** süre sonradır; **Sourdel** sözcüğün **Arapça** olduğunu gösterdi (Kur'an'da Hz. Musa, kardeşi Harun'u vezir ister). Sonuç: vezirlik **İran'dan geçmemiştir**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Vezir-i tefviz",
+      "Vezir-i tenfiz"
+     ],
+     "sat": [
+      [
+       "Yetki",
+       "**Geniş**; kendi takdiriyle",
+       "**Sınırlı**; yalnız verilen iş"
+      ],
+      [
+       "Yapamadığı",
+       "**Veliaht tayini**, halifenin atadığını **azil**",
+       "Verilen işin dışındakiler"
+      ],
+      [
+       "Nitelik",
+       "**Kureyşlilik dışında** halifeninkiler",
+       "Bunlar aranmaz"
+      ],
+      [
+       "Örnek",
+       "**Yahya el-Bermeki** (Harun Reşid)",
+       "Kitapta yok"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Halife güçsüzse ipler vezirdedir; güçlüyse vezir yalnız **icra** eder."
+    },
+    {
+     "t": "p",
+     "x": "**Divan** genel olarak **Hz. Ömer**'e uzanır; ilki **Divanü'l-cünd**. Başka işleri gören birimlere de divan dendi; biri **genel yönetimden** sorumlu oldu ve bazen hükümdar, bazen vezir başkanlığında toplandı."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Divan sözcüğünün yolu",
+     "adim": [
+      {
+       "b": "Defter",
+       "x": "gelirden pay alanlar"
+      },
+      {
+       "b": "Yer",
+       "x": "defterin saklandığı mekân"
+      },
+      {
+       "b": "Birim",
+       "x": "teşkilattaki ilgili daire"
+      },
+      {
+       "b": "Kurul",
+       "x": "devlet işlerini gören divanlar"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Devlet",
+      "Genel yönetim divanı"
+     ],
+     "sat": [
+      [
+       "Abbasiler (bir dönem)",
+       "Divan-ı adi"
+      ],
+      [
+       "Selçuklular",
+       "Divan-ı sultan"
+      ],
+      [
+       "Anadolu Selçukluları",
+       "Divan-ı saltanat, divan-ı âli"
+      ],
+      [
+       "İlhanlılar",
+       "Divan-ı kebîr-i ilhanî"
+      ],
+      [
+       "Osmanlılar",
+       "**Divan-ı Hümayun** (en gelişmişi)"
       ]
      ]
     }
    ],
    "kanun": [],
    "karistirma": [
-    "Kapsamlı nottaki mezhep ayrıntısı: Hanefiler fitne çıkmayacaksa değiştirilir der; Şafii çoğunluğa göre fasık olmakla görev kendiliğinden biter; Ahmed b. Hanbel itaat edilmez der ama silahlı isyandan söz etmez."
+    "**Tefviz** geniş, **tenfiz** dar yetkidir."
    ],
-   "kanca": "Zalim + fitnesiz + adil halef.",
-   "sinav": "“Zalim halife azledilir mi? Görüşleri yazınız.”",
+   "kanca": "Tefviz her işe bakar; iki kapı kapalı: veliaht ve halifenin atadığı.",
+   "sinav": "“Vezir-i tefviz ile vezir-i tenfizi karşılaştırınız.”",
    "yokla": {
-    "q": "Ehl-i sünnetin üç şartı?",
-    "c": "Cidden zalim olması, azlin fitneye yol açmaması, yerine adil birinin bulunması."
+    "q": "Vezir-i tefvizin yapamadığı iki şey nedir?",
+    "c": "Veliaht tayini ve halifenin tayin ettiğini azletmek."
    },
    "ayrinti": [
     {
-     "t": "tablo",
-     "bas": [
-      "Görüş",
-      "Fasık (adaletten sapan) halifeye karşı"
-     ],
-     "sat": [
-      [
-       "Hariciler",
-       "Gerekirse **silahla** azledilir"
-      ],
-      [
-       "Mürcie",
-       "Yalnız uyarılır"
-      ],
-      [
-       "Hanefiler (ve Gazzalî)",
-       "Fitne çıkmayacaksa değiştirilir; çıkacaksa iki zarardan **ehveni** seçilir"
-      ],
-      [
-       "Şafiiler (çoğunluk)",
-       "Fasık olunca görev **kendiliğinden** biter"
-      ],
-      [
-       "Ahmed b. Hanbel",
-       "İtaat edilmez; silahlı isyandan söz etmez"
-      ]
+     "t": "ul",
+     "items": [
+      "Harun Reşid, Yahya'ya işlerinin sorumluluğunu devrettiğini, dilediğini atayıp dilediği gibi harcayabileceğini söylemiştir.",
+      "Abbasi kuruluşunda Ebu Seleme “Veziru Âl-i Muhammed” adını kullandı; iktidardan sonra bu görevliye vezir denmeye devam edildi.",
+      "Emevi divanları: sadakat, harac, nafakat, resail. Abbasi divanları: müsadere, rik'a, zimem, mezalim, berid, sır."
      ]
-    },
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b4",
+     "ad": "Devletin yapısı ve işleyişi"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Hak ve hürriyet: kitap burada ne söylüyor?",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Bu bölümde hak listesi yoktur; anayasanın tanımı ve Medine belgesindeki din hürriyeti vardır.",
+   "blocks": [
     {
      "t": "p",
-     "x": "Sünni hukukçular ilk dönemin kanlı olayları yüzünden **silahlı direnişe çekimserdir**. Hukuka aykırı emir ise dinlenmez: Hz. Ebu Bekir seçildiği gün, Allah ve Peygamber'in yolundan ayrılırsa kendisine itaat borcu kalmayacağını söylemiştir."
+     "x": "Kitabın bu bölümünde ayrı bir **temel haklar listesi** yoktur. Sorulursa şu noktalara tutun:"
     },
     {
-     "t": "sema",
-     "tip": "kars",
-     "ad": "İki notu eşleştir",
-     "sol": "Vize notu",
-     "sag": "Kapsamlı not",
-     "sat": [
-      [
-       "Azledilir diyen",
-       "İsyancılar",
-       "Hariciler"
-      ],
-      [
-       "Ehl-i sünnet",
-       "Üç şartla azil",
-       "Hanefi, Şafii ve Hanbeli ayrı ayrı"
-      ],
-      [
-       "Sabır",
-       "İmamiyye",
-       "Mürcie yalnız uyarır"
-      ]
+     "t": "ul",
+     "items": [
+      "**Anayasanın** işlerinden biri fertlerin **temel hak ve hürriyetlerini** belirlemektir.",
+      "**Medine Anayasası** Yahudilerin **din ve vicdan hürriyetini** açıkça tanır (md. 25).",
+      "Halife kimseyi **aforoz** edemez, günahını affedemez.",
+      "Yargı yetkisi halifeye ve çevresine **ayrıcalık** tanımaz."
      ]
-    },
+    }
+   ],
+   "kanun": [],
+   "karistirma": [],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Medine Anayasası'nda kimlerin din hürriyeti açıkça yazılıdır?",
+    "c": "Yahudilerin (md. 25)."
+   },
+   "ayrinti": [
     {
      "t": "p",
-     "x": "Sünnilere göre halife **masum değildir**, fasık olabilir; İmamiyye'de imam masumdur. Azil yetkisi **ehlü'l-hal ve'l-akd** denen seçici heyettedir."
+     "x": "**Kitapta yok, başka nottan:** hak, hürriyet ve eşitlik tanımları; şahsi haklar: şahıs masuniyeti (dokunulmazlık), angarya yasağı (zorla çalıştırılan emsal ücret alır), özel hayatın gizliliği, mesken masuniyeti, din ve vicdan, fikir beyanı, ilim ve sanat, toplantı, cemiyet kurma, hak arama; ayrıca seyahat ve yerleşme."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "thl-b4",
+     "ad": "Devletin yapısı ve işleyişi"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "Yetkinin kişiye değen sınırı: maslahat ve vergi",
+   "k": [
+    19
+   ],
+   "et": "not",
+   "onem": 1,
+   "oz": "Kitapta sosyal ve siyasi hak listesi yoktur; yetkiyi maslahat ve kamu yararı sınırlar.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Sosyal ve siyasi haklar listesi de kitabın bu bölümünde yoktur. Kişiye dokunan kurallar:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Halifenin vatandaşlarla ilgili yetkisi **maslahatla** (kamu yararıyla) sınırlıdır.",
+      "Devlet **ihtiyaç varsa** ve **kamu yararına** kullanmak şartıyla **yeni vergi** koyabilir.",
+      "Medine belgesinde **diyet, kurtuluş akçesi** ve harp masrafı **grupça** ödenir."
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Mecelle md. 58",
+     "b": "Yetkinin ölçüsü",
+     "x": "Halifenin vatandaşlarla ilgili yetkisi maslahata bağlıdır (kitap bu kural için bu maddeyi gösterir)."
+    }
+   ],
+   "karistirma": [],
+   "kanca": "",
+   "sinav": "",
+   "yokla": {
+    "q": "Yeni vergi için iki şart nedir?",
+    "c": "İhtiyaç bulunması ve verginin kamu menfaatine kullanılması."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Kitapta yok, başka nottan:** sosyal haklar: aile, mülkiyet (istimlak için maslahat ve bedel), çalışma (ücreti beğenmemek grev sebebi değil), sağlık, sosyal güvenlik, çevre; siyasi haklar: vatandaşlık, parti kurma, seçme ve seçilme, amme hizmeti, milli müdafaa, adil vergilendirme."
     }
    ],
    "notlar": [
@@ -909,451 +920,448 @@
    "id": "h1",
    "tur": "not",
    "kaynak": "Ders notu · kurgu olay",
-   "b": "b4",
+   "b": "b7",
    "baslik": "Ordusuyla gelen komutan",
-   "olay": "Meşru halife görevdeyken bir komutan başkenti ele geçirir ve halifeliğini ilan eder. Bir yıl sonra meşru halife vefat eder. Komutan Müslüman, erkek, sağlıklıdır ve güç elindedir.",
+   "olay": "Bir komutan başkenti ele geçirip kendini halife ilan eder. Onu ne bir heyet seçmiş ne de önceki halife veliaht göstermiştir. Ülkeyi dine ve adalete uygun yönetmektedir.",
    "sorular": [
     {
-     "s": "İlk yıl halifeliği sahih midir?",
-     "kural": "Kahriyyede meşru halife varsa halifelik sahih olmaz.",
-     "uygula": "Meşru halife hayattadır.",
-     "sonuc": "Sahih değildir.",
+     "s": "Sünni hukukta böyle bir yol sayılır mı?",
+     "kural": "Genel olarak **iki yol** vardır: seçim ve ahd. Bazı sonraki hukukçular **zorla ele geçirmeyi** üçüncü yol sayar.",
+     "uygula": "Komutan ne seçilmiş ne veliaht gösterilmiştir.",
+     "sonuc": "Ancak üçüncü yolu kabul edenlere göre sayılır.",
      "dikkat": ""
     },
     {
-     "s": "Ölümden sonra?",
-     "kural": "Önceki halife ölünce, başa geçen şartları taşıyor ve siyasi gücü elinde tutuyorsa sahih olur.",
-     "uygula": "Komutan şartları taşıyor, güç elindedir.",
-     "sonuc": "Sahih olur.",
-     "dikkat": "Baştan halife olmasaydı, halifeliği ilk günden sahih olurdu."
+     "s": "Başkanlığı meşru mudur?",
+     "kural": "**İbn Haldun**: din ve adalete uygun yönetirse meşru, aksi halde gayrimeşru.",
+     "uygula": "Komutan dine ve adalete uygun yönetmektedir.",
+     "sonuc": "İbn Haldun'a göre meşrudur.",
+     "dikkat": "Zulmetseydi sonuç tersine dönerdi."
     }
    ],
-   "akil": "Önce: meşru halife var mı?"
+   "akil": "Zorla geldiyse nasıl yönettiğine bak."
   },
   {
    "id": "h2",
    "tur": "not",
    "kaynak": "Ders notu · kurgu olay",
    "b": "b3",
-   "baslik": "Yol için tarla",
-   "olay": "Devlet, şehrin kalabalık iki mahallesini bağlayan yol için Hasan'ın tarlasına el koymak ister. Hasan mülkiyet hakkına dayanarak karşı çıkar.",
+   "baslik": "Yıkılan köprüler",
+   "olay": "Sel köprüleri yıkar, hazine onarıma yetmez. Devlet başkanı, yalnız onarımda kullanılacak yeni bir vergi koymak ister.",
    "sorular": [
     {
-     "s": "Devlet tarlaya el koyabilir mi?",
-     "kural": "Mülkiyet en mühim haklardandır; maslahat icap ederse ve bedel ödenirse el konur (istimlak).",
-     "uygula": "Yol umumun menfaatinedir. Bedelin ödenmesi gerekir.",
-     "sonuc": "Bedelini ödeyerek el koyabilir; bedelsiz koyamaz.",
-     "dikkat": ""
+     "s": "Yeni vergi koyabilir mi?",
+     "kural": "Hukukun açıkça düzenlemediği alanda (mali hukuk gibi) **ihtiyaç** varsa ve **kamu menfaatine** kullanılmak şartıyla vergi konabilir.",
+     "uygula": "Hazine yetmiyor; para köprülere gidecek.",
+     "sonuc": "Koyabilir.",
+     "dikkat": "Para kamu yararı dışında kullanılacak olsaydı şart sağlanmazdı."
     }
    ],
-   "akil": "Maslahat + bedel = istimlak."
+   "akil": "İhtiyaç + kamu yararı."
   },
   {
    "id": "h3",
    "tur": "not",
-   "kaynak": "Ders notu · Devlet, hilafet ve teokrasi tartışması",
+   "kaynak": "Ders notu · 2.4 Devlet başkanlığı",
    "b": "b1",
    "baslik": "Teokrasi tartışması",
    "olay": "",
    "sorular": [
     {
-     "s": "İslam devleti ve Osmanlı devleti teokratik midir?",
+     "s": "İslam devleti teokratik midir?",
      "cevap": [
-      "Nota göre değildir.",
-      "Halife papa gibi yanılmaz değildir; dine alma-çıkarma ve günah affetme yetkisi yoktur.",
-      "Osmanlı'da seküler yüz: idareci din adamı olmak zorunda değildir, icraat beşeridir.",
-      "Dini yüz: kanun ve icraat şeriata aykırı olamaz.",
-      "Sonuç: dini esaslara dayanır ama teokratik değildir."
+      "Dini esaslara dayanır: temel kaynak Kitap ve Sünnet.",
+      "Halife Allah'ın temsilcisi değildir; seçilen bir kişidir.",
+      "Masum değildir, yorumu dogma sayılmaz.",
+      "Takdis, günah affı ve aforoz yetkisi yoktur.",
+      "Sonuç: Batılı anlamda teokratik değildir."
      ],
-     "dikkat": "Laik olduğunu da yazma; laiklikte ilahi irade yerine beşeri irade geçer."
+     "dikkat": "Dini esaslara dayanmak ile teokrasiyi ayır."
     }
    ],
-   "akil": "Dini esas var, yanılmaz baş yok."
+   "akil": "Dini esas var, temsilci baş yok."
   },
   {
    "id": "h4",
    "tur": "not",
-   "kaynak": "Ders notu · Halife nasıl başa gelir?",
+   "kaynak": "Ders notu · 2.4 Devlet başkanlığı",
    "b": "b4",
-   "baslik": "Başa geliş usulleri",
+   "baslik": "Başa geliş yolları",
    "olay": "",
    "sorular": [
     {
-     "s": "Halifenin başa geliş usullerini yaz.",
+     "s": "Halifenin belirlenme yollarını yaz.",
      "cevap": [
-      "Biat: in'ikat biatı kurar, itaat biatı halkın sözüdür (Hz. Ebubekir).",
-      "Ahd: halife şartları taşıyanı vasiyet eder; biate gerek yok (Hz. Ömer).",
-      "Şura: namzetler heyeti kendi arasından seçer (Hz. Osman).",
-      "Kahriyye: güçle; halife yoksa ve şartlar varsa sahih.",
-      "Şia: İmamiyye'de tayin ve 12 imam; Zeydiyye'de biat + ehl-i beyt."
+      "Seçim: biatla; ehlü'l-hal ve'l-akd seçer (Hz. Ebu Bekir).",
+      "Ahd: görevdeki halife veliaht belirler (Hz. Ömer).",
+      "Bazı sonraki hukukçular: zorla ele geçirme.",
+      "İmamiyye: tayin (nas).",
+      "Zeydiyye: ehl-i beytten seçim."
      ],
-     "dikkat": "Kur'an'da usul olmadığını, sahabe uygulamasında icma bulunduğunu ekle."
+     "dikkat": "Kur'an ve sünnette usul yoktur; dört halife uygulaması örnek alınır."
     }
    ],
-   "akil": "BAŞK"
+   "akil": "Sünni: seç ya da ahdet. Şii: tayin ya da soydan seç."
   },
   {
    "id": "h5",
    "tur": "not",
-   "kaynak": "Ders notu · Halifeliğin sona ermesi, zalim halife",
+   "kaynak": "Ders notu · 2.4 Devlet başkanlığı",
    "b": "b6",
-   "baslik": "Azil",
+   "baslik": "Fasık halife",
    "olay": "",
    "sorular": [
     {
-     "s": "Halifelik nasıl sona erer? Zalim halife azledilir mi?",
+     "s": "Halife hukuku çiğnerse ne olur?",
      "cevap": [
-      "Ölüm ve feragat.",
-      "Azil sebepleri: dinden çıkma, akıl hastalığı, düşman elinde kurtulma ümidinin kalmaması.",
-      "Zulüm: isyancılara göre azledilir; İmamiyye'ye göre azledilmez, sabredilir.",
-      "Ehl-i sünnet: cidden zalimse, fitne çıkmayacaksa ve adil halef varsa azledilir."
+      "Fasık olur; hukuka aykırı emri dinlenmez.",
+      "Sünniler değiştirilmesi gerektiğinde birleşir.",
+      "Hariciler: silah. Mürciiler: yalnız uyarı.",
+      "Hanefiler ve Gazzali: fitne yoksa değiştirilir, varsa ehven seçilir.",
+      "Şafiiler: görev kendiliğinden biter. Ahmed b. Hanbel: itaat edilmez."
      ],
-     "dikkat": ""
+     "dikkat": "İlk dönemde dökülen kan yüzünden Sünniler silaha çekimserdir."
     }
    ],
-   "akil": "Üç sebep + üç görüş."
+   "akil": "Birleşme: değiştir. Ayrılık: nasıl?"
   },
   {
    "id": "h6",
    "tur": "not",
-   "kaynak": "Ders notu · Hak kavramı ve şahsi haklar",
+   "kaynak": "Ders notu · 2.4 Devlet başkanlığı",
    "b": "b2",
-   "baslik": "Hakların tasnifi",
+   "baslik": "Halifenin eli nerede durur?",
    "olay": "",
    "sorular": [
     {
-     "s": "Temel hak ve hürriyetleri gruplayarak örnekle.",
+     "s": "Halifenin kişilere karşı yapamayacağı şeyleri yaz.",
      "cevap": [
-      "Şahsi (10 + seyahat): şahıs ve mesken masuniyeti, angarya yasağı, din ve vicdan, fikir, toplantı, cemiyet, hak arama, özel hayat, ilim ve sanat.",
-      "Sosyal (6): aile, mülkiyet, çalışma, sağlık, sosyal güvenlik, çevre.",
-      "Siyasi (6): vatandaşlık, parti kurma, seçme-seçilme, amme hizmeti, milli müdafaa, adil vergilendirme."
+      "Kimseyi takdis edemez, günahını affedemez.",
+      "Kimseyi dinden çıkaramaz (aforoz yok).",
+      "Vatandaşlarla ilgili yetkisinde maslahatı aşamaz.",
+      "Hukuka aykırı emri dinlenmez.",
+      "Yargı yetkisi ona ve çevresine ayrıcalık tanımaz."
      ],
-     "dikkat": "Hak tanımını başa koy: halkı hükümdara karşı korur."
+     "dikkat": ""
     }
    ],
-   "akil": "10 – 6 – 6"
+   "akil": "Af yok, aforoz yok, ayrıcalık yok."
   },
   {
    "id": "h7",
-   "yeni": 1,
-   "kaynak": "Ders notu · Halifenin vasıf, vazife ve hakları",
-   "b": "b5",
    "tur": "not",
-   "baslik": "Halifede 3–4–2–4",
+   "kaynak": "Ders notu · 2.4 Devlet başkanlığı",
+   "b": "b5",
+   "baslik": "Nitelikler ve görevler",
    "olay": "",
    "sorular": [
     {
-     "s": "Halifede aranan vasıfları, vazifelerini, uyacağı esasları ve haklarını yaz.",
-     "dikkat": "",
+     "s": "Halifede aranan nitelikleri ve görevlerini yaz.",
      "cevap": [
-      "**3 vasıf:** Müslüman, erkek, vücutça ve akılca sağlam",
-      "**4 vazife:** cihat, Cuma'da imamlık, fey, hüküm",
-      "**2 esas:** adalet dairesi, istişare",
-      "**4 hak:** itaat, mahdut teşri, maaş, vekil tayini"
-     ]
+      "İttifakla üç: adalet, kifayet, duyu ve uzuvların tam olması.",
+      "Tartışmalı dört: ilim, Kureyşlilik, en faziletli olmak, erkeklik.",
+      "Görevler iki grup: dini hükümleri hâkim kılmak, devlet işlerini yürütmek."
+     ],
+     "dikkat": ""
     },
     {
-     "s": "Halife istişare sonucuyla bağlı mıdır?",
-     "dikkat": "Kureyşilik zorunlu üç vasıftan değildir; yalnız bazılarınca aranır.",
+     "s": "İbn Haldun Kureyş şartını nasıl açıklar?",
      "cevap": [
-      "Hayır. İstişare emredilmiştir ama halife bildirilen görüşlerle bağlı değildir."
-     ]
+      "Sebep soy değil, o günkü asabiyettir.",
+      "Bu güç başka kabileye geçince halife ondan olabilir."
+     ],
+     "dikkat": "Hariciler ve İbn Teymiyye şartı zaten kabul etmez."
     }
    ],
-   "akil": "3 vasıf, 4 vazife, 2 esas, 4 hak."
+   "akil": "3 kesin, 4 tartışmalı, 2 görev grubu."
   },
   {
    "id": "h8",
-   "yeni": 1,
-   "kaynak": "Ders notu · Şahsi ve sosyal haklar",
-   "b": "b2",
    "tur": "not",
-   "baslik": "Zorla çalıştırılan işçi",
-   "olay": "(A) zorla bir inşaatta çalıştırılır, ücret verilmez. Aynı yerde kendi isteğiyle çalışan (B), ücretini az bulduğu için grev yapmak ister.",
+   "kaynak": "Ders notu · kurgu olay",
+   "b": "b8",
+   "baslik": "Miras iddiası",
+   "olay": "Bir öğrenci, halifeliğin mirasla geçtiğini, bu yüzden ilk halifenin Hz. Ali olması gerektiğini söyler.",
    "sorular": [
     {
-     "s": "(A) ne isteyebilir?",
-     "dikkat": "",
-     "kural": "**Angarya yasaktır**; zorla çalıştırılan **emsal ücrete** hak kazanır.",
-     "uygula": "(A) rızası olmadan çalıştırılmıştır.",
-     "sonuc": "(A) emsal ücretini ister."
+     "s": "İslam hukuku halifeliğin mirasla geçmesini kabul eder mi?",
+     "kural": "İslam hukuku **verasetle intikali** kabul etmez.",
+     "uygula": "Öğrencinin dayanağı mirastır.",
+     "sonuc": "Dayanak geçersizdir.",
+     "dikkat": ""
     },
     {
-     "s": "(B) grev yapabilir mi?",
-     "dikkat": "Ücret **zamanında ödenmezse** iş bırakılabilir.",
-     "kural": "Hizmet akdi karşılıklı rızayla kurulur. Ücreti beğenmemek grev sebebi değildir.",
-     "uygula": "(B) ücreti kabul ederek çalışmaya başlamıştır.",
-     "sonuc": "Yapamaz."
+     "s": "İmamiyye neden miras yoluna dayanmaz?",
+     "kural": "Miras kurallarına göre hak amca **Abbas**'a düşerdi.",
+     "uygula": "Miras yolu Hz. Ali'yi öne geçirmez.",
+     "sonuc": "Bu yüzden İmamiyye **tayin** (nas) yolunu benimser.",
+     "dikkat": ""
     }
    ],
-   "akil": "Angaryada emsal ücret, beğenmemede grev yok."
+   "akil": "Miras Abbas'a götürür; İmamiyye tayin der."
   }
  ],
  "dene": [
   {
    "id": "t1",
-   "kaynak": "Ders notu · kurgu olay",
-   "b": "b4",
-   "zor": 3,
-   "olay": "Halife ölmeden önce, altı kişilik bir heyet belirler ve “içinizden birini seçin” der. Heyet Osman'ı seçer. Biri, “halife kendi halefini vasiyet etti, bu ahddir” der.",
-   "s": "Usul gerçekten ahd midir?",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Halife ölmeden önce altı aday gösterir ve aralarından birinin seçilmesini ister. Seçim bu altı kişi arasında yapılır.",
+   "s": "Kitap bu örneği hangi usul içinde anlatır?",
    "c": [
     {
-     "x": "Ahd değil şuradır. Ahdde halife şartları taşıyan kişiyi bizzat belirler. Burada ise halefini seçmemiş, işi namzetlerden oluşan heyete bırakmıştır; seçimi heyet kendi arasından yapmıştır.",
+     "x": "Ahd (istihlaf) içinde anlatır. Ahd, görevdeki halifenin yerine geçecek kişiyi belirlemesidir. Hz. Ömer altı kişiyi aday göstermiştir; bu, ahdin ilk örneklerinden sayılır.",
      "d": true,
-     "n": "Ayırt edici noktayı bulur: halefi kim belirliyor?"
+     "n": "Usulü adlandırır, tanımlar ve örneği yerine koyar."
     },
     {
-     "x": "Ahddir. Halife heyeti kendisi belirlediğine göre [[halefini de dolaylı olarak vasiyet etmiştir]]. Bu yüzden heyetin kararı biat yerine geçer ve şuradan ayrı bir usul söz konusu olmaz.",
+     "x": "Tayin (nas) içinde anlatır. [[Masum halife halefini belirlediği]] için altı aday gösterilmesi İmamiyye'nin anlattığı usulün aynısıdır ve seçim yapılmasına gerek kalmaz.",
      "d": false,
-     "n": "Ahdde kişi belirlenir; burada seçim heyete bırakılmıştır."
+     "n": "Nas İmamiyye'nin masum imam tayinidir; burada aday gösterme vardır."
     },
     {
-     "x": "Ahd değil [[kahriyyedir]]. Halk seçime katılmadığından halifelik güçle elde edilmiş sayılır. Osman şartları taşısa bile bütün beldelerden biat alınıncaya kadar halifeliği sahih olmaz.",
+     "x": "Hiçbir usule girmez. Çünkü ahd [[yalnız tek bir kişinin adı verilerek]] yapılabilir; altı kişi gösterilince işlem hükümsüz kalır ve yeni halife meşru sayılmaz.",
      "d": false,
-     "n": "Güç kullanımı yok; her yerden söz birliği de gerekmez."
+     "n": "O dönemde itiraz edilmemiştir; kitap bunu ahd örneği sayar."
     }
    ]
   },
   {
    "id": "t2",
-   "kaynak": "Ders notu · kurgu olay",
-   "b": "b4",
-   "zor": 3,
-   "olay": "Meşru halife hayattayken bir komutan zorla başa geçer. Komutan hilafet şartlarının hepsini taşır ve halkın itaat sözünü almıştır.",
-   "s": "Halifeliği sahih midir?",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Bir komutan zorla başa geçer, ileri gelenlerden biat toplar ama ülkeyi zulümle yönetir.",
+   "s": "İbn Haldun'a göre başkanlığı meşru mudur?",
    "c": [
     {
-     "x": "Sahihtir. Komutan şartları taşımaktadır ve halktan söz almıştır. [[İtaat biatı halifeliği kurar]]; bu yüzden önceki halifenin hayatta olması yeni halifeliğin geçerliliğini etkilemez.",
-     "d": false,
-     "n": "Kuran biat in'ikat biatıdır; meşru halife varken kahriyye sahih olmaz."
-    },
-    {
-     "x": "Sahih değildir. Kahriyyede ortada meşru halife bulunmamalıdır; şartları taşımak tek başına yetmez. Meşru halife ölür ve güç hâlâ komutanın elinde olursa halifeliği o andan itibaren sahih olur.",
+     "x": "Meşru değildir. İbn Haldun zorla başa geçende ölçüyü yönetimin niteliğine bağlar: dine ve adalete uygun yönetirse meşru, aksi halde gayrimeşrudur. Burada zulüm vardır.",
      "d": true,
-     "n": "Eksik şartı ve sonradan düzelme ihtimalini yazar."
+     "n": "Ölçüyü doğru koyar ve olaya uygular."
     },
     {
-     "x": "Sahih değildir. Çünkü kahriyye [[hiçbir durumda]] meşru sayılmaz. Güçle başa geçen kişi, ortada halife bulunmasa ve bütün şartları taşısa bile yalnız fiili bir hükümdar olarak kabul edilir.",
+     "x": "Meşrudur. İbn Haldun'a göre [[ileri gelenlerin biatı alındıktan sonra]] yönetimin nasıl yapıldığına bakılmaz; güç ve biat birlikte bulununca başkanlık geçerli olur.",
      "d": false,
-     "n": "Halife yoksa ve şartlar varsa kahriyye sahihtir."
+     "n": "İbn Haldun dine ve adalete uygun yönetimi arar."
+    },
+    {
+     "x": "Meşru değildir. Çünkü zorla ele geçirme [[hiçbir hukukçuya göre]] bir yol sayılmaz; adil yönetse bile bu kişi halife olamaz ve bütün işlemleri yok sayılır.",
+     "d": false,
+     "n": "Bazı sonraki hukukçular bu yolu kabul eder; İbn Haldun adil yönetimi meşru sayar."
     }
    ]
   },
   {
    "id": "t3",
-   "kaynak": "Ders notu · Devlet, hilafet ve teokrasi tartışması",
+   "kaynak": "Ders notu · 2.4",
    "b": "b1",
    "zor": 2,
    "olay": "",
-   "s": "Osmanlı devleti teokratik miydi?",
+   "s": "İslam devleti teokratik midir?",
    "c": [
     {
-     "x": "Evet. [[Dini esaslara dayanan her devlet teokratiktir]]. Padişah aynı zamanda halife olduğundan yanılmaz sayılır; idarecilerin din adamı olması gerekir ve icraat ilahi iradenin ürünüdür.",
-     "d": false,
-     "n": "Dini esasa dayanmak teokrasi demek değildir; halife yanılmaz sayılmaz."
-    },
-    {
-     "x": "Hayır. Çünkü Osmanlı devleti [[laik bir devletti]]. İdarecilerin din adamı olması gerekmediği için ilahi irade yerine beşeri irade konmuştu; kanunların şeriata uygunluğu aranmazdı.",
-     "d": false,
-     "n": "Sonuç doğru, gerekçe yanlış: kanunlar şeriata aykırı olamazdı."
-    },
-    {
-     "x": "Hayır. Halife papa gibi yanılmaz değildir, dine alıp çıkaramaz, günah affedemez. Osmanlı'da icraat seküler yani beşeridir. Ancak devlet dini esaslara dayanır; kanunlar şeriata aykırı olamaz.",
+     "x": "Batılı anlamda değildir. Dini esaslara dayanır; fakat halife Allah'ın temsilcisi değil seçilmiş bir kişidir. Masum sayılmaz, günah affedemez ve aforoz edemez.",
      "d": true,
-     "n": "İki yüzü birlikte verir, aşırıya kaçmaz."
+     "n": "Dini dayanağı kabul eder, teokrasiden farkı ölçütlerle gösterir."
+    },
+    {
+     "x": "Teokratiktir. Çünkü [[dini esaslara dayanan her devlet teokratiktir]]. Halife de dini işleri yürüttüğü için yorumları dogma sayılır ve herkesi bağlar.",
+     "d": false,
+     "n": "Dine dayanmak teokrasi demek değildir; halifenin yorumu dogma değildir."
+    },
+    {
+     "x": "Teokratik değildir. Çünkü İslam devleti [[dini esaslara dayanmaz]]; Kitap ve Sünnet yalnız ibadet alanını düzenler, devlet yapısı tamamen halifenin iradesine bırakılır.",
+     "d": false,
+     "n": "Devletin temel kaynakları Kitap ve Sünnet'tir."
     }
    ]
   },
   {
    "id": "t4",
-   "kaynak": "Ders notu · kurgu olay",
+   "kaynak": "Ders notu · 2.4",
    "b": "b6",
    "zor": 2,
-   "olay": "Halife adaletten sapmış, cidden zalim biri olmuştur. Yerine geçecek adil bir aday vardır; ama azil büyük bir iç savaş çıkaracaktır.",
-   "s": "Ehl-i sünnete göre azledilir mi?",
+   "olay": "Halife açıkça adaletten sapmıştır. Değiştirilmesi büyük bir iç savaşa yol açacaktır.",
+   "s": "Hanefilere göre ne yapılır?",
    "c": [
     {
-     "x": "Azledilmez. Ehl-i sünnet üç şartı birlikte arar: halife cidden zalim olmalı, azil fitneye yol açmamalı ve yerine adil biri bulunmalıdır. Burada fitne şartı sağlanmamıştır.",
+     "x": "Değiştirilmez. Hanefiler değiştirmeyi fitne çıkmaması şartına bağlar; fitne çıkacaksa iki zarardan hafif olanı seçilir. Halifenin hukuka aykırı emri ise yine dinlenmez.",
      "d": true,
-     "n": "Üç şartı sayıp eksik olanı gösterir."
+     "n": "Fitne şartını ve ehven seçimini uygular."
     },
     {
-     "x": "Azledilir. Ehl-i sünnete göre [[zulüm tek başına azil sebebidir]] ve sonuçlarına bakılmaz. Adil bir adayın bulunması da şart değildir; halk isyan ederek halifeyi görevden uzaklaştırabilir.",
+     "x": "Silahla azledilir. Hanefilere göre [[sonuç ne olursa olsun]] fasık halifenin yerinde kalması caiz değildir; dökülecek kan, adaletin yerine gelmesi için göze alınır.",
      "d": false,
-     "n": "Üç şart birlikte aranır; anlatılan görüş isyancı tarafa yakındır."
+     "n": "Bu Haricilerin tutumuna yakındır."
     },
     {
-     "x": "Azledilmez. Çünkü Ehl-i sünnete göre [[halife hiçbir sebeple azledilemez]]. Halk sabretmekle yükümlüdür; halifelik yalnız ölümle sona erer, akıl hastalığı veya dinden çıkma da sonucu değiştirmez.",
+     "x": "Hiçbir şey yapılmaz. Hanefilere göre [[halife fasık olsa da emirlerine uyulur]] ve görevi ancak ölümle biter; fitne ihtimali olmasa bile değiştirilmesi düşünülemez.",
      "d": false,
-     "n": "Sabır görüşü İmamiyye'nindir; üç meşru azil sebebi de vardır."
+     "n": "Hukuka aykırı emir dinlenmez; fitne yoksa değiştirilir."
     }
    ]
   },
   {
    "id": "t5",
-   "kaynak": "Ders notu · Vasıf, vazife, esas ve haklar",
-   "b": "b5",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b9",
    "zor": 2,
-   "olay": "",
-   "s": "Halifenin yasama yetkisi var mıdır?",
+   "olay": "Halife bir veziri geniş yetkiyle atar. Vezir, kendi yerine halef olsun diye bir veliaht belirlemek ister.",
+   "s": "Vezir-i tefviz bunu yapabilir mi?",
    "c": [
     {
-     "x": "Yoktur. [[Halife hiçbir kural koyamaz]], çünkü mutlak kanun koyucu Allah ve Peygamberdir. Hukuki boşluk doğarsa halife kadının karar vermesini bekler ve kendisi yalnız bu kararı uygular.",
-     "d": false,
-     "n": "Sınırlı da olsa üç yolla yetkisi vardır."
-    },
-    {
-     "x": "Sınırlı olarak vardır. Şer'i hükümleri tedvin ederek kanun yapabilir, içtihatlardan birini maslahatla tercih edebilir ve hukuki boşlukta İslam hukukuna aykırı olmayan hüküm koyabilir.",
+     "x": "Yapamaz. Vezir-i tefviz kendi takdiriyle her tasarrufta bulunabilir; iki şey dışında: veliaht tayini ve halifenin atadığını azletmek. Veliaht belirlemek yasak alandadır.",
      "d": true,
-     "n": "Mahdut teşriyi üç yoluyla açıklar."
+     "n": "Genel yetkiyi ve iki istisnayı yazar."
     },
     {
-     "x": "Vardır ve [[sınırsızdır]]. Halife istişareden çıkan görüşe uymak kaydıyla şer'i hükümleri değiştirebilir. Ona verilen bu yetkiye hukukçular mahdut teşri salahiyeti adını vermiştir.",
+     "x": "Yapabilir. Vezir-i tefvizin [[hiçbir istisnası olmayan]] yetkisi vardır; halifede aranan nitelikler onda da arandığı için halifenin yaptığı her işlemi aynen yapabilir.",
      "d": false,
-     "n": "Mahdut sınırlı demektir; şer'i hüküm değiştirilemez, istişare de bağlamaz."
+     "n": "Veliaht tayini ve halifenin atadığını azil istisnadır."
+    },
+    {
+     "x": "Yapamaz. Çünkü vezir-i tefviz [[yalnız kendisine tek tek verilen işleri]] yapabilir; geniş yetkisi yoktur ve halifede aranan nitelikler de bu vezirde aranmaz.",
+     "d": false,
+     "n": "Anlatılan vezir-i tenfizdir."
     }
    ]
   },
   {
    "id": "t6",
-   "kaynak": "Ders notu · kurgu olay",
-   "b": "b3",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b5",
    "zor": 2,
-   "olay": "Bir hükümdar, kendi sarayının bahçesini büyütmek için komşusunun evine bedelini ödeyerek el koymak ister. Bunda umumun bir yararı yoktur.",
-   "s": "El koyma hukuka uygun mudur?",
+   "olay": "",
+   "s": "Kureyş şartını kabul etmeyenler neye dayanır?",
    "c": [
     {
-     "x": "Uygundur. [[Bedelin ödenmesi yeterlidir]]; çünkü mülkiyet hakkı ancak karşılıksız el koymaya karşı korunur. İşlemin adı istimlaktir ve hükümdarın amacı mahkemede tartışılmaz.",
-     "d": false,
-     "n": "Maslahat (umumun menfaati) şartı da gerekir."
-    },
-    {
-     "x": "Uygun değildir. Çünkü [[mülkiyete hiçbir halde el konulamaz]]. Umumun menfaati gerektirse ve bedel ödense bile malik razı olmadıkça devlet kişinin malına dokunamaz.",
-     "d": false,
-     "n": "Maslahat ve bedel varsa istimlak mümkündür."
-    },
-    {
-     "x": "Uygun değildir. Mülkiyet en mühim haklardandır. İstimlak için hem maslahat yani umumun menfaati gerekir hem de bedel ödenmelidir. Burada bedel var ama maslahat yoktur.",
+     "x": "Hariciler ve İbn Teymiyye'ye göre şart İslam'ın eşitlik anlayışına aykırıdır. Ayrıca Hz. Ömer, Kureyşli olmayan Salim sağ olsaydı onu yerine bırakacağını söylemiştir.",
      "d": true,
-     "n": "İki şartı ayrı ayrı sınar."
+     "n": "İki dayanağı ve sahiplerini verir."
+    },
+    {
+     "x": "İbn Haldun'a göre Kureyş [[hiçbir dönemde asabiyete sahip olmamıştır]]; bu yüzden hadisler baştan uygulanmamış ve ilk halifeler de Kureyş dışından seçilmiştir.",
+     "d": false,
+     "n": "İbn Haldun Kureyş'in o dönem asabiyete sahip olduğunu söyler; ilk dört halife Kureyş'tendir."
+    },
+    {
+     "x": "Mâverdî'ye göre Hz. Ebu Bekir Beni Saide'de [[her kabileden halife olabileceğini]] açıklamıştır; bu söz karşısında soy şartı aramak sahabe icmaına aykırı düşer.",
+     "d": false,
+     "n": "Hz. Ebu Bekir Kureyş'ten başkasının kabul edilmeyeceğini söylemiştir."
     }
    ]
   },
   {
    "id": "t7",
-   "yeni": 1,
-   "kaynak": "Ders notu · Halife ve teokrasi",
-   "b": "b5",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
    "zor": 2,
    "olay": "",
    "s": "Bir öğrenci hilafeti anlatıyor. Hangi cümlesi yanlış?",
    "c": [
     {
+     "x": "Biat karşılıklı yükümlülük doğuran bir sözleşmedir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Halifeyi seçen heyet gerektiğinde azle de yetkilidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İslam hukuku halifeliğin verasetle geçmesini kabul eder.",
+     "d": true,
+     "n": "Kabul **etmez**; saltanat, ilk ahd örneklerinden sapılarak doğmuştur."
+    },
+    {
      "x": "Halifenin günah affetme yetkisi yoktur.",
      "d": false,
      "n": ""
-    },
-    {
-     "x": "Hilafet, halife ile halk arasında bir akittir.",
-     "d": false,
-     "n": ""
-    },
-    {
-     "x": "İtaat, halifenin meşru emirlerinedir.",
-     "d": false,
-     "n": ""
-    },
-    {
-     "x": "Ahd usulünde halife, halefini seçecek heyeti belirler; heyet kendi arasından seçer.",
-     "d": true,
-     "n": "Bu **şura** usulüdür. Ahdde halife halefini **kendisi** belirler."
     }
    ],
    "tip": "hata"
   },
   {
    "id": "t8",
-   "yeni": 1,
-   "kaynak": "Ders notu · Mülkiyet ve istimlak",
-   "b": "b3",
-   "zor": 2,
-   "olay": "Devlet, herkesin kullanacağı bir köprü için (A)'nın arsasına bedelini ödeyerek el koyar.",
-   "s": "Temel olayda el koyma hukuka uygundur. Hangi değişiklikte uygun olmaz?",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Halife, yakını olmayan birini veliaht gösterir. Mâverdî'ye göre ayrıca biat gerekmez.",
+   "s": "Hangi değişiklikte Mâverdî'ye göre biat gerekir?",
    "c": [
     {
-     "x": "Bedel hiç ödenmiyor.",
+     "x": "Veliaht halifenin oğludur.",
      "d": true,
-     "n": "İstimlak için maslahat yetmez, bedel de ödenmelidir."
+     "n": "Yakın akraba veliahtsa işlemin tamamlanması için biat şarttır."
     },
     {
-     "x": "(A) gayrimüslim bir vatandaştır.",
+     "x": "Veliaht başka bir şehirde oturmaktadır.",
      "d": false,
-     "n": "Şartlar aynıdır; maslahat ve bedel varsa sonuç değişmez."
+     "n": "Ölçüt oturduğu yer değil, akrabalıktır."
     },
     {
-     "x": "Arsa, köprü için değil bir memurun özel konağı için alınıyor.",
+     "x": "Veliaht halifenin babasıdır.",
      "d": true,
-     "n": "Umumun menfaati yoktur; bedel ödense de istimlak olmaz."
+     "n": "Baba da yakın sayılır; biat gerekir."
     }
    ],
    "tip": "degis"
   },
   {
    "id": "t9",
-   "yeni": 1,
-   "kaynak": "Ders notu · Halifeliğin sona ermesi",
-   "b": "b6",
-   "zor": 2,
+   "kaynak": "Ders notu · 2.4",
+   "b": "b5",
+   "zor": 1,
    "olay": "",
-   "s": "Hangisi halifenin azlinin meşru sebeplerinden değildir?",
+   "s": "Hangisi halifede ittifakla aranan niteliklerden değildir?",
    "c": [
     {
-     "x": "Dinden çıkması",
+     "x": "Adalet",
      "d": false,
-     "n": "Üç azil sebebinden biridir."
+     "n": "İttifakla aranır."
     },
     {
-     "x": "Akıl hastalığına tutulması",
+     "x": "Yeterlilik (kifayet)",
      "d": false,
-     "n": "Üç azil sebebinden biridir."
+     "n": "İttifakla aranır."
     },
     {
-     "x": "Kurtulma ümidi olmadan düşman elinde kalması",
+     "x": "Duyu ve uzuvların tam olması",
      "d": false,
-     "n": "Üç azil sebebinden biridir."
+     "n": "İttifakla aranır."
     },
     {
-     "x": "İstişarede bildirilen görüşe uymaması",
+     "x": "Kureyşli olmak",
      "d": true,
-     "n": "Halife istişare eder ama görüşlerle bağlı değildir; bu azil sebebi olmaz."
+     "n": "Tartışmalıdır: Hariciler ve İbn Teymiyye kabul etmez."
     }
    ],
    "tip": "test"
   },
   {
    "id": "t10",
-   "yeni": 1,
-   "kaynak": "Ders notu · Biat ve iki halife",
-   "b": "b4",
-   "zor": 3,
-   "olay": "Aynı beldede (A)'ya sabah, (B)'ye akşam ehil kimselerce biat edilir. (B), kendisini daha çok kişinin tanıdığını söyler.",
-   "s": "Hangisi halifedir?",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b8",
+   "zor": 2,
+   "olay": "",
+   "s": "Zeydiyye halifenin nasıl belirleneceğini söyler?",
    "c": [
     {
-     "x": "(B) halifedir. İki kişiye biat edilirse [[daha çok kişinin tanıdığı]] muteber olur. (A)'nın biati, çoğunluk sağlanmadığı için hükümsüz kalır.",
-     "d": false,
-     "n": "Ölçü sayı değil, önceliktir."
-    },
-    {
-     "x": "İkisi de halifedir. Ehil kimselerin biati hilafeti kurar; [[aynı beldede iki halife bulunabilir]] ve halk dilediğine itaat eder.",
-     "d": false,
-     "n": "Bir beldede aynı anda iki halife olmaz."
-    },
-    {
-     "x": "(A) halifedir. Bir beldede aynı anda iki halife olmaz; ilk biat edilen muteberdir. (B)'yi daha çok kişinin tanıması sonucu değiştirmez.",
+     "x": "Seçimle belirlenir; ancak seçim Peygamber'in soyu (ehl-i beyt) içinden yapılmalıdır. Ehl-i beytten olmayanın halife olma hakkı yoktur. Böylece Sünni seçimden ayrılır.",
      "d": true,
-     "n": "Teklik, öncelik ve söz birliğinin gerekmemesi doğru."
+     "n": "Yolu ve soy şartını birlikte verir."
+    },
+    {
+     "x": "Tayinle belirlenir; [[imam masum olduğu için]] ancak önceki masum imam onu gösterebilir. Seçim ve ahd geçersizdir; ilk üç halifenin hilafeti de meşru değildir.",
+     "d": false,
+     "n": "Bu İmamiyye'nin görüşüdür."
+    },
+    {
+     "x": "Seçimle belirlenir ve [[soy şartı hiç aranmaz]]; ümmetin seçtiği herkes halife olabilir. Zeydiyye'nin Şii sayılması yalnız en faziletli şartındaki farktan gelir.",
+     "d": false,
+     "n": "Zeydiyye ehl-i beyt şartını arar."
     }
    ]
   }
@@ -1362,245 +1370,458 @@
   {
    "id": "k1",
    "tur": "not",
-   "kaynak": "Ders notu · Devlet, hilafet ve teokrasi tartışması",
+   "kaynak": "Ders notu · 2.4 · Devletin yapısı",
    "b": "b1",
-   "on": "En eski anayasa, ilk modern anayasa?",
+   "on": "Say: İslam devletinin siyasi yapısındaki üç kurum",
    "arka": [
-    "Muahede (el-Vesika).",
-    "İslam dünyasında ilk modern: Kanun-i Esasi."
+    "**Devlet başkanlığı** (hilafet), en önemlisi",
+    "**Vezaret** (vezirlik)",
+    "**Divan**"
    ],
-   "hatirla": ""
+   "hatirla": "Baş, vezir, kurul"
   },
   {
    "id": "k2",
    "tur": "not",
-   "kaynak": "Ders notu · Devlet, hilafet ve teokrasi tartışması",
+   "kaynak": "Ders notu · 2.4 · Teokrasi",
    "b": "b1",
-   "on": "İslam devleti neden teokratik değil?",
+   "on": "Neden İslam devleti Batılı anlamda teokratik değil?",
    "arka": [
-    "Halife yanılmaz değil.",
-    "Dine alma-çıkarma, günah affetme yetkisi yok."
+    "Halife Allah'ın **temsilcisi değil**, masum değil",
+    "**Takdis, günah affı, aforoz** yok",
+    "Yorumu **dogma** değil"
    ],
    "hatirla": ""
   },
   {
    "id": "k3",
    "tur": "not",
-   "kaynak": "Ders notu · Devlet, hilafet ve teokrasi tartışması",
+   "kaynak": "Ders notu · 2.4 · Hilafet",
    "b": "b1",
-   "on": "Laiklik tanımı?",
+   "on": "Hilafeti tanımla.",
    "arka": [
-    "İlahi irade yerine beşeri iradenin konduğu, bütün dinlere eşit davranan sistem."
+    "Din ve dünya işlerini görmek için **Resulullah'a halef olmak**",
+    "Kastedilen aslında **devletin kendisi**"
    ],
    "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "not",
-   "kaynak": "Ders notu · Hak kavramı ve şahsi haklar",
+   "kaynak": "Ders notu · 2.4 · Din hürriyeti",
    "b": "b2",
-   "on": "Hak nedir; kaç grup?",
+   "on": "Medine Anayasası'nda kimin din ve vicdan hürriyeti açıkça tanınır?",
    "arka": [
-    "Allah ve insan için başkasına karşı sabit hukuki statü.",
-    "Şahsi 10, sosyal 6, siyasi 6."
+    "**Yahudilerin** (md. 25)"
    ],
-   "hatirla": "10-6-6"
+   "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "not",
-   "kaynak": "Ders notu · Hak kavramı ve şahsi haklar",
+   "kaynak": "Ders notu · 2.4 · Aforoz",
    "b": "b2",
-   "on": "Angaryanın sonucu?",
+   "on": "Halife bir kimseyi kararıyla dinden çıkarabilir mi?",
    "arka": [
-    "Yasaktır.",
-    "Zorla çalıştırılan emsal ücrete hak kazanır."
+    "**Hayır**; aforoz yetkisi yoktur",
+    "Dinden çıkaran davranışta kişi kimsenin kararı olmadan çıkar"
    ],
    "hatirla": ""
   },
   {
    "id": "k6",
    "tur": "not",
-   "kaynak": "Ders notu · Sosyal ve siyasi haklar",
+   "kaynak": "Ders notu · 2.4 · Yasama",
    "b": "b3",
-   "on": "İstimlak şartları?",
+   "on": "Devlet hangi şartla yeni vergi koyabilir?",
    "arka": [
-    "Maslahat.",
-    "Bedel."
+    "**İhtiyaç** varsa",
+    "**Kamu menfaatine** kullanılmak şartıyla"
    ],
    "hatirla": ""
   },
   {
    "id": "k7",
    "tur": "not",
-   "kaynak": "Ders notu · Sosyal ve siyasi haklar",
-   "b": "b3",
-   "on": "Gayrimüslim memur olabilir mi?",
+   "kaynak": "Ders notu · 2.4 · Ehlü'l-hal ve'l-akd",
+   "b": "b4",
+   "on": "Say: Mâverdî ve Ferrâ'ya göre seçmende aranan üç vasıf",
    "arka": [
-    "Vazife ehil olana verilir.",
-    "Müstakil karar merciine getirilemez."
+    "**Adalet**",
+    "**İlim**",
+    "**Rey ve tedbir** (devlet idaresinde bilgi ve tecrübe)"
    ],
-   "hatirla": ""
+   "hatirla": "Adil, âlim, tedbirli"
   },
   {
    "id": "k8",
    "tur": "not",
-   "kaynak": "Ders notu · Halife nasıl başa gelir?",
+   "kaynak": "Ders notu · 2.4 · Belirlenme",
    "b": "b4",
-   "on": "Halifeliğin 4 usulü?",
+   "on": "Sünni hukukçulara göre halifenin başlıca iki belirlenme yolu?",
    "arka": [
-    "Biat, ahd, şura, kahriyye."
+    "**Seçim** (biat)",
+    "**Ahd-istihlaf** (veliaht)"
    ],
-   "hatirla": "BAŞK"
+   "hatirla": ""
   },
   {
    "id": "k9",
    "tur": "not",
-   "kaynak": "Ders notu · Halife nasıl başa gelir?",
+   "kaynak": "Ders notu · 2.4 · Biat",
    "b": "b4",
-   "on": "İn'ikat – itaat biatı?",
+   "on": "Biatta kim neye söz verir?",
    "arka": [
-    "İn'ikat: ehil kimselerin; halifeliği kurar.",
-    "İtaat: halkın bağlılık sözü."
+    "Seçenler: halifeyi seçtiklerine ve **hukuk çerçevesinde itaate**",
+    "Halife: **hukuka uygun yönetime**",
+    "Karşılıklı yükümlülük doğuran **sözleşme**"
    ],
    "hatirla": ""
   },
   {
    "id": "k10",
    "tur": "not",
-   "kaynak": "Ders notu · Halife nasıl başa gelir?",
+   "kaynak": "Ders notu · 2.4 · Biat",
    "b": "b4",
-   "on": "İki halife aynı beldede?",
+   "on": "Hangisi? Hz. Peygamber'in zor bir olay öncesi aldığı söz: seçim biatı mı, bağlılık biatı mı?",
    "arka": [
-    "Olmaz; ilk biat edilen muteber."
+    "**Bağlılık biatı**",
+    "Kimseyi seçmez, dayanışmayı pekiştirir"
    ],
    "hatirla": ""
   },
   {
    "id": "k11",
    "tur": "not",
-   "kaynak": "Ders notu · Vasıf, vazife, esas ve haklar",
+   "kaynak": "Ders notu · 2.4 · Nitelikler",
    "b": "b5",
-   "on": "Zorunlu 3 vasıf?",
+   "on": "Say: halifede ittifakla aranan üç nitelik",
    "arka": [
-    "Müslüman, erkek, vücutça ve akılca sağlam."
+    "**Adalet**",
+    "**Kifayet** (yeterlilik)",
+    "**Duyu ve uzuvların tam** olması"
    ],
-   "hatirla": ""
+   "hatirla": "Adil, yeterli, sağlam"
   },
   {
    "id": "k12",
    "tur": "not",
-   "kaynak": "Ders notu · Vasıf, vazife, esas ve haklar",
+   "kaynak": "Ders notu · 2.4 · Görevler",
    "b": "b5",
-   "on": "4 vazife?",
+   "on": "Halifenin görevleri hangi iki grupta toplanır?",
    "arka": [
-    "Cihat, Cuma'da imamlık, fey (vergi), hüküm."
+    "**Dini hükümleri hâkim kılmak**",
+    "**Devlet işlerini yerine getirmek**"
    ],
    "hatirla": ""
   },
   {
    "id": "k13",
    "tur": "not",
-   "kaynak": "Ders notu · Vasıf, vazife, esas ve haklar",
+   "kaynak": "Ders notu · 2.4 · Nitelikler",
    "b": "b5",
-   "on": "Adalet dairesi?",
+   "on": "Say: tartışmalı dört nitelik",
    "arka": [
-    "Halife hukuka uyar, boşlukta bile keyfi olamaz.",
-    "Ordu–mal–tebaa–adalet zinciri."
+    "**İlim** (müçtehitlik)",
+    "**Kureyşli** olmak",
+    "**En faziletli** olmak",
+    "**Erkek** olmak"
    ],
    "hatirla": ""
   },
   {
    "id": "k14",
    "tur": "not",
-   "kaynak": "Ders notu · Halifeliğin sona ermesi, zalim halife",
+   "kaynak": "Ders notu · 2.4 · Fasık halife",
    "b": "b6",
-   "on": "3 azil sebebi?",
+   "on": "Sünni alimler fasık halife konusunda neyde birleşir?",
    "arka": [
-    "Dinden çıkma.",
-    "Akıl hastalığı.",
-    "Düşman elinde kurtulma ümidinin kalmaması."
+    "**Değiştirilmesi gerektiğinde**",
+    "Ayrılık **hangi yolla** olacağındadır"
    ],
    "hatirla": ""
   },
   {
    "id": "k15",
    "tur": "not",
-   "kaynak": "Ders notu · Halifeliğin sona ermesi, zalim halife",
+   "kaynak": "Ders notu · 2.4 · Fasık halife",
    "b": "b6",
-   "on": "Zalim halife: üç görüş?",
+   "on": "Fasık halifeye karşı Hariciler, Mürciiler, Hanefiler ne der?",
    "arka": [
-    "İsyancılar: azledilir.",
-    "İmamiyye: azledilmez.",
-    "Ehl-i sünnet: cidden zalim + fitne yok + adil halef."
+    "Hariciler: gerekirse **silahla** azil",
+    "Mürciiler: yalnız **uyarı**",
+    "Hanefiler: **fitne** yoksa değiştir, varsa ehveni seç"
    ],
    "hatirla": ""
   },
   {
    "id": "k16",
    "yeni": 1,
-   "kaynak": "Ders notu · Ahd ve şura",
-   "b": "b4",
+   "kaynak": "Ders notu · 2.4 · Ahd",
+   "b": "b7",
    "tur": "not",
-   "on": "Ahd – şura?",
+   "on": "Hz. Ömer'in altı aday göstermesi hangi usulün örneği?",
    "arka": [
-    "Ahd: halife halefini **kendisi** belirler",
-    "Şura: halife heyeti belirler, **heyet** seçer"
+    "**Ahd-istihlaf**",
+    "Adaylar arasından biri seçilir"
    ],
    "hatirla": ""
   },
   {
    "id": "k17",
    "yeni": 1,
-   "kaynak": "Ders notu · Kahriyye",
-   "b": "b4",
+   "kaynak": "Ders notu · 2.4 · Zorla ele geçirme",
+   "b": "b7",
    "tur": "not",
-   "on": "Zorla başa geçiş ne zaman sahih olur?",
+   "on": "İbn Haldun'a göre zorla başa geçen ne zaman meşrudur?",
    "arka": [
-    "Meşru halife **yoksa**",
-    "Kişi **şartları taşıyorsa**"
+    "**Dine ve adalete uygun** yönetirse",
+    "Aksi halde gayrimeşrudur"
    ],
    "hatirla": ""
   },
   {
    "id": "k18",
    "yeni": 1,
-   "kaynak": "Ders notu · Mahdut teşri",
-   "b": "b5",
+   "kaynak": "Ders notu · 2.4 · Vezirlik",
+   "b": "b9",
    "tur": "not",
-   "on": "Halifenin mahdut teşri yetkisinin üç yolu?",
+   "on": "Vezir-i tefvizin yapamadığı iki şey?",
    "arka": [
-    "Tedvin",
-    "Maslahatla tercih",
-    "Boşlukta hüküm"
+    "**Veliaht** tayini",
+    "**Halifenin tayin ettiğini azil**"
    ],
    "hatirla": ""
   },
   {
    "id": "k19",
    "yeni": 1,
-   "kaynak": "Ders notu · İtaat",
-   "b": "b5",
+   "kaynak": "Ders notu · 2.4 · Hukuka aykırı emir",
+   "b": "b6",
    "tur": "not",
-   "on": "Halifenin meşru olmayan emrine ne yapılır?",
+   "on": "Halifenin hukuka aykırı emri dinlenir mi?",
    "arka": [
-    "Uyulmaz",
-    "Ama **isyan edilmez**"
+    "**Dinlenmez**; yerleşmiş kuraldır"
    ],
    "hatirla": ""
   },
   {
    "id": "k20",
    "yeni": 1,
-   "kaynak": "Ders notu · Çalışma hakkı",
-   "b": "b3",
+   "kaynak": "Ders notu · 2.4 · Divan",
+   "b": "b9",
    "tur": "not",
-   "on": "Ücret beğenilmezse, zamanında ödenmezse ne olur?",
+   "on": "Divan sözcüğü ilk olarak neyin adıydı?",
    "arka": [
-    "Beğenilmezse: grev **yok**",
-    "Zamanında ödenmezse: iş bırakılabilir"
+    "Devlet gelirinden pay alanların yazıldığı **defterin**"
    ],
    "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b1",
+   "on": "Eser–yazar: _el-İslam ve Usulü'l-Hükm_ kimin, neyi savunur?",
+   "arka": [
+    "**Ali Abdurrazık**",
+    "Hilafetin **vacip olmadığını**; birçok alim cevap verdi"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k22",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b4",
+   "on": "Kim kimdir? Seçim için bütün İslam toplumunun icmaını şart koşan Mutezili âlime örnek.",
+   "arka": [
+    "**Ebu Bekr el-Esam**",
+    "Sınırlı sayı görüşünün karşı ucu"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k23",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
+   "on": "Kim kimdir? Veliahdı yalnız halife belirler, heyetin ayrıca biatı gerekmez; ama veliaht yakını olmamalı diyen hukukçu.",
+   "arka": [
+    "**Mâverdî**",
+    "Yakınıysa biat şart"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k24",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
+   "on": "Kim kimdir? Halifenin veliaht göstermesi yetmez, ehlü'l-hal ve'l-akd kabul etmeli diyen hukukçu.",
+   "arka": [
+    "**Ferrâ** (Ebu Ya'la)",
+    "Veliaht gösterme ona göre adaylıktır"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k25",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
+   "on": "Kim kimdir? Kendisi istemeden veliaht gösterildiğini söyleyip Şam halkını başkasını seçmekte serbest bırakan halife.",
+   "arka": [
+    "**Ömer b. Abdülaziz**",
+    "Ahdi aday gösterme saydı"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k26",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b5",
+   "on": "Kim kimdir? Kureyş şartını asabiyetle açıklayan düşünür.",
+   "arka": [
+    "**İbn Haldun**",
+    "Asabiyet: toplumu çevresinde toplayan güç"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k27",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b5",
+   "on": "Kim kimdir? Kadının devlet başkanlığını yasaklayan açık hüküm olmadığını savunan yazar.",
+   "arka": [
+    "**Muhammed Hamidullah**",
+    "Dayanaklarından biri Sebe melikesi"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k28",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b9",
+   "on": "Kim kimdir? Harun Reşid'den “dilediğini ata, dilediğin gibi harca” yetkisini alan vezir.",
+   "arka": [
+    "**Yahya el-Bermeki**",
+    "Vezir-i tefvizin örneği"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k29",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b9",
+   "on": "Hangisi? Halife bir vezire yalnız tek bir işi verir, vezir onun dışına çıkamaz: tefviz mi, tenfiz mi?",
+   "arka": [
+    "**Vezir-i tenfiz**",
+    "Halifede aranan nitelikler bunda aranmaz"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k30",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b9",
+   "on": "Neden? Yazar vezirliğin İran'dan alındığı görüşüne neden katılmaz?",
+   "arka": [
+    "Abbasiler Sasanilerden **100 yılı aşkın** sonradır",
+    "Sözcük **Arapçadır** (Sourdel)",
+    "Benzer ihtiyaç benzer kurum doğurabilir"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k31",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b9",
+   "on": "İlk/tek: Hz. Ömer döneminde kurulan ilk divan hangisidir?",
+   "arka": [
+    "**Divanü'l-cünd**"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k32",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b8",
+   "on": "Yanlışı bul: “İmamiyye'ye göre imamı ehlü'l-hal ve'l-akd seçer.”",
+   "arka": [
+    "İmamiyye'de imam **tayinle** (nas) belirlenir",
+    "Masumu ancak **masum** belirler"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k33",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b8",
+   "on": "Neden? Hz. Ali'nin mirasla halife olduğu niçin ileri sürülemez?",
+   "arka": [
+    "Miras kuralıyla hak amca **Abbas**'a geçerdi"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k34",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b7",
+   "on": "Say: ilk iki halifenin ahdini sonrakilerden ayıran iki fark",
+   "arka": [
+    "Talep **yönetilenlerden** geldi",
+    "Veliahtı **çocuk ve akrabadan** seçmediler"
+   ],
+   "hatirla": "İstendi, evlada verilmedi",
+   "yeni": 1
+  },
+  {
+   "id": "k35",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b6",
+   "on": "Kim kimdir? Şafii olduğu hâlde fasık halife konusunda Hanefiler gibi düşünen âlim.",
+   "arka": [
+    "**Gazzali**",
+    "Fitne yoksa değiştirilir"
+   ],
+   "hatirla": "",
+   "yeni": 1
+  },
+  {
+   "id": "k36",
+   "tur": "not",
+   "kaynak": "Ders notu · 2.4",
+   "b": "b4",
+   "on": "Kim kimdir? Yazara göre Beni Saide'yi onunla birlikte “aday belirleme toplantısı” sayan hukukçu.",
+   "arka": [
+    "**Senhûrî**"
+   ],
+   "hatirla": "",
+   "yeni": 1
   }
  ]
 }
