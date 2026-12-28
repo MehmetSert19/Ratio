@@ -1,4 +1,4 @@
-// Oku üzerine kalem testi: fosforlu metne yapışıyor mu, yazı boyu değişince doğru kelimede mi, yenileyince kalıcı mı,
+// Oku üzerine kalem testi ("Metne hizala" açık kip): fosforlu metne yapışıyor mu, yazı boyu değişince doğru kelimede mi, yenileyince kalıcı mı,
 // serbest kalem çizgisi kelimeyle akıyor mu, koyu temada ekran görüntüsü.
 // Kullanım: node arac/oki_test.js [genişlik] [konu]   → ekran görüntüleri arac/cikti/oki-*.png
 const http = require('http'), fs = require('fs'), path = require('path');
@@ -25,7 +25,8 @@ const srv = http.createServer((q, r) => {
   await ac();
   await pg.click('[data-act="oku-kalem"]');
   await pg.click('.oki-bar [data-k="arac"][data-v="fos"]');
-await pg.waitForTimeout(4200); await pg.screenshot({ path: path.join(OUT, 'oki-0-arac.png') });
+  await pg.click('.oki-bar [data-k="hizala"]');   // Kalem 2: kelimeye yapışma artık isteğe bağlı ("Metne hizala")
+  await pg.waitForTimeout(4200); await pg.screenshot({ path: path.join(OUT, 'oki-0-arac.png') });
   // ilk bölümün ilk paragrafının ilk satırı
   const hedef = await pg.evaluate(() => {
     const p = document.querySelector('article.sec .sec-body [data-bi] p'); p.scrollIntoView({ block: 'center' });
@@ -37,11 +38,11 @@ await pg.waitForTimeout(4200); await pg.screenshot({ path: path.join(OUT, 'oki-0
   await pg.mouse.move(h2.x0, h2.y); await pg.mouse.down();
   for (let i = 1; i <= 20; i++) await pg.mouse.move(h2.x0 + (h2.x1 - h2.x0) * i / 20, h2.y + Math.sin(i) * 2);
   await pg.mouse.up(); await pg.waitForTimeout(200);
-  const vurgu = () => pg.evaluate(() => { const h = CSS.highlights.get('oki-sari'); return h ? [...h].map(r => r.toString()) : []; });
+  const vurgu = () => pg.evaluate(() => { const h = window.RATIO_OKI.vurgular('sari'); return h ? [...h].map(r => r.toString()) : []; });
   const v1 = await vurgu();
   (v1.length === 1 && v1[0].length > 5 ? ok : err).push('fosforlu metne yapıştı: «' + (v1[0] || '') + '»');
   // vurgunun ekrandaki yeri ile kelimelerin yeri aynı mı (yazı boyu değişince)
-  const yer = () => pg.evaluate(() => { const h = CSS.highlights.get('oki-sari'); const r = [...h][0]; const k = r.getClientRects()[0]; return { t: r.toString(), x: Math.round(k.left), y: Math.round(k.top), w: Math.round(k.width) }; });
+  const yer = () => pg.evaluate(() => { const h = window.RATIO_OKI.vurgular('sari'); const r = [...h][0]; const k = r.getClientRects()[0]; return { t: r.toString(), x: Math.round(k.left), y: Math.round(k.top), w: Math.round(k.width) }; });
   // serbest kalem: bir kelimenin çevresine daire
   await pg.click('.oki-bar [data-k="arac"][data-v="kalem"]');
   const kel = await pg.evaluate(() => {
@@ -92,7 +93,7 @@ await pg.waitForTimeout(4200); await pg.screenshot({ path: path.join(OUT, 'oki-0
   await pg.screenshot({ path: path.join(OUT, 'oki-3-koyu.png') });
   // silgi ile fosforluyu sil, geri al
   await pg.click('.oki-bar [data-k="arac"][data-v="silgi"]');
-  const h3 = await pg.evaluate(() => { const r = [...CSS.highlights.get('oki-sari')][0]; const k = r.getClientRects()[0]; return { x: k.left + k.width / 2, y: k.top + k.height / 2 }; });
+  const h3 = await pg.evaluate(() => { const r = [...window.RATIO_OKI.vurgular('sari')][0]; const k = r.getClientRects()[0]; return { x: k.left + k.width / 2, y: k.top + k.height / 2 }; });
   await pg.mouse.move(h3.x - 10, h3.y); await pg.mouse.down(); await pg.mouse.move(h3.x + 10, h3.y); await pg.mouse.up(); await pg.waitForTimeout(200);
   ((await vurgu()).length === 0 ? ok : err).push('silgi fosforluyu sildi');
   await pg.click('.oki-bar [data-k="geri"]'); await pg.waitForTimeout(100);
@@ -105,13 +106,13 @@ await pg.waitForTimeout(4200); await pg.screenshot({ path: path.join(OUT, 'oki-0
   const tp = await tc.newPage(); tp.on('pageerror', e => hata('dokunma pageerror: ' + e.message));
   await tp.goto(url + '#konu-' + KONU); await tp.waitForTimeout(1500);
   await tp.tap('[data-act="step"][data-step="oku"]'); await tp.waitForTimeout(500);
-  await tp.tap('.oki-bar .oki-fab'); await tp.tap('.oki-bar [data-k="arac"][data-v="fos"]'); await tp.tap('.oki-bar [data-k="renk"][data-v="yesil"]');
+  await tp.tap('.oki-bar .oki-fab'); await tp.tap('.oki-bar [data-k="arac"][data-v="fos"]'); await tp.tap('.oki-bar [data-k="hizala"]'); await tp.tap('.oki-bar [data-k="renk"][data-v="yesil"]');
   const t1 = await tp.evaluate(() => { const p = document.querySelectorAll('article.sec .sec-body [data-bi] p')[2]; p.scrollIntoView({ block: 'center' }); const r = document.createRange(); r.selectNodeContents(p); const k = r.getClientRects()[0]; return { x0: k.left + 3, x1: k.left + k.width * 0.5, y: k.top + k.height / 2, y0: scrollY }; });
   const cdp = await tc.newCDPSession(tp), dok = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y, id: 1 }] });
   await dok('touchStart', t1.x0, t1.y);
   for (let i = 1; i <= 15; i++) await dok('touchMove', t1.x0 + (t1.x1 - t1.x0) * i / 15, t1.y);
   await dok('touchEnd'); await tp.waitForTimeout(300);
-  const tv = await tp.evaluate(() => { const h = CSS.highlights.get('oki-yesil'); return h ? [...h].map(r => r.toString()) : []; });
+  const tv = await tp.evaluate(() => { const h = window.RATIO_OKI.vurgular('yesil'); return h ? [...h].map(r => r.toString()) : []; });
   const y1 = await tp.evaluate(() => scrollY);
   (tv.length === 1 && Math.abs(y1 - t1.y0) < 2 ? ok : err).push('parmakla fosforlu (sayfa kaymadı): «' + (tv[0] || '') + '»');
   await tp.screenshot({ path: path.join(OUT, 'oki-4-dokunma.png') });
