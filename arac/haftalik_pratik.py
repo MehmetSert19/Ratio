@@ -6,6 +6,8 @@ Kullanım (depo kökünde):
 ayar.json: {"html": ".../cozum.html", "ders": "anayasa", "konu": "h5", "no": "H5",
             "ad": "Haftalık pratik: ...", "lead": "...", "kaynak": "Haftalık pratik · ...",
             "etiket": "Pratik Çalışma V"}
+İsteğe bağlı "sorular": [{"etiket", "olay": [...], "soru"}] sırayla her sorunun olayını ve sorusunu kendi
+sözcüklerimizle verir (depo herkese açık: pratik kâğıdı ve kitap alıntısı aynen konmaz). "cikmisNot" alt notu değiştirir.
 Çıktı: paket/<ders>-<konu>.json. Ardından katalog.json'a konu satırı eklenir (bu betik ekler/günceller)
 ve `python3 arac/yayinla.py` çalıştırılır.
 
@@ -405,6 +407,13 @@ def parse(cfg):
 
 def build(cfg):
     oku, cikmis = parse(cfg)
+    if cfg.get('sorular'):
+        assert len(cfg['sorular']) == len(cikmis), (cfg['konu'], len(cfg['sorular']), len(cikmis))
+        for q, o in zip(cikmis, cfg['sorular']):
+            q['etiket'] = '%s · %s' % (cfg['etiket'], o['etiket'])
+            q['olay'], q['soru'] = o.get('olay') or [], o['soru']
+            if q.get('ckart'):
+                q['ckart']['on'] = o['soru'] if len(o['soru']) < 260 else o['soru'][:257].rstrip() + '…'
     names = [s['ad'] for s in oku]
     pkg = {
         'v': 3, 'ders': cfg['ders'], 'konu': cfg['konu'], 'no': cfg['no'], 'ad': cfg['ad'], 'lead': cfg['lead'],
@@ -416,7 +425,7 @@ def build(cfg):
                 'kp': [{'id': 'b%d' % (i + 1), 'x': s['ad'], 'cards': [], 'kw': bold_terms(s['blocks'])} for i, s in enumerate(oku)]},
         'kartlar': [], 'ayirt': {}, 'pratik': {}, 'cikmis': cikmis,
         'cikmisAd': 'Haftalık pratik soruları',
-        'cikmisNot': 'Olay metinleri ve sorular haftalık pratikten; çözümler bu pratik için hazırlanıp ikinci bir kontrolden geçen çözümdür (hocanın cevap anahtarı değildir). Varsayımlar her çözümün başındaki “Ön tespit” kutusunda.',
+        'cikmisNot': cfg.get('cikmisNot') or 'Olay metinleri ve sorular haftalık pratikten; çözümler bu pratik için hazırlanıp ikinci bir kontrolden geçen çözümdür (hocanın cevap anahtarı değildir). Varsayımlar her çözümün başındaki “Ön tespit” kutusunda.',
         'radar': {'c': 0, 'p': len(cikmis), 's': 0, 'sinavlar': [], 'notlar': []},
         'zengin': True,
     }
