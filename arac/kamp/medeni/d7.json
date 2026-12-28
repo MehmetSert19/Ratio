@@ -1047,6 +1047,44 @@
     {
      "t": "p",
      "x": "Mirası **Hazine** alıyorsa güvence göstermez (TMK 588/II)."
+    },
+    {
+     "t": "p",
+     "x": "**Dönen gaip malları nasıl geri alır?** Teslim alan **iyiniyetliyse** (gaibin yaşadığını bilmiyor ve bilmesi gerekmiyorsa) sorumluluğu dardır:"
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Malın durumu",
+      "İyiniyetli mirasçı",
+      "İyiniyetli olmayan mirasçı"
+     ],
+     "sat": [
+      [
+       "Elinde duruyor",
+       "Aynen geri verir",
+       "Aynen geri verir"
+      ],
+      [
+       "Kira ve ürün",
+       "Ödemez (993)",
+       "Öder (995)"
+      ],
+      [
+       "Yaptığı gider",
+       "Zorunlu ve yararlı olanı ister; kira ve ürün düşülür (994)",
+       "Yalnız hak sahibi için de zorunlu olanı (995)"
+      ],
+      [
+       "Taşınmazı satmış",
+       "Tapuya güvenen alıcı korunur (1023); bedel TBK 77, 79 ile istenebilir, elinden çıktığını ispatladığı kısım düşülür",
+       "Tapuya güvenen alıcı yine korunur (1023); satan zararı öder (995)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Ek bilgi: zilyetlik kuralları satış bedelini ayrıca düzenlemez. Güvence gösteren mirasçının geri vermeyi hesaba katması gerektiği, bu yüzden bedelin **tamamını** ödeyeceği de savunulabilir (TBK 79/2)."
     }
    ],
    "notlar": [
@@ -1411,6 +1449,25 @@
     }
    ],
    "akil": "Karine çürürse ölüme bağlı her sonuç geri döner."
+  },
+  {
+   "id": "h16",
+   "yeni": 7,
+   "kaynak": "Kanundan kurulmuş olay · TMK 585, 993, 994, 1023",
+   "b": "b5",
+   "tur": "ek",
+   "baslik": "Dönen gaip, satılan arsa",
+   "olay": "Gaibin kızı (D), güvenceyle aldığı arsayı tapuya güvenen (E)'ye satmış, daireyi kiraya vermiştir. (A) sağ döner; (D) onun yaşadığını bilmiyordu.",
+   "sorular": [
+    {
+     "s": "(A) neyi, kimden geri alır?",
+     "dikkat": "Satış bedelini kanun ayrıca düzenlemez; sebepsiz zenginleşmeyle istenebileceği savunulur (TBK 77, 79).",
+     "kural": "Malları teslim alan, gaip çıkınca bunları zilyetlik kurallarına göre geri verir (TMK 585). İyiniyetli zilyet yararlandığı için tazminat ödemez (TMK 993).",
+     "uygula": "Daire (D)'nin elindedir. Arsa ise tapuya güvenen (E)'ye geçmiştir (TMK 1023).",
+     "sonuc": "Daire aynen geri verilir, dönüşe kadarki kiralar istenemez, arsa (E)'de kalır."
+    }
+   ],
+   "akil": "Elde duran döner, satılan alıcıda kalır."
   }
  ],
  "dene": [
@@ -1828,6 +1885,38 @@
     }
    ],
    "tip": "degis"
+  },
+  {
+   "id": "t15",
+   "yeni": 7,
+   "kaynak": "Çıkmış vize olay tipi · olay yeniden yazıldı",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(A) dokuz yıl önce sebepsiz evden ayrılmış, haber alınamamıştır. Eşi (B) hiçbir mahkemeye başvurmamıştır.",
+   "s": "Öğrencinin cevabında hangi cümle yanlıştır?",
+   "c": [
+    {
+     "x": "Ölüm tehlikesi olmadığından son haberden beş yıl aranır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Dokuz yıl geçtiği için (A) gaip sayılır ve evlilik sona ermiştir.",
+     "d": true,
+     "n": "Gaiplik süreyle değil mahkeme kararıyla doğar; evlilik için ayrıca fesih gerekir (TMK 32, 131)."
+    },
+    {
+     "x": "(B) şimdi başvurursa karar için ilk ilândan en az altı ay geçmelidir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "(B), feshi gaiplik istemiyle birlikte isteyebilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
   }
  ],
  "kartlar": [
@@ -2184,6 +2273,34 @@
     "Ne eşya ne kişiliğin uzantısı",
     "Kamu düzeni ve yakınların kişilik hakkıyla korunur",
     "Satışı **kesin hükümsüz**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "yeni": 7,
+   "kaynak": "Kanundan kurulmuş olay · TMK 585, 993–995",
+   "b": "b5",
+   "tur": "ek",
+   "on": "Dönen gaibe iyiniyetli mirasçı neyi verir, neyi vermez?",
+   "arka": [
+    "Elindeki malı aynen verir (585)",
+    "Kirayı ve kullanma karşılığını ödemez (993)",
+    "Zorunlu ve yararlı giderini ister; topladığı kira düşülür (994)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "yeni": 7,
+   "kaynak": "Çıkmış vize olay tipi · olay yeniden yazıldı",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Kayıp kişinin eşi yeniden evlenmek için hangi üç basamağı geçer?",
+   "arka": [
+    "Süre: tehlikede 1 yıl, haber yoksa 5 yıl",
+    "Gaiplik kararı: ilk ilândan en az 6 ay sonra",
+    "Fesih kararı: eşin istemiyle"
    ],
    "hatirla": ""
   }
