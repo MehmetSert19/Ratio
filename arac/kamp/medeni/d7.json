@@ -1917,6 +1917,38 @@
     }
    ],
    "tip": "hata"
+  },
+  {
+   "id": "t16",
+   "yeni": 8,
+   "kaynak": "Çıkmış vize olay tipi · olaylar yeniden yazıldı",
+   "b": "b3",
+   "zor": 2,
+   "olay": "",
+   "s": "Hangi olayda ölüm karinesi (TMK 31) uygulanır?",
+   "c": [
+    {
+     "x": "Heyelan yamacında kaybolan çobanın iki köpeğinden biri sağ bulunmuştur",
+     "d": false,
+     "n": "Kurtulma ihtimali dışlanamaz; bu gaipliktir."
+    },
+    {
+     "x": "Sele kapılan kampçılardan ikisi kurtarılmış, biri bulunamamıştır",
+     "d": false,
+     "n": "Aynı tehlikeden kurtulan var; kesinlik yoktur, gaiplik gerekir."
+    },
+    {
+     "x": "Yolcunun bindiği kayıtla sabit uçak havada infilak etmiş, kurtulan olmamıştır",
+     "d": true,
+     "n": "Ölümüne kesin gözle bakılır; ceset bulunmasa da ölmüş sayılır."
+    },
+    {
+     "x": "Çatışma bölgesine giren fotoğrafçıdan haber alınamamıştır",
+     "d": false,
+     "n": "Esir düşmüş ya da yaralanmış olabilir; ölüm yalnız olasıdır."
+    }
+   ],
+   "tip": "test"
   }
  ],
  "kartlar": [
@@ -2301,6 +2333,34 @@
     "Süre: tehlikede 1 yıl, haber yoksa 5 yıl",
     "Gaiplik kararı: ilk ilândan en az 6 ay sonra",
     "Fesih kararı: eşin istemiyle"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "yeni": 8,
+   "kaynak": "Çıkmış vize olay tipi · olaylar yeniden yazıldı",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Olayda hangi ayrıntılar genellikle ölüm karinesini kapatır?",
+   "arka": [
+    "Aynı durumdaki birinin (ya da hayvanın) kurtulmuş olması",
+    "Kişinin o anda orada olduğunun bilinmemesi",
+    "Eksik can yeleği ya da sal gibi kurtulmayı düşündüren iz"
+   ],
+   "hatirla": "Kurtulma ihtimali kaldı mı?"
+  },
+  {
+   "id": "k32",
+   "yeni": 8,
+   "kaynak": "Çıkmış vize olay tipi · olaylar yeniden yazıldı",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Bir yıl mı, beş yıl mı? Tek soruyla ayır.",
+   "arka": [
+    "Kaybolurken tehlikeyi gösteren somut bir olay var mıydı?",
+    "Varsa 1 yıl, yoksa son haberden 5 yıl",
+    "Yurt dışında olmak tek başına tehlike değildir"
    ],
    "hatirla": ""
   }
