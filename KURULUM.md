@@ -9,16 +9,12 @@ Bu klasör olduğu gibi GitHub Pages'e yüklenir. Uygulama bir kez açıldıktan
 4. Bir iki dakika sonra adres: `https://<kullanıcı-adın>.github.io/ratio/`
 
 ## 2. Firebase (eşitleme)
-1. console.firebase.google.com › Add project › ad: `ratio` (Analytics gerekmez).
-2. Build › Authentication › Get started › Sign-in method:
-   - **Google** › Enable.
-   - **Email/Password** › Enable (ana ekrandaki uygulamada Google penceresi açılmazsa bununla girilir).
-3. Authentication › Settings › Authorized domains › Add domain: `<kullanıcı-adın>.github.io`
-4. Build › Firestore Database › Create database › konum `eur3 (europe-west)` › *production mode*.
-5. Firestore › Rules sekmesi › `firestore.rules` dosyasının içeriğini yapıştır › Publish.
-6. Proje ayarları (dişli) › General › Your apps › Web (`</>`) › ad: `ratio` › Register.
-   Gösterilen `firebaseConfig` nesnesini `firebase-config.js` içinde `window.RATIO_FIREBASE = { ... };` olarak yaz.
-   (Bu değerler gizli değildir; erişimi kurallar ve giriş korur.)
+1. console.firebase.google.com › yeni proje › ad: `ratio` › (Analytics gerekmez) › Create project. Ücretsiz planda (Spark) kalır.
+2. Authentication › Get started › Sign-in method › **Email/Password** › Enable › Save. (İstersen Google da açılır; o zaman Settings › Authorized domains'e `<kullanıcı-adın>.github.io` eklenir.)
+3. Firestore Database › Create database › konum `eur3 (europe-west)` › **production mode** › Create.
+4. Firestore › Rules sekmesi › `firestore.rules` dosyasının içeriğini yapıştır › Publish.
+5. Proje ana sayfası › Web simgesi (`</>`) › ad: `ratio` › Register app. Gösterilen `firebaseConfig` nesnesini `firebase-config.js` içinde `window.RATIO_FIREBASE = { ... };` olarak yaz. (Bu değerler gizli değildir; erişimi kurallar ve giriş korur.)
+6. Kendi hesabını oluşturduktan sonra: Authentication › Settings › User actions › yeni kayıt iznini kapat (başkası bu projede hesap açamasın).
 
 ## 3. Cihazlara kurma
 - **iPhone / iPad:** Safari'de adresi aç › Paylaş › Ana Ekrana Ekle. Ana ekrandaki simgeden aç.
@@ -27,7 +23,10 @@ Bu klasör olduğu gibi GitHub Pages'e yüklenir. Uygulama bir kez açıldıktan
 - Her cihazda Hesap ekranından (sağ üstteki kayıt noktası) **aynı hesapla** gir.
 
 ## Çevrimdışı
-Kurulumda yalnız uygulama kabuğu, yazı tipleri ve ders kataloğu iner. Bir dersi ilk açtığında o dersin bütün paketleri arka planda iner (ders sayfasında “Çevrimdışı hazır”). Hepsini birden indirmek için: Hesap › Bütün dersleri çevrimdışı için indir.
+Uygulama açılınca Vize Kampı, şemaları ve bütün dersler arka planda kendiliğinden iner (yaklaşık 15 MB). Mobil veride yalnız kamp iner; hepsi için: Hesap › Hepsini şimdi indir. Güncellemede eski paketler silinmez: internet varsa yenisi alınır, yoksa eskisi açılır.
+
+## Eşitlenenler
+Kamp ve konu ilerlemesi, çıkmış kartları, sınav tarihleri ve kalem notları. İnternet yokken yapılanlar cihazda tutulur, bağlanınca birleşir. Denetim: `arac/esitleme_test.js` (iki cihaz, yerel Firebase benzeticisi).
 
 ## Güncellemeler
 Claude yeni paketleri üretip depoya yükler. Uygulama açıkken yeni sürümü arka planda indirir. Hesap ekranında “Şimdi yenile” düğmesi çıkar.

@@ -1,0 +1,1969 @@
+{
+ "id": "d3",
+ "no": 5,
+ "ad": "Kişi ve aile: kim hak sahibi olabilir?",
+ "alt": "Kitapta s. 138–157. Olaydaki kişiyi hür, Romalı ve sui iuris süzgecinden geçirip hak ehliyetini; evlilik ve manus’un sonucunu yazabileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  10,
+  11
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "50 yaşındaki adamın cebi boş, 7 yaşındaki çocuk zengin",
+   "x": "Marcus 50 yaşında, evli, üç çocuklu. Babası Verus hâlâ hayatta. Marcus’un Roma’da kendine ait tek bir sandaleti bile yok; kazandığı babasının oluyor. Karşı evdeki yedi yaşındaki yetim Caius ise bağların ve kölelerin sahibi. Hangisinin hak ehliyeti var, ve neden yaş burada hiçbir işe yaramıyor?",
+   "c": "Yetimin: hak ehliyeti için hür, Romalı ve sui iuris olmak gerekir; sui iuris olmanın yaşla ilgisi yoktur."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Hak ehliyeti süzgeci",
+   "adim": [
+    {
+     "s": "Hür mü?",
+     "e": "devam",
+     "h": "Köle: hak ehliyeti yok"
+    },
+    {
+     "s": "Roma vatandaşı mı?",
+     "e": "devam",
+     "h": "Yabancı, sürgün: Romalılara özgü haklar yok"
+    },
+    {
+     "s": "Sui iuris mi?",
+     "e": "Hak ehliyeti var; yaş önemsiz",
+     "h": "Alieni iuris: kazandığı aile reisinin"
+    },
+    {
+     "s": "Daraltan bir hâl var mı? (infamia, azatlılık, din)",
+     "e": "Ehliyet var ama kısıtlı",
+     "h": "Tam hak ehliyeti"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Roma’da kölenin de para biriktirip bir küçük malvarlığını yönetmesi mümkündü.",
+    "d": true,
+    "x": "Efendinin bıraktığı bu kesime peculium denir; mülkiyeti efendidedir.",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Hangisinin hak ehliyeti vardır?",
+    "o": [
+     "50 yaşında, babası sağ bir senatör",
+     "7 yaşında, hür, Romalı bir yetim",
+     "30 yaşında zengin bir Yunan",
+     "25 yaşında yetenekli bir köle"
+    ],
+    "a": 1,
+    "x": "Yetim, başında erkek üst soy olmadığı için sui iuris’tir.",
+    "b": "b1"
+   },
+   {
+    "id": "w3",
+    "t": "bosluk",
+    "s": "Romalı evlenirken kadın kendiliğinden kocanın hâkimiyetine ____.",
+    "a": "girmez",
+    "o": [
+     "girmez",
+     "girer",
+     "yalnız üç yıl için girer"
+    ],
+    "x": "Manus için ayrıca confarreatio, coemptio ya da usus gerekir.",
+    "b": "b4"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Kaybedilen statusu eşleştir",
+    "c": [
+     [
+      "Köle oldu",
+      "maxima"
+     ],
+     [
+      "Sürgün edildi",
+      "media"
+     ],
+     [
+      "Emancipatio ile çıktı",
+      "minima"
+     ]
+    ],
+    "x": "Capitis deminutio’nun üç derecesi: hürriyet, vatandaşlık, aile durumu.",
+    "b": "b2"
+   },
+   {
+    "id": "w10",
+    "t": "dy",
+    "s": "Babası ölmüş ama dedesi sağ olan çocuk sui iuris’tir.",
+    "d": false,
+    "x": "Dedenin hâkimiyeti altındadır; alieni iuris’tir.",
+    "b": "b8"
+   },
+   {
+    "id": "w11",
+    "t": "sec",
+    "s": "Vedia davasını kaybeden emanetçinin başına ne gelir?",
+    "o": [
+     "Vatandaşlığını yitirir",
+     "Infamis olur; görev alamaz, tanık olamaz",
+     "Köle olur"
+    ],
+    "a": 1,
+    "x": "Güvene dayalı işlerden mahkûmiyet kendiliğinden infamia doğurur.",
+    "b": "b10"
+   },
+   {
+    "id": "w12",
+    "t": "sira",
+    "s": "Değnekle azadı (vindicta) sırala",
+    "o": [
+     "Köle praetorun önüne getirilir",
+     "Güvenilen kişi değnekle dokunup “bu adam hürdür” der",
+     "Efendi susar",
+     "Praetor hürlüğü tanır"
+    ],
+    "x": "In iure cessio kalıbı: farazi bir hürlük davası.",
+    "b": "b2"
+   },
+   {
+    "id": "w13",
+    "t": "dy",
+    "s": "Sağ doğup bir saat sonra ölen bebek hak ehliyeti kazanmıştır.",
+    "d": true,
+    "x": "Sağ ve tam doğum yeter; ne kadar yaşadığı önemsizdir.",
+    "b": "b9"
+   },
+   {
+    "id": "w14",
+    "t": "fazla",
+    "s": "Hangisi Roma vatandaşlığının verdiği haklardan değildir?",
+    "o": [
+     "ius suffragii",
+     "ius honorum",
+     "ius conubii",
+     "ius postliminii"
+    ],
+    "a": 3,
+    "x": "Ius postliminii, esaretten dönenin haklarını geri kazanmasıdır.",
+    "b": "b1"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Hak ehliyeti ve üç status (s. 138–139, 146–148)",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Hak ehliyeti için insan olmak yetmez; kişi hür, Roma vatandaşı ve sui iuris olmalıdır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Üç status",
+     "kok": "Hak ehliyeti",
+     "dal": [
+      {
+       "b": "Status libertatis",
+       "x": "Hür olmak",
+       "alt": [
+        "Köle: hem res hem persona"
+       ]
+      },
+      {
+       "b": "Status civitatis",
+       "x": "Roma vatandaşı olmak",
+       "alt": [
+        "Latin arada, peregrinus dışarıda"
+       ]
+      },
+      {
+       "b": "Status familiae",
+       "x": "Sui iuris olmak",
+       "alt": [
+        "Yaşla ilgisi yok"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hak ehliyeti **doğumla** başlar; **nasciturus** kuralı müşterek hukukta formüle edildi. Gaiplik ve ölüm karinesi Roma’da **yoktur**.",
+      "Vatandaşlığın hakları: _ius suffragii_ (oy), _honorum_ (memuriyet), _commercii_ (hukuki işlem), _conubii_ (evlenme).",
+      "**Sui iuris**: kimsenin hâkimiyetinde değil. **Alieni iuris**: başkasının hâkimiyetinde.",
+      "Daraltan hâller: din, _infamia_, azatlılık, sınıflar (_colonus_)."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Tüzel kişilik kavramı yoktur; ama _res publica, municipium, colonia, collegia_ ayrı varlık sayılır. Hayır amaçlı mallar: _piae causae_."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Hak ehliyeti ≠ fiil ehliyeti. 6 yaşındaki yetimin hakkı vardır, işlem yapamaz; 26 yaşındaki aile evladı işlem yapar, hak sahibi olamaz.",
+    "“Sınırlı” mı, “yok” mu? Kural: alieni iuris’in hak ehliyeti yoktur (2018 vizesinin cevabı). 28 Aralık okul pratiği ise hür olup vatandaşlığı ya da aile durumu eksik olana “Sınırlı” der. Soruda ölçüt verilmişse onu kullan."
+   ],
+   "kanca": "Hür, Romalı, bağımsız: üçü birden.",
+   "sinav": "2018 vizesinde boşluk doldurma: “Hak ehliyetine sahip olmak için şu özellikler gerekir: ……”",
+   "yokla": {
+    "q": "50 yaşındaki filius familias’ın hak ehliyeti var mı?",
+    "c": "Yok; alieni iuris’tir, yaş önemsizdir."
+   },
+   "notlar": [
+    {
+     "p": "roma-r7",
+     "ad": "Hak ehliyeti"
+    },
+    {
+     "p": "roma-h2",
+     "ad": "Okul pratiği: 23 kişinin hak ehliyeti"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Hak ehliyeti**, hak sahibi olabilme ve borç altına girebilme ehliyetidir. Bugün her insanda vardır (TMK 8). Roma’da kişiye **persona** denirdi (tiyatro maskesinden); Gaius köleyi bile personae başlığında inceler. Yani Roma’da _persona_ olmak hak ehliyeti için **yetmez**, üç status birlikte aranır."
+    },
+    {
+     "t": "p",
+     "x": "**Vatandaşlık** nasıl kazanılır? Ius civile’ye uygun evlilikte **doğum**, ius civile yoluyla **azat**, devletin vermesi (MÖ I. yy’da İtalya, 212’de herkes). Nasıl kaybedilir? Başka devlete geçme, özgürlüğün kaybı, **sürgün**. Latinler _ius commercii_’ye sahipti; **peregrinus**’un ehliyeti kendi hukukuna ya da ius gentium’a göre belirlenirdi."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Okul pratiğinde sorulan",
+      "Kim?",
+      "Cevap"
+     ],
+     "sat": [
+      [
+       "Doğmamış ya da hür değil",
+       "Cenin, köle Stichus, esir Marcellus",
+       "**Yok**"
+      ],
+      [
+       "Hür, ama vatandaş değil",
+       "Yabancı Dionysios, sürgün Valerius, dostlar önünde azat edilen Syrus",
+       "**Sınırlı**"
+      ],
+      [
+       "Hür ve vatandaş, ama hâkimiyet altında",
+       "Marcus, Publius, Claudia, Cornelia, Gnaeus, Aulus, Servius",
+       "**Sınırlı** (alieni iuris)"
+      ],
+      [
+       "Üç status tam",
+       "Gaia, Rubria, Lucius, Fabia, Spurius, Quintus, Sextus, Postumia, Davus, Aemilia",
+       "**Var**"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "ad": "Doğum, cenin ve ölüm (s. 138–139)",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Hak ehliyeti sağ ve tam doğumla başlar, ölümle biter. Cenin, çıkarı söz konusu oldukça doğmuş sayılır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Başlangıç.** Çocuk ana karnından tam ayrılmış ve **sağ** doğmuş olmalıdır; çok kısa yaşaması yeter. Cenin için kural: _**nasciturus** pro iam nato habetur, quotiens de commodis eius agitur_; çıkarı söz konusuysa doğmuş sayılır. Haklarını **curator ventris** (karın kayyımı) korur. _Postumus_, babasının ölümünden sonra doğan çocuktur ve mirasçı olur (TMK 28)."
+    },
+    {
+     "t": "p",
+     "x": "**Son.** Ölümle biter. Gaiplik olmadığı için esir düşen ve haber alınamayan kocanın karısı ancak **beş yıl** sonra evlenebilirdi. Baba ile ergen oğul aynı olayda ölürse oğulun **sonra** öldüğü kabul edilirdi; bugün ise birlikte ölüm karinesi var (TMK 29). Gaiplikte ilk karineyi Glossatorlar kurdu: kaybolan **100 yıl** yaşamış sayılır."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Gaiplik ve ölüm karinesi Roma’da yoktur; ilk karineyi Glossatorlar kurdu."
+   ],
+   "kanca": "Cenin kazanırken doğmuş, borçlanırken doğmamış.",
+   "sinav": "28 Aralık okul pratiği: doğmamış çocuk, üç günlük Lucius, evlilik dışı Spurius.",
+   "yokla": {
+    "q": "Ceninin haklarını kim korur?",
+    "c": "Curator ventris (karın kayyımı)."
+   },
+   "ayrinti": [],
+   "notlar": [
+    {
+     "p": "roma-r7",
+     "ad": "Hak ehliyetinin başlangıcı ve sonu"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Kölelik, azat ve capitis deminutio (s. 139–146)",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Köle hem mal hem insandır; efendisinin iktisap organıdır, haksız fiili için efendiye actio noxalis açılır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Hürlük **anaya göre** belirlenir; şüphede hürriyet lehine yorumlanır (_favor libertatis_). Kölelik **ius gentium** kurumudur, _ius naturale_’ye aykırıdır. Köle **res mancipi**’dir; kölelerin birlikteliğine _contubernium_ denir."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Sebepler: **doğum**, **savaş esareti**, borç, ceza (_servi poenae_), bedeli paylaşmak için kendini sattırma (20 yaşından büyük), **SC Claudianum** (başkasının kölesiyle ilişkisini sürdüren hür kadın).",
+      "**Ius postliminii**: esaretten dönen haklarına kavuşur. **Fictio legis Corneliae**: esarette ölen, esir düştüğü anda hür ölmüş sayılır; vasiyetnamesi geçerli kalır.",
+      "Kölenin sözleşme borcu tabii borçtur (obligatio naturalis), haksız fiil borcu tam borçtur (obligatio civilis); dava ehliyeti olmadığından ikincisi için efendiye actio noxalis açılır.",
+      "Köle Iustinianus dönemine kadar res mancipi’dir; Iustinianus döneminde taşınır mal (res mobile) sayılır.",
+      "Kaynaklar ayrılır: pratik kitabı praetor azatlısının mülkiyet hakkı olmadığını yazar; okul pratiği sağlığında mal edindiğini, ama vasiyetname yapamadığını söyler. İkisinde de malı efendiye kalır."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Azat",
+      "Yolu",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "**Ius civile**",
+       "_vindicta, censu, testamento, in ecclesia_",
+       "Hür **ve** Roma vatandaşı"
+      ],
+      [
+       "**Praetor korumalı**",
+       "_inter amicos, per epistulam, per mensam_",
+       "“Hür yaşar, köle ölür”"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Capitis deminutio",
+      "Kaybedilen",
+      "Örnek"
+     ],
+     "sat": [
+      [
+       "**maxima**",
+       "Hürriyet ve bütün statuslar",
+       "Köle olmak"
+      ],
+      [
+       "**media**",
+       "Vatandaşlık",
+       "Sürgün"
+      ],
+      [
+       "**minima**",
+       "Aile durumu",
+       "Emancipatio, adrogatio, manus"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Azadı sınırlayan kanunlar: _lex Fufia Caninia_ ve _lex Aelia Sentia_ (lex perfecta)."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Kölenin haksız fiili → actio noxalis. Kölenin sözleşmesi → munzam davalar. İkisini karıştırma.",
+    "Esaret hürriyeti götürür (maxima): hak ehliyeti yok, ama dönerse ius postliminii. Sürgün yalnız vatandaşlığı götürür (media): kişi hür kalır."
+   ],
+   "kanca": "Maxima hürriyet, media vatandaşlık, minima aile.",
+   "sinav": "2018 vizesi: köle Gannicus, Nasidius’u yaralar; dava kime, hangi dava?",
+   "yokla": {
+    "q": "Actio noxalis’te efendinin iki seçeneği?",
+    "c": "Cezayı ödemek ya da köleyi zarar görene teslim etmek."
+   },
+   "notlar": [
+    {
+     "p": "roma-r7",
+     "ad": "Kölelik ve azat"
+    },
+    {
+     "p": "roma-h2",
+     "ad": "Okul pratiği: 23 kişinin hak ehliyeti"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Doğumla hürlük.** Hürler ikiye ayrılır: hür doğan (**ingenui**) ve azatlı (_libertini_). Ana köleyse, baba hür olsa bile çocuk köledir. **Favor libertatis**: ana hamilelik sırasında bir an bile hür olduysa çocuk hür doğar."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Köle…",
+      "Kural"
+     ],
+     "sat": [
+      [
+       "Hak ehliyeti",
+       "**Yok**: malik, alacaklı, davacı olamaz"
+      ],
+      [
+       "Fiil ehliyeti",
+       "**Olabilir**: efendisi için kazanır; efendinin bilgisi bile gerekmez"
+      ],
+      [
+       "Malı devir",
+       "Kural olarak yalnız **traditio** ile"
+      ],
+      [
+       "Borcu",
+       "**Tabii borçtur**; azattan sonra da dava edilemez"
+      ],
+      [
+       "Haksız fiili",
+       "Kendisi sorumludur: efendiye **actio noxalis**; satılırsa yeni efendiye, azat edilirse **azatlının kendisine**"
+      ],
+      [
+       "Terk edilirse",
+       "Hür olmaz; onu ele geçiren maliki olur"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Efendi köleye **peculium** verebilir: hukuken efendinin, fiilen kölenin işlettiği sermaye. Köle bununla özgürlüğünü âdeta satın alabilirdi."
+    },
+    {
+     "t": "p",
+     "x": "**Esaret ayrıntısı.** Dönen Romalı haklarını **geçmişe etkili** kazanır; iki istisna **evlilik ve zilyetliktir**, bunlar kendiliğinden geri gelmez. Ceza köleleri (_servi poenae_) sahipsizdir, azat edilemez. Hürlük davasında kişi davanın **konusu** olduğu için onu _adsertor libertatis_ temsil ederdi; Iustinianus bunu kaldırdı."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Azat",
+      "Nasıl?"
+     ],
+     "sat": [
+      [
+       "**vindicta**",
+       "Praetor önünde farazi hürlük davası (in iure cessio kalıbı): güvenilen kişi değnekle dokunur, efendi susar"
+      ],
+      [
+       "**censu**",
+       "Censor köleyi vatandaş listesine yazar"
+      ],
+      [
+       "**testamento**",
+       "Vasiyetnameyle; doğrudan ya da mirasçı eliyle"
+      ],
+      [
+       "**in ecclesia**",
+       "Constantinus’tan sonra kilisede"
+      ],
+      [
+       "Praetor hukuku",
+       "Dostlar önünde, mektupla, sofraya oturtarak. Efendi “kölemdir” derse praetor davayı engeller; ama ölünce malı efendiye kalır"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Lex Fufia Caninia** (MÖ 2): vasiyetnameyle azat edilecek kölelerin **sayısını** sınırlar.",
+      "**Lex Aelia Sentia** (MS 4): efendi en az **20**, köle en az **30** yaşında olmalı; alacaklıdan kaçırmak için azat yasak.",
+      "Köleyi koruyanlar: _lex Petronia_ (hayvanlarla dövüştürme izne bağlı); Claudius’un kuralı (**hasta ya da yaşlı** diye terk edilen köle hür olur).",
+      "Praetor korumalı azatlı MS I. yy’da ius civile’ye göre de hür sayıldı, ama mülkiyet ve vasiyetname hakkı olmadı. Iustinianus iki azat türü arasındaki farkı kaldırdı, praetor usulü azatta **beş tanık** aradı."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "ad": "Status familiae: sui iuris mi, alieni iuris mi? (s. 148–150)",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Kimsenin hâkimiyetinde olmayan sui iuris, başkasının hâkimiyetindeki alieni iuris’tir. Yaşın hiçbir rolü yoktur: bebek sui iuris, ellisindeki consul alieni iuris olabilir.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Sui iuris",
+      "Alieni iuris"
+     ],
+     "sat": [
+      [
+       "Kim?",
+       "Hâkimiyet altında olmayan; babası ölmüş bir yaşındaki çocuk bile",
+       "Çocuklar, torunlar, manus altındaki eş"
+      ],
+      [
+       "Malvarlığı",
+       "Var",
+       "**Yok**; kazandığı pater familias’ın olur"
+      ],
+      [
+       "Kamu hakları",
+       "Tam",
+       "**Tam**: aile evladı consul olabilir, oy verebilir"
+      ]
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olayda yazan",
+      "Hâkim kim?",
+      "Durum"
+     ],
+     "sat": [
+      [
+       "Baba sağ",
+       "Baba (dede de sağsa **dede**)",
+       "Alieni iuris"
+      ],
+      [
+       "Baba ölmüş, dede sağ",
+       "**Dede**",
+       "Alieni iuris"
+      ],
+      [
+       "Dede ölmüş, baba sağ",
+       "**Baba**",
+       "Alieni iuris"
+      ],
+      [
+       "İkisi de ölmüş",
+       "Kimse; bebek bile olsa",
+       "**Sui iuris**"
+      ],
+      [
+       "Evlilik dışı doğmuş",
+       "Kimse; ananın potestas’ı olmaz",
+       "**Sui iuris**"
+      ],
+      [
+       "Emancipatio ile çıkmış",
+       "Kimse; baba sağ olsa da",
+       "**Sui iuris**"
+      ],
+      [
+       "Adrogatio ile evlat edinilmiş",
+       "Evlat edinen",
+       "Alieni iuris"
+      ]
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Pater familias olmak için çocuk sahibi olmak gerekmez; sui iuris erkek bebek bile pater familias’tır. Kadın sui iuris olur, pater familias olamaz.",
+    "Boşanan kadın kendiliğinden sui iuris olmaz: manus varsa ayrıca kaldırılması gerekir, yoksa zaten babasının hâkimiyetindedir."
+   ],
+   "kanca": "Tepedeki en yaşlı erkek sağsa, altındaki herkes alieni.",
+   "sinav": "28 Aralık okul pratiğinin yarısı bu testtir: baba mı ölmüş, dede mi? İstanbul Hukuk finali (04.06.2015) “alieni iuris consul olamaz” cümlesini yanlış diye sordu.",
+   "yokla": {
+    "q": "Alieni iuris bir Romalı consul seçilebilir mi?",
+    "c": "Evet; aile durumu özel hukuktaki hak ehliyetini etkiler, kamu haklarını değil."
+   },
+   "ayrinti": [
+    {
+     "t": "ornek",
+     "x": "50 yaşında, consul olmuş ama babası yaşayan Titus: kamu hukukunda en tepede, özel hukukta hâlâ **filius familias**. Satın aldığı ev babasınındır."
+    },
+    {
+     "t": "p",
+     "x": "Aile durumunun değişmesi **capitis deminutio minima**’dır: adrogatio ile sui iuris iken alieni iuris olan, emancipatio ile tersine dönen, manus’a giren kadın. Hâkimiyetin içeriği ve giriş–çıkış yolları 157. sayfadan sonradır, 2. dönemde gelir."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "roma-r7",
+     "ad": "Status familiae"
+    },
+    {
+     "p": "roma-h2",
+     "ad": "Okul pratiği: 23 kişinin hak ehliyeti"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "ad": "Hak ehliyetini daraltan haller ve topluluklar (s. 150–155)",
+   "k": [
+    10
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Üç status tam olsa bile infamia, azatlılık, din ve sınıf ehliyeti daraltır. Topluluğun ayrı varlığı bilinirdi, ama tüzel kişilik kavramı kurulmadı.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Ehliyeti daraltan",
+      "Sonucu"
+     ],
+     "sat": [
+      [
+       "**Infamia** (şerefsizlik)",
+       "Görev alamaz, dava açamaz, temsil edemez, tanık olamaz. Hırsızlık, yağma, hakaret, vekâlet, vedia davalarını kaybedince **kendiliğinden** doğar (_actiones famosae_)"
+      ],
+      [
+       "Azatlılık (**libertinus**)",
+       "Seçilemez, senatus’a giremez; eski efendisine (**patronus**) saygı ve hizmet borçlu; patronus’un miras hakkı var"
+      ],
+      [
+       "Din",
+       "Hristiyanlık resmî din olunca Yahudi ve putperestlere evlenme ve miras kısıtlamaları"
+      ],
+      [
+       "**Colonus**",
+       "Kâğıtta hür, fiilen toprağa bağlı; toprakla birlikte devredilir; evlenir, malı olur, ama ayrılamaz. Köleden farklı olarak askere gider"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Infamia** toplumdaki itibarın hukuken yitirilmesidir: kişi memur olamaz, başkasını temsil edemez, tanıklık edemez."
+    },
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Romada topluluklar",
+     "kok": "Üyelerinden ayrı varlık",
+     "dal": [
+      {
+       "b": "Kamu",
+       "x": "Res publica, municipium, colonia"
+      },
+      {
+       "b": "Dernek",
+       "x": "Collegia: Augustus’tan sonra izne bağlı"
+      },
+      {
+       "b": "Mal topluluğu",
+       "x": "Piae causae: hayır amaçlı mallar"
+      }
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Infamia yalnız mahkûmiyetle doğmaz: censorun kötü notu, korkaklık yüzünden ordudan atılma, iki kişiyle birden evli olma ve aktörlük gibi meslekler de sebeptir.",
+      "Senatus üyelerinin azatlı kadınla evlenmesi yasaktır; azatlının özel hukuk ehliyeti de bu yüzden dardır."
+     ]
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Savurganlık (prodigus) **fiil** ehliyetini etkiler; hak ehliyetini daraltan haller arasında sayılmaz.",
+    "Azatlı hak ehliyetine sahiptir ama kısıtlıdır; hür doğanla (ingenuus) aynı değildir."
+   ],
+   "kanca": "Din, şeref, azat, sınıf: dört gölge.",
+   "sinav": "İki ayrı soru havuzunda çıktı: “Hak ehliyetini sınırlayan hallerden hangisi değildir?” Cevap savurganlık. Olay 41 soru 4 “itibar kaybı”nı sorar.",
+   "yokla": {
+    "q": "Infamia hangi ehliyeti etkiler?",
+    "c": "Hak ehliyetini; işlem ehliyetini değil."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Topluluklar.** Topluluğa borçlanılan şey üyeye borçlanılmış değildir; Romalı bunu bildi ama **tüzel kişilik** kavramını kurmadı. Kavramın kökü postglossatorlarda, son biçimi XIX. yy’dadır. Meslek dernekleri (_collegia_) Augustus’tan itibaren **izne** bağlandı; vakfa en yakın örnek, Constantinus sonrası _piae causae_’dir."
+    },
+    {
+     "t": "p",
+     "x": "**Ius patronatus**: eski efendi, azatlısının kanuni mirasçısıdır; aralarında karşılıklı nafaka yükümlülüğü vardır. İmparator **natalium restitutio** ile azatlıyı hür doğmuş saydırabilirdi. Iustinianus azatlıya tam ehliyet tanıdı."
+    }
+   ],
+   "notlar": [
+    {
+     "p": "roma-r7",
+     "ad": "Kısıtlayan haller ve topluluklar"
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Aile, evlilik ve manus (s. 155–157)",
+   "k": [
+    11
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Evlilik şekilsizdir ve kadını kendiliğinden kocanın hâkimiyetine sokmaz; sui iuris kadının hak ehliyeti vardır ama yaşı ne olursa olsun vasisi olur.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "**Familia** geniş anlamda pater familias’ın hâkimiyetindeki kişilerin, kölelerin ve malların tümüdür; dar anlamda aile reisi ile ona bağlı hür kişilerdir."
+    },
+    {
+     "t": "p",
+     "x": "Evlilik: **affectio maritalis + birlikte yaşama**. Boşanma da şekilsizdir. **Manus** için ayrı yol gerekir:"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**confarreatio**: Jüpiter’e adanan ekmeği paylaşma.",
+      "**coemptio**: sembolik bedelle mancipatio.",
+      "**usus**: bir yıl kesintisiz birlikte yaşama; yılda **üç gece** dışarıda kalınca kesilir.",
+      "Koca kendisi aile evladıysa manus kocada değil, onun pater familias’ında olur; kadın kocasının aile reisinin hâkimiyetine girer."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Manus’a giren kadın kocanın _filia familias_’ı gibidir, kendi ailesiyle **agnatio** bağı biter. Manus’lu evlilik giderek azaldı."
+    },
+    {
+     "t": "p",
+     "x": "Hak ehliyetinde **cinsiyet önemsizdir**: hür, Romalı ve sui iuris kadın hak sahibidir. Fiil ehliyetinde gerekçe _animi levitas_’tır: borçlandırıcı ve ius civile işlemlerinde **vasinin auctoritas’ı** gerekir. **SC Vellaeanum** kadının başkası için borç üstlenmesini (kefalet) yasaklar."
+    },
+    {
+     "t": "ornek",
+     "x": "İmparatorlukta **3 çocuklu** doğuştan hür ve **4 çocuklu** azatlı kadın vesayetten kurtulur; IV. yy sonundan itibaren kendi çocuğuna vasi bile olabilir. Sonra kadın vesayeti tamamen kalkar."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Evlenme ≠ manus. Evlenmeden önce sui iuris olan kadın evlenince de öyle kalabilir.",
+    "Manus sahibi koca ölünce kadın babasına dönmez, sui iuris olur. Babasıyla bağı evlenirken kopmuştur."
+   ],
+   "kanca": "Ekmek, satış, bir yıl: confarreatio, coemptio, usus.",
+   "sinav": "2024 vizesinde 10 puanlık soru: kadının hak ve fiil ehliyeti.",
+   "yokla": {
+    "q": "Usus nasıl kesilir?",
+    "c": "Kadın yılda üç geceyi kocanın evinin dışında geçirir."
+   },
+   "notlar": [
+    {
+     "p": "roma-r8",
+     "ad": "Evlilik ve manus"
+    },
+    {
+     "p": "roma-r11",
+     "ad": "Kadının fiil ehliyeti"
+    },
+    {
+     "p": "roma-h2",
+     "ad": "Okul pratiği: 23 kişinin hak ehliyeti"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Evlilik** (_matrimonium_), kadın ile erkeğin tam ve sürekli hayat birliği niyetiyle bir araya gelmesidir. Şekle bağlanması Hristiyanlığın etkisiyle **Ortaçağ’da** oldu. Evlenme engelleri: pater familias’ların **rızasının yokluğu**, çift evlilik, yakın kan hısımlığı. Ergen olmayanın, akıl hastasının ve vasinin vesayetindeki küçükle evliliği batıldır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "",
+      "Manus’lu",
+      "Manus’suz"
+     ],
+     "sat": [
+      [
+       "Kendi ailesiyle agnatio",
+       "**Biter**",
+       "Sürer"
+      ],
+      [
+       "Kocanın ailesiyle agnatio",
+       "Kurulur",
+       "Kurulmaz"
+      ],
+      [
+       "Sui iuris kadın",
+       "**Alieni iuris** olur, malı kocaya geçer",
+       "Sui iuris kalır, malı kendisinindir"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Confarreatio** yalnız patricius’lara açıktı: Jüpiter rahibi ve **on tanık** önünde.",
+      "**Coemptio**’da kızı pater familias’ı sembolik bedelle kocaya devreder.",
+      "**Usus** bir tür zamanaşımıdır; 12 Levha’daki “üç gece” kuralıyla kesilir. Manus, kuran işlemin **tersiyle** kaldırılır."
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kadının vesayeti** (_tutela mulierum_) kadını değil **aile malvarlığını** korurdu. Klasik devrin ortasından itibaren kadın malını kendisi yönetti; vasinin auctoritas’ı yalnız **ius civile işlemlerinde** (mancipatio, acceptilatio gibi) ve borçlanmada arandı ve şekle indi. Kadın vasisini seçebilir hâle geldi; vesayet **III. yy**’dan sonra kalktı."
+    },
+    {
+     "t": "p",
+     "x": "Kadının **haksız fiil ehliyeti** hiçbir zaman sınırlanmadı. IV. yy sonundan itibaren kendi çocuk ve torunlarına vasi olabildi."
+    },
+    {
+     "t": "ornek",
+     "x": "Sui iuris Tullia res mancipi olan tarlasını satıp devredecek: **auctoritas** gerekir. Aynı Tullia birinden bağış alıyor: gerekmez, yalnız kazanıyor."
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S5 (10 p)",
+   "b": "b4",
+   "baslik": "Kadının ehliyeti",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Kadının hak ve fiil ehliyetini açıkla. Sui iuris olabilir mi, evlenince kendiliğinden kocanın egemenliğine girer mi, işlemleri geçerli mi?",
+     "cevap": [
+      "Hak ehliyetinde cinsiyet önemsizdir; hür, Romalı ve sui iuris kadın hak ehliyetine sahiptir.",
+      "Evlenme kendiliğinden manus doğurmaz; confarreatio, coemptio ya da usus gerekir. Usus yılda üç gece dışarıda kalmakla kesilir.",
+      "Yaşı ne olursa olsun vasi atanır; işlemi 7–14 yaş grubu gibi vasinin auctoritas’ıyla yapar, yoksa kendisini borçlandıran işlem geçersizdir; yalnız kazandıran işlemi tek başına yapar.",
+      "Sonradan 3 çocuklu doğuştan hür, 4 çocuklu azatlı kadın tek başına işlem yapabildi."
+     ],
+     "dikkat": "Üç alt soruyu ayrı paragraflarda cevapla."
+    }
+   ],
+   "akil": "Hak var, evlilik manus değil, işlem auctoritas’la."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S10",
+   "b": "b2",
+   "baslik": "Yaralayan köle",
+   "olay": "Ulpianus’un kölesi Gannicus, pazarda Romalı Nasidius ile tartışır ve onu yaralar.",
+   "sorular": [
+    {
+     "s": "Nasidius kime, hangi davayı açar?",
+     "kural": "Kölenin haksız fiilinden (delictum) efendi sorumludur: actio noxalis.",
+     "uygula": "Yaralama haksız fiildir; efendi Ulpianus’tur.",
+     "sonuc": "Nasidius, Ulpianus’a actio noxalis açar; Ulpianus cezayı öder ya da Gannicus’u teslim eder.",
+     "dikkat": "Kusursuz sorumluluk hâlidir."
+    }
+   ],
+   "akil": "Köle vurdu, efendi öder ya da verir."
+  },
+  {
+   "id": "h5",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 18",
+   "b": "b1",
+   "baslik": "Verus’un sandalet dükkânı",
+   "olay": "26 yaşındaki, peculium sahibi alieni iuris Marcus, babası pater familias Verus’un hâkimiyetindedir. Efendisi Severus’un talimatıyla hareket eden 30 yaşındaki köle Indus’a, dükkânda sandalet satar; bedel iki gün sonra ödenecektir.",
+   "sorular": [
+    {
+     "s": "Kimin hak ehliyeti vardır?",
+     "kural": "Hür + Romalı + sui iuris.",
+     "uygula": "Verus pater familias; Marcus alieni iuris; Indus köle.",
+     "sonuc": "Yalnız Verus’un (ve efendi Severus’un) vardır.",
+     "dikkat": "Marcus 50 yaşında olsa da değişmez; 7 yaşında sui iuris olsaydı vardı."
+    },
+    {
+     "s": "Marcus–Indus satışı geçerli midir?",
+     "kural": "Fiil ehliyeti için yaş, akıl sağlığı ve israf durumu aranır.",
+     "uygula": "İkisi de 25’i aşmış, sağlıklı ve müsrif değildir.",
+     "sonuc": "Geçerlidir. Haklar Verus’a ve Severus’a ait olur; Indus’un bedel borcu tabii borçtur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Bedel ödenmezse kim kime dava açar?",
+     "kural": "Aile evladı dava açamaz; kölenin borcu dava edilemez. Efendi talimatı için sorumludur.",
+     "uygula": "Indus, Severus’un talimatıyla davranmıştır.",
+     "sonuc": "Verus, efendi Severus’a munzam dava açar.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Kazanan aile reisi, ödeyen efendi."
+  },
+  {
+   "id": "h7",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 11, 12 ve 13",
+   "b": "b2",
+   "baslik": "Status kaybı ve hâkimiyet",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Capitis deminutio türlerini ve patria potestas’ın sona ermesini yaz.",
+     "cevap": [
+      "Maxima: hürriyet; media: vatandaşlık; minima: aile durumu.",
+      "Patria potestas ölüm, capitis deminutio ve emancipatio ile biter.",
+      "Velayetten farkı: ölüme kadar sürer, aile reisinin hakkıdır.",
+      "Lex Plaetoria (MÖ II. yy) 14–25 yaşını korudu; cura minorum bundan doğdu."
+     ],
+     "dikkat": ""
+    }
+   ],
+   "akil": "Ölüm, status kaybı, emancipatio."
+  },
+  {
+   "id": "h10",
+   "yeni": 1,
+   "tur": "okul",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Marcus, Publius, Servius",
+   "b": "b8",
+   "baslik": "Baba mı ölmüş, dede mi?",
+   "olay": "48 yaşındaki eski quaestor Marcus’un paterfamilias’ı hayattadır. Publius’un babası ölmüş, dedesi hayattadır. Servius’un dedesi ölmüş, babası hayattadır.",
+   "sorular": [
+    {
+     "s": "Marcus sui iuris midir?",
+     "kural": "Patria potestas yaşla, evlilikle ya da görevle bitmez.",
+     "uygula": "Marcus’un paterfamilias’ı sağdır.",
+     "sonuc": "Hayır, alieni iuris’tir.",
+     "dikkat": "Quaestor’luk kamu hukukundadır; özel hukuktaki durumu değiştirmez."
+    },
+    {
+     "s": "Babası ölen Publius sui iuris olmuş mudur?",
+     "kural": "Paterfamilias en yaşlı erkek üst soydur.",
+     "uygula": "Publius’un dedesi sağdır.",
+     "sonuc": "Hayır, dedesinin hâkimiyetindedir.",
+     "dikkat": "Dedesi ölünce sui iuris olur; arada babası kalmamıştır."
+    },
+    {
+     "s": "Dedesi ölen Servius sui iuris olmuş mudur?",
+     "kural": "Reis ölünce çocukları sui iuris olur, torunlar kendi babalarının hâkimiyetine girer.",
+     "uygula": "Servius’un babası sağdır.",
+     "sonuc": "Hayır, hâkimiyet babasına geçmiştir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Önce dedeye, sonra babaya bak."
+  },
+  {
+   "id": "h11",
+   "yeni": 1,
+   "tur": "okul",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Claudia, Cornelia, Aemilia",
+   "b": "b4",
+   "baslik": "Üç evli kadın",
+   "olay": "Claudia manus’suz, Cornelia manus’lu evlidir; ikisinin de babası ve kocası hayattadır. Aemilia manus’lu evlenmiştir; sui iuris kocası ölmüş, babası hayattadır.",
+   "sorular": [
+    {
+     "s": "Claudia kimin hâkimiyetindedir?",
+     "kural": "Manus’suz evlilik kadını kendi ailesinde bırakır.",
+     "uygula": "Claudia’nın babası sağdır.",
+     "sonuc": "Babasının; alieni iuris’tir.",
+     "dikkat": "Babası ölmüş olsaydı sui iuris olurdu."
+    },
+    {
+     "s": "Cornelia kimin hâkimiyetindedir?",
+     "kural": "Manus kadını kocanın ailesine geçirir (capitis deminutio minima).",
+     "uygula": "Cornelia’nın sui iuris kocası sağdır.",
+     "sonuc": "Kocasının; alieni iuris’tir.",
+     "dikkat": "Gerekçeye babayı yazma."
+    },
+    {
+     "s": "Aemilia babasına döner mi?",
+     "kural": "Manus sahibi koca ölünce kadın sui iuris olur.",
+     "uygula": "Aemilia’nın babasıyla bağı evlenirken kopmuştur.",
+     "sonuc": "Dönmez; sui iuris’tir.",
+     "dikkat": "Sui iuris kadın olduğu için vasisi olur."
+    }
+   ],
+   "akil": "Manus yoksa babaya, varsa kocaya bak."
+  },
+  {
+   "id": "h12",
+   "yeni": 1,
+   "tur": "okul",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Davus, Syrus, Marcellus, Valerius",
+   "b": "b2",
+   "baslik": "İki azatlı, bir esir, bir sürgün",
+   "olay": "Davus praetor önünde vindicta ile, Syrus dostlar önünde azat edilmiştir. Marcellus savaşta esir düşmüştür ve hâlâ düşman elindedir. Valerius deportatio ile adaya sürülmüştür.",
+   "sorular": [
+    {
+     "s": "Davus ile Syrus’un durumu neden farklıdır?",
+     "kural": "Ius civile azadı hürriyet ve vatandaşlık verir; praetor korumalı azat vatandaşlık vermez.",
+     "uygula": "Vindicta ius civile yoludur, inter amicos değildir.",
+     "sonuc": "Davus hür ve vatandaştır; Syrus hürdür ama vatandaş değildir.",
+     "dikkat": "Syrus’ta “hür yaşar, köle ölür” cümlesini yaz."
+    },
+    {
+     "s": "Marcellus’un hak ehliyeti var mıdır?",
+     "kural": "Esaret capitis deminutio maxima’dır.",
+     "uygula": "Marcellus hâlâ düşman elindedir.",
+     "sonuc": "Yoktur; dönerse ius postliminii ile geçmişe etkili geri kazanır.",
+     "dikkat": "Esarette ölürse fictio legis Corneliae uygulanır."
+    },
+    {
+     "s": "Valerius köle olmuş mudur?",
+     "kural": "Sürgün capitis deminutio media’dır.",
+     "uygula": "Deportatio yalnız vatandaşlığı götürür.",
+     "sonuc": "Hayır; hürdür, ama vatandaş değildir. Ius gentium işlemlerini yapabilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Maxima hürriyeti, media vatandaşlığı alır."
+  },
+  {
+   "id": "h13",
+   "yeni": 1,
+   "tur": "okul",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Cenin, Lucius, Spurius",
+   "b": "b1",
+   "baslik": "Doğmamış, üç günlük, evlilik dışı",
+   "olay": "Mirasçı atanmış çocuk henüz doğmamıştır. Üç günlük Lucius’un babası doğumundan önce ölmüştür, dedesi yoktur. 4 yaşındaki Spurius hür ve vatandaş bir anneden evlilik dışı doğmuştur.",
+   "sorular": [
+    {
+     "s": "Ceninin hak ehliyeti var mıdır?",
+     "kural": "Hak ehliyeti sağ ve tam doğumla başlar.",
+     "uygula": "Çocuk henüz doğmamıştır.",
+     "sonuc": "Yoktur; ama çıkarı söz konusuysa doğmuş sayılır (nasciturus).",
+     "dikkat": "Miras payı sağ doğması şartıyla korunur."
+    },
+    {
+     "s": "Lucius’un hak ehliyeti var mıdır?",
+     "kural": "Hür, Romalı ve sui iuris olmak yeter; yaş aranmaz.",
+     "uygula": "Lucius’un üzerinde baba ya da dede yoktur.",
+     "sonuc": "Vardır; doğduğu anda sui iuris’tir.",
+     "dikkat": "Infans olduğu için işlemlerini vasisi yapar."
+    },
+    {
+     "s": "Spurius biyolojik babasının hâkimiyetinde midir?",
+     "kural": "Patria potestas geçerli evlilikten doğan çocuk üzerinde kurulur.",
+     "uygula": "Spurius evlilik dışı doğmuştur; annesinin de potestas’ı olmaz.",
+     "sonuc": "Değildir; sui iuris’tir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Doğduysa ve üstünde reis yoksa hakkı vardır."
+  },
+  {
+   "id": "h14",
+   "yeni": 3,
+   "kaynak": "Pratik kitabı · Olay 22, S1–S2",
+   "b": "b2",
+   "tur": "kitap",
+   "baslik": "Azatlı kimdir, nasıl azat edilir?",
+   "olay": "Marcus’un oğluna hitabeti, Marcus’un Yunan azatlısı Celeus öğretecektir.",
+   "sorular": [
+    {
+     "s": "Azatlı ile köle arasındaki fark nedir? Azat yolları ve sonuçları nelerdir?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Azatlı (libertinus)",
+       "Köle"
+      ],
+      "sat": [
+       [
+        "Hak ehliyeti",
+        "Var, ama kısıtlı",
+        "Yok"
+       ],
+       [
+        "Eski efendisi",
+        "Patronus: miras ve nafaka bağı",
+        "Maliki"
+       ],
+       [
+        "Kazandığı",
+        "Kendisinin",
+        "Efendinin"
+       ]
+      ]
+     },
+     "cevap": [
+      "**Ius civile azadı** (değnekle, sayımla, vasiyetnameyle, kilisede): hürriyet ve **vatandaşlık**.",
+      "**Praetor korumalı azat** (dostlar önünde, mektupla, sofrada): vatandaş olmaz, praetor hür yaşamasını korur.",
+      "Iustinianus iki tür arasındaki farkı kaldırdı."
+     ]
+    }
+   ],
+   "akil": "Terk azat değildir: status değişmez."
+  },
+  {
+   "id": "h15",
+   "yeni": 3,
+   "kaynak": "Pratik kitabı · Olay 41, S4–S6 (kitapta cevapsız)",
+   "b": "b10",
+   "tur": "kitap",
+   "baslik": "İtibarını yitiren oğul, manus’taki anne",
+   "olay": "Emancipatio ile çıkmış Mancinus’un sui iuris kardeşi Proculus hırsızlıktan mahkûm olur; babası resimdeki yüzünü “itibarını yitirdi” diye kazır. Anneleri, kocasının manus’u altındadır.",
+   "sorular": [
+    {
+     "s": "İtibar kaybı hukuken ne demektir?",
+     "dikkat": "",
+     "kural": "Infamia, itibarın hukuken yitirilmesidir; hırsızlık gibi davalarda mahkûmiyetle kendiliğinden doğar.",
+     "uygula": "Proculus hırsızlıktan mahkûm olmuştur.",
+     "sonuc": "Infamis olur: görev alamaz, dava açamaz, başkasını temsil edemez, tanık olamaz. Hak ehliyeti daralır."
+    },
+    {
+     "s": "Annenin hak ve fiil ehliyeti var mı?",
+     "dikkat": "Kitap bu soruları cevaplamıyor; infamia kısmı ders notundan.",
+     "kural": "Manus altına giren kadın alieni iuris olur.",
+     "uygula": "Anne, kocası Verus’un manus’u altındadır.",
+     "sonuc": "Hak ehliyeti yoktur; kazandığı kocasınındır. Fiil ehliyetinin ayrıntısı 2. dönem konusudur."
+    }
+   ],
+   "akil": "Infamia ehliyeti gölgeler, manus kapatır."
+  },
+  {
+   "id": "h16",
+   "yeni": 3,
+   "kaynak": "Marmara · yıllık final havuzu · soru 18",
+   "b": "b2",
+   "tur": "cikmis",
+   "baslik": "Actio noxalis: beş cümle",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Actio noxalis hakkında hangileri doğrudur?",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Cümle",
+       "Doğru mu?"
+      ],
+      "sat": [
+       [
+        "Kölenin haksız fiilinden doğar",
+        "Doğru"
+       ],
+       [
+        "Bizzat köleye karşı açılabilir",
+        "Yanlış: dava efendiye açılır"
+       ],
+       [
+        "Aile evladının haksız fiili için de açılabilir",
+        "Doğru"
+       ],
+       [
+        "Efendinin köleyi teslimden başka yolu yoktur",
+        "Yanlış: cezayı da ödeyebilir"
+       ],
+       [
+        "Efendinin kusuru gerekir",
+        "Yanlış: aranmaz"
+       ]
+      ]
+     },
+     "cevap": [
+      "Cevap: **I ve III**. Dosyada resmî anahtar işareti yok; cevap ders notu ve pratik kitabına göre verildi."
+     ]
+    }
+   ],
+   "akil": "Öde ya da teslim et."
+  },
+  {
+   "id": "h17",
+   "yeni": 3,
+   "kaynak": "Marmara · yıllık final havuzu · soru 8",
+   "b": "b1",
+   "tur": "cikmis",
+   "baslik": "Hak ehliyetinde yanlış cümle",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Hangisi yanlıştır? Kadınların hak ehliyeti olamaz · Latinlerinki sınırlıdır · Azatlıların vardır · Kölelerin yoktur · Aile evlatlarının yoktur",
+     "dikkat": "",
+     "kural": "Hak ehliyeti için hür, Romalı ve sui iuris olmak gerekir; cinsiyet şart değildir.",
+     "uygula": "Kadın sui iuris olabilir. Köle ve aile evladı ehliyetsizdir, Latin’in ehliyeti sınırlıdır, azatlınınki vardır.",
+     "sonuc": "Yanlış olan ilk cümledir."
+    }
+   ],
+   "akil": "Cinsiyet fiil ehliyetini etkiler, hak ehliyetini değil."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t3",
+   "kaynak": "Ara Sınav 25.01.2024 · S5",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Sui iuris bir kadın evlenirse hukuki durumu ne olur?",
+   "c": [
+    {
+     "x": "Evlenmekle [[kendiliğinden kocanın manus’una girer]] ve hak ehliyetini kaybeder. Bunu önlemek için evlenirken yılda üç gece dışarıda kalacağını bildirmesi gerekir.",
+     "d": false,
+     "n": "Evlenme ipso iure manus doğurmaz."
+    },
+    {
+     "x": "Sui iuris kalır ve kocası [[onun vasisi olur]]; işlemlerini kocasının auctoritas’ıyla yapar. Manus ancak confarreatio, coemptio ya da usus ile kurulur.",
+     "d": false,
+     "n": "Koca kendiliğinden vasi olmaz; vasi vesayet sırasına göre belirlenir."
+    },
+    {
+     "x": "Manus kurulmadıkça sui iuris kalır ve hak ehliyetini korur. Manus confarreatio, coemptio ya da usus ile doğar. İşlemlerinde vasinin auctoritas’ı aranır.",
+     "d": true,
+     "n": "Evlilik–manus ayrımı ve vesayet birlikte."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Pratik notu · Olay 18",
+   "b": "b1",
+   "zor": 2,
+   "olay": "26 yaşındaki, peculium sahibi alieni iuris Marcus, babası pater familias Verus’un hâkimiyetindedir. Efendisi Severus’un talimatıyla hareket eden 30 yaşındaki köle Indus’a, dükkânda sandalet satar; bedel iki gün sonra ödenecektir.",
+   "s": "Indus bedeli ödemezse alacağı kim, kime karşı dava eder?",
+   "c": [
+    {
+     "x": "Marcus, Indus’a karşı dava eder. Satışı kendisi yapmış ve [[fiil ehliyeti tam olduğundan alacak kendisinde doğmuştur]]; Indus da sözleşmenin öteki tarafıdır.",
+     "d": false,
+     "n": "Aile evladının kazandığı hak pater familias’ındır; köleye de dava açılamaz."
+    },
+    {
+     "x": "Verus, Severus’a karşı munzam dava açar. Marcus’un kazandığı alacak aile reisi Verus’undur; Indus’un borcu tabii borçtur ve efendisinin talimatıyla doğmuştur.",
+     "d": true,
+     "n": "Alacaklı aile reisi, sorumlu talimat veren efendi."
+    },
+    {
+     "x": "Verus, Severus’a karşı [[actio noxalis açar]]. Köle bedeli ödemeyerek zarar vermiştir; efendi ya bedeli öder ya da köleyi Verus’a teslim ederek kurtulur.",
+     "d": false,
+     "n": "Actio noxalis haksız fiil içindir; borcun ödenmemesi sözleşme sorunudur."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 2, S10",
+   "b": "b2",
+   "zor": 1,
+   "olay": "Ulpianus’un kölesi Gannicus, tartıştığı Romalı Nasidius’u yaralar.",
+   "s": "Nasidius’un davası nedir?",
+   "c": [
+    {
+     "x": "Efendi Ulpianus’a karşı actio noxalis açar. Yaralama haksız fiildir; Ulpianus ya cezayı öder ya da köleyi Nasidius’a teslim eder.",
+     "d": true,
+     "n": "Haksız fiil + efendi + iki seçenek."
+    },
+    {
+     "x": "Efendi Ulpianus’a karşı [[actio de peculio]] açar. Yaralama haksız fiildir; Ulpianus köleye ayırdığı peculium miktarınca sorumludur, fazlasını ödemez.",
+     "d": false,
+     "n": "Actio de peculio kölenin hukuki işlemleri içindir."
+    },
+    {
+     "x": "Köle [[Gannicus’a karşı]] doğrudan haksız fiil davası açar. Köle insan olduğu için yaptığı fiilden kendisi sorumludur; Ulpianus ancak talimat vermişse öder.",
+     "d": false,
+     "n": "Köleye dava açılamaz; dava efendiye yöneltilir."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kölelik",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Kölelik hakkında yazılan cümlelerden hangisi yanlıştır?",
+   "c": [
+    {
+     "x": "Köle malik ya da alacaklı olamaz, ama efendisi için kazanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Efendi köleyi terk ederse köle hür olmaz; ele geçiren maliki olur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Babası hür olan çocuk, anası köle olsa da hür doğar.",
+     "d": true,
+     "n": "Hürlük anaya göre belirlenir: ana köleyse çocuk köledir. Ana hamilelikte bir an hür olduysa çocuk hür doğar."
+    },
+    {
+     "x": "Praetor hukukuna göre azat edilen köle hür yaşar, köle ölür.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hak ehliyeti",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Klasik dönemde hangileri özel hukukta hak ehliyetine sahiptir?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "İkisi de hür, vatandaş ve sui iuris’tir. II alieni iuris’tir: kamu haklarını kullanır ama malvarlığı olmaz."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Babası ölmüş, bir yaşındaki Romalı çocuk",
+    "Babası hayatta olan 50 yaşındaki consul",
+    "Manus altında olmayan, babası ölmüş Romalı evli kadın"
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Esaret",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Roma vatandaşı Titus savaşta esir düşer. İki yıl sonra kaçıp Roma’ya döner.",
+   "s": "Titus’un hakları ne olur?",
+   "c": [
+    {
+     "x": "Titus esir düşünce köle olmuş ve bütün statuslarını yitirmiştir. Roma’ya dönse de [[ancak azat edilirse]] yeniden hür ve vatandaş olur; eski malları mirasçılarına kalır.",
+     "d": false,
+     "n": "Ius postliminii sayesinde dönen Romalı haklarına azat gerekmeden kavuşur."
+    },
+    {
+     "x": "Titus ius postliminii ile haklarını geçmişe etkili olarak geri kazanır; hiç esir düşmemiş gibi olur. İki istisna vardır: evliliği ve zilyetlikleri kendiliğinden geri gelmez.",
+     "d": true,
+     "n": "Tam puan: kurumun adı, geçmişe etki ve iki istisna."
+    },
+    {
+     "x": "Titus ius postliminii ile haklarına kavuşur. Bu hak geçmişe etkili olduğu için [[evliliği ve zilyetlikleri de]] hiç kesilmemiş sayılır; ayrıca bir işlem yapması gerekmez.",
+     "d": false,
+     "n": "Evlilik ve zilyetlik istisnadır, kendiliğinden geri gelmez."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Aemilia",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Aemilia, sui iuris bir Romalıyla manus’lu evlenmiştir. Kocası ölmüştür; babası hayattadır.",
+   "s": "Aemilia bugün kimin hâkimiyetindedir?",
+   "c": [
+    {
+     "x": "Aemilia kocasının ölümüyle [[babasının hâkimiyetine döner]]; çünkü manus yalnız evlilik süresince geçerlidir. Babası hayatta olduğu için yeniden alieni iuris sayılır.",
+     "d": false,
+     "n": "Manus kurulurken babayla bağ kesin olarak kopar; kocanın ölümü onu canlandırmaz."
+    },
+    {
+     "x": "Aemilia manus’a girince babasının ailesinden çıkmıştır. Manus sahibi kocası ölünce kimsenin hâkimiyetinde kalmaz ve sui iuris olur; kadın olduğu için vasisi bulunur.",
+     "d": true,
+     "n": "Tam cevap: bağın kopması, kocanın ölümü ve vesayet."
+    },
+    {
+     "x": "Aemilia manus’lu evlendiği için kocasının ailesinde kalır. Kocası öldükten sonra da [[alieni iuris olmaya devam eder]]; hâkimiyet kocanın en yakın erkek hısmına geçer.",
+     "d": false,
+     "n": "Hâkimiyet hısma geçmez; kocanın üzerinde başka bir reis de yoktur."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 1,
+   "tip": "degis",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Publius",
+   "b": "b8",
+   "zor": 2,
+   "olay": "20 yaşındaki Publius’un babası ölmüştür, dedesi hayattadır.",
+   "s": "Temel olayda sonuç: Publius dedesinin hâkimiyetinde, alieni iuris. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Dedesi de ölmüş olsaydı",
+     "d": true,
+     "n": "Değişir: üzerinde kimse kalmaz, sui iuris olur."
+    },
+    {
+     "x": "Publius 50 yaşında ve consul olsaydı",
+     "d": false,
+     "n": "Değişmez: yaş ve görev patria potestas’ı bitirmez."
+    },
+    {
+     "x": "Dedesi onu emancipatio ile çıkarmış olsaydı",
+     "d": true,
+     "n": "Değişir: dedesi sağ olsa da sui iuris olur."
+    },
+    {
+     "x": "Publius evlenmiş olsaydı",
+     "d": false,
+     "n": "Değişmez: evlenmek erkeği hâkimiyetten çıkarmaz."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 1,
+   "tip": "test",
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026)",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Olaylar MS 150’de Roma’da geçer.",
+   "s": "Aşağıdakilerden hangisi sui iuris bir Roma vatandaşıdır?",
+   "c": [
+    {
+     "x": "Manus’suz evli, babası hayatta olan Claudia",
+     "d": false,
+     "n": "Babasının hâkimiyetinde kalır."
+    },
+    {
+     "x": "20 yıldır Roma’da yaşayan yabancı Dionysios",
+     "d": false,
+     "n": "İkamet vatandaşlık kazandırmaz; 212 fermanı henüz yoktur."
+    },
+    {
+     "x": "Babası hayatta, emancipatio ile çıkarılmış Sextus",
+     "d": true,
+     "n": "Doğru: hâkimiyet bitmiştir, babanın sağ olması önemsizdir."
+    },
+    {
+     "x": "Geçen yıl adrogatio ile evlat edinilen Aulus",
+     "d": false,
+     "n": "Yeni reisin hâkimiyetine girmiştir."
+    },
+    {
+     "x": "Dostlar önünde azat edilen Syrus",
+     "d": false,
+     "n": "Hürdür, ama vatandaş değildir."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Gnaeus",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Asker Gnaeus’un paterfamilias’ı hayattadır. Gnaeus ganimet ve maaşıyla bir köle satın almıştır.",
+   "s": "Gnaeus’un hak ehliyeti ve kölenin durumu nedir?",
+   "c": [
+    {
+     "x": "Gnaeus askerlikte mal edinebildiğine göre [[sui iuris olmuş, tam hak ehliyeti kazanmıştır]]. Köle onundur; bundan sonra kazandığı her şey de kendi malvarlığına girer.",
+     "d": false,
+     "n": "Peculium castrense aile durumunu değiştirmez."
+    },
+    {
+     "x": "Gnaeus alieni iuris’tir; köle peculium castrense’ye girer. Bu mallar üzerinde vasiyetle bile tasarruf eder, ama öbür kazançları paterfamilias’ındır; tam hak ehliyeti yoktur.",
+     "d": true,
+     "n": "Tam cevap: aile durumu, peculium’un adı ve sınırı."
+    },
+    {
+     "x": "Gnaeus alieni iuris’tir ve hiçbir malı olamaz. Köle peculium profecticium’a girer; [[paterfamilias köleyi istediği gibi satar]], Gnaeus’un bunda hiçbir söz hakkı yoktur.",
+     "d": false,
+     "n": "Askerlikte kazanılan castrense’dir; üzerinde evlat tasarruf eder."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. final · 04.06.2015 · D/Y 16–21’den",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Hak ehliyeti hakkında yazılanlardan hangisi yanlıştır?",
+   "c": [
+    {
+     "x": "Başka devletin vatandaşı olan Romalı vatandaşlığını yitirir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hak ehliyeti için hür, Romalı ve erkek olmak gerekir.",
+     "d": true,
+     "n": "Üçüncü şart sui iuris olmaktır; cinsiyet aranmaz."
+    },
+    {
+     "x": "Vedia davasını kaybeden infamis olur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Vindicta, ius civile’nin tanıdığı bir azat yoludur.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t17",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · iki ayrı sınavda",
+   "b": "b10",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangisi hak ehliyetini sınırlayan hallerden değildir?",
+   "c": [
+    {
+     "x": "Din",
+     "d": false,
+     "n": "Hristiyanlıktan sonra Yahudi ve putperestlerin hakları daraldı."
+    },
+    {
+     "x": "Infamia",
+     "d": false,
+     "n": "Görev, temsil ve tanıklık yasağı getirir."
+    },
+    {
+     "x": "Azatlılık",
+     "d": false,
+     "n": "Makam yasağı ve patronus’un hakları vardır."
+    },
+    {
+     "x": "Savurganlık",
+     "d": true,
+     "n": "Prodigus’un hak ehliyeti tamdır; daralan işlem ehliyetidir."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t18",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · aile ve manus soruları",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Sui iuris Tullia evlenir; manus kurulmaz.",
+   "s": "Temel hâlde Tullia sui iuris kalır, malı kendisinindir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Eşler coemptio yapar.",
+     "d": true,
+     "n": "Manus kurulur: alieni iuris olur, malı kocaya geçer."
+    },
+    {
+     "x": "Tullia bir yıl boyunca evden hiç ayrılmaz.",
+     "d": true,
+     "n": "Usus ile manus doğar."
+    },
+    {
+     "x": "Tullia boşanır.",
+     "d": false,
+     "n": "Yine sui iuris; manus hiç kurulmamıştı."
+    },
+    {
+     "x": "Evlenmede tanık ve resmî memur yoktur.",
+     "d": false,
+     "n": "Evlilik geçerli; Roma’da şekil aranmaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t19",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · kundakçı köle sorusundan",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(A)’nın kölesi (B)’nin evini yakar. (A) bunu öğrenince köleyi hemen (E)’ye satıp devreder.",
+   "s": "(B) kime dava açar, sonucu ne olur?",
+   "c": [
+    {
+     "x": "(A)’ya açar; fiil sırasında efendi oydu. [[Köleyi artık teslim edemeyeceği için]] zararın tamamını, peculium’la sınırlı olmadan öder.",
+     "d": false,
+     "n": "Noxal sorumluluk köleyi izler; satılınca yeni efendiye geçer."
+    },
+    {
+     "x": "(E)’ye actio noxalis açar; sorumluluk köleyle birlikte yeni efendiye geçer. (E) ya zararı bütünüyle öder ya da köleyi (B)’ye teslim edip kurtulur.",
+     "d": true,
+     "n": "Davalı ve iki seçenek tam."
+    },
+    {
+     "x": "(E)’ye açar; ama sorumluluk [[kölenin peculium’u kadardır]], bu yüzden (E) yalnız o tutarı öder, kalan zarar kölenin tabii borcu olur.",
+     "d": false,
+     "n": "Peculium haksız fiilde değil, sözleşme borcunda ölçüdür."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S5",
+   "b": "b1",
+   "on": "Alieni iuris Andronicus’un hak ehliyeti var mı?",
+   "arka": [
+    "Yok; başkasının hâkimiyetindedir.",
+    "Gerekenler: hür, Roma vatandaşı, sui iuris."
+   ],
+   "hatirla": "L-C-F"
+  },
+  {
+   "id": "k6",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S10",
+   "b": "b2",
+   "on": "Köle birini yaraladı: dava?",
+   "arka": [
+    "Efendiye actio noxalis.",
+    "Efendi cezayı öder ya da köleyi teslim eder."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S5",
+   "b": "b4",
+   "on": "Kadın evlenince kocanın egemenliğine girer mi?",
+   "arka": [
+    "Kendiliğinden girmez.",
+    "Confarreatio, coemptio ya da usus gerekir; usus üç geceyle kesilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S5",
+   "b": "b4",
+   "on": "Kadının vesayetten kurtulması?",
+   "arka": [
+    "3 çocuklu doğuştan hür, 4 çocuklu azatlı.",
+    "Sonra vesayet tamamen kalktı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 22",
+   "b": "b2",
+   "on": "İki azat türünün sonucu?",
+   "arka": [
+    "Ius civile (vindicta, censu, testamento, in ecclesia): hür ve vatandaş.",
+    "Praetor korumalı (inter amicos, per epistulam, per mensam): hür yaşar, köle ölür."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "not",
+   "kaynak": "Ders notu · Genel tekrar 11",
+   "b": "b2",
+   "on": "Capitis deminutio maxima, media, minima?",
+   "arka": [
+    "Hürriyet · vatandaşlık · aile durumu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · §10",
+   "b": "b2",
+   "on": "Fictio legis Corneliae?",
+   "arka": [
+    "Esarette ölen, esir düştüğü anda hür ölmüş sayılır.",
+    "Vasiyetnamesi geçerli kalır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b2",
+   "on": "Kölenin borcu ve haksız fiili: azattan sonra ne olur?",
+   "arka": [
+    "Sözleşme borcu tabii borçtur; azattan sonra da dava edilemez",
+    "Haksız fiilde dava azatlının kendisine açılır (actio noxalis kişiyi izler)"
+   ],
+   "hatirla": "Borç uyur, suç peşinden gelir."
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ara Sınav 25.01.2024 · S5",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Sui iuris kadın tarlasını devrediyor; aynı kadın bağış alıyor. Vasi gerekir mi?",
+   "arka": [
+    "Tarla (res mancipi) devri: **auctoritas gerekir**.",
+    "Bağış alma: gerekmez, yalnız kazanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Hak ehliyeti",
+   "b": "b1",
+   "tur": "not",
+   "on": "Nasciturus kuralı nedir?",
+   "arka": [
+    "Cenin, **çıkarı söz konusuysa** doğmuş sayılır.",
+    "Şart: sağ ve tam doğum.",
+    "Haklarını curator ventris korur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k23",
+   "yeni": 1,
+   "kaynak": "Ders notu · Manus",
+   "b": "b4",
+   "tur": "not",
+   "on": "Manus’u kuran üç yol?",
+   "arka": [
+    "**Confarreatio**: dinî tören",
+    "**Coemptio**: sembolik satış",
+    "**Usus**: bir yıl birlikte yaşama; üç gece dışarıda kalınca kesilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k24",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Publius, Servius",
+   "b": "b8",
+   "tur": "okul",
+   "on": "Baba ölmüş, dede sağ: torun sui iuris mi?",
+   "arka": [
+    "**Hayır**, dedesinin hâkimiyetindedir.",
+    "Dede ölmüş, baba sağsa: babasının.",
+    "İkisi de ölmüşse sui iuris."
+   ],
+   "hatirla": "Önce dedeye bak."
+  },
+  {
+   "id": "k25",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Aemilia",
+   "b": "b4",
+   "tur": "okul",
+   "on": "Manus’lu evli kadının kocası ölürse?",
+   "arka": [
+    "**Sui iuris** olur.",
+    "Babasına dönmez; bağ evlenirken kopmuştur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Davus, Syrus",
+   "b": "b2",
+   "tur": "okul",
+   "on": "Vindicta ile azat ile dostlar önünde azat arasındaki fark?",
+   "arka": [
+    "Vindicta: hür **ve vatandaş**.",
+    "Inter amicos: hür, ama **vatandaş değil**; vasiyetname yapamaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Marcellus, Valerius",
+   "b": "b2",
+   "tur": "okul",
+   "on": "Esir düşen ile sürgün edilen Romalının farkı?",
+   "arka": [
+    "Esir: **maxima**, hürriyet de gider; dönerse ius postliminii.",
+    "Sürgün: **media**, hür kalır, vatandaşlık gider."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Dionysios",
+   "b": "b1",
+   "tur": "okul",
+   "on": "Yabancı, 20 yıl Roma’da yaşayınca vatandaş olur mu?",
+   "arka": [
+    "**Hayır.** Yollar: doğum, ius civile’ye uygun azat, devletin vermesi.",
+    "Herkese vatandaşlık ancak 212’de geldi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Spurius",
+   "b": "b1",
+   "tur": "okul",
+   "on": "Evlilik dışı çocuk kimin hâkimiyetinde?",
+   "arka": [
+    "Kimsenin: **sui iuris**’tir.",
+    "Hukuken babası yoktur, ananın potestas’ı olmaz.",
+    "Hürlük ve vatandaşlıkta annesini izler."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Sextus, Aulus",
+   "b": "b8",
+   "tur": "okul",
+   "on": "Emancipatio ile adrogatio hak ehliyetini nasıl etkiler?",
+   "arka": [
+    "Emancipatio **kazandırır**: alieni iuris, sui iuris olur.",
+    "Adrogatio **kaybettirir**: sui iuris, alieni iuris olur; malı da geçer.",
+    "İkisi de capitis deminutio minima."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "yeni": 1,
+   "kaynak": "Okul Pratiği · Kişiler hukuku (28.12.2026) · Rubria",
+   "b": "b8",
+   "tur": "okul",
+   "on": "Babası sağ olan Vesta rahibesi alieni iuris mi?",
+   "arka": [
+    "**Hayır**, seçilince patria potestas’tan çıkar: sui iuris.",
+    "Kadın vesayetine de girmez."
+   ],
+   "hatirla": "Dayanak Gai. 1,130 ve 1,145; ders notunda yok."
+  },
+  {
+   "id": "k32",
+   "yeni": 3,
+   "kaynak": "Marmara final · 10.06.2019 · 2. öğretim",
+   "b": "b1",
+   "tur": "cikmis",
+   "on": "23 yaşındaki hür, Romalı, sui iuris Amulius’un hak ehliyeti var mı?",
+   "arka": [
+    "**Vardır**: üç şart tam, yaş önemsiz",
+    "Yaşı yalnız işlem ehliyetinde (2. dönem) sorun olur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. final · 04.06.2015 · D/Y 28",
+   "b": "b8",
+   "tur": "cikmis",
+   "on": "Alieni iuris consul olabilir mi?",
+   "arka": [
+    "**Olabilir**; aile durumu kamu haklarını etkilemez"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k34",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · ikinci set 19",
+   "b": "b8",
+   "tur": "cikmis",
+   "on": "Boşanan kadın kendiliğinden sui iuris olur mu?",
+   "arka": [
+    "**Hayır.** Manus varsa ayrıca kaldırılır; yoksa babasının hâkimiyetindedir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k35",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · hak ehliyeti",
+   "b": "b1",
+   "tur": "cikmis",
+   "on": "Hangi status yoktur: libertatis, civitatis, familiae, hominum?",
+   "arka": [
+    "**Status hominum** diye bir şart yoktur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "yeni": 3,
+   "kaynak": "İstanbul Ü. soru havuzu · evlenme engelleri",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Roma’da birden çok eşle evlilik var mıydı?",
+   "arka": [
+    "**Hayır**; çift evlilik evlenme engelidir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k37",
+   "yeni": 3,
+   "kaynak": "Ders notu · Infamia",
+   "b": "b10",
+   "tur": "not",
+   "on": "Infamia hangi davalarla kendiliğinden doğar?",
+   "arka": [
+    "**Actiones famosae**: hırsızlık, yağma, hakaret, vekâlet, vedia mahkûmiyeti"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k38",
+   "yeni": 3,
+   "kaynak": "Ders notu · Topluluklar",
+   "b": "b10",
+   "tur": "not",
+   "on": "Roma tüzel kişiliği biliyor muydu?",
+   "arka": [
+    "Topluluğun borcu üyenin borcu sayılmazdı, ama **tüzel kişilik kavramı kurulmadı**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k39",
+   "yeni": 3,
+   "kaynak": "Ders notu · Kolonluk",
+   "b": "b10",
+   "tur": "not",
+   "on": "Colonus köleden nasıl ayrılır?",
+   "arka": [
+    "Hukuken **hürdür**, evlenir, malı olur; ama toprağa bağlıdır, onunla devredilir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k40",
+   "yeni": 3,
+   "kaynak": "Ders notu · Doğum",
+   "b": "b9",
+   "tur": "not",
+   "on": "Postumus kimdir?",
+   "arka": [
+    "Babasının ölümünden **sonra** doğan çocuk; mirasçı olur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k41",
+   "yeni": 3,
+   "kaynak": "Ders notu · Azat kanunları",
+   "b": "b2",
+   "tur": "not",
+   "on": "Lex Fufia Caninia ile lex Aelia Sentia neyi sınırlar?",
+   "arka": [
+    "**Fufia Caninia**: vasiyetnameyle azat edilecek köle sayısını",
+    "**Aelia Sentia**: yaşı (efendi 20, köle 30) ve alacaklıdan kaçırmayı"
+   ],
+   "hatirla": ""
+  }
+ ]
+}

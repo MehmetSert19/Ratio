@@ -1,0 +1,1926 @@
+{
+ "id": "d6",
+ "no": 9,
+ "ad": "Usucapio ve Publiciana: malik olmayandan aldın, şimdi ne olacak?",
+ "alt": "Malik olmayandan ya da yanlış yolla mal alan kişinin durumunu beş şart ve üç dava adımıyla çözebileceksin.",
+ "dk": 50,
+ "agirlik": 3,
+ "konular": [
+  20
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Temiz alıcı, kirli mal",
+   "x": "Lentulus gümüş vazoyu parasıyla, dürüstçe satın aldı. İki yıl vitrininde tuttu. Bir gün biri dükkâna giriyor: “Bu benim çalınan vazom.” Lentulus haklı olarak soruyor: iyi niyetliydim, süre de fazlasıyla doldu, daha ne eksik? Roma’nın cevabı onu yıkıyor. Eksik olan, Lentulus’ta değil vazoda. Ne olabilir?",
+   "c": "Vazo res furtiva’dır; res habilis şartı yoktur, iyi niyet ve süre bunu gideremez."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Malik olmayandan alan ne yapar?",
+   "adim": [
+    {
+     "s": "Mal elverişli mi (çalıntı değil mi)?",
+     "e": "devam",
+     "h": "Usucapio yok, Publiciana yok; satıcıya actio empti"
+    },
+    {
+     "s": "Sebep, iyi niyet, zilyetlik var mı?",
+     "e": "devam",
+     "h": "Kazanamaz"
+    },
+    {
+     "s": "Süre doldu mu?",
+     "e": "Malik oldu: rei vindicatio",
+     "h": "devam"
+    },
+    {
+     "s": "Mal başkasının eline mi geçti?",
+     "e": "Actio Publiciana (satan dışındaki malike karşı işlemez); taşınırda ayrıca utrubi",
+     "h": "Süreyi bekler"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "dy",
+    "s": "Roma’da bir taşınırı iyi niyetle, haklı sebeple bir yıl elinde tutan kişi malik olabilir.",
+    "d": true,
+    "x": "Klasik dönemde taşınırda süre 1, taşınmazda 2 yıldır.",
+    "b": "b3"
+   },
+   {
+    "id": "w2",
+    "t": "sec",
+    "s": "Çalıntı vazoyu bilmeden aldın, 10 yıl geçti. Vazo?",
+    "o": [
+     "Süre dolduğu için senin",
+     "İyi niyetli olduğun için senin",
+     "Hâlâ eski malikin",
+     "Praetorun"
+    ],
+    "a": 2,
+    "x": "Çalıntı mal zamanaşımıyla kazanılmaz; iyi niyet bunu düzeltmez.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "dy",
+    "s": "Malı aldıktan üç hafta sonra satıcının malik olmadığını öğrenirsen zamanaşımı durur.",
+    "d": false,
+    "x": "İyi niyet yalnız başlangıçta aranır: sonradan gelen kötü niyet zarar vermez.",
+    "b": "b3"
+   },
+   {
+    "id": "w4",
+    "t": "esle",
+    "s": "Şartı sorusuyla eşleştir",
+    "c": [
+     [
+      "Res habilis",
+      "Mal elverişli mi?"
+     ],
+     [
+      "Titulus",
+      "Neden aldın?"
+     ],
+     [
+      "Bona fides",
+      "Biliyor muydun?"
+     ],
+     [
+      "Tempus",
+      "Ne kadar tuttun?"
+     ]
+    ],
+    "x": "Beşinci şart possessio: kendi mülkün gibi tuttun mu?",
+    "b": "b1"
+   },
+   {
+    "id": "w5",
+    "t": "sec",
+    "s": "Süre dolmadan mal elinden alındı. Malik değilsin. Praetor ne yapar?",
+    "o": [
+     "Hiçbir şey",
+     "Süre dolmuş sayan bir dava verir",
+     "Malı devlete geçirir",
+     "Satışı iptal eder"
+    ],
+    "a": 1,
+    "x": "Actio Publiciana farazi davadır: sürenin dolduğu varsayılır.",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "sira",
+    "s": "Satıcı malı geri aldı, alıcı dava açtı. Sırala",
+    "o": [
+     "actio Publiciana",
+     "exceptio iusti dominii",
+     "replicatio rei venditae et traditae",
+     "Alıcı kazanır"
+    ],
+    "x": "Dava, defi, karşı defi, sonuç.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "fazla",
+    "s": "Hangisi ötekilerden farklı?",
+    "o": [
+     "Hırsız",
+     "Kiracı",
+     "Emanetçi",
+     "Satın alan iyi niyetli kişi"
+    ],
+    "a": 3,
+    "x": "Yalnız o usucapio yolundadır. Kiracı ve emanetçi detentor’dur; hırsız ise zilyettir ama haklı sebebi ve iyi niyeti yoktur.",
+    "b": "b1"
+   },
+   {
+    "id": "w8",
+    "t": "bosluk",
+    "s": "Praetorun zilyetliği koruyan emrine ____ denir.",
+    "a": "interdictum",
+    "o": [
+     "interdictum",
+     "replicatio",
+     "titulus"
+    ],
+    "x": "Taşınırda adı interdictum utrubi: son bir yılda malı daha uzun tutan kazanır.",
+    "b": "b6"
+   },
+   {
+    "id": "w9",
+    "t": "sec",
+    "s": "Mirasçı, babasının evindeki ödünç kitabı babasının sanıp sattı. Hırsızlık mı?",
+    "o": [
+     "Evet, başkasının malını sattı",
+     "Hayır, bilmiyordu",
+     "Yalnız pahalıysa"
+    ],
+    "a": 1,
+    "x": "Malı terekeden sanan hırsızlık işlemez; mal çalıntı sayılmaz ve usucapio işler.",
+    "b": "b2"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Usucapio neye yarar? Beş şart",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Usucapio, malik olmayandan iyi niyetle edineni ya da res mancipi’yi traditio ile alanı belli süre sonunda ius civile maliki yapar.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "İki açığı kapatır: **devreden malik değildi** ya da **devir şekli eksikti** (res mancipi + traditio). Kazanma **aslen**dir. Amaç, iyi niyetli alıcıyı “devreden malik mi?” araştırmasından kurtarmak ve **ticaret güvenliğini** sağlamaktır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Şart",
+      "İçeriği",
+      "Dikkat"
+     ],
+     "sat": [
+      [
+       "**Res habilis**",
+       "Elverişli mal",
+       "Kamu malı, dinî mal, hür insan, **çalıntı** ve zorla alınan mal olmaz"
+      ],
+      [
+       "**Titulus** (iusta causa)",
+       "Haklı sebep",
+       "Satış, bağışlama, ifa, alacak"
+      ],
+      [
+       "**Bona fides**",
+       "Devredenin malik olmadığını bilmemek",
+       "Yalnız **başlangıçta**"
+      ],
+      [
+       "**Possessio**",
+       "Kendi mülkü gibi zilyetlik",
+       "Rehinli alacaklı, gasıp, hırsız kazanamaz; kesilirse süre **baştan**"
+      ],
+      [
+       "**Tempus**",
+       "Süre",
+       "Döneme ve mala göre"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Usucapio iki yarayı kapatır",
+     "sol": "Malik olmayandan alan",
+     "sag": "Res mancipi’yi traditio ile alan",
+     "sat": [
+      [
+       "Eksik olan",
+       "Devredenin yetkisi",
+       "Devrin şekli"
+      ],
+      [
+       "O ana kadar durumu",
+       "İyi niyetli zilyet",
+       "Praetor (bonitar) maliki"
+      ],
+      [
+       "Süre dolunca",
+       "Ius civile maliki",
+       "Ius civile maliki"
+      ]
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Gai. 2.42",
+     "b": "Süreler",
+     "x": "12 Levha’ya göre taşınırda bir, taşınmazda iki yıl."
+    }
+   ],
+   "karistirma": [
+    "Usucapio’da beş şart, Publiciana’da dört şart aranır: süre eksiktir."
+   ],
+   "kanca": "R-T-B-P-T: Res, Titulus, Bona fides, Possessio, Tempus.",
+   "sinav": "Her vize döneminde soruldu: 2018, 2020, 2024 ve Okul Pratiği 1.",
+   "yokla": {
+    "q": "Usucapio hangi iki eksikliği giderir?",
+    "c": "Devredenin malik olmamasını ve res mancipi’de şekil eksikliğini."
+   },
+   "notlar": [
+    {
+     "p": "roma-pa",
+     "ad": "Usucapio"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Usucapio neden aslendir?** Yeni malik hakkını devredenden değil **kanundan** alır; bu yüzden _nemo plus iuris_ ona engel olmaz. Beş şartı bu biçimde toplayan Ortaçağ hukukçularıdır; kurum 12 Levha’dan beri bilinir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Şart",
+      "Olayda aranacak cümle"
+     ],
+     "sat": [
+      [
+       "Res habilis",
+       "“çalınmış”, “kutsal”, “kamuya ait”, “hür” sözü var mı?"
+      ],
+      [
+       "Titulus",
+       "Satış, bağış (_donandi_), ifa (_solvendi_), alacak (_credendi_)?"
+      ],
+      [
+       "Bona fides",
+       "“Malik sandığı” deniyor mu?"
+      ],
+      [
+       "Possessio",
+       "Kendisi için mi tutuyor, ara verilmiş mi?"
+      ],
+      [
+       "Tempus",
+       "Dönem + malın türü + geçen ay"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "**Stichus’un atı.** At taşınır ve çalıntı değil (Marcus onu miras sandı) · satış var · Stichus iyi niyetli · 20 ay kesintisiz tutmuş · klasikte 1 yıl gerekir. Beş şart tamam: Stichus **aslen** malik."
+    },
+    {
+     "t": "p",
+     "x": "**Titulus objektiftir**, bona fides **sübjektiftir**: ilki dışarıdan görülen sebep, ikincisi içteki inanç. Satış geçersizse titulus yoktur; iyi niyet onu tamamlamaz."
+    },
+    {
+     "t": "p",
+     "x": "Rehinli alacaklı zilyet sayılır ama malı rehin **sebebiyle** tuttuğu için kazanamaz. Kendi kendine “artık benim” demek sebebi değiştirmez."
+    },
+    {
+     "t": "p",
+     "x": "Bugünle fark: Roma’da zilyetlik bir an kesilse süre **baştan** başlar; TMK 777 zilyetliğin **bir yıl** içinde geri kazanılmasına imkân tanır."
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "ad": "Res habilis: çalıntı mal lekesi",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Çalınmış mal (res furtiva) iyi niyetli alıcı tarafından da zamanaşımıyla kazanılamaz; leke, mal malikin eline dönünce kalkar.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Yasak **12 Levha** ve **lex Atinia**’dan gelir. Yalnız hırsızı değil, **ondan iyi niyetle alanı** da bağlar. Bu yüzden res habilis, iyi niyetten **bağımsız** bir şarttır."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Mal çalıntı sayılır mı?",
+     "adim": [
+      {
+       "s": "Mal çalındı ya da zorla mı alındı?",
+       "e": "Res furtiva: usucapio yok",
+       "h": "devam"
+      },
+      {
+       "s": "Satıcı başkasına ait olduğunu bilerek mi sattı?",
+       "e": "Furtum: res furtiva",
+       "h": "devam"
+      },
+      {
+       "s": "Malı kendisinin ya da terekeden mi sandı?",
+       "e": "Çalıntı değil: usucapio işler",
+       "h": "Kural olarak çalıntı sayılır"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "2024 cevabının cümlesi: malik olmayandan alınan mal **kural olarak çalıntı sayılır**; ama devreden onu **miras malı sanıyorsa** çalıntı sayılmaz."
+    },
+    {
+     "t": "p",
+     "x": "**Arazi** çalıntı olmaz (Gai. 2.51): kötü niyetli ilk zilyetten iyi niyetle alan, araziyi zamanaşımıyla kazanabilir. İlk zilyedin kötü niyeti ikinciye zarar vermez."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "12 Levha · lex Atinia",
+     "b": "Çalıntı mal yasağı",
+     "x": "Çalınmış mal, malikinin eline dönmedikçe zamanaşımıyla kazanılmaz."
+    },
+    {
+     "m": "Gai. 2.45 ve 2.49",
+     "b": "İyi niyetli alıcı da kazanamaz",
+     "x": "Yasak, hırsızdan iyi niyetle satın alanı da kapsar."
+    },
+    {
+     "m": "Gai. 2.50",
+     "b": "İyi niyetli satıcı",
+     "x": "Başkasının taşınırını bilerek satan hırsızlık işler; malı terekeden sanan işlemez."
+    }
+   ],
+   "karistirma": [
+    "“Alıcı iyi niyetliydi, o hâlde kazandı” yanlıştır; önce malı sor, sonra kişiyi."
+   ],
+   "kanca": "Kişi temiz olabilir, mal kirliyse olmaz.",
+   "sinav": "Okul Pratiği 1 örnek olay: çalınmış gümüş vazo.",
+   "yokla": {
+    "q": "Çalıntı lekesi ne zaman kalkar?",
+    "c": "Mal malikinin eline dönünce (lex Atinia)."
+   },
+   "notlar": [
+    {
+     "p": "roma-pa",
+     "ad": "Res habilis"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Ayrım nerede?** Satıcı kötü niyetliyse mal **çalıntıdır** ve leke sonraki iyi niyetli alıcıya da yapışır. Satıcı yanılıyorsa (mirastan sandı) hırsızlık yoktur; alıcı kazanabilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Satıcının durumu",
+      "Mal",
+      "İyi niyetli alıcı"
+     ],
+     "sat": [
+      [
+       "Atı **kiralamış**, bilerek satıyor",
+       "**Kullanma hırsızlığı**: çalıntı",
+       "Kazanamaz"
+      ],
+      [
+       "Tereke malı sanıyor",
+       "Çalıntı değil",
+       "**Kazanır**"
+      ],
+      [
+       "Malı zorla almış",
+       "Elverişsiz",
+       "Kazanamaz"
+      ],
+      [
+       "Boş araziye cebirsiz girmiş",
+       "Arazi çalıntı olmaz",
+       "**Kazanır**"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "**Daphne’nin arazisi.** Quartus arazisini ihmal etti. Carus girip işledi: başkasının olduğunu bildiği için kazanamaz. Araziyi, onu malik sanan Daphne’ye sattı; Daphne 20 yıl ekti. Arazi çalıntı sayılmaz, ilk zilyedin kötü niyeti Daphne’ye geçmez: **Daphne malik**."
+    },
+    {
+     "t": "p",
+     "x": "Dinî (_sacrae_), kutsal ve kamuya ait mallar **commercium** dışıdır; hür insan hiç mal değildir. Bunlarda iyi niyet ve süre tartışılmaz bile: cevap ilk şartta biter."
+    },
+    {
+     "t": "p",
+     "x": "Kural cümlesi: “Malik olmayandan alınan mal **kural olarak** çalıntıdır.” Bu yüzden kâğıtta satıcının neyi bildiğini mutlaka yaz."
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "ad": "İyi niyet ve süre",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "İyi niyet yalnız zilyetliğin kazanıldığı anda aranır; süre klasikte 1 ve 2 yıl, Iustinianus’ta 3 ve 10/20 yıldır.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Kural: _**mala fides superveniens non nocet**_; sonradan gelen kötü niyet zarar vermez. İyi niyet, sonucun doğmasına engel olan hususu **bilmemektir**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Dönem",
+      "Taşınır",
+      "Taşınmaz"
+     ],
+     "sat": [
+      [
+       "12 Levha ve klasik",
+       "**1 yıl**",
+       "**2 yıl**"
+      ],
+      [
+       "Iustinianus",
+       "**3 yıl**",
+       "**10** yıl (aynı eyalet) / **20** yıl (farklı)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Iustinianus’ta “usucapio” adı yalnız **taşınırlar** içindir; taşınmazda ad **praescriptio longi temporis** (uzun zamanaşımı defi)."
+    },
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Okul Pratiği 1: Lentulus’un süresi",
+     "nokta": [
+      {
+       "z": "0. ay",
+       "b": "Satış ve traditio",
+       "x": "Zilyetlik başlar"
+      },
+      {
+       "z": "7. ay",
+       "b": "Köle kaçar",
+       "x": "Horatius ele geçirince zilyetlik kesilir"
+      },
+      {
+       "z": "12. ay",
+       "b": "Süre dolacaktı",
+       "x": "Taşınırda 1 yıl"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Zilyetlik yalnız niyetle de sürer: terk iradesi olmadan bir süre uzakta kalan kişi zilyetliği **kaybetmez**. Ama başkası malı ele geçirirse kesilir ve süre **baştan** başlar."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "D. 41.2.1.14",
+     "b": "Kaçak köle (Paulus)",
+     "x": "Kaçan köle, başkası ele geçirmedikçe efendisinin zilyetliğinde kalır."
+    }
+   ],
+   "karistirma": [
+    "18 ay, klasikte taşınır için yeter (1 yıl); Iustinianus’ta yetmez (3 yıl). Dönemi oku."
+   ],
+   "kanca": "1–2, sonra 3–10–20.",
+   "sinav": "2018: “Sonradan …… aranır.” 2024: birkaç hafta sonra öğrenen alıcı.",
+   "yokla": {
+    "q": "Köle klasikte ne kadar sürede kazanılır?",
+    "c": "Taşınırdır: 1 yıl."
+   },
+   "notlar": [
+    {
+     "p": "roma-pa",
+     "ad": "İyi niyet ve süre"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "İyi niyet hem **sözleşme** hem **devir** anında aranır; aradaki sürede öğrenen kişi devir anında kötü niyetlidir. Devirden **sonra** öğrenmek zarar vermez."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Olay",
+      "Süre yeter mi?"
+     ],
+     "sat": [
+      [
+       "Klasik, İtalya arazisi, 20 ay",
+       "Hayır: taşınmazda **2 yıl**"
+      ],
+      [
+       "Klasik, köle ya da at, 20 ay",
+       "Evet: taşınırda **1 yıl**"
+      ],
+      [
+       "Iustinianus, köle, 2 yıl",
+       "Hayır: **3 yıl**"
+      ],
+      [
+       "Iustinianus, arazi, taraflar farklı eyalette, 15 yıl",
+       "Hayır: **20 yıl**"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kaçan köle** (Paulus): başkası onun zilyetliğini ele geçirmedikçe köle **senin zilyetliğinde** kalır, süre işler. Horatius onu tuttuğu anda kesilir."
+    },
+    {
+     "t": "p",
+     "x": "**Praescriptio longi temporis** başta bir **defiydi**: uzun süre zilyet olan, malı isteyen malike vermekten kaçınırdı. Iustinianus’ta taşınmazlar için kazanma yolunun adı oldu."
+    },
+    {
+     "t": "ornek",
+     "x": "**Fabius** araziyi 10 ay tuttu, iki ay Roma dışına çıktı, sonra Varius araziye yerleşti. Uzak kaldığı iki ay süreyi **kesmez**; Varius’un yerleşmesi **keser**. Araziyi geri alırsa klasikte 2 yıl yeniden başlar."
+    },
+    {
+     "t": "p",
+     "x": "Soruda süre verilmişse önce dönemi, sonra malın türünü yaz; rakamı en sona bırak."
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "ad": "Actio Publiciana: üç adım",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Süre dolmadan zilyetliği kaybeden iyi niyetli zilyede praetor actio Publiciana in rem verir; süre dolmuş farz edilir.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Dava usucapio’nun **süre dışındaki** şartlarına dayanır: **possessio, res habilis, titulus, bona fides**. Koruduğu hâkimiyete **praetor mülkiyeti** denir. Bir **fictio** (farazi) davadır."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Satıcı malı geri alırsa",
+     "adim": [
+      {
+       "b": "Alıcı: actio Publiciana",
+       "x": "Süre dolmuş sayılır"
+      },
+      {
+       "b": "Satıcı: exceptio iusti dominii",
+       "x": "“Ius civile maliki benim”"
+      },
+      {
+       "b": "Alıcı: replicatio rei venditae et traditae",
+       "x": "“Bana sen satıp teslim ettin”"
+      },
+      {
+       "b": "Alıcı kazanır",
+       "x": "Hukuk hileyi korumaz"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Kural olarak Publiciana **gerçek malike karşı** başarılı olmaz: malik exceptio iusti dominii ile kazanır (D. 6.2.16–17). **İstisna**: devreden bizzat malikse. Kendi sattığını isteyen ya da vermeyen hileli davranır; hakkaniyet alıcıyı öne alır."
+    },
+    {
+     "t": "p",
+     "x": "Bu, praetorun ius civile’yi **düzeltme** (_corrigendi gratia_) işlevinin tipik örneğidir."
+    },
+    {
+     "t": "fig",
+     "p": "roma-pb",
+     "id": "rc005",
+     "cap": "2024 sorusu: satıcının alıkoyduğu köle için yargılama"
+    }
+   ],
+   "kanun": [
+    {
+     "m": "D. 6.2.9.5",
+     "b": "Publiciana’nın sınırı",
+     "x": "Zamanaşımıyla kazanılamayan şeylerde, çalıntı malda ve kaçak kölede açılamaz. Kaçak köle satıcıya sığındıysa ne yazılacağı için sonraki “kime karşı?” bölümündeki şemaya bak."
+    }
+   ],
+   "karistirma": [
+    "Satıcı davacı ise alıcının sözü **exceptio**, alıcı davacı ise aynı söz **replicatio**’dur.",
+    "“Praetor mülkiyeti” iki kaynakta farklı genişlikte: 2018 anahtarında Publiciana’nın koruduğu hakkın adıdır; okul pratiğinde bonitar mülkiyet yalnız **malikin** traditio’suyla doğar. “Publiciana neyi korur?” → praetor mülkiyeti. “Malik olmayandan alan ne kazandı?” → yalnız iyi niyetli zilyetlik."
+   ],
+   "kanca": "Dava – defi – karşı defi: Publiciana, iusti dominii, replicatio.",
+   "sinav": "2024 vizesinin 25 puanlık sorusu bu üç adımdır; 2018’de dört şartı soruldu.",
+   "yokla": {
+    "q": "Publiciana’da hangi usucapio şartı aranmaz?",
+    "c": "Süre (tempus)."
+   },
+   "notlar": [
+    {
+     "p": "roma-pb",
+     "ad": "Actio Publiciana"
+    },
+    {
+     "p": "roma-r5",
+     "ad": "Praetorun düzeltici işlevi"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Kim davacı, kim davalı?** Davacı: süre dolmadan zilyetliği yitiren **iyi niyetli** kişi. Davalı: malı şimdi elinde tutan. Yargıç, praetorun formula’daki emriyle sürenin dolduğunu **farz eder** (fictio)."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Davalı",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "Hiç hakkı olmayan üçüncü kişi (Varius)",
+       "Davacı **kazanır**"
+      ],
+      [
+       "Gerçek malik, satışla ilgisi yok (Septimus)",
+       "_Exceptio iusti dominii_: malik kazanır"
+      ],
+      [
+       "Malı bizzat satıp teslim eden **malik**",
+       "_Replicatio rei venditae et traditae_: davacı kazanır"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "**Septimus’un oğlu.** Araziyi Fabius’a traditio ile veren Varius, ölen malikin **mirasçısı** olsaydı kendisi malik olurdu. Fabius’u çıkarıp “malik benim” derse Fabius “bana sen satıp teslim ettin” der. Kazanan **Fabius**: kendi sattığını geri isteyen dürüst davranmıyordur."
+    },
+    {
+     "t": "p",
+     "x": "**İki dava arasında seçim:** süre dolduysa rei vindicatio, dolmadıysa Publiciana. Rei vindicatio’da mülkiyetini **ispatlarsın**; Publiciana’da yalnız usucapio yolunda olduğunu."
+    },
+    {
+     "t": "p",
+     "x": "Neden **düzeltme** sayılır? Ius civile malikine rağmen praetor malikini korur; yani ius civile’nin sonucu tersine döner. Bu, _corrigendi gratia_ işlevidir. Praetor yine de kimseyi ius civile maliki **yapmaz**; süre dolunca bunu usucapio yapar."
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "ad": "Kim, hangi yolla malı geri ister?",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Malik rei vindicatio, usucapio yolundaki zilyet Publiciana, yalnız zilyet olan interdictum kullanır; hepsi kapanırsa satıcıya actio empti kalır.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kişi",
+      "Yol",
+      "Kime karşı?"
+     ],
+     "sat": [
+      [
+       "**Ius civile maliki**",
+       "**Rei vindicatio**",
+       "Malik olmayan zilyede"
+      ],
+      [
+       "**Usucapio yolundaki**",
+       "**Actio Publiciana**",
+       "Hakkı daha zayıf zilyede; satıp teslim eden malike"
+      ],
+      [
+       "**Zilyet**",
+       "**Interdictum** (taşınırda utrubi)",
+       "Zilyetliği alana"
+      ],
+      [
+       "**Malı kaybeden alıcı**",
+       "**Actio empti**",
+       "Satıcıya: zapt sorumluluğu"
+      ],
+      [
+       "**Malı çalınan malik**",
+       "_actio furti_ (ceza), _condictio furtiva_ (iade)",
+       "Hırsıza"
+      ]
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Süre **dolduktan** sonra mal kaçırıldıysa zilyet artık maliktir: **rei vindicatio**. **6. ayda** kaçırıldıysa malik değildir: **Publiciana**. Çıkmışta iki soru yalnız bu farktır."
+    }
+   ],
+   "kanun": [],
+   "karistirma": [
+    "Malik olmayan rei vindicatio açamaz; davası reddedilir.",
+    "Stipulatio duplae yapılmışsa alıcı bedelin iki katını actio ex stipulatu ile ister."
+   ],
+   "kanca": "Malik vindicatio, yoldaki Publiciana, tutan utrubi, kaybeden empti.",
+   "sinav": "Okul Pratiği 1, soru 6 ve 7: aynı köle, iki farklı davalı.",
+   "yokla": {
+    "q": "Çalıntı malı kaybeden iyi niyetli alıcı kime başvurur?",
+    "c": "Satıcıya, actio empti ile."
+   },
+   "notlar": [
+    {
+     "p": "roma-tk",
+     "ad": "Dava haritası"
+    },
+    {
+     "p": "roma-pa",
+     "ad": "Mülkiyet davaları"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Söz",
+      "Kim söyler?",
+      "Neye karşı?"
+     ],
+     "sat": [
+      [
+       "**Exceptio rei venditae et traditae**",
+       "Davalı alıcı",
+       "Satıcının rei vindicatio’su"
+      ],
+      [
+       "**Exceptio iusti dominii**",
+       "Davalı malik",
+       "Alıcının Publiciana’sı"
+      ],
+      [
+       "**Replicatio rei venditae et traditae**",
+       "Davacı alıcı",
+       "Malikin defi"
+      ],
+      [
+       "**Exceptio doli**",
+       "Hile gören davalı",
+       "Hilekârın alacak davası"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Aynî mi, şahsi mi?** Rei vindicatio, Publiciana, negatoria, confessoria, Serviana **aynîdir**: mal kimdeyse ona açılır. Actio empti, venditi, conducti, condictio **şahsidir**: yalnız karşı tarafa açılır. Interdictum ise dava değil **emirdir**."
+    },
+    {
+     "t": "ornek",
+     "x": "**Zapt zinciri.** Lentulus köleyi Seia’dan aldı; gerçek malik Marcus rei vindicatio ile geri aldı. Lentulus’un Marcus’a karşı hakkı yoktur, ama **Seia’ya** actio empti açar: Seia rahat zilyetlik sağlama borcunu yerine getiremedi."
+    },
+    {
+     "t": "p",
+     "x": "Cevabı dört adımda yaz: **kavramı** tanımla → **kuralı** ve dönem farkını söyle → “**olayda**…” diye uygula → tek cümle **sonuç**. Dava sorusunda dört şeyi eksiksiz söyle: adı, davacı, davalı, istenen."
+    },
+    {
+     "t": "p",
+     "x": "**Olay çözme sırası:** dönem → mal → kişiler (hür mü, sui iuris mi, kaç yaşında) → borçlandırıcı işlem → tasarruf işlemi → zilyetlik → usucapio → dava."
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "ad": "Interdictum utrubi ve “kime karşı?” farkı",
+   "k": [
+    20
+   ],
+   "et": "not",
+   "onem": 2,
+   "oz": "Taşınırlarda interdictum utrubi, son bir yılda malı daha uzun süre elinde tutan tarafı korur; ama malikin mülkiyetini yenemez.",
+   "blocks": [
+    {
+     "t": "p",
+     "x": "Şart: zilyetlik karşı tarafa karşı **zorla, gizlice ya da ödünç olarak** (_vi, clam, precario_) elde edilmemiş olmalıdır. Lentulus **7 ay**, Horatius en çok **5 ay** tutmuştur: Lentulus kazanır."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Lentulus’un yolu",
+      "Horatius’a karşı",
+      "Marcus’a karşı"
+     ],
+     "sat": [
+      [
+       "Rei vindicatio",
+       "Yok: malik değil",
+       "Yok: malik değil"
+      ],
+      [
+       "Actio Publiciana",
+       "Kural olarak yok: kaçak köle / res furtiva",
+       "Yok: **exceptio iusti dominii**"
+      ],
+      [
+       "Utrubi",
+       "**Var**: 7 ay > 5 ay",
+       "Sonuçsuz: Marcus vindicatio ile alır"
+      ],
+      [
+       "Actio empti (Seia’ya)",
+       "Gerek yok",
+       "**Var**: zapt"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Horatius’un **hiç hakkı yok**; zilyetlik koruması yeter. Marcus ise **maliktir**; onun hakkı her zilyetlik korumasını aşar."
+    },
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Kaçak köle: kâğıda ne yazacaksın?",
+     "adim": [
+      {
+       "s": "Köle, onu sana satıp teslim eden malikin elinde mi?",
+       "e": "2024 kalıbı: Publiciana → exceptio iusti dominii → replicatio; alıcı kazanır",
+       "h": "devam"
+      },
+      {
+       "s": "Köle, satıcı olmayan gerçek malikin elinde mi?",
+       "e": "Geri alamazsın: exceptio iusti dominii; satıcıya actio empti",
+       "h": "Üçüncü kişide: utrubi. Publiciana kural olarak yok (D. 6.2.9.5)"
+      }
+     ]
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Gai. 4.160",
+     "b": "Interdictum utrubi",
+     "x": "Son yıl içinde taşınırı daha uzun süre, zor, gizlilik ve ödünç olmadan elinde tutan korunur."
+    }
+   ],
+   "karistirma": [
+    "Kaçak kölede iki çözüm çelişkili görünür. Okul pratiği üçüncü kişiye (Horatius) karşı D. 6.2.9.5 ile Publiciana’yı kural olarak kapatır, utrubi’yi yazar. 2024 anahtarı bu kuralı hiç anmaz; köle **satıcı-malike** sığındığı için Publiciana ve replicatio ister. Ölçün: köle kimin elinde ve sana kim sattı?"
+   ],
+   "kanca": "Üçüncü kişiye utrubi, malike boş, satıcıya empti.",
+   "sinav": "“Köle Horatius’a değil Marcus’a kaçsaydı cevap değişir miydi?”",
+   "yokla": {
+    "q": "Utrubi’de kim kazanır?",
+    "c": "Son bir yılda malı daha uzun süre tutan."
+   },
+   "notlar": [
+    {
+     "p": "roma-pb",
+     "ad": "Zilyetliğin korunması"
+    },
+    {
+     "p": "roma-tk",
+     "ad": "Dava haritası"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Interdictum ile dava farkı:** interdictum “kim **haklı malik**?” diye sormaz, yalnız **zilyetliği** korur. Malik sonra rei vindicatio ile asıl hakkını ileri sürebilir. Bu yüzden utrubi’yi kazanan Lentulus, Marcus’a yine de yenilir."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kusurlu elde etme",
+      "Anlamı"
+     ],
+     "sat": [
+      [
+       "**vi**",
+       "Zorla"
+      ],
+      [
+       "**clam**",
+       "Gizlice"
+      ],
+      [
+       "**precario**",
+       "Rica üzerine, geri vermek kaydıyla"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Bu kusurlar **karşı tarafa göre** ölçülür: malı üçüncü bir kişiden gizlice almış olman, seninle çekişen kişiye karşı kusur sayılmaz; önemli olan **ondan** nasıl aldığındır."
+    },
+    {
+     "t": "p",
+     "x": "**Utrubi’de sayım:** **son bir yıla** bakılır, kim daha çok ay tutmuşsa kazanır. Lentulus 7, Horatius en çok 5 ay."
+    },
+    {
+     "t": "ornek",
+     "x": "Köle Lentulus’tan kaçtı, Horatius yakaladı. Lentulus “malik benim” **diyemez** (usucapio bitmedi). “Son bir yılda daha uzun ben tuttum” **diyebilir**. Sorudaki doğru dava, müvekkilinin gerçekten kanıtlayabildiği şeye dayanandır."
+    },
+    {
+     "t": "p",
+     "x": "Interdictum’a uyulmazsa: **stipulatio–restipulatio** → _actio ex stipulatu_ → yargıç kararı. Kiracı ya da saklayan saldırıya uğrarsa emri kendisi değil, malı ona veren **zilyet** ister."
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026)",
+   "b": "b6",
+   "baslik": "Marcus’un kölesi",
+   "olay": "Klasik Devirde Seia, Marcus’a ait köleyi Lentulus’a satmış ve teslim etmiştir. Köle yedi ay sonra Horatius’a kaçmıştır. (Lentulus iyi niyetli sayılmıştır.)",
+   "sorular": [
+    {
+     "s": "1. Kölenin hukuki durumu nedir, mülkiyeti nasıl devredilir?",
+     "kural": "Köle hak süjesi değil, mülkiyetin konusudur. Res mancipi mancipatio ya da in iure cessio ister.",
+     "uygula": "Köle maddi, taşınır, in commercio ve res mancipi’dir.",
+     "sonuc": "Kuiritar mülkiyet yalnız bu iki işlemle geçer; malikin traditio’su yalnız bonitar mülkiyet doğurur.",
+     "dikkat": ""
+    },
+    {
+     "s": "2. Seia, Marcus’un kölesini satabilir mi?",
+     "kural": "Satım yalnız borç doğurur; başkasının malı satılabilir (D. 18.1.28).",
+     "uygula": "Seia ile Lentulus anlaşmıştır.",
+     "sonuc": "Mümkündür; satım geçerlidir, Seia zapttan sorumludur.",
+     "dikkat": ""
+    },
+    {
+     "s": "3. Seia mülkiyeti devredebilir mi?",
+     "kural": "Nemo plus iuris (D. 50.17.54).",
+     "uygula": "Seia malik değildir, Marcus’tan yetki almamıştır.",
+     "sonuc": "Mümkün değildir; hangi işlemi yaparsa yapsın.",
+     "dikkat": ""
+    },
+    {
+     "s": "4. Lentulus mülkiyeti kazanmış mıdır?",
+     "kural": "Devreden malik olmalı, res mancipi’de şekil tam olmalıdır.",
+     "uygula": "Seia malik değil; köle traditio ile verilmiş.",
+     "sonuc": "Kazanmamıştır; yalnız iyi niyetli zilyettir.",
+     "dikkat": "Bonitar mülkiyet de yok: o, malikin traditio’suyla doğar."
+    },
+    {
+     "s": "5. Lentulus mülkiyeti nasıl kazanabilir?",
+     "kural": "Usucapio: elverişli mal, haklı sebep, iyi niyet, zilyetlik, taşınırda 1 yıl.",
+     "uygula": "Seia bilerek sattıysa köle res furtiva’dır, usucapio hiç işlemez. Seia da iyi niyetliyse işler; ama köle 7. ayda Horatius’un eline geçince süre kesilir.",
+     "sonuc": "Ancak usucapio ile kazanabilir; şu an kazanamamıştır.",
+     "dikkat": "İki ihtimali ayrı ayrı yaz. Marcus köleyi usulünce devrederse de malik olur. Seia sonradan Marcus’a mirasçı olup köleyi isterse Lentulus exceptio rei venditae et traditae ile korunur."
+    },
+    {
+     "s": "6. Köleyi Horatius’tan isteyebilir mi?",
+     "kural": "Rei vindicatio malike aittir. Publiciana kaçak kölede ve çalıntı malda kural olarak açılamaz (D. 6.2.9.5). Utrubi son yılda daha uzun tutanı korur.",
+     "uygula": "Lentulus malik değil; 7 ay tutmuş, Horatius en çok 5 ay.",
+     "sonuc": "Evet, interdictum utrubi ile.",
+     "dikkat": "Karşı görüş: Seia iyi niyetliyse Publiciana da savunulabilir."
+    },
+    {
+     "s": "7. Köle Marcus’a kaçsaydı?",
+     "kural": "Malike karşı Publiciana exceptio iusti dominii ile reddedilir; utrubi de rei vindicatio’yu aşamaz.",
+     "uygula": "Marcus kuiritar maliktir.",
+     "sonuc": "Hayır, cevap değişir; Lentulus Seia’ya actio empti ile başvurur.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Satış geçerli, mülkiyet yok; Horatius’a utrubi, Marcus’a hiç, Seia’ya empti."
+  },
+  {
+   "id": "h2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Örnek olay (30.11.2026)",
+   "b": "b2",
+   "baslik": "Çalınmış gümüş vazo",
+   "olay": "Klasik Devirde Seia, Marcus’tan çaldığı gümüş vazoyu Lentulus’a satmış ve teslim etmiştir. Lentulus iki yıl sonra vazoyu dükkânında teşhir ederken Marcus onu görür ve iadesini ister. Lentulus, vazoyu usucapio ile kazandığını savunur.",
+   "sorular": [
+    {
+     "s": "1. Lentulus vazonun sahibi olmuş mudur?",
+     "kural": "Çalıntı mal 12 Levha ve lex Atinia uyarınca zamanaşımıyla kazanılmaz; yasak iyi niyetli alıcıyı da kapsar (Gai. 2.45, 2.49).",
+     "uygula": "Vazo res nec mancipi’dir, şekil sorunu yok; ama Seia malik değil. Sebep, iyi niyet, zilyetlik ve süre var; res habilis yok.",
+     "sonuc": "Olmamıştır; yalnız iyi niyetli zilyettir.",
+     "dikkat": "Süre ve iyi niyetin sonucu değiştirmediğini açıkça yaz."
+    },
+    {
+     "s": "2. Marcus hangi davayı açar, kim kazanır?",
+     "kural": "Zilyet olmayan malik, malik olmayan zilyede rei vindicatio açar.",
+     "uygula": "Lentulus’un usucapio savunması res habilis eksikliği yüzünden reddedilir.",
+     "sonuc": "Rei vindicatio; Marcus kazanır, vazo iade edilir.",
+     "dikkat": "Lentulus Seia’ya actio empti; Marcus Seia’ya actio furti ve condictio furtiva."
+    }
+   ],
+   "akil": "Mal kirliyse iyi niyet yetmez."
+  },
+  {
+   "id": "h3",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S3 (25 p)",
+   "b": "b3",
+   "baslik": "Miras malı sanılan köle",
+   "olay": "Klasik dönemde mirasçı, miras malı sandığı, üçüncü kişiye ait bir köleyi satıp mancipatio ile teslim eder. Alıcı birkaç hafta sonra kölenin miras malı olmadığını öğrenir ve onu aralıksız 18 ay elinde tutar.",
+   "sorular": [
+    {
+     "s": "Alıcı mülkiyeti devir anında kazanır mı?",
+     "kural": "Kimse hakkından fazlasını devredemez.",
+     "uygula": "Mirasçı malik değildir; mancipatio yapılmış olsa da yetki yoktur.",
+     "sonuc": "Kazanamaz; köleye yalnız zilyet olur.",
+     "dikkat": ""
+    },
+    {
+     "s": "18 ay sonra usucapio ile kazanır mı? (elverişli mal ve iyi niyet)",
+     "kural": "Malik olmayandan alınan mal kural olarak çalıntı sayılır; devreden onu miras malı sanıyorsa sayılmaz. İyi niyet yalnız sözleşme ve devir anında aranır.",
+     "uygula": "Mirasçı köleyi terekeden sanmıştır. Alıcı devir anında bilmiyordu; sonradan öğrenmesi zarar vermez. 18 ay, 1 yılı aşar.",
+     "sonuc": "Kazanır; süre dolunca ius civile maliki olur.",
+     "dikkat": "Beş şartı say, istenen ikisini ayrıntılı işle."
+    }
+   ],
+   "akil": "Miras sandı: çalıntı değil. Sonra öğrendi: zararsız."
+  },
+  {
+   "id": "h4",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S4 (25 p)",
+   "b": "b4",
+   "baslik": "Satıcıya sığınan köle",
+   "olay": "Ius civile maliki, kölesini geçerli bir satışla satar ve traditio ile teslim eder. Köle alıcıdan kaçıp satıcıya sığınır; satıcı iade etmeyi reddeder.",
+   "sorular": [
+    {
+     "s": "Alıcı mülkiyeti devir anında kazanır mı?",
+     "kural": "Köle res mancipi’dir; mancipatio ya da in iure cessio ister.",
+     "uygula": "Traditio yapılmıştır.",
+     "sonuc": "Kazanamaz, ama zilyet olur.",
+     "dikkat": ""
+    },
+    {
+     "s": "Hangi davayı açmalı, hangi hakkı korur?",
+     "kural": "Actio Publiciana in rem praetor mülkiyetini korur; şartları süre dışındaki usucapio şartlarıdır.",
+     "uygula": "Alıcı iyi niyetli, sebep satış, mal elverişli.",
+     "sonuc": "Actio Publiciana in rem açar.",
+     "dikkat": ""
+    },
+    {
+     "s": "Satıcı ne savunur, alıcı ne cevap verir, kim kazanır?",
+     "kural": "Satıcı: exceptio iusti dominii. Alıcı: replicatio rei venditae et traditae.",
+     "uygula": "Satıcı köleyi bizzat satıp teslim etmiştir; vermemesi hiledir.",
+     "sonuc": "Yargıç alıcı lehine karar verir; satıcı köleyi iadeye mahkûm edilir.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Publiciana → iusti dominii → replicatio → alıcı."
+  },
+  {
+   "id": "h5",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S1 (resmî cevap yok; çözüm notlardan)",
+   "b": "b2",
+   "baslik": "Yarış atı ve haydutlar",
+   "olay": "Klasik dönemde (A), şehrin en iyi yarış atını (B)’den in iure cessio ile devralır. (C) atı tanır: iki hafta önce bir gece haydutlar atı elinden almıştır. (C) atı alıp götürür. (A), bilmeden satın aldığını söyleyerek dava açar.",
+   "sorular": [
+    {
+     "s": "(A) hangi davayı açar, sonuç ne olur?",
+     "kural": "Nemo plus iuris; çalınan mal elverişli değildir. Malik olduğunu söyleyen rei vindicatio açar.",
+     "uygula": "(B) malik değildi. At haydutlarca alınmıştır; (A)’nın iyi niyeti yetmez, süre de geçmemiştir. (C) maliktir.",
+     "sonuc": "(A)’nın davası reddedilir; Publiciana da işlemez. At (C)’de kalır.",
+     "dikkat": "Sınavın cevap anahtarı yok; çözüm notlardaki kurallarla kuruldu. (A), (B)’ye actio empti ile gider."
+    }
+   ],
+   "akil": "Çalıntı at: ne vindicatio ne Publiciana."
+  },
+  {
+   "id": "h6",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1, S7–S8, S11–S12",
+   "b": "b5",
+   "baslik": "Köle Stichus kaçırılıyor",
+   "olay": "Iustinianus döneminde infans Amulius’un satın aldığı köle Stichus, iki yıl sonra Horatius tarafından kaçırılır. Sorular farklı varsayımlar üzerinden gider.",
+   "sorular": [
+    {
+     "s": "Amulius iki yıl sonra kölenin başkasına ait olduğunu öğrenirse iyi niyeti bozulur mu?",
+     "kural": "Mala fides superveniens non nocet.",
+     "uygula": "İyi niyet sözleşme kurulurken vardı.",
+     "sonuc": "İyi niyetli sayılır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Kaçırılmadan önce usucapio ile kazanmış mıdır?",
+     "kural": "Elverişli mal ve haklı sebep aranır.",
+     "uygula": "Cevap anahtarı: res habilis ve iusta causa eksik.",
+     "sonuc": "Kazanmaz.",
+     "dikkat": "Iustinianus’ta taşınır süresi de 3 yıldır; 2 yıl zaten yetmez."
+    },
+    {
+     "s": "Malik olduğu varsayılsa Horatius’a karşı ne açar? Altı ay sonra kaçırılsaydı?",
+     "kural": "Malik rei vindicatio, süresi dolmamış iyi niyetli zilyet Publiciana açar.",
+     "uygula": "İlk varsayımda süre dolmuş, ikincisinde dolmamıştır.",
+     "sonuc": "Sırasıyla rei vindicatio ve actio Publiciana in rem.",
+     "dikkat": "Publiciana ius honorarium’un tanıdığı praetor mülkiyetini korur."
+    }
+   ],
+   "akil": "Doldu: vindicatio. Dolmadı: Publiciana."
+  },
+  {
+   "id": "h7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · Olay 3, S4",
+   "b": "b4",
+   "baslik": "Aurelius köleyi zorla alıkoyuyor",
+   "olay": "Klasik dönemde Ulpianus, Aurelius’un kölesi Roscius’u satın alıp traditio ile devralır. Bir ay sonra Aurelius köleyi çarşıda zorla alıkoyar.",
+   "sorular": [
+    {
+     "s": "Ulpianus hangi davayı açar, şartları nelerdir?",
+     "kural": "Res mancipi’yi traditio ile alan, süre dolana kadar Publiciana ile korunur.",
+     "uygula": "Ulpianus ius civile maliki değildir; bir ay geçmiştir.",
+     "sonuc": "Actio Publiciana in rem; şartlar: possessio, res habilis, iusta causa (titulus), bona fides.",
+     "dikkat": "Aurelius’un iusti dominii defisine replicatio ile cevap verir."
+    }
+   ],
+   "akil": "Dört şart, süre yok."
+  },
+  {
+   "id": "h8",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 2",
+   "b": "b2",
+   "baslik": "Kiralık at, yanılan mirasçı",
+   "olay": "Klasik dönemde Flavius atını Aulus’a kiraya verir. Aulus ölür; mirasçısı Marcus atı miras malı sanarak iyiniyetli Stichus’a satar ve mancipatio ile devreder. Aradan yirmi ay geçer.",
+   "sorular": [
+    {
+     "s": "Stichus ata malik olmuş mudur?",
+     "kural": "Devren kazanamaz (nemo plus). Usucapio’nun beş şartı aranır; taşınırda 1 yıl.",
+     "uygula": "Marcus atı miras malı sandığından furtum yok; sebep satış; iyi niyet ve zilyetlik var; 20 ay geçti.",
+     "sonuc": "Usucapio ile malik olmuştur.",
+     "dikkat": "Marcus kiralık olduğunu bilseydi at çalıntı sayılır, Stichus kazanamazdı."
+    }
+   ],
+   "akil": "Yanılan satıcı lekelemez."
+  },
+  {
+   "id": "h9",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 4",
+   "b": "b3",
+   "baslik": "Boş arazi ve Daphne",
+   "olay": "Klasik sonrası dönemde Carus, malik Quartus’un ihmaliyle boş kalmış araziye girip işler. Üç yıl sonra araziyi, onu malik sanan Daphne’ye satar. Daphne araziye girip bir tur atar ve yirmi yıl ekip biçer.",
+   "sorular": [
+    {
+     "s": "Carus neyi, nasıl kazandı?",
+     "kural": "Animus ve corpus birlikteyse zilyetlik; rızasız kazanma aslendir.",
+     "uygula": "Araziye girip işlemiştir; Quartus’un rızası yoktur, arazi de terk edilmemiştir.",
+     "sonuc": "Zilyetliği aslen kazandı; malik olamaz, çünkü başkasının olduğunu bilir.",
+     "dikkat": ""
+    },
+    {
+     "s": "Daphne malik oldu mu?",
+     "kural": "İyi niyetli ikinci zilyet zamanaşımıyla kazanır; taşınmazda 10/20 yıl.",
+     "uygula": "Satış var, Carus’u malik sanıyor, 20 yıl ekip biçti. Arazi çalıntı olmaz.",
+     "sonuc": "Zamanaşımıyla malik oldu (Iustinianus’taki adı praescriptio longi temporis).",
+     "dikkat": ""
+    }
+   ],
+   "akil": "İlk zilyet kötü, ikinci iyi: ikinci kazanır."
+  },
+  {
+   "id": "h10",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 6",
+   "b": "b4",
+   "baslik": "Zorla çıkarılan Fabius",
+   "olay": "MS II. yüzyılda Varius, mirasçısız ölen Septimus’un Roma dolaylarındaki arazisini Fabius’a satıp traditio ile devreder. Fabius araziyi 8 ay işler, 2 ay Roma dışında kalır. Dönüşte Varius’un araziye yerleştiğini görür; köleleri onu zorla çıkarır.",
+   "sorular": [
+    {
+     "s": "Fabius Roma dışındayken zilyetliği kaybetti mi?",
+     "kural": "Terk iradesi yoksa zilyetlik yalnız animus ile sürer.",
+     "uygula": "İki ay uzak kalmış, terk etmemiştir.",
+     "sonuc": "Kaybetmedi; Varius araziyi etkin biçimde ele alınca kaybetti.",
+     "dikkat": ""
+    },
+    {
+     "s": "Varius’a karşı ne açar?",
+     "kural": "Süresi dolmamış iyi niyetli zilyede Publiciana.",
+     "uygula": "10 ay geçmiş, 2 yıl dolmamıştır; Varius malik değildir.",
+     "sonuc": "Actio Publiciana in rem ile araziyi geri alır.",
+     "dikkat": ""
+    },
+    {
+     "s": "Varius, Septimus’un mirasçısı olsaydı?",
+     "kural": "Malik exceptio iusti dominii ileri sürer; satıp teslim etmişse replicatio onu etkisiz kılar.",
+     "uygula": "Araziyi Fabius’a Varius satmıştır.",
+     "sonuc": "Yine Fabius kazanır.",
+     "dikkat": ""
+    }
+   ],
+   "akil": "Malik bile olsan, sattığını geri alamazsın."
+  },
+  {
+   "id": "h11",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 19",
+   "b": "b3",
+   "tur": "kitap",
+   "baslik": "Satıcısına ödünç verilen köle",
+   "olay": "Iustinianus döneminde banker Lucius, miras malı sandığı ama Marcus’a ait köle Gannicus’u Pomponius’a satıp traditio ile devreder. 13 ay sonra köleyi hasat için Pomponius’tan ödünç alır.",
+   "sorular": [
+    {
+     "s": "Pomponius mülkiyeti devren kazandı mı?",
+     "dikkat": "",
+     "kural": "Nemo plus iuris: kimse sahip olmadığı hakkı devredemez.",
+     "uygula": "Lucius malik değildir. Şekil sorunu yoktur; bu dönemde traditio yeter.",
+     "sonuc": "Kazanamadı; iyi niyetli zilyettir."
+    },
+    {
+     "s": "13 ay sonra usucapio ile malik midir?",
+     "dikkat": "",
+     "kural": "Iustinianus döneminde taşınırda süre 3 yıldır.",
+     "uygula": "Lucius miras malı sandığı için köle çalıntı değildir; sebep ve iyi niyet vardır, süre eksiktir.",
+     "sonuc": "Henüz değildir. Klasik dönem olsaydı 1 yıl dolmuş olurdu."
+    },
+    {
+     "s": "Köleyi Lucius’a ödünç vermesi süreyi keser mi?",
+     "dikkat": "",
+     "kural": "Kullanım ödüncü alan detentor’dur; zilyetlik verende kalır.",
+     "uygula": "Lucius köleyi Pomponius adına tutar.",
+     "sonuc": "Kesmez, süre işlemeye devam eder."
+    }
+   ],
+   "akil": "Ödünç vermek süreyi kesmez, dönem süreyi değiştirir."
+  },
+  {
+   "id": "h12",
+   "yeni": 1,
+   "kaynak": "Ders notu · Malı geri isteme yolları",
+   "b": "b5",
+   "tur": "not",
+   "baslik": "Üç yolu karşılaştır",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Rei vindicatio, actio Publiciana ve interdictum utrubi’yi karşılaştır.",
+     "dikkat": "",
+     "tablo": {
+      "bas": [
+       "Ölçüt",
+       "Rei vindicatio",
+       "Actio Publiciana",
+       "Interdictum utrubi"
+      ],
+      "sat": [
+       [
+        "Kim?",
+        "Ius civile maliki",
+        "Usucapio yolundaki zilyet",
+        "Zilyet"
+       ],
+       [
+        "Ne ispatlanır?",
+        "Mülkiyet",
+        "Süre dışındaki dört şart",
+        "Son bir yılda daha uzun tuttuğu"
+       ],
+       [
+        "Niteliği",
+        "Aynî dava",
+        "Aynî, farazi dava",
+        "Emir"
+       ],
+       [
+        "Gerçek malike karşı",
+        "Zaten malik açar",
+        "Kural: yenilir",
+        "Sonuçsuz kalır"
+       ]
+      ]
+     },
+     "cevap": [
+      "Süre dolduysa rei vindicatio, dolmadıysa Publiciana.",
+      "Publiciana’nın istisnası: malı bizzat satıp teslim eden malike karşı **replicatio rei venditae et traditae** ile kazanır.",
+      "Hiçbiri işe yaramazsa alıcı satıcısına **actio empti** açar."
+     ]
+    }
+   ],
+   "akil": "Malik vindicatio, yoldaki Publiciana, yalnız tutan interdictum."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "kaynak": "Okul Pratiği 1 · Örnek olay (30.11.2026)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Klasik Devirde Seia, Marcus’tan çaldığı gümüş vazoyu Lentulus’a satmış ve teslim etmiştir. Lentulus iki yıl sonra vazoyu dükkânında teşhir ederken Marcus onu görür ve iadesini ister. Lentulus, vazoyu usucapio ile kazandığını savunur.",
+   "s": "Lentulus’un usucapio savunması kabul edilir mi?",
+   "c": [
+    {
+     "x": "Kabul edilir. Lentulus vazoyu haklı sebeple ve iyi niyetle almış, taşınır için gereken bir yılı fazlasıyla doldurmuştur; [[hırsızlık yalnız Seia’yı bağlar]] ve dava reddedilir.",
+     "d": false,
+     "n": "Çalıntı mal yasağı hırsızdan iyi niyetle alanı da kapsar (Gai. 2.49)."
+    },
+    {
+     "x": "Kabul edilmez; çünkü Lentulus [[Marcus’u görünce iyi niyetini kaybetmiştir]]. İyi niyet bütün süre boyunca ve dava anında da bulunmalıdır; Marcus vazoyu geri alır.",
+     "d": false,
+     "n": "İyi niyet yalnız başta aranır; engel, malın çalıntı olmasıdır."
+    },
+    {
+     "x": "Kabul edilmez. Sebep, iyi niyet, zilyetlik ve süre tamamdır; ama vazo çalıntıdır, res habilis yoktur. Marcus rei vindicatio davasını kazanır ve vazoyu geri alır.",
+     "d": true,
+     "n": "Eksik şartı doğru bulur, ötekilerin yetmediğini söyler."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026) · S6",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Klasik Devirde Seia, Marcus’a ait köleyi Lentulus’a satmış ve teslim etmiştir. Köle yedi ay sonra Horatius’a kaçmıştır.",
+   "s": "Lentulus köleyi Horatius’tan isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyebilir: rei vindicatio açar. Köleyi satın ve teslim aldığı için [[Horatius’a karşı malik sayılır]]; Horatius’un hiçbir hakkı bulunmadığından davayı Lentulus kazanır.",
+     "d": false,
+     "n": "Lentulus malik değildir; rei vindicatio yalnız malikindir."
+    },
+    {
+     "x": "İsteyebilir: interdictum utrubi ile. Malik olmadığından rei vindicatio açamaz; Publiciana da kaçak kölede kural olarak işlemez. Son bir yılda köleyi daha uzun tutmuştur.",
+     "d": true,
+     "n": "7 ay > 5 ay; zilyetlik koruması yeterlidir."
+    },
+    {
+     "x": "İsteyemez. Malik değildir, kaçak kölede Publiciana da kural olarak açılamaz. [[Zilyetliği korumak için başka yol yoktur]]; yalnız Seia’ya actio empti açabilir.",
+     "d": false,
+     "n": "Interdictum utrubi unutulmuş."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026) · S7",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Klasik Devirde Seia, Marcus’a ait köleyi Lentulus’a satıp teslim eder. Köle yedi ay sonra gerçek malik Marcus’a kaçar.",
+   "s": "Lentulus köleyi Marcus’tan isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. Publiciana’ya karşı Marcus exceptio iusti dominii ileri sürer; utrubi de rei vindicatio karşısında sonuçsuz kalır. Lentulus Seia’ya actio empti açar.",
+     "d": true,
+     "n": "Malikin üstün hakkı ve satıcıya dönüş bir arada."
+    },
+    {
+     "x": "İsteyebilir. Publiciana açar; Marcus exceptio iusti dominii ileri sürse de Lentulus [[replicatio rei venditae et traditae]] ile cevap verir ve davayı kazanır.",
+     "d": false,
+     "n": "Replicatio yalnız malı satıp teslim eden malike karşı işler; satan Marcus değil Seia’dır."
+    },
+    {
+     "x": "İsteyebilir. Köleyi 7 ay tuttuğu için interdictum utrubi ile geri alır ve [[Marcus’un başka bir yolu kalmaz]]; zilyetlik koruması mülkiyetten önce gelir.",
+     "d": false,
+     "n": "Marcus malik olarak rei vindicatio ile köleyi yine alır."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ara Sınav 25.01.2024 · S3",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Klasik dönemde mirasçı, miras malı sandığı, üçüncü kişiye ait bir köleyi satıp mancipatio ile teslim eder. Alıcı birkaç hafta sonra kölenin miras malı olmadığını öğrenir ve onu aralıksız 18 ay elinde tutar.",
+   "s": "Alıcı köleyi kazandı mı?",
+   "c": [
+    {
+     "x": "Kazanamadı. Malik olmayandan alınan mal [[her durumda çalıntı sayılır]]; mirasçının yanılması bunu değiştirmez. Elverişli mal şartı bulunmadığından sürenin dolması önemsizdir.",
+     "d": false,
+     "n": "Devreden malı miras malı sanıyorsa mal çalıntı sayılmaz."
+    },
+    {
+     "x": "Kazanamadı. Köle çalıntı değildir, ama alıcı birkaç hafta sonra gerçeği öğrenmiştir; [[iyi niyet süre boyunca devam etmelidir]] ve bu yüzden zamanaşımı işlemez.",
+     "d": false,
+     "n": "Sonradan gelen kötü niyet zarar vermez."
+    },
+    {
+     "x": "Kazandı. Devirle malik olamadı; ama mirasçı köleyi terekeden sandığı için mal çalıntı değildir, iyi niyet devir anında vardır ve 18 ay bir yılı aşar.",
+     "d": true,
+     "n": "İki zor şart (elverişli mal, iyi niyet) doğru çözülmüş."
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "kaynak": "Ara Sınav 25.01.2024 · S4",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Ius civile maliki, kölesini geçerli bir satışla satar ve traditio ile teslim eder. Köle alıcıdan kaçıp satıcıya sığınır; satıcı iade etmeyi reddeder.",
+   "s": "Köle için yargılama nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Alıcı rei vindicatio açar ve kazanır. [[Traditio ile kölenin maliki olmuştur]]; satıcının malik olduğu yönündeki savunması, geçerli satış karşısında dinlenmez.",
+     "d": false,
+     "n": "Köle res mancipi’dir; traditio ile ius civile mülkiyeti geçmez."
+    },
+    {
+     "x": "Alıcı actio Publiciana açar. Satıcı exceptio iusti dominii ileri sürer; alıcı replicatio rei venditae et traditae ile cevap verir. Yargıç alıcı lehine karar verir.",
+     "d": true,
+     "n": "Dava–defi–karşı defi zinciri tam."
+    },
+    {
+     "x": "Alıcı actio Publiciana açar. Satıcı exceptio iusti dominii ileri sürer. [[Ius civile maliki praetor malikinden üstün olduğundan]] yargıç satıcı lehine karar verir.",
+     "d": false,
+     "n": "Devreden bizzat malikse istisna işler: replicatio ile alıcı kazanır."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · Olay 1, S11–S12",
+   "b": "b5",
+   "zor": 2,
+   "olay": "İyi niyetli alıcı, satın aldığı köleyi zamanaşımı süresi dolmadan, altıncı ayda kaybeder. Horatius köleyi kaçırmıştır.",
+   "s": "Alıcı hangi davayı açar?",
+   "c": [
+    {
+     "x": "Rei vindicatio açar. Satın aldığı köleyi elinden çıkaran haksız zilyede karşı [[mülkiyetine dayanır]]; dava, mülkiyetin tespitini ve kölenin iadesini sağlar.",
+     "d": false,
+     "n": "Süre dolmadığından henüz malik değildir."
+    },
+    {
+     "x": "Actio Publiciana in rem açar. Dava usucapio’nun süre dışındaki şartlarına dayanır ve praetor mülkiyetini korur; süre dolmuş sayılır, köle geri alınır.",
+     "d": true,
+     "n": "Fictio ve korunan hak doğru."
+    },
+    {
+     "x": "Actio negatoria açar. Horatius köle üzerindeki hakka haksız biçimde el atmıştır; [[alıcı el atmanın önlenmesini]] ve kölenin kendisine teslimini ister.",
+     "d": false,
+     "n": "Actio negatoria, malı elinde olan malikindir."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · Olay, S1 (resmî cevap yok; çözüm notlardan)",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Klasik dönemde (A), şehrin en iyi yarış atını (B)’den in iure cessio ile devralır. (C) atı tanır: iki hafta önce bir gece haydutlar atı elinden almıştır. (C) atı alıp götürür. (A), bilmeden satın aldığını söyleyerek dava açar.",
+   "s": "(A)’nın davası nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Reddedilir. (B) malik olmadığından in iure cessio mülkiyeti geçirmemiştir; at çalıntı olduğundan ne usucapio ne Publiciana işler. At, malik (C)’de kalır.",
+     "d": true,
+     "n": "Hem devren hem zamanaşımıyla kazanma elenmiş."
+    },
+    {
+     "x": "Kabul edilir. At res mancipi’dir ve in iure cessio doğru işlemdir; [[iyi niyetli (A) mülkiyeti kazanmıştır]]. (C) zararını atı satan (B)’den ister.",
+     "d": false,
+     "n": "Doğru işlem, devredenin malik olmamasını gidermez."
+    },
+    {
+     "x": "Reddedilir. At res mancipi olduğundan [[in iure cessio ile devredilemez]]; mancipatio yapılmadığı için (A) malik olamamıştır. At, malik (C)’de kalır.",
+     "d": false,
+     "n": "In iure cessio res mancipi’ye uygundur; sorun (B)’nin malik olmaması ve atın çalıntı olmasıdır."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "kaynak": "Pratik notu · Olay 4",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Klasik sonrası dönemde Carus, malik Quartus’un ihmaliyle boş kalmış araziye girip işler. Üç yıl sonra araziyi, onu malik sanan Daphne’ye satar. Daphne araziye girip bir tur atar ve yirmi yıl ekip biçer.",
+   "s": "Daphne arazinin maliki midir?",
+   "c": [
+    {
+     "x": "Değildir. Carus arazinin başkasına ait olduğunu bilmektedir; [[onun kötü niyeti Daphne’ye de geçer]] ve arazi çalıntı sayılır. Yirmi yıl geçmesi sonucu değiştirmez.",
+     "d": false,
+     "n": "İlk zilyedin kötü niyeti ikinciye zarar vermez; arazi çalıntı mal olmaz."
+    },
+    {
+     "x": "Maliktir. Carus’tan [[devren kazanmıştır]]; Quartus araziyi ihmal ederek mülkiyetini kaybetmiş, Carus işleyerek malik olmuş ve bu hakkı Daphne’ye geçirmiştir.",
+     "d": false,
+     "n": "İhmal terk değildir; Carus malik olmadığından devren kazanma yoktur."
+    },
+    {
+     "x": "Maliktir. Devren kazanamamıştır, çünkü Carus malik değildir; ama satışa dayanarak iyi niyetle 20 yıl zilyet olduğundan zamanaşımıyla kazanmıştır.",
+     "d": true,
+     "n": "Nemo plus + ikinci zilyedin iyi niyeti + süre."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "yeni": 1,
+   "kaynak": "Ders notu · Usucapio",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Usucapio için yazılan cümlelerden hangisi yanlış?",
+   "c": [
+    {
+     "x": "Usucapio’da yeni malik hakkını devredenden aldığı için kazanma devrendir.",
+     "d": true,
+     "n": "Kazanma aslendir: hak devredenden değil kanundan gelir. Bu yüzden nemo plus iuris engel olmaz."
+    },
+    {
+     "x": "Rehinli alacaklı zilyettir, ama kendi mülkü gibi tutmadığı için kazanamaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Satış geçersizse titulus yoktur; alıcının iyi niyeti bunu tamamlamaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Malı malikten traditio ile alan res mancipi alıcısı da usucapio’dan yararlanır.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t10",
+   "yeni": 1,
+   "kaynak": "Çıkmıştan uyarlama · Ara Sınav 25.01.2024 · S3",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Klasik dönemde mirasçı (A), miras malı sandığı bir köleyi (B)’ye satıp teslim ediyor. Köle (C)’ye aittir. (B) iyi niyetlidir ve köleyi aralıksız 18 ay tutuyor.",
+   "s": "Temel olayda sonuç: (B) usucapio ile malik olur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(B) teslimden üç ay sonra kölenin (C)’ye ait olduğunu öğrenseydi",
+     "d": false,
+     "n": "Değişmez: sonradan gelen kötü niyet zarar vermez."
+    },
+    {
+     "x": "(B) bunu satıştan sonra ama teslimden önce öğrenseydi",
+     "d": true,
+     "n": "Değişir: iyi niyet devir anında da aranır; kazanamaz."
+    },
+    {
+     "x": "(A) kölenin (C)’ye ait olduğunu bilerek satsaydı",
+     "d": true,
+     "n": "Değişir: köle çalıntı sayılır, iyi niyetli (B) de kazanamaz."
+    },
+    {
+     "x": "Olay Iustinianus döneminde geçseydi",
+     "d": true,
+     "n": "Değişir: taşınırda süre 3 yıldır, 18 ay yetmez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t11",
+   "yeni": 1,
+   "kaynak": "Ders notu · Res habilis",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Hangilerinde iyi niyetli alıcı, diğer şartlar tamamsa malı usucapio ile kazanabilir?",
+   "c": [
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "II ve III",
+     "d": true,
+     "n": "II’de hırsızlık yoktur, III’te arazi çalıntı olmaz. I’de bilerek satış atı çalıntı yapar."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Satıcı, kiraladığı atı kendisinin olmadığını bilerek satmıştır.",
+    "Satıcı, başkasına ait atı terekeden sanarak satmıştır.",
+    "Satıcı, boş duran başkasının arazisine cebirsiz girip onu satmıştır."
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zapt",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Klasik dönemde Lentulus, köleyi Seia’dan satın alıp teslim alır. Yedi ay sonra gerçek malik Marcus rei vindicatio ile köleyi geri alır.",
+   "s": "Lentulus kime, ne için başvurur?",
+   "c": [
+    {
+     "x": "Marcus’a actio Publiciana açar; iyi niyetli olduğu ve sebebi bulunduğu için [[gerçek maliki yener]]. Köleyi geri alır, süre kaldığı yerden devam eder.",
+     "d": false,
+     "n": "Köleyi kendisi satmamış olan gerçek malik exceptio iusti dominii ile kazanır."
+    },
+    {
+     "x": "Kimseye başvuramaz. [[Başkasının malının satışı geçersiz]] olduğundan ortada sözleşme yoktur; Lentulus riski üstlenmiş sayılır ve bedeli de geri isteyemez.",
+     "d": false,
+     "n": "Başkasının malı satılabilir; satış geçerlidir ve satıcıyı borç altına sokar."
+    },
+    {
+     "x": "Seia’ya actio empti açar. Satış geçerlidir ve satıcı, alıcının malı huzurla elinde tutmasını sağlamakla borçludur. Köle zaptedilince Seia bu borca aykırı davranmış olur.",
+     "d": true,
+     "n": "Tam puan: doğru kişi, dava ve satıcının borcu."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026)",
+   "b": "b1",
+   "on": "Başkasının kölesini 7 ay tuttun, köle kaçtı. Malik oldun mu?",
+   "arka": [
+    "Hayır: taşınırda 1 yıl dolmadı.",
+    "Üçüncü kişi ele geçirince süre kesilir.",
+    "Satıcı bilerek sattıysa usucapio hiç işlemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026) · S6",
+   "b": "b6",
+   "on": "Kaçak köleyi üçüncü kişiden hangi yolla geri alırsın?",
+   "arka": [
+    "Interdictum utrubi: son yılda daha uzun tuttun.",
+    "Rei vindicatio yok; Publiciana kaçak kölede kural olarak yok."
+   ],
+   "hatirla": "7 ay > 5 ay"
+  },
+  {
+   "id": "k3",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026) · S7",
+   "b": "b6",
+   "on": "Köle gerçek malike kaçtıysa?",
+   "arka": [
+    "Geri alamazsın: exceptio iusti dominii.",
+    "Satıcıya actio empti (zapt)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Çalışma I (30.11.2026) · S4",
+   "b": "b1",
+   "on": "Malik olmayanın traditio’su bonitar mülkiyet doğurur mu?",
+   "arka": [
+    "Hayır; alıcı yalnız iyi niyetli zilyettir.",
+    "Bonitar mülkiyet, malikin res mancipi’yi traditio ile vermesinde doğar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Örnek olay (30.11.2026) · S1",
+   "b": "b2",
+   "on": "Çalıntı vazoyu iyi niyetle 2 yıl tuttun: senin mi?",
+   "arka": [
+    "Hayır; res habilis yok.",
+    "12 Levha, lex Atinia; Gai. 2.45 ve 2.49."
+   ],
+   "hatirla": "Mal kirliyse iyi niyet yetmez."
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Örnek olay (30.11.2026) · S2",
+   "b": "b5",
+   "on": "Çalınan vazonun maliki hangi davayı açar, vazoyu kaybeden alıcı ne yapar?",
+   "arka": [
+    "Malik: rei vindicatio, kazanır.",
+    "Alıcı: satıcıya actio empti.",
+    "Malik hırsıza: actio furti, condictio furtiva."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S3",
+   "b": "b2",
+   "on": "Mirasçı başkasının kölesini miras malı sanıp sattı: çalıntı mı?",
+   "arka": [
+    "Hayır; bu yüzden usucapio işler.",
+    "Bilerek satsaydı çalıntı sayılırdı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S3",
+   "b": "b3",
+   "on": "Alıcı devirden sonra gerçeği öğrendi. Zamanaşımı durur mu?",
+   "arka": [
+    "Durmaz: mala fides superveniens non nocet."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 25.01.2024 · S4",
+   "b": "b4",
+   "on": "Satıcı, sattığı köleyi geri vermiyor. Üç adım?",
+   "arka": [
+    "Alıcı: actio Publiciana.",
+    "Satıcı: exceptio iusti dominii.",
+    "Alıcı: replicatio rei venditae et traditae; alıcı kazanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 2. öğretim · S4",
+   "b": "b4",
+   "on": "Actio Publiciana’nın dört şartı?",
+   "arka": [
+    "Possessio, res habilis, iusta causa (titulus), bona fides.",
+    "Süre aranmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2018–2019 · 1. öğretim · S11–S12",
+   "b": "b5",
+   "on": "Süre dolduktan sonra ve dolmadan önce kaybetmenin farkı?",
+   "arka": [
+    "Dolduysa malik: rei vindicatio.",
+    "Dolmadıysa: actio Publiciana."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "cikmis",
+   "kaynak": "Ara Sınav 20.01.2020 · 1. öğretim · S1 (resmî cevap yok; çözüm notlardan)",
+   "b": "b2",
+   "on": "Haydutların aldığı atı iyi niyetle satın alan kazanır mı?",
+   "arka": [
+    "Hayır; satan malik değil, mal çalıntı.",
+    "Rei vindicatio reddedilir, Publiciana işlemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 4",
+   "b": "b2",
+   "on": "Arazi “çalıntı mal” olur mu?",
+   "arka": [
+    "Olmaz (Gai. 2.51).",
+    "Kötü niyetli ilk zilyetten iyi niyetle alan zamanaşımıyla kazanabilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "kitap",
+   "kaynak": "Pratik notu · Olay 6",
+   "b": "b3",
+   "on": "İki ay uzakta kaldın: zilyetliğin bitti mi?",
+   "arka": [
+    "Hayır; terk iraden yoksa animus ile sürer.",
+    "Başkası ele geçirirse biter."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Ders notu · §20",
+   "b": "b3",
+   "on": "Usucapio süreleri?",
+   "arka": [
+    "Klasik: taşınır 1, taşınmaz 2 yıl.",
+    "Iustinianus: taşınır 3; taşınmaz 10/20 yıl."
+   ],
+   "hatirla": "1–2 · 3–10–20"
+  },
+  {
+   "id": "k16",
+   "tur": "not",
+   "kaynak": "Ders notu · §20",
+   "b": "b4",
+   "on": "Aynı söz ne zaman exceptio, ne zaman replicatio?",
+   "arka": [
+    "Satıcı dava açtıysa alıcınınki exceptio.",
+    "Alıcı dava açtıysa replicatio."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ara Sınav 25.01.2024 · S4",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Actio Publiciana neden “farazi” davadır?",
+   "arka": [
+    "Yargıç, usucapio süresini **dolmuş farz eder** (fictio).",
+    "Praetorun ius civile’yi **düzeltme** işlevidir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · Titulus ve bona fides",
+   "b": "b1",
+   "tur": "not",
+   "on": "Titulus ile bona fides farkı?",
+   "arka": [
+    "**Titulus**: dışarıdan görülen haklı sebep (satış, bağış). Objektif.",
+    "**Bona fides**: devredeni malik sanma. Sübjektif."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Interdictum utrubi",
+   "b": "b6",
+   "tur": "not",
+   "on": "Utrubi kimi korur, üç kusur nedir?",
+   "arka": [
+    "Son **bir yılda** taşınırı daha uzun tutanı.",
+    "Karşı taraftan **vi, clam, precario** almamış olmalı."
+   ],
+   "hatirla": "zor, gizlilik, rica"
+  },
+  {
+   "id": "k20",
+   "yeni": 1,
+   "kaynak": "Ders notu · Zapt",
+   "b": "b5",
+   "tur": "not",
+   "on": "Satın aldığın malı gerçek malik geri aldı. Kime, hangi dava?",
+   "arka": [
+    "**Satıcıya**, actio empti.",
+    "Satıcı malı huzurla elinde tutmanı sağlamakla borçludur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Pratik notu · Cevapsız Olay 1",
+   "b": "b1",
+   "tur": "kitap",
+   "on": "Klasik dönemde başkasının atı sana bağışlandı; bağışlayan miras malı sanıyordu. 13 ay geçti. Malik misin?",
+   "arka": [
+    "**Evet**, iyi niyetliysen usucapio ile.",
+    "Bağış haklı sebeptir; at çalıntı değildir.",
+    "Taşınırda süre 1 yıldır."
+   ],
+   "hatirla": ""
+  }
+ ],
+ "ek": "2. dönem"
+}

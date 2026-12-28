@@ -1,0 +1,1126 @@
+{
+ "id": "d13",
+ "no": "5e",
+ "sira": 5.35,
+ "ad": "Yardımcı kişi ve sözleşmedeki üçüncü kişi",
+ "alt": "Olayda sözleşmenin tarafı olmayan kişinin rolünü bulup doğru maddeyi (116, 128, 129) ve sonucunu yazabileceksin. Pratik kitabı Olay 21 ve 23.",
+ "dk": 40,
+ "agirlik": 2,
+ "isinma": {
+  "kanca": {
+   "b": "Kurye telefonunu düşürdü",
+   "x": "İnternetten aldığın telefonu satıcının kendi elemanı getiriyor ve kapında yere düşürüyor. Ekran paramparça. Satıcı mesaj atıyor: “Ben düşürmedim, elemanımı da çok dikkatli seçtim.” Parasını kimden isteyeceksin?",
+   "c": "Satıcıdan. Eleman onun yardımcı kişisidir; dikkatli seçmiş olması sözleşmeden doğan sorumluluğu kaldırmaz (TBK 116)."
+  },
+  "resim": {
+   "tip": "karar",
+   "ad": "Olaydaki üçüncü kişinin rolü",
+   "adim": [
+    {
+     "s": "Borcu borçlu adına mı ifa ediyor?",
+     "e": "Yardımcı kişi: 116",
+     "h": "devam"
+    },
+    {
+     "s": "Davranışı mı garanti edildi?",
+     "e": "Fiilini üstlenme: 128",
+     "h": "devam"
+    },
+    {
+     "s": "Edim ona mı ifa edilecek?",
+     "e": "Yararına sözleşme: 129",
+     "h": "devam"
+    },
+    {
+     "s": "Onun adına mı işlem yapıldı?",
+     "e": "Temsil: 40",
+     "h": "Sıradan sözleşme"
+    }
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w1",
+    "t": "sec",
+    "s": "Tamirci çağırdın, çırağı lavaboyu kırdı. Zararı kimden istersin?",
+    "o": [
+     "Yalnız çıraktan",
+     "Tamirciden",
+     "Kimseden, kazadır",
+     "Çırağın ailesinden"
+    ],
+    "a": 1,
+    "x": "Çırak yardımcı kişidir; tamirci onun işi yürütürken verdiği zarardan sorumludur (TBK 116).",
+    "b": "b1"
+   },
+   {
+    "id": "w2",
+    "t": "dy",
+    "s": "Tamirci, çırağını özenle seçtiğini ispatlarsa sözleşmeye dayanan sorumluluktan kurtulur.",
+    "d": false,
+    "x": "Yardımcı kişide kurtuluş kanıtı yoktur; özen ispatı TBK 66'da işe yarar.",
+    "b": "b2"
+   },
+   {
+    "id": "w3",
+    "t": "esle",
+    "s": "Olayı maddesiyle eşleştir",
+    "c": [
+     [
+      "Nakliyeci işçisi taşıdığı dolabı kırdı",
+      "TBK 116"
+     ],
+     [
+      "Nakliye kamyonu yoldaki araca çarptı",
+      "TBK 66"
+     ],
+     [
+      "Komşum izin vermezse zararını öderim",
+      "TBK 128"
+     ],
+     [
+      "Parayı kızıma ödeyin, o isteyebilir",
+      "TBK 129"
+     ]
+    ],
+    "x": "Sözleşme varsa 116, dışarıdaki kişiye zarar varsa 66; söz verilen davranışsa 128, yararlanan varsa 129.",
+    "b": "b2"
+   },
+   {
+    "id": "w4",
+    "t": "dy",
+    "s": "Banka, çalışanının kusurundan sorumlu olmayacağını sözleşmeye yazarak kurtulabilir.",
+    "d": false,
+    "x": "İzinle yürütülen uzmanlık işinde bu kayıt kesin hükümsüzdür (TBK 116/3).",
+    "b": "b3"
+   },
+   {
+    "id": "w5",
+    "t": "bosluk",
+    "s": "Üçüncü kişinin fiilini üstlenen, fiil gerçekleşmezse ____ giderir.",
+    "a": "zararı",
+    "o": [
+     "zararı",
+     "fiili",
+     "cezayı"
+    ],
+    "x": "Üstlenen, üçüncü kişinin işini yapmaz; doğan zararı öder (TBK 128).",
+    "b": "b4"
+   },
+   {
+    "id": "w6",
+    "t": "sec",
+    "s": "(A), (B) ile kanundaki şekle uygun bir sözleşme yaptı: “(C) sana arsasını satacak, yoksa zararını öderim.” (C) satmazsa (B) kime gider?",
+    "o": [
+     "(C)'ye",
+     "(A)'ya",
+     "İkisine birden",
+     "Hiçbirine"
+    ],
+    "a": 1,
+    "x": "(C) taraf değildir, borcu yoktur. Söz veren (A) öder.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Sözleşmede “bedel oğluma ödenecek” yazıyorsa oğul mutlaka dava açabilir.",
+    "d": false,
+    "x": "Yalnız ödemenin kime yapılacağı gösterilmişse eksik sözleşmedir. Dava için talep yetkisi verilmiş olmalıdır.",
+    "b": "b5"
+   },
+   {
+    "id": "w8",
+    "t": "fazla",
+    "s": "Hangisi tam üçüncü kişi yararına sözleşmede yararlanana ait değildir?",
+    "o": [
+     "İfayı isteme",
+     "Dava açma",
+     "Borçlu olma",
+     "İcraya başvurma"
+    ],
+    "a": 2,
+    "x": "Taraf olmayan kişi sözleşmeyle borçlu yapılamaz.",
+    "b": "b5"
+   },
+   {
+    "id": "w9",
+    "t": "sira",
+    "s": "Yardımcı kişi cevabını sırala",
+    "o": [
+     "Taraflar arasında sözleşme var mı?",
+     "Üçüncü kişi rızayla ifaya katılmış mı?",
+     "Zarar işi yürütürken mi doğdu?",
+     "Farazi kusur",
+     "Sorumsuzluk kaydı geçerli mi?"
+    ],
+    "x": "Önce borç ilişkisi, en son savunma incelenir.",
+    "b": "b1"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b1",
+   "ad": "Yardımcı kişinin fiilinden sorumluluk (116)",
+   "k": [
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Borçlu, ifayı kanuna uygun olarak bıraktığı yardımcının işi yürütürken verdiği zararı kendi vermiş gibi öder; kendi kusuru aranmaz.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Şart",
+      "Dikkat"
+     ],
+     "sat": [
+      [
+       "**Borç ilişkisi**",
+       "Zarardan önce sözleşme var"
+      ],
+      [
+       "**Yardımcı kişi**",
+       "Borçlunun **rızası** yeter; emir ya da iş sözleşmesi aranmaz"
+      ],
+      [
+       "**İşi yürütürken**",
+       "İşlevsel bağ gerekir; yalnız **ifa vesilesiyle** verilen zarar yetmez"
+      ],
+      [
+       "**Borca aykırı davranış**",
+       "Yardımcının davranışı sözleşmeye aykırı olmalı"
+      ],
+      [
+       "**Farazi kusur**",
+       "“Borçlu kendisi böyle yapsaydı kusurlu olur muydu?”"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yardımcı kullanmak bizzat borca aykırıysa (**kullanılmayacağı** kararlaştırılmışsa) 116 değil **TBK 112** uygulanır."
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Olay 21: hatalı iğne",
+     "adim": [
+      {
+       "b": "(A) ile (B)",
+       "x": "tedavi sözleşmesi"
+      },
+      {
+       "b": "Hemşire (C)",
+       "x": "(B)'nin rızası ve talimatıyla iğne yapar"
+      },
+      {
+       "b": "Zarar",
+       "x": "bacakta sürekli işlev bozukluğu"
+      },
+      {
+       "b": "(B) sorumlu",
+       "x": "TBK 116/1, kurtuluş kanıtı yok"
+      }
+     ]
+    },
+    {
+     "t": "ornek",
+     "x": "Tamircinin çırağı lavaboyu kırarsa **116**; çıkarken cüzdan çalarsa 116 **değil**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 116/1",
+     "b": "Sorumluluk",
+     "x": "Borçlu, ifayı ya da hakkın kullanılmasını yardımcılarına kanuna uygun bırakmış olsa bile, onların işi yürüttükleri sırada karşı tarafa verdikleri zararı giderir."
+    }
+   ],
+   "karistirma": [
+    "Yardımcının kusuru değil, borçlunun **farazi** kusuru aranır.",
+    "Alacaklı sözleşmeye dayanarak **yardımcıya** gidemez; ona ancak haksız fiille gider."
+   ],
+   "kanca": "Rızayla giren yardımcı, borçlunun kendi eli sayılır.",
+   "sinav": "Pratik kitabı Olay 21: (B), sözleşmeye aykırılık kapsamında sorumlu mu? Dayanak ve şartlar?",
+   "yokla": {
+    "q": "Farazi kusur ne demek?",
+    "c": "Borçlu bu davranışı kendisi yapsaydı kusurlu sayılır mıydı? Sayılmayacaksa sorumlu olmaz."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "**Neden kendi yapmadığı işten sorumlu?** Yardımcı kullanan işini kolaylaştırır ve bundan yararlanır; onun riskini de üstlenir. Alacaklı ise sözleşmeyi yardımcıyla değil borçluyla yapmıştır."
+    },
+    {
+     "t": "p",
+     "x": "Aynı kural **hakkın kullanılmasında** da geçerlidir: kiracının evde birlikte yaşadığı kişi kiralanana zarar verirse kiracı sorumludur."
+    },
+    {
+     "t": "p",
+     "x": "**Organ** yardımcı kişi değildir; tüzel kişi onun fiilinden doğrudan sorumlu olur. **Mesafe satımında** (mal, alıcının isteğiyle ifa yerinden başka yere gönderilirse) taşıyıcı da ifa yardımcısı sayılmaz (TBK 208/3). İnternet alışverişini anlatan “mesafeli sözleşme” ayrı bir kavramdır."
+    }
+   ],
+   "notlar": []
+  },
+  {
+   "id": "b2",
+   "ad": "116 mı, 66 mı? Hangisi elverişli?",
+   "k": [
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Aynı davranış hem borca aykırılık hem haksız fiilse iki sorumluluk yarışır; zarar görene kural olarak 116 daha elverişlidir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İki sorumluluk yan yana",
+     "sol": "TBK 116",
+     "sag": "TBK 66",
+     "sat": [
+      [
+       "İlişki",
+       "Sözleşme",
+       "Haksız fiil"
+      ],
+      [
+       "Kim için?",
+       "Alacaklı",
+       "Zarar gören herkes"
+      ],
+      [
+       "Kurtuluş kanıtı",
+       "Yok",
+       "Seçme, talimat, denetim, işletme düzeni"
+      ],
+      [
+       "Zamanaşımı",
+       "10 yıl (146), vekâlette 5 (147)",
+       "2 ve 10 yıl (72)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Yarışma (TBK 60)**: hâkim, zarar gören aksini istemedikçe ya da kanun aksini öngörmedikçe **en iyi giderimi** sağlayan sebebe göre karar verir."
+    },
+    {
+     "t": "p",
+     "x": "Sınavda “hangisini tavsiye edersiniz?” sorusuna iki gerekçe yaz: **kurtuluş kanıtı yok** ve **süre kural olarak elverişli** (haksız fiilde öğrenmeden iki yıl)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 60",
+     "b": "Sebeplerin yarışması",
+     "x": "Sorumluluk birden çok sebebe dayanıyorsa hâkim, zarar gören aksini istemedikçe ya da kanun aksini öngörmedikçe en iyi giderimi sağlayan sebebe göre karar verir."
+    }
+   ],
+   "karistirma": [
+    "Nakliyecinin işçisi **taşıdığı eşyayı** kırarsa 116, **yoldaki araca** çarparsa 66."
+   ],
+   "kanca": "Sözleşme varsa 116, yabancıysa 66.",
+   "sinav": "Pratik kitabı Olay 21: (A)'ya hangi sebebe dayanmasını tavsiye edersiniz?",
+   "yokla": {
+    "q": "116 neden 66'dan elverişli?",
+    "c": "Kurtuluş kanıtı yoktur ve zamanaşımı kural olarak daha uzundur."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "(A) hangi maddeye dayandığını yazmasa da hâkim hukuku kendiliğinden uygular; sözleşme hükümlerine göre karar verebilir."
+    },
+    {
+     "t": "p",
+     "x": "İki rejim **karıştırılamaz**: 116'nın kurtuluş kanıtsızlığı ile 72'nin süresi birlikte seçilmez."
+    }
+   ],
+   "notlar": []
+  },
+  {
+   "id": "b3",
+   "ad": "Yardımcı için sorumsuzluk anlaşması",
+   "k": [
+    29
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Yardımcının fiilinden sorumluluk önceden kaldırılabilir; ama izinle yürütülen uzmanlık işlerinde bu kayıt kesin hükümsüzdür.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Kayıt geçerli mi?",
+     "adim": [
+      {
+       "s": "Zarardan önce mi yapıldı?",
+       "e": "devam",
+       "h": "İbra ya da sulh"
+      },
+      {
+       "s": "İzinle yürütülen uzmanlık işi mi?",
+       "e": "Kesin hükümsüz (116/3)",
+       "h": "Geçerli olabilir (116/2)"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Kural (116/2)**: kayıt, yardımcının **her derecedeki** kusurunu kapsayabilir."
+    },
+    {
+     "t": "p",
+     "x": "**İstisna (116/3)**: banka, hekim, avukat gibi kanun ya da yetkili makam **izniyle** çalışanlar bu kayda dayanamaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 116/2–3",
+     "b": "Sorumsuzluk anlaşması",
+     "x": "Yardımcı kişilerin fiilinden sorumluluk önceden yapılan anlaşmayla kaldırılabilir. Uzmanlığı gerektiren ve ancak izinle yürütülebilen hizmet, meslek ya da sanatta böyle bir anlaşma kesin olarak hükümsüzdür."
+    }
+   ],
+   "karistirma": [
+    "Zarardan **sonraki** anlaşma sorumsuzluk kaydı değildir: ibra ya da sulhtür."
+   ],
+   "kanca": "Banka izinli uzmandır: “sorumlu değilim” kaydı onu kurtarmaz.",
+   "sinav": "Pratik kitabı Olay 21: Banka, çalışanın kişisel kusurundan sorumlu olmadığını savunabilir mi?",
+   "yokla": {
+    "q": "Banka çalışanı için sorumsuzluk kaydı neden geçersiz?",
+    "c": "Bankacılık izinle yürütülen uzmanlık işidir; 116/3 kaydı kesin hükümsüz sayar."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Cevabı iki adımda kur: önce kaydın **kural olarak mümkün** olduğunu (116/2), sonra bankanın **istisnaya** girdiğini (116/3) yaz. Doğrudan “geçersizdir” demek kuralı atlamaktır."
+    },
+    {
+     "t": "p",
+     "x": "Kayıt matbu metinde yer alıyorsa genel işlem koşulu denetimi de ayrıca düşünülür (TBK 20–25)."
+    }
+   ],
+   "notlar": []
+  },
+  {
+   "id": "b4",
+   "ad": "Üçüncü kişinin fiilini üstlenme (128)",
+   "k": [
+    2
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Üstlenen, başkasının belli bir davranışta bulunacağını taahhüt eder; davranış gerçekleşmezse doğan zararı öder, üçüncü kişi borçlanmaz.",
+   "blocks": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Cevap"
+     ],
+     "sat": [
+      [
+       "**Nitelik**",
+       "Garanti sözleşmesinin özel türü; **bağımsız** borç"
+      ],
+      [
+       "**Taraflar**",
+       "Üstlenen ile alacaklı; üçüncü kişi **taraf değil**"
+      ],
+      [
+       "**Ne ödenir?**",
+       "**Olumlu zarar**; sınır ya da götürü miktar konabilir"
+      ],
+      [
+       "**Ne zaman?**",
+       "Fiil gerçekleşmeyince **muaccel** olur"
+      ],
+      [
+       "**Şekil**",
+       "Gerçek kişide **TBK 603** ile kefalet şekli"
+      ],
+      [
+       "**Rücu**",
+       "Bu sözleşmeye dayanarak **yok**"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Kefalet mi, üstlenme mi?",
+     "sol": "Kefalet",
+     "sag": "Üstlenme",
+     "sat": [
+      [
+       "Borç",
+       "Asıl borca bağlı",
+       "Bağımsız"
+      ],
+      [
+       "Savunma",
+       "Asıl borçlununkiler de",
+       "Yalnız kendi sözleşmesinden"
+      ],
+      [
+       "Ödeyince",
+       "Halef olur",
+       "Halef olmaz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "Yorumla anlaşılamazsa yükümlülük altına girenin lehine olan seçilir: **şüphede kefalet**."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 128",
+     "b": "Üstlenme",
+     "x": "Üçüncü bir kişinin fiilini başkasına karşı üstlenen, bu fiilin gerçekleşmemesinden doğan zararı giderir. Süreli üstlenmede, süre bitimine kadar yazılı başvuru yapılmazsa sorumluluğun sona ereceği kararlaştırılabilir."
+    }
+   ],
+   "karistirma": [
+    "Üstlenen fiili **yapmaz**, zararı **öder**.",
+    "“Elimden geleni yaptım” savunması geçmez: borçlanılan çaba değil **sonuçtur**."
+   ],
+   "kanca": "Garanti veren öder, adı geçen borçlanmaz.",
+   "sinav": "Pratik kitabı Olay 23: Sözleşmeyi nitelendirin; zararı ödeyen (B), (C)'ye rücu edebilir mi?",
+   "yokla": {
+    "q": "(B) ödediğini (C)'den isteyebilir mi?",
+    "c": "Bu sözleşmeye dayanarak hayır; ancak aralarında ayrı bir hukuki ilişki varsa ona dayanır."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Üstlenen, üçüncü kişiye ait savunmaları kullanamaz: üçüncü kişinin haklı olması ya da asıl ilişkinin geçersizliği onu kurtarmaz. Kendi sözleşmesinin geçersizliğini ve alacaklının fiili **kusuruyla engellediğini** ileri sürebilir."
+    },
+    {
+     "t": "p",
+     "x": "**Şekil (603)**: yazılı metin, azami miktar ve tarih; bunlar üstlenenin **el yazısıyla**. Eşin rızası da aranır. Tüzel kişinin verdiği güvencede bu şekil aranmaz."
+    },
+    {
+     "t": "p",
+     "x": "Tazminat alacağı muacceliyetten itibaren **10 yılda** zamanaşımına uğrar (TBK 146)."
+    }
+   ],
+   "notlar": []
+  },
+  {
+   "id": "b5",
+   "ad": "Üçüncü kişi yararına sözleşme (129)",
+   "k": [
+    2
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Edim, taraf olmayan bir kişiye ifa edilir; bu kişi edimi isteyebiliyorsa sözleşme tam, yalnız kabul edebiliyorsa eksiktir.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Tam mı, eksik mi?",
+     "sol": "Tam (129/2)",
+     "sag": "Eksik (129/1)",
+     "sat": [
+      [
+       "Yararlanan",
+       "Talep, dava, icra",
+       "Yalnız kabul"
+      ],
+      [
+       "Vaadettiren",
+       "İfayı isteyebilir",
+       "İfayı isteyebilir"
+      ],
+      [
+       "İbra",
+       "Bildirimden sonra yapamaz",
+       "Her zaman yapabilir"
+      ],
+      [
+       "Olay 23",
+       "Kira bedeli",
+       "Hurda bedeli"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Ölçüt**: tarafların açık ya da örtülü **amacı**, **örf ve âdet** ya da **kanun** yararlanana talep yetkisi veriyor mu? **Şüphede eksik**."
+    },
+    {
+     "t": "p",
+     "x": "Yararlanan taraf değildir; bilgisi ve rızası **aranmaz**, ama edimi kabul etmeyebilir. Hiçbir zaman **borçlu** yapılamaz."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "TBK 129",
+     "b": "Yararına sözleşme",
+     "x": "Kendi adına sözleşme yapan, üçüncü kişi yararına koydurduğu edimin ona ifasını isteyebilir. Amaç ya da örf ve âdet uygunsa üçüncü kişi de isteyebilir; hakkını kullanmak istediğini bildirdikten sonra alacaklı borçluyu ibra edemez, borcu değiştiremez."
+    }
+   ],
+   "karistirma": [
+    "**128**: üçüncü kişinin **davranışı** garanti edilir. **129**: üçüncü kişiye **edim** sağlanır.",
+    "Temsilde sözleşme **başkası adına**, burada **kendi adına** yapılır."
+   ],
+   "kanca": "İsteyebiliyorsa tam, yalnız alabiliyorsa eksik.",
+   "sinav": "Pratik kitabı Olay 23: (F) dava açabilir mi? (E) alacağı tek başına ibra edebilir mi?",
+   "yokla": {
+    "q": "Eksik sözleşmede baba alacağı ibra ederse oğul ne yapabilir?",
+    "c": "Hiçbir şey; alacak ve tasarruf yetkisi vaadettirendedir."
+   },
+   "ayrinti": [
+    {
+     "t": "p",
+     "x": "Bağımsız bir sözleşme tipi değildir: satış, kira, bağışlama böyle yapılabilir. **Şekli**, içinde yer aldığı sözleşmenin şeklidir."
+    },
+    {
+     "t": "p",
+     "x": "Kanunun tam saydığı hâller vardır: işverenin işçiler yararına yaptırdığı sorumluluk sigortası (TBK 130) ve üçüncü kişi yararına sigorta (TTK 1454) gibi."
+    },
+    {
+     "t": "p",
+     "x": "Yararlananın bildirimi **şekilsizdir** ve borçluya yapılır. O andan sonra alacaklının ibra ve değişiklik işlemleri yararlananı etkilemez."
+    }
+   ],
+   "notlar": []
+  }
+ ],
+ "hap": [
+  {
+   "id": "h1",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b1",
+   "tur": "kitap",
+   "baslik": "Hemşirenin hatalı iğnesi",
+   "olay": "Ortopedist (B)'nin hemşiresi (C), tedavi sırasında hatalı iğneyle hasta (A)'nın bacağında kalıcı işlev bozukluğuna yol açar.",
+   "sorular": [
+    {
+     "s": "(B), sözleşmeye aykırılıktan sorumlu mudur?",
+     "dikkat": "",
+     "kural": "Borçlu, ifayı bıraktığı yardımcının işi yürütürken verdiği zararı giderir (TBK 116/1). Borçlunun kusuru aranmaz, farazi kusura bakılır.",
+     "uygula": "(C), (B)'nin rızası ve talimatıyla tedaviye katılmıştır. Zarar iğneden, yani işin yürütülmesinden doğmuştur.",
+     "sonuc": "(B) sorumludur; hemşireyi özenle seçmiş olması onu kurtarmaz."
+    }
+   ],
+   "akil": "Yardımcının eli, borçlunun elidir."
+  },
+  {
+   "id": "h2",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b3",
+   "tur": "kitap",
+   "baslik": "Bankanın “sorumlu değilim” kaydı",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Banka, çalışanının zimmetinden sorumlu olmadığını sözleşmedeki kayda dayanarak savunabilir mi?",
+     "dikkat": "",
+     "kural": "Yardımcının fiilinden sorumluluk önceden kaldırılabilir (TBK 116/2). İzinle yürütülen uzmanlık işinde bu kayıt kesin hükümsüzdür (TBK 116/3).",
+     "uygula": "Banka, izinle kurulan ve uzmanlık isteyen bir kurumdur; çalışan yardımcı kişidir.",
+     "sonuc": "Kayıt kesin hükümsüzdür; banka TBK 116/1 ile sorumludur."
+    }
+   ],
+   "akil": "Önce kural (116/2), sonra istisna (116/3)."
+  },
+  {
+   "id": "h3",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b4",
+   "tur": "kitap",
+   "baslik": "Komşunun geçit vereceği sözü",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Komşu (C)'nin geçit hakkı kuracağını (A)'ya karşı üstlenen (B) neyi borçlanır, (C)'ye rücu edebilir mi?",
+     "dikkat": "Gerçek kişinin verdiği güvencede TBK 603 ile kefalet şekli aranır.",
+     "kural": "Üçüncü kişinin fiilini üstlenen, fiilin gerçekleşmemesinden doğan zararı giderir (TBK 128/1). Üçüncü kişi borç altına girmez.",
+     "uygula": "(C) geçidi kurmamıştır; (B), sözleşmedeki sınıra kadar (A)'nın olumlu zararını öder. (C) sözleşmenin tarafı değildir.",
+     "sonuc": "Garanti sözleşmesidir; (C)'ye bu sözleşmeye dayanarak rücu edilemez."
+    }
+   ],
+   "akil": "Garanti veren öder, adı geçen borçlanmaz."
+  },
+  {
+   "id": "h4",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b5",
+   "tur": "kitap",
+   "baslik": "Baba ibra etti, oğul itiraz etti",
+   "olay": "",
+   "sorular": [
+    {
+     "s": "Bedelin (F)'ye ödeneceği kararlaştırılan satışta alacaklı (E), borçluyu tek başına ibra edebilir mi?",
+     "dikkat": "Tam olsaydı, (F) hakkını kullanacağını bildirdikten sonra ibra edilemezdi (TBK 129/2).",
+     "kural": "Yararlanana talep yetkisi verildiği anlaşılmıyorsa eksik üçüncü kişi yararına sözleşme vardır (TBK 129/1); alacak vaadettirendedir.",
+     "uygula": "Yalnız ödemenin kime yapılacağı gösterilmiştir. (F) ifayı kabul edebilir, isteyemez.",
+     "sonuc": "İbra geçerlidir, (F)'nin itirazı yerinde değildir."
+    }
+   ],
+   "akil": "İsteyebiliyorsa tam, yalnız alabiliyorsa eksik."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t1",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "116 ile 66'yı karşılaştıran öğrencinin hangi cümlesi yanlıştır?",
+   "c": [
+    {
+     "x": "116 sözleşmeye, 66 haksız fiile dayanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Aynı davranış ikisini birden doğurabilir; hâkim en iyi giderimi sağlayanı uygular.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "116'da borçlu, yardımcısını özenle seçtiğini ispatlayarak kurtulur.",
+     "d": true,
+     "n": "Bu kurtuluş kanıtı yalnız 66'dadır; 116'da yoktur."
+    },
+    {
+     "x": "Vekâlet sözleşmesinde alacak beş yılda zamanaşımına uğrar.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t2",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(E), hurdalarını (G)'ye satar. Bedel (F)'ye ödenecektir; (F)'nin isteyebileceği yazılmamıştır. (E), (G)'yi ibra eder.",
+   "s": "Temel olayda ibra geçerlidir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(F)'nin bedeli isteyebileceği yazılmış ve (F) bunu istediğini (G)'ye bildirmiştir",
+     "d": true,
+     "n": "İbra artık yapılamaz (TBK 129/2)."
+    },
+    {
+     "x": "(F) ibradan önce babasına kızıp itiraz etmiştir",
+     "d": false,
+     "n": "Eksik sözleşmede itirazın etkisi yoktur; alacak (E)'dedir."
+    },
+    {
+     "x": "İbrayı (E) değil (F) yapmıştır",
+     "d": true,
+     "n": "Geçersizdir; (F) alacaklı değildir, tasarruf edemez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t3",
+   "yeni": 7,
+   "kaynak": "Ders notu · Üçüncü kişinin fiilini üstlenme",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Üçüncü kişinin fiilini üstlenme için hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Üçüncü kişi, sözleşmeyi öğrenince borç altına girer",
+     "d": false,
+     "n": "Taraf değildir; öğrenmesi onu borçlu yapmaz."
+    },
+    {
+     "x": "Üstlenen, asıl borçlunun bütün savunmalarını kullanabilir",
+     "d": false,
+     "n": "Bu kefaletin özelliğidir; üstlenmede borç bağımsızdır."
+    },
+    {
+     "x": "Fiil gerçekleşmezse üstlenen doğan zararı giderir",
+     "d": true,
+     "n": "Borcu fiili yapmak değil, zararı ödemektir (TBK 128/1)."
+    },
+    {
+     "x": "Ödeyen üstlenen kendiliğinden alacaklıya halef olur",
+     "d": false,
+     "n": "Halefiyet kefalette vardır, burada yoktur."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t4",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21 ve 23",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdakilerden hangileri TBK 116 kapsamındadır?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "II'de yaya ile sözleşme yoktur; orada ancak haksız fiil hükümleri düşünülür."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Boyacının işçisi, boyarken müşterinin aynasını kırar",
+    "Boyacının işçisi, işe gelirken yolda bir yayaya çarpar",
+    "Kuaförün çırağı, saç boyarken müşterinin cildini yakar"
+   ]
+  },
+  {
+   "id": "t5",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b3",
+   "zor": 3,
+   "olay": "",
+   "s": "Bankanın sorumsuzluk kaydını değerlendir.",
+   "c": [
+    {
+     "x": "Kayıt geçerlidir, çünkü [[yardımcı kişinin fiilinden sorumluluk her zaman kaldırılabilir]] (TBK 116/2). Banka bu yüzden müşterinin zararını ödemez, müşteri çalışana gider.",
+     "d": false,
+     "n": "116/3 izinli uzmanlık işlerini dışarıda tutar."
+    },
+    {
+     "x": "Kural olarak yardımcı için sorumsuzluk kaydı konabilir (TBK 116/2). Ancak banka izinle yürütülen uzmanlık işi yapar; kayıt kesin hükümsüzdür (116/3) ve banka sorumludur.",
+     "d": true,
+     "n": "Kuralı, istisnayı ve sonucu sırayla verir."
+    },
+    {
+     "x": "Kayıt kesin hükümsüzdür, çünkü [[sorumsuzluk anlaşması hiçbir sözleşmede yapılamaz]]. Banka bu nedenle yardımcı kişinin fiilinden doğan zararı müşteriye öder.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: 116/2 kayda kural olarak izin verir."
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b4",
+   "zor": 3,
+   "olay": "",
+   "s": "Zararı ödeyen (B), geçit vermeyen komşu (C)'ye rücu edebilir mi?",
+   "c": [
+    {
+     "x": "Edebilir, çünkü [[(C), sözleşmeyle geçit kurma borcu altına girmiştir]]. (C) borcunu yerine getirmediğinden (B) ödediği bedelin tamamını ondan isteyebilir.",
+     "d": false,
+     "n": "(C) taraf değildir; başkalarının sözleşmesi onu borçlandırmaz."
+    },
+    {
+     "x": "Kural olarak edemez: (C) sözleşmenin tarafı değildir, (B) kendi borcunu ödemiştir (TBK 128). Aralarında ayrı bir hukuki ilişki varsa (B) ancak ona dayanabilir.",
+     "d": true,
+     "n": "Nisbiliği kurar, istisnayı da yazar."
+    },
+    {
+     "x": "Edebilir, çünkü [[(B) ödeyince (A)'nın haklarına halef olur]]. Bu halefiyet kefaletteki gibi kendiliğinden doğar ve (B) komşuya başvurur.",
+     "d": false,
+     "n": "Halefiyet kefalete özgüdür; üstlenmede yoktur."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k1",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b1",
+   "tur": "kitap",
+   "on": "TBK 116'nın şartları?",
+   "arka": [
+    "Borç ilişkisi",
+    "Rızayla ifaya katılan yardımcı kişi",
+    "İşi yürütürken, borca aykırı davranışla zarar",
+    "Farazi kusur"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k2",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b1",
+   "tur": "kitap",
+   "on": "Yardımcı kişi olmak için emir altında çalışmak gerekir mi?",
+   "arka": [
+    "Hayır, borçlunun rızasıyla ifaya katılmak yeter",
+    "Emir ve talimat TBK 66'da aranır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k3",
+   "yeni": 7,
+   "kaynak": "Ders notu · Yardımcı kişiler",
+   "b": "b1",
+   "tur": "not",
+   "on": "Farazi kusur sorusu nasıl sorulur?",
+   "arka": [
+    "Borçlu bu davranışı kendisi yapsaydı kusurlu sayılır mıydı?",
+    "Hayırsa sorumlu değildir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "yeni": 7,
+   "kaynak": "Ders notu · Yardımcı kişiler",
+   "b": "b1",
+   "tur": "not",
+   "on": "Yardımcı kullanmak yasaklanmışsa hangi madde?",
+   "arka": [
+    "TBK 116 değil, TBK 112",
+    "Kullanmanın kendisi borca aykırıdır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b2",
+   "tur": "kitap",
+   "on": "Müşteriye neden 66 değil 116 önerilir?",
+   "arka": [
+    "116'da kurtuluş kanıtı yok",
+    "Zamanaşımı kural olarak daha uzun"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "yeni": 7,
+   "kaynak": "Ders notu · Yarışma",
+   "b": "b2",
+   "tur": "not",
+   "on": "Yardımcının zararında üç süre?",
+   "arka": [
+    "Sözleşme: 10 yıl (146)",
+    "Vekâlet: 5 yıl (147)",
+    "Haksız fiil: öğrenmeden 2, fiilden 10 yıl (72)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b2",
+   "tur": "kitap",
+   "on": "Sebepler yarışırsa hâkim hangisini uygular?",
+   "arka": [
+    "En iyi giderimi sağlayanı (TBK 60)",
+    "Zarar gören aksini isterse ya da kanun aksini öngörürse değişir"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "yeni": 7,
+   "kaynak": "Ders notu · Yardımcı kişiler",
+   "b": "b2",
+   "tur": "not",
+   "on": "Nakliye işçisi: dolabı kırdı, yolda araca çarptı?",
+   "arka": [
+    "Taşıdığı dolap: 116",
+    "Yoldaki araç: 66"
+   ],
+   "hatirla": "Kiminle sözleşme var?"
+  },
+  {
+   "id": "k9",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b3",
+   "tur": "kitap",
+   "on": "Yardımcı için sorumsuzluk kaydı ne zaman hükümsüz?",
+   "arka": [
+    "Uzmanlık gerektiren ve izinle yürütülen işte (116/3)",
+    "Örnek: banka"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b3",
+   "tur": "kitap",
+   "on": "Sorumsuzluk kaydı neyi kapsayabilir?",
+   "arka": [
+    "Yardımcının her derecedeki kusurunu (116/2)",
+    "Zarardan önce yapılmış olmalı"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 21",
+   "b": "b3",
+   "tur": "kitap",
+   "on": "Zarardan sonra yapılan “istemiyorum” anlaşması nedir?",
+   "arka": [
+    "Sorumsuzluk kaydı değil",
+    "İbra ya da sulh"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "Üçüncü kişinin fiilini üstlenen ne borçlanır?",
+   "arka": [
+    "Fiili değil, gerçekleşmemesinden doğan zararı",
+    "Olumlu zarar",
+    "Fiil gerçekleşmeyince muaccel"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "Üstlenmenin şekli?",
+   "arka": [
+    "Gerçek kişide TBK 603 ile kefalet şekli",
+    "Yazılı, azami miktar, tarih; el yazısıyla",
+    "Evliyse kural olarak eşin yazılı rızası"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 7,
+   "kaynak": "Ders notu · Üçüncü kişinin fiilini üstlenme",
+   "b": "b4",
+   "tur": "not",
+   "on": "Kefaletten üç farkı?",
+   "arka": [
+    "Borç bağımsız",
+    "Asıl borçlunun savunmaları kullanılamaz",
+    "Halefiyet yok"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "Ödeyen üstlenen üçüncü kişiye dönebilir mi?",
+   "arka": [
+    "Bu sözleşmeye dayanarak hayır",
+    "Ayrı bir hukuki ilişki varsa ona dayanır"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b5",
+   "tur": "kitap",
+   "on": "Tam ve eksik üçüncü kişi yararına sözleşme farkı?",
+   "arka": [
+    "Tam: yararlanan ister, dava açar",
+    "Eksik: yalnız kabul eder",
+    "Şüphede eksik"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 7,
+   "kaynak": "Pratik kitabı · Olay 23",
+   "b": "b5",
+   "tur": "kitap",
+   "on": "Yararlananın talep yetkisi nereden doğar?",
+   "arka": [
+    "Tarafların açık ya da örtülü amacı",
+    "Örf ve âdet",
+    "Kanun"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 7,
+   "kaynak": "Ders notu · Üçüncü kişi yararına sözleşme",
+   "b": "b5",
+   "tur": "not",
+   "on": "Yararlananın bildirimi neyi değiştirir?",
+   "arka": [
+    "Alacaklı artık ibra edemez",
+    "Borcun nitelik ve kapsamını değiştiremez (129/2)"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 7,
+   "kaynak": "Ders notu · Üçüncü kişi yararına sözleşme",
+   "b": "b5",
+   "tur": "not",
+   "on": "128 ile 129 arasındaki fark?",
+   "arka": [
+    "128: üçüncü kişinin davranışı garanti edilir",
+    "129: üçüncü kişiye edim sağlanır",
+    "İkisinde de üçüncü kişi borçlanmaz"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k20",
+   "yeni": 7,
+   "kaynak": "Ders notu · Üçüncü kişi yararına sözleşme",
+   "b": "b5",
+   "tur": "not",
+   "on": "Üçüncü kişi yararına sözleşme ile temsil farkı?",
+   "arka": [
+    "Burada kişi kendi adına sözleşme yapar",
+    "Temsilde başkası adına yapar, taraf temsil olunandır"
+   ],
+   "hatirla": ""
+  }
+ ],
+ "uyari": "Kesin değil: sınıf grubundaki mesaja göre (27 Aralık) pratik kitabından Olay 21 ve 23 de gelebilir. Resmî kapsamda yok; önce öteki durakları bitir."
+}

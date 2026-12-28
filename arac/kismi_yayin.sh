@@ -13,7 +13,7 @@ node "$OLDPWD/arac/smoke.js" 390 | grep -q "hata yok" || { echo SMOKE HATA; exit
 git add paket index.html sw.js
 git commit -qm "$MSG
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_017DYGgngiv9VfzULNw9Q4qW"
 git push -q origin HEAD:main
 cd "$OLDPWD"
