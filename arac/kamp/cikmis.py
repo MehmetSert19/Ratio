@@ -56,7 +56,7 @@ for no, s in enumerate(open(dosya, encoding='utf-8'), 1):
     if m:
         a, v = m[1], m[2].strip(); s0 = None
         if a in ('puan', 'kac'): k[a] = int(v) if v.isdigit() else h('sayı değil')
-        elif a == 'tur': k[a] = v if v in ('okul', 'kitap', 'cikmis', 'not') else h('tur: okul/kitap/cikmis/not')
+        elif a == 'tur': k[a] = v if v in ('okul', 'kitap', 'cikmis', 'not', 'ek') else h('tur: okul/kitap/cikmis/not/ek')
         elif a in ('hap', 'bilgi', 'eksik'): k.setdefault(a, []).append(v)
         elif a == 'kelime': k[a] = [x.strip() for x in v.split('·')]
         elif a == 'gorus': k[a] = gorus(v) or h('gorus biçimi')

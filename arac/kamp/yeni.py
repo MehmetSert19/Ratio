@@ -29,7 +29,7 @@ def bitir():
     if cur: D[cur['dk']][cur['tur']].append(cur['o'])
     cur = None
 dk = None
-KAY = re.compile(r'^@(\w+)\s+(?:(okul|cikmis|kitap|not)\s+)?\[(.+?)\]\s+(b\d+)(?:\s+z([123]))?(?:\s*::\s*(.+))?$')
+KAY = re.compile(r'^@(\w+)\s+(?:(okul|cikmis|kitap|not|ek)\s+)?\[(.+?)\]\s+(b\d+)(?:\s+z([123]))?(?:\s*::\s*(.+))?$')
 def nd(s):
     a, _, b = s.partition('=>'); return a.strip(), b.strip()
 for no, L in enumerate(open(sys.argv[2], encoding='utf-8'), 1):

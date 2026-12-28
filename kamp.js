@@ -24,7 +24,7 @@ const SVG = {
   test: '<path d="M4 6l1.5 1.5L8 5M4 12.5L5.5 14 8 11.5M4 19l1.5 1.5L8 18M11.5 6.5H20M11.5 13H20M11.5 19.5H20"/>', simsek: '<path d="M13 3L5.5 13.5H11L10 21l8-11h-5.5z"/>', liste: '<path d="M4 6h16M4 12h16M4 18h10"/>', asagi: '<path d="M6 9.5l6 6 6-6"/>', lugat: '<path d="M5 5.5A2 2 0 0 1 7 3.5h11.5v14H7a2 2 0 0 0-2 2z"/><path d="M5 19.5a1.5 1.5 0 0 0 1.5 1.5h12v-3.5M9 13l2.7-6.5h.6L15 13M10 11h4"/>'
 };
 const ik = n => SVG[n] ? `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${SVG[n]}</svg>` : IC(n);
-const TUR_AD = { okul: 'Okul pratiği', cikmis: 'Çıkmış', kitap: 'Pratik kitabı', not: 'Ders notu' };
+const TUR_AD = { okul: 'Okul pratiği', cikmis: 'Çıkmış', kitap: 'Pratik kitabı', not: 'Ders notu', ek: 'Ek olay' };
 const TIP_AD = { w: 'Isınma', b: 'Yokla', h: 'Hap', t: 'Kendini dene', k: 'Kart', q: 'Test', a: 'Kapat–anlat', m: 'Madde ve sayı' };
 const ADIM = [['Isınma', 'Isınma'], ['Hızlı tekrar', 'Tekrar'], ['Hap', 'Hap'], ['Kendini dene', 'Dene'], ['Kartlar', 'Kartlar']];
 
