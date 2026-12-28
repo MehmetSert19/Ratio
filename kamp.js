@@ -1077,6 +1077,7 @@ const cikDeste = (e, p, v) => {
   if (v === 'eksik') return L.filter(x => r(x) && r(x).p < 100).sort((a, b) => r(a).t - r(b).t).map(id);
   if (v === 'cok') return L.filter(x => x.kac >= 4).map(id);
   if (v === 'asama') return L.filter(x => x.as).map(id);
+  if (v === 'okul') return p.cikmis.ad === 'Pratikler' ? [] : L.filter(x => x.tur === 'okul').map(id);
   if (v === 'yeni') return L.filter(x => !r(x)).map(id);
   return p.cikmis.kartlar.filter(x => x.ko === v).map(id);
 };
@@ -1089,7 +1090,7 @@ function vCikmis(e, p) {
   return `<section class="km col km-cikmis">${geri('#kamp', 'Vize Kampı')}<h1 class="title">${esc(p.ad)}</h1>${cikSekme(e, p, 1)}
     <p class="lead">${esc(C.alt || 'Olaylar ve sınav soruları, ilk konudan son konuya.')} Önce cevabı say. “Hap cevap” soruyu bir bakışta özetler, “Kartı çevir” bütün adımları sırayla açar.</p>
     <p class="km-cil"><span class="pbar" aria-hidden="true"><i style="width:${yuzde(tam / top)}%"></i></span><span class="tnum">${tam}/${top} kart tam puan</span></p>
-    <div class="km-klb">${yn ? `<button class="btn pri" data-act="km-c-tur" data-v="yeni">${yn === top ? 'Baştan başla' : 'Kaldığın yerden sürdür'}</button>` : ''}${ek ? `<button class="btn${yn ? '' : ' pri'}" data-act="km-c-tur" data-v="eksik">Eksik kaldıklarım <span class="tnum">${ek}</span></button>` : ''}${sec('cok', 'En çok çıkanlar', N('cok'))}${sec('asama', 'Aşama kartları', N('asama'))}</div>${(o => o.length ? `<nav class="km-ikit" aria-label="Olay turları">${o.map(([a, i, b, c]) => `<a href="#kamp-${d}-${a}">${ik(i)}<span><b>${b}</b><span>${c}</span></span></a>`).join('')}</nav>` : '')([neL(p).length && ['ne', 'goz', 'Bu olay ne soruyor?', 'Olaydan konuyu bul'], yaL(p, d).length && ['olsa', 'ayir', 'Şöyle olsaydı?', 'Tek olgu değişir']].filter(Boolean))}
+    <div class="km-klb">${yn ? `<button class="btn pri" data-act="km-c-tur" data-v="yeni">${yn === top ? 'Baştan başla' : 'Kaldığın yerden sürdür'}</button>` : ''}${ek ? `<button class="btn${yn ? '' : ' pri'}" data-act="km-c-tur" data-v="eksik">Eksik kaldıklarım <span class="tnum">${ek}</span></button>` : ''}${sec('okul', 'Okul pratikleri', N('okul'))}${sec('cok', 'En çok çıkanlar', N('cok'))}${sec('asama', 'Aşama kartları', N('asama'))}</div>${(o => o.length ? `<nav class="km-ikit" aria-label="Olay turları">${o.map(([a, i, b, c]) => `<a href="#kamp-${d}-${a}">${ik(i)}<span><b>${b}</b><span>${c}</span></span></a>`).join('')}</nav>` : '')([neL(p).length && ['ne', 'goz', 'Bu olay ne soruyor?', 'Olaydan konuyu bul'], yaL(p, d).length && ['olsa', 'ayir', 'Şöyle olsaydı?', 'Tek olgu değişir']].filter(Boolean))}
     ${kap(p, C.konular).map((k, i) => { const L = C.kartlar.filter(x => x.ko === k.id); return L.length ? `<section class="km-cko"><header><h2>${i + 1}. ${esc(k.ad)}</h2><button class="btn sm" data-act="km-c-tur" data-v="${k.id}" aria-label="${esc(k.ad)}: konuyu çalış">Konuyu çalış</button></header><ul class="km-ylist">${L.map(satir).join('')}</ul></section>` : ''; }).join('')}${(M => ekKutu(p, M.length + ' kart', M.length && `<p class="muted small">Hazırladıkların duruyor; turlara ve sayılara girmez.</p><ul class="km-ylist">${M.map(satir).join('')}</ul>`))(kapD(p, C.kartlar))}</section>`;
 }
 function vCikKart(e, p, u) {
