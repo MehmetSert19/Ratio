@@ -137,7 +137,7 @@ def durak(d, o, konular, sayac):
     if ns < 3: d.hata(y0, f'{ns} şema (en az 3)')
     if not 3 <= len(o.get('tekrar') or []) <= 9: d.hata(y0, f"{len(o.get('tekrar') or [])} tekrar bölümü (4–8)")
     # hap
-    TUR = ('okul', 'cikmis', 'kitap', 'not', 'ek')
+    TUR = ('okul', 'cikmis', 'cikabilir', 'kitap', 'not', 'ek')
     H = o.get('hap') or []
     if not 3 <= len(H) <= 26: d.hata(y0, f'{len(H)} hap (3–26)')
     for h in H:

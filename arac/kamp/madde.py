@@ -84,15 +84,19 @@ def ayikla():
 SOZ={'VAHS','RS','UHK','MONTRÖ'}   # tam metni yok, yalnız öz
 DERS=['medeni','borclar','umumi','idare','roma','ceza','genel-kamu','anayasa','deniz','hukuk-felsefesi','thl','maliye']
 DN=collections.defaultdict(collections.Counter)   # Kendini dene sorularında geçiş
+def metinler():   # kaynak metin yoksa yayındaki paketten: resmî metinler kaybolmaz
+    if os.path.exists(TMP+'metin.json'): return json.load(open(TMP+'metin.json'))
+    P=json.load(open(os.path.join(KOK,'..','..','paket','kamp-madde.json')))['m']; return {a:{'b':e.get('b',''),'t':e['t']} for a,e in P.items() if e.get('t')}
+def ozler(): return json.load(open(KOK+'/madde.json')) if os.path.exists(KOK+'/madde.json') else {}
 def tara():
-    M=json.load(open(TMP+'metin.json')); S=collections.defaultdict(collections.Counter); K=collections.defaultdict(list); O=collections.defaultdict(list); yok=collections.Counter(); DN.clear()
+    M=metinler(); OZ=ozler(); S=collections.defaultdict(collections.Counter); K=collections.defaultdict(list); O=collections.defaultdict(list); yok=collections.Counter(); DN.clear()
     for d in DERS:
         for f in sorted(glob.glob(f'{KOK}/{d}/*.json')):
             j=json.load(open(f)); D0=j['id'] if isinstance(j,dict) and 'tekrar' in j else ''
             for s,q in metin2(j,D0):
                 for k,n in atif(s,d,q):
                     a=f'{k} {n}'
-                    if a in M or k in SOZ: S[a][d]+=1
+                    if a in M or k in SOZ or a in OZ: S[a][d]+=1
                     else: yok[d+': '+a]+=1
             for b in j.get('tekrar',[]) if isinstance(j,dict) else []:
                 for x in b.get('kanun') or []:
@@ -128,8 +132,7 @@ def oku():   # yazi-*.txt -> madde.json
                 else: J[a][q]=v
     json.dump(J,open(KOK+'/madde.json','w'),ensure_ascii=False,indent=1,sort_keys=True); return J,uy
 def kur(cik=None):
-    S,K,O,_=tara(); M=json.load(open(TMP+'metin.json')) if os.path.exists(TMP+'metin.json') else {}
-    J=json.load(open(KOK+'/madde.json')) if os.path.exists(KOK+'/madde.json') else {}
+    S,K,O,_=tara(); M=metinler(); J=ozler()
     kel=lambda x:len(re.findall(r'[\w’\'/.]+',x)); hata=[]; kart=collections.defaultdict(set)
     for a,v in K.items():
         for d,i,_a,_h in v: kart[(d,i)].add(a)
