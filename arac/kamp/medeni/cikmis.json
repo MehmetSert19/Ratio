@@ -4029,16 +4029,17 @@
      "o": 1
     },
     {
-     "b": "1. ihtimal: beyan ibra sayılır",
-     "x": "İbra şekle bağlı değildir (TBK 132). “İstemeyeceğim” sözü alacaktan kesin vazgeçme olarak yorumlanırsa borç sona ermiştir.",
+     "b": "İbra mı? Şekle bağlı değildir",
+     "x": "İbra şekle bağlı değildir (TBK 132); ama alacaktan kesin vazgeçme iradesi gerekir. Borç ancak böyle bir anlaşmayla sona erer.",
      "o": 1
     },
     {
-     "b": "İbra için irade açık olmalı",
-     "x": "Söz yalnız “şimdilik istemem” anlamına geliyorsa ibra yoktur. Alacak sürer ve öteki engellere bakılır."
+     "b": "Olayda ibra yok",
+     "x": "Söz, zor durumdaki (B)'yi rahatlatmak için söylenmiştir. Kesin vazgeçme anlaşması olduğu anlaşılmadığından ibra kabul edilmez; alacak sürer.",
+     "o": 1
     },
     {
-     "b": "2. ihtimal: zamanaşımı dolmamış",
+     "b": "Zamanaşımı da dolmamış",
      "x": "Alacak, muaccel olduğu günden başlayarak on yılda zamanaşımına uğrar (TBK 146). 2017'den bu yana on yıl geçmemiştir. (B) yalnız geçen süreye dayanamaz.",
      "o": 1
     },
@@ -4077,9 +4078,9 @@
      "ad": "Alacak istenebilir mi?",
      "adim": [
       {
-       "s": "Beyan kesin vazgeçme mi?",
-       "e": "İbra: borç bitti (TBK 132)",
-       "h": "Devam"
+       "s": "Beyan kesin vazgeçme anlaşması mı?",
+       "e": "İbra: borç biter (TBK 132)",
+       "h": "Olayda böyle; devam"
       },
       {
        "s": "On yıl doldu mu?",
@@ -4096,13 +4097,13 @@
    ],
    "hap": [
     "**Alacak talep edilemez.**",
-    "Beyan kesin vazgeçmeyse **ibra**: borç bitmiştir (**TBK 132**).",
-    "İbra değilse **10 yıllık zamanaşımı dolmamıştır** (**TBK 146**), bu engel değildir.",
-    "Ama beyan, ona güvenerek kurulan iş ve uzun süre: **çelişkili davranış**, **TMK 2/II**."
+    "**İbra kabul edilmez**: “merak etme” sözünden kesin vazgeçme anlaşılmıyor (**TBK 132**).",
+    "**10 yıllık zamanaşımı dolmamıştır** (**TBK 146**), bu da engel değildir.",
+    "Engel **TMK 2/II**: beyan, ona güvenerek kurulan iş ve uzun süre birleşince **çelişkili davranış**."
    ],
    "eksik": [
     "“Zamanaşımı doldu” yazma; 2017 satışında on yıl dolmamıştır.",
-    "İbra ihtimalini tartışmadan TMK 2'ye atlama.",
+    "İbrayı tartış ve birini seç: “ibra sayılırsa, sayılmazsa” diye açık bırakma.",
     "Üç olguyu birlikte yaz: beyan, güvene dayalı düzenleme, uzun süre."
    ],
    "kelime": [
@@ -4124,7 +4125,7 @@
     {
      "a": "açık beyan",
      "k": "borcunu ödemesini istemeyeceğini söyler",
-     "x": "Kesin vazgeçmeyse ibra; değilse güven yaratan beyan",
+     "x": "Kesin vazgeçme anlaşılmıyor: ibra değil, güven yaratan beyan",
      "m": "TBK 132"
     },
     {
@@ -5856,6 +5857,15 @@
      "o": 1
     },
     {
+     "b": "Gücü olsaydı kusurlu sayılırdı",
+     "x": "Bir satıcının arabasını denize atmak, ayırt etme gücü olan biri için kasıtlı haksız fiildir. TBK 65'e gitmeden önce bu denetimi yaz.",
+     "o": 1
+    },
+    {
+     "b": "TBK 59 neden değil?",
+     "x": "TBK 59 gücünü geçici olarak yitireni ilgilendirir. (A)'nın gücünü kendi kusuruyla ve geçici olarak kaybettiğine dair veri yoktur."
+    },
+    {
      "b": "Zarar bu fiilden doğmuş",
      "x": "(A) simit arabasını denize atmıştır. (B)'nin zararı doğrudan bu fiilin sonucudur."
     },
@@ -5913,6 +5923,7 @@
    "hap": [
     "**(A) sorumludur, zararın tamamını öder** (**TBK 65**, hakkaniyet sorumluluğu).",
     "**TBK 49** işlemez: ayırt etme gücü yok, kusur yok. TBK 65 **kusur aramaz**.",
+    "Denetim: (A)'nın gücü olsaydı **kusurlu sayılırdı**; geçici kayıp olmadığından **TBK 59** uygulanmaz.",
     "Ölçü: (A) **beş katlı apartman** sahibi, araba (B)'nin **tek geçim kaynağı**, (B) masum."
    ],
    "eksik": [
@@ -6643,6 +6654,663 @@
    }
   },
   {
+   "id": "p8_06",
+   "ko": "d8",
+   "dk": "d8/b2",
+   "ad": "Evlenen 17'likten saat alışverişi",
+   "kaynak": "Okul Pratiği 6 · Olay 1 · soru 1 ve 2",
+   "s": "a) (A) ile (C) arasındaki satış geçerli midir?\nb) (B) evlenirken zaten başkasıyla evli olsaydı, (A) bunu bilip önemsemeseydi ve mahkeme 1.6.2020'de evliliğin mutlak butlanına karar verseydi, yanıtın değişir miydi?",
+   "adim": [
+    {
+     "b": "a) Sorun: 17 yaşında borç altına girmek",
+     "x": "Satış alıcıyı bedel borcu altına sokar. Ayırt etme gücü olan küçük, kural olarak yasal temsilcisinin rızası olmadan borç altına giremez (TMK 16/I).",
+     "o": 1
+    },
+    {
+     "b": "a) Evlenme yaşı dolmuş",
+     "x": "(A) 17 yaşını 1.2.2020'de doldurmuştur. 1.5.2020'de olağan evlenme yaşındadır (TMK 124/I); hâkim izni gerekmez.",
+     "o": 1
+    },
+    {
+     "b": "a) Evlenme ergin kılar",
+     "x": "Evlenmeyle (A) ergin olur (TMK 11/II). Ayırt etme gücü vardır, kısıtlı değildir; tam ehliyetlidir (TMK 10).",
+     "o": 1
+    },
+    {
+     "b": "a) Sonuç: satış geçerli",
+     "x": "Somut olayda 1.7.2020 tarihli satış, yasal temsilcinin rızası aranmadan geçerlidir.",
+     "o": 1
+    },
+    {
+     "b": "b) Karara kadar evlilik geçerli",
+     "x": "Mutlak butlanda bile evlilik, hâkimin kararına kadar geçerli bir evliliğin bütün sonuçlarını doğurur (TMK 156). (A) 1.6.2020'ye kadar ergindir.",
+     "o": 1
+    },
+    {
+     "b": "b) Karardan sonra iyiniyetli eş korunur",
+     "x": "Kazanılan kişisel durumu yalnız evlenirken iyiniyetli olan eş korur (TMK 158/I). (A) durumu biliyordu; erginliği kararla sona erer.",
+     "o": 1
+    },
+    {
+     "b": "b) Tartışmayı göster",
+     "x": "Egger'e göre işlem yapan üçüncü kişinin iyiniyeti yeter, Bucher'e göre erginlik ayrımsız sürer. Baskın görüş eşin iyiniyetini arar; TMK 158/I'in sözü de budur."
+    },
+    {
+     "b": "b) Satış karardan sonradır",
+     "x": "1.7.2020'de (A) yeniden sınırlı ehliyetsizdir ve henüz 17 yaşındadır. Satış onu borç altına soktuğu için temsilcinin rızası gerekir (TMK 16/I).",
+     "o": 1
+    },
+    {
+     "b": "b) Sonuç: yanıt değişir",
+     "x": "Rıza yoksa satış askıda hükümsüzdür; temsilci onarsa baştan geçerli olur (TMK 451). (C)'nin iyiniyeti ehliyet eksikliğini gidermez.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "1.2.2003 doğumlu (A), 1.5.2020'de 20 yaşındaki (B) ile evlenir. Eşine armağan etmek için 1.7.2020'de (C)'den bir kol saati satın alır.",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Erginlik ne zaman var, ne zaman yok?",
+     "nokta": [
+      {
+       "z": "1.2.2020",
+       "b": "17 yaş doldu",
+       "x": "Olağan evlenme yaşı"
+      },
+      {
+       "z": "1.5.2020",
+       "b": "Evlenme",
+       "x": "Erginlik başlar"
+      },
+      {
+       "z": "1.6.2020",
+       "b": "Butlan kararı (b şıkkı)",
+       "x": "Kötüniyetli eşin erginliği biter"
+      },
+      {
+       "z": "1.7.2020",
+       "b": "Saat satışı",
+       "x": "a) geçerli, b) askıda hükümsüz"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "a) **Geçerli**: 17 yaşını doldurup evlenen (A) **ergin** olmuştur (**TMK 124/I, 11/II**).",
+    "b) **Değişir**: karara kadar evlilik geçerlidir (**156**), sonra erginliği yalnız **iyiniyetli eş** korur (**158/I**).",
+    "b) (A) biliyordu; satışta **sınırlı ehliyetsiz**, işlem **askıda hükümsüz** (**16/I, 451**)."
+   ],
+   "eksik": [
+    "Yalnız TMK 156'yı yazıp durma; butlandan sonraki dönemi TMK 158/I düzenler.",
+    "İki tarihi karşılaştır: satış, butlan kararından sonradır.",
+    "İyiniyeti (C)'de değil, evlenen (A)'da ara."
+   ],
+   "bilgi": [
+    "Evlilik boşanmayla ya da ölümle bitseydi erginlik sürerdi."
+   ],
+   "kelime": [
+    "evlenmeyle erginlik",
+    "mutlak butlan",
+    "TMK 156",
+    "TMK 158/I",
+    "iyiniyetli eş",
+    "askıda hükümsüzlük"
+   ],
+   "ne": "On yedi yaşında evlenen (A), eşine armağan için saat alıyor. İkinci ihtimalde evlilik, saat alınmadan bir ay önce iptal ediliyor ve (A) engeli baştan biliyor. Soru şu: saatin alındığı gün (A) tek başına borçlanabilir miydi?",
+   "gorus": [
+    {
+     "b": "Erginlik iyiniyetli eşte sürer",
+     "x": "Baskın görüş, kişisel durumu yalnız evlenirken iyiniyetli olan eşe koruyan TMK 158/I'e dayanır."
+    },
+    {
+     "b": "Üçüncü kişiye ya da ayrımsız koruma",
+     "x": "Egger işlem yapan üçüncü kişinin iyiniyetini yeterli görür; Bucher'e göre erginlik ayrım yapılmadan sürer."
+    },
+    {
+     "b": "Ağır basan",
+     "x": "Baskın görüş; (A) engeli bildiği için erginliği butlan kararıyla sona erer ve satış temsilcinin rızasına bağlıdır."
+    }
+   ],
+   "iz": [
+    {
+     "a": "doğum tarihi",
+     "k": "1.2.2003 doğumlu",
+     "x": "17 yaş 1.2.2020'de dolar: olağan evlenme yaşı",
+     "m": "TMK 124/I"
+    },
+    {
+     "a": "evlenme",
+     "k": "1.5.2020'de 20 yaşındaki (B) ile evlenir",
+     "x": "Evlenme (A)'yı ergin kılar",
+     "m": "TMK 11/II"
+    },
+    {
+     "a": "armağan amacı",
+     "k": "Eşine armağan etmek için",
+     "x": "Saikin önemi yok; (A) bedel ödemeyi üstlenir",
+     "t": 1
+    },
+    {
+     "a": "satış günü",
+     "k": "1.7.2020'de (C)'den bir kol saati",
+     "x": "Butlan kararı daha önceyse erginlik tartışılır",
+     "m": "TMK 158/I"
+    }
+   ],
+   "ya": [
+    {
+     "d": "(A), (B)'nin evli olduğunu evlenirken bilmeseydi, butlan kararından sonra aldığı saat için yine temsilcinin rızası gerekir miydi?",
+     "e": 1,
+     "c": "İyiniyetli eş, evlenmeyle kazandığı erginliği butlandan sonra da korur. Satış rıza aranmadan geçerli olurdu.",
+     "m": "TMK 158/I"
+    },
+    {
+     "d": "Butlan kararından sonraki satışta (C), (A)'yı ergin sansaydı ve bunda haklı olsaydı, satış rıza olmadan geçerli olur muydu?",
+     "e": 0,
+     "c": "Karşı tarafın iyiniyeti ehliyet eksikliğini gidermez. Satış yine temsilcinin onamasına bağlıdır.",
+     "m": "TMK 16/I"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Evlenmeyle erginlik",
+     "Mutlak butlanın sonuçları",
+     "Askıda hükümsüzlük"
+    ],
+    "y": [
+     "Yargısal ergin kılınma",
+     "Kesin hükümsüzlük",
+     "Kısıtlamanın ilânı",
+     "Aşırı yararlanma"
+    ]
+   }
+  },
+  {
+   "id": "p8_07",
+   "ko": "d8",
+   "dk": "d8/b2",
+   "ad": "Yeni evli çift evlat edinebilir mi?",
+   "kaynak": "Okul Pratiği 6 · Olay 1 · soru 3",
+   "s": "Eşler 2020 yılı içinde evlat edinebilir mi?",
+   "adim": [
+    {
+     "b": "Kural: eşler birlikte evlat edinir",
+     "x": "Eşler ancak birlikte evlat edinebilir. En az beş yıldır evli olmaları ya da ikisinin de otuz yaşını doldurmuş olması gerekir (TMK 306/I-II).",
+     "o": 1
+    },
+    {
+     "b": "Beş yıllık evlilik yok",
+     "x": "Çift 1.5.2020'de evlenmiştir. Beş yıl ancak 1.5.2025'te dolar.",
+     "o": 1
+    },
+    {
+     "b": "Otuz yaş da yok",
+     "x": "2020 sonunda (A) 17, (B) 20 yaşındadır. İki seçenekten hiçbiri gerçekleşmemiştir.",
+     "o": 1
+    },
+    {
+     "b": "Erginlik bu şartı kaldırmaz",
+     "x": "Evlenme (A)'yı ergin kılar (TMK 11/II). Bu yalnız fiil ehliyeti verir; kanunun ayrıca aradığı yaş ve süre şartı durur.",
+     "o": 1
+    },
+    {
+     "b": "Yaş farkı engeli",
+     "x": "Evlat edinilen, evlat edinenden en az on sekiz yaş küçük olmalıdır (TMK 308). 17 yaşındaki (A) ile hiçbir çocuk arasında bu fark yoktur."
+    },
+    {
+     "b": "Bir yıllık bakım şartı",
+     "x": "Küçüğün evlat edinilmesi için ona bir yıl bakılmış ve eğitim verilmiş olmalıdır (TMK 305). Sekiz aylık evlilikte bu da dolmaz."
+    },
+    {
+     "b": "Sonuç: 2020'de evlat edinemezler",
+     "x": "Somut olayda çift 2020'de evlat edinemez. Süre şartı en erken 1.5.2025'te dolar; o gün öteki şartlar da ayrıca aranır.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "1.2.2003 doğumlu (A) ile 15.2.2000 doğumlu (B), 1.5.2020'de evlenir. Çift, erken yaşta çocuk sahibi olmak istediğinden 2020 yılı bitmeden bir çocuğu evlat edinmeyi düşünür.",
+   "gor": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Şart",
+      "2020 sonunda",
+      "Var mı?"
+     ],
+     "sat": [
+      [
+       "5 yıllık evlilik (306/II)",
+       "8 ay",
+       "Hayır"
+      ],
+      [
+       "30 yaş (306/II)",
+       "17 ve 20",
+       "Hayır"
+      ],
+      [
+       "18 yaş fark (308)",
+       "(A) henüz 17",
+       "Hayır"
+      ],
+      [
+       "1 yıl bakım (305)",
+       "Evlilik 8 aylık",
+       "Hayır"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**Evlat edinemezler**: beş yıllık evlilik de otuz yaş da yok (**TMK 306/II**).",
+    "Evlenmeyle **erginlik** fiil ehliyeti verir, özel yaş ve süre şartını **kaldırmaz**.",
+    "Beş yıl en erken **1.5.2025**'te dolar; **18 yaş fark** (**308**) ve **bir yıl bakım** (**305**) ayrıca aranır."
+   ],
+   "eksik": [
+    "“Ergin oldu, öyleyse evlat edinir” deme; özel şartı yaz.",
+    "Seçeneklerin ikisini de ele: süre ve yaş. Biri yeterlidir, ama ikisi de yoktur."
+   ],
+   "kelime": [
+    "birlikte evlat edinme",
+    "beş yıllık evlilik",
+    "otuz yaş",
+    "TMK 306",
+    "on sekiz yaş fark",
+    "fiil ehliyeti"
+   ],
+   "ne": "Biri on yedi, öteki yirmi yaşında olan yeni evli çift, daha ilk yıl dolmadan bir çocuğu evlat edinmek istiyor. Düğüm: evlenerek ergin olmak bu kapıyı da açar mı?",
+   "iz": [
+    {
+     "a": "yaşlar",
+     "k": "1.2.2003 doğumlu (A) ile 15.2.2000 doğumlu (B)",
+     "x": "2020'de ikisi de otuz yaşında değil",
+     "m": "TMK 306/II"
+    },
+    {
+     "a": "evlenme günü",
+     "k": "1.5.2020'de evlenir",
+     "x": "Beş yıl en erken 1.5.2025'te dolar",
+     "m": "TMK 306/II"
+    },
+    {
+     "a": "istek",
+     "k": "erken yaşta çocuk sahibi olmak istediğinden",
+     "x": "İyi niyetli istek, kanunun süre şartını kaldırmaz",
+     "t": 1
+    },
+    {
+     "a": "süre sınırı",
+     "k": "2020 yılı bitmeden",
+     "x": "Bir yıllık bakım süresi de dolmaz",
+     "m": "TMK 305"
+    }
+   ],
+   "ya": [
+    {
+     "d": "Eşler 2015'te evlenmiş ve ikisi de yirmi sekiz yaşında olsaydı, süre ya da yaş şartı yüzünden yine geri çevrilirler miydi?",
+     "e": 1,
+     "c": "Beş yıllık evlilik dolmuştur ve tek başına yeterlidir. Otuz yaş ayrıca aranmaz.",
+     "m": "TMK 306/II"
+    },
+    {
+     "d": "(A) evlenmeyle değil de mahkeme kararıyla ergin kılınmış olsaydı, 2020'de evlat edinme isteği kabul edilir miydi?",
+     "e": 0,
+     "c": "Erginliğin yolu önemli değildir. Fiil ehliyeti, evlat edinmenin süre ve yaş şartını karşılamaz.",
+     "m": "TMK 306"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Birlikte evlat edinme",
+     "Evlenmeyle erginlik"
+    ],
+    "y": [
+     "Yargısal ergin kılınma",
+     "Soybağının reddi",
+     "Tanıma",
+     "Ev düzeni"
+    ]
+   }
+  },
+  {
+   "id": "p8_08",
+   "ko": "d8",
+   "dk": "d8/b4",
+   "ad": "Gizli görevde satılan saat",
+   "kaynak": "Okul Pratiği 6 · Olay 2 · soru 1",
+   "s": "(B)'ye satılıp teslim edilen saat (A) adına geri istenebilir mi?",
+   "adim": [
+    {
+     "b": "(A) tam ehliyetsizdir",
+     "x": "Hastalık tek başına yetmez, satış anındaki etkisine bakılır. (A) saati hezeyan yüzünden satmıştır; akla uygun davranma yeteneği yoktur (TMK 13, 14).",
+     "o": 1
+    },
+    {
+     "b": "Kısıtlama kararı aranmaz",
+     "x": "Ayırt etme gücü yoksa kişi, hakkında kısıtlama kararı olmasa da tam ehliyetsizdir."
+    },
+    {
+     "b": "Satış da devir de kesin hükümsüz",
+     "x": "Ayırt etme gücü bulunmayanın fiili hukuki sonuç doğurmaz (TMK 15). Saatin mülkiyeti (B)'ye geçmez; sonradan onama işlemi düzeltmez.",
+     "o": 1
+    },
+    {
+     "b": "(B)'nin iyiniyeti korunmaz",
+     "x": "Hastalığın anlaşılamaması sonucu değiştirmez. TMK 988 tasarruf yetkisi eksikliğini giderir, ehliyetsizliği gidermez.",
+     "o": 1
+    },
+    {
+     "b": "Talep: istihkak davası",
+     "x": "(A) maliktir, (B) haksız zilyettir. Saat TMK 683/II'ye göre istenir; bu dava süreye bağlı değildir.",
+     "o": 1
+    },
+    {
+     "b": "Yanında: taşınır davası",
+     "x": "Ayırt etme gücü olmadan verilen saat rıza dışında elden çıkmış sayılır; beş yıl içinde TMK 989/I'e göre de istenebilir."
+    },
+    {
+     "b": "Bedel iadesi şartı işlemez",
+     "x": "TMK 989/II sonraki iyiniyetli edinenleri korur. Saati doğrudan (A)'dan alan (B) bedeli geri verme şartını buna dayandıramaz."
+    },
+    {
+     "b": "250 TL geri verilir",
+     "x": "(B) ödediği parayı sebepsiz zenginleşmeye göre isteyebilir (TBK 77). (A) elinde kalan zenginleşmeyle sorumludur (TBK 79/I)."
+    },
+    {
+     "b": "Sonuç: saat geri istenir",
+     "x": "Somut olayda saat (A)'nındır ve iadesi istenebilir. (A) davayı kendisi yürütemeyeceğinden talebi atanacak vasisi ileri sürer.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "Ailesinin sıkı gözetimindeki (A), ileri düzeyde paranoid şizofreni hastasıdır. Ailesinin dalgınlığından yararlanıp evden çıkar ve gizli bir görevi olduğu inancıyla pazara gider. Sıradan bir müşteri gibi görünmek için kolundaki saati tezgâh sahibi (B)'ye 250 TL'ye satıp teslim eder. Hastalığı dışarıdan anlaşılmamaktadır.",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Saat neden ve nasıl döner?",
+     "adim": [
+      {
+       "b": "Hezeyanla satış",
+       "x": "Ayırt etme gücü yok, TMK 13"
+      },
+      {
+       "b": "Kesin hükümsüzlük",
+       "x": "Satış da devir de, TMK 15"
+      },
+      {
+       "b": "Mülkiyet (A)'da kalır",
+       "x": "(B)'nin iyiniyeti etkisiz"
+      },
+      {
+       "b": "Saat istenir",
+       "x": "İstihkak, TMK 683/II"
+      },
+      {
+       "b": "Para döner",
+       "x": "250 TL, TBK 77"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "**Geri istenebilir**: (A) satış anında ayırt etme gücünden yoksun, işlem **kesin hükümsüz** (**TMK 13, 15**).",
+    "Hastalığın anlaşılamaması önemsiz: (B)'nin **iyiniyeti korunmaz**, **988** ehliyetsizliği gidermez.",
+    "Yol: **istihkak davası** (**683/II**), yanında **989/I**. Talebi **vasi** ileri sürer.",
+    "250 TL **sebepsiz zenginleşmeye** göre döner (**TBK 77, 79**)."
+   ],
+   "eksik": [
+    "“(B) iyiniyetli, saat onun” deme; iyiniyet ehliyetsizliği iyileştirmez.",
+    "Askıda hükümsüz yazma; onama bu işlemi kurtarmaz.",
+    "Geri istemenin adını yaz: istihkak davası."
+   ],
+   "bilgi": [
+    "İBK 9.3.1955: gücü olsaydı da aynı işlemi yapacak kişinin hükümsüzlüğü ileri sürmesi kötüye kullanmadır. (A) saati yalnız hezeyanla sattığı için bu yol burada kapalıdır."
+   ],
+   "kelime": [
+    "ayırt etme gücü",
+    "tam ehliyetsiz",
+    "kesin hükümsüzlük",
+    "iyiniyet korunmaz",
+    "istihkak davası",
+    "TMK 683/II",
+    "sebepsiz zenginleşme"
+   ],
+   "ne": "Gizli görevde olduğuna inanan hasta (A), dikkat çekmemek için pazarda saatini 250 TL'ye satıyor. Satıcı hiçbir tuhaflık fark etmiyor. Tartışmanın özü: durumu bilmeyen alıcı saati elinde tutabilir mi?",
+   "iz": [
+    {
+     "a": "hastalık",
+     "k": "ileri düzeyde paranoid şizofreni hastasıdır",
+     "x": "Ayırt etme gücünü kaldırabilen akıl hastalığı",
+     "m": "TMK 13"
+    },
+    {
+     "a": "hezeyan",
+     "k": "gizli bir görevi olduğu inancıyla",
+     "x": "Satışın sebebi hezeyan: akla uygun davranış yok",
+     "m": "TMK 13"
+    },
+    {
+     "a": "normal görünüm",
+     "k": "Sıradan bir müşteri gibi görünmek için",
+     "x": "Dıştan normal görünmek ehliyet kazandırmaz",
+     "t": 1
+    },
+    {
+     "a": "satış ve teslim",
+     "k": "250 TL'ye satıp teslim eder",
+     "x": "Satış da devir de hükümsüz; para TBK 77'ye göre döner",
+     "m": "TMK 15"
+    },
+    {
+     "a": "anlaşılmayan hastalık",
+     "k": "Hastalığı dışarıdan anlaşılmamaktadır",
+     "x": "(B)'nin iyiniyeti ehliyetsizliği gidermez",
+     "m": "TMK 15",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "(A) saati hastalığının etkili olmadığı, ne yaptığını bildiği bir anda satmış ve kısıtlanmamış olsaydı, saat yine geri istenebilir miydi?",
+     "e": 1,
+     "c": "Ayırt etme gücü işlem anına göre belirlenir. O anda varsa ergin (A)'nın satışı bağlayıcıdır.",
+     "m": "TMK 13"
+    },
+    {
+     "d": "(B) saat için 250 TL yerine gerçek değerini ödemiş olsaydı, saati elinde tutabilir miydi?",
+     "e": 0,
+     "c": "Hükümsüzlük bedelin azlığından değil, ayırt etme gücünün yokluğundan doğar. Saat yine geri istenir.",
+     "m": "TMK 15"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Tam ehliyetsizlik",
+     "Kesin hükümsüzlük",
+     "İstihkak davası"
+    ],
+    "y": [
+     "Emin sıfatıyla zilyetten kazanma",
+     "Askıda hükümsüzlük",
+     "Aşırı yararlanma",
+     "Kazandırıcı zamanaşımı"
+    ]
+   }
+  },
+  {
+   "id": "p8_09",
+   "ko": "d8",
+   "dk": "d8/b4",
+   "ad": "Kırılan yumurtalar, patlayan borular",
+   "kaynak": "Okul Pratiği 6 · Olay 2 · soru 2 ve 3",
+   "s": "a) (A), (C)'nin zararından sorumlu tutulabilir mi?\nb) (D), zararının giderilmesini (A)'dan isteyebilir mi?",
+   "adim": [
+    {
+     "b": "a) Kusur sorumluluğu işlemez",
+     "x": "TBK 49 kusur arar, kusur da ayırt etme gücü ister. (A)'nın bu gücü yoktur; TBK 49'a göre sorumlu değildir.",
+     "o": 1
+    },
+    {
+     "b": "a) İstisna: hakkaniyet sorumluluğu",
+     "x": "Hakkaniyet gerektiriyorsa hâkim, zararın tamamen ya da kısmen giderilmesine karar verir (TBK 65).",
+     "o": 1
+    },
+    {
+     "b": "a) Gücü olsaydı kusurlu sayılırdı",
+     "x": "Bir satıcının tezgâhını bilerek devirmek, ayırt etme gücü olan biri için kasıtlı haksız fiildir. TBK 65'in kapısı açılır.",
+     "o": 1
+    },
+    {
+     "b": "a) Hakkaniyet tartısı",
+     "x": "(A) daire malikidir. (C) olayda payı olmadan satacağı bütün malı kaybetmiştir. Tartı (C)'nin lehinedir.",
+     "o": 1
+    },
+    {
+     "b": "a) TBK 59 neden değil?",
+     "x": "TBK 59 gücünü geçici olarak ve kendi kusuruyla kaybedeni ilgilendirir. (A)'nın hastalığı süreklidir ve kusurundan doğmamıştır."
+    },
+    {
+     "b": "a) Sonuç: hakkaniyet gereği sorumlu",
+     "x": "Somut olayda (A) kusurdan değil, TBK 65'ten sorumludur. Tutarı hâkim takdir eder.",
+     "o": 1
+    },
+    {
+     "b": "b) Zarar yapıdan doğmuştur",
+     "x": "Zarar (A)'nın davranışından değil, malik olduğu dairenin bakımsız borularından doğmuştur. Yapı maliki bakım eksikliğinden sorumludur (TBK 69/I).",
+     "o": 1
+    },
+    {
+     "b": "b) Kusur da ayırt etme gücü de aranmaz",
+     "x": "Yapı malikinin sorumluluğu kusursuz sorumluluktur. (A) hastalığını ileri sürerek kurtulamaz; TBK 65'e gerek kalmaz.",
+     "o": 1
+    },
+    {
+     "b": "b) Sonuç: (D) isteyebilir",
+     "x": "Somut olayda (A), bakım eksikliğinin yol açtığı zararı tam olarak giderir.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "İleri düzeyde paranoid şizofreni hastası (A), ailesinin bir anlık dalgınlığında evden çıkar. Pazarda yumurta satan (C)'yi düşman ajanı sanıp tezgâhını devirir; bütün yumurtalar kırılır. Aynı gün (A)'ya ait dairenin bakımsız su boruları patlar ve alt kattaki (D)'nin dairesi ciddi zarar görür.",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Aynı kişi, iki ayrı sorumluluk",
+     "sol": "(C)'nin yumurtaları",
+     "sag": "(D)'nin dairesi",
+     "sat": [
+      [
+       "Zararın kaynağı",
+       "(A)'nın davranışı",
+       "(A)'nın yapısı"
+      ],
+      [
+       "Kusur",
+       "Aranır ama yok",
+       "Aranmaz"
+      ],
+      [
+       "Dayanak",
+       "TBK 65",
+       "TBK 69/I"
+      ],
+      [
+       "Kapsam",
+       "Hâkim takdir eder",
+       "Zararın tamamı"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "a) **TBK 49 işlemez**: ayırt etme gücü yok, kusur yok.",
+    "a) Yine de **hakkaniyet gereği sorumlu** (**TBK 65**): gücü olsaydı kusurluydu, **daire maliki**, (C) masum.",
+    "b) **İsteyebilir**: **yapı maliki** bakım eksikliğinden **kusursuz** sorumlu (**TBK 69/I**).",
+    "Önce sor: zarar **davranıştan** mı, **şeyden** mi doğdu?"
+   ],
+   "eksik": [
+    "İki zararı da TBK 65'e bağlama; borularda dayanak TBK 69'dur.",
+    "Kurtuluş kanıtı arama; yapı maliki özen gösterdiğini ispatlayarak kurtulamaz.",
+    "Ekonomik durumu olaydan delille yaz: (A) daire malikidir."
+   ],
+   "bilgi": [
+    "Ailenin dalgınlığı ayrı bir sorumluluğun verisidir: ev başkanı gözetim özeni gösterdiğini ispatlayamazsa sorumlu olur (TMK 369). Soru yalnız (A)'yı soruyor."
+   ],
+   "kelime": [
+    "kusur",
+    "hakkaniyet sorumluluğu",
+    "TBK 65",
+    "yapı maliki",
+    "bakım eksikliği",
+    "kusursuz sorumluluk",
+    "TBK 69"
+   ],
+   "ne": "Hasta (A) aynı gün iki kişiye zarar veriyor: pazarda (C)'nin yumurtaları kırılıyor, evindeki bakımsız borular da alt kattaki (D)'yi su içinde bırakıyor. Soru şu: ne yaptığını bilemeyen biri bu iki zarardan aynı kurala göre mi sorumlu olur?",
+   "iz": [
+    {
+     "a": "ehliyetsizlik",
+     "k": "paranoid şizofreni hastası",
+     "x": "Kusur yeteneği yok, TBK 49 işlemez",
+     "m": "TBK 65"
+    },
+    {
+     "a": "ailenin dalgınlığı",
+     "k": "ailesinin bir anlık dalgınlığında",
+     "x": "Ailenin ayrı sorumluluğunun verisi; soru (A)'yı soruyor",
+     "m": "TMK 369",
+     "t": 1
+    },
+    {
+     "a": "devirme",
+     "k": "düşman ajanı sanıp tezgâhını devirir",
+     "x": "Gücü olsaydı kasıtlı haksız fiil olurdu",
+     "m": "TBK 65"
+    },
+    {
+     "a": "mülk",
+     "k": "(A)'ya ait dairenin",
+     "x": "Varlık tartısında ve yapı maliki sıfatında kullanılır",
+     "m": "TBK 69/I"
+    },
+    {
+     "a": "bakımsızlık",
+     "k": "bakımsız su boruları patlar",
+     "x": "Bakım eksikliği: kusursuz sorumluluk",
+     "m": "TBK 69/I"
+    }
+   ],
+   "ya": [
+    {
+     "d": "Dairenin maliki (A) değil de kardeşi olsaydı, (D) boruların verdiği zararı TBK 69'a göre (A)'dan isteyebilir miydi?",
+     "e": 1,
+     "c": "Sorumluluk yapının malikine yükletilmiştir. (D) bu maddeye dayanarak kardeşe başvurur.",
+     "m": "TBK 69/I"
+    },
+    {
+     "d": "(A), boruların bakımını hastalığı yüzünden hiç düşünemediğini kanıtlasaydı, (D)'ye karşı sorumluluktan kurtulur muydu?",
+     "e": 0,
+     "c": "Yapı malikinin sorumluluğu kusur aramaz. Bakım eksikliği ile zarar arasındaki bağ yeterlidir.",
+     "m": "TBK 69/I"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Hakkaniyet sorumluluğu",
+     "Yapı malikinin sorumluluğu"
+    ],
+    "y": [
+     "Geçici ayırt etme gücü kaybı",
+     "Hayvan bulunduranın sorumluluğu",
+     "Zorunluluk hâli",
+     "Adam çalıştıranın sorumluluğu"
+    ]
+   }
+  },
+  {
    "id": "p8_a1",
    "ko": "d8",
    "dk": "d8/b4",
@@ -6796,8 +7464,8 @@
      "o": 1
     },
     {
-     "b": "Yaptırım: hükümsüzlük (TBK 27)",
-     "x": "Emredici hükme aykırı kayıtlar hüküm doğurmaz. (A) bunlarla bağlı değildir.",
+     "b": "Yaptırım: kesin hükümsüzlük (TBK 27/I)",
+     "x": "Kişilik hakkına aykırı kayıtlar kesin hükümsüzdür; hâkim kendiliğinden gözetir. Sözleşmenin kalanı ayakta kalabilir (TBK 27/II).",
      "o": 1
     },
     {
@@ -6825,17 +7493,17 @@
       [
        "20 yıl, (A) feshedemez",
        "Uzun ve tek yanlı",
-       "Aşırı bağlanma"
+       "Kesin hükümsüz"
       ],
       [
        "Evlenmeme",
        "Özgürlüğü aşırı sınırlar",
-       "Hükümsüz"
+       "Kesin hükümsüz"
       ],
       [
        "Paylaşım yasağı",
        "Mutlak, ayrımsız",
-       "Hükümsüz"
+       "Kesin hükümsüz"
       ],
       [
        "Yarışma döneminde gece hayatı",
@@ -6846,7 +7514,7 @@
     }
    ],
    "hap": [
-    "**Yerinde değil**: kayıtlar **aşırı bağlanmadır** (**TMK 23/II**) ve hükümsüzdür (**TBK 27**).",
+    "**Yerinde değil**: kayıtlar **aşırı bağlanmadır** (**TMK 23/II**) ve **kesin hükümsüzdür** (**TBK 27/I**).",
     "Aşırı olanlar: **20 yıl** tek yanlı feshedilmezlik, **evlenmeme**, mutlak **paylaşım yasağı**.",
     "Yarışma dönemiyle sınırlı gece hayatı kaydı **makul sayılabilir**.",
     "“Özgür iradeyle imzaladı” savunması **emredici** sınırı aşamaz."
@@ -6862,7 +7530,7 @@
     "TMK 23/II",
     "TBK 27",
     "emredici hüküm",
-    "hükümsüzlük"
+    "kesin hükümsüzlük"
    ],
    "ne": "Millî yüzücü (A), menajerlik şirketiyle yirmi yıllık sözleşme imzalıyor: (A) feshedemiyor, evlenemiyor, izinsiz paylaşım yapamıyor, şirket ise istediğinde ayrılabiliyor. Soru şu: kendi imzaladığı bu kayıtlar (A)'yı gerçekten bağlar mı?",
    "iz": [
@@ -6929,7 +7597,10 @@
      "Temsil yetkisi",
      "Rekabet yasağı sözleşmesi"
     ]
-   }
+   },
+   "bilgi": [
+    "Bir görüşe göre ekonomik bağlanmada hükümsüzlüğü yalnız korunan kişi ileri sürebilir. (A) bunu zaten ileri sürdüğünden sonuç değişmez."
+   ]
   },
   {
    "id": "p9_02",
@@ -6984,13 +7655,18 @@
      "o": 1
     },
     {
-     "b": "c) Tacirin zannı kural olarak ihmal",
-     "x": "(E) basiretli davranmalı ve izni araştırmalıydı (TTK 18/II). Zannı onu kural olarak kurtarmaz.",
+     "b": "c) Tacirin zannı ihmaldir",
+     "x": "(E) basiretli davranmalı ve izni (A)'ya sormalıydı (TTK 18/II). Kendi özensizliğinden doğan zan tazminat borcunu kaldırmaz.",
      "o": 1
     },
     {
-     "b": "c) Yalnız kusursuz iyiniyette değişir",
-     "x": "Gerçekten kusursuzsa tazminat düşer. Kazancın devri yerine sebepsiz zenginleşme istenir.",
+     "b": "c) Kazancın devri de sürer",
+     "x": "TMK 25/III ve TBK 530 kusur ya da kötüniyet şartı koymaz. Diğer görüş (Antalya) kötüniyet arar; özensiz (E) o görüşte de kurtulamaz.",
+     "o": 1
+    },
+    {
+     "b": "c) Sonuç: yanıt değişmez",
+     "x": "(E)'nin yanılması saldırıyı hukuka uygun kılmaz. Koruyucu davalar, kazancın devri ve tazminat aynen istenir.",
      "o": 1
     }
    ],
@@ -7026,15 +7702,16 @@
     "a) **Hukuka aykırı**: izin yalnız **pano** içindi, reklam rızanın kapsamını aşar (**TMK 24**).",
     "b) **Durdurma, önleme, kararın yayımı** (**25/I-II**).",
     "b) **3.000.000 TL kazancın devri** (**25/III, TBK 530**) ve **manevi tazminat** (**TBK 58**).",
-    "c) Koruyucu davalar **değişmez**, kusur aranmaz. Tacirin izin sanması kural olarak **ihmaldir** (**TTK 18/II**).",
-    "c) Yalnız **kusursuz iyiniyette** tazminat düşer, **sebepsiz zenginleşme** istenir."
+    "c) **Değişmez**: koruyucu davalar ve **kazancın devri** kusur aramaz.",
+    "c) Tacirin izin sanması **ihmaldir** (**TTK 18/II**); tazminat da sürer."
    ],
    "eksik": [
     "“Rıza vardı” ya da “rıza yoktu” deyip geçme; neye izin verdiğini yaz.",
-    "Her davayı saldırının aşamasıyla gerekçelendir."
+    "Her davayı saldırının aşamasıyla gerekçelendir.",
+    "c) şıkkında “kısmen değişir” deme; önce “değişmez” yaz, sonra her istemi gerekçelendir."
    ],
    "bilgi": [
-    "Kazancın devrinde kusur tartışmalıdır: bir görüş aramaz, Antalya'ya göre saldıran kötüniyetli olmalıdır. Manevi tazminatta hâkim görüş kusur arar."
+    "Kazancın devrinde görüşler ayrılır: ders tablosu kusur aramayan görüşle Antalya'nın kötüniyet arayan görüşünü yan yana verir. Fark yalnız (E) kusursuz yanıltılmış olsaydı doğardı."
    ],
    "kelime": [
     "rızanın kapsamı",
@@ -7311,13 +7988,13 @@
      "o": 1
     },
     {
-     "b": "a) Baskın görüş: dava açmak şart değil",
-     "x": "(A) kararını antrenörüne söylemiş ve avukata vekâlet vermiştir. İradenin böyle açıklanması yeterlidir.",
+     "b": "a) Dava açmak şart değil",
+     "x": "Madde gerekçesine göre iradenin kanıtlanabilir biçimde açıklanması yeter; örneği, istemin bir arkadaşa söylenmesidir. (A) antrenörüne söylemiş, avukata vekâlet de vermiştir.",
      "o": 1
     },
     {
      "b": "a) Dar görüş aksi yönde",
-     "x": "Bu görüş antrenöre açıklamayı ve vekâleti yeterli saymaz. Tartışmayı bir cümleyle yaz."
+     "x": "Bu görüş, istemin karşı tarafa ya da mahkemeye yöneltilmesini arar. Tartışmayı bir cümleyle yaz, gerekçeye dayanan çözümü seç."
     },
     {
      "b": "a) Sonuç: (N) davayı açabilir",
@@ -7340,13 +8017,13 @@
      "o": 1
     },
     {
-     "b": "c) Koruyucu davaları kendisi açar",
-     "x": "Ayırt etme gücü olan küçük, kişiye sıkı sıkıya bağlı haklarını tek başına kullanır (TMK 16/I). Baskın görüşe göre manevi tazminat da böyledir.",
+     "b": "c) Koruyucu davalar ve manevi tazminat: kendisi",
+     "x": "Ayırt etme gücü olan küçük, kişiye sıkı sıkıya bağlı haklarını tek başına kullanır (TMK 16/I). Manevi tazminat istemi de böyledir.",
      "o": 1
     },
     {
-     "b": "c) Malvarlığı istemleri tartışmalı",
-     "x": "Bir görüşe göre maddi tazminat ve kazancın devrinde yasal temsilci gerekir. Serozan'a göre küçük bunları da kendisi açabilir.",
+     "b": "c) Malvarlığı istemleri: temsilcinin rızası",
+     "x": "Maddi tazminat ve kazancın devrinde temsilcinin rızası gerekir; dava masraf ve borç doğurabilir. Serozan'a göre küçük bunları da kendisi açar.",
      "o": 1
     },
     {
@@ -7374,26 +8051,26 @@
       [
        "Manevi tazminat",
        "İleri sürülmüşse",
-       "Evet, baskın görüş"
+       "Evet"
       ],
       [
        "Maddi tazminat",
        "Evet",
-       "Tartışmalı"
+       "Temsilcinin rızasıyla"
       ],
       [
        "Kazancın devri",
        "Evet",
-       "Tartışmalı"
+       "Temsilcinin rızasıyla"
       ]
      ]
     }
    ],
    "hap": [
-    "a) **Açabilir**: istem sağlığında **ileri sürülmüş** sayılır (**TMK 25/IV**); antrenöre açıklama ve vekâlet yeter (baskın görüş).",
+    "a) **Açabilir**: istemi **antrenöre söylemek yeter** (**TMK 25/IV**, gerekçe); vekâlet bunu güçlendirir, dava şart değil.",
     "b) **Değişir**: manevi tazminat geçmez; **kazancın devri, maddi tazminat** ve (N)'nin kendi istemleri kalır.",
     "c) **Esas değişmez**, davayı kimin açacağı değişir.",
-    "c) Koruyucu davalar ve manevi tazminat: **kendisi** (**16/I**). Malvarlığı istemleri: **tartışmalı**, temsilci."
+    "c) Koruyucu davalar ve **manevi tazminat: kendisi** (**16/I**). Malvarlığı istemleri: **temsilcinin rızasıyla**."
    ],
    "eksik": [
     "İki görüşü de yazıp hangisini seçtiğini söyle.",
@@ -7403,7 +8080,7 @@
    "kelime": [
     "TMK 25/IV",
     "ileri sürülme",
-    "baskın görüş",
+    "kanıtlanabilen irade",
     "kişiye sıkı sıkıya bağlı hak",
     "TMK 16/I",
     "yasal temsilci"
@@ -7412,15 +8089,15 @@
    "gorus": [
     {
      "b": "İrade açıklaması yeter",
-     "x": "Baskın görüşe göre dava açmak şart değildir; antrenöre söylemek ve avukata vekâlet vermek istemin ileri sürüldüğünü gösterir."
+     "x": "Madde gerekçesine göre dava açmak şart değildir; istemin kanıtlanabilir biçimde, örneğin bir arkadaşa açıklanması yeter."
     },
     {
      "b": "Bu açıklama yetmez",
-     "x": "Dar görüş, antrenöre yapılan açıklamayı ve vekâleti mirasçıya geçiş için yeterli saymaz."
+     "x": "Dar görüş, istemin karşı tarafa ya da mahkemeye yöneltilmesini arar; antrenöre söylemeyi ve vekâleti yeterli saymaz."
     },
     {
      "b": "Ağır basan",
-     "x": "Baskın görüş; istem (A)'nın sağlığında ileri sürülmüş sayılır ve (N) davayı açabilir."
+     "x": "İlk görüş, maddenin gerekçesine dayandığı için; istem (A)'nın sağlığında ileri sürülmüş sayılır ve (N) davayı açabilir."
     }
    ],
    "iz": [
@@ -7432,19 +8109,19 @@
     {
      "a": "irade açıklaması",
      "k": "davası açmaya karar verdiğini antrenörüne söylemiş",
-     "x": "İstem ileri sürülmüş sayılır (baskın görüş)",
+     "x": "İstem ileri sürülmüş sayılır; gerekçeye göre bu yeter",
      "m": "TMK 25/IV"
     },
     {
      "a": "vekâlet",
      "k": "bir avukata vekâlet vermiştir",
-     "x": "Dar görüş yetersiz sayar; baskın görüşe göre yeter",
+     "x": "Açıklanmış iradeyi güçlendirir; dar görüş yetersiz sayar",
      "m": "TMK 25/IV"
     },
     {
      "a": "dava açılmadı",
      "k": "Dava açılmadan önce",
-     "x": "Tuzak: baskın görüşe göre dava açmak şart değil",
+     "x": "Tuzak: dava açmak şart değil, açıklanmış irade yeter",
      "m": "TMK 25/IV",
      "t": 1
     },
