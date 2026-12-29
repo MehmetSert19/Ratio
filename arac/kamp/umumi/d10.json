@@ -325,6 +325,31 @@
       "**En çok gözetilen ulus kaydının istisnaları:** genel istisnalar (GATT m. 20), bölgesel ticaret anlaşmaları ve gümrük birlikleri (GATT m. 24), sınır ticareti.",
       "**Devam eden olay:** yürürlükten önce başlayıp sonra da süren duruma andlaşma uygulanabilir; geriye yürümezliğin sınırıdır (m. 28)."
      ]
+    },
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Üçüncü devlete borç mu, hak mı?",
+     "sol": "Borç (m. 35)",
+     "sag": "Hak (m. 36)",
+     "sat": [
+      [
+       "Rıza",
+       "**Yazılı ve açık** kabul",
+       "Aksi belirtilmedikçe **varsayılır**"
+      ],
+      [
+       "Geri alma (m. 37)",
+       "Tarafların ve üçüncü devletin rızası",
+       "Kalıcılık amaçlandıysa üçüncü devletin rızası"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**En çok gözetilen ulus kaydında sınır:** hak, kaydın bulunduğu andlaşmadan doğar ve yalnız **kaydın konusunu** kapsar. Gümrük kaydıyla vize kolaylığı istenemez."
+     ]
     }
    ]
   },
@@ -608,6 +633,26 @@
      "items": [
       "**Eşit olmayanlar arası andlaşma** tek başına geçersiz değildir (Guantanamo, Hong Kong).",
       "**Sonuç (m. 69):** hükümsüzlük; mümkün olduğunca andlaşma yapılmamış gibi. Önceden **iyi niyetle** yapılan işlem korunur."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Soru",
+      "Kural",
+      "Madde"
+     ],
+     "sat": [
+      [
+       "Yalnız bir hüküm düşer mi?",
+       "Ayrılabilirse evet. **Hile ve ayartmada** devlet seçer; **zorlama ve jus cogens**’te andlaşma bütünüyle düşer",
+       "m. **44**"
+      ],
+      [
+       "Bilip sustun mu?",
+       "Açık kabul ya da davranış, **m. 46–50, 60 ve 62**’ye dayanma hakkını düşürür; **51–53** için düşürmez",
+       "m. **45**"
+      ]
      ]
     }
    ]
@@ -1038,6 +1083,123 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t7",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Geçersizlikte hak kaybı",
+   "b": "b3",
+   "zor": 3,
+   "olay": "",
+   "s": "Bir öğrenci geçersizliği ileri sürme hakkını anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Hatayı öğrenip andlaşmayı uygulamayı sürdüren devlet, hataya dayanma hakkını kaybedebilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Ayartmaya uğrayan devlet, andlaşmanın tamamına ya da ilgili hükümlerine itiraz edebilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Kuvvet tehdidiyle imzalanan andlaşma, on yıl ses çıkarılmazsa geçerli hâle gelir.",
+     "d": true,
+     "n": "m. 45’teki hak kaybı m. 51, 52 ve 53’ü kapsamaz."
+    },
+    {
+     "x": "Emredici kurala aykırı andlaşmanın yalnız bir maddesi ayrılıp gerisi kurtarılamaz.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · En çok gözetilen ulus",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Alfa–Beta andlaşması “malların gümrüğünde” en çok gözetilen ulus kaydı içerir. Alfa, Gama’nın çayına yüzde 3 gümrük uygulamaya başlar; Beta kendi çayı için aynı oranı ister.",
+   "s": "Temel olayda Beta haklıdır. Hangi değişiklikte sonuç değişir?",
+   "c": [
+    {
+     "x": "Beta çay için değil, vatandaşlarının çalışma izni için aynı kolaylığı ister.",
+     "d": true,
+     "n": "Kayıt yalnız konusu içindeki işlemi taşır."
+    },
+    {
+     "x": "Beta, Alfa–Gama andlaşmasına taraf değildir.",
+     "d": false,
+     "n": "Hak Beta’nın kendi andlaşmasındaki kayıttan doğar."
+    },
+    {
+     "x": "Alfa–Beta andlaşmasında böyle bir kayıt hiç yoktur.",
+     "d": true,
+     "n": "Üçüncü devletin andlaşmasından hak doğmaz (m. 34)."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Fesih hükmü olmayan andlaşma",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Fesih ya da çekilme hükmü bulunmayan bir andlaşmadan, niteliği buna izin verdiği için çekilen devlet en az ne kadar önce bildirimde bulunmalıdır?",
+   "c": [
+    {
+     "x": "Üç ay",
+     "d": false,
+     "n": "Bu, geçersizlik ve sona erme usulündeki bekleme süresidir (m. 65/2)."
+    },
+    {
+     "x": "Altı ay",
+     "d": false,
+     "n": "Viyana Sözleşmesi’nde böyle bir süre yoktur; ancak andlaşma kendisi öngörebilir."
+    },
+    {
+     "x": "On iki ay",
+     "d": true,
+     "n": "m. 56/2."
+    },
+    {
+     "x": "Bildirim gerekmez",
+     "d": false,
+     "n": "m. 56/2 bildirimi açıkça arar."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Üçüncü devlete borç",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Alfa ve Beta, komşu Gama’nın sınırında elli kilometrelik askersiz bölge kurmasını öngören bir andlaşma yapar. Gama’nın dışişleri bakanı gazeteye “Fikir ilginç” der.",
+   "s": "Gama askersiz bölge kurmak zorunda mıdır?",
+   "c": [
+    {
+     "x": "Evet. Gama öneriyi olumlu karşılamıştır; üçüncü devlete borç yükleyen hükümde [[aksi söylenmedikçe rıza varsayılır]] ve yetkili bakanın sözü bu karineyi ayrıca güçlendirir.",
+     "d": false,
+     "n": "Varsayılan rıza hak tanıyan hükümlerdedir (m. 36); borçta yazılı ve açık kabul gerekir."
+    },
+    {
+     "x": "Hayır. Borç için tarafların bu niyeti ve üçüncü devletin yazılı, açık kabulü birlikte aranır (m. 35). Gazeteye söylenen “ilginç” sözü ne yazılı ne açık bir kabuldür.",
+     "d": true,
+     "n": "Kuralı ve olaydaki eksikliği gösterdi."
+    },
+    {
+     "x": "Hayır. Andlaşmalar üçüncü devlete [[hiçbir durumda borç yükleyemez]]; Gama açıkça ve yazılı olarak kabul etseydi bile bu hüküm onu bağlamazdı.",
+     "d": false,
+     "n": "Yazılı ve açık kabul varsa borç doğar (m. 35)."
+    }
+   ]
   }
  ],
  "kartlar": [

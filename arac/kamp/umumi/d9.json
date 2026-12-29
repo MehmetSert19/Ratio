@@ -612,6 +612,47 @@
       "Çekince ve itiraz **yazılıdır**; çekince imza, onay ya da katılma sırasında konur ve aksi yoksa **her zaman geri alınabilir**. Geri alma bildirildiği anda etkilidir.",
       "Çekincesiz taraflar arasında asıl metin uygulanır; tek andlaşmanın altında birçok ikili ilişki doğar."
      ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Öteki devletin tutumu",
+      "İkisi arasında ne olur?",
+      "Madde"
+     ],
+     "sat": [
+      [
+       "**Kabul**",
+       "Hüküm **çekinceli** hâliyle, iki yönlü uygulanır",
+       "20/4-a, 21/1"
+      ],
+      [
+       "**On iki ay susma**",
+       "Kabul sayılır; sonuç aynı",
+       "20/5"
+      ],
+      [
+       "**Basit itiraz**",
+       "Andlaşma yürür, hüküm **çekince ölçüsünde** uygulanmaz",
+       "20/4-b, 21/3"
+      ],
+      [
+       "**İlişki istemiyorum**",
+       "Aralarında andlaşma **yürürlüğe girmez**",
+       "20/4-b"
+      ],
+      [
+       "Öteki taraflar kendi aralarında",
+       "Çekinceden **etkilenmez**",
+       "21/2"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Teyit:** onay şartıyla imzalarken konan çekince, bağlanırken **resmen yinelenmezse** düşer (m. **23/2**)."
+     ]
     }
    ]
   }
@@ -890,6 +931,123 @@
     "Görüşmelere katılmayan devlet, katılma yoluyla taraf olabilir.",
     "Ad referendum imza, devlet teyit edince imza anından itibaren kesinleşir.",
     "Yetkisiz kişinin işlemi hiçbir zaman geçerli hâle gelmez."
+   ]
+  },
+  {
+   "id": "t7",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Çekince olayı",
+   "b": "b3",
+   "zor": 3,
+   "olay": "A, sözleşmenin 8. maddesine geçerli bir çekince koyar. B kabul eder, C basit itiraz eder, D on beş ay susar.",
+   "s": "Bir öğrenci sonucu yazıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "A ile B arasında 8. madde çekinceli hâliyle uygulanır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "A ile D arasında sonuç, A ile B arasındakiyle aynıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "B ile C arasında 8. madde çekinceden etkilenmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "A ile C arasında sözleşme hiç yürürlüğe girmez.",
+     "d": true,
+     "n": "Basit itiraz bunu yapmaz; C aksini kesin biçimde bildirmedikçe sözleşme yürür, madde çekince ölçüsünde uygulanmaz (m. 20/4-b, 21/3)."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Yetki belgesi",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Alfa Millî Eğitim Bakanı, yetki belgesi göstermeden Beta ile imzayla yürürlüğe giren bir andlaşma imzalar. Alfa sonra hiçbir işlem yapmaz.",
+   "s": "Temel olayda Alfa bağlı değildir. Hangi değişiklikte sonuç değişir?",
+   "c": [
+    {
+     "x": "Alfa hükümeti imzadan sonra işlemi açıkça onaylar.",
+     "d": true,
+     "n": "Sonradan icazet işlemi geçerli kılar (m. 8)."
+    },
+    {
+     "x": "İmzayı Dışişleri Bakanı atar.",
+     "d": true,
+     "n": "Belgesiz yetkili sayılır (m. 7/2-a)."
+    },
+    {
+     "x": "Bakan imza sırasında “Yetkiliyim” diye söz verir.",
+     "d": false,
+     "n": "Kendi sözü yetki belgesi yerine geçmez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Oy çokluğu hesabı",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Konferansta 90 devlet hazırdır; 50 olumlu, 24 olumsuz, 16 çekimser oy çıkar. Başka kural kararlaştırılmamıştır. Sonuç nedir?",
+   "c": [
+    {
+     "x": "Reddedilmiştir, çünkü 90’ın üçte ikisi 60’tır.",
+     "d": false,
+     "n": "Çekimserler hesaba girmez."
+    },
+    {
+     "x": "Kabul edilmiştir, çünkü salt çoğunluk yeter.",
+     "d": false,
+     "n": "Konferansta üçte iki aranır."
+    },
+    {
+     "x": "Kabul edilmiştir, çünkü 74’ün üçte ikisi aşılmıştır.",
+     "d": true,
+     "n": "50 + 24 = 74; eşik 50 oydur ve tam sağlanmıştır (m. 9/2)."
+    },
+    {
+     "x": "Reddedilmiştir, çünkü oybirliği gerekir.",
+     "d": false,
+     "n": "Bütün katılanların rızası konferans dışındaki kuraldır (m. 9/1)."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t10",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Andlaşmanın şekli",
+   "b": "b1",
+   "zor": 3,
+   "olay": "İki dışişleri bakanı karşılıklı iki e-posta gönderir. İlki “1 Mart’tan itibaren vizeyi kaldırmayı öneriyoruz, cevabınız anlaşma sayılacaktır”, ikincisi “Kabul ediyoruz” der.",
+   "s": "Vize muafiyeti Alfa’yı bağlar mı?",
+   "c": [
+    {
+     "x": "Bağlamaz. Andlaşma için [[tek bir belge ve ıslak imza gerekir]]; e-posta yalnız görüşme aşamasını gösterir ve taraflar ayrıca ortak bir metin hazırlamalıdır.",
+     "d": false,
+     "n": "Andlaşma bir ya da birkaç belgede yer alabilir; adı ve biçimi serbesttir."
+    },
+    {
+     "x": "Bağlar. Rıza, andlaşmayı oluşturan belgelerin karşılıklı verilmesiyle açıklanabilir (m. 13). Bakanlar yetkilidir, metin yazılıdır ve bağlanma iradesi iki mesajdan da okunur.",
+     "d": true,
+     "n": "Şekil, yetki ve iradeyi birlikte gösterdi."
+    },
+    {
+     "x": "Bağlar, ama yalnız iç hukukta. [[Dışişleri bakanları uluslararası düzeyde]] devletlerini bağlayamaz; bunun için her durumda devlet başkanının yazılı onayı aranır.",
+     "d": false,
+     "n": "Dışişleri bakanı belgesiz yetkilidir (m. 7/2-a)."
+    }
    ]
   }
  ],

@@ -981,6 +981,133 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t7",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Şirketin korunması",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci Barcelona Traction (1970) kararını anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Şirketi kural olarak, hukukuna göre kurulduğu ve merkezinin bulunduğu devlet korur.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hissedarın kâr payı gibi doğrudan hakkı ihlal edilirse kendi devleti onu koruyabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Karar, erga omnes yükümlülüklerden de söz eder.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Hisselerin çoğu hangi devletin vatandaşlarındaysa şirketi o devlet korur.",
+     "d": true,
+     "n": "Divan bu ölçütü kabul etmedi; Belçika’nın istemi bu yüzden reddedildi."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t8",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · BM üyeliği",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Bir devletin BM üyeliği için Güvenlik Konseyi’nde on bir olumlu, dört olumsuz oy çıkar. Olumsuz oylardan biri daimi üyenindir.",
+   "s": "Temel olayda olumlu tavsiye çıkmaz. Hangi değişiklikte sonuç değişir?",
+   "c": [
+    {
+     "x": "Daimi üye olumsuz oy yerine çekimser kalır.",
+     "d": true,
+     "n": "On bir olumlu oy yeter; çekimserlik veto sayılmaz."
+    },
+    {
+     "x": "Olumlu oy sayısı on dörde çıkar, daimi üye yine “hayır” der.",
+     "d": false,
+     "n": "Veto sayıyla aşılamaz (BM m. 27/3)."
+    },
+    {
+     "x": "Genel Kurul oybirliğiyle destek kararı alır.",
+     "d": false,
+     "n": "Konsey tavsiyesi ön şarttır (BM m. 4/2)."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t9",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Hükümet değişikliği",
+   "b": "b1",
+   "zor": 2,
+   "olay": "",
+   "s": "Hükümet değişikliği için hangileri doğrudur?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve III",
+     "d": true,
+     "n": "II yanlış: devletin kişiliği ve andlaşmaları sürer."
+    },
+    {
+     "x": "II ve III",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Darbeyle kurulan hükümetin devlet adına aldığı borç, kural olarak sonraki hükümeti de bağlar.",
+    "Hükümet değişikliği devletin taraf olduğu andlaşmaları sona erdirir.",
+    "Tinoco hakemliğine göre tanımama, etkin hükümetin işlemlerini kendiliğinden yok saymaz."
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Erken tanıma",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Alfa’da ayaklanma sürerken isyancılar bir kasabada “Kuzey Cumhuriyeti”ni ilan eder. Alfa ordusu bölgenin çoğunu elinde tutmaktadır. Beta aynı gün yeni devleti tanır.",
+   "s": "Beta’nın işlemi nasıl değerlendirilir?",
+   "c": [
+    {
+     "x": "Hukuka uygundur. Tanıma tamamen siyasi bir işlemdir; devlet [[unsurlar oluşmasa bile dilediği topluluğu]] tanıyabilir ve ana devlet buna ancak siyasi yoldan karşılık verebilir.",
+     "d": false,
+     "n": "Unsurlar oluşmadan yapılan tanıma ana devletin iç işlerine karışmadır."
+    },
+    {
+     "x": "Hukuka aykırı erken tanımadır. Etkin hükümet ve belirli bir denetim oluşmamıştır, çatışma sürmektedir. Bu aşamadaki tanıma Alfa’nın iç işlerine karışma sayılır.",
+     "d": true,
+     "n": "Eksik unsuru ve hukuki sonucu yazdı."
+    },
+    {
+     "x": "Hukuka uygundur ve belirleyicidir. [[Tanıma devleti kuran işlem]] olduğundan Beta’nın kararıyla Kuzey Cumhuriyeti herkese karşı devlet olur; etkin denetim ayrıca aranmaz.",
+     "d": false,
+     "n": "Bugün ağır basan görüş açıklayıcıdır; tek tanıma unsurların yerini tutmaz."
+    }
+   ]
   }
  ],
  "kartlar": [
