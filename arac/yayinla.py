@@ -23,5 +23,7 @@ open('index.html', 'w', encoding='utf-8').write(h)
 kabuk = b''.join(open(f, 'rb').read() for f in ['index.html', 'kamp.js', 'kamp.css', 'paket/index.json', 'paket/katalog.json', 'paket/kamp.json', 'fonts.css', 'manifest.webmanifest'] if os.path.exists(f))
 sw = open('sw.js', encoding='utf-8').read()
 sw = re.sub(r"const SURUM = 'ratio-[0-9a-f]+';", "const SURUM = 'ratio-%s';" % sha(kabuk), sw)
+sw, n = re.subn(r"const DIZIN_OZET = '[0-9a-f]+';", "const DIZIN_OZET = '%s';" % sha(open('paket/index.json', 'rb').read()), sw)
+assert n == 1, 'sw.js: DIZIN_OZET bulunamadı'
 open('sw.js', 'w', encoding='utf-8').write(sw)
 print('paket', len(dos), 'sürüm', surum, 'önbellek', sha(kabuk))
