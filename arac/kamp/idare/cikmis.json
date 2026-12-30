@@ -3314,6 +3314,157 @@
    }
   },
   {
+   "id": "p2_09",
+   "ko": "d2",
+   "dk": "d2/b1",
+   "ad": "HES sözleşmesinde dört idare, bir şirket",
+   "kaynak": "Okul ek pratiği · Olay 3 · soru 1 (30.12.2026)",
+   "s": "Olaydaki idareleri tespit ederek idari teşkilattaki yerlerini gerekçesiyle yazınız.",
+   "adim": [
+    {
+     "b": "Bakanlık: merkezin başkent teşkilatı",
+     "x": "Enerji ve Tabii Kaynaklar Bakanlığı merkezi idarededir. Ayrı kamu tüzel kişiliği ve özerkliği yoktur; Devlet tüzel kişiliği içindedir.",
+     "o": 1
+    },
+    {
+     "b": "Koruma Bölge Kurulu: taşra",
+     "x": "Derste merkezi idarenin taşra teşkilatında sayıldı. Ayrı tüzel kişiliği yoktur, Devlet tüzel kişiliğine bağlıdır.",
+     "o": 1
+    },
+    {
+     "b": "İl Müdürlüğü: taşra",
+     "x": "Valiliğin altında yer alan il müdürlüğüdür. Bakanlığın kendisi başkentte, il ve ilçe müdürlükleri taşradadır.",
+     "o": 1
+    },
+    {
+     "b": "DSİ: hizmet bakımından yerinden yönetim",
+     "x": "Adı genel müdürlük olsa da ayrı kamu tüzel kişiliği, bütçesi ve personeli vardır. Uzmanlık isteyen bir hizmet için kurulmuştur.",
+     "o": 1
+    },
+    {
+     "b": "Şirket idare değildir",
+     "x": "A Anonim Şirketi özel hukuk tüzel kişisidir. Kamu hizmeti görmesi onu idare yapmaz; kamu tüzel kişiliği aranır.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "Enerji ve Tabii Kaynaklar Bakanlığı, bir göldeki iki hidroelektrik santralin yenilenip işletilmesi için A Anonim Şirketi ile sözleşme yapar. Göl seviyesi düşünce Diyarbakır Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu bunun önlenmesine karar verir; Elazığ Valiliği İl Kültür ve Turizm Müdürlüğü şirketin faaliyetini durdurur. Açılan davada, şirketin yapmadığı işler Devlet Su İşleri Genel Müdürlüğünün yazısından anlaşılır.",
+   "ne": "Aynı göl için dört resmî kurum ve bir şirket sahnede. Kim bakanlığın kendisi, kim onun ildeki kolu, kimin ayrı tüzel kişiliği var? “Genel müdürlük” adı seni şaşırtmasın.",
+   "gor": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Kurum",
+      "Yeri",
+      "Ayrı kamu tüzel kişiliği"
+     ],
+     "sat": [
+      [
+       "Enerji Bakanlığı",
+       "merkez, başkent teşkilatı",
+       "yok"
+      ],
+      [
+       "Koruma Bölge Kurulu",
+       "merkez, taşra teşkilatı",
+       "yok"
+      ],
+      [
+       "İl Kültür ve Turizm Müdürlüğü",
+       "merkez, taşra teşkilatı",
+       "yok"
+      ],
+      [
+       "DSİ",
+       "hizmet bakımından yerinden yönetim",
+       "var"
+      ],
+      [
+       "A Anonim Şirketi",
+       "idare değil",
+       "yok"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**Bakanlık** başkent; **Bölge Kurulu** ve **İl Müdürlüğü** taşra. Üçü de **Devlet tüzel kişiliği** içinde.",
+    "**DSİ**: ayrı **kamu tüzel kişiliği** var, **hizmet bakımından yerinden yönetim**.",
+    "**A Anonim Şirketi idare değildir**; kamu hizmeti görmek yetmez."
+   ],
+   "eksik": [
+    "Her idarede teşkilatı baştan anlatma. Genel ayrımı bir kez yaz, sonra her idareyi yalnız kendi dalına yerleştir.",
+    "Şirketin neden idare olmadığını da bir cümleyle yaz."
+   ],
+   "bilgi": [
+    "DSİ'nin tüzel kişiliğini bilmiyorsan merkezde değerlendirip “ayrı kamu tüzel kişiliği verildiyse yerinden yönetimdir” diye ekle; hoca bu yazımı kabul ettiğini söyledi."
+   ],
+   "kelime": [
+    "başkent teşkilatı",
+    "taşra teşkilatı",
+    "Devlet tüzel kişiliği",
+    "hizmet bakımından yerinden yönetim",
+    "özel hukuk tüzel kişisi"
+   ],
+   "iz": [
+    {
+     "a": "başkent",
+     "k": "Enerji ve Tabii Kaynaklar Bakanlığı",
+     "x": "Merkezi idare, ayrı kişiliği yok",
+     "m": "AY 123"
+    },
+    {
+     "a": "idare değil",
+     "k": "A Anonim Şirketi ile sözleşme yapar",
+     "x": "Özel hukuk tüzel kişisi"
+    },
+    {
+     "a": "taşra kurulu",
+     "k": "Koruma Bölge Kurulu",
+     "x": "Taşra teşkilatı; Devlet tüzel kişiliği",
+     "m": "AY 126"
+    },
+    {
+     "a": "taşra",
+     "k": "Elazığ Valiliği İl Kültür ve Turizm Müdürlüğü",
+     "x": "Valiliğin altında il müdürlüğü",
+     "m": "AY 126"
+    },
+    {
+     "a": "tuzak: genel müdürlük",
+     "k": "Devlet Su İşleri Genel Müdürlüğünün",
+     "x": "Adına rağmen ayrı kamu tüzel kişisi",
+     "m": "AY 123",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "Yazıyı DSİ değil, Bakanlığın ayrı tüzel kişiliği olmayan bir hizmet genel müdürlüğü göndermiş olsaydı, teşkilattaki yer farklı olur muydu?",
+     "e": 1,
+     "c": "Ayrı tüzel kişiliği olmayan genel müdürlük bakanlığın merkez birimidir; yerinden yönetim kuruluşu sayılmazdı.",
+     "m": "AY 123"
+    },
+    {
+     "d": "Şirket, santralleri işletirken idarenin gözetimi altında kamu hizmeti gördüğünü ispatlasaydı, idare sayılır mıydı?",
+     "e": 0,
+     "c": "Kamu hizmeti görmek ya da kolluğa yardım etmek yetmez; kamu tüzel kişiliği yoksa idare değildir."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Teşkilatta yer tespiti",
+     "Yerinden yönetim türleri",
+     "Kamu tüzel kişiliği"
+    ],
+    "y": [
+     "Yetki devri",
+     "Kanunsuz emir",
+     "Cumhurbaşkanının sorumluluğu"
+    ]
+   }
+  },
+  {
    "id": "p2_a1",
    "ko": "d2",
    "dk": "d2/b5",
@@ -8199,6 +8350,439 @@
    }
   },
   {
+   "id": "p5_12",
+   "ko": "d5",
+   "dk": "d5/b6",
+   "ad": "Göldeki santraller: imtiyazın işaretleri",
+   "kaynak": "Okul ek pratiği · Olay 3 · soru 2 (30.12.2026)",
+   "s": "Olaydaki idari faaliyeti gerekçeli olarak tespit edip görülüş usulü hakkında bilgi veriniz.",
+   "adim": [
+    {
+     "b": "Faaliyet: kamu hizmeti",
+     "x": "Elektrik üretimi toplumun genel, sürekli ve ortak ihtiyacını karşılar. Kimsenin temel hakkı kısıtlanmadığından faaliyet kolluk değildir.",
+     "o": 1
+    },
+    {
+     "b": "Özel kişiye gördürülebilir",
+     "x": "Hizmeti kural olarak idare görür; ama kendi gözetim ve denetimi altında özel hukuk kişisine de gördürebilir.",
+     "o": 1
+    },
+    {
+     "b": "Usulleri say",
+     "x": "Emanet, müşterek emanet, iltizam, imtiyaz ve ruhsat. Yap-işlet-devret gibi özel hukuk sözleşmeleriyle gördürme de mümkündür.",
+     "o": 1
+    },
+    {
+     "b": "Usul: imtiyaz",
+     "x": "Hizmet idari sözleşmeyle devredilmiştir. Bütün gider ve kazanç şirkettedir; bu, kâr ve zararın idarede kaldığı müşterek emanetten ayırır.",
+     "o": 1
+    },
+    {
+     "b": "Anonim şirket ve süre",
+     "x": "Hocaya göre imtiyaz kural olarak anonim şirkete verilir; limited şirket olmaz. 26 yıl, 49 yıllık genel sınırın altındadır.",
+     "o": 1
+    },
+    {
+     "b": "Tekel işin niteliğinden",
+     "x": "Aynı santralin yenilenmesi birden çok kişiye ayrı ayrı verilemez. Tekel olayda yazmasa da işin niteliğinden anlaşılır."
+    }
+   ],
+   "tur": "okul",
+   "olay": "Enerji ve Tabii Kaynaklar Bakanlığı, 08.08.1996'da A Anonim Şirketi ile bir göldeki iki hidroelektrik santralin yenilenmesi ve işletilmesi için sözleşme yapar. Süre 26 yıldır; her türlü gider ve kazanç şirkete aittir.",
+   "ne": "Bakanlık elektrik üretme işini bir şirkete bırakıyor. Kazanan da kaybeden de şirket. Bu hangi idari faaliyet ve hangi usul?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "İmtiyaz mı, müşterek emanet mi?",
+     "sol": "İmtiyaz",
+     "sag": "Müşterek emanet",
+     "sat": [
+      [
+       "Kim işletir?",
+       "özel kişi",
+       "özel kişi"
+      ],
+      [
+       "Kâr ve zarar",
+       "özel kişide",
+       "idarede"
+      ],
+      [
+       "Olayda",
+       "gider ve kazanç şirkette",
+       "uymuyor"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "Faaliyet **kamu hizmeti**: genel, sürekli, ortak ihtiyaç; hak kısıtlaması yok.",
+    "Usul **imtiyaz**: **idari sözleşme**, kâr ve zarar **şirkette**.",
+    "**Anonim şirket**, **26 yıl** (49 yılın altında), tekel **işin niteliğinden**."
+   ],
+   "eksik": [
+    "Usulü tek kelimeyle geçme; olaydaki dört işareti (sözleşme, gider ve kazanç, anonim şirket, süre) yaz.",
+    "Fesih ve müdahale tartışmasını burada bitirme; onlar sonraki soruların cevabıdır."
+   ],
+   "bilgi": [
+    "Çöp toplama bölünüp birden çok kişiye verilebilir; tek bir santralin yenilenmesi verilemez. Hocanın tekel karşılaştırması budur."
+   ],
+   "kelime": [
+    "kamu hizmeti",
+    "imtiyaz sözleşmesi",
+    "idari sözleşme",
+    "kâr ve zarar",
+    "anonim şirket",
+    "49 yıl",
+    "tekel"
+   ],
+   "iz": [
+    {
+     "a": "anonim şirket",
+     "k": "A Anonim Şirketi ile",
+     "x": "İmtiyazcı kural olarak anonim şirket"
+    },
+    {
+     "a": "hizmet",
+     "k": "iki hidroelektrik santralin yenilenmesi ve işletilmesi",
+     "x": "Genel, sürekli ve ortak ihtiyaç: kamu hizmeti"
+    },
+    {
+     "a": "süre",
+     "k": "Süre 26 yıldır",
+     "x": "49 yıllık genel sınırın altında"
+    },
+    {
+     "a": "risk",
+     "k": "her türlü gider ve kazanç şirkete aittir",
+     "x": "Kâr ve zarar özel kişide: imtiyaz",
+     "m": "AY 155/2"
+    }
+   ],
+   "ya": [
+    {
+     "d": "Sözleşmede bütün kâr ve zararın Bakanlığa ait olduğu, şirketin yalnız işletme karşılığı pay alacağı yazsaydı, usul farklı olur muydu?",
+     "e": 1,
+     "c": "Hizmeti özel kişi yürütür ama kâr ve zarar idarede kalırdı; bu müşterek emanettir."
+    },
+    {
+     "d": "Olay metninde “tekel” sözcüğünün geçmemesi, usulün imtiyaz olarak nitelenmesine engel midir?",
+     "e": 0,
+     "c": "Aynı santral birden çok kişiye ayrı ayrı verilemez; tekel işin niteliğinden anlaşılır."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Kamu hizmetinin tespiti",
+     "Görülüş usulleri",
+     "İmtiyazın unsurları"
+    ],
+    "y": [
+     "Kolluğun devri",
+     "Ruhsatın geri alınması",
+     "Kamu malından özel yararlanma"
+    ]
+   }
+  },
+  {
+   "id": "p5_13",
+   "ko": "d5",
+   "dk": "d5/b8",
+   "ad": "Şirketin avukatı olsan: feshin üç dayanağı",
+   "kaynak": "Okul ek pratiği · Olay 3 · soru 3 (30.12.2026)",
+   "s": "Şirketin fesih talebinin dayandığı hukuki sebeplerin neler olabileceğini tartışınız.",
+   "adim": [
+    {
+     "b": "İdarenin eylemi: tam tazmin",
+     "x": "İmtiyazcı idareden kaynaklanan sebeple zarara uğrarsa zararının tamamı karşılanır (fait du prince). Şirket önce buna dayanmak ister.",
+     "o": 1
+    },
+    {
+     "b": "Öngörülemezlik: kısmi karşılama",
+     "x": "Zarar idare dışı bir sebepten doğarsa yalnız hizmeti sürdürmeye yetecek kısmı karşılanır (emprevizyon).",
+     "o": 1
+    },
+    {
+     "b": "Görüş 1: idare bir bütündür",
+     "x": "İdarenin bütünlüğü ilkesi gereği (AY 123) hangi idare durdurursa durdursun zarar idareden kaynaklanmıştır. İdarenin eylemi uygulanır.",
+     "o": 1
+    },
+    {
+     "b": "Görüş 2: taraf farklı",
+     "x": "Sözleşmenin tarafı Enerji Bakanlığıdır, durduran başka idaredir. Bu yüzden idarenin eylemi değil öngörülemezlik uygulanır.",
+     "o": 1
+    },
+    {
+     "b": "Mücbir sebep",
+     "x": "Şirket durdurma yüzünden ifanın imkânsızlaştığını söyleyebilir. Hocaya göre bazı Danıştay kararları bir idari işlemi de mücbir sebep sayar.",
+     "o": 1
+    },
+    {
+     "b": "Mücbir sebebin iki şartı",
+     "x": "Olay sözleşme yapılırken öngörülemez olmalı ve imtiyazcının elinde olmadan, önlenemez biçimde gerçekleşmelidir.",
+     "o": 1
+    },
+    {
+     "b": "Hepsi birlikte ileri sürülebilir",
+     "x": "İdari yargıda resen araştırma ilkesi vardır. Şirket bütün sebeplere dayanabilir, mahkeme söylenmeyeni de kendiliğinden araştırır."
+    }
+   ],
+   "tur": "okul",
+   "olay": "A Anonim Şirketi, Enerji ve Tabii Kaynaklar Bakanlığı ile yaptığı imtiyaz sözleşmesiyle göldeki iki santrali işletir. Göl seviyesi düşünce Koruma Bölge Kurulu önlem alınmasına karar verir, İl Kültür ve Turizm Müdürlüğü de şirketin faaliyetini durdurur. Şirket sözleşmedeki haklarının ihlal edildiğini söyleyerek sözleşmeyi feshetmek ister; idare kabul etmez.",
+   "ne": "Sözleşmeyi Enerji Bakanlığı imzaladı, işi durduran başka bir idare. Şirketin avukatı olsan bu durdurmayı hangi kuramlara bağlar, hangisinden daha çok para isterdin?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Durduran idare taraf değilse",
+     "sol": "Görüş 1",
+     "sag": "Görüş 2",
+     "sat": [
+      [
+       "Dayanak",
+       "idarenin bütünlüğü",
+       "sözleşmenin tarafı"
+      ],
+      [
+       "Kuram",
+       "idarenin eylemi",
+       "öngörülemezlik"
+      ],
+      [
+       "Karşılık",
+       "zararın tamamı",
+       "hizmete yetecek kısmı"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**İdarenin eylemi** (fait du prince): zarar idareden, **tam** tazmin.",
+    "**Öngörülemezlik** (emprevizyon): zarar idare dışından, **kısmi** karşılama.",
+    "Durduran idare taraf değil: **bütünlük** diyen birinciyi, **taraf farklı** diyen ikinciyi uygular.",
+    "**Mücbir sebep**: öngörülemez + önlenemez; idari işlem de olabilir."
+   ],
+   "gorus": [
+    {
+     "b": "İdarenin eylemi",
+     "x": "İdare bir bütündür; zararı hangi idare doğurursa doğursun idareden kaynaklanmıştır."
+    },
+    {
+     "b": "Öngörülemezlik",
+     "x": "Durduran idare sözleşmenin tarafı değildir; zarar taraf dışı sebepten doğmuştur."
+    },
+    {
+     "b": "Ağır basan",
+     "x": "Hoca seçmedi, iki görüşün de savunulduğunu söyledi. Çıkmış vize 4'ün cevabı ikinci görüştür."
+    }
+   ],
+   "eksik": [
+    "İki kuramın karşılığını yazmadan bırakma: biri zararın tamamı, öteki bir kısmı.",
+    "“Tartışınız” sorusunda durduran idarenin sözleşmenin tarafı olmadığını görüp iki görüşü de yaz."
+   ],
+   "bilgi": [
+    "Soru şirketin haklı olup olmadığını değil, neye dayanabileceğini soruyor. Haklılık bir sonraki sorunun, mahkeme kararının konusudur."
+   ],
+   "kelime": [
+    "fait du prince",
+    "emprevizyon",
+    "idarenin bütünlüğü",
+    "sözleşmenin tarafı",
+    "mücbir sebep",
+    "önlenemezlik",
+    "resen araştırma"
+   ],
+   "iz": [
+    {
+     "a": "sözleşmenin tarafı",
+     "k": "Enerji ve Tabii Kaynaklar Bakanlığı ile yaptığı",
+     "x": "Taraf Enerji Bakanlığıdır",
+     "m": "AY 155/2"
+    },
+    {
+     "a": "durduran başka",
+     "k": "İl Kültür ve Turizm Müdürlüğü de",
+     "x": "Taraf olmayan idare: iki görüş",
+     "m": "AY 123"
+    },
+    {
+     "a": "ifa imkânsız",
+     "k": "şirketin faaliyetini durdurur",
+     "x": "Mücbir sebep iddiasının dayanağı"
+    },
+    {
+     "a": "tuzak: şirketin sözü",
+     "k": "haklarının ihlal edildiğini söyleyerek",
+     "x": "Bu iddiadır; haklılık ayrı sorudur",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "Faaliyeti sözleşmenin tarafı olan Enerji Bakanlığı durdurmuş olsaydı, iki görüş arasındaki tartışmaya yine de gerek kalır mıydı?",
+     "e": 1,
+     "c": "Gerek kalmazdı: zararı sözleşmenin tarafı olan idare doğurduğundan idarenin eylemi kuramı doğrudan uygulanırdı."
+    },
+    {
+     "d": "Şirket dava dilekçesinde yalnız mücbir sebebi yazıp öngörülemezliği unutsaydı, bu hakkını bütünüyle kaybeder miydi?",
+     "e": 0,
+     "c": "İdari yargıda resen araştırma ilkesi vardır; mahkeme ileri sürülmeyen sebebi de kendiliğinden araştırır."
+    }
+   ],
+   "kur": {
+    "d": [
+     "İdarenin eylemi",
+     "Öngörülemezlik",
+     "Mücbir sebep",
+     "İdarenin bütünlüğü"
+    ],
+    "y": [
+     "Kolluğun devri",
+     "Disiplin sorumluluğu",
+     "Kamulaştırmasız el atma"
+    ]
+   }
+  },
+  {
+   "id": "p5_14",
+   "ko": "d5",
+   "dk": "d5/b8",
+   "ad": "Bakımsız santral: ret kararı ve fesih yetkisi",
+   "kaynak": "Okul ek pratiği · Olay 3 · soru 4 ve 5 (30.12.2026)",
+   "s": "1) Mahkemenin kararının hukuka uygun olup olmadığını değerlendiriniz.\n2) İdarenin sözleşmeyi feshetme yetkisinin olup olmadığını değerlendiriniz.",
+   "adim": [
+    {
+     "b": "1) Karar hukuka uygundur",
+     "x": "İmtiyazcı kanal, ıslah, gölet ve bakım yükümlülüklerini yerine getirmemiş, gölü aşırı kullanarak seviyeyi düşürmüştür.",
+     "o": 1
+    },
+    {
+     "b": "1) Kendi kusuruna dayanamaz",
+     "x": "Kimse kendi kusurundan hak çıkaramaz. Bu yüzden idarenin eylemine, öngörülemezliğe ve mücbir sebebe de dayanamaz.",
+     "o": 1
+    },
+    {
+     "b": "1) İdarenin denetim kusuru",
+     "x": "İdarenin denetleme yükümlülüğü sürer. Ama bu ihmal şirkete tazminat hakkı vermez; görevlinin disiplin sorumluluğunu ya da zarar gören üçüncü kişinin tam yargı davasını doğurabilir."
+    },
+    {
+     "b": "2) Evet, fesih yetkisi vardır",
+     "x": "İmtiyaz bir idari sözleşmedir. İdare kamu gücü kullandığından özel hukuk sözleşmesindeki taraftan daha üstün konumdadır.",
+     "o": 1
+    },
+    {
+     "b": "2) Dayanak: süreklilik ve sorumluluk",
+     "x": "Hizmeti özel kişiye gördürmek idarenin sorumluluğunu bitirmez. İdare hizmetin sürekli ve belli kalitede görülmesini sağlamak zorundadır.",
+     "o": 1
+    },
+    {
+     "b": "2) Öteki yetkileri",
+     "x": "İdare geçici olarak hizmete el koyabilir ve mali yaptırım uygulayabilir. Fesih son basamaktır."
+    },
+    {
+     "b": "2) Somut olayda",
+     "x": "Üretim sınırı aşılmış, kanal, ıslah ve gölet yapılmamış, tesis bakımsız kalmıştır. İdare sözleşmeyi feshedebilir.",
+     "o": 1
+    },
+    {
+     "b": "2) Aykırı fesihte tazminat",
+     "x": "İdare de sözleşmeyle bağlıdır. Hukuka aykırı fesihte zararı öder; hukuka uygun fesihte ödemez."
+    }
+   ],
+   "tur": "okul",
+   "olay": "A Anonim Şirketi, imtiyazla işlettiği iki santralin faaliyeti durdurulunca sözleşmeyi feshetmek için dava açar. Mahkeme, şirketin üretimi öngörülen seviyenin üstüne çıkardığını, gölü besleyecek 8 km kanalı açmadığını, dere ıslahını ve göleti yapmadığını, bakım ve onarım yapmadığından tesislerin çalışamaz hâle geldiğini saptar ve davayı reddeder. Sözleşmeyi fesheden bir idari işlem yoktur.",
+   "ne": "Şirket “göl düştü, işim durdu” diyor. Mahkeme ise gölü düşürenin, tesisi çürütenin şirket olduğunu saptıyor. Kendi kusuruna dayanan kazanabilir mi, idare isteseydi feshedebilir miydi?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Fesih kimden geliyor?",
+     "adim": [
+      {
+       "s": "Şirket kendi kusuruyla mı zarara uğradı?",
+       "e": "dayanamaz, dava ret",
+       "h": "kuramlara geç"
+      },
+      {
+       "s": "İmtiyazcı yükümlülüğünü ağır biçimde ihlal etti mi?",
+       "e": "idare feshedebilir",
+       "h": "fesih aykırı olur, zarar ödenir"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "1) Ret kararı **uygun**: şirket **kendi kusuruna** dayanamaz.",
+    "1) İdarenin **denetim ihmali** şirkete **tazminat hakkı vermez**.",
+    "2) **Evet**: imtiyaz **idari sözleşmedir**, idare **kamu gücü** ve **süreklilik** gereği feshedebilir.",
+    "2) Olayda yükümlülükler ihlal edildi, fesih **haklı** olurdu; **aykırı** fesihte idare zararı öder."
+   ],
+   "eksik": [
+    "5. soru farazidir: genel kuralı yazıp bırakma, mahkemenin saptadığı eksiklikleri tek tek olaya bağla.",
+    "İdarenin de kusuru var diye davanın kabul edileceğini yazma."
+   ],
+   "bilgi": [
+    "Derste fesih için şu ayrım da geçti: yetki sözleşmede yazıyorsa idare kendiliğinden, yazmıyorsa yargıya başvurarak sona erdirir. Taraflar anlaşarak da bitirebilir."
+   ],
+   "kelime": [
+    "kendi kusuru",
+    "yükümlülük",
+    "denetim yükümlülüğü",
+    "idari sözleşme",
+    "kamu gücü",
+    "süreklilik ilkesi",
+    "hukuka aykırı fesih"
+   ],
+   "iz": [
+    {
+     "a": "aşırı üretim",
+     "k": "üretimi öngörülen seviyenin üstüne çıkardığını",
+     "x": "Göl seviyesini düşüren şirketin kendisi"
+    },
+    {
+     "a": "yapılmayan işler",
+     "k": "8 km kanalı açmadığını",
+     "x": "Sözleşme yükümlülüğünün ihlali"
+    },
+    {
+     "a": "bakımsızlık",
+     "k": "tesislerin çalışamaz hâle geldiğini",
+     "x": "İdare için fesih sebebi; süreklilik bozuldu"
+    },
+    {
+     "a": "tuzak: farazi soru",
+     "k": "Sözleşmeyi fesheden bir idari işlem yoktur",
+     "x": "5. soru “isteseydi” diye sorar",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "Şirket bütün yükümlülüklerini eksiksiz yerine getirmiş, göl yalnız kuraklık yüzünden çekilmiş olsaydı, ret kararı için aynı şey söylenebilir miydi?",
+     "e": 1,
+     "c": "Söylenemezdi: kendi kusuru kalmayınca şirket öngörülemezliğe ya da mücbir sebebe dayanabilirdi."
+    },
+    {
+     "d": "İdarenin yıllarca hiç denetim yapmadığı ispatlansaydı, şirket kendi eksikleri için tazminat alabilir miydi?",
+     "e": 0,
+     "c": "Denetim ihmali şirketin kusurunu ortadan kaldırmaz; kimse kendi kusurundan hak çıkaramaz."
+    }
+   ],
+   "kur": {
+    "d": [
+     "Kendi kusuruna dayanamama",
+     "İmtiyazda fesih yetkisi",
+     "Süreklilik ilkesi"
+    ],
+    "y": [
+     "Kolluk ruhsatı",
+     "Kamu malının haczi",
+     "Yetki yarışması"
+    ]
+   }
+  },
+  {
    "id": "p5_a1",
    "ko": "d5",
    "dk": "d5/b6",
@@ -10385,5 +10969,5 @@
    "alt": "Bir kolluk işlemini faaliyet, tür, kanuni dayanak, ölçülülük ve usul sırasıyla denetleyip hukuka uygun olup olmadığını yazabileceksin."
   }
  ],
- "alt": "On bir vizenin soruları, okul pratikleri (1–6) ve 21 çıkabilir olay (kurgu, çözümlü), ilk konudan son konuya."
+ "alt": "On bir vizenin soruları, okul pratikleri (1–6 ve ek pratik) ve 21 çıkabilir olay (kurgu, çözümlü), ilk konudan son konuya."
 }
