@@ -8,7 +8,8 @@
   "Olayda önce her idareyi yerine koy (merkez/taşra, yer/hizmet bakımından yerinden yönetim), sonra bağı söyle: aynı tüzel kişi hiyerarşi, ayrı tüzel kişi vesayet.",
   "Okul pratikleri en yakın kaynaktır: genelge ve ihale, döner sermaye, imtiyaz, bakım merkezi, ASKİ, kolluk. Kamu hizmeti ve imtiyaz sabah özetinde yok; okul pratiği olduğu için yine de çalış.",
   "Kolluk ve disiplinde usul puan getirir: izin mi bildirim mi, hangi kurul, savunma alındı mı? Fiillerin ezberi beklenmedi.",
-  "“Tartışınız” yazıyorsa iki yönü de yaz ve birini gerekçeyle seç. Sıra: madde, Danıştay ya da AYM kararı, en son yazarın görüşü."
+  "“Tartışınız” yazıyorsa iki yönü de yaz ve birini gerekçeyle seç. Sıra: madde, Danıştay ya da AYM kararı, en son yazarın görüşü.",
+  "**Çıkabilir olaylar:** kartlarda, en çok ilk üç durakta, bizim yazdığımız kurgu olaylar var; çıkmış soru değiller. Önce idareleri yerine koy, bağı ve dayanağı kâğıda yaz, sonra çözümü aç."
  ],
  "sabah": {
   "sayilar": [
@@ -915,6 +916,454 @@
      ],
      "dk": "d6/b8",
      "kaynak": "Sabah özeti · Konu 18"
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "ad": "Çıkabilir · test",
+   "sure": 30,
+   "not": "Çıkmış soru değil; sınavda çıkabilecek konulardan bizim yazdığımız sorular",
+   "sorular": [
+    {
+     "id": "q1",
+     "olay": "Kanun, bir işletme iznini il müdürünün vereceğini söyler. Bakan izni (A)'ya kendisi verir.",
+     "s": "İzin hangi yönden sakattır?",
+     "o": [
+      "Sakat değildir, üst her zaman astın yerine geçer",
+      "Yetki yönünden sakattır",
+      "Yalnız amaç yönünden sakattır",
+      "Vesayet kurallarına aykırı olduğu için sakattır",
+      "Vali onaylarsa düzelir, o ana kadar sakattır"
+     ],
+     "a": 1,
+     "n": [
+      "Üst emir verir, astın yetkisindeki işlemi onun yerine yapamaz.",
+      "Doğru: Kanun yetkiyi asta tanımıştır.",
+      "Olayda özel bir amaç verilmemiştir.",
+      "Aynı tüzel kişilik içinde vesayet olmaz.",
+      "Valinin onayı yetki sakatlığını gidermez."
+     ],
+     "dk": "d1/b6",
+     "kaynak": "Çıkabilir · Hiyerarşi"
+    },
+    {
+     "id": "q2",
+     "olay": "",
+     "s": "İdari vesayet için aşağıdakilerden hangisi zorunlu değildir?",
+     "o": [
+      "İki ayrı kamu tüzel kişisi bulunması",
+      "Yetkinin kanunda gösterilmesi",
+      "Kanundaki usulün izlenmesi",
+      "Yetkinin gösterilen sınırlar içinde kullanılması",
+      "Denetlenen idarenin denetime önceden rıza göstermesi"
+     ],
+     "a": 4,
+     "n": [
+      "Vesayetin ilk koşuludur.",
+      "Vesayet istisnaidir, kanunla verilir.",
+      "AY 127/5 esas ve usulleri kanuna bağlar.",
+      "Genel ve sınırsız bir yetki değildir.",
+      "Doğru: Yetki kanundan doğar, rıza aranmaz."
+     ],
+     "dk": "d1/b7",
+     "kaynak": "Çıkabilir · Vesayet"
+    },
+    {
+     "id": "q3",
+     "olay": "Müdür, memurdan mevzuata aykırı ama suç oluşturmayan bir ödemeyi sözlü olarak ister. Memur aykırılığı bildirir. Müdür “sen yap, sorumluluk benim” diye yine sözle ısrar eder.",
+     "s": "Memur ne yapmalıdır?",
+     "o": [
+      "Emri yerine getirmelidir, çünkü üst sorumluluğu üstlenmiştir",
+      "Hemen valiye suç duyurusunda bulunmalıdır",
+      "Emir yazıyla yenilenmedikçe yerine getirmemelidir",
+      "Hiçbir durumda yerine getirmemelidir",
+      "Emrin yarısını yerine getirip gerisini beklemelidir"
+     ],
+     "a": 2,
+     "n": [
+      "Koruma sözlü değil yazılı yenilemeye bağlıdır.",
+      "Olayda suç yoktur, gösterilen yol bu değildir.",
+      "Doğru: AY 137/1 yazıyla yenilemeyi arar.",
+      "Bu kural konusu suç olan emir içindir.",
+      "Böyle bir yol yoktur."
+     ],
+     "dk": "d1/b6",
+     "kaynak": "Çıkabilir · Kanunsuz emir"
+    },
+    {
+     "id": "q4",
+     "olay": "",
+     "s": "Olağan dönemde çıkarılan bir Cumhurbaşkanlığı kararnamesi aşağıdakilerden hangisini düzenleyebilir?",
+     "o": [
+      "Dernek kurmanın izne bağlanmasını",
+      "Yeni bir verginin oranını ve konusunu",
+      "Bir bakanlıkta yeni bir genel müdürlük kurulmasını",
+      "Memurların disiplin cezalarına yeni ceza eklenmesini",
+      "Belediye başkanlarının seçilme yaşını"
+     ],
+     "a": 2,
+     "n": [
+      "Kişi hakkıdır, ayrıca izin yasağı vardır (AY 33).",
+      "Vergi kanunla konulur (AY 73).",
+      "Doğru: Bakanlık teşkilatı CBK ile düzenlenir (AY 106).",
+      "Kanunda açıkça düzenlenmiş konudur.",
+      "Siyasi haklar ve seçim kanun alanıdır."
+     ],
+     "dk": "d1/b2",
+     "kaynak": "Çıkabilir · Kararname"
+    },
+    {
+     "id": "q5",
+     "olay": "",
+     "s": "Aşağıdakilerden hangisinin ayrı kamu tüzel kişiliği yoktur?",
+     "o": [
+      "Ticaret odası",
+      "Köy",
+      "Devlet üniversitesi",
+      "Büyükşehir belediyesi",
+      "İl müdürlüğü"
+     ],
+     "a": 4,
+     "n": [
+      "Meslek kuruluşu, kamu tüzel kişisidir.",
+      "Mahalli idaredir.",
+      "AY 130 kamu tüzel kişiliği tanır.",
+      "Mahalli idaredir.",
+      "Doğru: Bakanlığın taşra birimidir, Devlet tüzel kişiliği içindedir."
+     ],
+     "dk": "d1/b4",
+     "kaynak": "Çıkabilir · Tüzel kişilik"
+    },
+    {
+     "id": "q6",
+     "olay": "",
+     "s": "Aşağıdakilerden hangisi yerindelik denetimi yapamaz?",
+     "o": [
+      "Bakan, kendi genel müdürünün işleminde",
+      "İdare mahkemesi, belediye meclisi kararında",
+      "Vali, il müdürünün işleminde",
+      "Rektör, idari bir işte fakülte sekreterinin işleminde",
+      "Kaymakam, ilçe müdürünün işleminde"
+     ],
+     "a": 1,
+     "n": [
+      "Hiyerarşik üst yerindeliği denetler.",
+      "Doğru: Yargı yalnız hukuka uygunluğu denetler (AY 125/4).",
+      "Hiyerarşik üsttür.",
+      "Aynı tüzel kişilikte hiyerarşik üsttür.",
+      "Hiyerarşik üsttür."
+     ],
+     "dk": "d1/b6",
+     "kaynak": "Çıkabilir · Yerindelik"
+    },
+    {
+     "id": "q7",
+     "olay": "",
+     "s": "Olayda geçen “Adana İl Tarım ve Orman Müdürlüğü” teşkilatın neresindedir?",
+     "o": [
+      "Yer bakımından yerinden yönetim",
+      "Hizmet bakımından yerinden yönetim",
+      "Merkezi idarenin başkent teşkilatı",
+      "Merkezi idarenin taşra teşkilatı",
+      "Bağımsız idari otorite"
+     ],
+     "a": 3,
+     "n": [
+      "Mahalli idare değildir.",
+      "Ayrı tüzel kişiliği yoktur.",
+      "Adındaki il, taşrayı gösterir.",
+      "Doğru: Bakanlığın ildeki birimidir.",
+      "Bakanlığın hiyerarşisi içindedir."
+     ],
+     "dk": "d2/b1",
+     "kaynak": "Çıkabilir · Teşkilatta yer"
+    },
+    {
+     "id": "q8",
+     "olay": "Bakan bir konudaki karar yetkisini usulüne uygun olarak Genel Müdüre devreder. Genel Müdür emekli olur, yerine (N) atanır.",
+     "s": "Devredilen yetki için hangisi doğrudur?",
+     "o": [
+      "Devir kendiliğinden biter, yetki Bakana döner",
+      "(N) yetkiyi ancak Bakan her işlemi ayrıca onaylarsa kullanır",
+      "(N) yetkiyi kullanmayı sürdürür",
+      "Bakan ile (N) yetkiyi aynı anda kullanabilir",
+      "Yetki en kıdemli daire başkanına geçer"
+     ],
+     "a": 2,
+     "n": [
+      "Bu sonuç imza devrine özgüdür.",
+      "Devralan kendi kararını alır.",
+      "Doğru: Yetki devri makama yapılır.",
+      "Devir geri alınmadıkça devreden kullanamaz.",
+      "Böyle bir kural yoktur."
+     ],
+     "dk": "d2/b4",
+     "kaynak": "Çıkabilir · Yetki devri"
+    },
+    {
+     "id": "q9",
+     "olay": "",
+     "s": "Yetki genişliği için aşağıdakilerden hangisi yanlıştır?",
+     "o": [
+      "Yalnız illerin idaresi için öngörülmüştür",
+      "Karar merkez adına alınır",
+      "Kullanan makam merkezin hiyerarşisinde kalır",
+      "Merkeze danışmadan karar almayı sağlar",
+      "İle ayrı bir kamu tüzel kişiliği kazandırır"
+     ],
+     "a": 4,
+     "n": [
+      "Doğru, AY 126/2.",
+      "Doğru.",
+      "Doğru.",
+      "Doğru.",
+      "Yanlış olan budur: tüzel kişilik değişmez."
+     ],
+     "dk": "d2/b2",
+     "kaynak": "Çıkabilir · Yetki genişliği"
+    },
+    {
+     "id": "q10",
+     "olay": "",
+     "s": "Bir ilçenin komşu ile bağlanması hangi işlemle olur?",
+     "o": [
+      "Kanunla",
+      "Cumhurbaşkanlığı kararnamesiyle",
+      "İçişleri Bakanlığının onayıyla",
+      "İki il genel meclisinin ortak kararıyla",
+      "Valilerin yapacağı protokolle"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: 5442 m. 2 bağlamayı da kanuna bırakır.",
+      "Kanunda açıkça düzenlenen konudur.",
+      "Bu yol köy ve mahalle işlemlerindedir.",
+      "Görüş alınabilir, karar kanunladır.",
+      "Valilerin böyle bir yetkisi yoktur."
+     ],
+     "dk": "d2/b6",
+     "kaynak": "Çıkabilir · Taşra"
+    },
+    {
+     "id": "q11",
+     "olay": "Otuz bir üyeli belediye meclisi, başkanın iade ettiği karar için toplanır. Yirmi beş üye katılır, on beşi ısrar yönünde oy verir.",
+     "s": "Karar kesinleşir mi?",
+     "o": [
+      "Evet, katılanların çoğunluğu ısrar etmiştir",
+      "Evet, çünkü toplantı yeter sayısı vardır",
+      "Hayır, en az on altı oy gerekirdi",
+      "Hayır, üçte iki çoğunluk gerekirdi",
+      "Hayır, ısrar için kaymakamın onayı gerekir"
+     ],
+     "a": 2,
+     "n": [
+      "Israrda katılanlara değil üye tam sayısına bakılır.",
+      "Toplantı yeter sayısı ısrar için yetmez.",
+      "Doğru: Üye tam sayısının salt çoğunluğu on altıdır (5393 m. 23).",
+      "Kanun salt çoğunluk arar.",
+      "Kanunda böyle bir onay yoktur."
+     ],
+     "dk": "d3/b3",
+     "kaynak": "Çıkabilir · Meclis kararı"
+    },
+    {
+     "id": "q12",
+     "olay": "",
+     "s": "İçişleri Bakanının bir belediye başkanını görevden uzaklaştırabilmesi için hangisi gerekir?",
+     "o": [
+      "Başkan hakkında kesinleşmiş mahkûmiyet kararı",
+      "Belediye meclisinin olumlu görüşü",
+      "Görevle ilgili bir suçtan soruşturma ya da kovuşturma açılması",
+      "Danıştayın önceden izin vermesi",
+      "Başkanın yirmi günden fazla görevine gelmemesi"
+     ],
+     "a": 2,
+     "n": [
+      "Tedbir kesin hükme kadar sürer, hükmü beklemez.",
+      "Böyle bir şart yoktur.",
+      "Doğru: AY 127/4'ün aradığı şarttır.",
+      "İzin değil, sıfatın sona ermesinde yargı kararı aranır.",
+      "Bu, başkanlığın sona ermesi yolunun konusudur."
+     ],
+     "dk": "d3/b4",
+     "kaynak": "Çıkabilir · Uzaklaştırma"
+    },
+    {
+     "id": "q13",
+     "olay": "",
+     "s": "Belediye hizmetinin ciddi biçimde aksadığını kim belirler (5393 m. 57)?",
+     "o": [
+      "İçişleri Bakanı",
+      "Vali",
+      "İdare mahkemesi",
+      "Sulh hukuk hâkimi",
+      "İl genel meclisi"
+     ],
+     "a": 3,
+     "n": [
+      "Bakan yalnız talep eder ve süre verir.",
+      "Vali, aksama giderilmezse hizmeti yürütür.",
+      "Kanun başka bir hâkimi gösterir.",
+      "Doğru: Tespit onun kararıyla yapılır.",
+      "Belediye hizmetinde böyle bir görevi yoktur."
+     ],
+     "dk": "d3/b4",
+     "kaynak": "Çıkabilir · Hizmetin aksaması"
+    },
+    {
+     "id": "q14",
+     "olay": "",
+     "s": "Bir hizmetin mahalli müşterek olup olmadığını belirlemede ilk bakılan ölçüt hangisidir?",
+     "o": [
+      "Hizmetin maliyetinin düşük olması",
+      "Yararın yayıldığı alan",
+      "Belediyenin hizmeti istemesi",
+      "Halkın hizmete ücret ödemesi",
+      "Hizmetin eskiden kimin elinde olduğu"
+     ],
+     "a": 1,
+     "n": [
+      "Maliyet tek başına ölçüt değildir.",
+      "Doğru: Yarar o beldede kalıyorsa hizmet yereldir.",
+      "İstek niteliği belirlemez.",
+      "Ücretin etkisi yoktur.",
+      "Geçmiş uygulama ölçüt değildir."
+     ],
+     "dk": "d3/b1",
+     "kaynak": "Çıkabilir · Yerellik"
+    },
+    {
+     "id": "q15",
+     "olay": "",
+     "s": "Amacı dışında faaliyet gösteren bir meslek kuruluşunun sorumlu organlarının görevine nasıl son verilir?",
+     "o": [
+      "İlgili Bakanın kararıyla",
+      "Cumhurbaşkanlığı kararnamesiyle",
+      "Üst kuruluşun yazılı bildirimiyle",
+      "Üyelerin üçte birinin dilekçesiyle",
+      "Yetkili merciin ya da savcının istemi üzerine mahkeme kararıyla"
+     ],
+     "a": 4,
+     "n": [
+      "Bakan hiyerarşik üst değildir.",
+      "AY 135 bu yolu göstermez.",
+      "Bildirim tek başına sonuç doğurmaz.",
+      "Böyle bir yol öngörülmemiştir.",
+      "Doğru: AY 135/6'nın gösterdiği yoldur."
+     ],
+     "dk": "d3/b7",
+     "kaynak": "Çıkabilir · Meslek kuruluşu"
+    },
+    {
+     "id": "q16",
+     "olay": "",
+     "s": "Memurun yetkisini kullanırken ağır kusuruyla verdiği zararda dava kime açılır?",
+     "o": [
+      "İdareye; idare sonra memura rücu eder",
+      "Doğrudan memura, çünkü kusur ağırdır",
+      "Memura ve idareye birlikte, adli yargıda",
+      "Memurun amirine",
+      "Önce memura, ödemezse idareye"
+     ],
+     "a": 0,
+     "n": [
+      "Doğru: AY 129/5.",
+      "Kusurun ağırlığı davalıyı değiştirmez.",
+      "Dava ancak idare aleyhine açılır.",
+      "Amir davalı değildir.",
+      "Sıra tersidir."
+     ],
+     "dk": "d4/b4",
+     "kaynak": "Çıkabilir · Zarar ve dava"
+    },
+    {
+     "id": "q17",
+     "olay": "",
+     "s": "Belediyenin gelir için kiraya verdiği dükkân hakkında hangisi doğrudur?",
+     "o": [
+      "Kamu malıdır, haczedilemez",
+      "Kamu malıdır, ama zamanaşımıyla kazanılabilir",
+      "Kamunun özel malıdır, zamanaşımıyla kazanılamaz",
+      "Kamunun özel malıdır, yirmi yılda zamanaşımıyla kazanılır",
+      "Sahipsiz maldır, ilk kullanan kazanır"
+     ],
+     "a": 2,
+     "n": [
+      "Tahsis yoktur, kamunun özel malıdır.",
+      "İki yönden de yanlıştır.",
+      "Doğru: Yasak özel mallara da uzanır (Kadastro K. m. 18/2).",
+      "Süre sonucu değiştirmez.",
+      "Belediyenin mülkiyetindedir."
+     ],
+     "dk": "d5/b3",
+     "kaynak": "Çıkabilir · Kamu malı"
+    },
+    {
+     "id": "q18",
+     "olay": "",
+     "s": "Trafik polisinin yazdığı idari para cezası nasıl nitelendirilir?",
+     "o": [
+      "Adli kolluğun suç soruşturmasıdır",
+      "Kamu hizmetinin ücretidir",
+      "Yargı kararıdır",
+      "Disiplin cezasıdır",
+      "İdari kolluğun bastırıcı yanıdır"
+     ],
+     "a": 4,
+     "n": [
+      "Belirli bir suça ilişkin soruşturma yoktur.",
+      "Karşılığında bir hizmet sunulmaz.",
+      "İdare tarafından uygulanır.",
+      "Kamu görevlisine değil sürücüye uygulanır.",
+      "Doğru: İdari yaptırım kolluğun içindedir."
+     ],
+     "dk": "d6/b2",
+     "kaynak": "Çıkabilir · İdari yaptırım"
+    },
+    {
+     "id": "q19",
+     "olay": "",
+     "s": "Bir kolluk işinde özel şirketten hangi koşulla yararlanılabilir?",
+     "o": [
+      "İdarenin elemanı yetmiyorsa her işte",
+      "Teknik uzmanlık gerektiren işte, bağlayıcı karar idarede kalarak",
+      "Şirket yaptırım kararını hızlı verebiliyorsa",
+      "Şirketle yazılı protokol yapılmışsa her durumda",
+      "Denetlenenler şirkete itiraz etmiyorsa"
+     ],
+     "a": 1,
+     "n": [
+      "Eleman eksikliği istisna sebebi değildir.",
+      "Doğru: Esasları da kanunla belirlenmelidir.",
+      "Yaptırım kararı özel kişiye bırakılamaz.",
+      "Protokol kolluk yetkisini devretmeye yetmez.",
+      "Rıza yetki doğurmaz."
+     ],
+     "dk": "d6/b3",
+     "kaynak": "Çıkabilir · Özel şirket"
+    },
+    {
+     "id": "q20",
+     "olay": "",
+     "s": "Valinin il genelindeki yasağı karşısında kaymakam ne yapabilir?",
+     "o": [
+      "Yasağı ilçesinde kaldırabilir",
+      "Yasağı kısmen hafifletebilir",
+      "Hiçbir ek tedbir alamaz",
+      "Yerel şartlar gerektiriyorsa daha sıkı tedbir alabilir",
+      "Yalnız belediyenin izniyle tedbir alabilir"
+     ],
+     "a": 3,
+     "n": [
+      "Alt makam gevşetemez.",
+      "Kısmi gevşetme de gevşetmedir.",
+      "Yerel şart varsa sıkılaştırabilir.",
+      "Doğru: Üstün işlemine aykırı düşmez, ama ölçülü olmalıdır.",
+      "Genel kolluk yetkisi belediye iznine bağlı değildir."
+     ],
+     "dk": "d6/b8",
+     "kaynak": "Çıkabilir · Yetki yarışması"
     }
    ]
   }

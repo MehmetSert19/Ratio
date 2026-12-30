@@ -536,6 +536,37 @@
     {
      "t": "p",
      "x": "Teşkilatlanmada 2017 değişikliğiyle **TBMM büyük ölçüde devre dışı** kalmış, yetki Cumhurbaşkanına geçmiştir. Yazar **kararnamenin** hızlı ama hataya açık olduğunu, zorunlu olmadıkça kullanılmaması gerektiğini savunur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Ölçüt",
+      "Yetki devri",
+      "İmza devri"
+     ],
+     "sat": [
+      [
+       "Karar kimin?",
+       "Devralanın",
+       "Devredenin"
+      ],
+      [
+       "Neye bağlı?",
+       "**Makama**; kişi değişse de sürer",
+       "**Kişiye**; kişi değişince biter"
+      ],
+      [
+       "Devreden kullanabilir mi?",
+       "Devri geri almadan **kullanamaz** (Danıştay 2. D., E. 2012/10219, K. 2015/9355)",
+       "Evet, karar zaten onda"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Yetki devrinin şartları:** açık **kanuni izin**, **yazılı** olması, **sınırlarının** gösterilmesi, yetkinin yalnız **bir kısmı**. Cumhurbaşkanı devrettiği yetkiyi gerektiğinde kendisi de kullanabilir (1 sayılı CBK m. 1)."
+     ]
     }
    ],
    "notlar": [
@@ -1184,6 +1215,123 @@
      "x": "Taslak Anayasaya uygundur. Bölge müdürü merkeze bağlıdır ve [[merkezin her görevlisi yetki genişliğinden yararlanır]]; taslak yalnız var olan yetkiyi yazıya dökmektedir, bu yüzden sorun doğmaz.",
      "d": false,
      "n": "Yetki genişliği merkezin her görevlisine değil, il idaresine özgüdür."
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Yetki devri ve imza devri",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci yetki devri ile imza devrini anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Yetki devri makama yapılır; makamdaki kişi değişince devir kendiliğinden bitmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "İmza devrinde karar alma yetkisi devredende kalır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yetki devri kanunun açık iznine dayanmalı, yazılı ve sınırları belli olmalıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yetkisini devreden makam, devri geri almadan da aynı konuda karar almayı sürdürebilir.",
+     "d": true,
+     "n": "Danıştay'a göre devir aynı usulle geri alınmadıkça devreden makam yetkiyi doğrudan kullanamaz."
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Valinin kararı",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Vali, kar fırtınası nedeniyle Bakanlığa danışmadan ildeki okulları bir gün tatil eder.",
+   "s": "Temel olayda sonuç: vali yetki genişliğine dayanır ve kararı merkez adına alır. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Kararı beş ilden sorumlu bölge müdürü bütün bölge için alırsa",
+     "d": true,
+     "n": "Bölge kuruluşunda yetki genişliği yoktur; yetkisi kanunla belirlenir (AY 126/3)."
+    },
+    {
+     "x": "Vali kararı gece yarısı ve tek başına almışsa",
+     "d": false,
+     "n": "Yetki genişliği merkeze danışmadan karar almayı zaten içerir."
+    },
+    {
+     "x": "Kararı belediye başkanı ildeki devlet okulları için alırsa",
+     "d": true,
+     "n": "Devlet okulları merkezin taşra teşkilatındadır; belediye başkanının onlar üzerinde yetkisi yoktur."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Mülki taksimat",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Mülki taksimat için aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Yeni bir ilçe Cumhurbaşkanlığı kararnamesiyle kurulur.",
+     "d": false,
+     "n": "İl ve ilçe kanunla kurulur (5442 m. 2)."
+    },
+    {
+     "x": "Kaymakam, Cumhurbaşkanının idari yürütme vasıtası olduğu için validen emir almaz.",
+     "d": false,
+     "n": "Kaymakam valinin talimat ve emirlerini yerine getirir (5442 m. 31)."
+    },
+    {
+     "x": "Bir ilçenin başka bir ile bağlanması kanunla olur.",
+     "d": true,
+     "n": "5442 m. 2 kurma ve kaldırma yanında bağlamayı da kanuna bırakır."
+    },
+    {
+     "x": "Kaymakamlığın ayrı kamu tüzel kişiliği vardır.",
+     "d": false,
+     "n": "Devlet tüzel kişiliği içindeki taşra teşkilatıdır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · İmza devri",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Vali, kararı kendisi almak üzere bazı yazıları imzalama işini vali yardımcısı (S)'ye yazıyla bırakır. (S) emekli olur. Yerine gelen (T), yeni bir yazı olmadan aynı yazıları vali adına imzalar.",
+   "s": "(T)'nin imzaladığı yazıları yetki yönünden değerlendir.",
+   "c": [
+    {
+     "x": "Uygundur. [[İmza devri makama yapıldığı için]] vali yardımcılığı makamına gelen herkes bu yetkiyi kendiliğinden kullanır; yeni yazı yalnız kolaylık sağlar.",
+     "d": false,
+     "n": "Makama bağlı olan yetki devridir; imza devri kişiye bağlıdır."
+    },
+    {
+     "x": "Sakattır. Olayda karar valide kaldığından bu bir imza devridir. İmza devri kişiye bağlıdır ve (S)'nin ayrılmasıyla biter. (T) için yeni bir devir yazısı gerekir.",
+     "d": true,
+     "n": "Önce devrin türünü bulup sonra sonucunu çıkardı."
+    },
+    {
+     "x": "Sakattır. [[Vali imza yetkisini hiçbir şekilde devredemez]], çünkü yetki genişliği yalnız valinin şahsına tanınmıştır ve her yazıyı kendisi imzalamalıdır.",
+     "d": false,
+     "n": "İmza devri mümkündür; sorun (T)'ye devir yapılmamış olmasıdır."
     }
    ]
   }

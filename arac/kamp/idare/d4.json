@@ -1398,6 +1398,65 @@
      "n": "İki yönü ve alt cezayı doğru yazıyor."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Zarar ve dava",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Trafik tescil memuru, bir dosyayı işlerken dalgınlıkla yanlış plakaya haciz işler ve araç sahibi zarar görür.",
+   "s": "Temel olayda sonuç: dava idareye açılır, idare sonra memura rücu eder. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Memurun kusuru çok ağır olursa",
+     "d": false,
+     "n": "Yetki kullanılırken işlenen kusurda ağırlık davalıyı değiştirmez (AY 129/5)."
+    },
+    {
+     "x": "Memur zararı mesai dışında, görevle ilgisiz bir kavgada vermiş olursa",
+     "d": true,
+     "n": "Dava memura, adli yargıda açılır."
+    },
+    {
+     "x": "Zarar gören, idare dururken davayı doğrudan memura açarsa",
+     "d": true,
+     "n": "Dava yanlış kişiye açılmıştır; husumet idareye yöneltilmelidir."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Kanunsuz emir ve memur",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci memurun emre uyma ödevini anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Memur mevzuata aykırı gördüğü emri yerine getirmez, aykırılığı emri verene bildirir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Üst emrini yazıyla yenilerse emir yerine getirilir ve memur sorumlu olmaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Konusu suç olan emir yazıyla yenilense de yerine getirilmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Suç oluşturan emri yazılı olarak alan memurun sorumluluğu emri verene geçer.",
+     "d": true,
+     "n": "Konusu suç olan emirde yerine getiren de sorumluluktan kurtulamaz (AY 137/2)."
+    }
+   ],
+   "tip": "hata"
   }
  ],
  "kartlar": [

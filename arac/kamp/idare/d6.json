@@ -366,6 +366,12 @@
     {
      "t": "ornek",
      "x": "Polis miting öncesi arama yapar (idari); bir yumruktan sonra şüpheliyi yakalar (adli). Aynı polis, iki ayrı rejim."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İdari kolluğun bastırıcı yanı:** idari para cezası ve sürücü belgesinin geri alınması **idari yaptırımdır**; faaliyeti adli kolluğa çevirmez (Okul Pratiği 6)."
+     ]
     }
    ],
    "notlar": [
@@ -482,6 +488,12 @@
     {
      "t": "p",
      "x": "Askerî birlikten yararlanıldığında **kolluk makamı değişmez**. Özel idari kolluğa örnek: yapı denetim kuruluşları, fahri trafik müfettişleri."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Kolluk özel kişiye devredilemez.** Yalnız teknik bilgi ve uzmanlık isteyen işte, esasları **kanunla** belirlenmek ve bağlayıcı kararı **idare** vermek koşuluyla destek alınır. Örnek: yapı denetim şirketi rapor yazar, yapıyı kapatamaz (Okul Pratiği 6)."
+     ]
     }
    ],
    "notlar": [
@@ -1565,6 +1577,123 @@
      "x": "Karar aykırıdır, çünkü yürüyüş hakkı anayasal bir haktır ve [[idare bu hakka hiçbir gerekçeyle müdahale edemez]]. Dayanağın bulunması ya da somut bir tehlikenin gösterilmesi sonucu değiştirmez; ayrıca tartışmaya gerek yoktur.",
      "d": false,
      "n": "Hak kanunla ve ölçülü biçimde sınırlanabilir (AY 13); “tartışınız” iki yön ister."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · İdari kolluk ve yaptırım",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci trafik denetimini anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Rutin kontrol, idari kolluğun önleyici yanıdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Korunan unsur genel güvenliktir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Polis para cezası yazdığı anda faaliyet adli kolluğa dönüşür.",
+     "d": true,
+     "n": "İdari para cezası idari yaptırımdır; idari kolluğun bastırıcı yanını oluşturur."
+    },
+    {
+     "x": "Trafik polisi idare değil personeldir; idare onun bağlı olduğu Emniyet Genel Müdürlüğüdür.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Kolluk ve özel kişi",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Belediye, binaların dayanıklılığını denetlemek için kanunun esaslarını belirlediği bir usulle uzman bir şirkete inceleme yaptırır. Şirket rapor yazar, kapatma kararını belediye verir.",
+   "s": "Temel olayda sonuç: teknik destek alınmıştır, uygundur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Şirket sakıncalı bulduğu binayı kendisi mühürlerse",
+     "d": true,
+     "n": "Bağlayıcı karar ve yaptırım özel kişiye geçmiş olur; kolluk yetkisi devredilemez."
+    },
+    {
+     "x": "İnceleme uzmanlık istemeyen rutin bir denetim olur ve şirkete yalnız eleman yetmediği için verilirse",
+     "d": true,
+     "n": "Teknik bilgi istisnası işlemez; kolluğun kendisi devredilmiş olur."
+    },
+    {
+     "x": "Şirketin raporu belediyeninkinden daha hızlı çıkarsa",
+     "d": false,
+     "n": "Hız, kararın idarede kalması ölçütünü etkilemez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t14",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Yetki yarışması",
+   "b": "b8",
+   "zor": 2,
+   "olay": "",
+   "s": "Vali il genelinde gece 23.00'ten sonra açık hava müziğini yasaklamıştır. Kaymakamın aşağıdaki kararlarından hangisi yetki yönünden savunulabilir?",
+   "c": [
+    {
+     "x": "İlçede yasağı hafta sonları için kaldırması",
+     "d": false,
+     "n": "Alt makam üstün yasağını gevşetemez."
+    },
+    {
+     "x": "Yasağı 24.00'e çekmesi",
+     "d": false,
+     "n": "Bu da gevşetmedir."
+    },
+    {
+     "x": "Hastanelerin çevresinde yasağı 22.00'den başlatması",
+     "d": true,
+     "n": "Alt makam yerel şartlar gerektiriyorsa daha sıkı tedbir alabilir."
+    },
+    {
+     "x": "Turizm esnafına yasaktan muafiyet tanıması",
+     "d": false,
+     "n": "Muafiyet üstün işlemine aykırıdır."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t15",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Tartışma sorusu",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(K), şirketine ait yük kamyonetiyle pazar günü pikniğe giderken durdurulur; 0,30 promil ölçülür ve kendisine yaptırım uygulanır. Kanuna göre sınır 0,50, hususi otomobil dışındaki araçlarda 0,21 promildir.",
+   "s": "Yaptırım hukuka uygun mudur? Tartış.",
+   "c": [
+    {
+     "x": "Uygundur. [[Sınır herkes için 0,21 promildir]] ve (K) 0,30 ile bu sınırı aşmıştır. Alkollü sürücünün tehlikesi aracına göre değişmediğinden aracın türünü ya da kullanım amacını tartışmaya gerek yoktur.",
+     "d": false,
+     "n": "0,21 yalnız hususi otomobil dışındaki araçlar içindir; tartışma tam burada."
+    },
+    {
+     "x": "Bir görüş pazar günkü kullanımı hususi sayıp 0,50'yi uygular ve yaptırımı aykırı bulur. Ancak kanun 0,50'yi yalnız hususi otomobile tanır, kamyonet otomobil değildir. 0,30 promil 0,21'i aştığından yaptırım uygundur.",
+     "d": true,
+     "n": "İki görüşü yazıp gerekçeyle birini seçti."
+    },
+    {
+     "x": "Hem uygun hem aykırı görülebilir: pazar günkü kullanım hususi, kamyonetin kendisi ticaridir. İki görüş de savunulabildiğinden [[bir sonuç seçmek gerekmez]]; kararı mahkeme verir.",
+     "d": false,
+     "n": "“Tartışınız” sorusunda iki görüşten sonra bir sonuç seçilir."
     }
    ]
   }
