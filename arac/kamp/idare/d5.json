@@ -777,6 +777,12 @@
     {
      "t": "p",
      "x": "İmtiyazda (m.125, 1999) **tahkim** öngörülebilir; milletlerarası tahkim yalnız **yabancılık unsuru** varsa. Tahkim yoksa ilk derece **Danıştay**'dır."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İmtiyazı olaydan tanı:** **idari sözleşme**, bütün gider ve kazancın **özel kişide** olması, **anonim şirket**, 49 yılı aşmayan **süre**. Tekel yazmasa da işin niteliğinden anlaşılabilir: aynı santralin yenilenmesi birden çok kişiye verilemez (30.12.2026 dersi)."
+     ]
     }
    ],
    "notlar": [
@@ -989,6 +995,34 @@
     {
      "t": "p",
      "x": "Beklenen sonuç: iptal büyük olasılıkla **ret**; tazminat yalnız **özel ve olağanüstü** zarar ispatlanırsa kısmen."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Zararı doğuran taraf olmayan idareyse",
+      "Kuram",
+      "Karşılık"
+     ],
+     "sat": [
+      [
+       "Görüş 1: idare **bir bütündür** (AY 123)",
+       "İdarenin eylemi",
+       "Zararın **tamamı**"
+      ],
+      [
+       "Görüş 2: durduran, **sözleşmenin tarafı değil**",
+       "Öngörülemezlik",
+       "Hizmete yetecek **kısmı**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hoca 30.12.2026 dersinde iki görüşün de savunulduğunu söyledi. “Tartışınız” sorusunda **ikisini de** yaz; çıkmış vize 4'ün cevabı ikinci görüştür.",
+      "**Mücbir sebep:** öngörülemez ve önlenemez olay. Hocaya göre bazı Danıştay kararları **idari işlemi** de mücbir sebep sayar.",
+      "**Kendi kusuru:** yükümlülüğünü yerine getirmeyen imtiyazcı bu kuramların hiçbirine dayanamaz; idarenin denetim ihmali de ona tazminat hakkı vermez."
+     ]
     }
    ],
    "notlar": [
@@ -1559,6 +1593,64 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t13",
+   "yeni": 3,
+   "kaynak": "Okul ek pratiği · İmtiyazda fesih",
+   "b": "b8",
+   "zor": 2,
+   "olay": "",
+   "s": "Belediye adına otobüs işleten imtiyazcı, bakım yapmadığı için seferlerin yarısını aksatmaktadır. İdarenin durumu için hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Hizmeti şirkete bıraktığı için idarenin sorumluluğu bitmiştir.",
+     "d": false,
+     "n": "Hizmet gördürülünce sorumluluk bütünüyle geçmez; idare sürekliliği sağlamak zorundadır."
+    },
+    {
+     "x": "İmtiyaz özel hukuk sözleşmesi olduğundan idare şirketle eşit konumdadır.",
+     "d": false,
+     "n": "İmtiyaz idari sözleşmedir; idare kamu gücüyle üstün konumdadır."
+    },
+    {
+     "x": "Süreklilik ilkesi gereği sözleşmeye müdahale edebilir, ağır ihlalde feshedebilir.",
+     "d": true,
+     "n": "Fesih yetkisinin dayanağı idari sözleşme oluşu, kamu gücü ve hizmetin sürekliliğidir."
+    },
+    {
+     "x": "Kendisi de denetimi ihmal ettiyse şirkete tazminat ödemek zorundadır.",
+     "d": false,
+     "n": "İdarenin ihmali, kendi kusuruyla zarara uğrayan şirkete tazminat hakkı vermez."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t14",
+   "yeni": 3,
+   "kaynak": "Okul ek pratiği · Tartışma sorusu",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Bir bakanlık, termal tesisin işletilmesini imtiyazla bir şirkete bırakır. İki yıl sonra başka bir bakanlığın il müdürlüğü, çevre gerekçesiyle tesisin sondajını durdurur. Şirketin hiçbir kusuru yoktur ve geliri çöker.",
+   "s": "Şirketin zararı hangi kurama göre karşılanır? Tartış.",
+   "c": [
+    {
+     "x": "İdarenin eylemi uygulanır ve zararın tamamı ödenir. İdare bir bütün olduğundan [[bu konuda başka bir görüş savunulamaz]]; sözleşmeyi kimin imzaladığını ve sondajı kimin durdurduğunu incelemek gereksizdir.",
+     "d": false,
+     "n": "Öğretide iki görüş de savunulur; “tartışınız” ikisini de ister."
+    },
+    {
+     "x": "Bir görüş idarenin bütünlüğüne dayanıp idarenin eylemini uygular ve tam tazmin ister. Öteki görüş durduran idarenin sözleşmenin tarafı olmadığını söyleyip öngörülemezliği uygular; zarar kısmen karşılanır. İkinci görüş, çıkmış cevaba daha yakındır.",
+     "d": true,
+     "n": "İki görüşü sonuçlarıyla yazdı ve birini gerekçesiyle seçti."
+    },
+    {
+     "x": "Öngörülemezlik uygulanır ve [[zararın tamamı ödenir]]. Durduran il müdürlüğü sözleşmenin tarafı olmadığından olay idare dışı bir sebeptir ve şirket hiçbir kusuru olmadığı için bütün kaybını geri alır.",
+     "d": false,
+     "n": "Öngörülemezlikte yalnız hizmeti sürdürmeye yetecek kısım karşılanır."
+    }
+   ]
   }
  ],
  "kartlar": [
