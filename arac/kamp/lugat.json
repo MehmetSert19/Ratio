@@ -1406,6 +1406,25 @@
    }
   },
   {
+   "id": "cifte-iyiniyet",
+   "ad": "çifte iyiniyet",
+   "es": [],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Yetki bittiği hâlde bunu hem temsilcinin hem üçüncü kişinin bilmemesi ve bilmesinin gerekmemesi.",
+   "ise": "İkisi birlikte varsa işlem temsil olunanı ya da mirasçılarını yine bağlar. Biri biliyorsa bu koruma çalışmaz.",
+   "or": "Patron ölmüş, çalışan da satıcı da duymamış, alışveriş yapılmış.",
+   "kar": [
+    "dis-yetki",
+    "Çifte iyiniyette ikisinin de bilmemesi aranır; dış yetkide yalnız üçüncü kişinin iyiniyetine bakılır."
+   ],
+   "m": "TBK 45",
+   "g": {
+    "borclar": 24
+   }
+  },
+  {
    "id": "cizye",
    "ad": "cizye",
    "es": [],
@@ -1848,6 +1867,27 @@
    }
   },
   {
+   "id": "dis-yetki",
+   "ad": "dış yetki",
+   "es": [
+    "dış temsil yetkisi"
+   ],
+   "d": [
+    "borclar"
+   ],
+   "ne": "Temsil yetkisinin, temsil olunan tarafından üçüncü kişiye bildirilen hâli.",
+   "ise": "Üçüncü kişiye karşı yetkinin sınırını bu bildirim belirler; temsilciye daha az yetki verildiği iyiniyetli kişiye ileri sürülemez.",
+   "or": "Patronun satıcıya “Ayşe 300 bine kadar alabilir” diye yazması.",
+   "kar": [
+    "yetkisiz-temsil",
+    "Dış yetkide bildirime güvenen korunur, işlem bağlar; yetkisiz temsilde işlem onamaya kalır."
+   ],
+   "m": "TBK 41",
+   "g": {
+    "borclar": 5
+   }
+  },
+  {
    "id": "dissallik",
    "ad": "dışsallık",
    "es": [
@@ -1949,6 +1989,27 @@
     "anayasa": 175,
     "deniz": 4,
     "thl": 5
+   }
+  },
+  {
+   "id": "dolayli-temsil",
+   "ad": "dolaylı temsil",
+   "es": [],
+   "d": [
+    "borclar",
+    "medeni"
+   ],
+   "ne": "Kişinin kendi adına ama başkasının hesabına işlem yapması.",
+   "ise": "Hak ve borç önce işlemi yapanda doğar; asıl ilgiliye alacağın devri ve borcun üstlenilmesiyle geçer.",
+   "or": "Arkadaşın senin için konser bileti alıyor ama satıcıya senden hiç söz etmiyor.",
+   "kar": [
+    "yetkisiz-temsil",
+    "Dolaylı temsilde kişi kendi adına davranır ve bağlanır; yetkisiz temsilde başkasının adına davranır."
+   ],
+   "m": "TBK 40",
+   "g": {
+    "borclar": 15,
+    "roma": 3
    }
   },
   {

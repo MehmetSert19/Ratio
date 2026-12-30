@@ -4743,6 +4743,867 @@
    }
   },
   {
+   "id": "p4_04",
+   "ko": "d4",
+   "dk": "d4/b7",
+   "ad": "Pastanenin fırını: iki farklı sınır",
+   "kaynak": "Okul Pratiği 8 (30.12.2026) · Olay 1 · soru 1",
+   "s": "Fırın satışı (A)'yı bağlar mı? Açıkla.",
+   "adim": [
+    {
+     "b": "Sorun: hangi sınır geçerli?",
+     "x": "280.000 TL, belgedeki 200.000 TL'yi aşar ama (C)'ye bildirilen 300.000 TL'nin içindedir. Önce hangi sınırın esas alınacağı belirlenir.",
+     "o": 1
+    },
+    {
+     "b": "(B), (A) adına hareket etti",
+     "x": "Doğrudan temsilde temsilci, temsil olunan adına ve yetki içinde davranır (TBK 40/1). (B) alımı (A) adına yapmıştır.",
+     "o": 1
+    },
+    {
+     "b": "Kural: bildirim belirler",
+     "x": "Yetki üçüncü kişiye bildirilmişse, içeriğini ve derecesini bu bildirim belirler (TBK 41/2). (C) yetkiyi (A)'nın kendi yazısından öğrenmiştir.",
+     "o": 1
+    },
+    {
+     "b": "280.000, 300.000'in içinde",
+     "x": "Alınan şey mutfak ekipmanıdır ve bedeli bildirilen sınırı aşmaz. (C) bakımından işlem yetki içindedir.",
+     "o": 1
+    },
+    {
+     "b": "(C) iyiniyetli",
+     "x": "(C)'nin 200.000 TL'lik iç sınırı bildiğini gösteren bir veri yoktur; iyiniyeti karinedir (TMK 3)."
+    },
+    {
+     "b": "Sonuç: satış (A)'yı bağlar",
+     "x": "Somut olayda sözleşme doğrudan (A) ile (C) arasında kurulmuştur. (A)'nın onaması aranmaz, TBK 46'ya gidilmez.",
+     "o": 1
+    },
+    {
+     "b": "İç ilişki ayrıca hesaplaşır",
+     "x": "(B) kendisine verilen sınırı aşmıştır. (A) bundan doğan zararını aralarındaki ilişkiye dayanarak (B)'den isteyebilir; bu, (C) ile sözleşmeyi etkilemez."
+    }
+   ],
+   "tur": "okul",
+   "olay": "Pastane işleten (A), 1 Eylül'de verdiği belgeyle (B)'ye, kendi adına en çok 200.000 TL'lik mutfak ekipmanı alma yetkisi tanır. Aynı gün tedarikçi (C)'ye yazar ve (B)'nin 300.000 TL'ye kadar alım yapabileceğini bildirir. (B), 10 Eylül'de (A) adına (C)'den 280.000 TL'ye bir fırın alır.",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Aynı yetki, iki sınır",
+     "sol": "İç yetki",
+     "sag": "Dış yetki",
+     "sat": [
+      [
+       "Beyan kime?",
+       "Temsilci (B)'ye",
+       "Üçüncü kişi (C)'ye"
+      ],
+      [
+       "Sınır",
+       "200.000 TL",
+       "300.000 TL"
+      ],
+      [
+       "Dayanak",
+       "TBK 41/1",
+       "TBK 41/2"
+      ],
+      [
+       "Kimi ilgilendirir?",
+       "(A) ile (B)'yi",
+       "(A) ile (C)'yi"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**Bağlar**: yetki (C)'ye bildirildiği için kapsamı **bildirim** belirler (**TBK 41/2**).",
+    "280.000 TL, bildirilen **300.000 TL**'nin içindedir; onama aranmaz.",
+    "200.000 TL'lik sınır yalnız **(A) ile (B)** arasındaki hesaplaşmada önemlidir."
+   ],
+   "eksik": [
+    "“Belgedeki sınırı aştı, yetkisiz temsil” deme; önce (C)'ye ne bildirildiğine bak.",
+    "İç ilişkideki sorumluluğu bir cümleyle ayır."
+   ],
+   "bilgi": [
+    "(C) 200.000 TL'lik sınırı bilseydi, 80.000 TL'lik aşım yüzünden TBK 46 gündeme gelirdi."
+   ],
+   "kelime": [
+    "doğrudan temsil",
+    "dış yetki",
+    "iç yetki",
+    "bildirim",
+    "TBK 41/2",
+    "iyiniyet",
+    "TBK 40/1"
+   ],
+   "ne": "(A), çalışanı (B)'ye bir sınır, tedarikçi (C)'ye başka bir sınır söylüyor. (B) de ikisinin arasında bir bedelle fırın alıyor. Soru şu: (A), “ben 200.000 demiştim” diyerek kurtulabilir mi?",
+   "iz": [
+    {
+     "a": "iç sınır",
+     "k": "en çok 200.000 TL'lik mutfak ekipmanı alma yetkisi",
+     "x": "İç yetki: yalnız (A) ile (B) arasında ölçü",
+     "m": "TBK 41/1"
+    },
+    {
+     "a": "dış bildirim",
+     "k": "300.000 TL'ye kadar alım yapabileceğini bildirir",
+     "x": "(C)'ye karşı yetkinin derecesini bu yazı belirler",
+     "m": "TBK 41/2"
+    },
+    {
+     "a": "adına hareket",
+     "k": "(A) adına (C)'den",
+     "x": "Doğrudan temsilin ilk şartı tamam",
+     "m": "TBK 40/1"
+    },
+    {
+     "a": "ara bedel",
+     "k": "280.000 TL'ye bir fırın",
+     "x": "İç sınırı aşar, bildirilen sınırı aşmaz: yetki içinde",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "(C), (B)'ye verilen belgedeki 200.000 TL'lik sınırı satıştan önce öğrenmiş olsaydı, satışın (A)'yı bağlayıp bağlamadığı yeniden tartışılır mıydı?",
+     "e": 1,
+     "c": "(C)'nin iyiniyeti kalmazdı. 80.000 TL'lik aşım yüzünden yetkisiz temsil hükümleri ve onama gündeme gelirdi.",
+     "m": "TBK 46/1"
+    },
+    {
+     "d": "(B), iç sınırı bilerek ve (A)'nın açık talimatına aykırı biçimde aşmış olsaydı, (A) fırının bedelini (C)'ye ödemekten kurtulur muydu?",
+     "e": 0,
+     "c": "Talimata aykırılık iç ilişkinin sorunudur. (C)'ye karşı ölçü yine bildirilen 300.000 TL'dir; (A) zararını (B)'den ister.",
+     "m": "TBK 41/2"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Yetkinin kapsamı",
+     "Dış yetkinin bildirilmesi",
+     "Doğrudan temsilin şartları"
+    ],
+    "y": [
+     "Yetkisiz temsilde onama",
+     "Dolaylı temsil",
+     "Çift temsil",
+     "Aşırı yararlanma"
+    ]
+   }
+  },
+  {
+   "id": "p4_05",
+   "ko": "d4",
+   "dk": "d4/b6",
+   "ad": "Söylenmeyen sıfatla buzdolabı",
+   "kaynak": "Okul Pratiği 8 (30.12.2026) · Olay 2 · soru 2",
+   "s": "a) Buzdolabı satışının tarafları kimlerdir?\nb) (D) alıcının kimliğini önemseseydi ve temsil ilişkisi durumdan da anlaşılmasaydı sonuç değişir miydi?",
+   "adim": [
+    {
+     "b": "a) Yetki var ve yeterli",
+     "x": "15 Eylül'de yetki sürmektedir. Buzdolabı mutfak ekipmanıdır, 40.000 TL de belgedeki sınırın içindedir (TBK 41/1).",
+     "o": 1
+    },
+    {
+     "b": "a) Kural: söylemeyen kendisi bağlanır",
+     "x": "Temsilci sıfatını bildirmezse işlemin sonuçları kural olarak kendisine ait olur (TBK 40/2).",
+     "o": 1
+    },
+    {
+     "b": "a) İki istisna, biri yeter",
+     "x": "Karşı taraf temsili durumdan çıkarıyor ya da çıkarması gerekiyorsa veya kiminle işlem yaptığı farksızsa sonuç temsil olunanda doğar (TBK 40/2).",
+     "o": 1
+    },
+    {
+     "b": "a) (D) için alıcı farksız",
+     "x": "Olay bunu açıkça söyler. Bedelin peşin ödenmesi de destekler: (D), alıcının ödeme gücüne güvenmek zorunda kalmamıştır.",
+     "o": 1
+    },
+    {
+     "b": "a) Sonuç: (A) ile (D)",
+     "x": "Somut olayda satışın tarafları alıcı (A) ile satıcı (D)'dir. (B) taraf değildir.",
+     "o": 1
+    },
+    {
+     "b": "b) İki istisna birden kalkar",
+     "x": "Kimlik önemliyse farksızlık yoktur; durumdan anlaşılmıyorsa öteki istisna da yoktur. Geriye kural kalır.",
+     "o": 1
+    },
+    {
+     "b": "b) Sonuç: (B) ile (D)",
+     "x": "Cevap değişir. (B) kendi adına, (A) hesabına hareket etmiş sayılır; bu dolaylı temsildir.",
+     "o": 1
+    },
+    {
+     "b": "b) (A)'ya geçiş devirle olur",
+     "x": "(A) kendiliğinden taraf olmaz. Alacağın devri ve borcun üstlenilmesi hükümleri uygulanır (TBK 40/3).",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "(A), (B)'yi kendi adına 200.000 TL'ye kadar mutfak ekipmanı almaya yetkili kılmıştır. (B), 15 Eylül'de (D)'nin dükkânından (A) için 40.000 TL'lik bir buzdolabı alır ve parasını peşin öder. Temsilci olduğunu (D)'ye söylemez. (D) için alıcının kim olduğu fark etmemektedir.",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Sıfat söylenmedi: alıcı kim?",
+     "adim": [
+      {
+       "s": "Durumdan anlaşılıyor ya da anlaşılmalı mı?",
+       "e": "alıcı (A), 40/2",
+       "h": "devam"
+      },
+      {
+       "s": "Kiminle yapıldığı farksız mı?",
+       "e": "alıcı (A), 40/2",
+       "h": "alıcı (B)"
+      },
+      {
+       "s": "(A) hakkı nasıl kazanır?",
+       "e": "devirle, 40/3",
+       "h": "(B)'de kalır"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "a) Taraflar **(A) ile (D)**: sıfat söylenmese de alıcının kimliği **farksızdır** (**TBK 40/2**).",
+    "b) **Değişir**: iki istisna da kalkınca satış **(B) ile (D)** arasında kurulur.",
+    "b) Haklar (A)'ya ancak **devirle** geçer (**TBK 40/3**): **dolaylı temsil**."
+   ],
+   "eksik": [
+    "Varyantta iki istisnayı ayrı ayrı elediğini göster; birinin kalması sonucu değiştirmezdi.",
+    "(A)'nın hakkı kendiliğinden kazanmayacağını, 40/3'ü yaz."
+   ],
+   "kelime": [
+    "sıfatın bildirilmemesi",
+    "farksızlık",
+    "TBK 40/2",
+    "dolaylı temsil",
+    "alacağın devri",
+    "TBK 40/3"
+   ],
+   "ne": "(B), patronu (A) için buzdolabı alıyor ama satıcıya kendisi için aldığını düşündürüyor. Satıcı parayı peşin alıyor ve kimin aldığına bakmıyor. Düğüm: susan bir temsilcide alıcı kim sayılır?",
+   "iz": [
+    {
+     "a": "yetki",
+     "k": "200.000 TL'ye kadar mutfak ekipmanı almaya yetkili",
+     "x": "40.000 TL bu sınırın içindedir",
+     "m": "TBK 41/1"
+    },
+    {
+     "a": "peşin ödeme",
+     "k": "parasını peşin öder",
+     "x": "Satıcı alıcının ödeme gücüne güvenmedi: farksızlığı destekler"
+    },
+    {
+     "a": "susma",
+     "k": "Temsilci olduğunu (D)'ye söylemez",
+     "x": "Kural (B)'yi bağlardı; istisnaya bakmadan bitirme",
+     "m": "TBK 40/2",
+     "t": 1
+    },
+    {
+     "a": "farksızlık",
+     "k": "alıcının kim olduğu fark etmemektedir",
+     "x": "İkinci istisna: sonuç doğrudan (A)'da doğar",
+     "m": "TBK 40/2"
+    }
+   ],
+   "ya": [
+    {
+     "d": "Kimlik (D) için önemli olsaydı ama (B)'nin pastane için alışveriş yaptığı tulumundan ve sözlerinden anlaşılsaydı, alıcı (B) mi olurdu?",
+     "e": 0,
+     "c": "İstisnalardan biri yeter. (D) temsili durumdan çıkarabildiği için sonuç yine doğrudan (A)'da doğar.",
+     "m": "TBK 40/2"
+    },
+    {
+     "d": "Satış veresiye yapılsa ve (D) yalnız (B)'nin ödeme gücüne güvenerek mal verseydi, temsil de hiç anlaşılmasaydı, alıcı başkası olur muydu?",
+     "e": 1,
+     "c": "Alıcının kimliği önem kazanır, durumdan da bir şey anlaşılmaz. Satış (B) ile (D) arasında kurulur, (A)'ya devirle geçer.",
+     "m": "TBK 40/3"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Sıfatın bildirilmemesi",
+     "Dolaylı temsil",
+     "Doğrudan temsilin şartları"
+    ],
+    "y": [
+     "Yetkinin geri alınması",
+     "Yetkisiz temsilcinin sorumluluğu",
+     "Beyan yanılması"
+    ]
+   }
+  },
+  {
+   "id": "p4_06",
+   "ko": "d4",
+   "dk": "d4/b7",
+   "ad": "Geri alınan yetki, unutulan belge",
+   "kaynak": "Okul Pratiği 8 (30.12.2026) · Olay 3 · soru 3",
+   "s": "(C) ve (E), (A)'dan ne isteyebilir?",
+   "adim": [
+    {
+     "b": "Yetki 1 Ekim'de bitti",
+     "x": "Yetki her zaman geri alınabilir (TBK 42/1). (B) bunu bildiğinden iki işlemi de yetkisiz yapmıştır.",
+     "o": 1
+    },
+    {
+     "b": "TBK 45 ikisine de uymaz",
+     "x": "Bu hüküm temsilcinin de sona ermeyi bilmemesini ister. (B) bildiği için çifte iyiniyet yoktur.",
+     "o": 1
+    },
+    {
+     "b": "(C): bildirilen yetki, bildirilmeyen geri alma",
+     "x": "Yetki üçüncü kişiye bildirilmişse, geri alındığı ona bildirilmedikçe iyiniyetli üçüncü kişiye karşı ileri sürülemez (TBK 42/3).",
+     "o": 1
+    },
+    {
+     "b": "(C): satış (A)'yı bağlar",
+     "x": "(C) iyiniyetlidir, 100.000 TL bildirilen sınırın içindedir. (B)'nin durumu bilmesi önemsizdir. (C) 100.000 TL'nin ödenmesini ister.",
+     "o": 1
+    },
+    {
+     "b": "(E): bildirim yok, yalnız belge var",
+     "x": "(E), (A)'dan haber almamış, yalnız (B)'nin gösterdiği belgeyi görmüştür. (A) onamadığından sipariş yetkisiz temsildir ve onu bağlamaz (TBK 46/1).",
+     "o": 1
+    },
+    {
+     "b": "(E): belgeyi geri istemeyen öder",
+     "x": "Temsil olunan, belgenin geri verilmesi için gerekeni yapmazsa iyiniyetli üçüncü kişinin zararını giderir (TBK 44/2). (A) belgeyi istememiştir.",
+     "o": 1
+    },
+    {
+     "b": "(E): 8.000 TL olumsuz zarar",
+     "x": "Ödenecek olan, sözleşmeye güvenmekten doğan zarardır: 8.000 TL masraf. (E) 60.000 TL'yi isteyemez.",
+     "o": 1
+    },
+    {
+     "b": "(E): karşı görüşü de yaz",
+     "x": "Belgenin gösterilmesini dolaylı bildirim sayan görüşe göre 42/3 uygulanır; sipariş (A)'yı bağlar ve (E) 60.000 TL'yi isteyebilir."
+    }
+   ],
+   "tur": "okul",
+   "olay": "(A), 1 Eylül'de (B)'ye yetki belgesi vermiş, (C)'ye de (B)'nin 300.000 TL'ye kadar alım yapabileceğini yazmıştır. 1 Ekim'de yetkiyi (B)'nin bilgisi dahilinde geri alır; iyiniyetli (C)'ye haber vermez, belgeyi de geri istemez. (B), 5 Ekim'de (A) adına (C)'den 100.000 TL'lik hamur makinesi alır. 7 Ekim'de, (A)'dan hiç bildirim almamış iyiniyetli (E)'ye belgeyi gösterip 60.000 TL'lik vitrin sipariş eder. (A) siparişe onama vermez; (E)'nin 8.000 TL'lik hazırlık masrafı boşa gider.",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "Yetki ne zaman bitti?",
+     "nokta": [
+      {
+       "z": "1 Eylül",
+       "b": "belge (B)'ye, yazı (C)'ye",
+       "x": "200.000 ve 300.000 TL"
+      },
+      {
+       "z": "1 Ekim",
+       "b": "yetki geri alındı",
+       "x": "(C) habersiz, belge (B)'de"
+      },
+      {
+       "z": "5 Ekim",
+       "b": "hamur makinesi, (C)",
+       "x": "42/3: bağlar"
+      },
+      {
+       "z": "7 Ekim",
+       "b": "vitrin, (E)",
+       "x": "44/2: 8.000 TL zarar"
+      }
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Hüküm",
+      "Ne aranır?",
+      "Sonuç"
+     ],
+     "sat": [
+      [
+       "TBK 42/3",
+       "Yetki bildirilmiş, geri alma bildirilmemiş",
+       "İşlem bağlar"
+      ],
+      [
+       "TBK 45",
+       "İkisi de sona ermeyi bilmiyor",
+       "İşlem bağlar"
+      ],
+      [
+       "TBK 44/2",
+       "Belge geri istenmemiş",
+       "Olumsuz zarar ödenir"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**(C)**: geri alma ona bildirilmedi; satış **bağlar**, **100.000 TL** ister (**TBK 42/3**).",
+    "**(E)**: yalnız belgeyi gördü, onama yok; sipariş bağlamaz, **8.000 TL** ister (**TBK 44/2**).",
+    "**Karşı görüş**: belgeyi göstermek dolaylı bildirimse (E) için de **42/3** uygulanır."
+   ],
+   "eksik": [
+    "TBK 45'i neden uygulamadığını yaz: (B) geri almayı biliyordu.",
+    "(E)'de iki görüşü de göster, sonra birini seç; “baskın görüş” deyip geçme."
+   ],
+   "bilgi": [
+    "(E) aynı masrafı yetkisiz temsilci (B)'den de isteyebilir (TBK 47/1), ama iki kez alamaz."
+   ],
+   "kelime": [
+    "geri alma",
+    "TBK 42/3",
+    "dolaylı bildirim",
+    "yetki belgesi",
+    "TBK 44/2",
+    "olumsuz zarar",
+    "TBK 45",
+    "onama"
+   ],
+   "ne": "(A) yetkiyi geri alıyor ama ne tedarikçi (C)'ye haber veriyor ne de belgeyi topluyor. (B) bundan yararlanıp iki ayrı kişiyle iş yapıyor. Tartışmanın özü: habersiz kalan ile belgeye güvenen aynı ölçüde mi korunur?",
+   "gorus": [
+    {
+     "b": "44/2 özel hükümdür",
+     "x": "Kanun, geri istenmeyen belge için ayrı bir sonuç öngörmüştür. (E) bildirim almamış, (A) da onamamıştır; yalnız boşa giden masraf ödenir."
+    },
+    {
+     "b": "Belge göstermek bildirimdir",
+     "x": "Belge üçüncü kişilere gösterilsin diye verilir. Gösterilince yetki dolaylı bildirilmiş olur; 42/3 gereği sipariş (A)'yı bağlar. Ders notu da bu yoldadır."
+    },
+    {
+     "b": "Ağır basan",
+     "x": "Bu olayda 44/2: metin onamanın verilmediğini ve masrafın boşa gittiğini özellikle söylüyor. Kâğıda öteki görüş de yazılmalıdır."
+    }
+   ],
+   "iz": [
+    {
+     "a": "bildirim",
+     "k": "(C)'ye de (B)'nin 300.000 TL'ye kadar alım yapabileceğini yazmıştır",
+     "x": "Geri almanın da (C)'ye bildirilmesi gerekir",
+     "m": "TBK 42/3"
+    },
+    {
+     "a": "temsilci biliyor",
+     "k": "(B)'nin bilgisi dahilinde geri alır",
+     "x": "Çifte iyiniyet yok, bu yüzden 45 uygulanmaz",
+     "m": "TBK 45",
+     "t": 1
+    },
+    {
+     "a": "unutulan belge",
+     "k": "belgeyi de geri istemez",
+     "x": "İyiniyetlinin zararını gidermenin dayanağı",
+     "m": "TBK 44/2"
+    },
+    {
+     "a": "bildirimsiz (E)",
+     "k": "hiç bildirim almamış iyiniyetli (E)'ye",
+     "x": "Belgeyi görmek bildirim mi: iki görüş",
+     "m": "TBK 42/3"
+    },
+    {
+     "a": "onama yok",
+     "k": "(A) siparişe onama vermez",
+     "x": "Sipariş yetkisiz temsil olarak bağlamaz",
+     "m": "TBK 46/1"
+    },
+    {
+     "a": "masraf",
+     "k": "8.000 TL'lik hazırlık masrafı boşa gider",
+     "x": "İstenecek olumsuz zararın tutarı",
+     "m": "TBK 44/2"
+    }
+   ],
+   "ya": [
+    {
+     "d": "(A), yetkiyi geri aldığını 2 Ekim'de (C)'ye de yazmış olsaydı ve yazı hemen ulaşsaydı, (C) 100.000 TL'nin ödenmesini isteyebilir miydi?",
+     "e": 0,
+     "c": "Geri alma bildirilmiş olurdu ve (C) artık yetkisizliği bilirdi. Satış (A)'yı ancak onarsa bağlardı.",
+     "m": "TBK 42/3"
+    },
+    {
+     "d": "(A), 1 Ekim'de belgeyi (B)'den geri istemiş ve alabilmek için dava bile açmış olsaydı, (E)'ye karşı sorumluluğu bakımından sonuç farklı olur muydu?",
+     "e": 1,
+     "c": "Belgenin geri verilmesi için gerekeni yapmış olurdu; zararı giderme borcunun şartı eksik kalırdı.",
+     "m": "TBK 44/2"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Yetkinin geri alınması",
+     "Bildirilen yetkiye güven",
+     "Yetki belgesi",
+     "Olumsuz zarar"
+    ],
+    "y": [
+     "Ölümle sona erme",
+     "Dolaylı temsil",
+     "Hata sebebiyle iptal"
+    ]
+   }
+  },
+  {
+   "id": "p4_07",
+   "ko": "d4",
+   "dk": "d4/b7",
+   "ad": "Ölümden iki gün sonra alınan mikser",
+   "kaynak": "Okul Pratiği 8 (30.12.2026) · Olay 4 · soru 4",
+   "s": "Mikser satışı kimleri bağlar?",
+   "adim": [
+    {
+     "b": "Yetki ölümle sona erdi",
+     "x": "Aksi kararlaştırılmamışsa ve işin özelliğinden anlaşılmıyorsa temsil olunanın ölümü yetkiyi kendiliğinden sona erdirir (TBK 43/1). 22 Ekim'de yetki yoktur.",
+     "o": 1
+    },
+    {
+     "b": "Koruma hükmü: TBK 45",
+     "x": "Temsilci yetkisinin bittiğini bilmediği sürece işlemleri temsil olunanı ya da haleflerini bağlar. Üçüncü kişi biliyorsa bu koruma işlemez.",
+     "o": 1
+    },
+    {
+     "b": "(B) bilmiyordu",
+     "x": "(B) ölümden habersizdir. Bilmesi gerektiğini gösteren bir veri de yoktur.",
+     "o": 1
+    },
+    {
+     "b": "(G) de bilmiyordu",
+     "x": "(G) ölümü bilmemektedir. Böylece çifte iyiniyet tamamlanır.",
+     "o": 1
+    },
+    {
+     "b": "Alım sınırın içinde",
+     "x": "TBK 45 yetkinin bittiğini bilmemeyi korur, sınırın aşılmasını değil. Olayda alım yetki sınırları içindedir."
+    },
+    {
+     "b": "Bağlanan: mirasçılar",
+     "x": "Ölen (A) taraf olamaz. Hak ve borçları bir bütün olarak mirasçılarına geçer (TMK 599); kanunun “halefleri” dediği onlardır.",
+     "o": 1
+    },
+    {
+     "b": "Sonuç: mirasçılar ve (G)",
+     "x": "Somut olayda satış (A)'nın mirasçıları ile (G)'yi bağlar. Mirasçıların onaması aranmaz, (B) taraf olmaz.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "(A)'nın (B)'ye verdiği alım yetkisi sürerken (A), 20 Ekim'de ölür. Bundan habersiz olan (B), 22 Ekim'de yetkisinin sınırları içinde, ölümü bilmeyen (G)'den bir mikser satın alır.",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "zaman",
+     "ad": "İki günlük boşluk",
+     "nokta": [
+      {
+       "z": "Önce",
+       "b": "(B)'ye yetki verildi",
+       "x": "yetki sürüyor"
+      },
+      {
+       "z": "20 Ekim",
+       "b": "(A) öldü",
+       "x": "yetki kendiliğinden bitti"
+      },
+      {
+       "z": "22 Ekim",
+       "b": "(B) mikseri aldı",
+       "x": "(B) ve (G) habersiz"
+      },
+      {
+       "z": "Sonuç",
+       "b": "TBK 45",
+       "x": "mirasçılar bağlı"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "Satış **(A)'nın mirasçıları ile (G)'yi** bağlar.",
+    "Yetki **ölümle** bitti (**TBK 43/1**); ama (B) de (G) de bilmiyordu: **çifte iyiniyet** (**TBK 45**).",
+    "Ölen taraf olamaz; borç **mirasçılara** geçer (**TMK 599**)."
+   ],
+   "eksik": [
+    "“(A)'yı bağlar” yazma; bağlanan kişi mirasçılardır.",
+    "Temsilcinin ve üçüncü kişinin bilmediğini ayrı ayrı göster."
+   ],
+   "bilgi": [
+    "TBK 42/3 burada aranmaz: (G)'ye bir bildirim yapılmamıştır ve yetki geri alınmamış, kendiliğinden bitmiştir."
+   ],
+   "kelime": [
+    "ölümle sona erme",
+    "TBK 43/1",
+    "çifte iyiniyet",
+    "TBK 45",
+    "halefler",
+    "TMK 599",
+    "mirasçılar"
+   ],
+   "ne": "(A) ölüyor, ama ne onun için alışveriş yapan (B) ne de satıcı (G) bunu duyuyor. İki gün sonra bir mikser alınıyor. Soru şu: sahibi artık hayatta olmayan bir yetkiyle yapılan alımda borçlu kim?",
+   "iz": [
+    {
+     "a": "ölüm",
+     "k": "20 Ekim'de ölür",
+     "x": "Yetki kendiliğinden sona erer",
+     "m": "TBK 43/1"
+    },
+    {
+     "a": "habersiz temsilci",
+     "k": "Bundan habersiz olan (B)",
+     "x": "Çifte iyiniyetin birinci ayağı",
+     "m": "TBK 45"
+    },
+    {
+     "a": "sınır",
+     "k": "yetkisinin sınırları içinde",
+     "x": "45 sınır aşımını korumaz; bu yüzden özellikle verilmiş",
+     "m": "TBK 45",
+     "t": 1
+    },
+    {
+     "a": "habersiz satıcı",
+     "k": "ölümü bilmeyen (G)'den",
+     "x": "İkinci ayak da tamam: mirasçılar bağlanır",
+     "m": "TBK 45"
+    }
+   ],
+   "ya": [
+    {
+     "d": "(B) ölümü duymuş ama yine de mikseri almış olsaydı, satış mirasçıları onamadan bağlar mıydı?",
+     "e": 0,
+     "c": "Temsilci sona ermeyi bildiği için çifte iyiniyet bozulur. Satış mirasçıların onamasına bağlı kalırdı.",
+     "m": "TBK 46/1"
+    },
+    {
+     "d": "(A) yetki belgesine “ölümümden sonra da geçerlidir” diye yazmış olsaydı, çözümde TBK 45'e başvurmak gereksiz hâle gelir miydi?",
+     "e": 1,
+     "c": "Taraflar aksini kararlaştırabilir. Yetki ölümle bitmez, işlem yetkili temsille doğrudan mirasçıları bağlardı.",
+     "m": "TBK 43/1"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Yetkinin ölümle sona ermesi",
+     "Çifte iyiniyet",
+     "Mirasçılara geçiş"
+    ],
+    "y": [
+     "Yetkinin geri alınması",
+     "Yetki belgesi",
+     "Olumsuz zarar",
+     "Dolaylı temsil"
+    ]
+   }
+  },
+  {
+   "id": "p4_08",
+   "ko": "d4",
+   "dk": "d4/b8",
+   "ad": "Hiç yetki yokken kahve makinesi",
+   "kaynak": "Okul Pratiği 8 (30.12.2026) · Olay 5 · soru 5",
+   "s": "a) (H), 15 gün dolmadan sözleşmeden dönebilir mi?\nb) (H), (B)'den hangi zararlarını isteyebilir?",
+   "adim": [
+    {
+     "b": "a) Satış yetkisiz temsildir",
+     "x": "(F) hiç yetki vermemiştir. İşlem ancak onanırsa (F)'yi bağlar (TBK 46/1); o zamana kadar askıdadır.",
+     "o": 1
+    },
+    {
+     "b": "a) (H) baştan beri bağlı",
+     "x": "Askı döneminde (F) bağlı değildir, (H) ise sözleşmenin kurulduğu andan beri bağlıdır. Bağlılığı süre vermesinden doğmaz.",
+     "o": 1
+    },
+    {
+     "b": "a) Sonuç: dönemez",
+     "x": "(H)'nin yolu uygun süre verip beklemektir; süre onamasız geçince bağlılıktan kurtulur (TBK 46/2). Kanun ona süre dolmadan dönme hakkı tanımaz.",
+     "o": 1
+    },
+    {
+     "b": "b) (F) sustu: onama yok",
+     "x": "Süre sessiz geçince işlem kesin hükümsüz olmuştur. Zarar (F)'den değil, yetkisiz temsilci (B)'den istenir (TBK 47/1).",
+     "o": 1
+    },
+    {
+     "b": "b) Kusur aranmaz, (H) iyiniyetli",
+     "x": "(B) ancak (H)'nin yetkisizliği bildiğini ya da bilmesi gerektiğini ispatlayarak kurtulur. Olayda (H) bilmemektedir, bilmesi de gerekmez.",
+     "o": 1
+    },
+    {
+     "b": "b) Olumsuz zarar: 5.000 + 10.000",
+     "x": "Hiç güvenmeseydi 5.000 TL harcamaz, makineyi 130.000 yerine 140.000 TL'ye satardı. Toplam 15.000 TL (TBK 47/1).",
+     "o": 1
+    },
+    {
+     "b": "b) (B) kusurlu: fazlası da istenebilir",
+     "x": "(B) yetkisi olmadığını biliyordu. Hakkaniyet gerektirirse diğer zararların giderilmesi de istenebilir (TBK 47/2).",
+     "o": 1
+    },
+    {
+     "b": "b) Tavan: olumlu zarar 20.000",
+     "x": "Satış ifa edilseydi 150.000 TL alacaktı, 130.000 TL aldı. Fark 20.000 TL'dir; 15.000 TL'ye en çok 5.000 TL eklenir.",
+     "o": 1
+    },
+    {
+     "b": "b) İki zarar toplanmaz",
+     "x": "Biri “hiç yapılmasaydı”, öteki “ifa edilseydi” varsayımıdır. 35.000 TL istenemez; 120.000 TL'lik maliyet iki hesapta da sonucu değiştirmez.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "(B), kendisine hiç yetki vermemiş arkadaşı (F) adına 1 Kasım'da (H)'den 150.000 TL'ye kahve makinesi alır. (H) yetkisizliği bilmez, bilmesi de gerekmez. Sonradan öğrenince (F)'ye 15 günlük uygun süre verip onayını sorar; (F) susar. (H) sözleşme ve nakliye hazırlığına 5.000 TL harcamış, bu satışa güvenip 140.000 TL'lik bir teklifi geri çevirmiştir. Makineyi sonra ancak 130.000 TL'ye satar. Makinenin (H)'ye maliyeti 120.000 TL'dir.",
+   "gor": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Zarar",
+      "Hesap",
+      "Tutar"
+     ],
+     "sat": [
+      [
+       "Boşa giden masraf",
+       "olayda verildi",
+       "5.000 TL"
+      ],
+      [
+       "Kaçan fırsat",
+       "140.000 − 130.000",
+       "10.000 TL"
+      ],
+      [
+       "Olumsuz zarar, 47/1",
+       "5.000 + 10.000",
+       "15.000 TL"
+      ],
+      [
+       "Olumlu zarar, 47/2 tavanı",
+       "150.000 − 130.000",
+       "20.000 TL"
+      ]
+     ]
+    },
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Yetkisiz işlemin yolu",
+     "adim": [
+      {
+       "b": "Yetkisiz satış",
+       "x": "(H) bağlı, (F) değil"
+      },
+      {
+       "b": "Uygun süre",
+       "x": "15 gün, TBK 46/2"
+      },
+      {
+       "b": "(F) susar",
+       "x": "onama yok, kesin hükümsüz"
+      },
+      {
+       "b": "(B) öder",
+       "x": "önce 47/1, sonra 47/2"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "a) **Dönemez**: (H) baştan **bağlıdır**, uygun sürenin onamasız dolmasını bekler (**TBK 46/2**).",
+    "b) (B)'den **kusursuz** olarak **15.000 TL** olumsuz zarar ister: 5.000 masraf, 10.000 kaçan fırsat (**47/1**).",
+    "b) (B) **kusurlu**: hakkaniyet gerektirirse toplam en çok **20.000 TL** (**47/2**); iki zarar **toplanmaz**."
+   ],
+   "eksik": [
+    "“Süre verdiği için bağlandı” deme; (H) sözleşme kurulduğundan beri bağlıdır.",
+    "120.000 TL'lik maliyetten 30.000 TL kâr kaybı çıkarma; makine sonradan 130.000 TL'ye satıldı."
+   ],
+   "bilgi": [
+    "(F) süre dolmadan açıkça reddetseydi, (H) sürenin sonunu beklemeden kurtulurdu."
+   ],
+   "kelime": [
+    "yetkisiz temsil",
+    "askıda hükümsüz",
+    "uygun süre",
+    "TBK 46/2",
+    "olumsuz zarar",
+    "TBK 47/1",
+    "kusur ve hakkaniyet",
+    "TBK 47/2"
+   ],
+   "ne": "(B), hiç yetkisi yokken arkadaşı (F) adına pahalı bir makine alıyor; (F) ise sorulunca susuyor. Satıcı (H) hem masraf etmiş hem iyi bir teklifi kaçırmış. Düğüm: satıcı ne zaman serbest kalır ve cebinden çıkanın ne kadarını geri alır?",
+   "iz": [
+    {
+     "a": "hiç yetki yok",
+     "k": "kendisine hiç yetki vermemiş arkadaşı (F) adına",
+     "x": "Yetkisiz temsil; (B) kusurlu da",
+     "m": "TBK 46/1"
+    },
+    {
+     "a": "iyiniyet",
+     "k": "(H) yetkisizliği bilmez, bilmesi de gerekmez",
+     "x": "(B)'nin kurtuluş ispatı kapalı",
+     "m": "TBK 47/1"
+    },
+    {
+     "a": "süre ve susma",
+     "k": "15 günlük uygun süre verip onayını sorar",
+     "x": "(F) susunca onama yok, (H) kurtulur",
+     "m": "TBK 46/2"
+    },
+    {
+     "a": "masraf",
+     "k": "hazırlığına 5.000 TL harcamış",
+     "x": "Olumsuz zararın birinci kalemi",
+     "m": "TBK 47/1"
+    },
+    {
+     "a": "kaçan fırsat",
+     "k": "140.000 TL'lik bir teklifi geri çevirmiştir",
+     "x": "Sonraki 130.000 TL ile farkı: 10.000 TL",
+     "m": "TBK 47/1"
+    },
+    {
+     "a": "sonraki satış",
+     "k": "ancak 130.000 TL'ye satar",
+     "x": "İki hesapta da çıkarılan rakam"
+    },
+    {
+     "a": "maliyet",
+     "k": "maliyeti 120.000 TL'dir",
+     "x": "Çeldirici: iki hesapta da sonucu değiştirmez",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "(F), verilen sürenin beşinci gününde işlemi onadığını (H)'ye bildirmiş olsaydı, makinenin parasını (F) mi öderdi?",
+     "e": 1,
+     "c": "Onama geriye etkilidir; satış baştan (F) ile (H) arasında geçerli olur ve (B)'nin tazminat borcu doğmazdı.",
+     "m": "TBK 46/1"
+    },
+    {
+     "d": "(B), (F)'nin kendisine yetki verdiğini haklı sebeple sanmış ve hiç kusuru bulunmamış olsaydı, (H) 20.000 TL'ye kadar çıkabilir miydi?",
+     "e": 0,
+     "c": "Olumsuz zararı aşan kısım kusura bağlıdır. Kusursuz temsilci yalnız 15.000 TL'lik olumsuz zararı öder.",
+     "m": "TBK 47/2"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Yetkisiz temsil",
+     "Uygun süre ve onama",
+     "Olumsuz ve olumlu zarar",
+     "Kusursuz sorumluluk"
+    ],
+    "y": [
+     "Yetki belgesi",
+     "Çifte iyiniyet",
+     "Alacaklının temerrüdü"
+    ]
+   }
+  },
+  {
    "id": "p4_a1",
    "ko": "d4",
    "dk": "d4/b8",

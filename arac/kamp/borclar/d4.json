@@ -896,6 +896,12 @@
     {
      "t": "p",
      "x": "**Talimat** her zaman yetkiyi daraltmaz. \"Piyasayı araştır\" yetkiyi etkilemez; \"evi şu bedelin altında satma\" yetkiye **fiyat sınırı** getirir."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İç ve dış yetki ayrı çıkarsa:** belgede 200.000, üçüncü kişiye yazıda 300.000 TL varsa ona karşı ölçü **yazıdır** (TBK 41/2). Aşım yalnız temsil olunan ile temsilci arasında konuşulur (Okul Pratiği 8)."
+     ]
     }
    ],
    "notlar": [
@@ -1012,6 +1018,13 @@
     {
      "t": "ornek",
      "x": "Vekil, müvekkilin borsada fiyatı belli hisselerini o fiyattan kendisi alırsa tehlike yoktur."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Belge gösterildi, bildirim yok:** ders notuna göre belgenin ibrazı bildirimdir ve 42/3 uygulanır. Olay “onama verilmedi, masraf boşa gitti” diyorsa 44/2 yoluyla **olumsuz zarar** da savunulur. İki görüşü yaz, birini seç (Okul Pratiği 8).",
+      "**Ölüm hâlinde** TBK 45 işlemi kurtarırsa bağlanan ölen kişi değil **mirasçılarıdır** (TMK 599)."
+     ]
     }
    ],
    "notlar": [
@@ -1108,6 +1121,33 @@
     {
      "t": "ornek",
      "x": "Yetkisi olmadan depoyu kiralayan temsilciye, ret üzerine kiracı başka kiralama fırsatı kaçırdıysa olumsuz zararı için başvurur."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Zarar",
+      "Soru",
+      "Hesap"
+     ],
+     "sat": [
+      [
+       "Olumsuz (47/1)",
+       "Hiç güvenmeseydi?",
+       "Boşa giden masraf + kaçan fırsat"
+      ],
+      [
+       "Olumlu (47/2 tavanı)",
+       "İfa edilseydi?",
+       "Bu satışın bedeli − sonraki satış"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**İki zarar toplanmaz**; 47/2 ile yalnız aradaki fark eklenir.",
+      "Karşı taraf sözleşme **kurulduğu andan** beri bağlıdır; süre dolmadan serbestçe dönemez (TBK 46/2)."
+     ]
     }
    ],
    "notlar": [
@@ -1815,6 +1855,96 @@
      "x": "Bedeli artırarak sözleşmeyi uyarlar. Hâkim yöntemde serbest olduğu için [[istenmemiş olsa da uyarlamaya kendiliğinden karar verebilir]]; dönme talebi uyarlama talebini de içerir.",
      "d": false,
      "n": "Serbestlik yöntem ve miktardadır; talep edilmeyen uyarlamaya karar verilemez."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 8,
+   "kaynak": "Okul Pratiği 8 · Olay 1",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "(A), temsilcisi (B)'ye “en çok 50.000 TL” der; satıcı (C)'ye ise (B)'nin 80.000 TL'ye kadar alabileceğini yazar. (B), 70.000 TL'lik mal alır. (C) iç sınırı bilmemektedir. Hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Satış yalnız 50.000 TL'lik kısım için (A)'yı bağlar.",
+     "d": false,
+     "n": "Yetkinin derecesi (C)'ye karşı bildirime göre belirlenir; satış bölünmez."
+    },
+    {
+     "x": "Satış (A)'yı bağlar; iç sınırın aşılması yalnız (A) ile (B) arasında sonuç doğurur.",
+     "d": true,
+     "n": "Bildirilen yetkinin kapsamını bildirim belirler (TBK 41/2)."
+    },
+    {
+     "x": "Satış askıdadır; (A) onamazsa kesin hükümsüz olur.",
+     "d": false,
+     "n": "(C)'ye karşı işlem yetki içindedir, onama aranmaz."
+    },
+    {
+     "x": "Satış (B) ile (C) arasında kurulur, çünkü (B) sınırını aşmıştır.",
+     "d": false,
+     "n": "(B) (A) adına davranmıştır; taraf olmaz."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t16",
+   "yeni": 8,
+   "kaynak": "Okul Pratiği 8 · Olay 4",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Temsil olunan (TO) ölür. Temsilci (TE) ertesi gün, yetkisinin sınırları içinde (Ü)'den mal alır. İkisi de ölümü bilmemektedir ve bilmeleri gerekmez.",
+   "s": "Temel olayda sonuç: satış (TO)'nun mirasçılarını bağlar. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "(TE) ölümü o sabah öğrenmiştir",
+     "d": true,
+     "n": "temsilci bildiği için TBK 45 işlemez; satış mirasçıların onamasına kalır"
+    },
+    {
+     "x": "(TE) malı yetkisinin sınırını aşan bir bedelle almıştır",
+     "d": true,
+     "n": "TBK 45 yalnız yetkinin bittiğini bilmemeyi korur, sınır aşımını korumaz"
+    },
+    {
+     "x": "(TO) ölmemiş, iflas etmiştir; bunu ikisi de bilmemektedir",
+     "d": false,
+     "n": "TBK 45 her sona erme sebebinde uygulanır; işlem yine bağlar"
+    },
+    {
+     "x": "Mirasçılar satışı uygun bulmadıklarını söyler",
+     "d": false,
+     "n": "işlem zaten bağlayıcıdır, onama aranmaz"
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t17",
+   "yeni": 8,
+   "kaynak": "Okul Pratiği 8 · Olay 5",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Yetkisiz temsilci (TE), (Ü)'nün aracını (TO) adına 90.000 TL'ye alır; (TO) onamaz. (Ü) 2.000 TL masraf yapmış, 85.000 TL'lik teklifi geri çevirmiştir. Aracı sonra 80.000 TL'ye satar. (TE) yetkisi olmadığını bilmektedir.",
+   "s": "(Ü), (TE)'den ne isteyebilir?",
+   "c": [
+    {
+     "x": "Yalnız 2.000 TL'yi ister. Reddedilen teklif (Ü)'nün kendi seçimidir; [[kaçırılan fırsat olumsuz zarara girmez]] ve temsilciye yüklenemez.",
+     "d": false,
+     "n": "Kaçan fırsat olumsuz zararın tipik kalemidir."
+    },
+    {
+     "x": "7.000 TL olumsuz zararı kusur aranmadan ister: 2.000 masraf, 5.000 kaçan fırsat. (TE) kusurlu olduğundan hakkaniyet gerektirirse toplam 10.000 TL'ye kadar çıkılabilir.",
+     "d": true,
+     "n": "47/1 ile başlayıp 47/2'nin tavanını 90.000 − 80.000 farkıyla bulur."
+    },
+    {
+     "x": "17.000 TL ister: 7.000 TL olumsuz zarar ile 10.000 TL olumlu zarar. (TE) kusurlu olduğundan [[iki zarar kalemi birbirine eklenir]] ve tamamı ödenir.",
+     "d": false,
+     "n": "İki zarar farklı varsayımlara dayanır, toplanmaz; yalnız aradaki fark eklenebilir."
     }
    ]
   }
