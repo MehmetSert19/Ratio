@@ -835,6 +835,13 @@
     {
      "t": "ornek",
      "x": "Müdür sözlü olarak mevzuata aykırı bir ödeme yapılmasını ister: memur aykırılığı bildirir, yazılı tekrar bekler. İstenen şey sahte belge düzenlemekse yazılı emir de kurtarmaz."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Hocanın Pratik VI'daki sınırı:** üst emir verir ve denetler, ama astın **yerine geçip** onun yetkisindeki işlemi yapamaz.",
+      "**Ek puan:** bakanlık ildeki işi doğrudan **valiliğe** yazar (5442 m. 9). Yazının dayanağı yine hiyerarşidir."
+     ]
     }
    ],
    "notlar": [
@@ -975,6 +982,12 @@
     {
      "t": "p",
      "x": "Süre sınırı olmadan **parsel düzeyine** kadar plan yapma yetkisi de vesayet değil, **gelişigüzel el atma**dır (AYM E.1990/38; m.127/2 ve 127/5'e aykırı)."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Karşı tarafın yetkisizliği yetki vermez:** belediye yetkisiz davransa bile Bakanlık onu ancak kanunda **vesayet yetkisi** varsa durdurabilir; yoksa bildirir ya da dava açar (Okul Pratiği 6)."
+     ]
     }
    ],
    "notlar": [
@@ -1594,6 +1607,128 @@
      "x": "İdarenin kuruluşu ve görevleri kanunla düzenlenir. Bu nedenle [[bütün ayrıntılar kanunda yazmalıdır]]; idarenin yönetmelikle ayrıntı düzenlemesi ve CBK ile bakanlık kurulması ilkeye aykırıdır.",
      "d": false,
      "n": "Her ayrıntının kanunda olması gerekmez; CBK istisnası da Anayasadadır."
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Hiyerarşi ve vesayet",
+   "b": "b7",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci hiyerarşi ile idari vesayeti karşılaştırıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Hiyerarşi aynı kamu tüzel kişisi içinde, vesayet ayrı kamu tüzel kişileri arasında işler.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Vesayet makamı, belediyenin kararını yerinde bulmadığında her zaman kaldırabilir.",
+     "d": true,
+     "n": "Vesayet kanunda gösterilen esas ve usullerle kullanılır; genel bir yerindelik ve kaldırma yetkisi yoktur (AY 127/5)."
+    },
+    {
+     "x": "Üstün astına emir verebilmesi için kanunda ayrıca “emir verir” yazması gerekmez.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Belediye, vesayet makamının işlemine karşı idari yargıda dava açabilir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Bakanlığın talimatı",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir Bakanlık, kendi il müdürlüğüne “okul kantinleri bu ay denetlensin” diye yazı gönderir.",
+   "s": "Temel olayda sonuç: yazı hiyerarşiye dayanan bir talimattır, uygundur. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Yazı il müdürlüğüne değil bir belediyeye “denetleyeceksin” diye gönderilirse",
+     "d": true,
+     "n": "Belediye ayrı tüzel kişidir; kanunda vesayet yetkisi yoksa bağlayıcı emir verilemez."
+    },
+    {
+     "x": "Yazıda dayanak kanun maddesi gösterilmezse",
+     "d": false,
+     "n": "Emir ve talimat hiyerarşinin doğal sonucudur, ayrıca kanun hükmü aranmaz."
+    },
+    {
+     "x": "Yazı, denetim yapılmadan yapılmış gibi tutanak düzenlenmesini isterse",
+     "d": true,
+     "n": "Konusu suç olan emir hiçbir suretle yerine getirilmez (AY 137/2)."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Kamu tüzel kişiliği",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Aşağıdaki işlemlerden hangileriyle kamu tüzel kişiliği kurulabilir?",
+   "c": [
+    {
+     "x": "Yalnız I",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Yalnız II",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "I ve II",
+     "d": true,
+     "n": "AY 123/3 kanunu ve Cumhurbaşkanlığı kararnamesini sayar; yönetmelik türev işlemdir."
+    },
+    {
+     "x": "I, II ve III",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "test",
+   "on": [
+    "Kanun",
+    "Cumhurbaşkanlığı kararnamesi",
+    "Bakanlık yönetmeliği"
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Yetkisiz belediye, yetkisiz Bakanlık",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Bir belediye, kanunun Bakanlığa bıraktığı bir alanda ruhsat vermeye başlar. Bakanlık “ruhsatlarını iptal ettim” diye bir karar yayımlar. Kanunda Bakanlığa belediye işlemini iptal yetkisi veren hüküm yoktur.",
+   "s": "Bakanlığın iptal kararı hukuka uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. [[Belediyenin yetkisiz olması Bakanlığa iptal yetkisi verir]]; idare bir bütün olduğundan yetkili idare, yetkisiz idarenin işlemini kendiliğinden ortadan kaldırabilir.",
+     "d": false,
+     "n": "Birinin yetkisizliği ötekine yetki vermez; vesayet kanunda yazmalıdır."
+    },
+    {
+     "x": "Aykırıdır. Belediye yetkisiz davranmıştır, ama ayrı tüzel kişidir. Bakanlığın iptal için kanunda bir vesayet yetkisi olmalıdır; olayda yoktur. Durumu bildirebilir ya da dava açabilir.",
+     "d": true,
+     "n": "İki idareyi ayrı ayrı değerlendirdi ve doğru yolu gösterdi."
+    },
+    {
+     "x": "Aykırıdır. [[Belediye bu ruhsatları vermeye yetkilidir]], çünkü yerel yönetimler kendi sınırları içinde her konuda karar alabilir ve merkez buna karışamaz.",
+     "d": false,
+     "n": "Belediyenin yetkisi de kanunla sınırlıdır; olayda alan Bakanlığa bırakılmıştır."
     }
    ]
   }

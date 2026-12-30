@@ -1500,6 +1500,65 @@
      "n": "Olağan risk şirkettedir, ama öngörülemeyen ağır bozulmada denge istenebilir."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Kamu malı ve haciz",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Belediyenin mülkiyetindeki bir bina gelir için özel bir mağazaya kiralanmıştır. Alacaklı binaya haciz koydurmak ister.",
+   "s": "Temel olayda sonuç: bina kamunun özel malıdır, kanunda açık yasak yoksa haczedilebilir. Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Bina belediye hastanesi olarak kullanılıyorsa",
+     "d": true,
+     "n": "Kamu hizmetine tahsislidir; tahsis sürdükçe haczedilemez."
+    },
+    {
+     "x": "Kiracı mağaza çok yüksek kira ödüyorsa",
+     "d": false,
+     "n": "Gelirin miktarı malın niteliğini değiştirmez."
+    },
+    {
+     "x": "Haciz yerine, binayı otuz yıldır kullanan biri zamanaşımıyla mülkiyet isterse",
+     "d": true,
+     "n": "Kamunun özel malı da zamanaşımıyla kazanılamaz."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Malın türü",
+   "b": "b2",
+   "zor": 2,
+   "olay": "",
+   "s": "Belediyeye ait bir taşınmazın kamu malı mı, kamunun özel malı mı olduğunu hangi ölçüt belirler?",
+   "c": [
+    {
+     "x": "Tapuda belediye adına kayıtlı olması",
+     "d": false,
+     "n": "Sahiplik iki tür malda da vardır."
+    },
+    {
+     "x": "Belediyenin onu ne kadar süredir kullandığı",
+     "d": false,
+     "n": "Süre malın türünü belirlemez."
+    },
+    {
+     "x": "Kamu yararına tahsis edilmiş olması",
+     "d": true,
+     "n": "Kamu malı ile özel malı ayıran tahsistir."
+    },
+    {
+     "x": "Taşınmazın ekonomik değeri",
+     "d": false,
+     "n": "Değerin hukuki niteliğe etkisi yoktur."
+    }
+   ],
+   "tip": "test"
   }
  ],
  "kartlar": [

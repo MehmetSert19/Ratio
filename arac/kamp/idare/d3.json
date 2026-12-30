@@ -485,6 +485,37 @@
     {
      "t": "p",
      "x": "Organlar arasındaki ilişki sorulursa: belediye **tek tüzel kişidir**. Bu yüzden meclis–başkan arasında **vesayet** olmaz; biri ötekine emir verip kararını iptal edemediği için **hiyerarşi** de yoktur. Belediye Kanunundan yetki örneği beklenir: **geri gönderme**, toplantılara **başkanlık**, **dava açma**."
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Basamak",
+      "Süre ya da sayı"
+     ],
+     "sat": [
+      [
+       "Başkanın gerekçeli iadesi",
+       "**5 gün**"
+      ],
+      [
+       "Meclisin ısrarı",
+       "Üye tam sayısının **salt çoğunluğu**"
+      ],
+      [
+       "Başkanın idari yargıya başvurusu",
+       "**10 gün**"
+      ],
+      [
+       "Mülki amire gönderme",
+       "**7 gün**; gönderilmeyen karar **yürürlüğe girmez**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Bu basamaklar 5393 m. 23'tedir. Mülki amire dava yetkisi veren fıkrayı AYM iptal etmiştir (E. 2008/27, K. 2010/29)."
+     ]
     }
    ],
    "notlar": [
@@ -1357,6 +1388,123 @@
      "x": "Aykırıdır. Büyükşehir, ilçenin bütçesine [[hiçbir şekilde dokunamaz]], çünkü ikisi ayrı tüzel kişidir. Bütçe ilçe meclisinin kabulüyle kesinleşir; büyükşehir yalnız bilgi alabilir ve öneride bulunabilir.",
      "d": false,
      "n": "5216 m. 25 sınırlı bir değiştirme yetkisi verir; ayrıca “tartışınız” iki yön ister."
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Meclis kararının kesinleşmesi",
+   "b": "b3",
+   "zor": 3,
+   "olay": "",
+   "s": "Bir öğrenci 5393 m. 23'ü anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Başkan hukuka aykırı gördüğü kararı gerekçesiyle beş gün içinde meclise geri gönderebilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Meclis, toplantıya katılanların salt çoğunluğuyla ısrar ederse karar kesinleşir.",
+     "d": true,
+     "n": "Israr için katılanların değil üye tam sayısının salt çoğunluğu gerekir."
+    },
+    {
+     "x": "Israrla kesinleşen karara karşı başkan on gün içinde idari yargıya başvurabilir.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Mülki idare amirine gönderilmeyen karar yürürlüğe girmez.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t12",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Hizmetin aksaması",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Bir ilçede su kesintisi haftalarca sürer. Sulh hukuk hâkimi, Bakanlığın talebi üzerine hizmetin ciddi biçimde aksadığını belirler. Bakan başkana süre verir, başkan süre içinde hiçbir şey yapmaz.",
+   "s": "Temel olayda sonuç: hizmetin yerine getirilmesi validen istenebilir (5393 m. 57). Şu değişikliklerde sonuç ne olur?",
+   "c": [
+    {
+     "x": "Hâkim tespiti hiç yapılmamış olursa",
+     "d": true,
+     "n": "İlk basamak eksiktir; vali belediyenin yerine geçemez."
+    },
+    {
+     "x": "Başkan verilen sürede kesintiyi giderirse",
+     "d": true,
+     "n": "Aksama ortadan kalkar, validen hizmet istenmesinin sebebi kalmaz."
+    },
+    {
+     "x": "Başkan “bütçemiz yetmedi” diye savunma yaparsa",
+     "d": false,
+     "n": "Aksama sürdüğü için yol yine işler; gider belediyenin payından karşılanır."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t13",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Üniversite",
+   "b": "b6",
+   "zor": 2,
+   "olay": "",
+   "s": "Devlet üniversitesi için aşağıdakilerden hangisi doğrudur?",
+   "c": [
+    {
+     "x": "Millî Eğitim Bakanlığının taşra teşkilatıdır.",
+     "d": false,
+     "n": "Ayrı kamu tüzel kişiliği olan, hizmet bakımından yerinden yönetim kuruluşudur."
+    },
+    {
+     "x": "Üzerindeki denetimin dayanağı AY 127'dir.",
+     "d": false,
+     "n": "AY 127 mahalli idareler içindir; üniversite için AY 130'a bakılır."
+    },
+    {
+     "x": "Fakültelerinin de ayrı tüzel kişiliği vardır.",
+     "d": false,
+     "n": "Fakülte üniversitenin birimidir."
+    },
+    {
+     "x": "Öğretim elemanını Bakan görevinden uzaklaştıramaz.",
+     "d": true,
+     "n": "Bu yetki YÖK'ün ya da üniversitenin yetkili organlarınındır (AY 130/7)."
+    }
+   ],
+   "tip": "test"
+  },
+  {
+   "id": "t14",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Meslek kuruluşu",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Bir mühendis odası, kuruluş amacıyla ilgisiz siyasi bir kampanya yürütür. İlgili Bakan, oda yönetimini görevden alıp yerine geçici yönetim atar.",
+   "s": "Bakanın işlemini değerlendir.",
+   "c": [
+    {
+     "x": "Uygundur. Odanın faaliyeti amaç dışıdır ve [[Bakan odanın hiyerarşik üstü olduğundan]] yönetimi değiştirebilir; Anayasa Devlete odalar üzerinde denetim yetkisi tanımıştır.",
+     "d": false,
+     "n": "Oda ayrı kamu tüzel kişisidir; Bakan hiyerarşik üst değildir."
+    },
+    {
+     "x": "Aykırıdır. Kampanya amaç dışı faaliyettir, ama sorumlu organların görevine ancak yetkili merciin ya da savcının istemi üzerine mahkeme kararıyla son verilir ve yenileri seçtirilir (AY 135).",
+     "d": true,
+     "n": "Odanın kusurunu ve Bakanın yetkisizliğini birlikte yazdı."
+    },
+    {
+     "x": "Aykırıdır. [[Oda dilediği siyasi faaliyeti yapabilir]], çünkü meslek kuruluşları dernekler gibi özel hukuk tüzel kişisidir ve amaçlarını üyeleri belirler.",
+     "d": false,
+     "n": "Meslek kuruluşları kamu tüzel kişisidir ve amaç dışında faaliyet gösteremez."
     }
    ]
   }
