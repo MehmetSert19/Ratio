@@ -19,6 +19,7 @@ ceza 2027-01-11T17:00 · genel-kamu 2027-01-12T17:00 · anayasa 2027-01-13T13:00
 
 ## Dosyalar
 - Kaynak: `arac/kamp/<ders>/genel.json` + `arac/kamp/<ders>/d1.json … dN.json`
+- Varsa `arac/kamp/<ders>/sinav.json`: “Sınav testleri” sekmesi. `[{id, ad, not, sorular:[{id, olay?, s, o:[4 şık], a, n:[her şıkkın gerekçesi], dk:"d3/b5", kaynak:"Olay sorusu"|"Bilgi sorusu"}]}]`. Süresiz, tek tek çözülür; cevap hemen altta açılır. Karışık prova bu sorulardan seçmez. Kendi sorumuza “çıkmış” denmez.
 - `python3 arac/kamp/derle.py [ders…]` → doğrular (0 hata şart) → `paket/kamp-<ders>.json` ve `paket/kamp.json` (hafif dizin)
 
 ## Durak = 35–50 dakikalık kapalı öğrenme birimi. Ders başına 4–9 durak; ilişkili konular birlikte. `konular` = sabah özetindeki konu numaraları; bütün numaralar (son "tek bakışta" konusu hariç → `genel.sabah`) tam bir kez dağıtılır.
