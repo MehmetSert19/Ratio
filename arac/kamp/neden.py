@@ -8,6 +8,7 @@ Neden doğru ya da yanlış.   her şık için bir satır, verideki şık sıras
 ~ …                         olumsuz soruda doğru cümle nasıl yanlışa çevrilir
 = …                         işaretlenen yanlış cümlenin doğru hâli
 ! …                         doğru şıkta: hoca neyi değiştirirse cevap değişir
+. ek cümle                  ilk satırda nokta: verideki ilk gerekçe kalır, varsa ek cümle sonuna gelir
 Şıklar ekranda karışır; gerekçede "A şıkkı" gibi harf kullanılmaz."""
 import json, os, re, sys
 ET = {'>': 'Ne zaman doğru olur:', '~': 'Yanlışa nasıl çevrilir:', '=': 'Doğru hâli:', '!': 'Soru değişirse:'}
@@ -42,12 +43,17 @@ def main():
                 ters = bool(re.search(r'yanlış(tır|tir)?\b|değil|olamaz|almaz|yoktur|bulunmaz|sayılmaz|girmez|aranmaz|gerekmez|söylenemez|doğru olmayan|farklıdır', q['s'].split('\n')[-1]))
                 for i, (e, x) in enumerate(L):
                     y = f'{k}/{i + 1}'
+                    if re.match(r'\.( |\n|$)', x):
+                        eski = q['n'][i].split('\n')[0]
+                        if i != q['a'] and re.match(r'Doğru( ifade)?:', eski): eski = 'Bu cümle doğru:' + eski.split(':', 1)[1]
+                        x = eski + x[1:]; L[i] = (e, x); kal = True
+                    else: kal = False
                     if re.search(r'\b[A-E] şıkkı|\b[A-E] seçeneği|—', x): H.append(y + ': şık harfi ya da uzun çizgi')
                     if x.count('“') != x.count('”') or x.count('**') % 2: H.append(y + ': tırnak ya da kalın kapanmamış')
                     if i == q['a']:
-                        if not re.match(r'Doğru|İşaretlenecek', x): H.append(y + ': doğru şık "Doğru" ya da "İşaretlenecek" ile başlar')
+                        if not kal and not re.match(r'Doğru|İşaretlenecek', x): H.append(y + ': doğru şık "Doğru" ya da "İşaretlenecek" ile başlar')
                         if e in ('>', '~'): H.append(y + ': doğru şıkta = ya da ! kullanılır')
-                        if x.startswith('İşaretlenecek') != ters: U.append(f'{y}: kök {"olumsuz" if ters else "olumlu"} görünüyor')
+                        if not kal and x.startswith('İşaretlenecek') != ters: U.append(f'{y}: kök {"olumsuz" if ters else "olumlu"} görünüyor')
                     else:
                         if re.match(r'Doğru[.:]', x) or e in ('=', '!'): H.append(y + ': yanlış şık doğru gibi yazılmış')
                         if not e: U.append(y + ': ikinci satır yok')
