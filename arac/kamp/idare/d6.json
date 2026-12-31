@@ -1779,15 +1779,173 @@
  ],
  "kartlar": [
   {
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "Bir kolluk sorusunu hangi sırayla çözersin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "İdari kolluk ile adli kolluğu ayır.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Üç kolluk usulünde idare ne yapar?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "Faaliyete başlamadan önce",
+    "kok": "Usul",
+    "dal": [
+     {
+      "b": "Yasaklama",
+      "x": "Yasağı kanun koyar",
+      "alt": [
+       "Kapalı alanda sigara"
+      ]
+     },
+     {
+      "b": "İzin",
+      "x": "İdareden belge alınır",
+      "alt": [
+       "Lisans",
+       "Ruhsat"
+      ]
+     },
+     {
+      "b": "Bildirim",
+      "x": "Haber verilir, izin beklenmez",
+      "alt": [
+       "Toplantı ve yürüyüş"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Bir yeri kapatmak için hangi sorulardan geçersin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "Ölçülülüğün üç basamağı ne sorar?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "akis",
+    "ad": "Ölçülülük (AY 13)",
+    "adim": [
+     {
+      "b": "Elverişli mi?",
+      "x": "Araç amaca ulaştırıyor mu?"
+     },
+     {
+      "b": "Gerekli mi?",
+      "x": "Daha hafif bir araç var mı?"
+     },
+     {
+      "b": "Oranlı mı?",
+      "x": "Yük ile amaç dengeli mi?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k26",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 5 · olay · soru 2",
+   "b": "b5",
+   "on": "Yürüyüş valiliğe bildirildi, valilik “izin vermedim” dedi. Yürüyüş izne mi bağlı?",
+   "arka": [
+    "**Bildirime bağlı** (AY 34). “İzin vermeme” aslında yasaklama tedbiridir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 5 · olay · soru 3",
+   "b": "b7",
+   "on": "Bu yasağın somut gerekçesi yok. Uygun mu?",
+   "arka": [
+    "**Aykırı yön güçlü:** açık ve yakın tehlike yok, topyekûn yasak orantısız.",
+    "Uygun yönü: trafik güvenliği. İkisini de yaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 6 · olay · soru 3",
+   "b": "b7",
+   "on": "Kiracı kaçak akaryakıt sattı, tesis mühürlendi. Suçsuz malik mührün kalkmasını istiyor. Tartış.",
+   "arka": [
+    "**Aykırı yön ağır basar:** hüküm lisans sahibine; mülkiyete ölçüsüz müdahale (AYM ihlal buldu).",
+    "Uygun yönü: kanun kişi ayırmıyor."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 6 · olay · soru 2",
+   "b": "b5",
+   "on": "Akaryakıt satmak için lisans gerekiyor. Faaliyet ve usul?",
+   "arka": [
+    "**Kolluk, izin usulü.**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · metin sorusu 7",
+   "b": "b5",
+   "on": "“Kapalı alanda sigara yasak” ile “bugün meydanda gösteri yasak” aynı şey mi?",
+   "arka": [
+    "**Değil.** Birincisi usul, yasağı kanun koyar; ikincisi tedbir, idare somut duruma koyar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 9 · metin sorusu 8",
+   "b": "b1",
+   "on": "“Kamu düzeninin unsurlarını sayınız.” Üçü?",
+   "arka": [
+    "**Güvenlik, sağlık, dirlik ve esenlik.**"
+   ],
+   "hatirla": ""
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay 6 (14.12.2026) · Soru 1",
    "b": "b2",
-   "on": "Restoran, dergi adresi, protesto ve gözaltı: hangisi hangi kolluk?",
+   "on": "Valilik dergi adresini mühürledi, polis protestoyu dağıttı, on kişiyi gözaltına aldı. Hangisi adli kolluk?",
    "arka": [
-    "Men ve mühür: genel idari kolluk, önleyici işlem.",
-    "Dağıtma: kolluk eylemi.",
-    "Kavga, arama, gözaltı: adli kolluk."
+    "**Yalnız gözaltı.** Mühür önleyici işlem, dağıtma kolluk eylemidir."
    ],
    "hatirla": ""
   },
@@ -1796,12 +1954,10 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay 6 (14.12.2026) · Soru 2",
    "b": "b4",
-   "on": "Süresiz men neden hukuka aykırı?",
+   "on": "Restoranda silahlı kavga çıktı, valilik süresiz kapattı. Uygun mu?",
    "arka": [
-    "Kavga PVSK 8 bentlerine girmez.",
-    "En fazla 30 gün.",
-    "11/C özel sınırı aşamaz.",
-    "Soyut tehlike, ölçüsüz (AY 13, 48)."
+    "**Aykırı.** Kavga PVSK 8'de yazmıyor, süre 30 günü aşıyor.",
+    "Genel yetki (11/C) bu özel sınırı aşamaz."
    ],
    "hatirla": ""
   },
@@ -1810,23 +1966,20 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay 6 (14.12.2026) · Soru 2",
    "b": "b4",
-   "on": "Dergi adresinin mühürlenmesi neden uygun?",
+   "on": "Örgütün eylem hazırladığı dergi adresi mühürlendi. Basın özgürlüğü ihlali mi?",
    "arka": [
-    "Somut tehlike; mekân tehlikenin aracı.",
-    "11/C önleyici kolluk.",
-    "Basın faaliyeti değil; geçici kalmak şartıyla."
+    "**Değil**, uygun: tehlike somut, mekân tehlikenin aracı. Mühür geçici kalmalı."
    ],
-   "hatirla": "Sahne değil, araç."
+   "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay 6 (14.12.2026) · Soru 2",
    "b": "b4",
-   "on": "Restoranda kumar kesin delille saptansaydı?",
+   "on": "Restoranda kesin delille kumar saptansaydı süresiz kapatılır mıydı?",
    "arka": [
-    "PVSK 8/A'ya girer.",
-    "Süresiz men yine aykırı; en çok 30 gün geçici men."
+    "**Yine hayır.** PVSK 8'e girer ama en çok 30 gün."
    ],
    "hatirla": ""
   },
@@ -1835,205 +1988,91 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay 6 (14.12.2026) · Soru 3",
    "b": "b6",
-   "on": "“İzin alınmadı” diye dağıtma neden aykırı?",
+   "on": "Barışçıl protestocular “izin almadınız” denip zorla dağıtıldı. Hatalar?",
    "arka": [
-    "Usul izin değil bildirim (AY 34).",
-    "Barışçıl toplantıya tolerans.",
-    "Önce ihtar, sonra kademeli zor."
+    "**İzin aranmaz**, bildirim yeter; önce ihtar, sonra kademeli zor gerekirdi."
    ],
    "hatirla": ""
   },
   {
-   "id": "k6",
+   "id": "k32",
    "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay 6 (14.12.2026) · Soru 3",
-   "b": "b5",
-   "on": "Grup 48 saat önce bildirimde bulunsaydı?",
-   "arka": [
-    "Sonuç aynı, gerekçe güçlü.",
-    "Toplantı kanuna uygun; dağıtmanın dayanağı kalmaz."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k7",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 5 · Soru 2",
-   "b": "b5",
-   "on": "Valiliğin yürüyüşe “izin vermemesi” usul müdür?",
-   "arka": [
-    "Hayır; yasaklama tedbiridir.",
-    "Usul bildirimdir."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 1 · metin sorusu",
-   "b": "b5",
-   "on": "Yasaklama usulü ile yasaklama tedbiri farkı?",
-   "arka": [
-    "Usulde yasağı kanun koyar (kapalı alanda sigara).",
-    "Tedbirde irade idarenindir, somut duruma özgüdür."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k9",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 6 · Soru 3",
-   "b": "b7",
-   "on": "Kiracının kaçakçılığı yüzünden kusursuz malikin mührü kalkmazsa?",
-   "arka": [
-    "Uygunluk: kanun kişi ayrımı yapmıyor.",
-    "Aykırılık: hüküm lisans sahibine; mülkiyete ölçüsüz müdahale (AYM: ihlal)."
-   ],
-   "hatirla": "İki yön."
-  },
-  {
-   "id": "k10",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 11 · metin sorusu",
-   "b": "b1",
-   "on": "Kamu düzeninin unsurları?",
-   "arka": [
-    "Dirlik ve esenlik.",
-    "Güvenlik.",
-    "Sağlık."
-   ],
-   "hatirla": "DGS"
-  },
-  {
-   "id": "k11",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 4 · metin sorusu",
+   "kaynak": "Okul Pratiği 6 · Olay I · soru 2",
    "b": "b2",
-   "on": "İdari–adli kolluk: dört ölçüt?",
+   "on": "Trafik polisi rutin alkol kontrolü yapıp ceza yazdı. Ceza yazması işi adli kolluk yapar mı?",
    "arka": [
-    "Önleyici / bastırıcı.",
-    "Mülki amir / savcı.",
-    "İdari yargı / adli yargı.",
-    "4483 izni / savcı doğrudan."
+    "**Yapmaz.** İdari kolluk; korunan unsur genel güvenlik."
    ],
    "hatirla": ""
   },
   {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart V-03",
-   "b": "b6",
-   "on": "Resen icranın üç şartı?",
-   "arka": [
-    "Kanunda açık yetki.",
-    "Ağır ve acele durum.",
-    "Başka hukuki vasıta yok."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Tekrar soruları · Kısım 6",
-   "b": "b8",
-   "on": "Vali Bakanın yasağını sıkılaştırabilir mi, gevşetebilir mi?",
-   "arka": [
-    "Yerel şartlar gerektiriyorsa sıkılaştırabilir.",
-    "Gevşetemez."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart V-05",
-   "b": "b8",
-   "on": "OHAL süreleri?",
-   "arka": [
-    "İlan en çok 6 ay; aynı gün TBMM onayına.",
-    "Uzatma her defasında en çok 4 ay."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 18",
-   "b": "b7",
-   "on": "Ölçülülüğün üç öğesi?",
-   "arka": [
-    "Elverişlilik: amaca ulaştırır mı?",
-    "Gereklilik: daha hafif araç var mı?",
-    "Oranlılık: yük ile amaç dengeli mi?"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 18",
-   "b": "b8",
-   "on": "OHAL'de bile dokunulamayan çekirdek alan?",
-   "arka": [
-    "Yaşam hakkı, maddi ve manevi bütünlük.",
-    "Din, vicdan, düşünceyi açıklamaya zorlanmama.",
-    "Geçmişe yürümeme, masumiyet karinesi."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 6, olay",
-   "b": "b5",
-   "tur": "cikmis",
-   "on": "Akaryakıt lisansı hangi kolluk usulüdür?",
-   "arka": [
-    "**İzin** usulü: lisans, ruhsat, izin aynı mantıktadır",
-    "Şart sağlanınca vermek zorundaysa bağlı yetki, seçebiliyorsa takdir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kanuni dayanak",
+   "id": "k33",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay I · soru 3",
    "b": "b4",
-   "tur": "not",
-   "on": "Bir kolluk tedbirinin dayanağını hangi sırayla ararsın?",
+   "on": "Mesaisi biten şoför iş kamyonetiyle 0,27 promil yakalandı. Hususi sınırı 0,50, öteki 0,21. Ceza uygun mu?",
    "arka": [
-    "Olaya özgü hüküm var mı (PVSK 8 gibi)?",
-    "Varsa hâl ve süre sınırı aşılmış mı?",
-    "Özel sınır, genel yetkiyle (11/C) aşılamaz"
+    "**Uygun** (tercih): araç ticari kalır, 0,21'i aşıyor.",
+    "Karşı görüş: mesai bitti, kullanım hususi."
    ],
    "hatirla": ""
   },
   {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Zor kullanma",
-   "b": "b6",
-   "tur": "not",
-   "on": "Polis zoru hangi sırayla kullanır?",
+   "id": "k34",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay II · soru 4",
+   "b": "b3",
+   "on": "İdare eleman bulamayınca gıda denetimini şirkete yaptırdı. Olur mu?",
    "arka": [
-    "Önce uyarı",
-    "Bedenî kuvvet, maddî güç, şartı varsa silah",
-    "Direnişi kıracak ölçüde (PVSK 16)"
+    "**Aykırı.** Kolluk yetkisi devredilemez, yalnız teknik destek alınır."
    ],
    "hatirla": ""
   },
   {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kamu düzeni",
+   "id": "k35",
+   "tur": "okul",
+   "kaynak": "Okul ek pratiği · Olay 1 · soru 3",
+   "b": "b7",
+   "on": "Kiralık araçlara kamera zorunluluğu yalnız yönetmelikte yazıyor. Uygun mu?",
+   "arka": [
+    "**Aykırı yön:** hak ancak kanunla sınırlanır (AY 13).",
+    "Uygun yön: “aranacak şart” sayılırsa dayanak var; o zaman ölçülülüğü tartış."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "tur": "okul",
+   "kaynak": "Okul ek pratiği · Olay 1 · soru 4",
+   "b": "b7",
+   "on": "Belgesi olmayan şirkete, belge sahipleri için yazılmış uyarma cezası verildi. Uygun mu?",
+   "arka": [
+    "**Aykırı.** Yaptırım belge sahibine öngörülmüş, şirketin belgesi yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k37",
+   "tur": "okul",
+   "kaynak": "Okul ek pratiği · Olay 2 · soru 2",
    "b": "b1",
-   "tur": "not",
-   "on": "Kamu düzeni ile kamu yararı farkı?",
+   "on": "EPDK benzin istasyonunun kârını düzenliyor. Ne asayiş ne sağlık. Bu kolluk mu?",
    "arka": [
-    "Kamu yararı: bütün idarenin **genel** amacı",
-    "Kamu düzeni: kolluğun **özel** amacı, daha dar"
+    "**Ekonomik kolluk**, çünkü serbestiyi sınırlıyor. Karşı görüş klasik üç unsurla yetinir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k38",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · havai fişek",
+   "b": "b8",
+   "on": "Vali fişeği yasakladı. Bir kaymakam izin verdi, öteki yasağı genişletti. Kim haklı?",
+   "arka": [
+    "**Genişleten**, yerel şart gerektiriyorsa. Alt makam gevşetemez, sıkılaştırabilir."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k6 k7 k8 k9 k10 k11 k12 k13 k14 k15 k16 k17 k18 k19 k20"
 }

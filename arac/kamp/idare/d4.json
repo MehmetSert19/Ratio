@@ -1461,128 +1461,227 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 1 · Soru 1",
-   "b": "b3",
-   "on": "Yıllarca üst kadronun işini yapan memur atanmayı isteyebilir mi?",
-   "arka": [
-    "Kazanılmış hak doğmaz.",
-    "Görevde yükselme sınavı, boş kadro ve nitelik gerekir (kariyer)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k2",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 1 · Soru 2",
+   "id": "k21",
+   "tur": "iskelet",
    "b": "b6",
-   "on": "Mağdur amirin verdiği çıkarma cezasında üç hata?",
-   "arka": [
-    "Mağdur soruşturmacı olamaz.",
-    "Çıkarmayı yüksek disiplin kurulu verir.",
-    "Son savunma alınmamıştır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k3",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 3 · Soru 1",
-   "b": "b3",
-   "on": "Yalnız sözlü puana bakılıp yazılı sınav yok sayılırsa?",
-   "arka": [
-    "Liyakat ilkesiyle tartış.",
-    "Aykırı: yazılı sınavın yok sayılması.",
-    "Uygun: diğer adayların toplam puanı daha yüksek olabilir."
-   ],
-   "hatirla": "İki yön de yaz."
-  },
-  {
-   "id": "k4",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 10 · Soru 1",
-   "b": "b7",
-   "on": "Hangi beraat disiplini bağlar?",
-   "arka": [
-    "Esastan beraat: fiil gerçekleşmemiş.",
-    "Delil yetersizliğinden beraat bağlamaz."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k5",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 11 · Olay 2",
-   "b": "b6",
-   "on": "Tekerrürde neye bakılır?",
-   "arka": [
-    "Fiile; önceki indirimli cezaya değil.",
-    "Aynı fiil 2. kez, farklı fiiller 3. kez: bir üst ceza.",
-    "Takdir yok."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k6",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 9 · metin sorusu",
-   "b": "b7",
-   "on": "Görevden uzaklaştırmanın sayıları?",
-   "arka": [
-    "Soruşturma 10 iş günü içinde açılır (vize cevabında “10 gün”).",
-    "Aylığın 2/3'ü ödenir.",
-    "Disiplinde en çok 3 ay; cezada iki ayda bir inceleme."
-   ],
-   "hatirla": "Ceza değil, tedbir."
-  },
-  {
-   "id": "k7",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 7 · Soru 3",
-   "b": "b5",
-   "on": "Belediye meclisi memura ceza verebilir mi?",
-   "arka": [
-    "Hayır; disiplin amiri değildir.",
-    "Karar yetki yönünden sakattır."
-   ],
-   "hatirla": ""
+   "on": "Disiplin sürecini baştan sona süreleriyle kur.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
   },
   {
    "id": "k8",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart III-03",
+   "tur": "iskelet",
    "b": "b5",
    "on": "Beş cezayı kim verir?",
-   "arka": [
-    "Uyarma, kınama, aylıktan kesme: disiplin amiri.",
-    "Kademe: kurul kararıyla atamaya yetkili amir.",
-    "Çıkarma: yüksek disiplin kurulu."
-   ],
-   "hatirla": "U-K-A-K-Ç"
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Hafiften ağıra",
+    "sol": "Kim verir?",
+    "sag": "Silinir mi?",
+    "sat": [
+     [
+      "Uyarma, kınama",
+      "Disiplin amiri",
+      "5 yıl sonra"
+     ],
+     [
+      "Aylıktan kesme",
+      "Disiplin amiri",
+      "10 yıl sonra"
+     ],
+     [
+      "Kademe durdurma",
+      "Kurul kararıyla atamaya yetkili amir",
+      "10 yıl sonra"
+     ],
+     [
+      "Memurluktan çıkarma",
+      "Yüksek disiplin kurulu",
+      "Silinmez"
+     ]
+    ]
+   }
   },
   {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart III-04",
+   "id": "k22",
+   "tur": "iskelet",
    "b": "b6",
-   "on": "Disiplin zamanaşımı?",
+   "on": "Alt ceza ile tekerrür nerede ayrılır?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b6.0"
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "Beraat geldi. Disiplin cezasını etkiler mi?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "karar",
+    "ad": "Ceza mahkemesi ne dedi?",
+    "adim": [
+     {
+      "s": "Karar bir mahkeme kararı mı?",
+      "e": "devam",
+      "h": "Savcı kararı: kendiliğinden bağlamaz"
+     },
+     {
+      "s": "Fiilin hiç olmadığı mı saptandı?",
+      "e": "Disiplini bağlar",
+      "h": "Delil yetersizliği: bağlamaz"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Memur zarar verdi. Dava kime?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k25",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 ve 2 · aynı olay · soru 1",
+   "b": "b3",
+   "on": "(A) yıllarca yönetmenlik yaptı ama kadrosu yoktu. “Atanmak hakkım” diyor. Haklı mı?",
    "arka": [
-    "Başlama: öğrenmeden 1 ay, çıkarmada 6 ay.",
-    "Ceza verme: fiilden 2 yıl."
+    "**Haksız.** Fiilen çalışmak kazanılmış hak vermez; sınav, boş kadro ve nitelik gerekir (kariyer)."
    ],
    "hatirla": ""
   },
   {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 13",
-   "b": "b6",
-   "on": "Disiplin cezası ne zaman silinir?",
+   "id": "k26",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 ve 2 · aynı olay · soru 2",
+   "b": "b5",
+   "on": "Memur amirine yumruk attı. Soruşturmayı aynı amir yürütüp onu memurluktan çıkardı. Hatalar?",
    "arka": [
-    "Uyarma ve kınama: 5 yıl.",
-    "Aylıktan kesme ve kademe: 10 yıl.",
-    "Çıkarma silinmez."
+    "**Mağdur soruşturamaz**, çıkarmayı yüksek disiplin kurulu verir, son savunma alınmamış."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 3 · olay · soru 1",
+   "b": "b3",
+   "on": "Atamalar yalnız sözlü puanla yapıldı, yazılı yok sayıldı. Hangi ilke, sonuç?",
+   "arka": [
+    "**Liyakat.** Aykırılık yazılının yok sayılması; uygunluk herkese aynı ölçüt. İki yönü de yaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 3 · olay · soru 2",
+   "b": "b7",
+   "on": "Memur “Hepiniz göreceksiniz” diye bağırdı, savcı takipsizlik verdi. Disiplin cezası düşer mi?",
+   "arka": [
+    "**Kendiliğinden düşmez.** Süreçler bağımsızdır.",
+    "Asıl soru, sözün tehdit sayılıp sayılmayacağıdır (tipiklik)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay II · soru 2",
+   "b": "b6",
+   "on": "Memur bugün iki gün gelmedi. Geçen yıl bir gün gelmemiş, aylıktan kesme indirilip kınama verilmişti. Şimdi ne alır?",
+   "arka": [
+    "**Kademe ilerlemesinin durdurulması.** Aynı fiil ikinci kez: bir üst ceza.",
+    "Hesap indirimli cezadan değil fiilin cezasından yapılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay II · soru 3",
+   "b": "b6",
+   "on": "İdare “olumlu geçmişi var ama indirmiyorum” dedi, sonra “tekerrür var ama uygulamıyorum” dedi. Hangisini diyebilir?",
+   "arka": [
+    "**Birincisini.** Alt ceza takdire bağlı, tekerrür zorunludur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 10 · olay · soru 1",
+   "b": "b7",
+   "on": "Memurluktan çıkarılan müdür üç yıl sonra delil yetersizliğinden beraat etti. Göreve döner mi?",
+   "arka": [
+    "**Dönmez.** Yalnız fiilin olmadığını saptayan beraat bağlar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 10 · olay · soru 2",
+   "b": "b6",
+   "on": "Aynı müdür hiç ceza almamıştı. İndirim yapılmaması uygun mu?",
+   "arka": [
+    "**Uygun yönü:** fiil çok ağır, indirim takdire bağlı.",
+    "**Aykırı yönü:** temiz sicil düşünülmeliydi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 9 · metin sorusu 9",
+   "b": "b7",
+   "on": "Görevden uzaklaştırma ceza mı? Maaş ne olur?",
+   "arka": [
+    "**Tedbirdir.** Aylığın 2/3'ü ödenir; disiplinde en çok 3 ay sürer."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k34",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · olay · soru 2",
+   "b": "b5",
+   "on": "Başkan geç kalan personeli gün boyu binaya almadı. Uygun mu?",
+   "arka": [
+    "**Aykırı.** Kanunda böyle bir yaptırım yok; yol disiplin soruşturmasıdır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k35",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · olay · soru 3",
+   "b": "b5",
+   "on": "Belediye meclisi bu personele kınama verdi. Uygun mu?",
+   "arka": [
+    "**Aykırı.** Meclis disiplin amiri değildir.",
+    "Yol: disiplin kuruluna itiraz, idare mahkemesinde dava."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · silinen kayıt",
+   "b": "b4",
+   "on": "Memur görevde kaydını sildi, akşam da arabanı çizdi. İki davayı kime açarsın?",
+   "arka": [
+    "**Kayıt:** idareye (AY 129/5), idare memura döner. **Araba:** memura, adli yargıda."
    ],
    "hatirla": ""
   },
@@ -1591,134 +1690,45 @@
    "tur": "not",
    "kaynak": "İdare son tekrar olayı · kademe durdurma",
    "b": "b5",
-   "on": "Kurul çıkarmayı reddetti; bakan tek başına kademe durdurma verebilir mi?",
+   "on": "Kurul çıkarma teklifini reddetti. Bakan 15 gün içinde tek başına kademe durdurma verdi. Uygun mu?",
    "arka": [
-    "Hayır; disiplin kurulu kararı şart.",
-    "15 günlük süreye uyması yetmez."
+    "**Aykırı.** Disiplin kurulu kararı şarttır."
    ],
    "hatirla": ""
   },
   {
-   "id": "k12",
+   "id": "k9",
    "tur": "not",
-   "kaynak": "Sabah özeti · Konu 11",
-   "b": "b1",
-   "on": "Diğer kamu görevlileri kimlerdir?",
+   "kaynak": "İdare son tekrar · kart III-04",
+   "b": "b6",
+   "on": "Amir kusuru öğrendikten iki ay sonra kınama soruşturması açtı. Geç mi?",
    "arka": [
-    "657'den sözleşmeli personel.",
-    "Özel kanunlu hâkim, savcı, TSK, emniyet, öğretim elemanı."
+    "**Geç.** Bir ay içinde başlamalıydı; ceza verme yetkisi de fiilden 2 yılda biter."
    ],
    "hatirla": ""
   },
   {
-   "id": "k13",
+   "id": "k37",
    "tur": "not",
-   "kaynak": "Sabah özeti · Konu 12",
-   "b": "b4",
-   "on": "Yetki kullanılırken verilen zararda dava kime?",
+   "kaynak": "Ders notu",
+   "b": "b6",
+   "on": "Amir savunma için üç gün verdi. Ceza ayakta kalır mı?",
    "arka": [
-    "İdareye (AY 129/5).",
-    "İdare ağır kusurlu memura rücu eder."
+    "**Kalmaz.** Savunma için en az 7 gün verilir."
    ],
-   "hatirla": "Dava idareye, rücu memura."
+   "hatirla": ""
   },
   {
    "id": "k14",
    "tur": "not",
    "kaynak": "Sabah özeti · Konu 11",
    "b": "b2",
-   "on": "Sözleşmeli personelin feshinde iki sayı?",
+   "on": "Sözleşmeli personel mazeretsiz üç gün üst üste gelmedi. Sözleşme feshedilir mi?",
    "arka": [
-    "Mazeretsiz kesintisiz 3 gün.",
-    "Sözleşme döneminde toplam 10 gün."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 13",
-   "b": "b8",
-   "on": "Memurluk hangi beş hâlde biter?",
-   "arka": [
-    "Şartı taşımama ya da kaybetme.",
-    "Çıkarılma.",
-    "Emeklilik.",
-    "Çekilme.",
-    "Ölüm."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 11, olay",
-   "b": "b5",
-   "tur": "cikmis",
-   "on": "Disiplin cezalarını hafiften ağıra say.",
-   "arka": [
-    "Uyarma, kınama",
-    "Aylıktan kesme",
-    "Kademe ilerlemesinin durdurulması",
-    "Devlet memurluğundan çıkarma"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 1 ve 2, olay",
-   "b": "b5",
-   "tur": "cikmis",
-   "on": "Disiplin cezasının usule uygunluğu için neye bakılır?",
-   "arka": [
-    "Soruşturmacı ve cezayı veren **yetkili** mi?",
-    "**Savunma** alındı mı?",
-    "Fiil ve ceza kanunda yazılı mı?",
-    "**Süreye** uyuldu mu?"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 3, olay",
-   "b": "b7",
-   "tur": "cikmis",
-   "on": "Savcı “soruşturmaya yer yok” dedi. Disiplin cezası düşer mi?",
-   "arka": [
-    "Kendiliğinden düşmez; bu bir mahkeme kararı değildir",
-    "İki süreç bağımsızdır",
-    "Ayrıca **tipikliği** tartış: disiplin fiili gerçekleşmiş mi?"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Alt ceza ve tekerrür",
-   "b": "b6",
-   "tur": "not",
-   "on": "Alt ceza ve tekerrürde idarenin takdiri var mı?",
-   "arka": [
-    "Alt ceza: **takdiri**, gerekçesi denetlenir",
-    "Tekerrür: üst ceza **zorunlu**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Memurluğun ilkeleri",
-   "b": "b3",
-   "tur": "not",
-   "on": "Memurluğun üç ilkesi ve özü?",
-   "arka": [
-    "Sınıflandırma: görevler sınıflara ayrılır",
-    "Kariyer: sınıf içinde en üst dereceye ilerleme",
-    "Liyakat: sınavla en uygun kişinin seçilmesi"
+    "**Feshedilir.** Dönem içinde toplam 10 gün gelmemek de fesih sebebidir."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k1 k2 k3 k4 k5 k6 k7 k10 k12 k13 k15 k16 k17 k18 k19 k20"
 }

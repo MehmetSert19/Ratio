@@ -1511,141 +1511,264 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 11 · Olay 1",
-   "b": "b5",
-   "on": "Büyükşehir ile ilçe belediyesi arasında hiyerarşi var mı?",
-   "arka": [
-    "Hayır; iki ayrı kamu tüzel kişisi.",
-    "Kanunla sınırlı denetim vardır; “vesayet” diyen de puan aldı."
-   ],
-   "hatirla": ""
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Merkezin dışında kimler var?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
   },
   {
-   "id": "k2",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 11 · Olay 1",
-   "b": "b5",
-   "on": "İlçe başkanı bütçe değişikliğine nasıl karşı çıkar?",
-   "arka": [
-    "10 gün içinde Danıştay'a itiraz.",
-    "Danıştay 30 günde karar verir (5216 m. 25)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k3",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 7 · Soru 1",
-   "b": "b3",
-   "on": "Başkan–meclis ilişkisi neden vesayet değildir?",
-   "arka": [
-    "Belediye tek tüzel kişidir.",
-    "Hiyerarşi de yok: emir ilişkisi bulunmaz.",
-    "Meclis karar, başkan yürütme."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k4",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 3 · metin sorusu",
+   "id": "k22",
+   "tur": "iskelet",
    "b": "b2",
-   "on": "Mahalli idarelerin organları?",
-   "arka": [
-    "Belediye: meclis, encümen, başkan.",
-    "İl özel idaresi: il genel meclisi, il encümeni, vali.",
-    "Köy: köy derneği, ihtiyar meclisi, muhtar."
-   ],
-   "hatirla": ""
+   "on": "Mahalli idareleri organlarıyla say.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
   },
   {
-   "id": "k5",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 1 · metin sorusu",
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Başkanın sıfatını kim bitirir, kim geçici uzaklaştırır?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Bu hizmet yerel mi, ulusal mı? Nasıl karar verirsin?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "karar",
+    "ad": "Yerellik testi",
+    "adim": [
+     {
+      "s": "Yararı o çevrede mi kalıyor?",
+      "e": "devam",
+      "h": "Ulusal: merkez görür"
+     },
+     {
+      "s": "O ölçekte örgütlenebilir mi?",
+      "e": "Yerel: mahalli idare görür",
+      "h": "Ulusal: merkez görür"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
    "b": "b7",
-   "on": "Meslek kuruluşunda puan getiren unsurlar?",
+   "on": "Meslek kuruluşunu dernekten ne ayırır?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Oda ve dernek",
+    "sol": "Meslek kuruluşu",
+    "sag": "Dernek",
+    "sat": [
+     [
+      "Kuruluş",
+      "Kanunla",
+      "Üyelerin iradesiyle"
+     ],
+     [
+      "Üyelik",
+      "Zorunlu",
+      "İsteğe bağlı"
+     ],
+     [
+      "Yetki",
+      "Kamu gücü, disiplin cezası",
+      "Kamu gücü yok"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k26",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 3 · metin sorusu 5",
+   "b": "b2",
+   "on": "“Mahalli idareleri ve organlarını sayınız.” Köyde üçüncü organ ne?",
    "arka": [
-    "Kanunla kuruluş, kamu tüzel kişiliği.",
-    "Organların üyelerce seçimi.",
-    "Zorunlu üyelik.",
-    "Meslek disiplini ve ahlakı amacı (AY 135)."
+    "**Köy derneği** (cevap anahtarında köy sandığı da yazılı). Ötekiler muhtar ve ihtiyar heyeti."
    ],
    "hatirla": ""
   },
   {
-   "id": "k6",
-   "tur": "not",
-   "kaynak": "Tekrar soruları · Kısım 1",
-   "b": "b4",
-   "on": "İçişleri Bakanı başkanı ne zaman uzaklaştırabilir?",
+   "id": "k27",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · olay · soru 1",
+   "b": "b3",
+   "on": "Belediye başkanı ile meclis arasında vesayet mi var, hiyerarşi mi?",
    "arka": [
-    "Görevle ilgili suçtan soruşturma ya da kovuşturma açılınca.",
-    "Geçici tedbir; kesin hükme kadar.",
-    "Sıfat sona ermez."
+    "**İkisi de yok.** Tek tüzel kişinin iki organı: meclis karar verir, başkan yürütür."
    ],
    "hatirla": ""
   },
   {
-   "id": "k7",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart II-03",
-   "b": "b4",
-   "on": "Belediye meclisi ne zaman feshedilir?",
+   "id": "k28",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay I · soru 1",
+   "b": "b5",
+   "on": "Büyükşehir, ilçe belediyesinin hiyerarşik üstü mü?",
    "arka": [
-    "Görevini ihmal edip işleri aksatırsa.",
-    "Görevle ilgisiz siyasi karar alırsa.",
-    "İçişleri bildirir, Danıştay karar verir (5393 m. 30)."
+    "**Değil.** İki ayrı tüzel kişi; kanunla sınırlı denetim vardır."
    ],
    "hatirla": ""
   },
   {
-   "id": "k8",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 9",
-   "b": "b4",
-   "on": "Hizmetin ciddi aksadığını kim belirler, sonra ne olur?",
+   "id": "k29",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay I · soru 2",
+   "b": "b5",
+   "on": "Büyükşehir meclisi ilçenin bütçesini %15 kıstı, gerekçe yazmadı. Uygun mu?",
    "arka": [
-    "Sulh hukuk hâkimi, İçişleri talebiyle.",
-    "Başkana makul süre verilir.",
-    "Giderilmezse hizmet validen istenir."
+    "**Yalnız 5216 m. 25'teki sebeplerden birine dayanıyorsa.** Başka sebep aykırıdır."
    ],
    "hatirla": ""
   },
   {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 8",
+   "id": "k30",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 11 · Olay I · soru 3",
+   "b": "b5",
+   "on": "İlçe başkanı bu kısıntıya nasıl karşı çıkar?",
+   "arka": [
+    "**10 gün içinde Danıştay'a itiraz eder.**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · metin sorusu 4",
+   "b": "b7",
+   "on": "Meslek kuruluşu sorusunda hangi beş kelime puan getirir?",
+   "arka": [
+    "**Kanunla kuruluş, kamu tüzel kişisi, zorunlu üyelik, üyelerin seçimi, meslek disiplini** (AY 135)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · kent suyu",
    "b": "b1",
-   "on": "Yerellik ölçütleri?",
+   "on": "Kanun kent suyunu bütünüyle Bakanlığa, şehirlerarası otoyolu belediyelere verdi. Uygun mu?",
    "arka": [
-    "Hizmet yararının yayılma alanı.",
-    "Tamamlayıcı: örgütlenebilirlik."
-   ],
-   "hatirla": "Yarar kalıyor mu?"
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 8",
-   "b": "b1",
-   "on": "İdari özerklik ile siyasi özerklik farkı?",
-   "arka": [
-    "İdari özerklik kanunun tanıdığı yetkiyi serbestçe kullanmaktır.",
-    "Siyasi özerklik değildir."
+    "**İkisi de aykırı.** Su yerel, otoyol ulusal bir ihtiyaçtır (AY 127).",
+    "Karşı görüş: kanun koyucunun takdiri var."
    ],
    "hatirla": ""
   },
   {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 10",
+   "id": "k33",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · meclis kararı",
+   "b": "b3",
+   "on": "Başkan kararı iade etti. 41 üyeli meclis 20 oyla ısrar etti. Karar kesinleşti mi?",
+   "arka": [
+    "**Kesinleşmedi.** Üye tamsayısının salt çoğunluğu, 21 oy gerekir (5393 m. 23)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k34",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · meclis kararı",
+   "b": "b3",
+   "on": "Kesinleşen karar kaymakama gönderilmedi. Yürürlükte mi?",
+   "arka": [
+    "**Değil.** Mülki amire gönderilmeden yürürlüğe girmez. Kaymakam da kararı kendisi iptal edemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k35",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · iki başkan",
+   "b": "b4",
+   "on": "Bakan, ihaleye fesattan soruşturulan başkanı geçici uzaklaştırdı. Uygun mu?",
+   "arka": [
+    "**Uygun.** Suç görevle ilgili, tedbir geçici (AY 127/4)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · iki başkan",
+   "b": "b4",
+   "on": "Bakan, kişisel kavgadan yargılanan başkanın görevine kesin olarak son verdi. Uygun mu?",
+   "arka": [
+    "**İki yönden aykırı:** suç görevle ilgili değil, sıfatı da ancak yargı bitirir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k37",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · çöpler",
+   "b": "b4",
+   "on": "Çöp toplanmıyor, vali doğrudan devreye girdi. Hangi iki kapıyı atladı?",
+   "arka": [
+    "**Sulh hukuk hâkiminin tespiti ve başkana verilecek süre** (5393 m. 57)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k38",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · üniversite",
    "b": "b6",
-   "on": "Anayasa hangi kurumların özerkliğini güvenceye alır?",
+   "on": "Bakan öğretim üyesini görevden uzaklaştırdı. Uygun mu?",
    "arka": [
-    "Üniversite: bilimsel özerklik.",
-    "TRT ve kamu yardımı alan haber ajansları."
+    "**Aykırı.** Yalnız YÖK ya da üniversitenin yetkili organı yapabilir (AY 130)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k39",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · üniversite",
+   "b": "b6",
+   "on": "Rektör dekana sınav sonuçlarını açıklamasını emretti. Dekan “bağımsızım” diyor. Haklı mı?",
+   "arka": [
+    "**Haksız.** Fakültenin tüzel kişiliği yok, rektörlükle hiyerarşi içindedir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k40",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · oda başkanı",
+   "b": "b7",
+   "on": "Oda siyasi bildiri yayımladı, Bakan başkanını görevden aldı. Kim hatalı?",
+   "arka": [
+    "**İkisi de.** Amaç dışı faaliyet yasak, ama görevine ancak mahkeme son verir (AY 135)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k41",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · muhtar",
+   "b": "b5",
+   "on": "Kaymakam muhtara “köy yolunu şuradan geçir” diye emir verdi. Bağlar mı?",
+   "arka": [
+    "**Bağlamaz.** Yol köyün işidir; bağ vesayettir.",
+    "Tebligat gibi merkezin işinde ise muhtara emir verilir."
    ],
    "hatirla": ""
   },
@@ -1654,118 +1777,23 @@
    "tur": "not",
    "kaynak": "İdare son tekrar · kart II-06",
    "b": "b6",
-   "on": "Devlet okulunun tüzel kişiliği var mı?",
+   "on": "Devlet lisesinin müdürü Bakanlıktan ayrı bir tüzel kişiliğe mi bağlı?",
    "arka": [
-    "Yok; bakanlığın taşra teşkilatındadır.",
-    "İlişki hiyerarşidir."
+    "**Hayır.** Okulun tüzel kişiliği yok, bakanlığın taşra teşkilatındadır."
    ],
    "hatirla": ""
   },
   {
-   "id": "k13",
+   "id": "k7",
    "tur": "not",
-   "kaynak": "Sabah özeti · Konu 9",
-   "b": "b5",
-   "on": "Köyü kim kurar, köy derneği nedir?",
-   "arka": [
-    "İçişleri Bakanlığının idari kararıyla kurulur.",
-    "Köy derneği bütün seçmenlerdir; doğrudan demokrasi örneği."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Çıkmış vize 3 · teşkilat",
-   "b": "b2",
-   "on": "Mahallî idareleri organlarıyla sayınız.",
-   "arka": [
-    "Belediye: meclis, encümen, başkan",
-    "İl özel idaresi: vali, il genel meclisi, il encümeni",
-    "Köy: muhtar, ihtiyar heyeti, köy derneği (kaynak cevabında köy sandığı)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Çıkmış vize 7 · teşkilat",
-   "b": "b3",
-   "on": "Belediye meclisi ile başkanı arasında vesayet ya da hiyerarşi var mıdır?",
-   "arka": [
-    "Vesayet yok: belediye tek tüzel kişidir",
-    "Hiyerarşi yok: biri diğerine emir verip kararını iptal edemez",
-    "Meclis karar, başkan yürütme organıdır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · Mahalli idare",
-   "b": "b1",
-   "tur": "not",
-   "on": "Yerinden yönetimin üç öğesi?",
-   "arka": [
-    "Tüzel kişilik",
-    "Organlarını seçme hakkı",
-    "Organların **karar yetkisi**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kamu kurumları",
-   "b": "b6",
-   "tur": "not",
-   "on": "Yer ve hizmet bakımından yerinden yönetimin farkı?",
-   "arka": [
-    "Yer: özerklik **halka** tanınır, organı seçmen seçer",
-    "Hizmet: özerklik **hizmete** yöneliktir, uzmanlık öndedir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Meslek kuruluşu",
-   "b": "b7",
-   "tur": "not",
-   "on": "Meslek kuruluşu neden dernek değildir?",
-   "arka": [
-    "**Kanunla** kurulur",
-    "Üyelik zorunludur",
-    "Kamu gücü kullanır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Boşalan başkanlık",
+   "kaynak": "İdare son tekrar · kart II-03",
    "b": "b4",
-   "tur": "not",
-   "on": "Başkanlık boşalırsa ne olur?",
+   "on": "Belediye meclisi görev dışı siyasi karar aldı, işler durdu. Kim fesheder?",
    "arka": [
-    "Vali meclisi **10 gün** içinde toplar",
-    "Meclis yeni başkanı seçer",
-    "Uzaklaştırma ya da tutuklulukta **başkan vekili** seçilir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Köy",
-   "b": "b5",
-   "tur": "not",
-   "on": "Muhtarın iki sıfatı?",
-   "arka": [
-    "Köyün başı ve yürütme organı",
-    "Merkezin köydeki görevlisi"
+    "**Danıştay**, İçişleri Bakanlığının bildirmesiyle (5393 m. 30)."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k1 k2 k3 k4 k5 k6 k8 k9 k10 k11 k13 k14 k15 k16 k17 k18 k19 k20"
 }

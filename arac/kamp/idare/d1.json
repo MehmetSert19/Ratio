@@ -1774,28 +1774,70 @@
  ],
  "kartlar": [
   {
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "İdareyi tek parça tutan dört direk ne?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "İki idare arasındaki bağ: hiyerarşi mi, vesayet mi?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b7.0"
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Kararname hangi alana girer, hangisine giremez?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "Aykırı emir aldın. Adım adım ne yaparsın?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b6.0"
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Belediye yeni bir araç kurmak istiyor. Hangi sorular?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b3.0"
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay 1 (26.10.2026) · Soru 1",
    "b": "b8",
-   "on": "Cumhurbaşkanı ile büyükşehir belediyesi arasındaki bağ nedir?",
+   "on": "Cumhurbaşkanlığı genelge çıkardı, büyükşehir belediyesi ihaleyi iptal etti. Aralarındaki bağ ne?",
    "arka": [
-    "İdari vesayet; hiyerarşi değil.",
-    "CB başkent teşkilatının tepesinde; belediye ayrı kamu tüzel kişisi.",
-    "Dayanak: AY 127/5, 5216 s. K."
+    "**İdari vesayet.** Belediye ayrı kamu tüzel kişisidir (AY 127/5), genelge ona emir olmaz."
    ],
-   "hatirla": "Amiri yok, vasisi var."
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay 1 (26.10.2026) · Soru 2",
    "b": "b8",
-   "on": "Genelge üzerine belediyenin ihaleyi iptali neden hukuka uygun?",
+   "on": "O hâlde iptal neden hukuka uygun?",
    "arka": [
-    "Yetkiyi genelge değil 4734 m. 39–40 veriyor.",
-    "Araç şartı alımla ilgisiz, verimlilik ilkesine (m. 5) aykırı.",
-    "Sözleşme yok, kazanılmış hak yok."
+    "**Kararı belediyenin kendi ihale yetkilisi verdi** (4734 m. 39, 40).",
+    "Araç şartı alımla ilgisizdi (m. 5); sözleşme olmadığından kazanılmış hak yok."
    ],
    "hatirla": ""
   },
@@ -1806,8 +1848,7 @@
    "b": "b8",
    "on": "İhaleyi bakanlık doğrudan iptal etseydi?",
    "arka": [
-    "Yetki yönünden sakat olurdu.",
-    "Vesayet makamı belediyenin yerine geçip karar alamaz."
+    "**Hukuka aykırı:** vesayet makamı belediyenin yerine geçemez. Yetki yönünden sakat."
    ],
    "hatirla": ""
   },
@@ -1816,224 +1857,172 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay 2 (16.11.2026) · Soru 1",
    "b": "b3",
-   "on": "Belediye yönetmelikle döner sermaye kurabilir mi?",
+   "on": "Belediye “her türlü faaliyet” hükmüne dayanıp yönetmelikle döner sermaye kurdu. Olur mu?",
    "arka": [
-    "Hayır; kanun gerekir.",
-    "Yıllık bütçe ilkesine istisnadır (AY 161; 5018 m. 13).",
-    "5393 m. 15/a alan açar, araç yaratmaz; araçlar m. 70 ve 71."
+    "**Hukuka aykırı.** Döner sermaye yıllık bütçeye istisnadır, kanun ister.",
+    "5393 m. 15/a faaliyet alanı açar, mali araç vermez."
    ],
-   "hatirla": "Görev ≠ araç."
+   "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay 2 (16.11.2026) · Soru 2",
    "b": "b3",
-   "on": "Döner sermaye geliri hastanelere ayrılırsa sonuç değişir mi?",
+   "on": "Geliri hastanelere gidecekti. Sonuç değişir mi?",
    "arka": [
-    "Değişmez, aykırılık genişler.",
-    "Görev ve amaç uygun, araç dayanaksız.",
-    "Gelir belirli gidere tahsis edilemez."
+    "**Değişmez.** Amaç iyi ama dayanak yok; gelir belirli gidere de bağlanamaz (5018 m. 13)."
    ],
    "hatirla": ""
   },
   {
-   "id": "k6",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 2 · metin sorusu",
-   "b": "b1",
-   "on": "Kanuni idare ilkesinin üç puanlık özü?",
+   "id": "k26",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay II · soru 3",
+   "b": "b6",
+   "on": "Bakanlık kendi il müdürlüğüne “denetimi artır” yazdı. Bunun için kanun hükmü gerekir mi?",
    "arka": [
-    "Kuruluş kanunla.",
-    "Görevler kanunla.",
-    "Yetkisizlik asıldır; her işlem dayanak ister."
+    "**Gerekmez.** Aynı tüzel kişi içinde hiyerarşi vardır, emir uygun."
    ],
    "hatirla": ""
   },
   {
-   "id": "k7",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 8 · metin sorusu",
-   "b": "b2",
-   "on": "CBK hangi üç alana giremez?",
+   "id": "k27",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 6 · Olay II · soru 5",
+   "b": "b7",
+   "on": "Belediye yetkisi olmayan bir denetime başladı, Bakanlık “dur” dedi. Durdurma uygun mu?",
    "arka": [
-    "Temel, kişi ve siyasi haklar.",
-    "Münhasıran kanunla düzenlenecek konular.",
-    "Kanunda açıkça düzenlenen konular."
+    "**Aykırı.** Kanunda yazmayan vesayet yetkisi kullanılamaz (AY 127/5).",
+    "Belediye yetkisiz olsa da Bakanlık bildirir ya da dava açar."
    ],
-   "hatirla": "104/17"
+   "hatirla": ""
   },
   {
-   "id": "k8",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 1 · metin sorusu",
+   "id": "k28",
+   "tur": "okul",
+   "kaynak": "Okul ek pratiği · Olay 2 · soru 3",
+   "b": "b3",
+   "on": "EPDK, bayi ile dağıtıcının kâr payını kendi kararıyla belirledi. Kanunda böyle bir yetki yok. Tartış.",
+   "arka": [
+    "**Aykırı yönü:** sözleşme serbestisi, açık yetki yok; düzenleme kanunun altındadır.",
+    "**Uygun yönü:** gözetim yetkisi ve hakkaniyet. İkisini de yaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · bakan ve müdür",
+   "b": "b6",
+   "on": "Bakan astına emir verdi, işlemini kaldırdı, sonunda onun yerine izni imzaladı. Hangisi fazla?",
+   "arka": [
+    "**Yerine imza atmak:** üst astın yerine geçemez. Emir ve kaldırma uygundur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · iki yazılı emir",
+   "b": "b6",
+   "on": "Müdür yazıyla hem usulsüz ödeme hem sahte tutanak emretti. Memur ikisini de yaptı. Sorumlu mu?",
+   "arka": [
+    "**Ödemede değil** (AY 137/1), **sahte tutanakta evet:** suç olan emir hiç yapılmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · kütüphanenin yeri",
+   "b": "b6",
+   "on": "Mahkeme “kütüphanenin yeri kötü seçilmiş” diye kararı iptal etti. Uygun mu?",
+   "arka": [
+    "**Aykırı.** Mahkeme yerindelik denetimi yapamaz (AY 125/4).",
+    "Vali ise kendi il müdürünün kararını yerindelikten kaldırabilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · kentle protokol",
+   "b": "b7",
+   "on": "Kanun Bakanlığa yalnız “izin” yetkisi vermiş. Bakanlık belediye adına protokol imzaladı. Olur mu?",
+   "arka": [
+    "**Aykırı.** Belediyenin yerine geçemez. İzin almadan imzalayan belediye de aykırı davranır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · yönetmelikle tüzel kişilik",
    "b": "b4",
-   "on": "Bir kuruluşun kamu tüzel kişisi olduğunu nasıl anlarsın?",
+   "on": "Bakanlık yönetmelikle yeni bir kamu tüzel kişisi kurdu ve zorunlu katılım payı koydu. Sonuç?",
    "arka": [
-    "Önce kanun ya da CBK'daki açık hükme bakarsın.",
-    "Yoksa ölçütler: kurulma, kamu yararı, kamu hizmeti, denetim türü, kamu alacağı, kamu gücü, kamu malı, personel."
+    "**İkisi de aykırı.** Tüzel kişilik kanun ya da CBK ile (AY 123), mali yük yalnız kanunla."
    ],
    "hatirla": ""
   },
   {
-   "id": "k9",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 3 · metin sorusu",
-   "b": "b6",
-   "on": "İdarenin bütünlüğü nedir, araçları nelerdir?",
-   "arka": [
-    "Bütün teşkilat aynı amaca, kamu yararına yönelir; kaynağı tek Anayasadır.",
-    "Araçlar: hiyerarşik denetim ve idari vesayet."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 2 · metin sorusu",
-   "b": "b7",
-   "on": "İdari vesayet tanımında aranan üç unsur?",
-   "arka": [
-    "İdarenin bütünlüğü.",
-    "İki ayrı tüzel kişi.",
-    "Kanunda açıkça öngörülen istisnai yetki."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart I-03",
-   "b": "b6",
-   "on": "Üst, aykırı emri yazıyla tekrarladı. Ast ne yapar?",
-   "arka": [
-    "Yerine getirir; sorumluluk üsttedir (AY 137).",
-    "Emir suçsa hiçbir suretle yapmaz."
-   ],
-   "hatirla": "Bildir, yazılı gelirse yap; suçsa asla."
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart I-06",
-   "b": "b7",
-   "on": "Vesayet makamı ne zaman yerine geçebilir?",
-   "arka": [
-    "Kural olarak geçemez.",
-    "Görev hiç ya da kanuna uygun yapılmıyorsa,",
-    "kamu yararı zorunlu kılıyorsa ve kanunda açıkça gösterilmişse."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart I-02",
-   "b": "b5",
-   "on": "Bakanlığın ayrı tüzel kişiliği var mı?",
-   "arka": [
-    "Hayır; Devlet tüzel kişiliğini temsil eder.",
-    "Yine de vesayet dahil bütün yetkileri kullanır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 2",
-   "b": "b5",
-   "on": "Sayıştay, MGK ve DDK ne yapar?",
-   "arka": [
-    "Sayıştay: TBMM adına gelir, gider, mal denetimi.",
-    "MGK: tavsiye niteliğinde görüş.",
-    "DDK: yargı organları hariç kamu kurumlarında inceleme ve denetleme."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Çıkmış vize · teşkilat",
-   "b": "b6",
-   "on": "İdarenin bütünlüğünü sağlayan iki araç hangileridir?",
-   "arka": [
-    "Hiyerarşik denetim: aynı tüzel kişi içinde",
-    "İdari vesayet denetimi: ayrı tüzel kişiler arasında",
-    "Vizede amacı yazmak yetmez; araçlar adıyla sayılır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 3, metin sorusu",
-   "b": "b1",
-   "tur": "cikmis",
-   "on": "İdare hukukunun özelliklerinden beşini say.",
-   "arka": [
-    "Özerk ve **içtihadi**",
-    "Kodifiye edilmemiş, yeni bir dal",
-    "Kanunilik ilkesine tabi",
-    "Adli yargıdan ayrı yargılama"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 2, metin sorusu",
-   "b": "b6",
-   "tur": "cikmis",
-   "on": "Takdir yetkisi nedir, yerindeliği kim denetler?",
-   "arka": [
-    "Hukuka uygun seçenekler arasında seçme serbestisi; keyfîlik değil",
-    "Yerindeliği **idare** belirler",
-    "Yargı yerindelik denetimi yapamaz (AY 125)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · OHAL CBK'sı",
+   "id": "k34",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · dört maddeli kararname",
    "b": "b2",
-   "tur": "not",
-   "on": "OHAL CBK'sı olağan CBK'dan nasıl ayrılır?",
+   "on": "Kararnamenin bir maddesi bakanlık birimi kuruyor, öteki dernek kurmayı izne bağlıyor. Hangisi geçerli?",
    "arka": [
-    "104/17 sınırlarına tabi değildir, kanun hükmündedir",
-    "Aynı gün TBMM onayına sunulur",
-    "**3 ayda** görüşülmezse kendiliğinden kalkar"
+    "**Bakanlık birimi** (AY 106). Dernek hürriyeti kişi hakkıdır, kararname giremez."
    ],
    "hatirla": ""
   },
   {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · İdari vesayet",
-   "b": "b7",
-   "tur": "not",
-   "on": "AY 127'ye göre vesayetin dört amacı?",
+   "id": "k35",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2 · metin sorusu 3",
+   "b": "b1",
+   "on": "“Kanuni idare ilkesini açıklayınız.” Üç puanlık cevap?",
    "arka": [
-    "İdarenin bütünlüğüne uygunluk",
-    "Kamu görevlerinde birlik",
-    "Toplum yararı",
-    "Mahalli ihtiyacın gereği gibi karşılanması"
+    "**Kuruluş kanunla, görev kanunla, yetkisizlik asıl.**"
    ],
    "hatirla": ""
   },
   {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Hiyerarşi",
+   "id": "k36",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 2 · metin sorusu 5",
    "b": "b6",
-   "tur": "not",
-   "on": "Hiyerarşik üst, kanunda yazmasa da neler yapabilir?",
+   "on": "“Takdir yetkisini yerindelikle bağlayarak açıklayınız.” Ne yazarsın?",
    "arka": [
-    "Emir ve talimat verir",
-    "Astın işlemini düzeltir, değiştirir, iptal eder",
-    "Ama atama ve disiplin cezası için **kanun** gerekir"
+    "Hukuka uygun seçenekler arasında **seçme serbestisi**; keyfîlik değil.",
+    "Yerindelik: olayı değerlendirme, zamanı seçme, harekete geçip geçmeme. Bunu idare belirler."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k37",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · metin sorusu 3",
+   "b": "b4",
+   "on": "Kanun susuyor. Bir kuruluşun kamu tüzel kişisi olduğunu hangi ipuçlarından anlarsın?",
+   "arka": [
+    "**Kim kurdu, kamu yararı, kamu hizmeti, nasıl denetleniyor?**",
+    "Ayrıca kamu gücü, kamu malı, kamu personeli, amme alacağı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k38",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 3 · metin sorusu 4",
+   "b": "b7",
+   "on": "“İdarenin bütünlüğü” sorusunda yalnız amacı yazdın. Ne eksik kaldı?",
+   "arka": [
+    "**İki araç:** hiyerarşi ve idari vesayet."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k6 k7 k8 k9 k10 k11 k12 k13 k14 k15 k16 k17 k18 k19 k20"
 }

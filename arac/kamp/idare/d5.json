@@ -1655,28 +1655,178 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 3 · Olay 3 (23.11.2026) · Soru 1",
-   "b": "b5",
-   "on": "Numara Taşınabilirliği olayında hangi üç faaliyet var?",
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Önündeki şey mal mı, hizmet mi? İki dalı kur.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Bu mal hangi tür?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "Kamunun elindeki mal",
+    "kok": "Mal",
+    "dal": [
+     {
+      "b": "Orta malı",
+      "x": "Halk doğrudan kullanır",
+      "alt": [
+       "Yol",
+       "Park",
+       "Mezarlık"
+      ]
+     },
+     {
+      "b": "Hizmet malı",
+      "x": "Hizmetin ayrılmaz parçası",
+      "alt": [
+       "Hastane",
+       "Üniversite",
+       "Liman"
+      ]
+     },
+     {
+      "b": "Sahipsiz mal",
+      "x": "Devletin hüküm ve tasarrufunda",
+      "alt": [
+       "Dağ",
+       "Orman",
+       "Kıyı"
+      ]
+     },
+     {
+      "b": "Özel mal",
+      "x": "Gelir amaçlı, genelde özel hukuk",
+      "alt": [
+       "Kiralık dükkân"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Yoldan geçmek ile kaldırıma büfe koymak nerede ayrılır?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "Hizmet hangi usulle görülüyor? Soruları sırala.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b6.0"
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b8",
+   "on": "İmtiyazcının dengesi bozuldu. Hangi kuram, ne kadar para?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b8.0"
+  },
+  {
+   "id": "k26",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 4 · olay · soru 1",
+   "b": "b6",
+   "on": "EGO, otobüs hattını 49 yıllığına şirkete bıraktı; kâr da zarar da şirketin. Faaliyet ve usul?",
    "arka": [
-    "İmtiyazla kamu hizmeti: mobil haberleşme.",
-    "Düzenleme (ekonomik kolluk): yönetmelik.",
-    "Kıt kaynak tahsisi: numara aralığı."
+    "**Kamu hizmeti, imtiyaz.** İşaretleri: uzun süre, anonim şirket, ücret yolcudan."
    ],
    "hatirla": ""
   },
   {
-   "id": "k2",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 3 · Olay 3 (23.11.2026) · Soru 2",
+   "id": "k27",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 4 · olay · soru 2",
    "b": "b8",
-   "on": "25 yıllık haberleşme sözleşmesinin niteliği?",
+   "on": "Bakanlığın metro inşaatı yüzünden hattın geliri düştü. Şirket idareden ne ister?",
    "arka": [
-    "Kamu hizmeti imtiyaz sözleşmesi.",
-    "İdare taraf, konu kamu hizmeti, üstün hüküm.",
-    "Kurma-işletme ve risk X'te."
+    "**Öngörülemezlik:** zararın hizmeti sürdürmeye yetecek kısmı.",
+    "İdarenin eylemi olmaz, Bakanlık sözleşmenin tarafı değil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 4 · olay · soru 3",
+   "b": "b4",
+   "on": "Otobüs yolu, büfe kaldırımı hangi biçimde kullanıyor?",
+   "arka": [
+    "**Otobüs genel yararlanma, büfe özel-istisnai yararlanma.**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 10 · metin sorusu 3",
+   "b": "b4",
+   "on": "Pazar yerindeki tezgâh ile kaldırımdaki büfe aynı tür mü?",
+   "arka": [
+    "**Değil.** Tezgâh özel-kural (yer zaten bunun için), büfe özel-istisnai.",
+    "İkisi de izinli, bedelli, geçici."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k30",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 7 · soru 4",
+   "b": "b7",
+   "on": "Süreklilik ilkesi her hizmetin 7/24 olması mı?",
+   "arka": [
+    "**Hayır.** Hizmetin niteliğine uygun kesintisizliktir: acil servis ile müze farklıdır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · soru 9",
+   "b": "b7",
+   "on": "İdare sözleşme sürerken yeni teknoloji istiyor, şirket “kazanılmış hakkım” diyor. Haklı mı?",
+   "arka": [
+    "**Haksız.** Uyarlama ilkesi: idare hizmeti tek yanlı değiştirir. Şirket mali denge ister."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize 1 · metin sorusu 8",
+   "b": "b5",
+   "on": "Bir faaliyetin kamu hizmeti olduğunu hangi üç işaretle yazarsın?",
+   "arka": [
+    "**Ortak ve genel ihtiyaç, kamu yararı, idarenin yürütmesi ya da denetimi.** Kuruluşu kanunla olur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k1",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay 3 (23.11.2026) · Soru 1",
+   "b": "b5",
+   "on": "Mobil hat işletmek, numara taşıma yönetmeliği, numara dağıtmak: üç faaliyetin adı?",
+   "arka": [
+    "**Kamu hizmeti, düzenleme, kıt kaynak tahsisi.**"
    ],
    "hatirla": ""
   },
@@ -1685,23 +1835,10 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay 3 (23.11.2026) · Soru 3",
    "b": "b8",
-   "on": "X'in davası nasıl biter?",
+   "on": "Operatör “numaralarımın değeri yok oldu” deyip yönetmeliğin iptalini ve tazminat istiyor. Sonuç?",
    "arka": [
-    "İptal: büyük olasılıkla ret.",
-    "Mali denge: X'e özgü olağanüstü zarar ispatlanırsa kısmen."
-   ],
-   "hatirla": "Statü değişir, para dengelenir."
-  },
-  {
-   "id": "k4",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 4 · Olay 4 (07.12.2026)",
-   "b": "b5",
-   "on": "Özel şirketin bakım merkezi neden kamu hizmetidir?",
-   "arka": [
-    "Kanuni dayanak: 2828 ek m. 7.",
-    "Genel ve sürekli ihtiyaç; gidere kamu katkısı.",
-    "Açılış, denetim, kapatma Bakanlıkta."
+    "**İptal büyük olasılıkla ret:** hizmet değişkendir, numara kullanım hakkıdır.",
+    "Tazminat ancak özel ve olağanüstü zararda, kısmen."
    ],
    "hatirla": ""
   },
@@ -1710,11 +1847,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay 4 (07.12.2026)",
    "b": "b6",
-   "on": "Bakım merkezinin görülüş usulü neden ruhsat?",
+   "on": "Şirket başvurup izin aldı, bakım merkezi açtı. Personel eksilince Bakanlık kapattı. Usul ne, uygun mu?",
    "arka": [
-    "Başvuru üzerine tek taraflı izin.",
-    "Sözleşme ve tekel yok.",
-    "Kazanılmış hak doğmaz; şart kalkınca geri alınır."
+    "**Ruhsat, uygun.** Kazanılmış hak vermez; şart kalkınca geri alınır."
    ],
    "hatirla": ""
   },
@@ -1723,10 +1858,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay 5 (07.12.2026) · Soru 1",
    "b": "b6",
-   "on": "ASKİ'nin faaliyeti ve usulü?",
+   "on": "Belediyenin su idaresi suyu kendi personeliyle dağıtıyor. Usul?",
    "arka": [
-    "Kamu hizmeti, emanet usulü.",
-    "Kendi personeli, malı, bütçesi."
+    "**Emanet.**"
    ],
    "hatirla": ""
   },
@@ -1735,11 +1869,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay 5 (07.12.2026) · Soru 2",
    "b": "b7",
-   "on": "Su tarifesindeki farklar eşitliğe aykırı mı?",
+   "on": "Su şehit ailesine ucuz, fabrikaya pahalı. Eşitliğe aykırı mı?",
    "arka": [
-    "Hayır; objektif ölçüt var.",
-    "Şehit, gazi, engelli: AY 10. Sosyal yardım: sosyal devlet.",
-    "Öğrenci evi tartışmalı, baskın görüş uygun."
+    "**Değil**, ölçüt objektif. Öğrenci evi tarifesi tartışmalı."
    ],
    "hatirla": ""
   },
@@ -1748,166 +1880,57 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay 5 (07.12.2026) · Soru 3",
    "b": "b7",
-   "on": "Su kesintisi, eski cihaz, kaçak faturası: hangi ilke?",
+   "on": "Su günlerce kesildi; kaçak suyun bedeli de herkese yansıtıldı. Hangi ilkeler?",
    "arka": [
-    "Kesinti: süreklilik ihlali, hizmet kusuru.",
-    "Cihaz: uyarlama; yöntem istenemez.",
-    "Kaçak faturası: kanuni dayanak yok, iade."
-   ],
-   "hatirla": "Sürekliliği iste, yöntemi isteme."
-  },
-  {
-   "id": "k9",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 1 · metin sorusu",
-   "b": "b4",
-   "on": "Özel yararlanmanın özellikleri ve iki türü?",
-   "arka": [
-    "Tekelci, izinli, bedelli, geçici; kazanılmış hak yok.",
-    "Özel-kural: pazar yeri.",
-    "Özel-istisnai: kaldırımdaki büfe."
+    "**Kesinti sürekliliğe aykırı.** Kaçağın faturaya yansıması kanuni dayanaksız."
    ],
    "hatirla": ""
   },
   {
-   "id": "k10",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 3 · metin sorusu",
-   "b": "b4",
-   "on": "Genel yararlanma nedir?",
-   "arka": [
-    "Tahsis içinde, izinsiz, serbest yararlanma.",
-    "Kural olarak karşılıksız ve eşit."
-   ],
-   "hatirla": "Özelin tersi."
-  },
-  {
-   "id": "k11",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 11 · metin sorusu",
-   "b": "b2",
-   "on": "Kamu mallarının türlerini say.",
-   "arka": [
-    "Önce: kamunun özel malları / kamu hukukuna tabi mallar.",
-    "Orta: park. Hizmet: hastane. Sahipsiz: dağ."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize 4 · Soru 2",
+   "id": "k33",
+   "tur": "okul",
+   "kaynak": "Okul ek pratiği · Olay 3 · soru 3",
    "b": "b8",
-   "on": "Taraf olmayan Bakanlık imtiyazcının dengesini bozdu. Hangi kuram?",
+   "on": "Santral işini Enerji Bakanlığı verdi, başka idare durdurdu. Şirketin avukatı hangi kuramı seçer?",
    "arka": [
-    "Öngörülemezlik; idarenin eylemi değil.",
-    "Zarar tam değil, hizmetin devamına yetecek kadar karşılanır."
+    "**İdarenin eylemi**, çünkü tam tazmin getirir; “idare bütündür” der.",
+    "Karşı taraf öngörülemezliği savunur: kısmi."
    ],
    "hatirla": ""
   },
   {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "İdare son tekrar olayı · tarihî kışla",
-   "b": "b1",
-   "on": "Resmî tahsis yok ama bina yıllardır fakülte. Kamu malı mı?",
+   "id": "k34",
+   "tur": "okul",
+   "kaynak": "Okul ek pratiği · Olay 3 · soru 4",
+   "b": "b8",
+   "on": "Santrali şirket kendisi çürüttü, sonra tazminat istedi. Kazanır mı?",
    "arka": [
-    "Evet; istikrar kazanmış fiili tahsis yeter.",
-    "Türü hizmet malıdır."
+    "**Kazanamaz**, kendi kusuruna dayanamaz. İdare de haklı olarak feshedebilirdi."
    ],
    "hatirla": ""
   },
   {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 14",
+   "id": "k35",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · haciz",
    "b": "b3",
-   "on": "Kamu malı hangi dört işleme kapalıdır?",
+   "on": "Alacaklı, belediyenin kütüphanesini ve kiralık dükkânını haczettirmek istiyor. Hangisi olur?",
    "arka": [
-    "Devir.",
-    "Haciz.",
-    "Zamanaşımıyla kazanma.",
-    "Sınırlı ayni hak."
+    "**Dükkân** (özel mal). Kütüphane tahsisli, haczedilemez."
    ],
    "hatirla": ""
   },
   {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Tekrar soruları · Kısım 3",
+   "id": "k36",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · haciz",
    "b": "b3",
-   "on": "Belediyenin kiraya verdiği dükkân haczedilebilir mi?",
+   "on": "(Y) belediyenin boş dükkânını otuz yıldır kullanıyor. Zamanaşımıyla kazanır mı?",
    "arka": [
-    "Evet, kanunda açık yasak yoksa.",
-    "Gelir amaçlıdır: kamunun özel malı."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "tur": "not",
-   "kaynak": "İdare son tekrar · kart IV-05",
-   "b": "b3",
-   "on": "Hizmet malının tahsisi değişirse?",
-   "arka": [
-    "Kamunun özel malı olur.",
-    "Kural: yetki ve şekilde paralellik."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 1, metin sorusu",
-   "b": "b5",
-   "tur": "cikmis",
-   "on": "Kamu hizmetinin tanımında puan alan üç unsur?",
-   "arka": [
-    "Ortak ve genel ihtiyacın karşılanması",
-    "Kamu yararı",
-    "İdarece ya da **idarenin denetiminde** görülme"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 11, metin sorusu",
-   "b": "b5",
-   "tur": "cikmis",
-   "on": "Kamu hizmeti nasıl kurulur?",
-   "arka": [
-    "**Kanunla**",
-    "Var olan kamu tüzel kişisine görev verilir ya da yeni hizmet kurulur"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 6, metin sorusu",
-   "b": "b7",
-   "tur": "cikmis",
-   "on": "Süreklilik ilkesi 7/24 hizmet mi demektir, iki sonucu nedir?",
-   "arka": [
-    "Hayır: hizmetin **niteliğine uygun** kesintisizlik",
-    "Memura grev yasağı",
-    "Zorunlu kamu malının haczedilememesi"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Çıkmış · Vize 3, metin sorusu",
-   "b": "b4",
-   "tur": "cikmis",
-   "on": "Genel yararlanma ile özel yararlanma dört ölçütte?",
-   "arka": [
-    "Genel: herkes; serbest; karşılıksız; süresiz",
-    "Özel: tekelci; izinli; bedelli; geçici"
+    "**Kazanamaz.** Kamunun özel malı da zamanaşımıyla kazanılmaz."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k2 k4 k9 k10 k11 k12 k13 k14 k15 k16 k17 k18 k19 k20"
 }
