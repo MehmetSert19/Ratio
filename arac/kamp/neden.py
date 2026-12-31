@@ -45,7 +45,7 @@ def main():
                     y = f'{k}/{i + 1}'
                     if re.match(r'\.( |\n|$)', x):
                         eski = q['n'][i].split('\n')[0]
-                        if i != q['a'] and re.match(r'Doğru( ifade)?:', eski): eski = 'Bu cümle doğru:' + eski.split(':', 1)[1]
+                        if i != q['a']: eski = re.sub(r'^Doğru( ifade)?(?=[:.,])', 'Bu cümle doğru', eski)
                         x = eski + x[1:]; L[i] = (e, x); kal = True
                     else: kal = False
                     if re.search(r'\b[A-E] şıkkı|\b[A-E] seçeneği|—', x): H.append(y + ': şık harfi ya da uzun çizgi')
