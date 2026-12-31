@@ -2197,27 +2197,117 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 2 · Olay 3 (25.11.2026)",
+   "id": "k30",
+   "tur": "iskelet",
    "b": "b3",
-   "on": "Tüzükte çıkarma sebebi yok; kürk alan ünlü üye yaban hayvanları derneğinden çıkarılıyor. Dava nasıl biter?",
+   "on": "Önüne olay geldi. Hâkim hangi soruları hangi sırayla sorar?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k31",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Boşluğun türleri neler?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "Kanunda cevap yok ya da eksik",
+    "kok": "Boşluk",
+    "dal": [
+     {
+      "b": "Açık (gerçek) boşluk",
+      "x": "Hiç hüküm yok",
+      "alt": [
+       "Tereke cenaze masrafına yetmiyor"
+      ]
+     },
+     {
+      "b": "Örtülü (gerçek olmayan) boşluk",
+      "x": "Hüküm var ama uygulanması tatmin etmiyor"
+     },
+     {
+      "b": "Hüküm içi boşluk",
+      "x": "Kanun bilerek hâkime ya da örfe bırakmış",
+      "alt": [
+       "Haklı sebep",
+       "Yöresel âdet"
+      ]
+     },
+     {
+      "b": "Bilinçli susma",
+      "x": "Boşluk değil",
+      "alt": [
+       "Hüküm zıt anlamıyla uygulanır"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "k32",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Kanun boşluğu ile hukuk boşluğu nerede ayrılır?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k33",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "Hukuk yaratma ile takdir yetkisini satır satır ayır.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b6.0"
+  },
+  {
+   "id": "k34",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "İki kanun çatışırsa hangisi uygulanır?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k35",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 2",
+   "b": "b3",
+   "on": "Tüzükte çıkarma sebebi yazmıyor. Yaban hayvanları derneği, kürk alışverişi yapan üyesini çıkardı. Üyenin iptal davası ne olur?",
    "arka": [
-    "İptal davası reddedilir.",
-    "TMK 67/III: tüzük susarsa haklı sebep.",
-    "Hâkim TMK 4 ile hakkaniyete göre tartar; amaçla çelişki haklı sebeptir."
+    "**Dava reddedilir.** Haklı sebep vardır.",
+    "Tüzük susarsa üye ancak haklı sebeple çıkarılır (TMK 67/III); hâkim bunu TMK 4'e göre tartar."
    ],
-   "hatirla": "67/III + 4"
+   "hatirla": "",
+   "semaR": "p:p2_01"
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay 3 (25.11.2026)",
    "b": "b3",
-   "on": "TMK 67/III hukuk kuralı olarak hangi çeşittir?",
+   "on": "Aynı olayda hâkim boşluk mu dolduruyor, takdir mi kullanıyor?",
    "arka": [
-    "Tamamlayıcı (yedek): tüzük susunca uygulanır.",
-    "Takdir yetkisi veren kural: “haklı sebep” hâkimin takdirindedir."
+    "**Takdir** (TMK 4). Hüküm var, “haklı sebep” hâkime bırakılmış.",
+    "TMK 67/III aynı zamanda tamamlayıcı kuraldır: tüzük susunca uygulanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k36",
+   "tur": "cikmis",
+   "kaynak": "Vize testi · soru 2",
+   "b": "b4",
+   "on": "“Gerçek olmayan boşluk, kanun koyucunun bilerek bıraktığı boşluktur.” Doğru mu?",
+   "arka": [
+    "**Yanlış.** Bilerek bırakılan yer hüküm içi boşluktur.",
+    "Gerçek olmayan boşlukta hüküm vardır ama olaya uymaz."
    ],
    "hatirla": ""
   },
@@ -2234,30 +2324,6 @@
    "hatirla": "Yararlan: evet. Uy: hayır."
   },
   {
-   "id": "k4",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize (test) S2",
-   "b": "b4",
-   "on": "Kanun koyucunun bilerek bıraktığı boşluğun adı nedir?",
-   "arka": [
-    "Kural (hüküm) içi boşluk; hâkim takdirle ya da yollama ile doldurur.",
-    "Gerçek olmayan boşluk değildir: orada hüküm vardır ama sonuç tatmin etmez."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k5",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize (test) S2",
-   "b": "b4",
-   "on": "Kanun boşluğu ile hukuk boşluğu farkı?",
-   "arka": [
-    "Kanun boşluğu: yazılı kaynakta hüküm yok.",
-    "Hukuk boşluğu: örf ve âdet hukukunda da kural yok."
-   ],
-   "hatirla": ""
-  },
-  {
    "id": "k6",
    "tur": "cikmis",
    "kaynak": "Çıkmış vize (test) S3",
@@ -2268,6 +2334,31 @@
     "Takdir kararı somut olaya özgüdür (TMK 4)."
    ],
    "hatirla": "Yaratma genel, takdir özel."
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S3",
+   "b": "b6",
+   "tur": "cikmis",
+   "on": "Hâkim takdir yetkisini kullanmamayı seçebilir mi?",
+   "arka": [
+    "**Hayır.** Kanun yetki tanımışsa kullanmak zorundadır.",
+    "Hukuka ve hakkaniyete göre, **gerekçeli** karar verir (TMK 4)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S2",
+   "b": "b4",
+   "tur": "cikmis",
+   "on": "Arkadaşın yemek davetine gelmedi. Kanunda hüküm yok; boşluk var mı?",
+   "arka": [
+    "**Yok.** Hukuk bu alanı düzenlemeyi gerekli görmez."
+   ],
+   "hatirla": ""
   },
   {
    "id": "k7",
@@ -2306,27 +2397,14 @@
    "hatirla": ""
   },
   {
-   "id": "k10",
+   "id": "k14",
    "tur": "not",
-   "kaynak": "Giriş son tekrar · Kısım II, kart 12",
-   "b": "b5",
-   "on": "Oğuzman/Barlas “devlet yaptırımı” şartını neden reddeder?",
+   "kaynak": "Giriş son tekrar · Karışık test 1",
+   "b": "b2",
+   "on": "Satımda ifa sırası kararlaştırılmamış; satıcı önce para istiyor. Kural?",
    "arka": [
-    "İlk hâkim de kuralı uygulamak zorundadır.",
-    "TMK 1 böyle bir şart aramaz; yaptırım kanunla gelirse kanundan farkı kalmaz (HGK 14.3.2001)."
-   ],
-   "hatirla": "Karşı: Ataay, Tekinay, Velidedeoğlu, Dural/Sarı"
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Giriş son tekrar · Kısım II, kart 7",
-   "b": "b6",
-   "on": "Hukuk yaratan hâkim hangi üç şeyi yapamaz?",
-   "arka": [
-    "Olaya özgü kazuistik çözüm koymak.",
-    "Varsayılan olgulara dayanmak.",
-    "Doğrudan doğal hukuka dayanmak."
+    "Edimler aynı anda ifa edilir (TBK 207/II).",
+    "Tamamlayıcı yedek kuraldır."
    ],
    "hatirla": ""
   },
@@ -2335,10 +2413,9 @@
    "tur": "not",
    "kaynak": "Giriş son tekrar · Kısım II, kart 2",
    "b": "b7",
-   "on": "Boşluk doldururken konan kural kimi bağlar?",
+   "on": "Hâkim boşluğu doldurdu. Aynı konuda başka mahkeme bu kurala uymak zorunda mı?",
    "arka": [
-    "Hâkimin kuralı kimseyi bağlamaz.",
-    "Boşluk dolduran İBK bütün mahkemeleri bağlar (2797 s. K. 45/V)."
+    "**Hayır.** Yalnız boşluk dolduran İçtihadı Birleştirme Kararı bütün mahkemeleri bağlar."
    ],
    "hatirla": ""
   },
@@ -2355,106 +2432,15 @@
    "hatirla": ""
   },
   {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Giriş son tekrar · Karışık test 1",
-   "b": "b2",
-   "on": "Satımda ifa sırası kararlaştırılmamış; satıcı önce para istiyor. Kural?",
-   "arka": [
-    "Edimler aynı anda ifa edilir (TBK 207/II).",
-    "Tamamlayıcı yedek kuraldır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Çıkmış vize (test) S3",
-   "b": "b6",
-   "tur": "cikmis",
-   "on": "Hâkim takdir yetkisini kullanmamayı seçebilir mi?",
-   "arka": [
-    "**Hayır.** Kanun yetki tanımışsa kullanmak zorundadır.",
-    "Hukuka ve hakkaniyete göre, **gerekçeli** karar verir (TMK 4)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Çıkmış vize (test) S2",
-   "b": "b4",
-   "tur": "cikmis",
-   "on": "Gerçek boşluk ile gerçek olmayan boşluk farkı?",
-   "arka": [
-    "**Gerçek**: düzenlenmesi gereken konuda hiç hüküm yok.",
-    "**Gerçek olmayan**: hüküm var ama uygulanması tatmin etmiyor."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Çıkmış vize (test) S2",
-   "b": "b4",
-   "tur": "cikmis",
-   "on": "Hukuk dışı alanda kanun boşluğu var mıdır?",
-   "arka": [
-    "**Yoktur.** Hukuk o alanı düzenlemeyi gerekli görmez.",
-    "Örnek: arkadaşlık daveti."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Örf ve âdet hukuku",
-   "b": "b5",
-   "tur": "not",
-   "on": "Örf ve âdet hukukunun iki unsuru?",
-   "arka": [
-    "**Maddi**: sürekli uygulama (kesin yıl sayısı yok).",
-    "**Manevi**: uymanın zorunlu olduğu inancı (opinio necessitatis)."
-   ],
-   "hatirla": ""
-  },
-  {
    "id": "k19",
    "yeni": 1,
    "kaynak": "Ders notu · Emredici ve yedek kural",
    "b": "b2",
    "tur": "not",
-   "on": "Tamamlayıcı kural ile yorumlayıcı kural farkı?",
+   "on": "Sözleşmede “ayın ortasında ödenir” yazıyor. Hangi gün, hangi tür kuralla?",
    "arka": [
-    "**Tamamlayıcı**: tarafların hiç düzenlemediği noktayı doldurur.",
-    "**Yorumlayıcı**: belirsiz kalan sözü açıklar (ayın ortası = 15., TBK 91)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Takdir yetkisi",
-   "b": "b3",
-   "tur": "not",
-   "on": "Hangi sözler hâkime takdir yetkisi verildiğini gösterir?",
-   "arka": [
-    "“**Haklı sebep**”",
-    "“**Durumun gereği**”, “hakkaniyet”",
-    "“Hâkim ... karar verebilir”"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k21",
-   "yeni": 2,
-   "kaynak": "Ders notu · Yorum",
-   "b": "b1",
-   "tur": "not",
-   "on": "Kanunun ruhu hangi dört unsurla araştırılır?",
-   "arka": [
-    "Sistem, hazırlık çalışmaları",
-    "Hükmün amacı, zamanın koşulları"
+    "**Ayın 15'i** (TBK 91). Bu yorumlayıcı kuraldır: belirsiz sözü açıklar.",
+    "Tamamlayıcı kural ise hiç konuşulmamış noktayı doldurur."
    ],
    "hatirla": ""
   },
@@ -2472,94 +2458,16 @@
    "hatirla": ""
   },
   {
-   "id": "k23",
-   "yeni": 2,
-   "kaynak": "Ders notu · Emredici kurallar",
-   "b": "b2",
+   "id": "k11",
    "tur": "not",
-   "on": "Emredici kural hangi dört değeri korur?",
-   "arka": [
-    "Kamu düzeni, genel ahlâk",
-    "Kişilik, zayıf taraf"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k24",
-   "yeni": 2,
-   "kaynak": "Ders notu · Uygulanabilirlik",
-   "b": "b2",
-   "tur": "not",
-   "on": "Bulunan hükmün olaya uygulanabilmesi için hangi üç yönden uygun olması gerekir?",
-   "arka": [
-    "Yer, zaman, nitelik"
-   ],
-   "hatirla": "Yabancılık unsuru, geçiş, emredici–yedek"
-  },
-  {
-   "id": "k25",
-   "yeni": 2,
-   "kaynak": "Ders notu · Takdir yetkisi",
-   "b": "b3",
-   "tur": "not",
-   "on": "Delillerin takdiri ile TMK 4'teki takdir yetkisi farkı?",
-   "arka": [
-    "Delil takdiri: olgu var mı? Usul hukuku, önce gelir",
-    "TMK 4: hükmün içindeki boşluk doldurulur"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k26",
-   "yeni": 2,
-   "kaynak": "Ders notu · Kanun boşluğu",
-   "b": "b4",
-   "tur": "not",
-   "on": "Fiilî boşluk nedir, örneği?",
-   "arka": [
-    "Kanundan sonra çıkan gelişme yüzünden doğan bilinçsiz boşluk",
-    "1926 tarihli Borçlar Kanununda elektronik imza"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k27",
-   "yeni": 2,
-   "kaynak": "Ders notu · Örf ve âdet hukuku",
-   "b": "b5",
-   "tur": "not",
-   "on": "Örf ve âdet hukukunun dört rolü?",
-   "arka": [
-    "Esas: kanun boşluğunu tamamlama",
-    "Yollamada, yorumda, yasamayı zorlamada"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k28",
-   "yeni": 2,
-   "kaynak": "Ders notu · Klasik soru B8",
+   "kaynak": "Giriş son tekrar · Kısım II, kart 7",
    "b": "b6",
-   "tur": "not",
-   "on": "Modo legislatoris hâkimden ne ister?",
+   "on": "Boşluğu dolduran hâkim “yalnız bu olaya özel” bir çözüm koyabilir mi?",
    "arka": [
-    "Kanun koyucu gibi davranmasını",
-    "Aynı tip olaylara uyacak genel ve soyut kural koymasını"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k29",
-   "yeni": 2,
-   "kaynak": "Ders notu · Doktrin",
-   "b": "b7",
-   "tur": "not",
-   "on": "Şerh ile sistematik eser farkı?",
-   "arka": [
-    "Şerh: maddeleri kanundaki sırayla açıklar",
-    "Sistematik eser: konuları mantıki bağla anlatır"
+    "**Hayır.** Kural genel ve soyut olmalı; varsayımlara ya da doğrudan doğal hukuka da dayanamaz."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k1 k4 k5 k10 k16 k18 k20 k21 k23 k24 k25 k26 k27 k28 k29"
 }

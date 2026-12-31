@@ -182,10 +182,20 @@ def durak(d, o, konular, sayac):
         g = [i for i, c in enumerate(C) if c['d']][0]; sayac['top'] += 1; sayac['uzun'] += L[g] == max(L)
     # kart
     K = o.get('kartlar') or []
-    if not (8 if o.get('ek') or o.get('id') == 'd1' and d.ders == 'ornek' else 20) <= len(K) <= 40: d.hata(y0, f'{len(K)} kart (20–40)')
+    if not (8 if o.get('ek') or o.get('id') == 'd1' and d.ders == 'ornek' else 15) <= len(K) <= 40: d.hata(y0, f'{len(K)} kart (15–40)')
+    semalar = {f"{b['id']}.{i}": x for b in o.get('tekrar') or [] for i, x in enumerate([z for z in b['blocks'] + (b.get('ayrinti') or []) if z['t'] == 'sema'])}; semalar['resim'] = I.get('resim')
     for k in K:
-        y = f"{y0}.{k.get('id')}"; kim(y, k.get('id')); d.dolu(y, k, 'tur', 'kaynak', 'b', 'on', 'arka')
-        if k.get('tur') not in TUR: d.hata(y, 'tur')
+        y = f"{y0}.{k.get('id')}"; kim(y, k.get('id')); isk = k.get('tur') == 'iskelet'; d.dolu(y, k, 'tur', 'b', 'on', *([] if isk else ['kaynak', 'arka']))
+        if k.get('id') in (o.get('kartEski') or '').split(): d.hata(y, 'eski kartın kimliği yeniden kullanılmış')
+        if k.get('semaR'):                                  # şema başka yerde duruyor: "resim", "b3.0" ya da "p:p5_03" (çıkmış kartının ilk şeması)
+            m = d.cik.get(k['semaR'][2:]) if k['semaR'].startswith('p:') else semalar.get(k['semaR'])
+            if m: k['sema'] = m
+            else: d.hata(y, f"şema yok: {k['semaR']}")
+            del k['semaR']
+        if k.get('sema'): sema(d, y, k['sema'])
+        elif isk: d.hata(y, 'iskelet kartında şema yok')
+        if not isk and not o.get('ek') and len(k.get('arka') or []) > 4: d.hata(y, 'arka 4 satırdan uzun')
+        if k.get('tur') not in TUR and not isk: d.hata(y, 'tur')
         if k.get('b') not in bl: d.hata(y, 'b bölümü yok')
         if not isinstance(k.get('arka'), list): d.hata(y, 'arka liste değil')
     return {'id': o.get('id'), 'no': o.get('no'), 'ad': o.get('ad'), 'alt': o.get('alt'), 'dk': o.get('dk'), 'agirlik': o.get('agirlik'), **({'ek': o['ek']} if o.get('ek') else {}),
@@ -197,6 +207,7 @@ def ders(d, yaz, kesin):
         gf = os.path.join(kls, 'genel.json'); yarim = not kesin and not os.path.exists(gf)
         G = {} if yarim else json.load(open(gf, encoding='utf-8'))
         DR = [json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob(os.path.join(kls, 'd*.json')), key=lambda f: int(re.findall(r'd(\d+)', os.path.basename(f))[0]))]
+        cf = os.path.join(kls, 'cikmis.json'); d.cik = {x['id']: next((z for z in x['gor'] if z.get('t') == 'sema'), None) for x in json.load(open(cf, encoding='utf-8'))['kartlar'] if x.get('gor')} if os.path.exists(cf) else {}
         DR.sort(key=lambda o: o.get('sira') or int(str(o.get('id', 'd0'))[1:]))   # sira: sonradan araya giren durak (ör. 5.1); id değişmez
     except Exception as e: d.hata('dosya', str(e)); print(f'{d.ders}: DOSYA HATASI {e}'); return None
     if yarim: d.uyari('genel', 'genel.json henüz yok (yarım ders, yalnız duraklar denetlendi)')
@@ -280,6 +291,8 @@ if __name__ == '__main__':
             if os.path.exists(f):
                 P = json.load(open(f, encoding='utf-8')); EK = {o['id'] for o in P['duraklar'] if o.get('ek')}; ic = lambda L: sum(not x.get('ek') and (x.get('dk') or '').split('/')[0] not in EK for x in L or [])   # kapsam dışı (ek) olanlar sayılmaz
                 e.update(hazir=True, kisa=P['kisa'], test=ic(P['test']), **({'klasik': ic(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': ic(P['cikmis']['kartlar']), 'cikAd': P['cikmis'].get('ad') or 'Çıkmışlar'} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
+            esk = {o['id']: o['kartEski'] for o in P['duraklar'] if o.get('kartEski')} if os.path.exists(f) else {}
+            if esk: e['esk'] = esk
             dizin['dersler'].append(e)
         pr = os.path.join(BURA, 'program.json')
         if os.path.exists(pr): dizin['program'] = json.load(open(pr, encoding='utf-8'))['gunler']   # gün → [ders, dk, tür]
