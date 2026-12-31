@@ -835,6 +835,7 @@ details.km-cne{margin-top:14px;border-top:1px solid var(--rule)}details.km-cne s
 .km-bos :is(.km-dal,.km-sg,.km-harita li,.km-kr [role="cell"],.km-kd:not(.km-kd-d),.km-olcek li):not(.ac){position:relative;cursor:pointer;font-size:0;min-height:48px;box-sizing:border-box;-webkit-user-select:none;user-select:none}
 .km-bos :is(.km-dal,.km-sg,.km-harita li,.km-kr [role="cell"],.km-kd:not(.km-kd-d),.km-olcek li):not(.ac)>*{display:none}
 .km-bos :is(.km-dal,.km-sg,.km-harita li,.km-kr [role="cell"],.km-kd:not(.km-kd-d),.km-olcek li):not(.ac)::after{content:"?";position:absolute;inset:2px;display:grid;place-items:center;border:1.5px dashed var(--accent-line);border-radius:var(--r-s);background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:18px}
+.km-isk .km-bos .km-harita li:last-child:not(.ac)::after{content:"?";inset:2px;width:auto;background:var(--accent-soft)}
 .km-bos .km-sg:not(.ac){flex:1}
 .km-bos .km-zaman .km-sg:not(.ac)::after{left:16px;bottom:12px}
 .km-bos .km-kd:not(.km-kd-d):not(.ac)::after{left:60px}
