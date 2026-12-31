@@ -1932,26 +1932,132 @@
  ],
  "kartlar": [
   {
+   "id": "k28",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Verdiğini geri istiyorsun. Hangi soruyla hangi yola gidersin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k29",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Sebepsiz zenginleşmenin dört şartı ne?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "harita",
+    "ad": "TBK 77",
+    "merkez": "Dördü birlikte",
+    "kol": [
+     {
+      "b": "Zenginleşme",
+      "x": "Aktif arttı, pasif azaldı ya da masraftan kurtuldu"
+     },
+     {
+      "b": "Fakirleşme",
+      "x": "İadenin üst sınırı"
+     },
+     {
+      "b": "Dolaysız illiyet",
+      "x": "Değer isteyenden doğrudan geçti"
+     },
+     {
+      "b": "Geçerli sebep yok",
+      "x": "Arkada borç yok"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k30",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Sebep hangi biçimlerde eksik olur?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "Üç hâl ve bir engel",
+    "kok": "Verilenin sebebi",
+    "dal": [
+     {
+      "b": "Hiç yoktu",
+      "x": "Borç sanılarak ödendi (78)",
+      "alt": [
+       "Yanılma ispatlanır"
+      ]
+     },
+     {
+      "b": "Gerçekleşmedi",
+      "x": "Beklenti boşa çıktı (77/2)"
+     },
+     {
+      "b": "Sonradan kalktı",
+      "x": "Dönme, bağışın geri alınması (77/2)"
+     },
+     {
+      "b": "Amaç aykırı",
+      "x": "Hukuka ya da ahlaka aykırı (81)",
+      "alt": [
+       "İade yok"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "k31",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "İyiniyetli ile kötüniyetli zenginleşen ne geri verir?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b7.0"
+  },
+  {
+   "id": "k32",
+   "tur": "iskelet",
+   "b": "b8",
+   "on": "Süreler ve faiz hangi günden işler?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b8.0"
+  },
+  {
    "id": "k1",
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 16",
    "b": "b2",
-   "on": "Hükümsüz taşınmaz satışı tescil edildi. Sebepsiz zenginleşme mi?",
+   "on": "Satış anında ayırt etme gücün yoktu, taşınmaz payın devredildi. Sebepsiz zenginleşme davası mı açarsın?",
    "arka": [
-    "**Hayır**: tescil yolsuz, mülkiyet geçmedi",
-    "**Tapu düzeltme** davası (TMK 1024–1025)"
+    "**Hayır, tapu düzeltme davası** (TMK 1024, 1025). Tescil yolsuz, malik hâlâ sensin."
    ],
-   "hatirla": "Tapu geçmediyse tapu davası."
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 16 · soru 1",
+   "b": "b2",
+   "on": "Satıcı sözleşmeden hemen sonra kendine geldi ve tescili istedi. Satış düzelir mi?",
+   "arka": [
+    "**Düzelmez.** Sözleşme anında ayırt etme gücü yoktu; kesin hükümsüzdür."
+   ],
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 16",
    "b": "b3",
-   "on": "Muhasebe hatasıyla fazla ödenen prim hangi maddeyle istenir?",
+   "on": "Şirket muhasebe hatasıyla müdüre 10.000 TL fazla prim yatırdı. Hangi maddeyle ister?",
    "arka": [
-    "**78/1**: kendini borçlu sanarak ifa",
-    "Yanılmanın kusurlu olması önemsiz"
+    "**TBK 78:** borç sanılarak yapılan ödeme. Hatanın kusurlu olması engel değil."
    ],
    "hatirla": ""
   },
@@ -1960,288 +2066,20 @@
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 16",
    "b": "b7",
-   "on": "Fazlayı fark edip harcayan ne öder?",
+   "on": "Müdür fazlayı fark etti ama tatilde harcadı. “Param kalmadı” diyebilir mi?",
    "arka": [
-    "**Tamamı** (79/2) + ödeme gününden **faiz** (117/2)"
+    "**Diyemez.** İyiniyetli değildir, tamamını verir (TBK 79/2); faiz ödeme gününden işler."
    ],
-   "hatirla": "Fark ettin, sormadın."
+   "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 16",
    "b": "b8",
-   "on": "Fazla ödemenin iadesinde süre?",
+   "on": "Şirket hatayı üç yıl sonra öğrendi. Hâlâ isteyebilir mi?",
    "arka": [
-    "Hakkı öğrenmeden **2**, zenginleşmeden **10** yıl (82/1)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k5",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b1",
-   "on": "77'nin dört şartı?",
-   "arka": [
-    "**Zenginleşme**, **fakirleşme**",
-    "**Dolaysız illiyet**",
-    "**Geçerli sebebin yokluğu**"
-   ],
-   "hatirla": "Z-F-B-S"
-  },
-  {
-   "id": "k6",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b1",
-   "on": "Sebepsiz zenginleşme malı kötüniyetli alana karşı işler mi?",
-   "arka": [
-    "**Hayır**: nispi hak",
-    "Yalnız zenginleşen ve külli halefleri"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k7",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b1",
-   "on": "100'lük emanet malı 200'e satandan ne istenir?",
-   "arka": [
-    "77: **100** (fakirleşme sınırı)",
-    "530: kazancın **tamamı**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b3",
-   "on": "Ödediği hâlde geri isteyemeyen dört kişi?",
-   "arka": [
-    "Borçlu olmadığını **bilen**",
-    "**Zamanaşımına** uğramış borcu ödeyen",
-    "**Ahlaki ödevi** yerine getiren",
-    "**Kumar** borcunu ödeyen"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b3",
-   "on": "Vadesinden önce yanılarak ödenen bedel ile gelmemiş ayın kirası?",
-   "arka": [
-    "Bedel: **geri istenmez** (96)",
-    "Kira: **istenir**, borç henüz yok"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b4",
-   "on": "Geçersizliği bilerek, tapu işlemi umarak ödenen bedel?",
-   "arka": [
-    "**Gerçekleşmeyen sebep** (77/2)",
-    "Yanılma ispatı gerekmez"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b4",
-   "on": "Dönme ve fesihte iade?",
-   "arka": [
-    "Dönme: geçmişe etkili, **iade var**",
-    "Fesih: ileriye etkili, sebepsiz zenginleşme **yok**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b5",
-   "on": "İfa dışı zenginleşmede hangi iki madde uygulanmaz?",
-   "arka": [
-    "**78** (yanılma ispatı)",
-    "**81** (iade engeli)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b6",
-   "on": "27 neye, 81 neye bakar?",
-   "arka": [
-    "27: sözleşmenin **konusu** ve ortak amaç",
-    "81: **verenin amacı**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b6",
-   "on": "81'de hâkim parayı verene iade edebilir mi?",
-   "arka": [
-    "**Hayır**",
-    "Devlete mal eder; hakkaniyetle alanda bırakabilir"
-   ],
-   "hatirla": "Devlete gider, verene dönmez."
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b7",
-   "on": "Kötüniyetli zenginleşen hangi gideri ister?",
-   "arka": [
-    "**Zorunlu**: ister",
-    "**Faydalı**: yalnız mevcut değer artışı",
-    "**Lüks**: isteyemez, söküp alabilir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b8",
-   "on": "Soyut borç tanımasında 10 yıl geçti, alacaklı istiyor. Def'i?",
-   "arka": [
-    "**Süresizdir** (82/2): ifadan kaçınılır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "tur": "not",
-   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
-   "b": "b8",
-   "on": "İyi ve kötüniyetlide faiz başlangıcı?",
-   "arka": [
-    "Kötü: **zenginleşme** günü",
-    "İyi: **bildirim**"
-   ],
-   "hatirla": "İyiye ihtar, kötüye ilk gün."
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · İşleme ve karışma, TMK 775–776",
-   "b": "b5",
-   "tur": "not",
-   "on": "Başkasının malzemesini işleyip malik oldun. Eski malik ne ister?",
-   "arka": [
-    "Malın kendisini değil, **sebepsiz zenginleşmeye göre değerini**",
-    "Dayanak: TMK 775 (işleme), 776 (karışma ve birleşme)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Haksız fiille yarışma",
-   "b": "b2",
-   "tur": "not",
-   "on": "Hırsız, çaldığı parayı başkasının hesabına yatırdı. Kimden ne istenir?",
-   "arka": [
-    "Hırsızdan: **haksız fiil** tazminatı",
-    "Hesap sahibinden: **sebepsiz zenginleşme** iadesi",
-    "Biri ödedikçe ötekinin borcu azalır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kapsam, TBK 79",
-   "b": "b7",
-   "tur": "not",
-   "on": "“Parayı harcadım” savunması ne zaman işe yaramaz?",
-   "arka": [
-    "İyiniyetli değilse ya da iadeyi hesaba katması gerekiyorsa",
-    "**Zaten yapacağı** bir masrafa harcadıysa: zenginleşme sürer"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k21",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kendini borçlu sanma, TBK 78",
-   "b": "b3",
-   "tur": "not",
-   "on": "Borçlu olmadığını bilerek ödeyen parayı geri alabilir mi?",
-   "arka": [
-    "Kural: **hayır**; kendini borçlu sandığını ispatlamalı (78/1)",
-    "Baskı ya da **icra tehdidi** altında ödediyse evet"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "yeni": 2,
-   "kaynak": "Ders notu · TBK 80",
-   "b": "b7",
-   "tur": "not",
-   "on": "Boya ve cila masrafı: iyiniyetli ile kötüniyetli zenginleşenin farkı?",
-   "arka": [
-    "İyiniyetli: ister, etkisi kalmasa da",
-    "Kötüniyetli: yalnız geri verme anındaki değer artışı",
-    "Zorunlu gideri ikisi de ister, lüks gideri hiçbiri"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k23",
-   "yeni": 2,
-   "kaynak": "Ders notu · Taşınır devri",
-   "b": "b2",
-   "tur": "not",
-   "on": "Taşınır satışı geçersiz, devir işlemi geçerli. Mülkiyet ve yol?",
-   "arka": [
-    "Yazarlara göre devir soyut: mülkiyet geçer",
-    "Yol: sebepsiz zenginleşme",
-    "Taşınmazda tersi: tescil yolsuz, tapu düzeltme"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k24",
-   "yeni": 2,
-   "kaynak": "Ders notu · TBK 78",
-   "b": "b3",
-   "tur": "not",
-   "on": "Ödemeyi temsilci yaptı. Kimin yanılmasına bakılır?",
-   "arka": [
-    "Temsilcinin",
-    "Borç olmadığını biliyorsa 78'e göre iade yok"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k25",
-   "yeni": 2,
-   "kaynak": "Ders notu · İfa dışı zenginleşme",
-   "b": "b5",
-   "tur": "not",
-   "on": "İfa dışı zenginleşme hangi dört yoldan doğar?",
-   "arka": [
-    "Zenginleşenin davranışı: kaçak elektrik",
-    "Üçüncü kişinin davranışı",
-    "Doğa olayı: fırtınayla karışan ekin",
-    "Fakirleşenin bilinçsiz davranışı: yanlış tarlayı ekmek"
+    "**İster.** Öğrenmeden 2 yıl, zenginleşmeden en çok 10 yıl (TBK 82/1)."
    ],
    "hatirla": ""
   },
@@ -2253,26 +2091,136 @@
    "tur": "not",
    "on": "Hesabına kimin yatırdığını bilmediğin parayı harcadın. İyiniyetli misin?",
    "arka": [
-    "Hayır; iade etmen gerektiğini bilmen yeter",
-    "Kime iade edeceğini bilmemek kurtarmaz",
-    "Tamamını ve faizini ödersin (79/2, 117/2)"
+    "**Değilsin.** İade edeceğini bilmen yeter; tamamını faiziyle ödersin."
    ],
    "hatirla": ""
   },
   {
-   "id": "k27",
-   "yeni": 2,
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 16 · Soru 2",
+   "id": "k21",
+   "yeni": 1,
+   "kaynak": "Ders notu · Kendini borçlu sanma, TBK 78",
    "b": "b3",
-   "tur": "kitap",
-   "on": "Fazla ödenen primde hangi dört şart aranır?",
+   "tur": "not",
+   "on": "Borcun olmadığını bile bile ödedin. Geri alır mısın?",
    "arka": [
-    "Borç yok ya da kapsamı aşılmış",
-    "İfa amacı var",
-    "Kendi isteğiyle ödemiş",
-    "Kendini borçlu sanmış"
+    "**Kural olarak hayır** (TBK 78/1). İcra tehdidiyle ödediysen alırsın."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b3",
+   "on": "Zamanaşımına uğramış borcunu ödedin, sonra öğrendin. Geri alır mısın?",
+   "arka": [
+    "**Alamazsın** (TBK 78/2). Borç vardı, yalnız dava edilemiyordu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b3",
+   "on": "Vadesi gelmemiş borcu yanlışlıkla erken ödedin. Geri isteyebilir misin?",
+   "arka": [
+    "**İsteyemezsin**, erken ifa geçerlidir (TBK 96).",
+    "Dönemi gelmemiş kirayı ödediysen istersin: o borç henüz doğmadı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b4",
+   "on": "Tapuda devir yapılacak umuduyla, geçersiz olduğunu bilerek bedeli ödedin. Devir olmadı. Para?",
+   "arka": [
+    "**Geri alırsın:** beklenen sebep gerçekleşmedi (TBK 77/2). Yanılma ispatı gerekmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b6",
+   "on": "Suç işlesin diye para verdin, işlemedi. Paranı ister misin?",
+   "arka": [
+    "**İsteyemezsin** (TBK 81). Hâkim parayı Devlete bırakabilir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b6",
+   "on": "Memura zaten yapması gereken işi yapsın diye para verdin. Geri alabilir misin?",
+   "arka": [
+    "**Mümkün.** Sözleşme hükümsüz (TBK 27) ama senin amacın hukuka uygundu, 81 işlemez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b1",
+   "on": "Emanet bıraktığın 100'lük malı 200'e sattı. Hangi yol sana daha çok kazandırır?",
+   "arka": [
+    "**Vekâletsiz iş görme** (TBK 530): 200'ün tamamı.",
+    "Sebepsiz zenginleşmede en çok 100."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Haksız fiille yarışma",
+   "b": "b2",
+   "tur": "not",
+   "on": "Hırsız çaldığı parayı arkadaşının hesabına yatırdı. Kimden ne istersin?",
+   "arka": [
+    "**Hırsızdan** haksız fiil tazminatı, **hesap sahibinden** sebepsiz zenginleşme. Biri ödedikçe öteki azalır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k18",
+   "yeni": 1,
+   "kaynak": "Ders notu · İşleme ve karışma, TMK 775–776",
+   "b": "b5",
+   "tur": "not",
+   "on": "Komşun senin boyanı kendisinin sanıp evini boyadı. Ne istersin?",
+   "arka": [
+    "**Boyanın değerini**, ifa dışı zenginleşme (TBK 77). Yanılmanı ispatlaman gerekmez."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b7",
+   "on": "Kötüniyetli zenginleşen eşyaya cila, tamir ve süs yaptırdı. Hangisinin parasını alır?",
+   "arka": [
+    "**Zorunlu tamiri** alır; faydalı giderde yalnız kalan değer artışını; süsü alamaz, söküp götürür."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Genel II notu · Sebepsiz zenginleşme",
+   "b": "b4",
+   "on": "Sözleşmeden döndün. Verdiğin para neden geri istenir, fesihte neden istenmez?",
+   "arka": [
+    "**Dönme geçmişe etkilidir**, sebep baştan kalkar. Fesih yalnız ileriye etkilidir."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k5 k6 k12 k16 k17 k20 k22 k23 k24 k25 k27"
 }

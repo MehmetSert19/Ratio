@@ -1680,26 +1680,166 @@
  ],
  "kartlar": [
   {
+   "id": "k26",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Borç nerelerden doğar? Önce bütün ağacı kur.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k27",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Haksız fiilin dört şartı ne?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "harita",
+    "ad": "TBK 49",
+    "merkez": "Dördü birlikte",
+    "kol": [
+     {
+      "b": "Hukuka aykırı fiil",
+      "x": "Uygunluk sebebi yoksa (63, 64)"
+     },
+     {
+      "b": "Kusur",
+      "x": "Kast ya da ihmal"
+     },
+     {
+      "b": "Zarar",
+      "x": "Malda ya da kişide azalma"
+     },
+     {
+      "b": "İlliyet",
+      "x": "Fiil bu zararı doğurmaya elverişli"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k28",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Hangi zarar kalemi kime?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Zarar kalemleri",
+    "sol": "Yaralanma (54)",
+    "sag": "Ölüm (53)",
+    "sat": [
+     [
+      "Giderler",
+      "Tedavi",
+      "Cenaze"
+     ],
+     [
+      "Kazanç",
+      "Kazanç kaybı",
+      "Hemen ölmediyse tedavi ve iş gücü kaybı"
+     ],
+     [
+      "Gelecek",
+      "Çalışma gücü kaybı, ekonomik gelecek",
+      "Destekten yoksun kalma"
+     ],
+     [
+      "Manevi (56)",
+      "Yaralanan; ağırsa yakınları da",
+      "Yakınlar"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k29",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Kusursuz sorumlular kim, nasıl kurtulurlar?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Kusur aranmaz",
+    "sol": "Kim öder?",
+    "sag": "Kurtuluş",
+    "sat": [
+     [
+      "TBK 66",
+      "Adam çalıştıran",
+      "Seçme, talimat, denetim ve düzen özeni"
+     ],
+     [
+      "TBK 67",
+      "Hayvan bulunduran",
+      "Gerekli özen"
+     ],
+     [
+      "TBK 69",
+      "Yapı maliki",
+      "Özen kanıtı yok"
+     ],
+     [
+      "TBK 71",
+      "Tehlikeli işletme",
+      "Özen kanıtı yok"
+     ],
+     [
+      "KTK 85",
+      "Araç işleteni",
+      "Özen kanıtı yok"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k30",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Zarar verdin ama tazminat yok ya da az. Hangi iki hâl karışır?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay I (11.11.2026)",
    "b": "b2",
-   "on": "Beyin tümörlü kişiye yumruk: illiyet kesilir mi?",
+   "on": "Yumruk attın; karşındakinin beyninde tümör varmış, felç kaldı. Bu kadarından sorumlu musun?",
    "arka": [
-    "**Hayır**: bünyesel yatkınlık",
-    "TBK 49/1 kast; indirim yapılmamalı"
+    "**Sorumlusun** (TBK 49). Bünyesel yatkınlık illiyeti kesmez.",
+    "Kasten vurduğun için indirim de yapılmamalı."
    ],
-   "hatirla": "Bulduğun gibi kabul edersin."
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay I (11.11.2026)",
    "b": "b3",
-   "on": "Ölenin eşi, kızı ve tedarikçisi: kim ne ister?",
+   "on": "Ölenin eşi, kızı ve işleri duran tedarikçisi dava açtı. Kim ne alır?",
    "arka": [
-    "Eş ve kız: destek (53/3), manevi (56/2), yaptıysa cenaze",
-    "Tedarikçi: **istemez** (yansıma zarar)"
+    "**Eş ve kız:** destek (53) ve kendi manevi tazminatları (56/2).",
+    "**Tedarikçi alamaz:** yansıma zarar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k31",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay I · soru 2",
+   "b": "b3",
+   "on": "Ölen, sağken manevi tazminat istememişti. Bu hak eşine miras kalır mı?",
+   "arka": [
+    "**Kalmaz.** Eş kendi adına ister (TBK 56/2)."
    ],
    "hatirla": ""
   },
@@ -1708,281 +1848,10 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay II (11.11.2026)",
    "b": "b3",
-   "on": "Hafif yaralanan mimar hangi kalemleri isteyemez?",
+   "on": "Araç çarptı, mimar bir hafta çalışamadı, evdeki yatılı çalışanı ona baktı. Çalışanın ücretini ister mi?",
    "arka": [
-    "Çalışma gücü kaybı, ekonomik gelecek",
-    "Yakınların manevi tazminatı",
-    "Yatılı çalışanın olağan ücreti"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k4",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 2 · Olay III (11.11.2026)",
-   "b": "b4",
-   "on": "Bıçaklı saldırganı yumrukla bayılttın. Dayanak?",
-   "arka": [
-    "**Haklı savunma** (TBK 64/1): tazminat yok",
-    "Saldırı güncel, karşılık orantılı"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k5",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 2 · Olay III (11.11.2026)",
-   "b": "b4",
-   "on": "Kaçarken kırılan kapı ve sonra çalınan bisiklet?",
-   "arka": [
-    "Kapı: saldırgan tam (49), kaçan hakkaniyetle (64/2), müteselsil",
-    "Bisiklet: **yalnız hırsız**, illiyet kesildi"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k6",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay I (09.12.2026)",
-   "b": "b5",
-   "on": "Vinç olayında yabancı ile iş sahibi arasındaki fark?",
-   "arka": [
-    "Yabancı: operatör 49 + şirket **66**",
-    "İş sahibi: ayrıca **116**, kurtuluş kanıtı yok"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k7",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay I (09.12.2026)",
-   "b": "b5",
-   "on": "Şirket operatöre rücu edebilir mi, süre ne?",
-   "arka": [
-    "Bizzat sorumlu olduğu ölçüde (66/4)",
-    "**2 yıl / 10 yıl** (TBK 73)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay II (09.12.2026)",
-   "b": "b5",
-   "on": "Köpek ısırdı / salındı / kaçarken düşüldü: maddeler?",
-   "arka": [
-    "Isırdı: **67**",
-    "Salındı: **49** (kast)",
-    "Kırık basamak: ayrıca **69**, müteselsil"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k9",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay III (09.12.2026)",
-   "b": "b6",
-   "on": "Hatır yolcusu ile karşıdaki motosikletli işletenden ister mi?",
-   "arka": [
-    "Motosikletli: **evet**, KTK 85",
-    "Hatır yolcusu: kural olarak **hayır**, KTK 87 genel hükümler"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay III (09.12.2026)",
-   "b": "b6",
-   "on": "Sigortaya doğrudan başvuru şartı?",
-   "arka": [
-    "Önce **yazılı başvuru**, **15 gün** (KTK 97)",
-    "Manevi tazminat teminat dışı"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay III (09.12.2026)",
-   "b": "b7",
-   "on": "Beraat hukuk hâkimini bağlar mı?",
-   "arka": [
-    "**Hayır** (TBK 74)",
-    "Yalnız kesin maddi olgu tespiti bağlar"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay III (09.12.2026)",
-   "b": "b7",
-   "on": "Yaralamalı kazadan 2 yıl 8 ay sonra dava?",
-   "arka": [
-    "**Açılır**: 8 yıllık uzamış ceza zamanaşımı",
-    "2 yıl maluliyetin öğrenilmesinden"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 3",
-   "b": "b1",
-   "on": "Sözleşme benzeri beş teori?",
-   "arka": [
-    "Culpa in contrahendo",
-    "Ard etki",
-    "Üçüncü kişiyi koruyucu etkili sözleşme",
-    "Edim yükümünden bağımsız borç ilişkisi",
-    "Fiili sözleşme ilişkisi"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 3",
-   "b": "b1",
-   "on": "Borca aykırılık neden haksız fiilden elverişli?",
-   "arka": [
-    "Kusur **karinesi** (112)",
-    "**10 yıl** (146)",
-    "Yardımcıda kurtuluş kanıtı yok (116)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Haksız fiil notu · TBK 66",
-   "b": "b5",
-   "on": "İşveren seçti ve talimat verdi ama denetlemedi. Kurtulur mu?",
-   "arka": [
-    "**Hayır**: üç özen birlikte ispatlanır",
-    "İşletmede ayrıca çalışma düzeni (66/3)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · Rıza, TBK 63",
-   "b": "b4",
-   "tur": "not",
-   "on": "Rıza fiili ne zaman hukuka uygun kılmaz?",
-   "arka": [
-    "Geçersizse: ehliyetsizlik, sakat irade, öldürülmeye ya da sakat kalmaya rıza",
-    "Fiilden **sonra** verilmişse: en çok alacaktan vazgeçmedir"
-   ],
-   "hatirla": "Geçersiz rıza 52/1 indiriminde gözetilebilir."
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · TBK 64",
-   "b": "b4",
-   "tur": "not",
-   "on": "Haklı savunma ile zorunluluk hâli farkı?",
-   "arka": [
-    "Savunma: zarar **saldırana** verilir, tazminat yok (64/1)",
-    "Zorunluluk: zarar başkasının **malına** verilir, hâkim hakkaniyete göre belirler (64/2)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · TBK 49/2",
-   "b": "b2",
-   "tur": "not",
-   "on": "Yasaklayan kural yokken haksız fiil sorumluluğu ne zaman doğar?",
-   "arka": [
-    "Fiil **ahlaka aykırıysa** ve",
-    "Zarar **kasten** verilmişse (49/2)",
-    "İhmal yetmez"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Yansıma zarar",
-   "b": "b3",
-   "tur": "not",
-   "on": "Yansıma zararın istenebildiği iki hâl?",
-   "arka": [
-    "**Destekten yoksun kalma** (53)",
-    "Ölüm ya da ağır bedensel zararda **yakınların manevi tazminatı** (56/2)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Sözleşme benzeri teoriler",
-   "b": "b1",
-   "tur": "not",
-   "on": "Culpa in contrahendo ile sözleşmenin ard etkisi farkı?",
-   "arka": [
-    "Culpa: zarar **görüşme** sırasında; sözleşmenin kurulması gerekmez",
-    "Ard etki: zarar sözleşme **bittikten sonra** (vekilin sırrı açması)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k21",
-   "yeni": 2,
-   "kaynak": "Okul Pratiği 2 · Olay III",
-   "b": "b4",
-   "tur": "okul",
-   "on": "Bıçaklı saldırgan bıçağı bırakıp kaçtı, arkasından yumruk attın. Sonuç?",
-   "arka": [
-    "Haklı savunma yok; saldırı bitti, yumruk misilleme",
-    "TBK 49'a göre sorumlusun",
-    "Hâkim 52/1'e göre indirebilir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "yeni": 2,
-   "kaynak": "Okul Pratiği 5 · Olay III · Soru 1-b",
-   "b": "b6",
-   "tur": "okul",
-   "on": "Kemersiz hatır yolcusunun tazminatını ne indirir, ne artırır?",
-   "arka": [
-    "İndirir: kemer takmama (52/1), hatır taşıması (51)",
-    "Artırır: sürücünün ağır kusuru, kalıcı maluliyet, genç yaş"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k23",
-   "yeni": 2,
-   "kaynak": "Ders notu · TBK 64/3",
-   "b": "b4",
-   "tur": "not",
-   "on": "Kendi gücüyle hakkını korumanın şartları?",
-   "arka": [
-    "Kolluk zamanında yetişemeyecek",
-    "Hak kaybolacak ya da kullanılması önemli ölçüde zorlaşacak",
-    "Başka yol yok, kuvvet dengeli"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k24",
-   "yeni": 2,
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 13 · Soru 1",
-   "b": "b5",
-   "tur": "kitap",
-   "on": "TBK dışındaki kusursuz sorumluluk hâlleri?",
-   "arka": [
-    "TMK 369 ev başkanı, TMK 730 taşınmaz maliki",
-    "TMK 1007 tapu sicilinden Devlet",
-    "KTK 85 işleten, Çevre K. 28 kirleten"
+    "**Kural olarak hayır.** O ücreti kaza olmasa da ödeyecekti.",
+    "Tedavi, bir haftalık kazanç, telefon ve manevi tazminat ister."
    ],
    "hatirla": ""
   },
@@ -1992,13 +1861,149 @@
    "kaynak": "Okul Pratiği 2 · Olay II · Soru 1",
    "b": "b3",
    "tur": "okul",
-   "on": "Kazada yaralanan, işini geç teslim edip ceza ödedi. İster mi?",
+   "on": "Mimar kaza yüzünden projesini kaybettiğini söylüyor. Alır mı?",
    "arka": [
-    "Somut ve ispatlıysa ister",
-    "Belirsiz ihtimal zarar sayılmaz",
-    "Süre uzatımı isteyebilecekken istemediyse 52/1 indirimi"
+    "**Somutsa ve ispatlarsa alır.** Belirsiz ihtimal zarar değildir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k4",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay III (11.11.2026)",
+   "b": "b4",
+   "on": "Bıçakla saldırana yumruk atıp bayılttın. Tazminat öder misin?",
+   "arka": [
+    "**Ödemezsin:** haklı savunma (TBK 64/1). Saldırı sürüyordu, karşılık orantılıydı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k21",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 2 · Olay III",
+   "b": "b4",
+   "tur": "okul",
+   "on": "Saldırgan bıçağı atıp kaçarken arkasından yumruk attın. Şimdi?",
+   "arka": [
+    "**Ödersin** (TBK 49). Saldırı bitmişti. Hâkim miktarı indirebilir (52/1)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k5",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay III (11.11.2026)",
+   "b": "b4",
+   "on": "Bıçaklıdan kaçarken komşunun kapısını kırdın; sonra bir hırsız girip bisikleti çaldı. Kim neyi öder?",
+   "arka": [
+    "**Kapı:** saldırgan tam (49), sen hakkaniyetle (64/2).",
+    "**Bisiklet:** yalnız hırsız. Kasıtlı hırsızlık illiyeti keser."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k6",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay I (09.12.2026)",
+   "b": "b5",
+   "on": "Vinç operatörü yükü yoldan geçenin arabasına düşürdü. Şirket “eğitim verdik” diyor. Yeter mi?",
+   "arka": [
+    "**Yetmez.** Denetim ve çalışma düzeni de ispatlanmalı (TBK 66).",
+    "Operatör 49, şirket 66; müteselsil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay I · soru 1-b",
+   "b": "b5",
+   "on": "Yük, inşaatı yaptıran iş sahibinin arabasına düşseydi?",
+   "arka": [
+    "**Sözleşmeye de dayanır** (TBK 116). Şirket özen ispatıyla kurtulamaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay I (09.12.2026)",
+   "b": "b5",
+   "on": "Şirket zararı ödedi. Operatöre dönebilir mi?",
+   "arka": [
+    "**Döner**, operatörün bizzat sorumlu olduğu kadar (TBK 66/4)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay II (09.12.2026)",
+   "b": "b5",
+   "on": "Bağlanmayan köpek komşuyu ısırdı. Sahibi köpeği bilerek salsaydı ne değişirdi?",
+   "arka": [
+    "**Dayanak değişirdi:** ihmalde 67, bilerek salmada 49 (kast)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k33",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay II · soru 3",
+   "b": "b5",
+   "on": "Komşu köpekten kaçarken kırık basamakta düştü. Kimler öder?",
+   "arka": [
+    "**Köpek sahibi (67) ve kat malikleri (69)**, müteselsil."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay III (09.12.2026)",
+   "b": "b6",
+   "on": "Babanın arabasıyla arkadaşını gezdirirken motosikletliye çarptın. Baban kime karşı sorumlu?",
+   "arka": [
+    "**Motosikletliye** (KTK 85, kusursuz).",
+    "Hatır yolcusu arkadaşına kural olarak değil (KTK 87)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 2,
+   "kaynak": "Okul Pratiği 5 · Olay III · Soru 1-b",
+   "b": "b6",
+   "tur": "okul",
+   "on": "Arkadaşın kemer takmamıştı ve bedava biniyordu. Tazminatı etkiler mi?",
+   "arka": [
+    "**İkisi de indirir** (TBK 52/1 ve 51)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay III (09.12.2026)",
+   "b": "b7",
+   "on": "Ceza mahkemesi “kusur ispatlanamadı” deyip beraat verdi. Tazminat davası düşer mi?",
+   "arka": [
+    "**Düşmez** (TBK 74). Hukuk hâkimi kusuru kendisi belirler."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k12",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay III (09.12.2026)",
+   "b": "b7",
+   "on": "Yaralamalı kazadan 2 yıl 8 ay geçti. Dava açılır mı?",
+   "arka": [
+    "**Açılır.** Suç olduğu için sekiz yıllık ceza zamanaşımı uygulanır (TBK 72/1)."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k10 k13 k14 k15 k16 k17 k18 k19 k20 k23 k24"
 }
