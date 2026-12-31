@@ -690,12 +690,12 @@ function kartV(key, k, st) {
   const arka = isk ? `<div class="km-iska">${sema(k.sema)}${arr(k.arka).map(x => `<p class="km-tn">${mt(x)}</p>`).join('')}</div>`
     : `<p class="km-tc">${mt(k.arka[0])}</p>${k.arka.slice(1).map(x => `<p class="km-tn">${mt(x)}</p>`).join('')}${k.sema ? `<details class="km-ksm"><summary>Şemayla gör${ik('asagi')}</summary>${sema(k.sema)}</details>` : ''}`;
   const g = `<article class="ck-kart km-kart${isk ? ' km-isk' : ''}" data-yuz="${st.n ? 'arka' : 'on'}" data-k="${key}">${st.n ? `<div class="ck-on-k">${u}</div><div class="ck-arka">${isk ? '' : '<p class="ck-baslik">Hap cevap</p>'}${arka}${k.hatirla ? `<div class="ck-hatirla"><span class="eyebrow">Akılda tut</span><p>${mt(k.hatirla)}</p></div>` : ''}${kon}</div>`
-    : isk ? `<div class="km-isko">${u}<div class="km-bos" data-k="${key}">${sema(k.sema)}</div><p class="ck-dokun">Kutuda ne var, önce söyle; sonra dokunup aç</p></div>`
+    : isk ? `<div class="km-isko">${u}<div class="km-kpk" data-k="${key}">${sema(k.sema)}</div><p class="ck-dokun">Kutuda ne var, önce söyle; sonra dokunup aç</p></div>`
     : `<button class="ck-flip" data-act="km-cevir" data-k="${key}" aria-label="Kartı çevir: cevabı göster"><span class="ck-flip-ic">${u.replace(/<p /g, '<span ').replace(/<\/p>/g, '</span>')}</span><span class="ck-dokun">Cevabı aklından söyle, sonra dokun</span></button>`}</article>`;
   return { g, b: !st.n ? `<button class="btn pri" data-act="km-cevir" data-k="${key}">${isk ? 'Hepsini göster' : 'Cevabı göster'}</button>` : `<div class="km-not">${[[1, 'Bilemedim', 'bad'], [2, 'Zor', ''], [3, 'Bildim', 'ok']].map(([v, a, c]) => `<button class="ck-r ${c}" data-act="km-not" data-k="${key}" data-g="${v}"><span>${a}</span><small>${ad(v)}</small></button>`).join('')}</div>` };
 }
 document.addEventListener('click', e => {
-  const m = e.target.closest && e.target.closest('.km-bos'); if (!m) return;
+  const m = e.target.closest && e.target.closest('.km-kpk'); if (!m) return;
   const z = e.target.closest(BOS_K); if (!z || !m.contains(z) || z.classList.contains('ac')) return;
   z.classList.add('ac'); const L = [...m.querySelectorAll(BOS_K)];
   if (L.every(x => x.classList.contains('ac'))) setTimeout(() => { if (m.isConnected) ACT['km-cevir'](m); }, 900);
