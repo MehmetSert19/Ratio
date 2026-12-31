@@ -1944,38 +1944,105 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "tur": "kitap",
-   "kaynak": "Pratik kitabı · Olay 13",
+   "id": "k28",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Kusurun yok ama ödüyorsun. Hangi beş gerekçeyle?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k29",
+   "tur": "iskelet",
    "b": "b2",
-   "on": "66'da mağdur hangi iki bağı ispatlar?",
+   "on": "Adam çalıştıran hangi üç kapıdan kurtulabilir?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k30",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Yapıdan zarar doğdu: kim sorumlu?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Yapı zararı (69)",
+    "sol": "Yapım bozukluğu",
+    "sag": "Bakım eksikliği",
+    "sat": [
+     [
+      "Malik (zarar anındaki)",
+      "Evet",
+      "Evet"
+     ],
+     [
+      "İntifa ya da oturma hakkı sahibi",
+      "Hayır",
+      "Evet, müteselsil"
+     ],
+     [
+      "Kiracı",
+      "Hayır",
+      "Mağdura karşı hayır; malik ona döner"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k31",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "Trafik kazasında işleten kurtulur mu? Soruları sırala.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b6.0"
+  },
+  {
+   "id": "k32",
+   "tur": "iskelet",
+   "b": "b8",
+   "on": "Birden çok sorumlu var. Biri ödedi, sonra ne olur?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b8.0"
+  },
+  {
+   "id": "k33",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 13 · soru 1",
+   "b": "b2",
+   "on": "Usta, ehliyetsiz (C)'yi iş makinesine oturttu; (C) park hâlindeki arabaya çarptı. Kim öder?",
    "arka": [
-    "**Bağımlılık**: emir ve talimat altında",
-    "**İşlevsel bağ**: zarar iş görülürken"
+    "**(C) TBK 49, usta TBK 66**; müteselsil (61)."
    ],
-   "hatirla": ""
+   "hatirla": "",
+   "semaR": "p:p11_01"
   },
   {
    "id": "k2",
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 13",
    "b": "b2",
-   "on": "Ehliyetsiz operatöre iyi talimat veren usta kurtulur mu?",
+   "on": "Aynı usta “iyi talimat verdim” diyor. Kurtulur mu?",
    "arka": [
-    "**Hayır**: seçmede özen yok",
-    "Tek yol: özenle de zararın doğacağını ispat"
+    "**Kurtulmaz.** Ehliyetsizi seçmek özensizliktir.",
+    "Tek yolu: özen gösterseydi de zararın doğacağını ispat."
    ],
-   "hatirla": "Ehliyetsizi seçen kurtulamaz."
+   "hatirla": ""
   },
   {
    "id": "k3",
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 13",
    "b": "b2",
-   "on": "Çalıştırana karşı 2 yıl ne zaman başlar?",
+   "on": "Usta “iki yıl geçti” diyor. İki yıl ne zaman başlar?",
    "arka": [
-    "Zararı **ve** onun **çalıştıran** olduğunu öğrenince",
-    "Ceza zamanaşımı ona uygulanmaz"
+    "**Zararı ve sorumlunun o olduğunu öğrenince** (TBK 72/1), olay gününden değil."
    ],
    "hatirla": ""
   },
@@ -1984,10 +2051,9 @@
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 13",
    "b": "b7",
-   "on": "Yıkım işçisi iş sahibinin sağlam duvarını da yıktı. Usta hangi sebeplerle sorumlu?",
+   "on": "Yıkım işçisi, iş sahibinin sağlam duvarını da yıktı. İş sahibi ustaya hangi yollardan gider?",
    "arka": [
-    "**116 ve 66 yarışır**; iş sahibi seçer",
-    "İşçi: 49"
+    "**TBK 116 ve 66 yarışır**, iş sahibi seçer. 116'da kurtuluş kanıtı yok."
    ],
    "hatirla": ""
   },
@@ -1996,21 +2062,20 @@
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 14",
    "b": "b4",
-   "on": "Yangından sonra satılan binada kim sorumlu?",
+   "on": "Bakımsız binadan yangın çıktı, sonra bina satıldı. Komşu kime dava açar?",
    "arka": [
-    "**Zarar anındaki** malik"
+    "**Eski malike:** zarar anındaki malik sorumludur (TBK 69)."
    ],
-   "hatirla": "Yangın anında tapu kimdeyse."
+   "hatirla": ""
   },
   {
    "id": "k6",
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 14",
    "b": "b4",
-   "on": "Malik “bakıma özen gösterdim” diyerek kurtulur mu?",
+   "on": "Malik “binaya özen gösteriyordum” diyor. İşe yarar mı?",
    "arka": [
-    "**Hayır**: 69'da kurtuluş kanıtı yok",
-    "Eksikliğin yokluğu ya da illiyetin kesilmesi; ek kusur bunu da kapatır"
+    "**Yaramaz.** TBK 69'da özen kanıtı yok; yalnız eksikliğin yokluğu ya da illiyetin kesilmesi savunulur."
    ],
    "hatirla": ""
   },
@@ -2019,10 +2084,20 @@
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 14",
    "b": "b4",
-   "on": "İntifa hakkı sahibi neden sorumlu?",
+   "on": "Binada intifa hakkı sahibi oturuyor, yangın bakım eksikliğinden çıktı. O da öder mi?",
    "arka": [
-    "Yalnız **bakım eksikliği**, malikle müteselsil (69/2)",
-    "Yapım bozukluğunda sorumlu değil"
+    "**Öder**, malikle müteselsil (TBK 69/2). Sebep yapım bozukluğu olsaydı ödemezdi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 15",
+   "b": "b6",
+   "on": "Babasının arabasını ödünç alan (A) kaza yaptı. Kim, neyle sorumlu?",
+   "arka": [
+    "**(A) TBK 49, baba KTK 85**; müteselsil."
    ],
    "hatirla": ""
   },
@@ -2031,22 +2106,20 @@
    "tur": "kitap",
    "kaynak": "Pratik kitabı · Olay 15",
    "b": "b6",
-   "on": "İşletenin kurtuluşunda iki aşama?",
+   "on": "Kaza direksiyon arızasından oldu, babanın hiç kusuru yok. Kurtulur mu?",
    "arka": [
-    "1: kusur yok + **bozukluk** kazayı etkilemedi",
-    "2: mücbir sebep ya da **ağır kusur**"
+    "**Kurtulmaz.** Kazayı araçtaki bozukluk doğurdu (KTK 86/1)."
    ],
-   "hatirla": "Önce temiz ol, sonra dış sebep göster."
+   "hatirla": ""
   },
   {
-   "id": "k9",
+   "id": "k34",
    "tur": "kitap",
-   "kaynak": "Pratik kitabı · Olay 15",
-   "b": "b6",
-   "on": "Ödünç verilen araçla kaza: sürücü ve sahip?",
+   "kaynak": "Pratik kitabı · Olay 15 · soru 3",
+   "b": "b7",
+   "on": "Kavgada (E) için ceza mahkemesi kesin olarak “yumruk atmadı” dedi. (E)'ye açılan tazminat davası?",
    "arka": [
-    "Sürücü **49**, sahip **KTK 85**",
-    "Müteselsil (61)"
+    "**Reddedilir.** Kesinleşmiş maddi olgu bağlar (TBK 74)."
    ],
    "hatirla": ""
   },
@@ -2055,10 +2128,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay II (09.12.2026)",
    "b": "b8",
-   "on": "Köpekten kaçıp kırık basamakta düşen, tamamını kimden ister?",
+   "on": "Köpekten kaçarken kırık basamakta düştün. Zararın tamamını tek kişiden alabilir misin?",
    "arka": [
-    "Köpek sahibi (67), kat malikleri (69), kiraya veren: **her birinden**",
-    "İçeride hâkim böler (62)"
+    "**Alırsın**, köpek sahibinden (67) ya da kat maliklerinden (69). İç paylaşımı hâkim yapar (62)."
    ],
    "hatirla": ""
   },
@@ -2067,10 +2139,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay I (09.12.2026)",
    "b": "b8",
-   "on": "İşveren işçiye ne ölçüde rücu eder?",
+   "on": "İşveren zararı ödedi, işçiden hepsini isteyebilir mi?",
    "arka": [
-    "**Bizzat sorumlu olduğu ölçüde** (66/4)",
-    "Kısmi olabilir; 73: 2 / 10 yıl"
+    "**Yalnız işçinin bizzat sorumlu olduğu kadarını** (TBK 66/4). Süre 2 ve 10 yıl (73)."
    ],
    "hatirla": ""
   },
@@ -2079,35 +2150,9 @@
    "tur": "not",
    "kaynak": "Son tekrar olayı · Taşıma şirketi",
    "b": "b7",
-   "on": "Taşınan eşya hasarı, çarpılan otomobil, gecikme: dayanaklar?",
+   "on": "Nakliye şoförü taşıdığın dolabı kırdı, yolda bir arabaya çarptı, eşyayı da geç getirdi. Dayanaklar?",
    "arka": [
-    "Eşya: **66 + 116**",
-    "Otomobil: **66**, 116 yok (şartları varsa KTK 85)",
-    "Gecikme: **116**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Son tekrar olayı · At arabası ve kamyon",
-   "b": "b7",
-   "on": "Zamanaşımı bir sorumluya karşı kesildi. Ötekiler?",
-   "arka": [
-    "**Hepsine** karşı kesilir (155/1)",
-    "Sebepler farklı olsa da"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Genel II notu · Kusursuz sorumluluk",
-   "b": "b1",
-   "on": "59 ile 65'in farkı?",
-   "arka": [
-    "59: **geçici** kayıp, kusur karinesi, tam",
-    "65: ayırt etme gücü yok, **hakkaniyet**, tam ya da kısmi"
+    "**Dolap:** 66 ile 116. **Araba:** 66 ya da KTK 85. **Gecikme:** yalnız 116."
    ],
    "hatirla": ""
   },
@@ -2116,139 +2161,31 @@
    "tur": "not",
    "kaynak": "Genel II notu · Kusursuz sorumluluk",
    "b": "b3",
-   "on": "Telleri keserek giren hırsızı köpek ısırdı. Sahip?",
+   "on": "Telleri kesip bahçeye giren hırsızı köpek ısırdı. Sahibi öder mi?",
    "arka": [
-    "Özenini ispatlayıp **kurtulur** (67/2)"
+    "**Özenini ispatlayıp kurtulur** (TBK 67/2)."
    ],
    "hatirla": ""
   },
   {
-   "id": "k16",
+   "id": "k14",
    "tur": "not",
    "kaynak": "Genel II notu · Kusursuz sorumluluk",
-   "b": "b5",
-   "on": "71'de “önemli tehlike” ölçüsü?",
-   "arka": [
-    "**Uzman özenine** rağmen **sık ya da ağır** zarar doğurmaya elverişlilik",
-    "İşletme şart"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "tur": "not",
-   "kaynak": "Genel II notu · Kusursuz sorumluluk",
-   "b": "b4",
-   "on": "69 ile 70 farkı?",
-   "arka": [
-    "69: zarar doğdu, **bozukluk** şart, tazminat",
-    "70: zarar tehlikesi, bozukluk şart değil, **önlem**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "tur": "not",
-   "kaynak": "Genel II notu · Birden çok sorumlu",
-   "b": "b7",
-   "on": "60'ın iki istisnası?",
-   "arka": [
-    "Zarar gören **aksini ister**",
-    "**Kanunda aksi** öngörülür (KTK 85 varken 66 yok)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kusursuz sorumluluk haritası",
    "b": "b1",
-   "tur": "not",
-   "on": "Kurtuluş kanıtı olan ve olmayan kusursuz sorumluluklar?",
+   "on": "Biri sarhoşken, öteki akıl hastasıyken zarar verdi. Aynı maddeye mi bakılır?",
    "arka": [
-    "Var: adam çalıştıran (66), hayvan bulunduran (67), ev başkanı (TMK 369)",
-    "Yok: yapı maliki (69), tehlikeli işletme (71)"
-   ],
-   "hatirla": "Yok olanlarda çıkış yalnız illiyetin kesilmesidir."
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · İşletme düzeni, TBK 66/3",
-   "b": "b2",
-   "tur": "not",
-   "on": "İşletmede adam çalıştıran neyi ayrıca ispatlar?",
-   "arka": [
-    "İşletmenin **çalışma düzeninin** zararı önlemeye elverişli olduğunu",
-    "Seçme, talimat, gözetim ve denetim özenine **ek olarak**"
+    "**Hayır.** Sarhoş: TBK 59, tam öder. Akıl hastası: TBK 65, hakkaniyetle."
    ],
    "hatirla": ""
   },
   {
-   "id": "k21",
-   "yeni": 1,
-   "kaynak": "Ders notu · Teselsülde ödeme ve ibra, TBK 166",
+   "id": "k13",
+   "tur": "not",
+   "kaynak": "Son tekrar olayı · At arabası ve kamyon",
    "b": "b7",
-   "tur": "not",
-   "on": "Sorumlulardan biri öderse ya da ibra edilirse ötekiler ne ölçüde kurtulur?",
+   "on": "İki sorumludan yalnız birine dava açtın. Ötekine karşı süre işlemeye devam eder mi?",
    "arka": [
-    "Ödeme: **ödenen miktar** kadar",
-    "İbra: ibra edilenin **iç payı** kadar"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "yeni": 1,
-   "kaynak": "Ders notu · Sorumlular arası paylaşım, TBK 62",
-   "b": "b8",
-   "tur": "not",
-   "on": "Hâkim iç payları neye göre belirler?",
-   "arka": [
-    "**Kusurun ağırlığı**",
-    "Yaratılan **tehlikenin yoğunluğu**",
-    "Fazlasını ödeyen rücu eder ve zarar görenin haklarına **halef** olur"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k23",
-   "yeni": 2,
-   "kaynak": "Ders notu · TBK 66/2",
-   "b": "b2",
-   "tur": "not",
-   "on": "Çalıştıran seçme, talimat ve denetim özenini nasıl gösterir?",
-   "arka": [
-    "Seçme: kişilik, bilgi, ehliyet ve tecrübe araştırması",
-    "Talimat: uyarı, uygun araç ve malzeme",
-    "Denetim: işin gerektirdiği ölçüde kontrol"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k24",
-   "yeni": 2,
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 13 · Soru 3",
-   "b": "b7",
-   "tur": "kitap",
-   "on": "Zarar gören sözleşme tarafıysa 116 neden 66'dan elverişli?",
-   "arka": [
-    "66'da özen kanıtı kurtarır",
-    "116'da özen kanıtı yok",
-    "116 için arada borç ilişkisi gerekir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k25",
-   "yeni": 2,
-   "kaynak": "Ders notu · TBK 66 ve kamu",
-   "b": "b2",
-   "tur": "not",
-   "on": "İdarenin işçisi ile memurunun verdiği zararda 66 uygulanır mı?",
-   "arka": [
-    "Hizmet sözleşmeli işçi: evet",
-    "Memur: hayır, kamu hukuku; dava idareye"
+    "**Etmez.** Zamanaşımı hepsine karşı kesilir (TBK 155/1)."
    ],
    "hatirla": ""
   },
@@ -2258,27 +2195,12 @@
    "kaynak": "Ders notu · KTK 85, işletilme",
    "b": "b6",
    "tur": "not",
-   "on": "Motoru durduktan sonra hızıyla giden araç ve freni boşalıp kayan araç: işletilme var mı?",
+   "on": "Park edilmiş arabanın freni boşaldı, yokuş aşağı kayıp çarptı. KTK 85 uygulanır mı?",
    "arka": [
-    "Kazandığı hızla giden: var",
-    "Freni boşalıp yer çekimiyle kayan ya da itilen: yok",
-    "İşletilme yoksa kusur ya da araç bozukluğu ispatlanır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k27",
-   "yeni": 2,
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 14 · Soru 2",
-   "b": "b4",
-   "tur": "kitap",
-   "on": "Yapı malikinin ek kusuru neyi değiştirir?",
-   "arka": [
-    "İlliyeti kesen sebeplere dayanma imkânını engeller",
-    "Tazminatı ve rücudaki payı etkiler",
-    "Sorumluluğu kusur sorumluluğuna çevirmez"
+    "**Kural olarak hayır**, araç işletilmiyordu. Kusur ya da araç bozukluğu ispatlanır."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k1 k16 k17 k18 k19 k20 k21 k22 k23 k24 k25 k27"
 }

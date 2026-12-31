@@ -1759,28 +1759,98 @@
  ],
  "kartlar": [
   {
+   "id": "k26",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Yazışmadan sözleşmeye: hangi adımlardan geçilir?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k27",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Sözleşme doğdu. Borçlu ödemezse ne olur, hangi borçta dava yoktur?",
+   "arka": [
+    "Kural: borç dava ve cebri icra yetkisi verir. Eksik borç bunun istisnasıdır."
+   ],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k28",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Önündeki yazı öneri mi, davet mi? Hangi soruları sorarsın?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k29",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Öneren ne kadar süre bağlı kalır?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Kabul ne zaman ulaşmalı?",
+    "sol": "Öneri",
+    "sag": "Bağlılık",
+    "sat": [
+     [
+      "Süreli (TBK 3)",
+      "Süre verilmiş",
+      "Sürenin sonuna kadar"
+     ],
+     [
+      "Hazıra (TBK 4)",
+      "Yüz yüze, telefon, anlık yazışma",
+      "Görüşme bitene kadar"
+     ],
+     [
+      "Hazır olmayana (TBK 5)",
+      "Mektup, e-posta",
+      "Ulaşma, düşünme ve dönüş süresi kadar"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k30",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "Kabul mektubunun dört gününden hangisi önemli?",
+   "arka": [
+    "Kurulma ulaşma günüdür, hüküm gönderme gününden başlar (TBK 11/1)."
+   ],
+   "hatirla": "",
+   "semaR": "b6.0"
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
    "b": "b6",
-   "on": "Kabul 13.10'da yollandı, 16.10'da ulaştı, 19.10'da öğrenildi. Kurulma ve hüküm tarihi?",
+   "on": "Kabul 13.10'da yollandı, 16.10'da ulaştı, 19.10'da okundu. Sözleşme hangi gün kuruldu, hangi günden işler?",
    "arka": [
-    "**Kurulma 16.10**, **hüküm 13.10**",
-    "Ulaşma teorisi; öğrenme aranmaz",
-    "TBK 1, 5, 11/1"
+    "**16.10'da kuruldu, 13.10'dan hüküm doğurur** (TBK 11/1).",
+    "Okunduğu gün önemsizdir, ulaşma yeter."
    ],
-   "hatirla": "Ulaşınca kurulur, gönderildiği günden yürür."
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
    "b": "b5",
-   "on": "Zamanında yollanan kabul geç ulaştı. Öneren ne yapmalı?",
+   "on": "Kabul zamanında yollandı ama on gün geç ulaştı. Öneren sustu. Sözleşme var mı?",
    "arka": [
-    "Bağlı kalmak istemiyorsa **hemen bildirir**: sözleşme kurulmaz",
-    "Susarsa sözleşme ulaştığı gün kurulur",
-    "TBK 5/3"
+    "**Var.** Ulaştığı gün kurulur, gönderildiği günden işler.",
+    "Bağlı kalmak istemeseydi hemen bildirmeliydi (TBK 5/3)."
    ],
    "hatirla": ""
   },
@@ -1789,11 +1859,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay I (28.10.2026)",
    "b": "b5",
-   "on": "Vazgeçme e-postası kabul mektubundan önce ulaştı. Sonuç?",
+   "on": "(B) kabul mektubunu yolladı, mektup varmadan e-postayla vazgeçti. Sonuç?",
    "arka": [
-    "Kabul **yapılmamış sayılır**, sözleşme kurulmaz",
-    "TBK 10/2",
-    "TBK 11 kurulmamış sözleşmeyi ayakta tutmaz"
+    "**Sözleşme kurulmadı.** Kabul yapılmamış sayılır (TBK 10/2)."
    ],
    "hatirla": ""
   },
@@ -1802,11 +1870,10 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
    "b": "b4",
-   "on": "Camdaki fiyatlı kiralık ilanı ne sayılır?",
+   "on": "Penceredeki fiyatlı “kiralık” ilanını gören (K) “tuttum” dedi. Kira kuruldu mu?",
    "arka": [
-    "**Öneriye davet**",
-    "Kiracının kişiliği önemli, daire tek (TBK 8/1)",
-    "“Tuttum” diyen öneri yapar"
+    "**Kurulmadı.** İlan davettir: kiracının kişiliği önemli, ev tektir (TBK 8/1).",
+    "“Tuttum” öneridir, ev sahibi kabul etmelidir."
    ],
    "hatirla": ""
   },
@@ -1815,10 +1882,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
    "b": "b4",
-   "on": "Kuaförlere dağıtılan fiyat broşürü ne sayılır?",
+   "on": "Firma kuaförlere fiyatlı broşür dağıttı. Kuaför sipariş verdi, firma “fiyat arttı” diyor. Haklı mı?",
    "arka": [
-    "**Herkese açık öneri** (TBK 8/2)",
-    "Sipariş kabuldür, firma bağlanır"
+    "**Haksız.** Fiyat listesi göndermek öneridir (TBK 8/2); sipariş kabuldür."
    ],
    "hatirla": ""
   },
@@ -1827,220 +1893,10 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay II (28.10.2026)",
    "b": "b4",
-   "on": "Kapıya bırakılan boyayı kullanan kuaför öder mi?",
+   "on": "Firma istenmeden kapıya boya bıraktı, kuaför kullandı. Para öder mi?",
    "arka": [
-    "**Hayır**; TBK 7: öneri yok, kabul yok",
-    "İade ve saklama yükümü de yok",
-    "Tüketici olmadığından TKHK uygulanmaz"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k7",
-   "tur": "kitap",
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
-   "b": "b5",
-   "on": "Öneren, öneriyi okuyup kabul eden kişiye sonradan yeni koşul yolladı. Hangisi geçerli?",
-   "arka": [
-    "**İlk öneri**: öğrenilmiş öneri geri alınamaz (TBK 10)",
-    "Sözleşme ilk koşullarla kurulur"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "kitap",
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
-   "b": "b6",
-   "on": "“7 gün susarsan kabul sayarım” kaydı işe yarar mı?",
-   "arka": [
-    "**Hayır**, susma kabul değildir",
-    "İstisna: TBK 6 (kanun, işin özelliği, durum) ve TBK 503"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 1",
-   "b": "b1",
-   "on": "Dört edim türünün imkânsızlıktaki kaderi?",
-   "arka": [
-    "Parça: olur (112 / 136)",
-    "Tür: kural olarak olmaz, temerrüt",
-    "Sınırlı tür: stok tümüyle telef olursa",
-    "Seçimlik: kalan edim ifa edilir"
-   ],
-   "hatirla": "_Genus non perit_"
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 2",
-   "b": "b2",
-   "on": "Borç, hukuki vazife ve yüklenti nasıl ayrılır?",
-   "arka": [
-    "Borç: dava ve icra var",
-    "Vazife: dava yok, başka sonuç (boşanma)",
-    "Yüklenti: dava yok, **hak kaybı** (ayıp ihbarı)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 2",
-   "b": "b2",
-   "on": "Aynı malı ikinci kez satın alan üçüncü kişi ilk alıcıya karşı sorumlu mu?",
-   "arka": [
-    "Kural olarak **hayır**: nisbilik",
-    "Sırf zarar vermek için davranmışsa TBK 49/2",
-    "Şerh varsa munzam etki"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 4",
-   "b": "b3",
-   "on": "Karma, bileşik, sui generis sözleşme farkı?",
-   "arka": [
-    "**Bileşik**: ayrı sözleşmeler birbirine bağlı",
-    "**Karma**: tip unsurları tek sözleşmede (arsa payı karşılığı inşaat)",
-    "**Sui generis**: kanuni unsur yok"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 6",
-   "b": "b6",
-   "on": "Açık kabul gerekmeyen hâlde kurulma ve hüküm anı?",
-   "arka": [
-    "Kurulma: **red süresinin bitmesi**",
-    "Hüküm: **önerinin ulaşması** (TBK 11/2)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Sınav sabahı özeti · Konu 6",
-   "b": "b7",
-   "on": "Tacir teyit mektubuna kaç gün içinde itiraz etmeli?",
-   "arka": [
-    "**8 gün** (TTK 21/3)",
-    "İtiraz etmezse mektup sözleşmeye uygun sayılır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Öneri süresi",
-   "b": "b5",
-   "tur": "not",
-   "on": "“On gün bağlıyım” ile “on gün içinde cevap verin” kayıtlarında süre ne zaman başlar?",
-   "arka": [
-    "“On gün bağlıyım”: önerinin **gönderildiği** andan",
-    "“On gün içinde cevap verin”: önerinin **ulaştığı** andan"
-   ],
-   "hatirla": "İlkinde öneren kendini, ikincisinde muhatabı ölçer."
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · Hazır olanlar",
-   "b": "b5",
-   "tur": "not",
-   "on": "Telefon, e-posta, temsilci, haberci: hangisi hazırlar arasıdır?",
-   "arka": [
-    "Hazır: telefon, anlık yazışma, temsilci",
-    "Hazır değil: e-posta, mektup, faks, haberci"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Şartlı kabul",
-   "b": "b6",
-   "tur": "not",
-   "on": "“Kabul ediyorum ama bedel 500 TL az olsun” ne demektir?",
-   "arka": [
-    "Kabul değildir",
-    "Önerinin **reddi** + **yeni öneri**",
-    "İlk öneren artık eski önerisiyle bağlı değildir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Susma",
-   "b": "b6",
-   "tur": "not",
-   "on": "Susmanın sözleşme kurduğu iki kanuni hâl?",
-   "arka": [
-    "**TBK 6**: açık kabul beklenmiyorsa, uygun sürede ret yok",
-    "**TBK 503**: resmî sıfat, meslek ya da duyuru gereği vekâlet, hemen ret yok"
-   ],
-   "hatirla": "Bunların dışında susma kabul değildir."
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Arttırma",
-   "b": "b4",
-   "tur": "not",
-   "on": "Arttırmada öneri ve kabul hangisidir?",
-   "arka": [
-    "Arttırmaya çıkarma: öneriye davet",
-    "Pey sürme: **öneri**",
-    "İhale: **kabul**",
-    "“Mutlaka ihale edilecek” denmişse arttırma öneri, en yüksek pey kabul"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Sözleşme türleri",
-   "b": "b3",
-   "tur": "not",
-   "on": "Tek tarafa borç yükleyen sözleşme ile tek taraflı hukuki işlem farkı?",
-   "arka": [
-    "Sözleşme: **iki irade**, borç tek tarafta (bağışlama vaadi, kefalet)",
-    "Tek taraflı işlem: **tek beyan** (ödül sözü, vasiyet)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k21",
-   "yeni": 2,
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 4",
-   "b": "b4",
-   "tur": "kitap",
-   "on": "Ismarlanmadan gelen malı geri göndermeli, saklamalı ya da haber vermeli misin?",
-   "arka": [
-    "Geri gönderme ve saklama borcu yok (TBK 7).",
-    "Bilerek gönderilmişse haber verme borcu da yok.",
-    "Riziko gönderendedir."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "yeni": 2,
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 2",
-   "b": "b4",
-   "tur": "kitap",
-   "on": "“Ya 18 ay ya 24 ay” diye iki seçenek sunan yazı öneri midir?",
-   "arka": [
-    "Evet, içeriği kesinse seçim hakkı tanıyan açıklama da öneridir.",
-    "Muhatap birini seçince kabul etmiş olur."
+    "**Ödemez, iade de etmez** (TBK 7).",
+    "Öneri yoktur; kullanmak kabul sayılmaz."
    ],
    "hatirla": ""
   },
@@ -2050,39 +1906,94 @@
    "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 1",
    "b": "b4",
    "tur": "kitap",
-   "on": "“Faiz indirilebilir, karşılıklı değerlendirilir” diyen ihtarname nedir?",
+   "on": "Alacaklı “faizde indirim değerlendirilebilir” diye yazdı, borçlu kabul etti. Anlaşma var mı?",
    "arka": [
-    "Öneriye davet: kesin ve bağlayıcı “son söz” değildir (TBK 8/1).",
-    "Cevap veren borçlu bununla sözleşme kurmuş olmaz."
+    "**Yok.** Kesin söz değildir, öneriye davettir (TBK 8/1)."
    ],
    "hatirla": ""
   },
   {
-   "id": "k24",
-   "yeni": 2,
-   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 2",
-   "b": "b5",
+   "id": "k31",
    "tur": "kitap",
-   "on": "Öneri hangi iki hâlde geri alınabilir?",
+   "kaynak": "Pratik kitabı · Olay 1 · soru 2",
+   "b": "b5",
+   "on": "Borçlu %55 indirimi kabul etti, sonra %60 istediğini yazdı. Hangisi geçerli?",
    "arka": [
-    "Geri alma öneriden önce ya da onunla aynı anda ulaşırsa.",
-    "Sonra ulaşmış ama muhatap önce geri almayı öğrenmişse.",
-    "Öneri öğrenildiyse artık geç (TBK 10)."
+    "**%55.** İlk yazı kabuldür ve sözleşmeyi kurmuştur.",
+    "İkinci yazı geç kalmış geri almadır (TBK 10)."
    ],
    "hatirla": ""
   },
   {
-   "id": "k25",
-   "yeni": 2,
-   "kaynak": "Ders notu · Sözleşmenin tamamlanması",
+   "id": "k32",
+   "tur": "kitap",
+   "kaynak": "Pratik kitabı · Olay 1 · soru 3",
+   "b": "b6",
+   "on": "“Susarsan makineyi almış sayarım” diye yazdı, otel sustu. Satış kuruldu mu?",
+   "arka": [
+    "**Kurulmadı.** Susma kabul değildir; TBK 6'daki istisnalar da yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "kitap",
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1",
+   "b": "b5",
+   "on": "Öneriyi okuyup kabul ettin. Öneren sonradan yeni koşul gönderdi. Bağlı mısın?",
+   "arka": [
+    "**Hayır.** Öğrenilmiş öneri geri alınamaz (TBK 10); sözleşme ilk koşullarla kurulmuştur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şartlı kabul",
    "b": "b6",
    "tur": "not",
-   "on": "Esaslı nokta ile ikinci derece nokta eksikse ne olur?",
+   "on": "“Kabul ediyorum ama 500 TL eksik olsun” dedin. Öneren eski fiyatla bağlı mı?",
    "arka": [
-    "Esaslı nokta eksik: sözleşme kurulmamıştır.",
-    "İkinci derece nokta hiç konuşulmamış: kurulur, boşluğu hâkim doldurur (TBK 2)."
+    "**Artık bağlı değil.** Bu söz red ve yeni öneridir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k22",
+   "yeni": 2,
+   "kaynak": "Helvacı/Kocabaş hap kitabı · Olay 1 · Soru 2",
+   "b": "b4",
+   "tur": "kitap",
+   "on": "“Ya 18 ay ya 24 ay vade” yazısı öneri midir?",
+   "arka": [
+    "**Öneridir**, içeriği kesinse. Muhatap birini seçince sözleşme kurulur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Sınav sabahı özeti · Konu 2",
+   "b": "b2",
+   "on": "Satıcı sana sattığı malı başkasına da sattı. İkinci alıcıya gidebilir misin?",
+   "arka": [
+    "**Kural olarak hayır.** Alacağın nisbidir.",
+    "Sırf sana zarar vermek için aldıysa gidersin (TBK 49/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Arttırma",
+   "b": "b4",
+   "tur": "not",
+   "on": "Açık arttırmada pey sürdün. Sözleşme ne zaman kurulur?",
+   "arka": [
+    "**İhaleyle.** Pey öneridir, ihale kabuldür (TBK 275)."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k8 k9 k10 k12 k13 k14 k15 k16 k18 k20 k21 k24 k25"
 }
