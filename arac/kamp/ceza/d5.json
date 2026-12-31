@@ -1826,28 +1826,145 @@
  ],
  "kartlar": [
   {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Bir ceza olayını hangi sırayla çözersin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Her katmanda ne eksikse ne olur?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Suçun katmanları",
+    "sol": "Sorusu",
+    "sag": "Kaldıran",
+    "sat": [
+     [
+      "Tipiklik, maddi",
+      "Fail, mağdur, hareket, netice var mı?",
+      "Hareket ya da konu yok"
+     ],
+     [
+      "Tipiklik, manevi",
+      "Kast mı, taksir mi?",
+      "İkisi de yok, unsurda hata"
+     ],
+     [
+      "Hukuka aykırılık",
+      "Uygunluk nedeni var mı?",
+      "Savunma, rıza, kanun hükmü"
+     ],
+     [
+      "Kusur",
+      "Fail kınanabilir mi?",
+      "Yaş, zorunluluk, tehdit"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Mağdur, zarar gören ve konu aynı kişi mi?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b3.0"
+  },
+  {
+   "id": "k26",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Zorla yaptırılan şey: hareket var mı?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b5.0"
+  },
+  {
+   "id": "k27",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "Kanun hareketi nasıl tarif edebilir?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "Suç kanunun tarif ettiği gibi işlenir",
+    "kok": "Hareket",
+    "dal": [
+     {
+      "b": "Serbest",
+      "x": "Her davranış olur",
+      "alt": [
+       "Öldürme",
+       "Yaralama"
+      ]
+     },
+     {
+      "b": "Bağlı",
+      "x": "Yalnız sayılan biçim",
+      "alt": [
+       "Hırsızlık",
+       "Direnme"
+      ]
+     },
+     {
+      "b": "Seçimlik",
+      "x": "Sayılanlardan biri yeter",
+      "alt": [
+       "Konuta girme ya da çıkmama"
+      ]
+     },
+     {
+      "b": "Bileşik",
+      "x": "İki hareket birlikte",
+      "alt": [
+       "Yağma: cebir ve alma"
+      ]
+     }
+    ]
+   }
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay I (03.11.2026)",
    "b": "b6",
-   "on": "Hırsızı izleyip alarma basmayan güvenlikçi hangi suçu işler?",
+   "on": "Güvenlikçi hırsızı kameradan izledi, kızgın olduğu için kılını kıpırdatmadı. Hırsızlığa ortak mı?",
    "arka": [
-    "Yalnız suçu bildirmeme (278/1).",
-    "Hırsızlık bağlı hareketli; ihmalle işlenmesi kanunda yok.",
-    "İrtibat yok: şerik de değil."
+    "**Değil**, yalnız suçu bildirmeme (278). Hırsızlık ihmalle işlenemez, anlaşma da yok."
    ],
-   "hatirla": "Seyirci garantör = 278"
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay I (03.11.2026)",
    "b": "b6",
-   "on": "Kitap çantada, hırsız müze kapısında müdüre levyeyle vuruyor. Hangi suç?",
+   "on": "Hırsız kitabı çantaya koydu, kapıda müdüre levyeyle vurdu. Hangi suç?",
    "arka": [
-    "Yağma (148, 149); hırsızlık yağmaya döner.",
-    "Mal henüz zilyedin alanından çıkmadı.",
-    "Ağır yaralama için ayrıca kasten yaralama (149/2)."
+    "**Yağma** (149). Mal henüz müzeden çıkmamıştı. Ağır yaralama ayrıca cezalandırılır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay I · soru 2",
+   "b": "b3",
+   "on": "Bu yağmada mağdur müze mi, müdür mü?",
+   "arka": [
+    "**Müdür.** Müze suçtan zarar görendir."
    ],
    "hatirla": ""
   },
@@ -1856,74 +1973,42 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay II (03.11.2026)",
    "b": "b2",
-   "on": "Tahsilat şefi ve temizlikçi aynı kasadan para alıyor. Suçlar?",
+   "on": "Belediyede tahsilat şefi topladığı paradan, temizlikçi aynı kasadan aldı. Aynı suç mu?",
    "arka": [
-    "Şef: zimmet (247/1), görünüşte özgü suç.",
-    "Temizlikçi: nitelikli hırsızlık (142/1-a), genel suç."
+    "**Değil.** Şef zimmet (kamu görevlisi, para görevi gereği elinde), temizlikçi nitelikli hırsızlık."
    ],
-   "hatirla": "Elindeki / kasadaki"
+   "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay III (03.11.2026)",
    "b": "b3",
-   "on": "Ödünç bisiklet, vezne parası, hırsızın cüzdanı çalındı. Mağdurlar?",
+   "on": "Hırsızın cüzdanı çalındı, içinde çaldığı para var. Bu hırsızlığın mağduru kim?",
    "arka": [
-    "Ödünç alan, vezne memuru, hırsız.",
-    "Malikler suçtan zarar görendir."
+    "**Hırsız.** Mal kimin fiilî hâkimiyetinden alındıysa mağdur odur; banka zarar görendir."
    ],
-   "hatirla": "Kimin elinden?"
+   "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "okul",
    "kaynak": "Okul Pratiği 2 · Olay IV, 1 (03.11.2026)",
    "b": "b4",
-   "on": "Epilepsi nöbetinde vazo kıran kişi?",
+   "on": "Epilepsi nöbetinde kolu vazoya çarptı. Mala zarar verme mi?",
    "arka": [
-    "Fiil yok, suç yok.",
-    "Taksirle mala zarar verme de suç değil (22/1).",
-    "Bedel: TBK 65 hakkaniyet sorumluluğu."
+    "**Fiil yok, suç yok.** Kasılma iradi değildir."
    ],
    "hatirla": ""
   },
   {
-   "id": "k6",
+   "id": "k10",
    "tur": "okul",
-   "kaynak": "Okul Pratiği 3 · Metin sorusu (10.11.2026)",
-   "b": "b6",
-   "on": "84, 116 ve 133'ün ortak hareket özelliği?",
+   "kaynak": "Okul Pratiği 3 · Olay VII (19.11.2026)",
+   "b": "b4",
+   "on": "Bekçi köpeği vazoları kırdı. Köpeğin fiili suç olur mu?",
    "arka": [
-    "Üçü de seçimlik hareketli.",
-    "116'da girme icrai, çıkmama ihmali.",
-    "133 ayrıca vasıtaya bağlı."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k7",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 3 · Olay IV (19.11.2026)",
-   "b": "b6",
-   "on": "Sahte özel belge çekmecede yakalandı. Suç?",
-   "arka": [
-    "Yok; hazırlık hareketi (Yargıtay).",
-    "207 bileşik: düzenleme + kullanma.",
-    "Karşı görüş: teşebbüs."
-   ],
-   "hatirla": "204 veya, 207 ve"
-  },
-  {
-   "id": "k8",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 3 · Olay V (19.11.2026)",
-   "b": "b3",
-   "on": "Kendi malını başkasınınki sanıp gece alan kişi?",
-   "arka": [
-    "Cezasız; “başkasına ait” unsuru yok.",
-    "İşlenemez suç, teşebbüs de yok.",
-    "Gece artırımı da düşer."
+    "**Olmaz.** Hayvan davranışı fiil değildir; bekçinin de kastı yok. Zarar tazminatla giderilir."
    ],
    "hatirla": ""
   },
@@ -1932,24 +2017,32 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay VI (19.11.2026)",
    "b": "b5",
-   "on": "Ölüm tehdidiyle veri kopyalayan çalışan?",
+   "on": "Başına tabanca dayanan çalışan hasta verilerini kopyaladı. Fiil var mı, ceza var mı?",
    "arka": [
-    "Fiil unsuru var (135).",
-    "Kusur yok (28/1), ceza verilmez.",
-    "Tehdit eden fail sayılır."
+    "**Fiil var, ceza yok** (TCK 28/1). Tehdit eden fail sayılır."
    ],
-   "hatirla": "Silah kusuru siler"
+   "hatirla": ""
   },
   {
-   "id": "k10",
+   "id": "k7",
    "tur": "okul",
-   "kaynak": "Okul Pratiği 3 · Olay VII (19.11.2026)",
-   "b": "b4",
-   "on": "Komut dinlemeyen bekçi köpeği vazo kırdı. Mala zarar verme?",
+   "kaynak": "Okul Pratiği 3 · Olay IV (19.11.2026)",
+   "b": "b6",
+   "on": "Sahte borç belgesi hazırladı, çekmecede sakladı. Suç tamam mı?",
    "arka": [
-    "Yok; hayvan davranışı fiil değil.",
-    "Taksirli hali yok (22/1), tüzel kişiye ceza yok (20).",
-    "Zarar: TBK 66–67."
+    "**Değil:** özel belgede kullanma da gerekir. Yargıtay hazırlık hareketi sayar.",
+    "Karşı görüş: teşebbüs. Resmî belgede düzenlemek yeterdi."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 · Olay V (19.11.2026)",
+   "b": "b3",
+   "on": "Komşunun sandığı saksıyı gece alıp götürdü, kendi malıymış. Hırsızlık mı?",
+   "arka": [
+    "**Değil.** “Başkasına ait” unsuru yok; işlenemez suç."
    ],
    "hatirla": ""
   },
@@ -1958,49 +2051,20 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay VIII (19.11.2026)",
    "b": "b6",
-   "on": "217/A: kapalı listeye yazan ve açık hesaptan yayan?",
+   "on": "Zehir yalanını yirmi yakın arkadaşına yazdı, biri herkese açık paylaştı. Kim suç işledi?",
    "arka": [
-    "Kapalı liste: alenilik yok, fiil unsuru yok.",
-    "Açık hesap: fiil unsuru var; saik ayrıca ispatlanır."
+    "**Yalnız açık paylaşan.** Kapalı liste aleni değildir."
    ],
    "hatirla": ""
   },
   {
-   "id": "k12",
+   "id": "k29",
    "tur": "okul",
-   "kaynak": "Çift sınıf Pratiği 4 · Olay 17 (26.11.2026)",
-   "b": "b6",
-   "on": "81, 94, 141, 204: hareket türleri?",
+   "kaynak": "Okul Pratiği 2 · Olay IV · 2",
+   "b": "b4",
+   "on": "Anne bebeğini günlerce beslemedi, bebek öldü. “Hiçbir şey yapmadım” der. Fiil var mı?",
    "arka": [
-    "81 serbest, 94 serbest (özgü suç).",
-    "141 bağlı (almak).",
-    "204 seçimlik, tehlike suçu."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 13",
-   "b": "b1",
-   "on": "Suçun katmanları sırayla?",
-   "arka": [
-    "Tipiklik (maddi, manevi)",
-    "Hukuka aykırılık",
-    "Kusur",
-    "Diğer cezalandırılabilme şartları"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 17",
-   "b": "b7",
-   "on": "Somut ve soyut tehlike suçu?",
-   "arka": [
-    "Somut: tehlike her olayda ispat edilir (tehlikeli araç kullanma).",
-    "Soyut: kanun tehlikeyi varsayar (alkollü araç kullanma)."
+    "**Var, ihmali hareket.** Kast varsa ihmali öldürme (83 ve 82), taksirse 85."
    ],
    "hatirla": ""
   },
@@ -2009,25 +2073,9 @@
    "tur": "not",
    "kaynak": "Ders notu · Netice",
    "b": "b7",
-   "on": "Tek kurşunla iki kişi yaralandı; ardı ardına üç yumruk atıldı. Kaçar suç var?",
+   "on": "Tek kurşun iki kişiyi yaraladı; başka biri aynı kişiye üç yumruk attı. Kaçar suç?",
    "arka": [
-    "Kurşun: iki yaralama; kaç netice varsa o kadar suç.",
-    "Yumruklar: tek yaralama; aynı karar, aynı olay (hukuki fiil tekliği).",
-    "İstisnalar: zincirleme (43), bileşik suç, fikri içtima (44)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "tur": "not",
-   "kaynak": "Son tekrar · 3.13",
-   "b": "b8",
-   "on": "Meşru savunma ile zorunluluk hâlinin dört farkı?",
-   "arka": [
-    "Nitelik: hukuka uygunluk / kusuru kaldırma.",
-    "Yön: saldırgan / kusursuz üçüncü kişi.",
-    "Oran: yararlar tartılmaz / korunan yarar üstün ya da eşit olmalı.",
-    "Karar: beraat / ceza verilmesine yer yok."
+    "**Kurşun iki, yumruklar tek yaralama.**"
    ],
    "hatirla": ""
   },
@@ -2036,11 +2084,9 @@
    "tur": "not",
    "kaynak": "Son tekrar · 3.10, 3.14",
    "b": "b8",
-   "on": "Saldırgan kaçmaya başladı, arkasından vurdu. Meşru savunma mı?",
+   "on": "Saldırgan kaçarken arkasından vurdu. Meşru savunma mı?",
    "arka": [
-    "Hayır; saldırı bitti, tekrarı beklenmiyor.",
-    "Olsa olsa haksız tahrik (29): müebbet yerine 12–18 yıl.",
-    "Fiil hukuka aykırı kalır, yalnız ceza iner."
+    "**Değil**, saldırı bitti. Olsa olsa haksız tahrik indirimi (TCK 29)."
    ],
    "hatirla": ""
   },
@@ -2049,11 +2095,9 @@
    "tur": "not",
    "kaynak": "Son tekrar · 3.15",
    "b": "b8",
-   "on": "Panikle savunma sınırını aşan ile kasten aşan?",
+   "on": "Eve giren silahlıya karşı panikle gereğinden fazla ateş etti. Ceza?",
    "arka": [
-    "Mazur görülebilir heyecan, korku, telaş: ceza yok (27/2, yalnız meşru savunma).",
-    "Taksirle aşan: taksirli suç cezası 1/6–1/3 indirilir (27/1).",
-    "Kasten aşan: tam ceza."
+    "**Yok**, mazur görülebilir korku ve telaşla aştıysa (TCK 27/2)."
    ],
    "hatirla": ""
   },
@@ -2063,51 +2107,12 @@
    "kaynak": "Ders notu · Özgü suç",
    "b": "b2",
    "tur": "not",
-   "on": "Zimmete yardım eden sivil kişi hangi sıfatla sorumlu olur?",
+   "on": "Sivil arkadaşı memura zimmet için yardım etti. O da zimmetin faili mi?",
    "arka": [
-    "Fail olamaz",
-    "**Azmettiren ya da yardım eden** olur (TCK 40/2)"
+    "**Fail olamaz**, yardım eden olur (TCK 40/2)."
    ],
    "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · Suçun katmanları",
-   "b": "b1",
-   "tur": "not",
-   "on": "Objektif şart ile şahsi cezasızlık sebebi farkı?",
-   "arka": [
-    "Objektif şart yoksa **hiçbir** ortak cezalandırılmaz (hileli iflasta iflas kararı)",
-    "Şahsi sebep yalnız **kendisinde bulunana** yarar (TCK 40/1)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k21",
-   "yeni": 1,
-   "kaynak": "Ders notu · Nitelikli hâl",
-   "b": "b3",
-   "tur": "not",
-   "on": "Hırsız silahlıydı ama silahı hiç kullanmadı. Nitelikli hâl uygulanır mı?",
-   "arka": [
-    "Hayır",
-    "Araç ile fiil arasında **nedensellik** gerekir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "yeni": 1,
-   "kaynak": "Ders notu · Fiil icrai mi ihmali mi",
-   "b": "b6",
-   "tur": "not",
-   "on": "Solunum cihazını hekim ya da üçüncü kişi kapatırsa?",
-   "arka": [
-    "Hekim: normatif olarak **ihmal**",
-    "Üçüncü kişi: **icra**"
-   ],
-   "hatirla": "Ağırlık noktasına bak"
   }
- ]
+ ],
+ "kartEski": "k6 k12 k13 k14 k16 k20 k21 k22"
 }

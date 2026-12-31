@@ -1202,28 +1202,118 @@
  ],
  "kartlar": [
   {
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "“Hiçbir şey yapmadı.” TCK 83 mü, 98 mi?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Garantörlük nereden doğar?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "Harekete geçmek zorunda olan",
+    "kok": "Garantör",
+    "dal": [
+     {
+      "b": "Kanun",
+      "x": "Aile bağı",
+      "alt": [
+       "Anne ve çocuk",
+       "Eşler (baskın görüş)"
+      ]
+     },
+     {
+      "b": "Sözleşme",
+      "x": "Görevi üstlenmek",
+      "alt": [
+       "Doktor",
+       "Otelci",
+       "Bekçi"
+      ]
+     },
+     {
+      "b": "Önceki davranış",
+      "x": "Tehlikeyi kendisi yarattı",
+      "alt": [
+       "Kaza yapıp kaçan"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "İki tür ihmali suçu ayır.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b1.0"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Yaralıyı bırakıp gitti. Üç olay, üç sonuç.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Garantör olmayan herkesin yükümlülüğü ne?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "TCK 98",
+    "sol": "Ne oldu?",
+    "sag": "Ceza",
+    "sat": [
+     [
+      "98/1",
+      "Yardım etmedi, bildirmedi; ölüm yok",
+      "1 yıla kadar hapis ya da para"
+     ],
+     [
+      "98/2",
+      "Bu yüzden öldü",
+      "1 ila 3 yıl"
+     ]
+    ]
+   }
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
    "b": "b3",
-   "on": "Doktor yedek oksijeni bilerek açmadı, hemşire hastayı kurtardı. Doktorun suçu?",
+   "on": "Solunum cihazı durdu. Doktor gördü, yedeği açmadan çıktı; hemşire hastayı kurtardı. Doktor?",
    "arka": [
-    "82/1-e + 83 + 35: ihmali öldürmeye teşebbüs.",
-    "Sözleşmeden garantör, doğrudan kast.",
-    "Rıza ve merhamet geçersiz."
+    "**İhmali öldürmeye teşebbüs** (82/1-e, 83, 35). Garantör ve kasten hareketsiz."
    ],
-   "hatirla": "83 + 35"
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
    "b": "b5",
-   "on": "Morardığını görüp giden arkadaş?",
+   "on": "Arkadaşı da morardığını görüp gitti. O da aynı suçtan mı?",
    "arka": [
-    "98/1.",
-    "Garantör değil; haber verebilirdi.",
-    "Ölüm yok: 98/2 değil."
+    "**Hayır, yalnız TCK 98/1.** Garantör değil."
    ],
    "hatirla": ""
   },
@@ -1232,11 +1322,31 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay I (10.11.2026)",
    "b": "b3",
-   "on": "“Fişini çekin” diyen abi sorumlu mu?",
+   "on": "Abi önceden “fişini çekin” demişti. Sorumlu mu?",
    "arka": [
-    "Hayır.",
-    "Rızası geçersiz: hak sahibi değil, yaşam tasarruf edilemez.",
-    "Öneri reddedildi; kastı sonraki fiili kapsamıyor."
+    "**Değil.** Rızası geçersiz, isteği de sonraki fiili kapsamıyor."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 (10.11.2026) · Olay I",
+   "b": "b3",
+   "on": "Doktor “acı çekmesin diye yaptım” diyor. Merhamet kurtarır mı?",
+   "arka": [
+    "**Kurtarmaz.** Yaşam üzerinde rıza da merhamet de geçersizdir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 5 · Olay 18",
+   "b": "b2",
+   "on": "Cihazın durduğunu gören, hastanın eşi olsaydı?",
+   "arka": [
+    "**Baskın görüş: garantör**, 83'ten sorumlu. Karşı görüş: yalnız 98/2."
    ],
    "hatirla": ""
   },
@@ -1245,11 +1355,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay II, a (10.11.2026)",
    "b": "b2",
-   "on": "Otel yangını: otelci, anne, bekçi?",
+   "on": "Yangında otelci kaçtı, anne bebeğini bıraktı, bekçi şezlongu çekmedi. Ortak suçları?",
    "arka": [
-    "Üçü de garantör ve ölümü kabullendi: 83 + 21/2.",
-    "Kaynak: sözleşme, TMK 340, iş sözleşmesi.",
-    "Bebek için 82/1-d, e."
+    "**İhmali öldürme, olası kast** (83, 21/2). Üçü de garantör ve ölümü kabullendi."
    ],
    "hatirla": ""
   },
@@ -1258,180 +1366,32 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay II, a (10.11.2026)",
    "b": "b3",
-   "on": "Otel yangını: şef ve itfaiye eri?",
+   "on": "Vanayı açık unutan şef ile geciken itfaiyeci?",
    "arka": [
-    "Şef: taksirle öldürme (85/2).",
-    "İtfaiye eri: bilinçli taksirle öldürme (85/1 + 22/3)."
+    "**Şef taksir** (85/2), öngörmedi. **İtfaiyeci bilinçli taksir** (85/1, 22/3), öngördü ama güvendi."
    ],
-   "hatirla": "Güvenen taksirde kalır"
+   "hatirla": ""
   },
   {
    "id": "k6",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay III, a (19.11.2026)",
    "b": "b4",
-   "on": "Meşru savunmayla yaralayıp giden kişi garantör mü?",
+   "on": "Bıçaklı saldırganı yaraladın ve gittin, kan kaybından öldü. İhmali öldürme mi?",
    "arka": [
-    "Hayır (ağırlıklı görüş): davranışı hukuka uygun.",
-    "Yardım ve bildirim yapmadıysa 98/2 olabilir."
+    "**Hayır** (ağırlıklı görüş): savunman hukuka uygundu, garantör değilsin.",
+    "Haber vermediysen 98/2 gündeme gelir."
    ],
-   "hatirla": "Haklı yaralayan garantör olmaz"
+   "hatirla": ""
   },
   {
    "id": "k7",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay III, b (19.11.2026)",
    "b": "b4",
-   "on": "Anında ölen yayayı bırakıp kaçan sürücü?",
+   "on": "Sarhoş sürücü çarptı, yaya saniyeler içinde öldü, sürücü kaçtı. 83 uygulanır mı?",
    "arka": [
-    "83 yok: konu yok, varsayımsal nedensellik yok.",
-    "Garantördür ama 85'ten sorumludur."
-   ],
-   "hatirla": "Ölüye yardım edilemez"
-  },
-  {
-   "id": "k8",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 2 · Olay IV, 2 (03.11.2026)",
-   "b": "b2",
-   "on": "Bebeğini beslemeyen anne?",
-   "arka": [
-    "Kast varsa 83 + 82/1-d, e.",
-    "Kanundan garantör (velayet).",
-    "Taksirse 85."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k9",
-   "tur": "okul",
-   "kaynak": "Çift sınıf Pratiği 5 · Olay 18 (03.12.2026)",
-   "b": "b2",
-   "on": "Eş, eşine karşı garantör mü?",
-   "arka": [
-    "Baskın görüş: evet, TMK 185/3.",
-    "Karşı görüş: hayır, yalnız 98/2."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 16",
-   "b": "b3",
-   "on": "TCK 83'ün beş şartı?",
-   "arka": [
-    "Eşdeğerlik",
-    "Garantörlük",
-    "Varsayımsal nedensellik",
-    "İmkân",
-    "Kast (taksirde 85)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 16",
-   "b": "b2",
-   "on": "Garantörlüğün üç kaynağı?",
-   "arka": [
-    "Kanun",
-    "Sözleşme",
-    "Önceki tehlikeli davranış (83/2-b)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Hap kitabı · TCK 83/3",
-   "b": "b3",
-   "on": "83/3'te ceza nasıl belirlenebilir?",
-   "arka": [
-    "Ağırlaştırılmış müebbet yerine 20–25 yıl.",
-    "Müebbet yerine 15–20 yıl.",
-    "Diğer hâllerde 10–15 yıl.",
-    "İndirim zorunlu değil."
-   ],
-   "hatirla": "20–25 / 15–20"
-  },
-  {
-   "id": "k13",
-   "yeni": 1,
-   "kaynak": "Ders notu · İki tür ihmali suç",
-   "b": "b1",
-   "tur": "not",
-   "on": "Gerçek ihmali suç ile görünüşte ihmali suç farkı?",
-   "arka": [
-    "Gerçek: kanun yapmamayı doğrudan cezalandırır (98, 278)",
-    "Görünüşte: icrai suç garantörün ihmaliyle işlenir (83, 88)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "yeni": 1,
-   "kaynak": "Ders notu · İki tür ihmali suç",
-   "b": "b1",
-   "tur": "not",
-   "on": "Garantör, önlemediği hırsızlıktan neden sorumlu olmaz?",
-   "arka": [
-    "Hırsızlık **bağlı hareketlidir**",
-    "Kanun ihmalle işlenmesini öngörmez: kanunilik sınırı"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · İki tür ihmali suç",
-   "b": "b1",
-   "tur": "not",
-   "on": "278, 279 ve 280'in faili kim?",
-   "arka": [
-    "278: herkes",
-    "279: kamu görevlisi",
-    "280: sağlık mensubu"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · TCK 83",
-   "b": "b3",
-   "tur": "not",
-   "on": "Garantör ölümü istemedi, dikkatsizlikle hareketsiz kaldı. Hangi madde?",
-   "arka": [
-    "83 değil, **85**",
-    "83 için kast gerekir; olası kast yeter"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · TCK 83",
-   "b": "b3",
-   "tur": "not",
-   "on": "İmkân ile beklenebilirlik farkı?",
-   "arka": [
-    "İmkân: maddi unsur (yüzme bilmeyen)",
-    "Beklenebilirlik: kusur (oğluna böbreğini vermeyen baba)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · TCK 83",
-   "b": "b3",
-   "tur": "not",
-   "on": "83/3'teki indirim zorunlu mu?",
-   "arka": [
-    "Hayır, hâkimin takdirindedir",
-    "Ağırlaştırılmış müebbet yerine 20–25, müebbet yerine 15–20 yıl"
+    "**Uygulanmaz**, yardım kurtaramazdı. Çarpmadan taksirle öldürme (85)."
    ],
    "hatirla": ""
   },
@@ -1441,10 +1401,34 @@
    "kaynak": "Ders notu · Önceki davranış",
    "b": "b4",
    "tur": "not",
-   "on": "Yaralıyı bırakan sürücü 83'ten mi, 98'den mi sorumlu?",
+   "on": "Yaya yaralı ve kurtarılabilirdi, sürücü “ölürse ölsün” deyip gitti. Şimdi?",
    "arka": [
-    "Tehlikeyi kusuruyla kendisi yarattıysa **83**",
-    "Olaya sebep olmayan üçüncü kişiyse **98**"
+    "**İhmali öldürme** (83, 21/2). Tehlikeyi kendisi yarattı.",
+    "Kazayla ilgisi olmayan biri geçip gitse 98 olurdu."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · TCK 83",
+   "b": "b3",
+   "tur": "not",
+   "on": "Nöbetçi doktor hastaya bakmayı dikkatsizlikle atladı, hasta öldü. 83 mü?",
+   "arka": [
+    "**Hayır, 85.** 83 için kast gerekir."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · TCK 83",
+   "b": "b3",
+   "tur": "not",
+   "on": "Yüzme bilmeyen baba boğulan çocuğuna atlamadı, bağırdı ve yardım çağırdı. Suç?",
+   "arka": [
+    "**Yok.** Beklenen hareketi yapma imkânı yoktu, yapabileceğini yaptı."
    ],
    "hatirla": ""
   },
@@ -1454,13 +1438,24 @@
    "kaynak": "Ders notu · TCK 98",
    "b": "b5",
    "tur": "not",
-   "on": "Yardım etmek tehlikeliyse 98 yükümlülüğü biter mi?",
+   "on": "“Yanan araca yaklaşmak tehlikeliydi” diyen yoldan geçen, haber de vermedi. Kurtulur mu?",
    "arka": [
-    "Hayır",
-    "**Bildirim** çoğu zaman yine mümkündür",
-    "Ölçü: o kişi, o anda ne yapabilirdi?"
+    "**Kurtulmaz.** Bildirmek mümkündü (TCK 98)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · İki tür ihmali suç",
+   "b": "b1",
+   "tur": "not",
+   "on": "Bekçi hırsızlığı önlemedi. İhmalle hırsızlık olur mu?",
+   "arka": [
+    "**Olmaz.** Hırsızlık bağlı hareketlidir, kanun ihmalle işlenmesini öngörmez."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k8 k9 k10 k11 k12 k13 k15 k18"
 }

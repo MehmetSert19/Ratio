@@ -1390,28 +1390,127 @@
  ],
  "kartlar": [
   {
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Bir ceza hükmünü hangi sorularla sınarsın?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Suç ile kabahati dört başlıkta ayır.",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Suç ve kabahat",
+    "sol": "Suç",
+    "sag": "Kabahat",
+    "sat": [
+     [
+      "Manevi unsur",
+      "Kural kast",
+      "Kast ve taksir eşit"
+     ],
+     [
+      "Teşebbüs",
+      "Cezalı",
+      "Cezasız"
+     ],
+     [
+      "İştirak",
+      "Fail, azmettiren, yardım eden",
+      "Herkes fail"
+     ],
+     [
+      "İkisi birden",
+      "Yalnız suçtan ceza",
+      "Uygulanmaz"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Suç ile haksız fiili ayır.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Başkasının fiili yüzünden kime ceza verilir?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Anayasa Mahkemesi cezayı hangi üç ölçüyle denetler?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "akis",
+    "ad": "Suç ile ceza arasında adil denge",
+    "adim": [
+     {
+      "b": "Elverişlilik",
+      "x": "Ceza amaca ulaştırır mı?"
+     },
+     {
+      "b": "Gereklilik",
+      "x": "Daha hafif araç yetmez mi?"
+     },
+     {
+      "b": "Orantılılık",
+      "x": "Ağırlık fiille dengeli mi?"
+     }
+    ]
+   }
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay IV (27.10.2026)",
    "b": "b3",
-   "on": "Vali kararına aykırılığa hapis: hangi ilkelere aykırı?",
+   "on": "Kanun “valinin tedbirlerine uymayana hapis” diyor. Hangi ilkelere çarpar?",
    "arka": [
-    "Kanunilik ve belirlilik: içeriği vali belirliyor.",
-    "Hukuki değer: salt itaatsizlik cezalandırılıyor.",
-    "Son çare: idari para cezası vardı.",
-    "Ölçülülük ve eşitlik: her ihlale aynı ceza, ilden ile değişen suç."
+    "**Belirlilik:** yasağı vali yazıyor. **Son çare:** para cezası vardı.",
+    "**Ölçülülük ve eşitlik:** her ihlale aynı ceza, suç ilden ile değişiyor."
    ],
-   "hatirla": "İlan = kısmi güvence"
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay IV",
+   "b": "b3",
+   "on": "Aynı hükümde somut bir tehlike aranmıyor. Hangi ilke zarar görür?",
+   "arka": [
+    "**Hukuki değerin korunması:** salt itaatsizlik cezalandırılıyor."
+   ],
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Metin II (19.11.2026)",
    "b": "b5",
-   "on": "Suç–kabahat: manevi unsur farkı?",
+   "on": "Bir kabahati dikkatsizlikle işledin, kanun susuyor. Ceza yer misin?",
    "arka": [
-    "Suç: kast kural, taksir açık hükümle (TCK 21–22).",
-    "Kabahat: aksine hüküm yoksa kast ve taksir eşit (KK 9)."
+    "**Yersin.** Kabahatte taksir kural olarak yeter (KK 9). Suçta açık hüküm gerekirdi."
    ],
    "hatirla": ""
   },
@@ -1420,47 +1519,32 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Metin II (19.11.2026)",
    "b": "b5",
-   "on": "Suç–kabahat: teşebbüs ve iştirak farkı?",
+   "on": "İki kişi bir kabahate giriştiler, tamamlayamadılar. Ne olur?",
    "arka": [
-    "Teşebbüs: suçta cezalı (35), kabahatte cezasız (KK 13).",
-    "İştirak: suçta ayrım var (37–40), kabahatte herkes fail (KK 14)."
+    "**Ceza yok:** kabahate teşebbüs cezasız (KK 13).",
+    "Tamamlasalardı ikisi de fail sayılırdı."
    ],
-   "hatirla": "Sıfır teşebbüs, herkes fail"
+   "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Metin II (19.11.2026)",
    "b": "b5",
-   "on": "Fiil hem suç hem kabahat. Ne olur?",
+   "on": "Tek fiil hem suç hem kabahat. İki ceza mı?",
    "arka": [
-    "Yalnız suçtan yaptırım (KK 15).",
-    "Suçtan uygulanamıyorsa kabahatten."
+    "**Yalnız suçtan** (KK 15). Suçtan uygulanamazsa kabahatten."
    ],
-   "hatirla": "Suç kabahati yutar"
+   "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "not",
    "kaynak": "Ders notu",
    "b": "b5",
-   "on": "Sorumluluk yaşı: suç ve kabahat?",
+   "on": "13 yaşındaki çocuk bir kabahat, bir de suç işledi. Hangisinden sorumlu olabilir?",
    "arka": [
-    "Suç: 12 (TCK 31/1).",
-    "Kabahat: 15 (KK 11/1)."
-   ],
-   "hatirla": "12 / 15"
-  },
-  {
-   "id": "k6",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b2",
-   "on": "Kusur ilkesinin üç sonucu?",
-   "arka": [
-    "Kusursuz ceza olmaz (TCK 23).",
-    "Ceza kusuru aşamaz.",
-    "Fiil kusuru esastır, hayat kusuru değil."
+    "**Yalnız suçtan.** Kabahatte yaş 15, suçta 12."
    ],
    "hatirla": ""
   },
@@ -1469,24 +1553,9 @@
    "tur": "not",
    "kaynak": "Ders notu",
    "b": "b2",
-   "on": "Tüzel kişiye ceza verilir mi?",
+   "on": "Şirket atığı dereye döktü. Şirkete hapis ya da adli para cezası verilir mi?",
    "arka": [
-    "Hayır; şahsilik (TCK 20).",
-    "Güvenlik tedbiri uygulanabilir (20/2, 60).",
-    "KK 43/A ile idari para cezası verilebilir."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b3",
-   "on": "AYM'nin ceza hükümlerinde yeni ölçütü?",
-   "arka": [
-    "Suç ile ceza arasında adil denge.",
-    "Ölçülülük: elverişlilik, gereklilik, orantılılık.",
-    "Eskiden yalnız eşitlik denetlenirdi."
+    "**Verilemez** (TCK 20). Güvenlik tedbiri ve idari para cezası olur."
    ],
    "hatirla": ""
   },
@@ -1495,61 +1564,9 @@
    "tur": "not",
    "kaynak": "Ders notu",
    "b": "b3",
-   "on": "Bir “durum” suç yapılabilir mi?",
+   "on": "“Uyuşturucu bağımlısı olmak suçtur” denebilir mi?",
    "arka": [
-    "Hayır.",
-    "Robinson v. California: bağımlı olmak cezalandırılamaz; ceza fiile verilir."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b4",
-   "on": "Memurda ve avukatta disiplin, ceza davasını bekler mi?",
-   "arka": [
-    "Memur: beklemez (DMK 131).",
-    "Avukat: ceza davasının sonuna kadar bekletilir."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b1",
-   "on": "TCK 3'ün iki fıkrası?",
-   "arka": [
-    "3/1: orantılılık.",
-    "3/2: eşitlik."
-   ],
-   "hatirla": "Önce ölç, sonra eşitle"
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b6",
-   "on": "Bağımlı ceza normunun dört türü ve örneği?",
-   "arka": [
-    "İlke: TCK 1–4",
-    "Tanım: TCK 6",
-    "Yorum: TCK 2/3 son cümle",
-    "Atıf: TCK 19"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "yeni": 1,
-   "kaynak": "Ders notu · İlkeler haritası",
-   "b": "b1",
-   "tur": "not",
-   "on": "“Kocasının yanında suç işleyen kadın zorlanmıştır” karinesi neden kabul edilmez?",
-   "arka": [
-    "Fiilin ispatı karineye dayandırılamaz",
-    "Şüpheden özgürlük yararlanır"
+    "**Denemez.** Ceza bir duruma değil fiile verilir."
    ],
    "hatirla": ""
   },
@@ -1559,51 +1576,31 @@
    "kaynak": "Ders notu · Kusur ilkesi",
    "b": "b2",
    "tur": "not",
-   "on": "Fiil kusuru mu, hayat kusuru mu?",
+   "on": "Sanığın sabıkası kabarık. Bu fiildeki kusurunun üstünde ceza alır mı?",
    "arka": [
-    "**Fiil kusuru** esastır",
-    "Kötü geçmiş, cezayı fiildeki kusurun üstüne çıkaramaz"
+    "**Almaz.** Fiil kusuru esastır, hayat kusuru değil."
    ],
    "hatirla": ""
   },
   {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Ölçülülük",
-   "b": "b3",
+   "id": "k27",
    "tur": "not",
-   "on": "Ölçülülüğün üç alt ilkesi?",
+   "kaynak": "Ders notu",
+   "b": "b2",
+   "on": "Araç başkasının elindeyken suç işlendi. Sırf ruhsat sahibi diye ceza?",
    "arka": [
-    "Elverişlilik",
-    "Gereklilik",
-    "Orantılılık"
+    "**Şahsiliğe aykırı.** Kimse başkasının fiilinden cezalandırılmaz."
    ],
-   "hatirla": "Orantılılık yalnız üçüncüsüdür"
+   "hatirla": ""
   },
   {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · Suç ve haksız fiil",
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu",
    "b": "b4",
-   "tur": "not",
-   "on": "Suç ile haksız fiilin üç farkı?",
+   "on": "Memur hakkında ceza davası açıldı. Disiplin soruşturması bekler mi?",
    "arka": [
-    "Suçta tipiklik ve ceza vardır; haksız fiilde zarar ödenir",
-    "Suçta zarar şart değildir; haksız fiilde şarttır",
-    "Suçta mahkeme kararı gerekir; haksız fiilde fail kendiliğinden ödeyebilir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Suç ve kabahat",
-   "b": "b5",
-   "tur": "not",
-   "on": "Kabahatte kanunilik ve zaman kuralı suçtan nasıl ayrılır?",
-   "arka": [
-    "Çerçeveyi idare doldurabilir (KK 4)",
-    "Yaptırımın infazında derhal uygulama (KK 5/1)"
+    "**Beklemez.** Avukatta ise ceza davasının sonu beklenir."
    ],
    "hatirla": ""
   },
@@ -1613,11 +1610,9 @@
    "kaynak": "Ders notu · Suç ve kabahat",
    "b": "b5",
    "tur": "not",
-   "on": "Kabahat kararına karşı nereye gidilir, sicile geçer mi?",
+   "on": "Kabahat cezası kesildi. Nereye gidersin, sicile işler mi?",
    "arka": [
-    "**Sulh ceza hâkimliği** (KK 27)",
-    "Adli sicile geçmez",
-    "HAGB ve erteleme yoktur"
+    "**Sulh ceza hâkimliğine.** Adli sicile geçmez."
    ],
    "hatirla": ""
   },
@@ -1627,25 +1622,35 @@
    "kaynak": "Ders notu · Suç ve kabahat",
    "b": "b5",
    "tur": "not",
-   "on": "Yurt dışında işlenen kabahate Türk kanunu uygulanır mı?",
+   "on": "Yurt dışında trafik kabahati işledin. Türkiye ceza keser mi?",
    "arka": [
-    "Kural olarak hayır (KK 6)",
-    "Suçta ise TCK 10–13 şartlarıyla mümkündür"
+    "**Kural olarak kesmez** (KK 6)."
    ],
    "hatirla": ""
   },
   {
-   "id": "k20",
+   "id": "k13",
    "yeni": 1,
-   "kaynak": "Ders notu · Muhakeme",
-   "b": "b6",
+   "kaynak": "Ders notu · İlkeler haritası",
+   "b": "b1",
    "tur": "not",
-   "on": "Soruşturma ne zaman biter, kovuşturma ne zaman başlar?",
+   "on": "“Kocasının yanında suç işleyen kadın zorlanmıştır” diye karine konabilir mi?",
    "arka": [
-    "Sınır, iddianamenin **kabulüdür**",
-    "Yazılması yetmez"
+    "**Konamaz.** İspat karineye dayandırılmaz, şüpheden sanık yararlanır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b4",
+   "on": "Birini vurmaya kalktın, ıskaladın, hiç zarar yok. Tazminat ve ceza?",
+   "arka": [
+    "**Ceza var** (teşebbüs), **tazminat yok:** haksız fiil zarar ister."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k6 k8 k11 k12 k15 k16 k17 k20"
 }

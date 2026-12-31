@@ -1441,27 +1441,134 @@
  ],
  "kartlar": [
   {
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Netice faile yüklenir mi? Üç adımı kur.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Birbirinden habersiz iki fail, bir ölüm. Üç olay, üç sonuç.",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Habersiz iki fail",
+    "sol": "Ne oldu?",
+    "sag": "Sonuç",
+    "sat": [
+     [
+      "Alternatif",
+      "Her doz tek başına öldürür",
+      "İkisi de tamamlanmış öldürme"
+     ],
+     [
+      "İspat sorunu",
+      "Hangi kurşun belli değil",
+      "İkisi de teşebbüs"
+     ],
+     [
+      "Birleşen",
+      "Tek tek yetmez, birleşince öldürür",
+      "İkisi de teşebbüs"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Araya başka bir neden girdi. İlk fail ne olur?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Yarışan nedenler",
+    "sol": "Örnek",
+    "sag": "İlk fail",
+    "sat": [
+     [
+      "Sollayan",
+      "Zehir etkilemeden kurşun öldürdü",
+      "Teşebbüs"
+     ],
+     [
+      "Araya giren",
+      "Hastane yolunda trafik kazası",
+      "Teşebbüs"
+     ],
+     [
+      "Varsayımsal",
+      "Zaten bineceği uçak düştü",
+      "Tamamlanmış öldürme"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Bağ var ama yüklenmez. Hangi üç hâlde?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "harita",
+    "ad": "İsnat yok",
+    "merkez": "Risk faile ait değil",
+    "kol": [
+     {
+      "b": "Riski azalttı",
+      "x": "Betondan kurtarmak için itti"
+     },
+     {
+      "b": "İzin verilen risk",
+      "x": "Bakımlı araç arızalandı"
+     },
+     {
+      "b": "Kuralın amacı dışında",
+      "x": "Kırmızıdan 600 metre sonra kaza"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b6",
+   "on": "Araya giren kişi isnadı ne zaman keser?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b6.0"
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay I (17.11.2026)",
    "b": "b2",
-   "on": "Habersiz iki kişi, ikisi de öldürücü doz. Sonuç?",
+   "on": "Habersiz iki kişi bardağa ayrı ayrı öldürücü zehir koydu. Kim öldürdü?",
    "arka": [
-    "İkisi de tamamlanmış öldürme (81).",
-    "Alternatif nedensellik, düzeltilmiş formül."
+    "**İkisi de**, tamamlanmış öldürme (TCK 81)."
    ],
-   "hatirla": "Yeter + yeter = öldürdü"
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay II (17.11.2026)",
    "b": "b2",
-   "on": "Habersiz iki atış, hangi kurşun belirsiz. Sonuç?",
+   "on": "İkisi de ateş etti, öldüren kurşunun kimden çıktığı bulunamadı. Sonuç?",
    "arka": [
-    "İkisi de teşebbüs (81, 35).",
-    "İspat sorunu; şüpheden sanık yararlanır.",
-    "37 yok: habersizler."
+    "**İkisi de teşebbüs.** Şüpheden sanık yararlanır; anlaşma olmadığından ortaklık da yok."
    ],
    "hatirla": ""
   },
@@ -1470,35 +1577,31 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay III (17.11.2026)",
    "b": "b2",
-   "on": "Yetersiz iki doz birleşip öldürdü. Sonuç?",
+   "on": "İkisinin dozu da tek başına yetmezdi, birleşip öldürdü. Sonuç?",
    "arka": [
-    "İkisi de teşebbüs.",
-    "Şart var, atipik birleşme isnadı keser.",
-    "Yetersiz doz = nispi elverişsizlik."
+    "**İkisi de teşebbüs.** Bu birleşme olağan değil, ölüm yüklenmez."
    ],
-   "hatirla": "Yarım + yarım = denedi"
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 4 · Olay III",
+   "b": "b2",
+   "on": "Zehir koyanlardan biri ölenin eşi. Onun suçu değişir mi?",
+   "arka": [
+    "**Nitelikli olur** (82/1-d), yine teşebbüs. Öteki 81'den."
+   ],
+   "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay IV (17.11.2026)",
    "b": "b3",
-   "on": "Zehir etki etmeden hasımlar vurdu. Sonuç?",
+   "on": "Suyuna zehir koydun, etkilemeden hasımları vurup öldürdü. Senin suçun?",
    "arka": [
-    "Zehri koyan: teşebbüs (sollayan nedensellik).",
-    "Hasımlar: tamamlanmış öldürme (81, 37)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k5",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 4 · Olay V (17.11.2026)",
-   "b": "b3",
-   "on": "Zehirlenen, hastane yolunda trafik kazasında öldü. Sonuç?",
-   "arka": [
-    "Zehirleyen: teşebbüs; genel hayat riski.",
-    "Sürücü: kusurluysa 85."
+    "**Teşebbüs.** Hasımlar tamamlanmış öldürmeden sorumlu."
    ],
    "hatirla": ""
   },
@@ -1507,35 +1610,20 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 4 · Olay VI (17.11.2026)",
    "b": "b3",
-   "on": "Vurulan kişinin uçağı da düştü. Katillere etkisi?",
+   "on": "Havaalanı kapısında öldürüldü; bineceği uçak da düştü. Katiller “zaten ölecekti” diyor. Etkisi?",
    "arka": [
-    "Yok: tamamlanmış öldürme (81, 37).",
-    "Varsayımsal neden dikkate alınmaz."
+    "**Yok.** Gerçekleşmemiş neden sayılmaz; tamamlanmış öldürme."
    ],
-   "hatirla": "Yedek hiç gelmedi"
+   "hatirla": ""
   },
   {
-   "id": "k7",
+   "id": "k5",
    "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay I (24.11.2026)",
-   "b": "b5",
-   "on": "Kırmızıda geçti, 600 m sonra kusursuz çarptı. 85 var mı?",
+   "kaynak": "Okul Pratiği 4 · Olay V (17.11.2026)",
+   "b": "b3",
+   "on": "Zehirledin, ambulansta kaza oldu, kazadan öldü. Ölüm senin mi?",
    "arka": [
-    "Yok.",
-    "Şart var; netice normun koruma amacı dışında."
-   ],
-   "hatirla": "Kural neyi önlüyor?"
-  },
-  {
-   "id": "k8",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay II (24.11.2026)",
-   "b": "b6",
-   "on": "Kan naklini reddeden yaralı öldü. Fail?",
-   "arka": [
-    "Ağırlıklı görüş (okul kitabı): isnat kesilmez, 87/4.",
-    "Karşı görüş: özerk karar keser; 86/3-e + 87/1-d.",
-    "İkisini de yaz."
+    "**Değil**, trafikteki genel risktir. Sen teşebbüsten, sürücü kusurluysa 85'ten."
    ],
    "hatirla": ""
   },
@@ -1544,11 +1632,20 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay III (24.11.2026)",
    "b": "b6",
-   "on": "Yaralı, ambulans kazasında öldü. Ateş eden?",
+   "on": "Omzundan vurdu, ambulans kazasında öldü. Vuranın suçu neye göre değişir?",
    "arka": [
-    "Ölüm isnat edilmez.",
-    "Öldürme kastı: teşebbüs; yaralama kastı: 86/1, 86/3-e.",
-    "Ölümden sürücü (85)."
+    "**Kastına göre:** öldürmek istediyse teşebbüs, yaralamak istediyse silahla yaralama."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay I (24.11.2026)",
+   "b": "b5",
+   "on": "Kırmızıda geçti, 600 metre sonra yola fırlayana kusursuz çarptı. 85?",
+   "arka": [
+    "**Yok.** Kırmızı ışık kuralı bu kazayı önlemek için konmadı."
    ],
    "hatirla": ""
   },
@@ -1557,10 +1654,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay IV (24.11.2026)",
    "b": "b5",
-   "on": "Düşen betondan iterek kurtardı, kemik kırıldı. Sorumlu mu?",
+   "on": "Düşen betondan kurtarmak için itti, kemiği kırıldı. Yaralama mı?",
    "arka": [
-    "Hayır: riskin azaltılması.",
-    "Karşı görüşte bile 25/2 ve varsayılan rıza."
+    "**Değil**, riski azalttı."
    ],
    "hatirla": ""
   },
@@ -1569,10 +1665,21 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay V (24.11.2026)",
    "b": "b5",
-   "on": "Bakımlı aracın direksiyonu kilitlendi, yaya yaralandı. 89?",
+   "on": "Bakımlı aracın direksiyonu kilitlendi, yaya yaralandı. Taksir?",
    "arka": [
-    "Yok: izin verilen risk.",
-    "Özen ihlali ve öngörülebilirlik de yok."
+    "**Yok**, izin verilen risk."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k8",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · Olay II (24.11.2026)",
+   "b": "b6",
+   "on": "Bıçakladı; yaralı inancı gereği kan naklini reddedip öldü. Fail ölümden sorumlu mu?",
+   "arka": [
+    "**Okul çözümü: evet** (87/4), isnat kesilmez.",
+    "Karşı görüş: özgür karar keser, yalnız yaralama. İkisini de yaz."
    ],
    "hatirla": ""
   },
@@ -1581,11 +1688,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay VI (24.11.2026)",
    "b": "b6",
-   "on": "Masadaki silahla misafir cinayet işledi. Silah sahibi?",
+   "on": "Masada dolu silah bıraktın, misafirin onunla cinayet işledi. Sorumlu musun?",
    "arka": [
-    "Sorumlu değil: üçüncü kişinin kasıtlı fiili.",
-    "Güven ilkesi, rücu yasağı.",
-    "Misafir: 81."
+    "**Hayır.** Özgür ve kasıtlı fiil isnadı keser; misafir 81'den."
    ],
    "hatirla": ""
   },
@@ -1594,35 +1699,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 5 · Olay VII (24.11.2026)",
    "b": "b6",
-   "on": "Aykırı izinle çıkan hükümlü öldürdü. Yönetici?",
+   "on": "Müdür mevzuata aykırı izin verdi, hükümlü dışarıda birini öldürdü. Müdür?",
    "arka": [
-    "İsnat var; öngörülebilirse 85, ayrıca 257.",
-    "“Zaten kaçacaktım” yedek neden.",
-    "Gözetim yükümlüsü güven ilkesine dayanamaz."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 18",
-   "b": "b3",
-   "on": "Sollayan ile varsayımsal farkı?",
-   "arka": [
-    "Sollayan: ikinci neden gerçek, ilk hareket şart değil → teşebbüs.",
-    "Varsayımsal: ikinci neden hiç gerçekleşmedi → tamamlanmış suç."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "tur": "not",
-   "kaynak": "Sabah özeti · Konu 19",
-   "b": "b4",
-   "on": "Objektif isnadiyetin iki sorusu?",
-   "arka": [
-    "Hukuken önemli (izin verilmeyen) risk yaratıldı mı?",
-    "Netice tam bu riskin gerçekleşmesi mi?"
+    "**Sorumlu** (öngörülebilirse 85, ayrıca 257). Gözetimle yükümlüydü, güvendim diyemez."
    ],
    "hatirla": ""
   },
@@ -1631,49 +1710,9 @@
    "tur": "not",
    "kaynak": "Ders notu · Nedensellik",
    "b": "b6",
-   "on": "Vurulan kişi hastanede hepatitli kandan öldü. Ateş eden?",
+   "on": "Vurulan kişi hastanede hepatitli kandan öldü. Yargıtay ve yazar?",
    "arka": [
-    "Yargıtay: tamamlanmış öldürme; ölüm eylemden bağımsız değil.",
-    "Yazar: hepatitli kan tipik değil, ölüm yüklenmez; öldürmeye teşebbüs."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Objektif isnadiyet",
-   "b": "b4",
-   "tur": "not",
-   "on": "Nedensellik ile objektif isnadiyet farkı?",
-   "arka": [
-    "Nedensellik: **olgu** sorusu, doğal bağ",
-    "İsnat: **değerlendirme** sorusu, hukuken yüklenir mi?"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Objektif isnadiyet",
-   "b": "b4",
-   "tur": "not",
-   "on": "Netice yüklenemiyorsa fail kurtulur mu?",
-   "arka": [
-    "Hayır: kastına göre **teşebbüs** ya da **yaralama** kalır",
-    "Hiç tehlike yaratılmadıysa ceza yok"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Şart teorisi",
-   "b": "b1",
-   "tur": "not",
-   "on": "Ölümcül hastayı öldüren kişi “zaten ölecekti” diyebilir mi?",
-   "arka": [
-    "Hayır",
-    "Şart teorisi **somut neticeye** bakar; neticeyi hızlandırmak da nedenseldir"
+    "**Yargıtay: tamamlanmış öldürme. Yazar: teşebbüs**, bu olağan bir gelişme değil."
    ],
    "hatirla": ""
   },
@@ -1683,12 +1722,24 @@
    "kaynak": "Ders notu · Kaçarken yaralanma",
    "b": "b6",
    "tur": "not",
-   "on": "Failden kaçarken yaralanan mağdurun neticesi faile yüklenir mi?",
+   "on": "Tehdit edilen kişi pencereden atlayıp yaralandı. Faile yüklenir mi?",
    "arka": [
-    "Mağdurun tepkisi **makulse** yüklenir",
-    "Örnek: tehditten kaçıp pencereden atlayan mağdur"
+    "**Tepkisi makulse yüklenir.**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k19",
+   "yeni": 1,
+   "kaynak": "Ders notu · Şart teorisi",
+   "b": "b1",
+   "tur": "not",
+   "on": "Ölüm döşeğindeki hastayı öldürdü, “zaten ölecekti” diyor. Kurtulur mu?",
+   "arka": [
+    "**Kurtulmaz.** Ölümü hızlandırmak da nedendir."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k14 k15 k17 k18"
 }
