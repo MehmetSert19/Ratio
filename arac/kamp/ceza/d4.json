@@ -1558,233 +1558,160 @@
  ],
  "kartlar": [
   {
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Yurt dışı kokan bir olayda hangi soruları sorarsın?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Suç ne zaman Türkiye'de işlenmiş sayılır?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "Hareket ya da netice, kısmen bile",
+    "kok": "Türkiye'de suç",
+    "dal": [
+     {
+      "b": "Türk toprağı",
+      "x": "Kara, hava sahası, karasuları"
+     },
+     {
+      "b": "Sivil Türk aracı",
+      "x": "Açık denizde ve üstündeki havada"
+     },
+     {
+      "b": "Türk savaş aracı",
+      "x": "Her yerde"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Yurt dışında işlenen suçta kim kime?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Dört yol",
+    "sol": "Kim, kime?",
+    "sag": "Alt sınır",
+    "sat": [
+     [
+      "TCK 11",
+      "Türk, yurt dışında",
+      "1 yıldan azsa şikâyet"
+     ],
+     [
+      "TCK 12/2",
+      "Yabancı, Türk'e karşı",
+      "En az 1 yıl"
+     ],
+     [
+      "TCK 12/3",
+      "Yabancı, yabancıya",
+      "En az 3 yıl"
+     ],
+     [
+      "TCK 13",
+      "Kim olursa olsun",
+      "Katalog suç"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "Milletvekilinin iki kalkanını ayır.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b7.0"
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "Yabancı asker olayında yetki kimin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay I (19.11.2026)",
    "b": "b2",
-   "on": "İngiliz subayı Türkiye'de sivil eşi yaralıyor. Kim yargılar?",
+   "on": "Türkiye'de görevli İngiliz subayı sivil eşi bıçakladı. İngiltere “mağdur bizim subayımız” diyor. Kim yargılar?",
    "arka": [
-    "Türkiye; kesin yetkili.",
-    "Eş “bağımlı”: İngiliz askerî kanunlarına tabi değil.",
-    "Çakışsa bile öncelik Türkiye'de (SOFA VII/3-b)."
+    "**Türkiye.** Ölçü failin statüsüdür; eş İngiliz askerî kanununa tabi değil."
    ],
-   "hatirla": "Failin üniforması"
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 3 (19.11.2026) · Olay I",
+   "b": "b2",
+   "on": "Fail subay, mağdur başka bir İngiliz asker olsaydı öncelik kimde?",
+   "arka": [
+    "**İngiltere'de** (SOFA VII/3-a): suç kendi mensubuna karşı."
+   ],
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay II (19.11.2026)",
    "b": "b7",
-   "on": "Taksirle yaralamadan 1 yıl 6 ay alan milletvekilinin üyeliği düşer mi?",
+   "on": "Milletvekili taksirle yaralamadan 1 yıl 6 ay aldı. Üyeliği düşer mi?",
    "arka": [
-    "Düşmez.",
-    "AY 84/2 + 76/2: seçilmeye engel hüküm gerekir.",
-    "76/2'nin bir yıl sınırı taksirli suçları hariç tutar."
+    "**Düşmez.** Bir yıl sınırı taksirli suçlarda işlemez (AY 76/2)."
    ],
-   "hatirla": "Taksir koltuğu düşürmez"
+   "hatirla": ""
   },
   {
    "id": "k3",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay II (19.11.2026)",
    "b": "b7",
-   "on": "Milletvekiline verilen kesin ceza ne zaman infaz edilir, zamanaşımı işler mi?",
+   "on": "Bu ceza hemen çektirilir mi, zamanaşımına uğrar mı?",
    "arka": [
-    "Üyelik bitince infaz edilir (AY 83/3).",
-    "Üyelik süresince zamanaşımı işlemez."
+    "**İkisi de olmaz.** Üyelik bitince infaz edilir, o süre zamanaşımı işlemez (AY 83/3)."
    ],
-   "hatirla": "Koltuk saati durdurur"
+   "hatirla": ""
   },
   {
    "id": "k4",
    "tur": "okul",
    "kaynak": "Çift sınıf Pratiği 1 · Olay 3 (05.11.2026)",
    "b": "b7",
-   "on": "Kürsüde hakaret ve yumruk: savcılık ne yapar?",
+   "on": "Milletvekili kürsüde hakaret etti, sonra yumruk attı. Savcı ne yapar?",
    "arka": [
-    "Hakaret: sorumsuzluk, kovuşturmaya yer yok.",
-    "Yumruk: dokunulmazlık, fezleke."
+    "**Hakarette** kovuşturmaya yer yok (sorumsuzluk). **Yumrukta** fezleke (dokunulmazlık)."
    ],
-   "hatirla": "Söz kalkan, fiil perde"
+   "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "okul",
    "kaynak": "Çift sınıf Pratiği 1 · Olay 3 (05.11.2026)",
    "b": "b7",
-   "on": "Milletvekiline tazminat davası açılır mı?",
+   "on": "Mağdur tazminat isteyebilir mi?",
    "arka": [
-    "Meclisteki söz için hayır (baskın görüş).",
-    "Yumruk için evet; dokunulmazlık hukuk davasını engellemez."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k6",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b1",
-   "on": "Karma teori nedir?",
-   "arka": [
-    "TCK 8/1: hareket ya da netice kısmen bile Türkiye'deyse suç Türkiye'de işlenmiş sayılır."
-   ],
-   "hatirla": "Biri yeter"
-  },
-  {
-   "id": "k7",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b1",
-   "on": "Türk sivil ve savaş aracında suç nerede işlenmiş sayılır?",
-   "arka": [
-    "Sivil: açık denizde ve üstündeki hava sahasında Türkiye'de (8/2-b).",
-    "Savaş aracı: her yerde Türkiye'de (8/2-c)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b3",
-   "on": "12/1, 12/2 ve 12/3'ün alt sınırları?",
-   "arka": [
-    "12/1 (Türkiye'nin zararına): 1 yıl.",
-    "12/2 (Türk'e karşı): 1 yıl.",
-    "12/3 (yabancı yabancıya): 3 yıl."
-   ],
-   "hatirla": "1 – 1 – 3"
-  },
-  {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b4",
-   "on": "Yurt dışında hüküm verilmişse yeniden yargılama?",
-   "arka": [
-    "Mülkilik, görev suçu: şartsız.",
-    "11/1 ve 12/2: yapılamaz.",
-    "Koruma, ikame, evrensellik: Bakan istemiyle.",
-    "Yeniden yargılanırsa yurt dışında geçen süre mahsup edilir (TCK 16)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b5",
-   "on": "Hangi hâllerde iade yapılmaz?",
-   "arka": [
-    "Vatandaşsa (AY 38/son).",
-    "Fiil Türk kanununa göre suç değilse.",
-    "Siyasi, düşünce ya da sırf askerî suçsa.",
-    "Ölüm ya da onur kırıcı ceza varsa."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b6",
-   "on": "Cumhurbaşkanı için üç çoğunluk?",
-   "arka": [
-    "Önerge: salt çoğunluk.",
-    "Soruşturma: 3/5 gizli oy.",
-    "Yüce Divan: 2/3 gizli oy."
-   ],
-   "hatirla": "Yarı – 3/5 – 2/3"
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b5",
-   "on": "İade ile sınır dışı etme farkı?",
-   "arka": [
-    "İade: talep üzerine, talep eden ülkeye.",
-    "Sınır dışı: talep yok, yabancı istediği ülkeye gider."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "yeni": 1,
-   "kaynak": "Ders notu · Yurt dışında işlenen suç",
-   "b": "b3",
-   "tur": "not",
-   "on": "Yurt dışında işlenen suçta hangi sırayla bakarsın?",
-   "arka": [
-    "Suç Türkiye'de sayılıyor mu (TCK 8)?",
-    "TCK 13 kataloğunda mı?",
-    "Fail Türk mü (11), mağdur Türk mü (12/2)?",
-    "İkame yargı (12/3)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "yeni": 1,
-   "kaynak": "Ders notu · Evrensellik",
-   "b": "b3",
-   "tur": "not",
-   "on": "TCK 13'ü ötekilerden ayıran iki özellik?",
-   "arka": [
-    "Failin uyruğuna ve suç yerine bakılmaz",
-    "Failin Türkiye'de bulunması aranmaz"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Faile göre şahsilik",
-   "b": "b3",
-   "tur": "not",
-   "on": "TCK 11'de alt sınır 1 yıldan azsa?",
-   "arka": [
-    "Şikâyet aranır",
-    "Süre: Türkiye'ye girişten itibaren **6 ay**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · Mülkilik",
-   "b": "b1",
-   "tur": "not",
-   "on": "Türkiye'deki yabancı büyükelçilikte işlenen suça hangi kanun uygulanır?",
-   "arka": [
-    "Türk kanunu",
-    "Büyükelçilik bulunduğu ülkenin toprağıdır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Ek kurallar",
-   "b": "b4",
-   "tur": "not",
-   "on": "TCK 16 ve TCK 19 ne der?",
-   "arka": [
-    "16: yurt dışında geçen süre cezadan **mahsup** edilir",
-    "19: ceza, suç ülkesindeki **üst sınırı** aşamaz (istisnalar: mülkilik, 12/2, Türkiye'nin zararına suç)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Milletvekili",
-   "b": "b7",
-   "tur": "not",
-   "on": "Sorumsuzluk ile dokunulmazlık farkı?",
-   "arka": [
-    "Sorumsuzluk: Meclisteki oy ve söz; **sürekli**, kaldırılamaz",
-    "Dokunulmazlık: diğer suçlar; **üyelik süresince**, Meclis kaldırabilir"
+    "**Yumruk için evet**, kürsüdeki söz için hayır (baskın görüş)."
    ],
    "hatirla": ""
   },
@@ -1794,26 +1721,101 @@
    "kaynak": "Ders notu · Milletvekili",
    "b": "b7",
    "tur": "not",
-   "on": "Dokunulmazlığın iki istisnası?",
+   "on": "Milletvekili ağır cezalık suçta suçüstü yakalandı. Dokunulmazlık korur mu?",
    "arka": [
-    "Ağır cezalık **suçüstü**",
-    "Seçimden önce soruşturmasına başlanmış **AY 14** hâlleri"
+    "**Korumaz.** Bu, iki istisnadan biridir."
    ],
    "hatirla": ""
   },
   {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Ders notu · NATO SOFA",
-   "b": "b2",
+   "id": "k27",
    "tur": "not",
-   "on": "SOFA olayında izlenecek üç adım?",
+   "kaynak": "Ders notu",
+   "b": "b1",
+   "on": "Bulgaristan'dan atılan kurşun Edirne'de birini öldürdü. Türk kanunu uygulanır mı?",
    "arka": [
-    "Suç yeri: Türkiye mi (TCK 8)?",
-    "Failin statüsü: kuvvet mensubu, sivil unsur, bağımlı",
-    "Yetki çakışıyorsa öncelik kimde?"
+    "**Uygulanır.** Netice Türkiye'de gerçekleşti (TCK 8)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b1",
+   "on": "Alman karasularındaki Türk yolcu gemisinde bıçaklama oldu. Türkiye'de sayılır mı?",
+   "arka": [
+    "**Sayılmaz.** Sivil gemi yalnız açık denizde Türkiye sayılır; savaş gemisi olsaydı her yerde sayılırdı."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k16",
+   "yeni": 1,
+   "kaynak": "Ders notu · Mülkilik",
+   "b": "b1",
+   "tur": "not",
+   "on": "Ankara'daki yabancı büyükelçilikte cinayet işlendi. Hangi kanun?",
+   "arka": [
+    "**Türk kanunu.** Büyükelçilik Türk toprağıdır."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k28",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b3",
+   "on": "Türk vatandaşı Fransa'da hırsızlık yapıp Türkiye'ye döndü. Yargılanır mı?",
+   "arka": [
+    "**Yargılanır** (TCK 11), Fransa'da bu suçtan hüküm verilmemişse."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k29",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b3",
+   "on": "Yabancı, yurt dışında bir Türk'ü yaraladı, şimdi Türkiye'de. Ne gerekir?",
+   "arka": [
+    "**Suçun alt sınırı en az 1 yıl ve zarar görenin şikâyeti** (TCK 12/2)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b4",
+   "on": "Suç Türkiye'de işlendi, fail başka ülkede yargılanıp ceza yattı. Türkiye yeniden yargılar mı?",
+   "arka": [
+    "**Yargılar** (TCK 9), ama orada yattığı süre düşülür (TCK 16)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k10",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b5",
+   "on": "Yabancı ülke bir Türk vatandaşının iadesini istiyor. Verilir mi?",
+   "arka": [
+    "**Verilmez** (AY 38). Yabancıda da siyasi suç ya da ölüm cezası tehlikesi iadeyi engeller."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k11",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b6",
+   "on": "Meclis, Cumhurbaşkanı için soruşturma açtı. Yüce Divan'a sevk hangi çoğunlukla?",
+   "arka": [
+    "**Üçte iki, gizli oy.** Önerge salt çoğunluk, soruşturma beşte üç."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k6 k8 k12 k13 k14 k15 k17 k18 k20"
 }

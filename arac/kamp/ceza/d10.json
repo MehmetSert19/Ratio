@@ -1614,26 +1614,152 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "kaynak": "Genel tekrar · Soru 13",
+   "id": "k23",
+   "tur": "iskelet",
    "b": "b1",
-   "tur": "not",
-   "on": "Meşru savunmanın beş şartı?",
+   "on": "Meşru savunmayı hangi sorularla sınarsın?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Beş şartı iki tarafa dağıt.",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "agac",
+    "ad": "TCK 25/1",
+    "kok": "Meşru savunma",
+    "dal": [
+     {
+      "b": "Saldırı",
+      "x": "Üç şart",
+      "alt": [
+       "Var",
+       "Güncel",
+       "Haksız"
+      ]
+     },
+     {
+      "b": "Savunma",
+      "x": "İki şart",
+      "alt": [
+       "Zorunlu",
+       "Orantılı"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Saldırının dört anı: hangisinde savunabilirsin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b3.0"
+  },
+  {
+   "id": "k26",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "Sınır aşıldı. Neden aşıldığına göre sonuç ne?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Sınırı aşma",
+    "sol": "Hüküm",
+    "sag": "Sonuç",
+    "sat": [
+     [
+      "Korku, heyecan, telaş",
+      "27/2",
+      "Ceza yok"
+     ],
+     [
+      "Dikkatsizlik",
+      "27/1",
+      "Taksirli suç cezası, indirimli"
+     ],
+     [
+      "Fırsattan istifade",
+      "Kast",
+      "Tam ceza"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k27",
+   "tur": "iskelet",
+   "b": "b7",
+   "on": "Komşu kurumlardan nasıl ayrılır?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Savunma, zorunluluk, tahrik",
+    "sol": "Kime, ne zaman?",
+    "sag": "Sonuç",
+    "sat": [
+     [
+      "Meşru savunma",
+      "Süren saldırıda saldırgana",
+      "Beraat"
+     ],
+     [
+      "Zorunluluk",
+      "Tehlikede, masum üçüncü kişiye",
+      "Ceza verilmez"
+     ],
+     [
+      "Haksız tahrik",
+      "Bitmiş haksız fiilden sonra",
+      "İndirim"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k28",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24",
+   "b": "b3",
+   "on": "Hırsız malla bahçeye kaçıyor, ev sahibi arkasından eşya fırlatıyor. Saldırı bitti mi?",
    "arka": [
-    "Saldırı: **var, güncel, haksız**",
-    "Savunma: **zorunlu, orantılı** (25/1)"
+    "**Bitmedi.** Malı götürürken saldırı sürer: meşru savunma.",
+    "Malı bıraksaydı savunma biterdi."
+   ],
+   "hatirla": "",
+   "semaR": "p:p10_01"
+  },
+  {
+   "id": "k11",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "b": "b4",
+   "tur": "okul",
+   "on": "Gözcü, arkadaşını kurtarmak için ev sahibine taş attı, kaşında iz kaldı. Savunma mı?",
+   "arka": [
+    "**Değil**, silahla kasten yaralama. İz sabitse 87/1-c."
    ],
    "hatirla": ""
   },
   {
-   "id": "k2",
-   "kaynak": "Ders notu · Korunan haklar",
-   "b": "b1",
-   "tur": "not",
-   "on": "Meşru savunmayla hangi haklar korunur?",
+   "id": "k29",
+   "tur": "okul",
+   "kaynak": "Çift sınıf Pratiği 8 · Olay 24",
+   "b": "b6",
+   "on": "Bu hırsızları tutan yoldan geçenler ne sayılır?",
    "arka": [
-    "Hepsi; kanun sınırlamaz: hayat, vücut, cinsel özgürlük, **hürriyet, konut, mal**",
-    "Kendinin ya da **başkasının** hakkı"
+    "**Hukuka uygun:** suçüstünde yakalama yetkisi (CMK 90/1)."
    ],
    "hatirla": ""
   },
@@ -1642,11 +1768,9 @@
    "kaynak": "Okul Pratiği 3 · Olay III (19.11.2026)",
    "b": "b1",
    "tur": "okul",
-   "on": "Saldırganı savunma sınırları içinde yaralayıp gittin; kan kaybından öldü. Sorumluluk?",
+   "on": "Savunurken saldırganı yaraladın, bırakıp gittin, öldü. Öldürmeden sorumlu musun?",
    "arka": [
-    "Yaralama hukuka uygun",
-    "Ağırlıklı görüş: garantör değilsin, **83 yok**",
-    "Yardım ve bildirim yoksa **98/2**"
+    "**Hayır** (ağırlıklı görüş). Haber vermediysen TCK 98/2."
    ],
    "hatirla": ""
   },
@@ -1655,10 +1779,9 @@
    "kaynak": "Genel tekrar · Soru 13",
    "b": "b2",
    "tur": "not",
-   "on": "Küfre yumrukla karşılık. Meşru savunma mı?",
+   "on": "Küfretti, yumruk attın. Meşru savunma mı?",
    "arka": [
-    "Hayır; sözle saldırıya savunma yok",
-    "Olsa olsa **haksız tahrik** (29)"
+    "**Değil**, söze karşı savunma olmaz. Haksız tahrik indirimi olabilir."
    ],
    "hatirla": ""
   },
@@ -1667,10 +1790,9 @@
    "kaynak": "Son tekrar · 3.10",
    "b": "b2",
    "tur": "not",
-   "on": "Saldıran köpeğe zarar verdin. Hangi kurum?",
+   "on": "Sokak köpeği saldırdı, vurdun. Sahibi “tut” diye üstüne salsaydı?",
    "arka": [
-    "Kendiliğinden saldırı: **zorunluluk hâli**",
-    "Köpek **araç** olarak kullanılıyorsa: meşru savunma"
+    "**Kendiliğinden: zorunluluk hâli. Salınmışsa: meşru savunma.**"
    ],
    "hatirla": ""
   },
@@ -1679,34 +1801,31 @@
    "kaynak": "Ders notu · CGK 1995",
    "b": "b2",
    "tur": "not",
-   "on": "Kurusıkıyla kovalayanı gerçek tabanca sanıp vurdun?",
+   "on": "Üstüne gelen kurusıkıyı gerçek tabanca sanıp ateş ettin. Savunma?",
    "arka": [
-    "Meşru savunma **var**: gerçek tabanca **görüntüsü** yeter"
+    "**Var**, gerçek silah görüntüsü yeter."
    ],
    "hatirla": ""
   },
   {
-   "id": "k7",
-   "kaynak": "Son tekrar · 3.10",
-   "b": "b3",
+   "id": "k30",
    "tur": "not",
-   "on": "Saldırı hangi üç hâlde günceldir?",
+   "kaynak": "Yargıtay kararları · ders notu",
+   "b": "b3",
+   "on": "Saldırganın bıçağını aldın, kaçarken sırtından vurdun. Sonuç?",
    "arka": [
-    "Gerçekleşmesi **muhakkak**",
-    "Başlamış ve **sürüyor**",
-    "Durmuş ama **tekrarı muhakkak**"
+    "**Savunma yok**, saldırı bitti. En çok tahrik."
    ],
    "hatirla": ""
   },
   {
-   "id": "k8",
-   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
+   "id": "k31",
+   "tur": "not",
+   "kaynak": "Yargıtay kararları · ders notu",
    "b": "b3",
-   "tur": "okul",
-   "on": "Hırsız malla bahçeye kaçarken ona eşya fırlattın?",
+   "on": "Saldırganın tabancası tutukluk yaptı, o düzeltirken ateş ettin. Savunma?",
    "arka": [
-    "**Meşru savunma**: mal götürülürken saldırı sürer",
-    "Malı bırakırsa savunma **biter**"
+    "**Var**, tekrar tehlikesi sürüyor."
    ],
    "hatirla": ""
   },
@@ -1715,10 +1834,9 @@
    "kaynak": "Ders notu · Banu olayı (1. CD 2011)",
    "b": "b3",
    "tur": "not",
-   "on": "Aylarca tecavüz eden, “bugün olmazsa yarın” diyen babasını uyurken öldürdü. Sonuç?",
+   "on": "Aylardır tecavüz eden, “bugün olmazsa yarın” diyen babasını uyurken öldürdü. Ceza?",
    "arka": [
-    "Saldırının **tekrarı muhakkak**",
-    "Sınır mazur görülebilir heyecanla aşılmış: **27/2**, ceza yok"
+    "**Yok** (27/2): tekrarı muhakkak saldırı, sınır mazur görülebilir heyecanla aşılmış."
    ],
    "hatirla": ""
   },
@@ -1727,46 +1845,9 @@
    "kaynak": "Son tekrar · 3.10",
    "b": "b4",
    "tur": "not",
-   "on": "Akıl hastasının saldırısına karşı savunma olur mu?",
+   "on": "Akıl hastası saldırdı. Karşılık verebilir misin?",
    "arka": [
-    "Evet; saldırıda **kusur aranmaz**",
-    "Ama önce **kaçma** imkânına bakılır (çocukta da)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "kaynak": "Çift sınıf Pratiği 8 · Olay 24 (17.12.2026)",
-   "b": "b4",
-   "tur": "okul",
-   "on": "Gözcü, hırsızı kurtarmak için ev sahibine taş attı. Savunma mı?",
-   "arka": [
-    "Hayır: meşru savunmaya karşı meşru savunma **olmaz**",
-    "Kasten yaralama (86, 86/3-e; iz varsa 87/1-c)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "kaynak": "Son tekrar · Kart 39",
-   "b": "b4",
-   "tur": "not",
-   "on": "Önce küfreden kişi, saldırıya uğrarsa savunabilir mi?",
-   "arka": [
-    "**Evet**; ölçü karşı saldırının haksızlığı (CGK 1990)",
-    "Kasten kışkırtıp suç **planlayan** yararlanamaz"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "kaynak": "Son tekrar · 3.10",
-   "b": "b4",
-   "tur": "not",
-   "on": "İlk ateş eden belli değil. Yargıtay ve yazar?",
-   "arka": [
-    "Yargıtay: 25/1 yok, **29** indirimi",
-    "Yazar: **şüpheden sanık yararlanır**, iki tarafa da 25/1"
+    "**Verirsin**, kusur aranmaz. Ama kaçabiliyorsan önce kaçmayı dene."
    ],
    "hatirla": ""
   },
@@ -1775,59 +1856,42 @@
    "kaynak": "Son tekrar · 3.10",
    "b": "b5",
    "tur": "not",
-   "on": "Kaçabilecekken savunmak?",
+   "on": "Kapı açıktı, kaçabilirdin ama durup savundun. Savunma düşer mi?",
    "arka": [
-    "Meşru savunmadır; **kaçma yükümlülüğü yok** (CGK 1975)",
-    "Karşı görüş: Önder"
+    "**Düşmez.** Saldırıya uğrayanın kaçma yükümlülüğü yok."
    ],
    "hatirla": ""
   },
   {
-   "id": "k15",
+   "id": "k12",
+   "kaynak": "Son tekrar · Kart 39",
+   "b": "b4",
+   "tur": "not",
+   "on": "Önce sen küfrettin, o bıçakla geldi. Savunma hakkın var mı?",
+   "arka": [
+    "**Var.** Bıçaklı saldırı haksızdır. Kasten kışkırtıp tuzak kurduysan yok."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
    "kaynak": "Son tekrar · 3.10",
+   "b": "b4",
+   "tur": "not",
+   "on": "Çatışmada ilk kimin ateş ettiği belli değil. Yargıtay ve yazar?",
+   "arka": [
+    "**Yargıtay:** savunma yok, tahrik indirimi. **Yazar:** şüphe lehe, ikisine de savunma."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k32",
+   "tur": "not",
+   "kaynak": "Yargıtay kararları · ders notu",
    "b": "b5",
-   "tur": "not",
-   "on": "Orantı nerede aranır, nerede aranmaz?",
+   "on": "Çocuk ağaçtan elma çalıyor, bahçe sahibi öldürücü ateş etti. Orantı?",
    "arka": [
-    "**Araçlarda** aranır; aynı araç şart değil",
-    "**Yararlarda** kural olarak aranmaz",
-    "İstisna: katlanılamaz orantısızlık (meyve hırsızı)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "kaynak": "Ders notu · Kademeli kullanım",
-   "b": "b5",
-   "tur": "not",
-   "on": "Silahla savunmada önerilen dört basamak?",
-   "arka": [
-    "Göstererek tehdit → uyarı ateşi → ayağa ateş → son çare",
-    "**Mutlak kural değil**: vakit yoksa atlanabilir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "kaynak": "Son tekrar · 3.10",
-   "b": "b6",
-   "tur": "not",
-   "on": "Üçüncü kişi lehine savunmanın sınırı?",
-   "arka": [
-    "Yakınlık aranmaz",
-    "Saldırılan **istemiyorsa olmaz**; hayatta isteksizlik önemsiz"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "kaynak": "Ders notu · Offendicula",
-   "b": "b6",
-   "tur": "not",
-   "on": "Önceden kurulan düzenek ne zaman meşru savunma sayılır?",
-   "arka": [
-    "Saldırı **anında** kendiliğinden işler",
-    "**Masum üçüncü kişiler** korunmuş, öldürme kastı yok, ölçülü"
+    "**Yok.** Yararlar normalde tartılmaz, ama bu kadarı katlanılmaz orantısızlıktır."
    ],
    "hatirla": ""
   },
@@ -1836,49 +1900,12 @@
    "kaynak": "Ders notu · Üçüncü kişinin zararı",
    "b": "b6",
    "tur": "not",
-   "on": "Kendini savunurken mermi yoldan geçene geldi?",
+   "on": "Kendini savunurken kurşun yoldan geçene geldi. Ceza ve tazminat?",
    "arka": [
-    "**Ceza yok**",
-    "Yargıtay: meşru savunma; yazar: **zorunluluk hâli**, tazminat var"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "kaynak": "Son tekrar · 3.15",
-   "b": "b7",
-   "tur": "not",
-   "on": "Meşru savunmada sınır üç türlü aşılır; sonuçları?",
-   "arka": [
-    "Heyecan, korku, telaş: **ceza yok** (27/2)",
-    "Taksir: taksir cezası **1/6–1/3** iner (27/1)",
-    "Kast: **tam ceza**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k21",
-   "kaynak": "Son tekrar · 3.15",
-   "b": "b7",
-   "tur": "not",
-   "on": "27/2'de karar neden beraat değildir?",
-   "arka": [
-    "Fiil hukuka uygun değil, fail **kusursuz**",
-    "**Ceza verilmesine yer olmadığı** (CMK 223/3-c)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "kaynak": "Son tekrar · 3.13, 3.14",
-   "b": "b7",
-   "tur": "not",
-   "on": "Meşru savunmayı komşularından ayıran iki soru?",
-   "arka": [
-    "Kime yöneldi? Saldırgana: 25/1, **masuma: 25/2**",
-    "Saldırı sürüyor mu? Sürüyor: 25/1, **bitmiş: 29**"
+    "**Ceza yok.** Yazara göre zorunluluk hâli, hakkaniyetle tazminat ödenir."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k1 k2 k7 k8 k15 k16 k17 k18 k20 k21 k22"
 }

@@ -1258,28 +1258,125 @@
  ],
  "kartlar": [
   {
+   "id": "k21",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Tarih verilen olayda hangi soruları sırayla sorarsın?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
+  },
+  {
+   "id": "k22",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Suç hangi gün işlenmiş sayılır?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Suç tarihi",
+    "sol": "Gün",
+    "sag": "Akılda tut",
+    "sat": [
+     [
+      "Ani suç",
+      "Hareketin yapıldığı an",
+      "Ölüm sonra gelse de"
+     ],
+     [
+      "Kesintisiz suç",
+      "Kesinti anı",
+      "Alıkoyma bitince"
+     ],
+     [
+      "Zincirleme suç",
+      "Son suçun günü",
+      "Hepsi değil sonuncu"
+     ],
+     [
+      "İhmali suç",
+      "Hareket edilmesi gereken an",
+      "Yükümlülük anı"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k23",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "1 Haziran'da kanun değişti, alıkoyma sürüyordu. Olayı çizgiye koy.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b5.0"
+  },
+  {
+   "id": "k24",
+   "tur": "iskelet",
+   "b": "b2",
+   "on": "İki kanunu birleştirebilir misin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k25",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Değişen ne? Kuralı ona göre seç.",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Değişen kural",
+    "sol": "Uygulanan",
+    "sag": "Aleyheyse?",
+    "sat": [
+     [
+      "Suç ve ceza",
+      "Lehe kanun geriye yürür",
+      "Yürümez"
+     ],
+     [
+      "İnfazın nasılı (ziyaret, disiplin)",
+      "Derhal",
+      "Yine uygulanır"
+     ],
+     [
+      "Koşullu salıverilme, erteleme, tekerrür",
+      "Lehe kanun",
+      "Yürümez"
+     ],
+     [
+      "Yeni güvenlik tedbiri",
+      "Suç tarihi",
+      "Yürümez"
+     ]
+    ]
+   }
+  },
+  {
    "id": "k1",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay I (27.10.2026)",
    "b": "b3",
-   "on": "20/A (2–5 yıl) ilga edildi, TCK 181 (6 ay–2 yıl) aynı fiili suç sayıyor. Hangisi?",
+   "on": "Çiftlik atığı 2004'te döküldü. O maddenin cezası 2 ila 5 yıldı, kalktı; TCK 181 aynı fiile 6 ay ila 2 yıl veriyor. Hangisi?",
    "arka": [
-    "TCK 181; lehedir (7/2).",
-    "İlga fiili suç olmaktan çıkarmaz.",
-    "20/A ile 5 yıl veren yerel mahkeme hatalı, bozan Yargıtay isabetli."
+    "**TCK 181**, lehedir (TCK 7/2). Maddenin kalkması fiili suç olmaktan çıkarmaz."
    ],
-   "hatirla": "Madde ölür, suç yaşar"
+   "hatirla": ""
   },
   {
    "id": "k2",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay I, b (27.10.2026)",
    "b": "b3",
-   "on": "20/A 3 ay–1 yıl olsaydı?",
+   "on": "Kalkan maddenin cezası 3 ay ila 1 yıl olsaydı?",
    "arka": [
-    "20/A uygulanır: kalkmış ama suç tarihindeki lehe kanun.",
-    "Ağır olan 181 geriye yürüyemez (AY 38/1).",
-    "5 yıl yine verilemez."
+    "**Kalkmış olsa da o uygulanır:** suç tarihindeki lehe kanun."
    ],
    "hatirla": ""
   },
@@ -1288,11 +1385,9 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay I, c (27.10.2026)",
    "b": "b3",
-   "on": "20/A ilga yerine 3 ay–1 yıla değiştirilseydi?",
+   "on": "Madde kalkmayıp 3 ay ila 1 yıla indirilseydi?",
    "arka": [
-    "Değişik 20/A geriye yürür.",
-    "Havuz: eski 20/A, 181, yeni 20/A; en lehe yenisi.",
-    "İki mahkeme de isabetsiz."
+    "**Yeni hâli geriye yürür**, en lehe olan odur."
    ],
    "hatirla": ""
   },
@@ -1301,204 +1396,53 @@
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay II (27.10.2026)",
    "b": "b5",
-   "on": "30.5.2005'te kaçırma, 6.6.2005'te yakalanma. Hangi kanun?",
+   "on": "30 Mayıs'ta kaçırdı, 6 Haziran'da yakalandı. 1 Haziran'da yeni kanun geldi. Hangisi?",
    "arka": [
-    "TCK 109/2 (2–7 yıl).",
-    "Kesintisiz suç: suç tarihi kesinti anı, 6.6.2005.",
-    "Geriye yürüme değil; aleyhe olsa da uygulanırdı."
+    "**Yeni kanun.** Kesintisiz suçta suç tarihi 6 Haziran'dır; bu geriye yürüme değildir."
    ],
-   "hatirla": "Kapının açıldığı gün"
+   "hatirla": ""
+  },
+  {
+   "id": "k26",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 1 · Olay II",
+   "b": "b5",
+   "on": "Yeni kanun daha ağır olsaydı sonuç değişir miydi?",
+   "arka": [
+    "**Değişmezdi.** Fail yeni kanun yürürlükteyken de alıkoymayı sürdürdü."
+   ],
+   "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay III (27.10.2026)",
    "b": "b4",
-   "on": "Ziyaret süresinin kısaltılması hükümlüye uygulanır mı?",
+   "on": "Hükümlünün ziyaret süresi kısaltıldı. “Aleyhe, bana uygulanmaz” diyor. Haklı mı?",
    "arka": [
-    "Evet, derhal (TCK 7/3).",
-    "İnfaz rejimi; aleyhe olması önemsiz."
+    "**Haksız.** İnfaz rejimi derhal uygulanır (TCK 7/3)."
    ],
-   "hatirla": "Nasıl → derhal"
+   "hatirla": ""
   },
   {
    "id": "k6",
    "tur": "okul",
    "kaynak": "Okul Pratiği 1 · Olay III (27.10.2026)",
    "b": "b4",
-   "on": "Koşullu salıverilme 1/2'den 2/3'e çıktı. 12 yıllık hükümlü ne zaman yararlanır?",
+   "on": "12 yıllık hükümlünün koşullu salıverilme oranı yarıdan üçte ikiye çıktı. Ne zaman çıkar?",
    "arka": [
-    "6 yıl sonra; eski lehe oran uygulanır.",
-    "7/3'ün istisnası, 7/2 uygulanır."
+    "**6 yılda.** Bu, derhal uygulamanın istisnasıdır; eski lehe oran geçerli."
    ],
-   "hatirla": "Ne kadar → lehe"
+   "hatirla": ""
   },
   {
    "id": "k7",
    "tur": "okul",
    "kaynak": "Okul Pratiği 3 · Olay II, c (10.11.2026)",
    "b": "b1",
-   "on": "Kabahat, olaydan sonra suça çevrildi. Fail yeni suçtan cezalandırılır mı?",
+   "on": "Kabahat işledin, bir ay sonra o fiil suç yapıldı. Hapis yatar mısın?",
    "arka": [
-    "Hayır (AY 38/1, TCK 7/1).",
-    "Fiil tarihindeki kabahat hükmü uygulanır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b4",
-   "on": "7/3'ün üç istisnası?",
-   "arka": [
-    "Erteleme",
-    "Koşullu salıverilme",
-    "Tekerrür"
-   ],
-   "hatirla": "Süreyi değiştiren üçlü"
-  },
-  {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b2",
-   "on": "Karma ile çapraz uygulama?",
-   "arka": [
-    "Karma: aynı aşamada iki kanunun lehe hükümlerini birleştirme; yasak (5252 s. K. 9/3).",
-    "Çapraz: hükme kadar bir kanun, infazda öbürü; mümkün."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b5",
-   "on": "Kesintisiz, zincirleme, ihmali suç ve teşebbüste suç tarihi?",
-   "arka": [
-    "Kesintisiz: kesinti anı",
-    "Zincirleme: son suç",
-    "İhmali: yükümlülük anı",
-    "Teşebbüs: son icra hareketi"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k11",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b1",
-   "on": "Geçici kanun neden ileriye yürür?",
-   "arka": [
-    "Olay kendi zamanına göre ölçülür.",
-    "Kanunun otoritesi korunur.",
-    "Kaçabilen fail avantajlı olamaz (TCK 7/4)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Ders notu",
-   "b": "b4",
-   "on": "Yeni güvenlik tedbiri ve AYM iptali geçmişe yürür mü?",
-   "arka": [
-    "Yeni güvenlik tedbiri: hayır, aleyhedir.",
-    "AYM iptali: hayır (AY 153/5)."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "yeni": 1,
-   "kaynak": "Ders notu · Lehe kanun",
-   "b": "b2",
-   "tur": "not",
-   "on": "Ceza 1–4 yıldan 1–6 yıla, başka suçta 4–6 yıldan 3–6 yıla döndü. Hangileri lehe?",
-   "arka": [
-    "1–4 yıl: alt sınır aynı, üstü az olan",
-    "3–6 yıl: üst sınır aynı, altı az olan"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "yeni": 1,
-   "kaynak": "Ders notu · Lehe kanun",
-   "b": "b2",
-   "tur": "not",
-   "on": "1–8 yıl mı lehe, 3–6 yıl mı?",
-   "arka": [
-    "Tartışmalıdır",
-    "Yazar: **alt sınırı az** olan, yani 1–8",
-    "Karşı görüş iki kanunun lehe sınırlarını birleştirir; yazar bunu karma sayar"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Lehe kanun",
-   "b": "b2",
-   "tur": "not",
-   "on": "Ara kanun nedir, uygulanır mı?",
-   "arka": [
-    "Suçtan sonra çıkıp karardan önce kalkan kanun",
-    "En lehe olan oysa uygulanır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · İlga",
-   "b": "b3",
-   "tur": "not",
-   "on": "Madde ilga edildi. İlk soracağın soru?",
-   "arka": [
-    "Aynı fiil başka bir maddede suç mu?",
-    "Hayırsa TCK 7/1, evetse 7/2"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Dört temel kural",
-   "b": "b1",
-   "tur": "not",
-   "on": "Süreli kanun ile geçici kanun farkı?",
-   "arka": [
-    "Süreli: bitiş günü baştan yazılı",
-    "Geçici: bir olay sürdükçe, sonu belirsiz",
-    "İkisi de ileriye yürür (TCK 7/4)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kabahat ve zaman",
-   "b": "b3",
-   "tur": "not",
-   "on": "Suç kabahate, kabahat suça çevrilirse?",
-   "arka": [
-    "Suç → kabahat: lehedir, geçmişe yürür",
-    "Kabahat → suç: aleyhedir, yürümez"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kesintisiz suç",
-   "b": "b5",
-   "tur": "not",
-   "on": "Kesintisiz suçta yeni ağır kanunun uygulanması geriye yürüme midir?",
-   "arka": [
-    "Hayır",
-    "Fail, yeni kanun yürürlükteyken de fiili sürdürmüştür"
+    "**Yatmazsın.** Aleyhe kanun geriye yürümez; kabahatin yaptırımı uygulanır."
    ],
    "hatirla": ""
   },
@@ -1508,12 +1452,71 @@
    "kaynak": "Ders notu · Suçun işlendiği zaman",
    "b": "b5",
    "tur": "not",
-   "on": "Ateşten 10 gün sonra ölüm. Suç tarihi hangi gün?",
+   "on": "1 Mart'ta vuruldu, 10 Mart'ta öldü. 5 Mart'ta ceza ağırlaştı. Hangi kanun?",
    "arka": [
-    "**Ateş edilen** gün (hareket teorisi)",
-    "Aradaki aleyhe kanun uygulanmaz"
+    "**1 Mart'taki.** Suç tarihi hareketin yapıldığı gündür."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k15",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lehe kanun",
+   "b": "b2",
+   "tur": "not",
+   "on": "Suçtan sonra ceza indi, karardan önce yine yükseldi. Aradaki kanun uygulanır mı?",
+   "arka": [
+    "**Uygulanır**, en lehe oysa."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k13",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lehe kanun",
+   "b": "b2",
+   "tur": "not",
+   "on": "Ceza 1 ila 4 yıldan 1 ila 6 yıla çıktı. Hangisi lehe?",
+   "arka": [
+    "**1 ila 4 yıl:** alt sınır aynı, üst sınırı düşük."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k14",
+   "yeni": 1,
+   "kaynak": "Ders notu · Lehe kanun",
+   "b": "b2",
+   "tur": "not",
+   "on": "1 ila 8 yıl mı lehe, 3 ila 6 yıl mı?",
+   "arka": [
+    "**Yazar: 1 ila 8**, alt sınırı düşük. Karşı görüş ikisinin iyi yanını birleştirir; yazar bunu yasak karma sayar."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k17",
+   "yeni": 1,
+   "kaynak": "Ders notu · Dört temel kural",
+   "b": "b1",
+   "tur": "not",
+   "on": "Salgın süresince geçerli bir ceza kanunu vardı, süresi doldu. O dönemde suç işleyen kurtulur mu?",
+   "arka": [
+    "**Kurtulmaz.** Süreli ve geçici kanun ileriye yürür (TCK 7/4)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "tur": "not",
+   "kaynak": "Ders notu",
+   "b": "b4",
+   "on": "Anayasa Mahkemesi ceza hükmünü iptal etti. İptal geriye yürür mü?",
+   "arka": [
+    "**Yürümez** (AY 153/5)."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k8 k9 k10 k11 k12 k16 k18 k19"
 }
