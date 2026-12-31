@@ -817,3 +817,25 @@ details.km-cne{margin-top:14px;border-top:1px solid var(--rule)}details.km-cne s
 .km-sek.uc a{padding:0 6px;font-size:15.5px;white-space:nowrap;gap:5px}
 .km-ote{margin-top:12px}.km-ote ul{list-style:none;padding:0 16px 14px}.km-snv .km-geri b{line-height:1.45}
 @media (max-width:359px){.km-sek.uc a{font-size:14px;padding:0 3px}.km-sek.uc a span{display:none}}
+
+/* Kartlar (31 Ara 2026): iskelet şeması ve sade hap cevap */
+.km-tc{margin:0;font-family:var(--f-display);font-weight:600;font-size:calc(21px*var(--ok));line-height:calc(1.4*var(--olh))}
+.km-tn{margin:10px 0 0;font-size:calc(17px*var(--ok));line-height:calc(1.55*var(--olh));color:var(--ink-2)}
+.km-tn strong{color:var(--ink)}
+.km-kyer{margin:18px 0 0;padding-top:10px;border-top:1px solid var(--rule-2);display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center;font-size:14px;color:var(--ink-2)}
+.km-kyer .km-link{min-height:44px;text-align:left}
+.km-isko{padding:18px 18px 16px;display:flex;flex-direction:column;gap:14px}
+.km-iska{padding-top:12px}
+.km-isk .km-sema{border:0;padding:0;background:none}
+.km-isk .km-agac>ul>li:last-child::after,.km-isk .km-harita li:last-child::after{background:var(--sheet)}
+.km-ksm{margin-top:14px;border:1px solid var(--rule);border-radius:var(--r-m)}
+.km-ksm>summary{cursor:pointer;min-height:44px;padding:10px 14px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;font-weight:500;color:var(--accent)}
+.km-ksm .km-sema{border:0;padding:4px 14px 14px;background:none}
+.km-bos :is(.km-dal,.km-sg,.km-harita li,.km-kr [role="cell"],.km-kd:not(.km-kd-d),.km-olcek li):not(.ac){position:relative;cursor:pointer;color:transparent!important;-webkit-user-select:none;user-select:none}
+.km-bos :is(.km-dal,.km-sg,.km-harita li,.km-kr [role="cell"],.km-kd:not(.km-kd-d),.km-olcek li):not(.ac) *{color:transparent!important;border-color:transparent!important;text-decoration-color:transparent!important;background:none!important;pointer-events:none}
+.km-bos :is(.km-dal,.km-sg,.km-kr [role="cell"],.km-kd:not(.km-kd-d),.km-olcek li):not(.ac){min-height:44px}
+.km-bos .km-dal:not(.ac)::after,.km-bos .km-sg:not(.ac)::after,.km-bos .km-kr [role="cell"]:not(.ac)::after,.km-bos .km-kd:not(.km-kd-d):not(.ac)::after,.km-bos .km-olcek li:not(.ac)::after,.km-bos .km-harita li:not(.ac)::after{content:"?";position:absolute;inset:2px;display:grid;place-items:center;border:1.5px dashed var(--accent-line);border-radius:var(--r-s);background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:18px}
+.km-bos .km-kd:not(.ac) i{color:var(--ink-2)!important;position:relative;z-index:1}
+.km-bos .ac{animation:kmac .22s ease-out}
+@keyframes kmac{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.km-bos .ac{animation:none}}

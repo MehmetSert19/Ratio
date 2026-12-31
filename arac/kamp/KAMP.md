@@ -111,3 +111,11 @@ Deniz çizimleri `arac/kamp/cizim/deniz.py`'de üretilir, `python3 arac/kamp/ciz
 Durağa `"ek": "2. dönem"` yazılır; içerik silinmez, listenin altında katlı durur, plana ve provaya girmez (derle.py’nin alt sınırları ek durakta gevşektir). Klasik soru, Pratikler kartı ve test sorusu bağlı olduğu durağa (`dk`, `ko`) göre kendiliğinden ayrılır; yazılı denemeye ve teste elle `ek` yazılır. Sınav sabahında kapsam dışı satırlar `sabah.ek` altındadır.
 Öğe başka durağa taşınırsa kayıt kaybolmasın diye kamp.js `TASI` haritasına eski ve yeni yeri yazılır. Taşınan eski id bir daha kullanılmaz.
 Roma (27.12.2026): vize Tahiroğlu s. 1–157; d1, d10, d2, d8, d3 kapsamda, d9, d4–d7 2. dönem.
+
+## Kartlar: önce iskelet, sonra çıkmış ve pratik (31 Ara 2026)
+Kullanıcı: "Madde nedir şeklinde ilerlemesin. 4-5 kartla konunun ana resmini tarayayım, genelden özele; sonra çıkmış ve pratik hap cevaplarla tamamlayayım. Daha sade." Hap ve Kendini dene'ye dokunulmaz.
+- Durak başına yaklaşık 20 kart: 4-5 **iskelet** (`tur:"iskelet"`, `on`, `sema`; `arka` isteğe bağlı tek satır) + yaklaşık 15 olay sorusu. İlk iskelet kartı konunun bütünü, sonrakiler dalların içi.
+- İskelet kartının ön yüzünde şemanın kutuları kapalıdır; dokunulan kutu açılır, hepsi açılınca kart döner.
+- Olay kartı: önce kısa olay ve soru; `arka[0]` sonuç, en çok 2 satır gerekçe. "Şu madde nedir?" kartı yazılmaz. Öncelik okul pratiği ve çıkmış.
+- Şema yinelenmez, gösterilir: `semaR` = `resim` | `b3.0` (bölümün n. şeması) | `p:p5_03` (Pratikler kartının ilk şeması); derle.py açar.
+- Araç: `python3 arac/kamp/kart.py <ders> <dosya.txt>` (biçim dosyanın başında). Desteden çıkan kimlik `kartEski`'de kalır, yeniden kullanılmaz; kamp.json'daki `esk` sayesinde eski vadesi sayılmaz.

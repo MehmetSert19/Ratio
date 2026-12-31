@@ -1488,28 +1488,100 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 2 · Olay 2 (25.11.2026)",
-   "b": "b2",
-   "on": "Kıskançlıktan örülen işlevsiz duvar yıktırılabilir mi?",
-   "arka": [
-    "Evet: şikane, TMK 2/II.",
-    "683: yetki hukuk düzeninin sınırları içindedir.",
-    "730: hâkim yıkıma karar verir."
-   ],
-   "hatirla": "683 – 2 – 730"
+   "id": "k28",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "Dürüstlük kuralı hangi beş yerde karşına çıkar?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
   },
   {
-   "id": "k2",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 2 · Olay 5 (25.11.2026)",
+   "id": "k29",
+   "tur": "iskelet",
+   "b": "b1",
+   "on": "“Hakkın kötüye kullanılması” demeden önce hangi üç soruyu sorarsın?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b1.0"
+  },
+  {
+   "id": "k30",
+   "tur": "iskelet",
    "b": "b2",
-   "on": "“Alacağımı istemeyeceğim” diyen alacaklı yıllar sonra isterse?",
+   "on": "Kötüye kullanmanın dört tipik görünümü ne?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b2.0"
+  },
+  {
+   "id": "k31",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Koşullar değişti, borçlu zorda. TBK 138 için hangi şartlar aranır?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "karar",
+    "ad": "Uyarlama istenebilir mi? (TBK 138)",
+    "adim": [
+     {
+      "s": "Öngörülemez, olağanüstü bir durum mu çıktı?",
+      "e": "devam",
+      "h": "Ahde vefa: borç aynen"
+     },
+     {
+      "s": "Sebep borçludan mı kaynaklanıyor?",
+      "e": "Uyarlama yok",
+      "h": "devam"
+     },
+     {
+      "s": "İfayı istemek dürüstlüğe aykırı hâle mi geldi?",
+      "e": "devam",
+      "h": "Uyarlama yok"
+     },
+     {
+      "s": "Borç ödenmemiş ya da haklar saklı tutulmuş mu?",
+      "e": "Önce uyarlama, olmazsa dönme ya da fesih",
+      "h": "Uyarlama yok"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k32",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 1",
+   "b": "b2",
+   "on": "Komşun, kıskandığını söyleyerek manzaranı işe yaramaz yüksek bir duvarla kapattı: “Arsam benim.” Duvar yıkılır mı?",
    "arka": [
-    "İsteyemez: çelişkili davranış (TMK 2/II).",
-    "“Merak etme” sözü ibra sayılmaz; kesin vazgeçme anlaşması gerekir (TBK 132).",
-    "Zamanaşımı 10 yıldır; gerekçe o değildir."
+    "**Yıkılır** (TMK 730). Bu şikanedir, hakkın kötüye kullanılması korunmaz (TMK 2/II).",
+    "Malik de hukuk düzeninin sınırları içinde dilediğini yapar (TMK 683)."
+   ],
+   "hatirla": "",
+   "semaR": "p:p6_01"
+  },
+  {
+   "id": "k33",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 4",
+   "b": "b2",
+   "on": "Alacaklı “merak etme, istemeyeceğim” dedi; borçlu güvenip iş kurdu. Yıllar sonra para isteniyor. Ödenir mi?",
+   "arka": [
+    "**Ödenmez.** Çelişkili davranıştır (TMK 2/II)."
+   ],
+   "hatirla": "",
+   "semaR": "p:p6_02"
+  },
+  {
+   "id": "k34",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 2 · Olay 4",
+   "b": "b2",
+   "on": "Aynı olayda “alacak ibra edildi” ya da “zamanaşımı doldu” diyebilir misin?",
+   "arka": [
+    "**İkisini de diyemezsin.** “Merak etme” sözü kesin vazgeçme değildir (TBK 132); 10 yıl da dolmamıştır (TBK 146)."
    ],
    "hatirla": ""
   },
@@ -1526,155 +1598,26 @@
    "hatirla": ""
   },
   {
-   "id": "k4",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize (test) S8",
+   "id": "k13",
+   "yeni": 1,
+   "kaynak": "Çıkmış vize (test) S7",
    "b": "b1",
-   "on": "Kötüye kullanmanın ilk şartı nedir?",
+   "tur": "cikmis",
+   "on": "Velâyeti olmayan baba çocuğu alıkoydu. Bu, hakkın kötüye kullanılması mı?",
    "arka": [
-    "Geçerli biçimde kazanılmış bir hakkın varlığı.",
-    "Hak yoksa davranış doğrudan hukuka aykırıdır."
+    "**Hayır.** Ortada bir hak yok; davranış doğrudan hukuka aykırıdır."
    ],
-   "hatirla": "Önce hak ara."
+   "hatirla": ""
   },
   {
    "id": "k5",
    "tur": "cikmis",
    "kaynak": "Çıkmış vize (test) S7",
    "b": "b2",
-   "on": "Taşınmazını bilerek el senediyle satan, yıllar sonra şekil eksikliğine dayanırsa?",
+   "on": "Taşınmazını bilerek el senediyle satan kişi, yıllar sonra “şekil eksik” diyor. Dinlenir mi?",
    "arka": [
-    "Kötüye kullanmadır; kendi yarattığı duruma dayanamaz.",
-    "Satış geçerli hâle gelmez, savunması dinlenmez."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k6",
-   "tur": "not",
-   "kaynak": "Giriş son tekrar · Dürüstlük kuralı",
-   "b": "b2",
-   "on": "Kötüye kullanmanın dört durum grubu?",
-   "arka": [
-    "Meşru menfaat yokluğu.",
-    "Aşırı oransızlık.",
-    "Nemo auditur.",
-    "Venire contra factum proprium."
-   ],
-   "hatirla": "Yarar, oran, yüz, tutarlılık."
-  },
-  {
-   "id": "k7",
-   "tur": "not",
-   "kaynak": "Giriş son tekrar · Dürüstlük kuralı",
-   "b": "b2",
-   "on": "Geç dava açmak kötüye kullanma mıdır?",
-   "arka": [
-    "Yazarlara göre tek başına hayır; TMK 2 zamanaşımını kısaltmaz.",
-    "Yargıtay: uzun hareketsizlik sessiz kalma yoluyla hak kaybıdır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k8",
-   "tur": "not",
-   "kaynak": "Giriş son tekrar · Uygulamalar",
-   "b": "b3",
-   "on": "Sözleşme boşluğu hangi sırayla doldurulur?",
-   "arka": [
-    "1) Tamamlayıcı hukuk kuralı",
-    "2) Örf ve âdet",
-    "3) Dürüstlüğe göre farazi irade"
-   ],
-   "hatirla": "Yedek, örf, farazi."
-  },
-  {
-   "id": "k9",
-   "tur": "not",
-   "kaynak": "Giriş son tekrar · Uygulamalar",
-   "b": "b3",
-   "on": "Culpa in contrahendo nedir?",
-   "arka": [
-    "Sözleşme görüşmelerindeki kusurdan doğan sorumluluk.",
-    "Dayanağı TMK 2; örnek: niyetsiz görüşüp birden çekilmek."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k10",
-   "tur": "not",
-   "kaynak": "Giriş son tekrar · Uygulamalar",
-   "b": "b4",
-   "on": "TBK 138’in dört şartı?",
-   "arka": [
-    "Öngörülemez olağanüstü durum.",
-    "Borçludan kaynaklanmayan sebep.",
-    "İfayı istemeyi dürüstlüğe aykırı kılan değişiklik.",
-    "İfa edilmemiş ya da haklar saklı tutulmuş."
-   ],
-   "hatirla": "Beklenmedik, benden değil, dayanılmaz, ödenmemiş."
-  },
-  {
-   "id": "k11",
-   "tur": "kitap",
-   "kaynak": "Pratik Hap Kitabı · Olay 16, S3",
-   "b": "b2",
-   "on": "Daha ucuzunu bulan alıcı, satıcının ehliyetsizliğine sığınabilir mi?",
-   "arka": [
-    "Hayır; TMK 2/II.",
-    "Kural ehliyetsizi korumak içindir."
-   ],
-   "hatirla": "Kalkan, kılıç değil."
-  },
-  {
-   "id": "k12",
-   "yeni": 1,
-   "kaynak": "Ders notu · Dürüstlük kuralı",
-   "b": "b1",
-   "tur": "not",
-   "on": "TMK 2'nin iki fıkrası ne der?",
-   "arka": [
-    "**I**: Haklar kullanılırken ve borçlar ödenirken dürüst davranılır.",
-    "**II**: Hakkın **açıkça** kötüye kullanılması korunmaz."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "yeni": 1,
-   "kaynak": "Çıkmış vize (test) S7",
-   "b": "b1",
-   "tur": "cikmis",
-   "on": "Velâyeti olmayanın çocuğu alıkoyması neden kötüye kullanma değildir?",
-   "arka": [
-    "Ortada kullanılacak bir **hak yoktur**.",
-    "Davranış doğrudan hukuka aykırıdır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k14",
-   "yeni": 1,
-   "kaynak": "Ders notu · Dürüstlük kuralı",
-   "b": "b1",
-   "tur": "not",
-   "on": "Kötüye kullanmada kast aranır mı?",
-   "arka": [
-    "**Aranmaz.** Davranışın sonucuna bakılır.",
-    "Aykırılık **açıkça** görülmelidir; zarar şartı tartışmalıdır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Dürüstlük kuralı",
-   "b": "b1",
-   "tur": "not",
-   "on": "TMK 2 geçersiz sözleşmeyi geçerli hâle getirir mi?",
-   "arka": [
-    "**Hayır.** Geçersizlik savunması **dinlenmez**.",
-    "Sözleşme yalnız **geçerliymiş gibi** sonuç doğurur."
+    "**Dinlenmez** (TMK 2/II). Kendi yarattığı duruma dayanamaz.",
+    "Ama satış geçerli hâle gelmez."
    ],
    "hatirla": ""
   },
@@ -1684,49 +1627,55 @@
    "kaynak": "Çıkmış vize (test) S7",
    "b": "b2",
    "tur": "cikmis",
-   "on": "Babalık davası süresini “tanıyacağım” diye geçirten kişi süreye dayanırsa?",
+   "on": "Baba “çocuğu tanıyacağım” diye oyaladı, dava süresi geçti. Süreye dayanabilir mi?",
    "arka": [
-    "**Hakkın kötüye kullanılmasıdır.**",
-    "Önce güven verip sonra dönmüştür: **çelişkili davranış**."
+    "**Dayanamaz.** Önce güven verdi, sonra döndü: çelişkili davranış."
    ],
    "hatirla": ""
   },
   {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Dört durum grubu",
+   "id": "k11",
+   "tur": "kitap",
+   "kaynak": "Pratik Hap Kitabı · Olay 16, S3",
+   "b": "b2",
+   "on": "Daha ucuzunu bulan alıcı “satıcı ehliyetsizdi” diyerek kurtulabilir mi?",
+   "arka": [
+    "**Hayır** (TMK 2/II). O kural alıcıyı değil ehliyetsizi korur."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k27",
+   "yeni": 2,
+   "kaynak": "Ders notu · Kötüye kullanma halleri",
    "b": "b2",
    "tur": "not",
-   "on": "Şikane nedir?",
+   "on": "Paydaşlar taşınmazı fiilen bölüşmüş. Biri payını satınca öteki önalımı kullanabilir mi?",
    "arka": [
-    "Hakkı yalnız **başkasına zarar vermek** için kullanmak.",
-    "**Meşru menfaat yokluğu** grubuna girer."
+    "Yargıtay'a göre **hayır**: bölüşmeyle verdiği güvene aykırıdır."
    ],
    "hatirla": ""
   },
   {
-   "id": "k18",
-   "yeni": 1,
-   "kaynak": "Ders notu · Sözleşme öncesi dürüstlük",
+   "id": "k9",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Uygulamalar",
    "b": "b3",
-   "tur": "not",
-   "on": "Kanuna karşı hile ile muvazaa farkı?",
+   "on": "Sözleşme yapmaya hiç niyeti yokken aylarca görüşüp birden çekildi. Sorumluluğu var mı?",
    "arka": [
-    "**Hile**: taraflar işlemi gerçekten ister, emredici kuralı dolanırlar.",
-    "**Muvazaa**: görünen işlemi istemezler."
+    "**Var:** culpa in contrahendo, görüşmelerdeki kusur. Dayanağı TMK 2."
    ],
    "hatirla": ""
   },
   {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Aşırı ifa güçlüğü",
-   "b": "b4",
+   "id": "k35",
    "tur": "not",
-   "on": "TBK 138'de borçlunun başvuru sırası?",
+   "kaynak": "Ders notu · Sözleşme öncesi ve sözleşme içinde dürüstlük",
+   "b": "b3",
+   "on": "Avukat olmayan biri alacağı temlik alıp davayı kendisi yürütüyor. Bu ne?",
    "arka": [
-    "1. Hâkimden **uyarlama**",
-    "2. Olmazsa **dönme**; sürekli edimli sözleşmede **fesih**"
+    "**Kanuna karşı hile.** İşlem gerçekten isteniyor ama emredici kural dolanılıyor.",
+    "Muvazaada ise görünen işlem istenmez."
    ],
    "hatirla": ""
   },
@@ -1748,36 +1697,9 @@
    "kaynak": "Ders notu · Sözleşme yapma zorunluluğu",
    "b": "b5",
    "tur": "not",
-   "on": "Dürüstlük kuralı kimi sözleşme yapmaya zorlar?",
+   "on": "Kasabanın tek elektrik işletmesi seninle sözleşme yapmayı reddedebilir mi?",
    "arka": [
-    "Tekel durumundaki işletmeleri",
-    "Kamuya açık yerleri: otel, lokanta, tiyatro",
-    "Haklı kaçınma sebebi yoksa"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "yeni": 2,
-   "kaynak": "Ders notu · Yan borçlar",
-   "b": "b5",
-   "tur": "not",
-   "on": "Yan borçlar nereden doğar, dört türü nedir?",
-   "arka": [
-    "Kanun, sözleşme ya da dürüstlük kuralı",
-    "Koruma, aydınlatma, belge sağlama, iş birliği"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k23",
-   "yeni": 2,
-   "kaynak": "Ders notu · Güven teorisi",
-   "b": "b5",
-   "tur": "not",
-   "on": "Güven teorisine göre beyan nasıl yorumlanır?",
-   "arka": [
-    "Muhatabın fiilen anladığı gibi değil, dürüstlük kuralına göre anlaması gerektiği gibi."
+    "Haklı sebebi yoksa **hayır.** Dürüstlük kuralı tekeli sözleşme yapmaya zorlar."
    ],
    "hatirla": ""
   },
@@ -1795,6 +1717,18 @@
    "hatirla": ""
   },
   {
+   "id": "k7",
+   "tur": "not",
+   "kaynak": "Giriş son tekrar · Dürüstlük kuralı",
+   "b": "b2",
+   "on": "Geç dava açmak kötüye kullanma mıdır?",
+   "arka": [
+    "Yazarlara göre tek başına hayır; TMK 2 zamanaşımını kısaltmaz.",
+    "Yargıtay: uzun hareketsizlik sessiz kalma yoluyla hak kaybıdır."
+   ],
+   "hatirla": ""
+  },
+  {
    "id": "k25",
    "yeni": 2,
    "kaynak": "Ders notu · Yorum ilkeleri",
@@ -1807,31 +1741,19 @@
    "hatirla": ""
   },
   {
-   "id": "k26",
-   "yeni": 2,
-   "kaynak": "Ders notu · Kötüye kullanmanın yaptırımı",
-   "b": "b1",
+   "id": "k10",
    "tur": "not",
-   "on": "Kötüye kullanmanın üç yaptırım biçimi nedir?",
+   "kaynak": "Giriş son tekrar · Uygulamalar",
+   "b": "b4",
+   "on": "TBK 138’in dört şartı?",
    "arka": [
-    "Talep ya da savunma dikkate alınmaz.",
-    "Zararın önlenmesi ve tazminat (TBK 49)",
-    "İlişkinin değiştirilmesi ya da sona erdirilmesi"
+    "Öngörülemez olağanüstü durum.",
+    "Borçludan kaynaklanmayan sebep.",
+    "İfayı istemeyi dürüstlüğe aykırı kılan değişiklik.",
+    "İfa edilmemiş ya da haklar saklı tutulmuş."
    ],
-   "hatirla": ""
-  },
-  {
-   "id": "k27",
-   "yeni": 2,
-   "kaynak": "Ders notu · Kötüye kullanma halleri",
-   "b": "b2",
-   "tur": "not",
-   "on": "Fiilen bölünüp kullanılan paylı taşınmazda pay satılırsa önalım kullanılabilir mi?",
-   "arka": [
-    "Yargıtay'a göre hayır: kötüye kullanmadır.",
-    "Paydaş, bölüşmeyle uyandırdığı güvenle çelişir."
-   ],
-   "hatirla": ""
+   "hatirla": "Beklenmedik, benden değil, dayanılmaz, ödenmemiş."
   }
- ]
+ ],
+ "kartEski": "k1 k2 k4 k6 k8 k12 k14 k15 k17 k18 k19 k22 k23 k26"
 }

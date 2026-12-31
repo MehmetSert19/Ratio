@@ -1953,112 +1953,244 @@
  ],
  "kartlar": [
   {
-   "id": "k1",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 1 (16.12.2026)",
+   "id": "k33",
+   "tur": "iskelet",
    "b": "b3",
-   "on": "Uçak havada infilak etti, ceset yok. Gaiplik gerekir mi?",
-   "arka": [
-    "Hayır: ölüm karinesi (TMK 31).",
-    "Mülki amirin emriyle ölü kaydı düşülür (TMK 44).",
-    "Miras güvencesiz geçer."
-   ],
-   "hatirla": "Kesinse 31."
+   "on": "Kişi ortada yok. Hangi yola gidersin?",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "resim"
   },
   {
-   "id": "k2",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 2 (16.12.2026)",
-   "b": "b3",
-   "on": "Aynı kazada ölen eşler birbirine mirasçı olur mu?",
-   "arka": [
-    "Önce ölen ispatlanamıyorsa hayır (TMK 29/II, 580).",
-    "Her birinin mirası kendi mirasçılarına gider."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k3",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 3 (16.12.2026)",
-   "b": "b4",
-   "on": "15.08.2024’te fırtınada kaybolan için en erken karar ne zaman?",
-   "arka": [
-    "1 yıl: 15.08.2025’te başvuru.",
-    "İlk ilândan en az 6 ay sonra karar.",
-    "Etki 15.08.2024’e gider."
-   ],
-   "hatirla": "1 + 6 ay."
-  },
-  {
-   "id": "k4",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 4 (16.12.2026)",
-   "b": "b5",
-   "on": "Gaibin eşi ne yapmadan evlenemez?",
-   "arka": [
-    "Evliliğin feshini istemeden (TMK 131).",
-    "Yoksa yeni evlilik mutlak butlandır."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k5",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 5 (16.12.2026)",
-   "b": "b5",
-   "on": "Gaip, kaybolmadan önce ölen babasına mirasçı olur mu?",
-   "arka": [
-    "Evet; mirasın açıldığı gün sağdı.",
-    "Payı kendi mirasçılarına geçer."
-   ],
-   "hatirla": "İki tarihi karşılaştır."
-  },
-  {
-   "id": "k6",
-   "tur": "okul",
-   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 6 (16.12.2026)",
-   "b": "b5",
-   "on": "Gaip dönerse mallar ve evlilik?",
-   "arka": [
-    "Mallar zilyetlik hükümlerine göre geri verilir (TMK 585).",
-    "Fesih kararı yoksa evlilik sürer."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k7",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize (test) S10",
+   "id": "k34",
+   "tur": "iskelet",
    "b": "b1",
-   "on": "Doğumda ölen anneye, sağ doğan çocuk mirasçı olur mu?",
+   "on": "Kişilik ne zaman başlar, ne zaman biter?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "zaman",
+    "ad": "Kişiliğin çizgisi",
+    "nokta": [
+     {
+      "z": "Ana rahmi",
+      "b": "Cenin",
+      "x": "Sağ doğmak şartıyla hak ehliyeti (TMK 28/II)"
+     },
+     {
+      "z": "Doğum",
+      "b": "Kişilik başlar",
+      "x": "Tam ve sağ doğum; yaşama kabiliyeti aranmaz"
+     },
+     {
+      "z": "Ölüm",
+      "b": "Kişilik biter",
+      "x": "Ceset yoksa ölüm karinesi (TMK 31)"
+     },
+     {
+      "z": "Kayboluş",
+      "b": "Karara kadar sürer",
+      "x": "Gaiplik kararı geriye etkilidir (TMK 35)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "k35",
+   "tur": "iskelet",
+   "b": "b3",
+   "on": "Ölüm karinesi ile birlikte ölüm karinesini ayır.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b3.0"
+  },
+  {
+   "id": "k36",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Gaipliğin iki türü: süreler neler?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Gaiplik",
+    "sol": "Ölüm tehlikesi",
+    "sag": "Uzun süre haber yok",
+    "sat": [
+     [
+      "En az süre",
+      "Olaydan 1 yıl",
+      "Son haberden 5 yıl"
+     ],
+     [
+      "İlân",
+      "İlk ilândan 6 ay",
+      "İlk ilândan 6 ay"
+     ],
+     [
+      "Güvence",
+      "Teslimden 5 yıl",
+      "Son haberden 15 yıl"
+     ],
+     [
+      "Örnek",
+      "Fırtınadaki denizci",
+      "Evden ayrılıp dönmeyen"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k37",
+   "tur": "iskelet",
+   "b": "b5",
+   "on": "Ölüm karinesi ile gaipliğin sonuçları nerede ayrılır?",
+   "arka": [],
+   "hatirla": "",
+   "sema": {
+    "t": "sema",
+    "tip": "kars",
+    "ad": "Sonuçlar",
+    "sol": "Ölüm karinesi",
+    "sag": "Gaiplik",
+    "sat": [
+     [
+      "Evlilik",
+      "Kendiliğinden biter",
+      "Sürer; fesih istenir (131)"
+     ],
+     [
+      "Miras",
+      "Güvencesiz geçer",
+      "Güvenceyle geçer (584)"
+     ],
+     [
+      "Yol",
+      "Mülki amir emri (44)",
+      "Mahkeme kararı (32)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "k38",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · soru 1",
+   "b": "b3",
+   "on": "Uçak havada infilak etti, ceset yok. Çocukları gaiplik kararı beklemeli mi?",
    "arka": [
-    "Evet; cenin sağ doğmak şartıyla ehildir (TMK 28/II)."
+    "**Hayır.** Ölüm karinesi (TMK 31): ölüm kesin.",
+    "Mülki amirin emriyle kayda geçer (TMK 44), miras kaza günü açılır."
+   ],
+   "hatirla": "",
+   "semaR": "p:p7_01"
+  },
+  {
+   "id": "k39",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · soru 2",
+   "b": "b3",
+   "on": "Aynı uçakta ölen eşler birbirine mirasçı olur mu?",
+   "arka": [
+    "**Olmaz.** Kimin önce öldüğü ispatlanamıyor: aynı anda ölmüş sayılırlar (TMK 29/II).",
+    "Herkesin mirası kendi mirasçılarına gider."
    ],
    "hatirla": ""
   },
   {
-   "id": "k8",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize (test) S14",
-   "b": "b5",
-   "on": "Gaiplikte güvence süreleri?",
+   "id": "k40",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · soru 3",
+   "b": "b4",
+   "on": "(B) 15.08.2024'te fırtınada kayboldu. Eşi 10.02.2025'te gaiplik istedi. Karar verilir mi?",
    "arka": [
-    "Ölüm tehlikesi: teslimden 5 yıl.",
-    "Haber alınamama: son haberden 15 yıl.",
-    "Üst sınır: 100 yaş."
+    "**Verilmez, erken.** Ölüm tehlikesinde 1 yıl beklenir (TMK 33): en erken 15.08.2025.",
+    "Ayrıca ilk ilândan en az 6 ay geçmeli."
    ],
-   "hatirla": "5 – 15 – 100"
+   "hatirla": "",
+   "semaR": "p:p7_02"
   },
   {
-   "id": "k9",
-   "tur": "cikmis",
-   "kaynak": "Çıkmış vize (test) S14",
+   "id": "k41",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · soru 3",
    "b": "b4",
-   "on": "Gaibin mirasçıları hangi güne göre belirlenir?",
+   "on": "(B) denize açılmasaydı, sadece haber alınamasaydı süre ne olurdu?",
    "arka": [
-    "Ölüm tehlikesi ya da son haber gününe göre (TMK 35/II).",
-    "Kararın kesinleştiği gün önemsizdir."
+    "**Son haberden 5 yıl.**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k42",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · soru 4",
+   "b": "b5",
+   "on": "Gaiplik kararı çıktı. Eşi hemen evlenebilir mi?",
+   "arka": [
+    "**Hayır.** Ayrıca evliliğin feshini istemeli (TMK 131).",
+    "Feshetmeden evlenirse yeni evlilik mutlak butlanla sakattır (145)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k43",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · soru 5",
+   "b": "b5",
+   "on": "(B)'nin babası, (B) kaybolmadan önce öldü. (B) sonradan gaip sayıldı. Babasına mirasçı mı?",
+   "arka": [
+    "**Evet.** Miras açıldığı gün sağdı (TMK 580, 35/II).",
+    "Payı kendi mirasçılarına, güvence karşılığı geçer (584)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k44",
+   "tur": "okul",
+   "kaynak": "Okul Pratiği 5 · soru 6",
+   "b": "b5",
+   "on": "Gaip (B) geri döndü. Malları ve evliliği ne olur?",
+   "arka": [
+    "**Mallar geri verilir** (TMK 585). Fesih kararı yoksa **evlilik sürer.**"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k45",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize olay tipi",
+   "b": "b4",
+   "on": "Heyelan sürüyü ve çobanı yuttu; köpeklerden biri sağ bulundu. Ölüm karinesi mi, gaiplik mi?",
+   "arka": [
+    "**Gaiplik.** Kurtulan var, ölüm kesin değil (TMK 32)."
+   ],
+   "hatirla": "",
+   "semaR": "p:p7_07"
+  },
+  {
+   "id": "k46",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize olay tipi",
+   "b": "b4",
+   "on": "İki kardeşten haber yok: biri çatışma bölgesinde, öteki sakin bir şehirde kayboldu. Süreleri aynı mı?",
+   "arka": [
+    "**Değil.** Çatışmadaki 1 yıl, öteki son haberden 5 yıl.",
+    "Ölçü: kaybolurken tehlikeyi gösteren somut olay var mıydı?"
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k47",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize olay tipi",
+   "b": "b4",
+   "on": "Kocasından dokuz yıldır haber yok, hiç karar alınmamış. Kadın evlenebilir mi?",
+   "arka": [
+    "**Evlenemez.** Karar yoksa kişilik de evlilik de sürer (TMK 130).",
+    "Önce gaiplik ve fesih kararı gerekir."
    ],
    "hatirla": ""
   },
@@ -2075,38 +2207,24 @@
    "hatirla": ""
   },
   {
+   "id": "k7",
+   "tur": "cikmis",
+   "kaynak": "Çıkmış vize (test) S10",
+   "b": "b1",
+   "on": "Anne doğumda öldü, çocuk sağ doğdu. Çocuk annesine mirasçı mı?",
+   "arka": [
+    "**Evet.** Cenin sağ doğmak şartıyla hak ehliyetine sahiptir (TMK 28/II)."
+   ],
+   "hatirla": ""
+  },
+  {
    "id": "k11",
    "tur": "cikmis",
    "kaynak": "Çıkmış vize (test) S9",
    "b": "b3",
-   "on": "Ölüm karinesinin aksi ispatlanabilir mi?",
+   "on": "Ölmüş sayılan kişinin sağ olduğunu ispatlayabilir misin?",
    "arka": [
-    "Evet; adi karinedir. Birlikte ölüm karinesi de öyle."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k12",
-   "tur": "not",
-   "kaynak": "Kişiler son tekrar · Kişiliğin sona ermesi",
-   "b": "b3",
-   "on": "Beyin ölümüne kim karar verir?",
-   "arka": [
-    "İki hekim, oybirliğiyle (ONK 11).",
-    "Biri nörolog ya da beyin cerrahı, biri anestezi ya da yoğun bakım uzmanı."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k13",
-   "tur": "not",
-   "kaynak": "Kişiler son tekrar · İlkeler",
-   "b": "b2",
-   "on": "Kişiler hukukunun ilkeleri?",
-   "arka": [
-    "Eşitlik (AY 10, TMK 8).",
-    "Özgürlük (TMK 23).",
-    "Kişiye saygı (TMK 23–26)."
+    "**Evet.** Ölüm karinesi de birlikte ölüm karinesi de adi karinedir."
    ],
    "hatirla": ""
   },
@@ -2115,50 +2233,9 @@
    "tur": "kitap",
    "kaynak": "Pratik Hap Kitabı · Olay 15",
    "b": "b5",
-   "on": "Fesihten ve yeni evlilikten sonra gaip dönerse?",
+   "on": "Eşi evliliği feshettirip yeniden evlendi, sonra gaip döndü. Eski evlilik canlanır mı?",
    "arka": [
-    "Yeni evlilik etkilenmez.",
-    "Eski evlilik canlanmaz."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k15",
-   "yeni": 1,
-   "kaynak": "Ders notu · Gaiplik",
-   "b": "b4",
-   "tur": "not",
-   "on": "Gaiplik için iki süre?",
-   "arka": [
-    "**Ölüm tehlikesi**: olaydan en az **1 yıl**",
-    "**Uzun süre haber alınamama**: son haberden en az **5 yıl**",
-    "İkisinde de ilân: ilk ilândan en az **6 ay** (TMK 33)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k16",
-   "yeni": 1,
-   "kaynak": "Ders notu · Gaiplik",
-   "b": "b4",
-   "tur": "not",
-   "on": "Gaiplik kararını kim isteyebilir, hangi mahkeme verir?",
-   "arka": [
-    "Hakları gaibin **ölümüne bağlı** olanlar (mirasçı adayları gibi).",
-    "**Sulh hukuk** mahkemesi, son yerleşim yerinde."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k17",
-   "yeni": 1,
-   "kaynak": "Ders notu · Ölüm karinesi",
-   "b": "b3",
-   "tur": "not",
-   "on": "Havada patlayan uçak ile iz bırakmadan kaybolan tek yolculu uçak?",
-   "arka": [
-    "**Patlayan**: kurtulma ihtimali yok, ölüm karinesi (TMK 31).",
-    "**Kaybolan**: ölüm muhtemel, gaiplik (TMK 32)."
+    "**Canlanmaz.** Yeni evlilik geçerli kalır."
    ],
    "hatirla": ""
   },
@@ -2168,201 +2245,12 @@
    "kaynak": "Ders notu · Kişiliğin başlangıcı ve cenin",
    "b": "b1",
    "tur": "not",
-   "on": "Kişiliğin başlaması için iki şart nedir, ne aranmaz?",
+   "on": "Bebek on dakika yaşayıp öldü. Kişilik kazandı mı?",
    "arka": [
-    "**Tam** doğum ve **sağ** doğum (TMK 28/I)",
-    "**Yaşama kabiliyeti** aranmaz."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k19",
-   "yeni": 1,
-   "kaynak": "Ders notu · Kişiliğin başlangıcı ve cenin",
-   "b": "b1",
-   "tur": "not",
-   "on": "Cenin mirasçı olur mu, paylaşma ne zaman yapılır?",
-   "arka": [
-    "**Olur**, sağ doğmak şartıyla (TMK 28/II).",
-    "Paylaşma **doğuma kadar ertelenir**."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k20",
-   "yeni": 1,
-   "kaynak": "Okul Pratiği 5 · Olay 8, Soru 4 (16.12.2026)",
-   "b": "b5",
-   "tur": "okul",
-   "on": "Gaibin eşi, evliliği feshettirmeden evlenirse ikinci evlilik ne olur?",
-   "arka": [
-    "**Mutlak butlanla** sakattır (TMK 145/b.1).",
-    "Gaiplik kararı evliliği kendiliğinden bitirmez."
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k21",
-   "yeni": 2,
-   "kaynak": "Ders notu · Ana rahmine düşmemiş kişi",
-   "b": "b1",
-   "tur": "not",
-   "on": "Henüz ana rahmine düşmemiş kişi hangi hükümlerle korunur?",
-   "arka": [
-    "Genel hüküm **yok**; TMK 28/II uygulanmaz",
-    "**Art mirasçı** ya da art vasiyet alacaklısı olabilir (TMK 583)",
-    "Dağınık hükümler: TMK 513, 348"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k22",
-   "yeni": 2,
-   "kaynak": "Ders notu · Sağ doğum",
-   "b": "b1",
-   "tur": "not",
-   "on": "Görünüşte ölü doğup tıbben yaşatılan çocuğun kişiliği ne zaman başlar?",
-   "arka": [
-    "**Doğduğu anda**",
-    "Yaşatma çabası başarısızsa sonradan ölmüş sayılır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k23",
-   "yeni": 2,
-   "kaynak": "Ders notu · Ceninin durumu",
-   "b": "b1",
-   "tur": "not",
-   "on": "Ceninin hayat hakkı ne zaman başlar, sakat doğan çocuk ne isteyebilir?",
-   "arka": [
-    "Hayat hakkı **doğumla** başlar; TMK'da cenin için hüküm yok",
-    "Dış müdahaleyle sakat doğan çocuk **tazminat** isteyebilir"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k24",
-   "yeni": 2,
-   "kaynak": "Ders notu · Kişi kavramı",
-   "b": "b2",
-   "tur": "not",
-   "on": "Kişi kavramının şekli ve maddi yönü ne demek?",
-   "arka": [
-    "**Şekli**: kişi hukuk mantığının ürünüdür",
-    "**Maddi**: kanun koyucu toplumun gerçeklerine bağlıdır"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k25",
-   "yeni": 2,
-   "kaynak": "Ders notu · Ölüm karinesi",
-   "b": "b3",
-   "tur": "not",
-   "on": "Ölüm karinesiyle ölü sayılan kişi sağ çıkarsa?",
-   "arka": [
-    "Kaydın kaldırılmasını **mahkemeden** ister",
-    "Malları istihkak ya da sebepsiz zenginleşmeyle alır",
-    "Eşin yeni evliliği: baskın görüşe göre **mutlak butlan**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k26",
-   "yeni": 2,
-   "kaynak": "Ders notu · Gaiplik",
-   "b": "b4",
-   "tur": "not",
-   "on": "Gaiplik ilânından sonra ama karardan önce haber gelirse?",
-   "arka": [
-    "Karar **verilemez**, istem düşer (TMK 34)",
-    "6 aylık sürenin dolmuş olması fark etmez"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k27",
-   "yeni": 2,
-   "kaynak": "Ders notu · Gaiplik",
-   "b": "b4",
-   "tur": "not",
-   "on": "Hazine hangi iki hâlde gaiplik isteyebilir?",
-   "arka": [
-    "Mallar en az **10 yıl** mahkemece yönetilmişse",
-    "Kişi **100 yaşını** doldurmuşsa"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k28",
-   "yeni": 2,
-   "kaynak": "Ders notu · Ceset",
-   "b": "b3",
-   "tur": "not",
-   "on": "Cesedin hukuki niteliği ve satışı?",
-   "arka": [
-    "Ne eşya ne kişiliğin uzantısı",
-    "Kamu düzeni ve yakınların kişilik hakkıyla korunur",
-    "Satışı **kesin hükümsüz**"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k29",
-   "yeni": 7,
-   "kaynak": "Kanundan kurulmuş olay · TMK 585, 993–995",
-   "b": "b5",
-   "tur": "ek",
-   "on": "Dönen gaibe iyiniyetli mirasçı neyi verir, neyi vermez?",
-   "arka": [
-    "Elindeki malı aynen verir (585)",
-    "Kirayı ve kullanma karşılığını ödemez (993)",
-    "Zorunlu ve yararlı giderini ister; topladığı kira düşülür (994)"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k30",
-   "yeni": 7,
-   "kaynak": "Çıkmış vize olay tipi · olay yeniden yazıldı",
-   "b": "b4",
-   "tur": "cikmis",
-   "on": "Kayıp kişinin eşi yeniden evlenmek için hangi üç basamağı geçer?",
-   "arka": [
-    "Süre: tehlikede 1 yıl, haber yoksa 5 yıl",
-    "Gaiplik kararı: ilk ilândan en az 6 ay sonra",
-    "Fesih kararı: eşin istemiyle"
-   ],
-   "hatirla": ""
-  },
-  {
-   "id": "k31",
-   "yeni": 8,
-   "kaynak": "Çıkmış vize olay tipi · olaylar yeniden yazıldı",
-   "b": "b4",
-   "tur": "cikmis",
-   "on": "Olayda hangi ayrıntılar genellikle ölüm karinesini kapatır?",
-   "arka": [
-    "Aynı durumdaki birinin (ya da hayvanın) kurtulmuş olması",
-    "Kişinin o anda orada olduğunun bilinmemesi",
-    "Eksik can yeleği ya da sal gibi kurtulmayı düşündüren iz"
-   ],
-   "hatirla": "Kurtulma ihtimali kaldı mı?"
-  },
-  {
-   "id": "k32",
-   "yeni": 8,
-   "kaynak": "Çıkmış vize olay tipi · olaylar yeniden yazıldı",
-   "b": "b4",
-   "tur": "cikmis",
-   "on": "Bir yıl mı, beş yıl mı? Tek soruyla ayır.",
-   "arka": [
-    "Kaybolurken tehlikeyi gösteren somut bir olay var mıydı?",
-    "Varsa 1 yıl, yoksa son haberden 5 yıl",
-    "Yurt dışında olmak tek başına tehlike değildir"
+    "**Kazandı.** Tam ve sağ doğum yeter (TMK 28/I), yaşama kabiliyeti aranmaz."
    ],
    "hatirla": ""
   }
- ]
+ ],
+ "kartEski": "k1 k2 k3 k4 k5 k6 k8 k9 k12 k13 k15 k16 k17 k19 k20 k21 k22 k23 k24 k25 k26 k27 k28 k29 k30 k31 k32"
 }
