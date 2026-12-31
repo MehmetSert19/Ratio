@@ -614,7 +614,9 @@ function olayV(x, iz, id, ac, sr) {   // sr: olay yok, soru kökünün röntgeni
   return `<div class="km-olay" data-iz="${ac ? 1 : 0}"><div class="km-izb"><span class="km-et">${sr ? 'Soru' : 'Olay'}</span><button class="btn sm" data-act="km-iz" data-v="${id}" aria-pressed="${!!ac}">${ik('goz')}Röntgen</button></div>${(h + mt(x.slice(i))).split('\n').map(z => `<p${sr ? ' class="km-csoru"' : ''}>${z}</p>`).join('')}
     <ol class="km-izl">${iz.map((z, n) => `<li${z.t ? ' class="tz"' : ''} data-n="${n + 1}"><button data-act="km-iz-n" data-v="${n + 1}" aria-label="${n + 1}. ipucu"><span class="tnum">${n + 1}</span></button><p><b>${esc(lgBas(z.a))}.</b> ${mt(z.x)}${z.m ? ` <span class="km-izm muted${z.m.length < 13 ? " nw" : ""}">${esc(z.m)}</span>` : ''}</p></li>`).join('')}</ol></div>`;
 }
-const geriB = (ok, bas, x) => `<div class="km-geri ${ok ? 'ok' : 'no'}" role="status"><span class="km-gi">${ik(ok ? 'tik' : 'carpi')}</span><div><b>${bas}</b>${x ? `<p>${mt(x)}</p>` : ''}</div></div>`;
+/* gerekçe: satır sonundan sonrası ayrı satır (ne zaman doğru olur, yanlışa nasıl çevrilir) */
+const nedenM = s => String(s == null ? '' : s).split('\n').map((z, i) => i ? `<span class="km-nz">${mt(z)}</span>` : mt(z)).join('');
+const geriB = (ok, bas, x) => `<div class="km-geri ${ok ? 'ok' : 'no'}" role="status"><span class="km-gi">${ik(ok ? 'tik' : 'carpi')}</span><div><b>${bas}</b>${x ? `<p>${nedenM(x)}</p>` : ''}</div></div>`;
 
 const W_AD = { dy: 'Doğru mu, yanlış mı?', sec: 'Birini seç', fazla: 'Farklı olanı bul', esle: 'Eşleştir', sira: 'Sırala', bosluk: 'Boşluğu doldur' };
 function wV(key, q, st) {
@@ -700,7 +702,7 @@ document.addEventListener('click', e => {
 });
 function testV(key, q, st, sinav, sr) {   // sinav: süre işlerken anında açıklama yok · sr: şıkların sırası
   const ac = st.v && !sinav;
-  return { g: `<div class="km-test${q.olay ? ' iki' : ''}"><div class="km-sol">${q.kaynak ? rozet({ kaynak: q.kaynak }) : ''}${olayV(q.olay)}<p class="km-dq">${mt(q.s)}</p>${onculV(q.on)}</div><div class="km-sag"><div class="km-secler">${(sr || q.o.map((_, i) => i)).map((i, j) => `<button class="km-sec${ac ? (i === q.a ? ' d' : st.c === i ? ' y' : ' s') : st.c === i ? ' sec' : ''}" data-act="${sinav ? 'km-s-sec' : 'km-w'}" data-k="${key}" data-v="${i}" aria-pressed="${st.c === i}"${ac ? ' disabled' : ''}><span class="km-harf">${'ABCDE'[j]}</span><span>${hatali(q.o[i], ac)}${ac && q.n ? `<span class="km-kn">${mt(q.n[i])}</span>` : ''}</span></button>`).join('')}</div>${ac && q.x ? `<p class="km-tx">${mt(q.x)}</p>` : ''}</div></div>`, b: '' };
+  return { g: `<div class="km-test${q.olay ? ' iki' : ''}"><div class="km-sol">${q.kaynak ? rozet({ kaynak: q.kaynak }) : ''}${olayV(q.olay)}<p class="km-dq">${mt(q.s)}</p>${onculV(q.on)}</div><div class="km-sag"><div class="km-secler">${(sr || q.o.map((_, i) => i)).map((i, j) => `<button class="km-sec${ac ? (i === q.a ? ' d' : st.c === i ? ' y' : ' s') : st.c === i ? ' sec' : ''}" data-act="${sinav ? 'km-s-sec' : 'km-w'}" data-k="${key}" data-v="${i}" aria-pressed="${st.c === i}"${ac ? ' disabled' : ''}><span class="km-harf">${'ABCDE'[j]}</span><span>${hatali(q.o[i], ac)}${ac && q.n ? `<span class="km-kn">${nedenM(q.n[i])}</span>` : ''}</span></button>`).join('')}</div>${ac && q.x ? `<p class="km-tx">${mt(q.x)}</p>` : ''}</div></div>`, b: '' };
 }
 /* kapat–anlat: önce yalnız ad, sonra öz ve kontrol listesi */
 function anlatV(key, b, st) {
@@ -1252,10 +1254,10 @@ function vSinav(e, p) {
   }
   const i = Math.min(t.i || 0, n - 1), q = Q[i], c = t.c[q.id], v = c != null, H = 'ABCD', bit = Object.keys(t.c).length >= n;
   const cub = `<div class="km-par" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${i + 1}" aria-label="${esc(x.ad)}">${Q.map((z, j) => `<i class="${j === i ? 'akt' : t.c[z.id] == null ? '' : dog(z) ? 'on' : 'y'}"></i>`).join('')}</div>`;
-  const sec = q.o.map((o, j) => `<button class="km-sec${v ? (j === q.a ? ' d' : j === c ? ' y' : ' s') : ''}" data-act="km-n-sec" data-v="${j}" aria-pressed="${j === c}"${v ? ' disabled' : ''}><span class="km-harf">${H[j]}</span><span>${mt(o)}${v && j === c && j !== q.a ? `<span class="km-kn">${mt(q.n[j])}</span>` : ''}</span></button>`).join('');
+  const sec = q.o.map((o, j) => `<button class="km-sec${v ? (j === q.a ? ' d' : j === c ? ' y' : ' s') : ''}" data-act="km-n-sec" data-v="${j}" aria-pressed="${j === c}"${v ? ' disabled' : ''}><span class="km-harf">${H[j]}</span><span>${mt(o)}${v && j === c && j !== q.a ? `<span class="km-kn">${nedenM(q.n[j])}</span>` : ''}</span></button>`).join('');
   const ote = q.o.map((o, j) => j).filter(j => j !== q.a && j !== c);
   const alt = !v ? '' : `${geriB(c === q.a, c === q.a ? 'Doğru' : `Doğru cevap ${H[q.a]}: ${mt(q.o[q.a])}`, q.n[q.a])}
-      <details class="km-str km-ote"><summary>Öteki şıklar neden yanlış?${ik('asagi')}</summary><ul>${ote.map(j => `<li><b>${H[j]}:</b> ${mt(q.n[j])}</li>`).join('')}</ul></details>
+      <details class="km-str km-ote" open><summary>Öteki şıklar neden yanlış?${ik('asagi')}</summary><ul>${ote.map(j => `<li><b>${H[j]}:</b> ${nedenM(q.n[j])}</li>`).join('')}</ul></details>
       <p class="km-ys"><button class="km-link" data-act="km-bolum" data-k="${e.id}/${q.dk}">Konusuna dön: ${mt(yer(q).ad)}</button></p>`;
   return `<section class="km km-tst km-snv${v ? '' : ' bek'}">${g0}<header class="km-kh1 km-sh"><h1>${esc(x.ad)}</h1><span class="km-sure tnum">${i + 1}/${n}</span></header>${cub}
     <div class="km-test${q.olay ? ' iki' : ''}"><div class="km-sol">${rozet({ kaynak: q.kaynak })}${olayV(q.olay)}<p class="km-dq">${mt(q.s)}</p></div><div class="km-sag"><div class="km-secler">${sec}</div>${alt}</div></div>

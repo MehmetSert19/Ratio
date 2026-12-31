@@ -119,3 +119,7 @@ Kullanıcı: "Madde nedir şeklinde ilerlemesin. 4-5 kartla konunun ana resmini 
 - Olay kartı: önce kısa olay ve soru; `arka[0]` sonuç, en çok 2 satır gerekçe. "Şu madde nedir?" kartı yazılmaz. Öncelik okul pratiği ve çıkmış.
 - Şema yinelenmez, gösterilir: `semaR` = `resim` | `b3.0` (bölümün n. şeması) | `p:p5_03` (Pratikler kartının ilk şeması); derle.py açar.
 - Araç: `python3 arac/kamp/kart.py <ders> <dosya.txt>` (biçim dosyanın başında). Desteden çıkan kimlik `kartEski`'de kalır, yeniden kullanılmaz; kamp.json'daki `esk` sayesinde eski vadesi sayılmaz.
+
+## Şık gerekçeleri (31 Ara 2026)
+Kullanıcı: "Hoca sınavda bazı şıkları ve cevapları da değiştiriyormuş; yanlış olanların neden yanlış olduğunu açıkla." Test ve sınav testlerinde her `n` iki satırdır: önce neden doğru ya da yanlış ve şıkkın gerçekte ne olduğu; `\n`den sonra kalın etiketle ne zaman doğru olacağı, olumsuz soruda doğru cümlenin nasıl yanlışa çevrileceği ya da işaretlenen cümlenin doğru hâli.
+Araç: `python3 arac/kamp/neden.py <ders> <dosya.txt>` (biçim dosyanın başında). Genel, etiket gibi gerekçe yazılmaz ("Bu ayrımla anılmaz"). Notta olmayan bilgi "notunda yok, genel bilgi" diye işaretlenir. Şıklar karıştığı için harf kullanılmaz.
