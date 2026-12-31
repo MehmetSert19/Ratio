@@ -123,3 +123,5 @@ Kullanıcı: "Madde nedir şeklinde ilerlemesin. 4-5 kartla konunun ana resmini 
 ## Şık gerekçeleri (31 Ara 2026)
 Kullanıcı: "Hoca sınavda bazı şıkları ve cevapları da değiştiriyormuş; yanlış olanların neden yanlış olduğunu açıkla." Test ve sınav testlerinde her `n` iki satırdır: önce neden doğru ya da yanlış ve şıkkın gerçekte ne olduğu; `\n`den sonra kalın etiketle ne zaman doğru olacağı, olumsuz soruda doğru cümlenin nasıl yanlışa çevrileceği ya da işaretlenen cümlenin doğru hâli.
 Araç: `python3 arac/kamp/neden.py <ders> <dosya.txt>` (biçim dosyanın başında). Genel, etiket gibi gerekçe yazılmaz ("Bu ayrımla anılmaz"). Notta olmayan bilgi "notunda yok, genel bilgi" diye işaretlenir. Şıklar karıştığı için harf kullanılmaz.
+
+Var olan gerekçe iyiyse satıra `.` yazılır; `neden.py` ilk cümleyi korur, yalnız ikinci satırı ekler. 31 Aralık 2026'da on iki dersin bütün testleri bu biçime geçti; yeni eklenen her test de böyle yazılır.
