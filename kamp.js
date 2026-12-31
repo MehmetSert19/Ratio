@@ -682,7 +682,7 @@ const BOS_K = '.km-dal,.km-sg,.km-harita li,.km-kr [role="cell"],.km-kd:not(.km-
 const kartSn = (key, k) => { const o = bul(key).o, i = o.kartlar.filter(x => x.tur === 'iskelet'); return k.tur === 'iskelet' ? `İskelet ${i.indexOf(k) + 1}/${i.length}` : ''; };
 function kartV(key, k, st) {
   const isk = k.tur === 'iskelet', B = bul(key), bl = B.o.tekrar.find(x => x.id === k.b);
-  const u = `${isk ? `<p class="km-roz"><span class="pill accent">${kartSn(key, k)}</span><span>${esc(B.o.ad)}</span></p>` : rozet(Object.assign({}, k, { yeni: 0 }))}<p class="${st.n ? 'ck-soru-k' : 'ck-soru'}">${mt(k.on)}</p>`, tk = OT && OT.tek && OT.tek[key];
+  const u = `${isk ? `<p class="km-roz"><span class="pill accent">${kartSn(key, k)}</span>${OT && OT.yer === 'tur' ? `<span>${esc(B.o.ad)}</span>` : ''}</p>` : rozet(Object.assign({}, k, { yeni: 0 }))}<p class="${st.n ? 'ck-soru-k' : 'ck-soru'}">${mt(k.on)}</p>`, tk = OT && OT.tek && OT.tek[key];
   const ad = g => { if (tk) return g === 1 ? 'yine gelir' : 'yarın'; const i = aralik(key, g); return g === 1 ? 'birazdan' : i == null ? 'tamam' : gunAd(i); };
   const kon = bl ? `<p class="km-kyer"><span>Konusu</span><button class="km-link" data-act="km-bolum" data-k="${B.d}/${B.b}">${mt(bl.ad)}</button></p>` : '';
   const arka = isk ? `<div class="km-iska">${sema(k.sema)}${arr(k.arka).map(x => `<p class="km-tn">${mt(x)}</p>`).join('')}</div>`
