@@ -14,7 +14,7 @@ s: Soru
 - özet satırı (isteğe bağlı)
 @kal k1 k2                   eski kart aynen kalır
 @dz k5 [~şema]               eski kart sadeleşir: "s:" ve "-" satırları verilirse değişir
-@olay okul [kaynak] b4       yeni kart (okul, cikmis, kitap, ek, not); ilk "-" satırı sonuç
+@olay okul [kaynak] b4       yeni kart (okul, cikmis, cikabilir, kitap, ek, not); ilk "-" satırı sonuç
 Yazılmayan eski kart desteden çıkar; kimliği kartEski'ye yazılır, bir daha kullanılmaz."""
 import json, os, re, sys
 BU = os.path.dirname(os.path.abspath(__file__)); ders = sys.argv[1]; yol = lambda i: f'{BU}/{ders}/{i}.json'
@@ -28,7 +28,7 @@ for no, L in enumerate(open(sys.argv[2], encoding='utf-8'), 1):
         if p[0] == '@kal': D[dk] += [{'_kal': x} for x in p[1:]]; cur = None; continue
         if p[0] == '@isk' and re.match(r'^b\d+$', p[1]): cur = {'tur': 'iskelet', 'b': p[1], 'on': '', 'arka': [], 'hatirla': ''}
         elif p[0] == '@dz': cur = {'_dz': p[1], **({'semaR': p[2][1:]} if len(p) > 2 else {})}
-        elif m := re.match(r'^@olay (okul|cikmis|kitap|ek|not) \[(.+)\] (b\d+)(?: ~(\S+))?$', s): cur = {'tur': m[1], 'kaynak': m[2], 'b': m[3], 'on': '', 'arka': [], 'hatirla': '', **({'semaR': m[4]} if m[4] else {})}
+        elif m := re.match(r'^@olay (okul|cikmis|cikabilir|kitap|ek|not) \[(.+)\] (b\d+)(?: ~(\S+))?$', s): cur = {'tur': m[1], 'kaynak': m[2], 'b': m[3], 'on': '', 'arka': [], 'hatirla': '', **({'semaR': m[4]} if m[4] else {})}
         else: hata.append(f'{no}: {s[:80]}'); continue
         D[dk].append(cur); continue
     if cur is None: hata.append(f'{no}: öğe dışında {s[:60]}'); continue
@@ -69,7 +69,7 @@ for i, K in D.items():
     if len(set(kal)) != len(kal): hata.append(f'{i}: kart iki kez {[x for x in kal if kal.count(x) > 1]}')
     o['kartlar'] = yeni; o['kartEski'] = ' '.join(esk + [x for x in V if x not in kal])
     if not o['kartEski']: del o['kartEski']
-    Y[i] = o; isk = sum(e['tur'] == 'iskelet' for e in yeni); pr = sum(e['tur'] in ('okul', 'cikmis', 'kitap') for e in yeni)
+    Y[i] = o; isk = sum(e['tur'] == 'iskelet' for e in yeni); pr = sum(e['tur'] in ('okul', 'cikmis', 'kitap', 'cikabilir') for e in yeni)
     print(f"{ders} {i}: {len(yeni)} kart, iskelet {isk}, çıkmış ve pratik {pr}, öteki {len(yeni) - isk - pr}")
 if hata: print('HATA', *hata, sep='\n'); sys.exit(1)
 for i, o in Y.items(): json.dump(o, open(yol(i), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
