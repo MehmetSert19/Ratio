@@ -7127,6 +7127,173 @@
    }
   },
   {
+   "id": "p8_09",
+   "ko": "d8",
+   "dk": "d8/b5",
+   "ad": "Taş, kapalı yol, ameliyat ve ölüm",
+   "kaynak": "Okul Pratiği 8 (29.12.2026) · Olay I · soru 4 (ölüm)",
+   "s": "(A), (C)'nin ölümünden sorumlu tutulabilir mi? Gerekçeli olarak açıklayınız.",
+   "adim": [
+    {
+     "b": "Fiil ve netice",
+     "x": "Fiil onuncu kattan taş atmak, netice çocuğun ölümüdür.",
+     "o": 1
+    },
+    {
+     "b": "Nedensellik var",
+     "x": "Taş atılmasaydı (C) yaralanmaz, ameliyat edilmez ve ölmezdi (şart teorisi).",
+     "o": 1
+    },
+    {
+     "b": "Gecikme isnadı kesmez",
+     "x": "“Yol açık olsaydı yaşardı” varsayımsal nedenselliktir. Kan kaybı, (A)'nın yarattığı riskin sürmesidir.",
+     "o": 1
+    },
+    {
+     "b": "Ameliyat ve komplikasyon da kesmez",
+     "x": "Müdahale (A)'nın açtığı yarayı gidermek içindir; komplikasyon ağır yaralanmanın öngörülebilir sonucudur.",
+     "o": 1
+    },
+    {
+     "b": "Yaralama bakımından kast",
+     "x": "(A) taşı bilerek çocuğa atmıştır. Taş silah sayılır (86/3-e).",
+     "o": 1
+    },
+    {
+     "b": "Ölüm bakımından taksir",
+     "x": "Başa gelen taşın öldürebileceğini öngörebilir, ama ölümü istememiştir (23).",
+     "o": 1
+    },
+    {
+     "b": "Sonuç: 87/4",
+     "x": "Kast + taksir: kasten yaralama sonucu ölüme neden olma, neticesi sebebiyle ağırlaşmış suç.",
+     "o": 1
+    },
+    {
+     "b": "Neden 85 değil",
+     "x": "Temel fiil taksirli değil, kasıtlı bir yaralamadır; özel hüküm 87/4'tür."
+    },
+    {
+     "b": "Karşı görüş: olası kast",
+     "x": "Art arda taş atarken “ölürse ölsün” dediği kabul edilirse olası kastla öldürme tartışılır (82/1-e, 21/2)."
+    }
+   ],
+   "tur": "okul",
+   "olay": "(A), arabasının üstünden indirmek için çocuk (C)'ye onuncu kattan taş atar; taş başına gelir. Çocuğu taşıyan ambulans gösteri yüzünden gecikir. Hekim, babanın rızasıyla ameliyat eder ve çıkan ek bir kanamayı da durdurur. (C) hastanede gelişen komplikasyon sonucu ölür.",
+   "ne": "(A)'nın attığı taşla yaralanan çocuk, gecikme ve ameliyattan sonra komplikasyonla ölüyor. Soru: Ölümden (A) sorumlu mu, suçun adı ne?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Araya giren isnadı keser mi?",
+     "kok": "Ölüm (A)'ya yüklenir mi?",
+     "dal": [
+      {
+       "b": "Gösteri, gecikme",
+       "x": "Varsayımsal nedensellik"
+      },
+      {
+       "b": "Kan istememe sözü",
+       "x": "Geçersiz ret, nakil zaten yapıldı"
+      },
+      {
+       "b": "Genişletilen ameliyat",
+       "x": "Yarayı gidermek için zorunlu"
+      },
+      {
+       "b": "Komplikasyon",
+       "x": "Yaralamanın öngörülebilir sonucu"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "Gecikme, ameliyat, komplikasyon **isnadı kesmez**: ölüm (A)'nın yarattığı risktir.",
+    "Yaralama **kasten**, ölüm **taksirle**: **87/4**, 23 ve 86/3-e.",
+    "Karşı görüş: ölümü kabullendiyse **olası kastla öldürme**."
+   ],
+   "gorus": [
+    {
+     "b": "87/4",
+     "x": "Ölümü öngörebilirdi ama istemedi; amacı çocuğu arabadan indirmekti."
+    },
+    {
+     "b": "Olası kastla öldürme",
+     "x": "Onuncu kattan çocuğa art arda taş atan, ölümü öngörüp kabullenmiştir."
+    },
+    {
+     "b": "Ağır basan",
+     "x": "Ders notu 87/4'te kalır; seçimini “ölümü kabullendi mi?” sorusuyla gerekçelendir."
+    }
+   ],
+   "eksik": [
+    "Araya giren her olay için isnadı ayrı ayrı sor.",
+    "87/4 ile taksirle yaralamayı (89) karıştırma."
+   ],
+   "bilgi": [
+    "Pratik 5'te bilinçli mağdur nakli reddetmişti; burada ret geçersiz, o tartışma kurulamaz."
+   ],
+   "kelime": [
+    "şart teorisi",
+    "varsayımsal nedensellik",
+    "komplikasyon",
+    "kast + taksir",
+    "neticesi sebebiyle ağırlaşmış suç"
+   ],
+   "iz": [
+    {
+     "a": "kasıtlı temel fiil",
+     "k": "onuncu kattan taş atar",
+     "x": "Yaralamaya kast, ölüm öngörülebilir",
+     "m": "TCK 86/3-e"
+    },
+    {
+     "a": "gecikme tuzağı",
+     "k": "ambulans gösteri yüzünden gecikir",
+     "x": "Varsayımsal nedensellik: isnadı kesmez",
+     "t": 1
+    },
+    {
+     "a": "zorunlu müdahale",
+     "k": "çıkan ek bir kanamayı da durdurur",
+     "x": "Yarayı gidermek için: yeni nedensel seri değil"
+    },
+    {
+     "a": "ağır netice",
+     "k": "hastanede gelişen komplikasyon sonucu ölür",
+     "x": "Öngörülebilir sonuç: ölüm taksirle yüklenir",
+     "m": "TCK 87/4"
+    }
+   ],
+   "ya": [
+    {
+     "d": "(C) yaradan değil, hastanede çıkan bir yangında ölseydi, ölüm yine (A)'ya yüklenir miydi?",
+     "e": 1,
+     "c": "Yüklenmezdi: yangın (A)'nın yarattığı riskten bağımsızdır, (A) yalnız yaralamadan sorumlu olurdu.",
+     "m": "TCK 86"
+    },
+    {
+     "d": "Gösteri olmasaydı ve ambulans zamanında varsaydı (C) yaşardı denseydi, (A)'nın ölümden sorumluluğu kalkar mıydı?",
+     "e": 0,
+     "c": "Yine kalkmaz: bu varsayımsal nedenselliktir, kan kaybı (A)'nın yarattığı riskin sürmesidir.",
+     "m": "TCK 87/4"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Ağırlaşmış yaralama",
+     "Objektif isnadiyet",
+     "Kast + taksir birleşimi"
+    ],
+    "y": [
+     "Gönüllü vazgeçme",
+     "İşlenemez suç",
+     "Hedefte sapma",
+     "Garantörlük"
+    ]
+   }
+  },
+  {
    "id": "p8_a1",
    "ko": "d8",
    "dk": "d8/b4",
@@ -7398,6 +7565,338 @@
    ]
   },
   {
+   "id": "p9_02",
+   "ko": "d9",
+   "dk": "d9/b3",
+   "ad": "Gaz yetmedi, polis havaya ateş etti",
+   "kaynak": "Okul Pratiği 8 (29.12.2026) · Olay I · soru 2",
+   "s": "Polis memurunun silah kullanmasını hukuka uygunluk sebepleri bakımından değerlendiriniz.",
+   "adim": [
+    {
+     "b": "Önce tipiklik: netice yok",
+     "x": "Yaralama ya da ölüm yoktur. Bu suçların tipi gerçekleşmediğinden (P) suç işlememiştir.",
+     "o": 1
+    },
+    {
+     "b": "Tartışılacak sebep: kanun hükmü",
+     "x": "Tipiklik olsaydı 24/1 incelenirdi. Polisin yetkisi PVSK 16'dadır.",
+     "o": 1
+    },
+    {
+     "b": "Zor kademeli artar",
+     "x": "Önce bedenî kuvvet, sonra maddî güç (gaz), en son silah. Her basamak direnişi kıracak ölçüde olmalıdır.",
+     "o": 1
+    },
+    {
+     "b": "Kademe izlenmiş",
+     "x": "Polis müdahale etmiş, gaz kullanmış, kalabalık dağılmamıştır. Maddî güçle kırılamayan direnişte silah kullanılabilir.",
+     "o": 1
+    },
+    {
+     "b": "Sonuç: olsaydı hukuka uygun",
+     "x": "(P) silah kullanmak zorunda kalmış, kişilere değil havaya ateş etmiştir.",
+     "o": 1
+    },
+    {
+     "b": "Meşru savunma yok",
+     "x": "Ateş anında (P)'ye ya da başkasına yönelen bir saldırı yoktur."
+    },
+    {
+     "b": "Karşı görüş: 170/1-c yaralanma aramaz",
+     "x": "Kalabalıkta ateş etmek genel güvenliği kasten tehlikeye sokabilir. Bu suçta korku ya da panik yaratabilecek biçimde ateş etmek yeter."
+    },
+    {
+     "b": "Karşı görüş: yetki de yok",
+     "x": "Göstericiler güç kullanarak direnmemektedir. Uyarı ateşi kaçan ve yakalanacak kişi içindir; (P) yetkisiz olduğunu kendisi söylemektedir."
+    }
+   ],
+   "tur": "okul",
+   "olay": "Yaralı bir çocuğu taşıyan ambulans, yolu kapatan göstericiler yüzünden ilerleyemez. Polis müdahale eder, göz yaşartıcı gaz kullanır, ama kalabalık dağılmaz. Ambulansın sesini duyan memur (P), “Yetkim olmasa da ne yapayım?” diyerek havaya ateş etmeye başlar. Kimse yaralanmaz.",
+   "ne": "Kalabalık gazla dağılmayınca polis (P) havaya ateş ediyor, kimse yaralanmıyor. Soru: Bir suç var mı, varsa kanun hükmünü yerine getirme onu korur mu?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "akis",
+     "ad": "Zorun basamakları",
+     "adim": [
+      {
+       "b": "Bedenî kuvvet",
+       "x": "önce"
+      },
+      {
+       "b": "Maddî güç",
+       "x": "cop, su, gaz"
+      },
+      {
+       "b": "Silah",
+       "x": "direniş hâlâ kırılamıyorsa, ölçülü"
+      },
+      {
+       "b": "Yakalamada",
+       "x": "dur çağrısı, uyarı ateşi, sonra ölçülü ateş"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "Ders notu: yaralama ya da ölüm yok, **tipik suç yok**.",
+    "Olsaydı **24/1 ve PVSK 16**: bedenî kuvvet, gaz, sonra silah; **hukuka uygun**.",
+    "Karşı görüş: **170/1-c yaralanma aramaz**, yetki de yoktur; hukuka aykırı."
+   ],
+   "gorus": [
+    {
+     "b": "Suç yok, olsaydı uygun",
+     "x": "Kimse yaralanmadı; zorun kademeleri izlendi, gazla kırılamayan direnişte silah kullanıldı."
+    },
+    {
+     "b": "Hukuka aykırı, 170/1-c",
+     "x": "Kalabalıkta ateş etmek yaralanma olmadan da suçtur; göstericiler güç kullanmadığından silah yetkisi doğmaz."
+    },
+    {
+     "b": "Ağır basan",
+     "x": "Ders notu ilk yolu izler; kanun metni karşı görüşü de destekler, ikisini de yaz."
+    }
+   ],
+   "eksik": [
+    "Hukuka uygunluğa geçmeden önce “hangi suç tipik?” diye sor.",
+    "Karşı görüşte 170/1-c'yi yazmayı unutma."
+   ],
+   "bilgi": [
+    "El, gaz, silah: basamak atlanmaz."
+   ],
+   "kelime": [
+    "tipiklik",
+    "kanun hükmünü yerine getirme",
+    "kademeli zor",
+    "bedenî kuvvet",
+    "maddî güç",
+    "ölçülülük"
+   ],
+   "iz": [
+    {
+     "a": "direniş",
+     "k": "yolu kapatan göstericiler",
+     "x": "Zor kullanma yetkisinin başlangıcı",
+     "m": "PVSK 16"
+    },
+    {
+     "a": "maddî güç",
+     "k": "göz yaşartıcı gaz kullanır, ama kalabalık dağılmaz",
+     "x": "İkinci basamak yetmedi: silah tartışması doğar",
+     "m": "PVSK 16"
+    },
+    {
+     "a": "itiraf tuzağı",
+     "k": "“Yetkim olmasa da ne yapayım?”",
+     "x": "Karşı görüşün dayanağı: yetkisizliği biliyor",
+     "m": "TCK 24/1",
+     "t": 1
+    },
+    {
+     "a": "tehlike",
+     "k": "havaya ateş etmeye başlar",
+     "x": "Karşı görüşte genel güvenliği tehlikeye sokma",
+     "m": "TCK 170/1"
+    },
+    {
+     "a": "netice yok",
+     "k": "Kimse yaralanmaz",
+     "x": "Yaralama ve öldürmede tipiklik yok"
+    }
+   ],
+   "ya": [
+    {
+     "d": "Kurşunlardan biri bir göstericiyi yaralasaydı, tipiklik bulunmadığı için inceleme yine ilk adımda biter miydi?",
+     "e": 1,
+     "c": "İnceleme sürerdi: yaralamanın tipi oluşur, bu kez silah yetkisi ve ölçülülük tek tek gerekçelendirilirdi.",
+     "m": "TCK 24/1"
+    },
+    {
+     "d": "(P) gaz kullanılmadan, kalabalığı görür görmez ateş etseydi kademeli zor kullanma şartı sağlanır mıydı?",
+     "e": 1,
+     "c": "Şart sağlanmazdı: bedenî kuvvet ve maddî güç denenmeden silaha geçilemez, kanun hükmü onu korumazdı.",
+     "m": "PVSK 16"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Tipiklik",
+     "Kanun hükmünü yerine getirme",
+     "Kademeli zor kullanma"
+    ],
+    "y": [
+     "İlgilinin rızası",
+     "Amirin emri",
+     "Varsayılan rıza",
+     "Yükümlülüklerin çatışması"
+    ]
+   }
+  },
+  {
+   "id": "p9_03",
+   "ko": "d9",
+   "dk": "d9/b7",
+   "ad": "“Kan istemiyorum” diyen çocuk",
+   "kaynak": "Okul Pratiği 8 (29.12.2026) · Olay I · soru 4 (hekim)",
+   "s": "Tıbbi müdahale sürecinde (H)'nin sorumluluğunu açıklayınız.",
+   "adim": [
+    {
+     "b": "Fiil: nakil, ameliyat, genişletme",
+     "x": "Vücuda dokunan bu müdahaleler kasten yaralama bakımından tartışılır; hukuka uygunluk sebebi aranır.",
+     "o": 1
+    },
+    {
+     "b": "Rızanın dört şartı",
+     "x": "Üzerinde mutlak tasarruf edilebilen hak, rızaya ehliyet, en geç fiil anına kadar açıklama, gereken yerde yazılı biçim (26/2).",
+     "o": 1
+    },
+    {
+     "b": "Çocuğun sözü geçersiz",
+     "x": "(C) küçüktür ve bilinci yarı açıktır; rıza ehliyeti yoktur. “Kan istemiyorum” sözü müdahaleyi engellemez.",
+     "o": 1
+    },
+    {
+     "b": "Babanın rızası geçerli",
+     "x": "Acil hâlde yasal temsilci rıza verebilir. Karar çocuğun yararınadır; ameliyat ve nakil hukuka uygundur.",
+     "o": 1
+    },
+    {
+     "b": "Genişletme: varsayılan rıza",
+     "x": "Kanama ani ve hayatidir, sormaya vakit yoktur. Hayat kurtarmak için izin veren baba buna da razı olurdu.",
+     "o": 1
+    },
+    {
+     "b": "Ek dayanak: kanun hükmü",
+     "x": "Hasta Hakları Yönetmeliği, ameliyatta çıkan tıbbi zarurette rıza aranmadan genişletmeye izin verir (24/1).",
+     "o": 1
+    },
+    {
+     "b": "Ölüm bakımından özen ihlali yok",
+     "x": "Komplikasyon, kurallara uygun müdahalede de çıkabilir. Olayda hekim hatası yoktur; 85 uygulanmaz.",
+     "o": 1
+    },
+    {
+     "b": "Sonuç: (H) sorumlu değil",
+     "x": "Müdahalenin tamamı hukuka uygundur.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "Başından yaralı çocuk (C) hastaneye bilinci yarı açık getirilir ve “Bana dokunmayın, kan istemiyorum” diye mırıldanır. Babası (B), acil ameliyat ve kan nakli için yazılı rıza verir. Hekim (H), ameliyatta rızada yazmayan ama o anda hayatı tehdit eden bir iç kanamayı da durdurur. (C) sonradan gelişen komplikasyonla ölür.",
+   "ne": "Yarı baygın çocuk kan istemediğini söylüyor, babası yazılı izin veriyor, hekim izinde olmayan bir kanamaya da müdahale ediyor, çocuk komplikasyondan ölüyor. Soru: Hekim sorumlu mu?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Kimin sözü geçerli?",
+     "sol": "(C): “istemiyorum”",
+     "sag": "(B): yazılı rıza",
+     "sat": [
+      [
+       "Ehliyet",
+       "Yok: küçük, yarı bilinçli",
+       "Var: yasal temsilci"
+      ],
+      [
+       "Yönü",
+       "Hayati müdahaleyi reddeder",
+       "Çocuğun yararına"
+      ],
+      [
+       "Sonuç",
+       "Geçersiz",
+       "Ameliyat ve nakil uygun"
+      ],
+      [
+       "Ek kanama",
+       "Sorulamaz",
+       "Varsayılan rıza kapsar"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "**Çocuğun reddi geçersiz**: rıza ehliyeti yok. **Babanın yazılı rızası geçerli.**",
+    "Ek kanamaya müdahale **varsayılan rıza** ile uygun; yönetmelik de izin verir (24/1).",
+    "Özen ihlali yok: **(H) sorumlu değil**."
+   ],
+   "eksik": [
+    "Nakil ile ameliyatın genişletilmesini ayrı ayrı gerekçelendir.",
+    "Varsayılan rızayı “baba sorulsaydı ne derdi?” sorusuna bağla."
+   ],
+   "bilgi": [
+    "Küçüğün sözü dinlenir, ama burada karar temsilcinindir."
+   ],
+   "kelime": [
+    "rıza ehliyeti",
+    "yasal temsilci",
+    "çocuğun yararı",
+    "varsayılan rıza",
+    "tıbbi zaruret",
+    "özen yükümlülüğü"
+   ],
+   "iz": [
+    {
+     "a": "ehliyet yok",
+     "k": "bilinci yarı açık getirilir",
+     "x": "Küçük ve yarı bilinçli: rıza da ret de geçersiz",
+     "m": "TCK 26/2"
+    },
+    {
+     "a": "ret tuzağı",
+     "k": "“Bana dokunmayın, kan istemiyorum”",
+     "x": "Geçerli bir ret değil, müdahaleyi durdurmaz",
+     "m": "TCK 26/2",
+     "t": 1
+    },
+    {
+     "a": "temsilci rızası",
+     "k": "acil ameliyat ve kan nakli için yazılı rıza verir",
+     "x": "Yasal temsilci, çocuğun yararına: geçerli",
+     "m": "TCK 26/2"
+    },
+    {
+     "a": "varsayılan rıza",
+     "k": "hayatı tehdit eden bir iç kanamayı da durdurur",
+     "x": "Sorulsaydı razı olurdu; yönetmelik de izin verir",
+     "m": "TCK 24/1"
+    },
+    {
+     "a": "özen",
+     "k": "sonradan gelişen komplikasyonla ölür",
+     "x": "Hata yoksa izin verilen risk: taksir yok",
+     "m": "TCK 85"
+    }
+   ],
+   "ya": [
+    {
+     "d": "(C) bilinci açık, bilgilendirilmiş bir yetişkin olsaydı ve kan naklini reddetseydi, babanın rızası yeterli olur muydu?",
+     "e": 1,
+     "c": "Yeterli olmazdı: ehliyetli yetişkinin reddine uyulur, babası onun yerine karar veremez.",
+     "m": "TCK 26/2"
+    },
+    {
+     "d": "Baba kapıda bekliyor olsaydı, ama ona sormak için ameliyatı durdurmak (C)'yi öldürecek olsaydı, (H) sorumlu olur muydu?",
+     "e": 0,
+     "c": "Yine sorumlu olmaz: sormak hayata mal olacaksa varsayılan rıza ve tıbbi zaruret genişletmeyi hukuka uygun kılar.",
+     "m": "TCK 26/2"
+    }
+   ],
+   "kur": {
+    "d": [
+     "İlgilinin rızası",
+     "Varsayılan rıza",
+     "Yasal temsilcinin rızası"
+    ],
+    "y": [
+     "Meşru savunma",
+     "Yakalama yetkisi",
+     "Haksız tahrik",
+     "İhmali öldürme"
+    ]
+   }
+  },
+  {
    "id": "p10_01",
    "ko": "d10",
    "dk": "d10/b3",
@@ -7572,6 +8071,355 @@
      "İlgilinin rızası",
      "Haksız tahrik",
      "Sınırın aşılması"
+    ]
+   }
+  },
+  {
+   "id": "p10_02",
+   "ko": "d10",
+   "dk": "d10/b5",
+   "ad": "Arabanın üstündeki çocuğa taş",
+   "kaynak": "Okul Pratiği 8 (29.12.2026) · Olay I · soru 1",
+   "s": "(A) hukuka uygunluk sebeplerinden yararlanabilir mi? (C) 18 yaşını doldurmuş olsaydı cevap değişir miydi?",
+   "adim": [
+    {
+     "b": "Önce tipiklik: kasten yaralama",
+     "x": "Taş atıp başından yaralamak 86'nın tipine uyar; taş silah sayılır (86/3-e). Tipik fiil tek başına suç değildir, hukuka uygunluk sebebi aranır.",
+     "o": 1
+    },
+    {
+     "b": "Saldırı var ve haksız",
+     "x": "Zıplamak malvarlığına zarar verir. Saldıranın çocuk olması önemsizdir; 25/1 kusur değil **haksızlık** arar.",
+     "o": 1
+    },
+    {
+     "b": "Saldırı sürüyor",
+     "x": "(C) uyarıya rağmen zıplamaya devam etmektedir. Mal da korunan haktır. Saldırıya ilişkin şartlar tamamdır.",
+     "o": 1
+    },
+    {
+     "b": "Defetme zorunluluğu var",
+     "x": "(A) bağırmış, sonuç alamamıştır; onuncu kattan inene kadar zarar büyüyecektir. Savunma saldırana yöneliktir.",
+     "o": 1
+    },
+    {
+     "b": "Haklar arasında orantı yok",
+     "x": "Korunan hak bir arabanın kaportası, zarar verilen hak bir çocuğun vücut dokunulmazlığıdır.",
+     "o": 1
+    },
+    {
+     "b": "Araç bakımından orantı yok",
+     "x": "Zıplamaya karşı onuncu kattan taş atmak öldürücü olabilecek bir araçtır.",
+     "o": 1
+    },
+    {
+     "b": "Sonuç: meşru savunma yok",
+     "x": "Orantı şartı düştüğü için fiil **hukuka aykırıdır**; başka bir uygunluk sebebi de yoktur.",
+     "o": 1
+    },
+    {
+     "b": "Sınırın aşılması da kurtarmaz",
+     "x": "27/2 korku ya da telaş ister, burada mal kaygısı vardır. 27/1 kast olmaksızın aşmayı arar; (A) ölçüyü bilerek aşmıştır."
+    },
+    {
+     "b": "18 yaşında olsaydı: sonuç aynı",
+     "x": "Yaş ne saldırının haksızlığını ne de orantısızlığı değiştirir. (A) iki durumda da yararlanamaz.",
+     "o": 1
+    }
+   ],
+   "tur": "okul",
+   "olay": "Onuncu katta oturan (A), komşusunun çocuğu (C)'nin yeni arabasının kaportasında zıpladığını görür. “İn” diye bağırır, (C) durmaz. Aşağı inene kadar göçük oluşur düşüncesiyle balkondan çocuğa taş atmaya başlar. Taşlardan biri (C)'nin başına gelir, çocuk yere yığılır. Babası (A)'ya “O daha çocuk, ne kusuru vardı?” der.",
+   "ne": "(A), arabasının üstünde zıplayan çocuğu kovmak için onuncu kattan taş atıp başından yaralıyor. Soru: Malını koruduğunu söyleyerek kurtulur mu, çocuk 18 yaşında olsaydı değişir miydi?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "karar",
+     "ad": "Beş şartı sırayla sor",
+     "adim": [
+      {
+       "s": "Haksız saldırı var mı?",
+       "e": "Devam: mala yönelik",
+       "h": "Savunma yok"
+      },
+      {
+       "s": "Saldırı sürüyor mu?",
+       "e": "Devam: hâlâ zıplıyor",
+       "h": "Savunma yok"
+      },
+      {
+       "s": "Defetme zorunlu muydu?",
+       "e": "Devam: uyarı işe yaramadı",
+       "h": "Savunma yok"
+      },
+      {
+       "s": "Hak ve araç orantılı mı?",
+       "e": "Meşru savunma",
+       "h": "(A) burada kalır: aykırı"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "Saldırı **haksız ve sürüyor**, mal da savunulur; çocuğun kusuru **aranmaz**.",
+    "Zorunluluk var ama **orantı yok**: kaporta için vücut bütünlüğü, zıplamaya karşı onuncu kattan taş.",
+    "Sonuç: **25/1 yok**, fiil hukuka aykırı. **18 yaşta da aynı.**"
+   ],
+   "gorus": [
+    {
+     "b": "Zorunluluk var",
+     "x": "Uyarı sonuç vermedi, aşağı inene kadar zarar büyüyecekti; savunma yalnız orantıdan düşer."
+    },
+    {
+     "b": "Zorunluluk da yok",
+     "x": "Bağırmayı sürdürmek, babasını ya da komşuları çağırmak mümkündü; çocuğa karşı önce hafif yollar denenir."
+    },
+    {
+     "b": "Ağır basan",
+     "x": "Ders notunda zorunluluk var sayılır; iki yolda da sonuç aynıdır, kâğıtta orantıyı öne çıkar."
+    }
+   ],
+   "eksik": [
+    "Orantıyı iki yönden yaz: haklar arasında ve araç bakımından.",
+    "“Çocuk kusurlu değil, o yüzden saldırı yok” deme; kusur aranmaz."
+   ],
+   "bilgi": [
+    "Kaporta düzelir, kafa düzelmez."
+   ],
+   "kelime": [
+    "haksız saldırı",
+    "malvarlığı",
+    "defetme zorunluluğu",
+    "orantı",
+    "vücut dokunulmazlığı",
+    "hukuka aykırılık"
+   ],
+   "iz": [
+    {
+     "a": "haksız saldırı",
+     "k": "kaportasında zıpladığını görür",
+     "x": "Mala yönelen haksız saldırı: savunulabilir",
+     "m": "TCK 25/1"
+    },
+    {
+     "a": "süren saldırı",
+     "k": "“İn” diye bağırır, (C) durmaz",
+     "x": "Saldırı sürüyor, uyarı yetmedi: zorunluluk var",
+     "m": "TCK 25/1"
+    },
+    {
+     "a": "ölçüsüz araç",
+     "k": "balkondan çocuğa taş atmaya başlar",
+     "x": "Mal için vücut bütünlüğü, hafif fiile öldürücü araç: orantı yok",
+     "m": "TCK 25/1"
+    },
+    {
+     "a": "tipik netice",
+     "k": "(C)'nin başına gelir",
+     "x": "Kasten yaralama; taş silah sayılır",
+     "m": "TCK 86/3-e"
+    },
+    {
+     "a": "kusur tuzağı",
+     "k": "“O daha çocuk, ne kusuru vardı?”",
+     "x": "Saldıranın kusuru aranmaz, haksızlık yeter",
+     "m": "TCK 25/1",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "(C) 18 yaşını doldurmuş bir yetişkin olsaydı, (A) taş attığı için meşru savunmadan yararlanabilir miydi?",
+     "e": 0,
+     "c": "Yine yararlanamaz: yaş ne saldırının haksızlığını ne de kaporta ile vücut bütünlüğü arasındaki orantısızlığı değiştirir.",
+     "m": "TCK 25/1"
+    },
+    {
+     "d": "(A) aşağıda olsaydı ve (C)'yi yalnız kolundan tutup arabadan indirseydi, fiili hukuka uygun olur muydu?",
+     "e": 1,
+     "c": "Hukuka uygun olurdu: süren haksız saldırı, zorunlu ve ölçülü bir araçla defedilmiş olurdu.",
+     "m": "TCK 25/1"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Meşru savunma",
+     "Orantı",
+     "Kasten yaralama"
+    ],
+    "y": [
+     "Zorunluluk hâli",
+     "İlgilinin rızası",
+     "Kanun hükmünü yerine getirme",
+     "Haksız tahrik"
+    ]
+   }
+  },
+  {
+   "id": "p10_03",
+   "ko": "d10",
+   "dk": "d10/b3",
+   "ad": "Havaya ateş eden polise yumruk",
+   "kaynak": "Okul Pratiği 8 (29.12.2026) · Olay I · soru 3",
+   "s": "(D)'nin ceza sorumluluğunu değerlendiriniz.",
+   "adim": [
+    {
+     "b": "İki suç akla gelir",
+     "x": "Yumruk polise atıldığı için görevi yaptırmamak için direnme (265) ve kasten yaralama (86) ayrı ayrı incelenir.",
+     "o": 1
+    },
+    {
+     "b": "265: cebir var, amaç yok",
+     "x": "Madde cebrin görevi **engellemek amacıyla** kullanılmasını arar. (D) görevi durdurmak için değil, kendisi için endişelendiğinden vurmuştur.",
+     "o": 1
+    },
+    {
+     "b": "Sonuç: 265 oluşmaz",
+     "x": "Tipikliğin manevi unsuru eksiktir.",
+     "o": 1
+    },
+    {
+     "b": "Kasten yaralama tipiktir",
+     "x": "Yumruk bilerek atılmıştır. Etkisi basit tıbbi müdahaleyle giderilecek kadar hafifse 86/2, değilse 86/1.",
+     "o": 1
+    },
+    {
+     "b": "Meşru savunma: saldırı muhakkak değil",
+     "x": "Saldırı gerçekleşmiş ya da gerçekleşmesi muhakkak olmalıdır. (P) havaya ateş etmektedir; (D)'ye yönelen bir saldırı yoktur.",
+     "o": 1
+    },
+    {
+     "b": "Endişe yetmez",
+     "x": "(D) yalnız korkmaktadır. Hukuka uygunluk sebebi oluşmaz.",
+     "o": 1
+    },
+    {
+     "b": "Sonuç: kasten yaralamadan sorumlu",
+     "x": "(D) 86'dan sorumludur, 265'ten değil.",
+     "o": 1
+    },
+    {
+     "b": "Polisin fiiliyle tutarlı ol",
+     "x": "(P)'nin müdahalesini hukuka uygun saydıysan ortada haksız saldırı da yoktur; savunma bu yüzden de düşer."
+    },
+    {
+     "b": "Karşı görüş: hata",
+     "x": "Var sanılan saldırıda hata **kaçınılmazsa** ceza verilmez (30/3). Kalabalıkta ateş eden polis karşısında bu savunulabilir."
+    }
+   ],
+   "tur": "okul",
+   "olay": "Yolu kapatan gösteriyi gaz da dağıtamayınca polis (P) havaya ateş etmeye başlar. Gösterici (D), (P)'nin kendisine ateş edeceğinden endişe eder ve (P)'ye bir yumruk atar.",
+   "ne": "Polis havaya ateş ediyor, gösterici (D) kendisine ateş edileceğinden korkup polise yumruk atıyor. Soru: (D) hangi suçtan sorumlu, kendini savunduğunu söyleyebilir mi?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "agac",
+     "ad": "Yumruk hangi suç?",
+     "kok": "(D)'nin yumruğu",
+     "dal": [
+      {
+       "b": "265 direnme",
+       "x": "Yok: engelleme amacı yok"
+      },
+      {
+       "b": "86 yaralama",
+       "x": "Var: bilerek vurdu"
+      },
+      {
+       "b": "25/1 savunma",
+       "x": "Yok: saldırı muhakkak değil"
+      },
+      {
+       "b": "30/3 hata",
+       "x": "Karşı görüş: kaçınılmazsa ceza yok"
+      }
+     ]
+    }
+   ],
+   "hap": [
+    "**265 yok:** görevi engelleme amacı, yani manevi unsur yok.",
+    "**Kasten yaralama (86) var**; endişe, gerçekleşmesi muhakkak saldırı değildir, **25/1 yok**.",
+    "Karşı görüş: hata kaçınılmazsa **30/3** ile ceza yok."
+   ],
+   "gorus": [
+    {
+     "b": "Kasten yaralama",
+     "x": "Saldırı ne gerçekleşmiş ne de gerçekleşmesi muhakkaktır; havaya ateşte endişe savunmaya yetmez."
+    },
+    {
+     "b": "Kaçınılmaz hata",
+     "x": "Kalabalıkta bağırarak ateş eden polis karşısında karar anlıktır, karşılık tek yumruktur; 30/3 uygulanır."
+    },
+    {
+     "b": "Ağır basan",
+     "x": "Ders notu kasten yaralamadan sorumlu tutar; hatayı karşı görüş olarak bir cümleyle yaz."
+    }
+   ],
+   "eksik": [
+    "265'i yalnız “polise vurdu” diye kabul etme; özel amacı ara.",
+    "“Endişe ederek” sözünü görünce 30/3'ü de bir cümleyle an."
+   ],
+   "bilgi": [
+    "265 “dur, yapma” diye vurana; (D) “bana geliyor” diye vurdu."
+   ],
+   "kelime": [
+    "görevi engelleme amacı",
+    "manevi unsur",
+    "kasten yaralama",
+    "muhakkak saldırı",
+    "kaçınılmaz hata"
+   ],
+   "iz": [
+    {
+     "a": "izlenen kademe",
+     "k": "gaz da dağıtamayınca",
+     "x": "Zorun önceki basamağı denenmiş: polisin fiili uygun sayılabilir",
+     "m": "PVSK 16"
+    },
+    {
+     "a": "yönü belli ateş",
+     "k": "havaya ateş etmeye başlar",
+     "x": "(D)'ye yönelen saldırı yok, gerçekleşmesi muhakkak da değil",
+     "m": "TCK 25/1"
+    },
+    {
+     "a": "endişe tuzağı",
+     "k": "kendisine ateş edeceğinden endişe eder",
+     "x": "Engelleme amacı yok: 265 düşer; endişe savunmaya da yetmez",
+     "m": "TCK 265",
+     "t": 1
+    },
+    {
+     "a": "tipik fiil",
+     "k": "(P)'ye bir yumruk atar",
+     "x": "Bilerek vurdu: kasten yaralama",
+     "m": "TCK 86"
+    }
+   ],
+   "ya": [
+    {
+     "d": "(D) yumruğu, polisin yolu açmasını durdurmak için atsaydı görevi yaptırmamak için direnmeden sorumlu olur muydu?",
+     "e": 1,
+     "c": "Sorumlu olurdu: cebir bu kez görevi engelleme amacıyla kullanılmış, manevi unsur tamamlanmış olurdu.",
+     "m": "TCK 265"
+    },
+    {
+     "d": "(P) hukuka uygun biçimde ateş ederken (D) yalnız ateşten korkup vursaydı, meşru savunma var denebilir miydi?",
+     "e": 0,
+     "c": "Yine denemez: hukuka uygun fiil haksız saldırı değildir; yalnız şartlarda hata tartışılabilir.",
+     "m": "TCK 25/1"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Görevi yaptırmamak için direnme",
+     "Kasten yaralama",
+     "Meşru savunma"
+    ],
+    "y": [
+     "İlgilinin rızası",
+     "Amirin emri",
+     "Gönüllü vazgeçme",
+     "Hakkın kullanılması"
     ]
    }
   },
