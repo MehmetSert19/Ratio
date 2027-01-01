@@ -125,3 +125,13 @@ Kullanıcı: "Hoca sınavda bazı şıkları ve cevapları da değiştiriyormuş
 Araç: `python3 arac/kamp/neden.py <ders> <dosya.txt>` (biçim dosyanın başında). Genel, etiket gibi gerekçe yazılmaz ("Bu ayrımla anılmaz"). Notta olmayan bilgi "notunda yok, genel bilgi" diye işaretlenir. Şıklar karıştığı için harf kullanılmaz.
 
 Var olan gerekçe iyiyse satıra `.` yazılır; `neden.py` ilk cümleyi korur, yalnız ikinci satırı ekler. 31 Aralık 2026'da on iki dersin bütün testleri bu biçime geçti; yeni eklenen her test de böyle yazılır.
+
+## Sade ders (1 Oca 2027, ilk kullanan: umumi)
+Dersin kısa yolu. `arac/kamp/<ders>/sade.json` varsa `derle.py` duraklara ekler, kamp.js dersi sade gösterir; dosya yoksa ders aynen eskisi gibidir.
+- **Durak iki adımdır:** Konu (`sade.sayfa`: kısa sayfalar; kayıt `~2`) ve Sorular (`sade.kart`: 8–13 kartlık ana deste; kayıt `~5`). Isınma, uzun tekrar, hap, dene ve öteki kartlar "Ayrıntılı anlatımı aç" düğmesinin arkasında aynen durur (`u.tam`). Kimlikler değişmez.
+- `sayfa`: `id` (s1…), `ad`, `oz`, `neden`, `blocks` (p, h, ul, ol, tablo, sema), `b` (bu sayfanın karşıladığı tekrar bölümleri; "Konusuna dön" buraya gelir, her bölüm tam bir kez), isteğe bağlı `tez` (hocanın tez numaraları), `karistirma`, `kanca`, `madde` (kapalı gelen madde tabloları). `resim: 1` ısınmadaki büyük resmi başa koyar.
+- `tez`: tek sayfalık tez listesi (`#kamp-<ders>-tez`). `kapsam`: derste var / yok kutusu. `kisim`: durakların başlıkları.
+- **Farazi olaylar ana yolda yok:** `tur: cikabilir` kartlar sayılara, turlara ve plana girmez; Pratikler sayfasının altında kapalı durur. Testte `istege: 1` aynı işi görür.
+- Ana destede olmayan kartın vadesi sayılmaz (`esk`, derle.py kendisi yazar).
+- `genel.sabah.fazla`: sınav sabahında kapalı duran kalan satırlar.
+- Küçük `ek` durak için durakta `az: true` alt sınırları kaldırır.

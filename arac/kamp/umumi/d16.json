@@ -1,0 +1,466 @@
+{
+ "id": "d16",
+ "no": 16,
+ "sira": 16,
+ "ek": "Kapsam dışı",
+ "az": true,
+ "ad": "Diplomat, konsolos ve örgüt dokunulmazlığı",
+ "alt": "Bu vizede yok. Hazırlanan içerik finale kadar burada durur.",
+ "dk": 20,
+ "agirlik": 1,
+ "konular": [
+  50
+ ],
+ "isinma": {
+  "kanca": {
+   "b": "Kapıyı açmayan elçi",
+   "x": "Yabancı bir büyükelçilikte yangın çıkar. Büyükelçi itfaiyeyi içeri almaz. Sence itfaiye yine de girebilir mi?",
+   "c": "Giremez: misyon şefinin rızası şarttır. Yangın bile istisna değildir."
+  },
+  "resim": {
+   "t": "sema",
+   "tip": "kars",
+   "ad": "Aynı kaza, iki sonuç",
+   "sol": "Diplomat (1961)",
+   "sag": "Konsolos (1963)",
+   "sat": [
+    [
+     "İşi",
+     "**Siyasi** temsil",
+     "**İdari** hizmet"
+    ],
+    [
+     "Ceza davası",
+     "**Tam** dokunulmazlık",
+     "Yalnız **görevle ilgili**"
+    ],
+    [
+     "Hukuk davası",
+     "Kural dokunulmazlık, **3 istisna**",
+     "Yalnız **görevle ilgili**"
+    ],
+    [
+     "Aile",
+     "Yararlanır",
+     "Çoğu kez yararlanamaz"
+    ]
+   ]
+  },
+  "sorular": [
+   {
+    "id": "w6",
+    "t": "fazla",
+    "s": "Hangisi diplomata karşı hukuk davası açılabilen hâllerden değildir?",
+    "o": [
+     "Özel taşınmaz",
+     "Miras",
+     "Özel ticari faaliyet",
+     "Görevde yapılan işlem"
+    ],
+    "a": 3,
+    "x": "Üç istisna m. 31(1)’dedir; görev işlemleri dokunulmazdır.",
+    "b": "b4"
+   },
+   {
+    "id": "w7",
+    "t": "dy",
+    "s": "Büyükelçilik binası, gönderen devletin toprağıdır.",
+    "d": false,
+    "x": "Bina kabul eden devletin ülkesindedir; yalnız dokunulmazdır.",
+    "b": "b4"
+   },
+   {
+    "id": "w8",
+    "t": "sec",
+    "s": "Diplomat suç işlerse kabul eden devlet ne yapabilir?",
+    "o": [
+     "Tutuklar",
+     "İstenmeyen kişi ilan eder",
+     "Elçiliği arar",
+     "Tanıklığa zorlar"
+    ],
+    "a": 1,
+    "x": "Persona non grata: gönderen devletten geri çekmesi istenir.",
+    "b": "b4"
+   }
+  ]
+ },
+ "tekrar": [
+  {
+   "id": "b4",
+   "ad": "Diplomat, konsolos, örgüt",
+   "k": [
+    50
+   ],
+   "et": "not",
+   "onem": 3,
+   "oz": "Dokunulmazlık kişi için değil görev içindir; diplomatınki geniş, konsolosunki görevle sınırlıdır.",
+   "blocks": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Aynı kaza, iki sonuç",
+     "sol": "Diplomat (1961)",
+     "sag": "Konsolos (1963)",
+     "sat": [
+      [
+       "İşi",
+       "**Siyasi** temsil",
+       "**İdari** hizmet"
+      ],
+      [
+       "Ceza davası",
+       "**Tam** dokunulmazlık",
+       "Yalnız **görevle ilgili**"
+      ],
+      [
+       "Hukuk davası",
+       "Kural dokunulmazlık, **3 istisna**",
+       "Yalnız **görevle ilgili**"
+      ],
+      [
+       "Aile",
+       "Yararlanır",
+       "Çoğu kez yararlanamaz"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**Diplomata hukuk davası açılabilen üç hâl** (m. 31(1)): özel **taşınmaz**, özel **miras**, görev dışı **meslek ya da ticaret**."
+    },
+    {
+     "t": "p",
+     "x": "**Elçilik binası** (m. 22): misyon şefinin rızası olmadan girilemez. Ama bina yabancı toprak **değildir** ve **sığınma hakkı** da yoktur (**Haya de la Torre**)."
+    },
+    {
+     "t": "p",
+     "x": "**Diplomatik çanta** (m. 27): açılamaz, el konulamaz."
+    },
+    {
+     "t": "p",
+     "x": "**Devletin elindeki yol:** diplomatı **persona non grata** ilan etmek."
+    },
+    {
+     "t": "p",
+     "x": "**Uluslararası örgüt:** dokunulmazlığın kaynağı örf-adet değil **andlaşmadır** (BM m. 105 ve 1946 Sözleşmesi)."
+    }
+   ],
+   "kanun": [
+    {
+     "m": "Viyana 1961 m. 22",
+     "b": "Bina",
+     "x": "Misyon binası dokunulmazdır; şefin rızası olmadan girilemez."
+    },
+    {
+     "m": "Viyana 1961 m. 29",
+     "b": "Kişi",
+     "x": "Diplomat gözaltına alınamaz, tutuklanamaz; kabul eden devlet onu saldırıdan korur."
+    },
+    {
+     "m": "Viyana 1961 m. 31",
+     "b": "Yargı",
+     "x": "Cezada tam dokunulmazlık; hukukta taşınmaz, miras ve özel ticaret istisnaları."
+    },
+    {
+     "m": "Viyana 1963 m. 36",
+     "b": "Konsolosla görüşme",
+     "x": "Gözaltındaki yabancı, konsolosuyla görüşme hakkına sahiptir."
+    }
+   ],
+   "karistirma": [
+    "Sığınma hakkı yoktur, ama polis de izinsiz giremez; ikisini birlikte yaz.",
+    "1961 diplomatik, 1963 konsolosluk ilişkilerini düzenler."
+   ],
+   "kanca": "31’de üç M: mülk, miras, meslek.",
+   "sinav": "“Diplomat ile konsolosun dokunulmazlığını ceza ve hukuk davaları bakımından karşılaştırınız.”",
+   "yokla": {
+    "q": "Elçiliğe sığınan suçluyu polis içeri girip alabilir mi?",
+    "c": "Hayır; sığınma hakkı yoktur ama bina misyon şefinin rızası olmadan girilmezdir."
+   },
+   "notlar": [
+    {
+     "p": "umumi-a8",
+     "ad": "Aksar: yetki ve dokunulmazlık"
+    }
+   ],
+   "ayrinti": [
+    {
+     "t": "tablo",
+     "bas": [
+      "Görüş",
+      "Söylediği",
+      "Durumu"
+     ],
+     "sat": [
+      [
+       "Temsil",
+       "Diplomat devletin kendisidir",
+       "Tarihsel"
+      ],
+      [
+       "Ülkesellik",
+       "Elçilik yabancı topraktır",
+       "Reddedilir"
+      ],
+      [
+       "**Görevin gereği**",
+       "Görev etkin yapılsın",
+       "**Kabul edilen**"
+      ]
+     ]
+    },
+    {
+     "t": "ul",
+     "items": [
+      "**Tahran Rehineler:** Viyana 1961’in büyük bölümü örf-adettir; elçilik ve arşiv her durumda korunur.",
+      "**LaGrand** (2001): gözaltındaki yabancıya konsolosuyla görüşme hakkı bildirilmeli (1963 m. 36). Divan ihtiyati tedbirlerin **bağlayıcı** olduğunu da ilk kez burada söyledi.",
+      "**BM görevlileri:** Genel Sekreter ve yardımcıları diplomat gibi; öteki görevliler yalnız görevleriyle sınırlı.",
+      "**Yargıtay:** trafik kazasında ataşeye karşı davaya bakılamaz; konsolosluk mensubunun taksirle yaralaması yargılanır.",
+      "Diplomat, kabul eden devletin vatandaşıysa yalnız resmî görevi için korunur."
+     ]
+    },
+    {
+     "t": "tablo",
+     "bas": [
+      "Kim?",
+      "Ceza yargısı",
+      "Hukuk yargısı"
+     ],
+     "sat": [
+      [
+       "**Diplomat**",
+       "Tam bağışık (1961 m. 31)",
+       "Bağışık; üç istisna"
+      ],
+      [
+       "**Ev halkı**",
+       "Kabul eden devletin vatandaşı değilse aynı (m. 37/1)",
+       "Aynı"
+      ],
+      [
+       "**İdari-teknik personel**",
+       "Tam bağışık (m. 37/2)",
+       "Yalnız görev fiilinde"
+      ],
+      [
+       "**Hizmet personeli**",
+       "Yalnız görev fiilinde (m. 37/3)",
+       "Yalnız görev fiilinde"
+      ],
+      [
+       "**Konsolos**",
+       "Yalnız görev işlemi (1963 m. 43)",
+       "Yalnız görev işlemi; taşıt kazası davası hariç"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "hap": [
+  {
+   "id": "h3",
+   "tur": "not",
+   "kaynak": "Ders notu · Diplomatik dokunulmazlık",
+   "b": "b4",
+   "baslik": "Kaza yapan iki kişi",
+   "olay": "Ankara’da Beta Büyükelçiliği’nin ataşesi, İzmir’de Beta’nın konsolosu özel otomobilleriyle, mesai dışında birer kişiyi taksirle yaralar.",
+   "sorular": [
+    {
+     "s": "Türk mahkemeleri ikisini yargılayabilir mi?",
+     "dikkat": "Türkiye ataşeyi istenmeyen kişi ilan edebilir; kendi devleti de onu yargılayabilir.",
+     "kural": "Diplomat cezada **tam** dokunulmazdır (1961 m. 31). Konsolos yalnız **görevle ilgili** eylemde dokunulmazdır (1963).",
+     "uygula": "Ataşe diplomasi temsilcisidir; fiilin görev dışı olması önem taşımaz. Konsolosun mesai dışındaki kazası görevle ilgili değildir.",
+     "sonuc": "Ataşe yargılanamaz, konsolos yargılanır."
+    }
+   ],
+   "akil": "Diplomat her zaman, konsolos görevde."
+  },
+  {
+   "id": "h4",
+   "tur": "not",
+   "kaynak": "Ders notu · Elçiliğe sığınma",
+   "b": "b4",
+   "baslik": "Kapıdaki polis",
+   "olay": "Darbe girişimine katılan bir siyasetçi, yabancı bir büyükelçiliğe sığınır. Büyükelçi teslim etmez. Hükûmet polise binaya girme emri vermeyi düşünmektedir.",
+   "sorular": [
+    {
+     "s": "Siyasetçinin sığınma hakkı var mı, polis girebilir mi?",
+     "dikkat": "Çözüm iki devletin anlaşması ya da büyükelçinin istenmeyen kişi ilan edilmesidir.",
+     "kural": "Elçiliğe sığınma hakkı tanıyan bir kural yoktur (**Haya de la Torre**). Bina **dokunulmazdır** (1961 **m. 22**).",
+     "uygula": "Büyükelçinin teslim etmesi beklenir. Teslim etmemesi binanın dokunulmazlığını kaldırmaz.",
+     "sonuc": "Hakkı yoktur; polis yine de rıza olmadan giremez."
+    }
+   ],
+   "akil": "Hak yok, giriş de yok."
+  }
+ ],
+ "dene": [
+  {
+   "id": "t3",
+   "kaynak": "Ders notu · Diplomat ve konsolos",
+   "b": "b4",
+   "zor": 2,
+   "olay": "",
+   "s": "Bir öğrenci dokunulmazlığı anlatıyor. Hangi cümlesi yanlış?",
+   "c": [
+    {
+     "x": "Diplomat ceza davasında tam dokunulmazdır.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Diplomatik çanta açılamaz ve el konulamaz.",
+     "d": false,
+     "n": ""
+    },
+    {
+     "x": "Büyükelçilik binası gönderen devletin ülkesidir.",
+     "d": true,
+     "n": "Ülkesellik görüşü reddedilir; bina yalnız dokunulmazdır."
+    },
+    {
+     "x": "Örgütlerin dokunulmazlığı andlaşmayla belirlenir.",
+     "d": false,
+     "n": ""
+    }
+   ],
+   "tip": "hata"
+  },
+  {
+   "id": "t4",
+   "kaynak": "Ders notu · Diplomata hukuk davası",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Bir büyükelçi, devletinin büyükelçilik olarak kullandığı binanın kira sözleşmesini devleti adına imzalar. Kira ödenmeyince mal sahibi büyükelçiye karşı tahliye davası açar.",
+   "s": "Temel olayda dava dokunulmazlığa takılır. Hangi değişiklikte sonuç değişir?",
+   "c": [
+    {
+     "x": "Dava, büyükelçinin kendi adına aldığı yazlığın mülkiyetine ilişkindir.",
+     "d": true,
+     "n": "Özel taşınmaza ilişkin ayni hak davası m. 31 istisnasıdır."
+    },
+    {
+     "x": "Dava, büyükelçinin görev dışında yürüttüğü ticari işten doğmuştur.",
+     "d": true,
+     "n": "Özel ticari faaliyet istisnası işler."
+    },
+    {
+     "x": "Mal sahibi yabancı değil Türk vatandaşıdır.",
+     "d": false,
+     "n": "Davacının vatandaşlığı dokunulmazlığı etkilemez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t8",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Diplomatın ailesi ve personel",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Alfa elçiliğinin idari-teknik personelinden olan Alfa vatandaşı (M), izin gününde özel arabasıyla birini yaralar.",
+   "s": "Temel olayda (M)’ye ceza davası açılamaz, tazminat davası açılabilir. Hangi değişiklikte bu tablo değişir?",
+   "c": [
+    {
+     "x": "(M) elçilik evrakını götürürken, görevini yaparken kaza yapar.",
+     "d": true,
+     "n": "Görev fiilinde hukuk yargısından da bağışıktır (Viyana 1961 m. 37/2)."
+    },
+    {
+     "x": "(M) idari-teknik personel değil, elçiliğin aşçısıdır.",
+     "d": true,
+     "n": "Hizmet personeli yalnız görev fiilinde korunur; ceza davası da açılabilir (Viyana 1961 m. 37/3)."
+    },
+    {
+     "x": "Alfa, (M)’yi kendi ülkesinde ayrıca disiplin cezasıyla cezalandırır.",
+     "d": false,
+     "n": "Gönderen devletin işlemi kabul eden devletteki bağışıklığı değiştirmez."
+    }
+   ],
+   "tip": "degis"
+  },
+  {
+   "id": "t10",
+   "yeni": 2,
+   "kaynak": "Çıkabilir · Konsolosluk yardımı",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Beta, tutukladığı Alfa vatandaşına konsolosluğuna haber verilmesini isteyebileceğini söylemez. Kişi ağır hapis cezası alır ve ceza kesinleşir.",
+   "s": "Alfa Divan’da ne elde edebilir?",
+   "c": [
+    {
+     "x": "Hiçbir şey. m. 36 [[yalnız devletler arasındaki bir nezaket kuralıdır]]; tutuklu bundan hak kazanmaz ve kesinleşmiş cezaya artık hiçbir mahkeme dokunamaz.",
+     "d": false,
+     "n": "LaGrand (2001) bireyin de hakkı olduğunu söyledi."
+    },
+    {
+     "x": "Kişinin derhal serbest bırakılmasını. İhlal yargılamanın tamamını sakatladığından [[mahkûmiyet kendiliğinden iptal olur]] ve Beta yeniden dava açamaz.",
+     "d": false,
+     "n": "Avena (2004) kendiliğinden iptali kabul etmedi."
+    },
+    {
+     "x": "Mahkûmiyetin ve cezanın yeniden incelenmesini. Beta hakkı gecikmeden bildirmediği için m. 36/1-b’yi ihlal etmiştir; inceleme bu ihlalin sonuca etkisini gerçekten araştırmalıdır.",
+     "d": true,
+     "n": "İhlali ve doğru çareyi yazdı (Avena, 2004)."
+    }
+   ]
+  }
+ ],
+ "kartlar": [
+  {
+   "id": "k28",
+   "tur": "iskelet",
+   "b": "b4",
+   "on": "Diplomat ile konsolosu ayır.",
+   "arka": [],
+   "hatirla": "",
+   "semaR": "b4.0"
+  },
+  {
+   "id": "k40",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · büyükelçilik",
+   "b": "b4",
+   "on": "Diplomat “bağışıklığımdan vazgeçiyorum” dedi. Yargılanır mı?",
+   "arka": [
+    "**Yargılanmaz.** Vazgeçme hakkı gönderen devletindir (Viyana 1961, m. 32)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k41",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · konsolos",
+   "b": "b4",
+   "on": "Konsolos rüşvetle vize sattı. Tutuklanabilir mi?",
+   "arka": [
+    "**Tutuklanabilir:** ağır suç ve yargı kararı varsa. Rüşvet görev işlemi sayılmaz."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k42",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · haber verilmeyen tutuklu",
+   "b": "b4",
+   "on": "Yabancı tutukluya konsolosuna haber verebileceği söylenmedi. Serbest mi kalır?",
+   "arka": [
+    "**Kalmaz.** Hakkı ihlal edildi; çaresi hükmün yeniden incelenmesi (Avena, 2004)."
+   ],
+   "hatirla": ""
+  },
+  {
+   "id": "k43",
+   "tur": "cikabilir",
+   "kaynak": "Kurgu olay · yanan bina, kokan çanta",
+   "b": "b4",
+   "on": "Büyükelçilikte yangın çıktı, şef kapıyı açmıyor. İtfaiye zorla girer mi?",
+   "arka": [
+    "**Giremez** (m. 22). Uyuşturucu kokan diplomatik çanta da açılamaz (m. 27/3)."
+   ],
+   "hatirla": ""
+  }
+ ]
+}
