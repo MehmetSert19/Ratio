@@ -307,6 +307,8 @@ def ders(d, yaz, kesin):
             if k['id'] in gor or k['ko'] not in {x['id'] for x in CK['konular']}: d.hata(y, 'id tekrar ya da konu yok')
             gor.add(k['id'])
             if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {k['dk']}")
+        for z in CK.get('yil') or []:                      # bir sınavın soruları, sınavdaki sırayla
+            if set(z['k']) - gor: d.hata('cikmis yil', f"kart yok: {set(z['k']) - gor}")
         if not CK['kartlar']: CK = None
     kon, say = collections.Counter(), collections.Counter()
     say['cz'] = {x['cz'] for o in DR for b in o.get('tekrar') or [] for x in (b.get('blocks') or []) + (b.get('ayrinti') or []) if x.get('cz')}
@@ -322,7 +324,7 @@ def ders(d, yaz, kesin):
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
     if yarim: return dz
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'sinav': SN} if SN else {}), **{k: G[k] for k in ('hoca', 'sinavNot') if G.get(k)}, **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), **({'sade': {k: SD[k] for k in ('kapsam', 'kisim')}, 'tez': SD.get('tez') or []} if SD else {}), 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'sinav': SN} if SN else {}), **{k: G[k] for k in ('hoca', 'sinavNot') if G.get(k)}, **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'yil', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), **({'sade': {k: SD[k] for k in ('kapsam', 'kisim')}, 'tez': SD.get('tez') or []} if SD else {}), 'duraklar': DR}
     HZ, he, _ = hizli.oku(d.ders, DR=DR)                  # hızlı tekrar: hizli.txt
     for x in he: print('  HATA  hizli', x)
     if he: return None
