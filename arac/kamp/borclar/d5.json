@@ -1676,6 +1676,58 @@
     }
    ],
    "tip": "hata"
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Düşen balkon taşı",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(M)'nin yeni satın aldığı apartmanın balkonundan bir taş kopar ve yoldan geçen (Y)'yi yaralar. (Y), (M)'ye dava açar. Taş, müteahhit (T)'nin yapım hatası yüzünden kopmuştur. (M), hatayı bilmediğini ve binaya özenle baktırdığını ispatlar.",
+   "s": "(M), yapı maliki olarak (Y)'ye karşı sorumlu mu?",
+   "c": [
+    {
+     "x": "Sorumlu değildir. Yapı maliki kusursuz sorumludur, ama [[gerekli özeni gösterdiğini ispatlayan malik sorumluluktan kurtulur]]. (M) bunu kanıtladığına göre (Y) yalnız müteahhit (T)'ye başvurabilir.",
+     "d": false,
+     "n": "Özen kanıtı hayvan bulunduran ve adam çalıştıranda vardır; yapı malikinde yoktur."
+    },
+    {
+     "x": "Sorumludur. Malik, yapım bozukluğundan doğan zararı kusuru olmasa da giderir (TBK 69). Özen göstermiş ve hatayı bilmemiş olması onu kurtarmaz; ödediğini, hatayı yapan (T)'den rücuen isteyebilir.",
+     "d": true,
+     "n": "Kurtuluş kanıtının yokluğu ve rücu birlikte yazılmış."
+    },
+    {
+     "x": "Sorumludur. (M), binayı satın alırken yapım hatasını araştırmamıştır. [[Malikin sorumluluğu, bu ihmalinin ispatlanmasına bağlıdır]]; satın almadan önce inceleme yaptırmış olsaydı (Y)'ye bir şey ödemezdi.",
+     "d": false,
+     "n": "Sonuç doğru ama TBK 69 kusur aramaz; araştırmış olsaydı da sorumlu olurdu."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kavga bittikten sonra",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Pazarda (A), (B)'ye sopayla vurur. Çevredekiler sopayı alır, (A) özür dileyip uzaklaşır. On dakika sonra (B), otoparkta (A)'ya arkadan yetişip burnunu kırar. (A) tedavi giderini ister; (B) kendini savunduğunu söyler.",
+   "s": "(B) tazminat öder mi?",
+   "c": [
+    {
+     "x": "Ödemez. (A) kavgayı başlatan taraftır ve (B)'ye ilk o vurmuştur. [[Haksız saldırıya uğrayan, saldırı bittikten sonra verdiği zarardan da sorumlu tutulmaz]]; (B)'nin yumruğu TBK 64/1'deki haklı savunmadır.",
+     "d": false,
+     "n": "Haklı savunma güncel saldırı ister; on dakika önce biten saldırı güncel değildir."
+    },
+    {
+     "x": "Öder. Haklı savunma yoktur, çünkü [[yumruk atan kişi zarar verme kastıyla hareket ederse savunma hiçbir zaman haklı olmaz]]. Tazminat indirilmeden hükmedilir; (A)'nın ilk saldırısı miktarı etkilemez.",
+     "d": false,
+     "n": "Sonuç doğru ama engel kast değil saldırının bitmiş olmasıdır; ilk saldırı indirim sebebidir."
+    },
+    {
+     "x": "Öder. Saldırı sona erdiği için yumruk haklı savunma değil misillemedir ve hukuka aykırıdır. Ancak (A) ilk saldırısıyla zararın doğmasında etkili olmuştur; hâkim tazminatı indirebilir (TBK 52/1).",
+     "d": true,
+     "n": "Güncellik şartı ve indirim birlikte görülmüş."
+    }
+   ]
   }
  ],
  "kartlar": [

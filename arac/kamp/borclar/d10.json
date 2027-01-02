@@ -1199,7 +1199,7 @@
       },
       {
        "s": "Davalı fail dışında bir sorumlu mu (işveren)?",
-       "e": "Ona ceza zamanaşımı uygulanmaz",
+       "e": "Kural olarak uygulanmaz; trafik kazasında işletene uygulanır (KTK 109/2)",
        "h": "Faile uygulanır"
       }
      ]
@@ -2172,6 +2172,84 @@
     }
    ],
    "tip": "hata"
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Teslimden önce yanan heykel",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Galerici (G), bir heykeli (B)'ye satar; teslim ertesi gündür. O gece (F), sigarasını dikkatsizce atıp galeride yangın çıkarır ve heykel yok olur. (B), heykeli kârla başkasına satacağını söyleyip kaybettiği kazancı (F)'den ister. (F)'nin satıştan haberi yoktur.",
+   "s": "(B), (F)'den tazminat isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. Heykel teslim edilmediği için malik (G)'dir; (B)'nin yalnız (G)'ye karşı nispi bir alacağı vardır. (F) ona karşı hukuka aykırı davranmamıştır; TBK 49/2 için gereken zarar verme kastı da yoktur.",
+     "d": true,
+     "n": "Mutlak hak, koruma ve 49/2 sırayla denenmiş."
+    },
+    {
+     "x": "İsteyebilir. (F) kusurlu davranmış ve (B)'nin kazancını yok etmiştir. [[Bir alacak hakkının boşa çıkarılması da mülkiyetin ihlali gibi kendiliğinden hukuka aykırıdır]]; zarar ile yangın arasında uygun illiyet de vardır.",
+     "d": false,
+     "n": "Alacak nispi haktır; ihlali üçüncü kişi bakımından kendiliğinden hukuka aykırı değildir."
+    },
+    {
+     "x": "İsteyemez. (F) yangını kasten değil, dikkatsizlikle çıkarmıştır. [[İhmal haksız fiil sorumluluğu için yeterli bir kusur değildir]]; bu nedenle ne (G) ne de (B), yanan heykel için (F)'ye başvurabilir.",
+     "d": false,
+     "n": "Sonuç (B) için doğru, ama 49/1'de en hafif kusur yeter; malik (G) isteyebilir."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İki avcı, tek saçma",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A) ile (C) birlikte ava çıkar ve aynı anda, dikkatsizce aynı çalılığa ateş eder. Oradaki çoban (Ç)'ye tek bir saçma isabet eder; hangisinin tüfeğinden çıktığı saptanamaz. Birlikte yürüttükleri av tek ve bütün bir olaydır. İkisi de “benim vurduğum ispatlanamadı” der.",
+   "s": "(Ç)'nin zararından kim sorumludur?",
+   "c": [
+    {
+     "x": "Hiçbiri sorumlu değildir. İlliyet bağını zarar gören ispatlar. [[Saçmanın hangi tüfekten çıktığı kanıtlanmadıkça iki avcıdan hiçbiri sorumlu tutulamaz]]; (Ç) bu ispatı yapamadığı için davası reddedilir.",
+     "d": false,
+     "n": "Bu, olaylar bağımsızsa doğrudur; olay bütünse katılanların hepsi sorumludur."
+    },
+    {
+     "x": "İkisi de müteselsil sorumludur. Çünkü [[iki atışın her biri aynı anda etkili olmuş ve tek başına bu zararı doğurmuştur]]; bu yarışan illiyettir ve hiçbiri ötekinin atışına dayanarak kurtulamaz.",
+     "d": false,
+     "n": "Sonuç doğru ama (Ç)'ye tek saçma isabet etti: illiyet yarışan değil seçimliktir."
+    },
+    {
+     "x": "İkisi de müteselsil sorumludur. Zararı birinin atışı doğurmuştur ama hangisi olduğu belli değildir; bu seçimlik illiyettir. Av tek bir olay olduğu için katılanların hepsi zarardan sorumlu tutulur.",
+     "d": true,
+     "n": "İlliyet türü doğru adlandırılmış, olayın bütünlüğüne bağlanmış."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İşverene üç yıl sonra dava",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Forklift sürücüsü (C), işini yaparken taksirle (Y)'yi yaralar; fiil suçtur ve ceza zamanaşımı 8 yıldır. (Y), zararını, (C)'yi ve işvereni (İ) Ltd.'yi olay günü öğrenir. Arada hiçbir işlem yapmadan üç yıl sonra, haksız fiil hükümlerine dayanarak ikisine dava açar. İkisi de zamanaşımı def'ini ileri sürer.",
+   "s": "Def'i kimin için sonuç verir?",
+   "c": [
+    {
+     "x": "İkisi için de sonuç vermez. Fiil suç oluşturduğuna göre 8 yıllık ceza zamanaşımı uygulanır. [[Uzun süre, aynı zarardan sorumlu olan işvereni de kapsar]]; üç yıl sonra açılan dava ikisine karşı da süresindedir.",
+     "d": false,
+     "n": "Uzun ceza süresi yalnız suçu işleyene uygulanır, adam çalıştırana uygulanmaz."
+    },
+    {
+     "x": "Yalnız (İ) için sonuç verir. Ona karşı 2 yıllık süre öğrenmeyle başlamış ve dolmuştur. Uzun ceza zamanaşımı yalnız suçu işleyene uygulanır; bu yüzden (C)'ye karşı dava süresindedir.",
+     "d": true,
+     "n": "Süre her sorumlu için ayrı hesaplanmış."
+    },
+    {
+     "x": "Yalnız (İ) için sonuç verir. Çünkü [[adam çalıştırana karşı on yıllık üst süre uygulanmaz]], iki yıllık süre ise olay günü başlar. (C) bakımından ise 10 yıl dolmadığı için dava süresindedir.",
+     "d": false,
+     "n": "Sonuç doğru ama (C)'ye karşı davayı koruyan 10 yıl değil, 8 yıllık ceza zamanaşımıdır."
+    }
+   ]
   }
  ],
  "kartlar": [

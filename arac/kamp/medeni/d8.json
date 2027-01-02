@@ -432,7 +432,7 @@
     }
    ],
    "karistirma": [
-    "15 yaşında ergin kılınan marangoz dükkânını tek başına işletir ama **evlenemez**. 17’yi doldurunca rızasız evlenir."
+    "15 yaşında ergin kılınan marangoz dükkânını tek başına işletir ama **evlenemez**. 17’yi doldurunca rızasız evlenir; olağanüstü durumda hâkim 16’yı dolduran için izin verebilir (TMK 124)."
    ],
    "kanca": "15 mahkeme, 16 hâkim izni, 17 olağan, 18 ergin.",
    "sinav": "Çıkmış testte yanlış şık: “Ergin kılınan Ahmet’in artık evlenmesinde bir sakınca yoktur.”",
@@ -2465,6 +2465,110 @@
     }
    ],
    "tip": "degis"
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Ehliyetsizin sattığı akordeon",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Ayırt etme gücünden sürekli yoksun (A), akordeonunu (B)'ye satıp verir. (B) üç ay sonra akordeonu tanıdığı (C)'ye satar; (C) iyiniyetlidir. Satışlardan bir yıl sonra (A)'nın vasisi akordeonu (C)'den ister.",
+   "s": "Vasinin istemi nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Kabul edilir. (A)'nın satışı kesin hükümsüzdür (TMK 15), (B) malik olmamıştır. Ehliyetsizin elinden çıkan eşya rıza dışı çıkmış sayılır. (C) iyiniyetli olsa da beş yıl içinde geri verir (TMK 989/I).",
+     "d": true,
+     "n": "Hükümsüzlüğü, rıza dışı çıkmayı ve süreyi birbirine bağlar."
+    },
+    {
+     "x": "Reddedilir. Akordeonu (B)'ye (A) kendi eliyle vermiştir. Bu yüzden (B) [[emin sıfatıyla zilyettir]]; ondan iyiniyetle alan (C), TMK 988 uyarınca teslim anında malik olmuştur. Vasi yalnız (B)'ye başvurabilir.",
+     "d": false,
+     "n": "Ayırt etme gücü olmayanın vermesi rıza sayılmaz; 988 değil 989 uygulanır."
+    },
+    {
+     "x": "Kabul edilir. (A)'nın satışı, [[vasinin rızasına kadar askıda olan bir işlemdir]]. Vasi onay vermeyip geri istediğine göre satış baştan hükümsüz olur. Eşya rıza dışı çıkmış sayılır ve beş yıl içinde istenir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: tam ehliyetsizin işlemi askıda değil kesin hükümsüzdür, onayla da düzelmez."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Mümeyyiz küçüğün verdiği zarar",
+   "b": "b5",
+   "zor": 2,
+   "olay": "16 yaşındaki, ayırt etme gücü olan (K), okuldan dönerken öfkelenip komşusu (G)'nin serasına taş atar ve camlarını kırar. Babası (V), “Oğlum benim rızam olmadan borç altına giremez” diyerek istemi geri çevirir.",
+   "s": "(K) zarardan sorumlu mudur?",
+   "c": [
+    {
+     "x": "Sorumludur. 18 yaşından küçük olduğu için [[(K)'nın kusur yeteneği yoktur]]. Hâkim ancak TBK 65'e göre, hakkaniyet gerektiriyorsa zararı ona ödetebilir; bunun için (K) ile (G)'nin varlık durumlarına bakar.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: TBK 65 ayırt etme gücü olmayan içindir; (K) kusuruyla sorumludur."
+    },
+    {
+     "x": "Sorumludur. Temsilci rızası hukuki işlemle borçlanırken aranır, haksız fiilde aranmaz. (K) küçük de olsa ayırt etme gücüne sahiptir; sınırlı ehliyetsiz, haksız fiilinden kendisi sorumludur (TMK 16/II).",
+     "d": true,
+     "n": "İşlem ile haksız fiili ayırır, doğru maddeyi yazar."
+    },
+    {
+     "x": "Sorumlu değildir. (K) sınırlı ehliyetsizdir. TMK 16'ya göre [[yasal temsilcisinin rızası olmadan hiçbir sebeple borç altına giremez]]. (V) rıza göstermediği için tazminat borcu da doğmaz.",
+     "d": false,
+     "n": "Rıza kuralı işlemler içindir; haksız fiilden doğan borç rızaya bağlı değildir."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İlândan sonra satılan karavan",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(S), savurganlığı yüzünden kısıtlanır; ayırt etme gücü yerindedir. Karar usulüne uygun ilân edilir. İlândan üç ay sonra (S), karavanını kısıtlamayı bilmeyen (Ü)'ye satar. Vasi satışı yeni öğrenmiş, henüz bir şey söylememiştir.",
+   "s": "Satış şu anda (S)'yi bağlar mı?",
+   "c": [
+    {
+     "x": "Bağlamaz. [[Kısıtlama kararıyla (S) tam ehliyetsiz olmuştur]]. Tam ehliyetsizin işlemi kesin hükümsüzdür; vasi sonradan onay verse de satış düzelmez. (Ü)'nün kısıtlamayı bilmemesi de sonucu değiştirmez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: ayırt etme gücü olan kısıtlı sınırlı ehliyetsizdir; işlem askıdadır, onayla düzelir."
+    },
+    {
+     "x": "Bağlar. (Ü) kısıtlamayı bilmediği için iyiniyetlidir. TMK 410 gereği [[kısıtlama, bilmeyen üçüncü kişiye ilândan sonra da ileri sürülemez]]. Satış baştan geçerlidir ve vasinin onayına gerek yoktur.",
+     "d": false,
+     "n": "İyiniyet yalnız ilândan önceki işlemlerde korunur."
+    },
+    {
+     "x": "Bağlamaz. Ayırt etme gücü olan kısıtlı, sınırlı ehliyetsizdir. Satış vasinin rızasına bağlıdır ve rıza gelene kadar askıdadır. Karar ilân edildiğinden (Ü)'nün kısıtlamayı bilmemesi onu korumaz (TMK 410).",
+     "d": true,
+     "n": "Ehliyet grubunu, askı hâlini ve ilânın etkisini yazar."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Ehliyetsize kalan miras",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Ayırt etme gücünden sürekli yoksun (A)'ya amcasından bir tarla kalır. (A), “Mirası istemiyorum” yazan bir kâğıdı imzalar. Kuzeni (K), “Hem ehliyetsizsin, mirasçı olamazsın hem de mirası reddettin” der.",
+   "s": "(K) haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklı değildir. [[Tam ehliyetsiz mirasçı olamaz, ama vasisi onun adına mirası kabul ederse tarla kabul anında (A)'ya geçer]]. Ret yazısı da (A)'nın ayırt etme gücü olmadığı için hükümsüzdür.",
+     "d": false,
+     "n": "Ret kısmı doğru, gerekçenin ilk yarısı yanlış: mirasçılık için hak ehliyeti yeter, kabul gerekmez."
+    },
+    {
+     "x": "Haklı değildir. Mirasın geçmesi için hak ehliyeti yeter; (A) da her insan gibi ona sahiptir. Mirasın reddi ise fiil ehliyeti ister. Ayırt etme gücü olmayan (A)'nın ret beyanı TMK 15 gereği sonuç doğurmaz.",
+     "d": true,
+     "n": "Kazanma ile ret arasındaki ehliyet farkını kurar."
+    },
+    {
+     "x": "Ret bakımından haklıdır. Mirasçı olmak için hak ehliyeti yettiğinden (A) mirasçı olmuştur. Ancak [[ret de kişiye sıkı bağlı bir hak olduğundan (A) onu tek başına kullanabilir]]; imzaladığı yazıyla mirası reddetmiştir.",
+     "d": false,
+     "n": "Sıkı bağlı hakkı tek başına kullanmak da ayırt etme gücü ister; (A)'da bu yoktur."
+    }
+   ]
   }
  ],
  "kartlar": [

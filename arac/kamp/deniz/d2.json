@@ -1910,6 +1910,84 @@
      "n": "Rıza gerekmez, ama işlemin geçerliliği uluslararası hukuka bağlıdır; B protesto edebilir, gerekçesi incelenir."
     }
    ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Cezir kayalığı uç nokta olur mu?",
+   "b": "b2",
+   "zor": 3,
+   "olay": "A’nın kıyısı derin girintili çıkıntılıdır. A düz esas hattını, yalnız cezirde görünen bir kayalıktan geçirir. Kayalıkta hiçbir tesis yoktur; hat uluslararası kabul de görmemiştir.",
+   "s": "Kayalığın uç nokta seçilmesi BMDHS m.7’ye uygun mudur?",
+   "c": [
+    {
+     "x": "Uygun değildir. Düz esas hat için kıyının [[hem girintili olması hem de önünde ada dizisi bulunması gerekir]]. A’nın kıyısında ada dizisi yoktur; bu yüzden hiçbir noktadan düz hat çizemez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: coğrafi şart seçimliktir, girintili kıyı yeter; sorun kayalıktadır."
+    },
+    {
+     "x": "Uygun değildir. Girintili kıyı düz hat için yeterlidir, ama yalnız cezirde görünen kayalık kural olarak uç nokta olamaz. Üstünde fener gibi bir tesis ya da genel kabul de yok (m.7/4).",
+     "d": true,
+     "n": "Coğrafi şartı geçip asıl soruna, uç noktanın niteliğine bakıyor."
+    },
+    {
+     "x": "Uygundur. Kıyı derin girintili olduğu için m.7/1’deki şart sağlanmıştır. [[Bu şart varsa devlet uç noktaları serbestçe seçer]]; kayalığın medde su altında kalması önem taşımaz.",
+     "d": false,
+     "n": "Uç nokta seçimi serbest değildir; m.7/4 cezir kayalığını sınırlar."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Sığ girintinin ağzı",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Kıyısı tek devlete ait bir girintinin ağzı 12 mildir. Alanı, çapı ağız çizgisi olan yarım daireden küçüktür. Tarihi körfez iddiası yoktur.",
+   "s": "Bu girinti m.10’a göre körfez sayılıp ağzından kapatılabilir mi?",
+   "c": [
+    {
+     "x": "Kapatılabilir. Kıyı tek devletindir ve ağız 24 milden dardır. [[Yarım daire testi yalnız ağzı 24 mili aşan girintilerde yapılır]]; burada gerekmediği için içerisi içsudur.",
+     "d": false,
+     "n": "Yarım daire testi her girintide, 24 mil ölçüsünden önce yapılır."
+    },
+    {
+     "x": "Kapatılamaz. Körfez için kıyının tek devlete ait olması yetmez. [[Ağız genişliği de en çok 10 mil olabilir]]; 12 mil bu sınırı aştığından içeride daha kısa bir hat çizilmelidir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: sınır 24 mildir, 10 mil yalnız 1930’daki öneriydi; eksik olan yarım daire şartıdır."
+    },
+    {
+     "x": "Kapatılamaz. Ağız 24 milden dar olsa da önce yarım daire testi geçilmelidir. Girintinin alanı yarım daireden küçük olduğu için körfez değildir; normal rejim uygulanır.",
+     "d": true,
+     "n": "İki testi doğru sırayla uyguluyor."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Dağınık adaların oranı",
+   "b": "b3",
+   "zor": 2,
+   "olay": "C’nin ülkesi yalnız adalardan oluşur. Çizmek istediği takımada hatlarının en uzunu 80 mildir; ama hatların içinde kalan suyun karaya oranı 12:1’dir.",
+   "s": "C bu hatları çizebilir mi?",
+   "c": [
+    {
+     "x": "Bu hâliyle çizemez. C takımada devletidir ve 80 mil uzunluk sınırının içindedir. Ama su/kara oranı 1:1 ile 9:1 arasında kalmalıdır; 12:1 bu sınırı aşar.",
+     "d": true,
+     "n": "Üç şarta da bakıyor ve eksik olanı doğru buluyor."
+    },
+    {
+     "x": "Çizebilir. Ülkesinin tamamı adalardan oluştuğu için takımada devletidir ve hiçbir hat 100 mili aşmıyor. [[Su/kara oranı bir tavsiyedir]], hattın geçerliliğini etkilemez.",
+     "d": false,
+     "n": "Oran tavsiye değil şarttır: en çok 9:1."
+    },
+    {
+     "x": "Bu hâliyle çizemez. C takımada devletidir, ama [[takımada hattının her parçası en çok 24 mil olabilir]]. 80 millik hat bu sınırı aştığı için C hatları kısaltmalıdır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: 24 mil körfez ağzının ölçüsüdür; burada 100 mil sınırı aşılmamış, oran aşılmıştır."
+    }
+   ]
   }
  ],
  "kartlar": [

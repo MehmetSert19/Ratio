@@ -1606,6 +1606,84 @@
      "n": "Külli halefiyette ayrı işlem aranmaz."
     }
    ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Süresi dolan intifa",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Malik Gaius, evinde Livia’ya beş yıllık intifa hakkı kurar. Süre dolar; Livia hayattadır ve “İntifa ömür boyu sürer” diyerek evde oturmaya devam eder.",
+   "s": "Gaius, Livia’ya karşı ne yapabilir?",
+   "c": [
+    {
+     "x": "Gaius evi geri alabilir, çünkü süre dolmuştur. [[Ama Livia’nın hakkı ona karşı bir alacaktı; bu yüzden Gaius da yalnız kira sözleşmesine dayanan şahsi bir dava açabilir]].",
+     "d": false,
+     "n": "Sonuç doğru, dayanak yanlış: arada kira yoktur; malik mülkiyetine dayanan aynî dava açar."
+    },
+    {
+     "x": "Gaius bekler. İntifa kişiye bağlı bir irtifaktır ve [[yalnız hak sahibinin ölümüyle sona erer]]. Livia yaşadıkça evi kullanır; beş yıllık süre bu sonucu değiştirmez.",
+     "d": false,
+     "n": "İntifa ölümden başka sürenin dolmasıyla da biter."
+    },
+    {
+     "x": "Livia’nın intifası sürenin dolmasıyla bitmiştir; hak sahibinin yaşıyor olması bunu değiştirmez. Gaius malik olarak rei vindicatio ya da actio negatoria açabilir.",
+     "d": true,
+     "n": "İntifanın bitme sebebini ve malikin davalarını doğru yazıyor."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kumaşın ikinci alıcısı",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(A) kumaşını (B)’ye satar ve mülkiyetini geçirerek teslim eder. Ertesi hafta aynı kumaşı, durumu bilmeyen (C)’ye de satar ve bedeli alır. (C) kumaşı (B)’den ister.",
+   "s": "(C)’nin istemi yerinde midir?",
+   "c": [
+    {
+     "x": "Yerinde değildir. Kumaş artık (B)’nin olduğundan [[(A) ile (C) arasındaki satış geçersizdir; başkasının malı satılamaz. (C)’nin (A)’ya karşı satıştan doğan bir davası da yoktur]].",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: başkasının malını satmak geçerlidir; (C) actio empti açabilir."
+    },
+    {
+     "x": "Yerinde değildir. (B) maliktir ve hakkı herkese karşı ileri sürülür. (C)’nin ise yalnız satıcısına yönelen nisbi bir hakkı vardır; (A)’ya karşı actio empti açabilir.",
+     "d": true,
+     "n": "Mutlak ve nisbi hakkı ayırıyor, doğru davalıyı ve davayı gösteriyor."
+    },
+    {
+     "x": "Yerindedir. (B) de (C) de satın aldığı için hakları eşittir. (C) iyi niyetlidir ve bedeli ödemiştir; [[bu yüzden kumaşı elinde tutan herkesten isteyebilir]], (B) ise (A)’ya döner.",
+     "d": false,
+     "n": "Satış yalnız satıcıya karşı ileri sürülen bir alacak doğurur."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Emanet vazonun rehni",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Klasik dönemde Lucius, maliki Gaius olan ve kendisine emanet bırakılan gümüş vazoyu kendi malı gibi gösterip alacaklısı Titus’a rehin verir. Titus iyi niyetlidir.",
+   "s": "Gaius vazoyu Titus’tan isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyebilir. Kimse sahip olduğundan fazla hak veremez; bu kural rehinde de geçerlidir. Lucius malik olmadığı için rehin doğmamıştır. Gaius rei vindicatio açar.",
+     "d": true,
+     "n": "Nemo plus iuris kuralını rehne uyguluyor ve malikin davasını gösteriyor."
+    },
+    {
+     "x": "İsteyemez. Lucius malik olmasa da Titus durumu bilmiyordu. [[İyi niyetli alacaklı rehin hakkını kazanır]]; Gaius önce Lucius’un borcunu ödemeli, vazoyu sonra istemelidir.",
+     "d": false,
+     "n": "Roma’da iyi niyet, yetkisiz kişiden hak kazandırmaz."
+    },
+    {
+     "x": "İsteyebilir. Lucius’un kurduğu [[rehin geçerlidir, ama Gaius’un mülkiyeti daha önce doğduğu için]] üstün gelir. Gaius vazoyu rei vindicatio ile alır, rehin de o anda sona erer.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: ortada sona erecek bir rehin yok, malik olmayanın verdiği rehin hiç doğmaz."
+    }
+   ]
   }
  ],
  "kartlar": [

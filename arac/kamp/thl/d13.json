@@ -1426,6 +1426,58 @@
     "Berlin Antlaşması zimmilerin haklarını çok taraflı bir sözleşmenin konusu yaptı.",
     "Osmanlı’da muhtariyet, kuruluştan itibaren bir devletlerarası antlaşmaya dayanıyordu."
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Üç aylık izinle gelen tüccar",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Ceneviz uyruklu bir tüccar, mal satmak için üç aylık izinle Osmanlı ülkesine gelir. Bir görevli “Gayrimüslimsin” diyerek ondan cizye ister.",
+   "s": "Tüccardan cizye istenebilir mi?",
+   "c": [
+    {
+     "x": "İstenemez. Tüccar geçici izinle gelen yabancıdır, yani müstemendir. Cizye ise zimmet antlaşmasıyla daimi teba olan gayrimüslimin borcudur; yalnız gayrimüslim olmak buna yetmez.",
+     "d": true,
+     "n": "Cizyeyi dine değil zimmet antlaşmasına ve tebaalığa bağlıyor."
+    },
+    {
+     "x": "İstenemez. [[Tüccar zimmidir, ama cizye yalnız askerlik yapan zimmilerden alınır]]. Ülkede üç ay kalacak biri orduya katılmayacağı için bu vergiyle yükümlü tutulamaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: tüccar zimmi değil müstemendir; cizye de askerlik yapmama karşılığıdır."
+    },
+    {
+     "x": "İstenebilir. Ülkeye giren her gayrimüslimin can ve mal güvenliğini devlet sağlar. [[Cizye bu korumanın karşılığı olarak bütün gayrimüslimlerden alınır]]; kalış süresi önem taşımaz.",
+     "d": false,
+     "n": "Cizye zimmet antlaşmasından doğar; geçici izinli yabancı bu antlaşmanın tarafı değildir."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Savaşla alınan şehrin kilisesi",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Bir şehir savaşla alınır. Komutan “Anlaşma yapılmadı, şehirdeki eski kiliseyi yıktırabilirim” der.",
+   "s": "Komutan kiliseyi yıktırabilir mi?",
+   "c": [
+    {
+     "x": "Yıktıramaz. Savaşla alınan şehirde de mevcut mabetler korunur. [[Hukukçular bu kilisenin mabet olarak kalacağında görüş birliği içindedir]]; hüküm, sulhla alınan şehirdekiyle aynıdır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: mabet olarak kalıp kalmayacağı tartışmalıdır; kesin olan tahrip edilmemesidir."
+    },
+    {
+     "x": "Yıktıramaz. Anlaşma olmasa da savaşla alınan şehirde mevcut mabet tahrip edilmez. Hukukçuların tartıştığı konu yıkmak değil, binanın mabet olarak kalıp kalmayacağıdır.",
+     "d": true,
+     "n": "Kesin kural ile tartışmalı noktayı ayırıyor."
+    },
+    {
+     "x": "Yıktırabilir. Mabetlerin korunması zimmet antlaşmasının sonucudur. [[Koruma yalnız sulhla alınan şehirler içindir]]; savaşla alınan şehirde mabedin yıkılmasına komutan karar verir.",
+     "d": false,
+     "n": "Savaşla alınan şehirde de mabet tahrip edilmez."
+    }
+   ]
   }
  ],
  "kartlar": [

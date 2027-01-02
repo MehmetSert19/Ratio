@@ -1949,6 +1949,110 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Ölü doğan bebeğin payı",
+   "b": "b1",
+   "zor": 2,
+   "olay": "(A) öldüğünde eşi (E) beş aylık hamiledir. Paylaştırma doğuma bırakılır. Bebek hiçbir hayat belirtisi göstermeden, ölü doğar. (E), “Bebek babasına mirasçı olmuştu, onun payı da bana geçti” der.",
+   "s": "(E) haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklıdır. Çocuk ana rahmine düştüğü anda hak ehliyeti kazanır. (A) ölürken bebek ana rahmindeydi; [[bu yüzden payını o anda kesin olarak almıştır]]. Ölü doğunca pay, mirasçısı olan annesine geçer.",
+     "d": false,
+     "n": "Hak ehliyeti sağ doğmak koşuluna bağlıdır; ölü doğan hiç kazanmaz."
+    },
+    {
+     "x": "Haklı değildir. Cenin, ancak sağ doğmak koşuluyla ana rahmine düştüğü andan hak ehliyeti kazanır (TMK 28/II). Koşul gerçekleşmediği için bebek hiç kişi olmamış, mirasçı da olmamıştır. Annesine geçecek bir pay yoktur.",
+     "d": true,
+     "n": "Koşulu ve gerçekleşmemesinin sonucunu yazar."
+    },
+    {
+     "x": "Haklı değildir. Mirasçılık için bebeğin [[yaşama kabiliyetiyle doğması gerekir]]. Birkaç dakika nefes alıp ölseydi de bu kabiliyeti bulunmadığından mirasçı olamazdı; (E)'ye geçecek bir pay doğmazdı.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: yaşama kabiliyeti aranmaz; bir an yaşasa mirasçı olurdu."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Çığda sırası belli iki ölüm",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(B) ile oğlu (O) aynı çığın altında kalır, ikisinin de cesedi bulunur. Adli rapor, (O)'nun babasından iki saat sonra öldüğünü kesin olarak saptar. (O)'nun eşi (E), (B)'nin mirasından (O)'ya düşen payda hak ister.",
+   "s": "(E)'nin istemi yerinde midir?",
+   "c": [
+    {
+     "x": "Yerindedir. (O), babasından sonra öldüğü için hesap ayrıca yapılmaz. (E), [[(B)'nin kayın hısımı olarak ona doğrudan mirasçıdır]]; evlilik ölümle bitse de kayın hısımlığı ve mirasçılığı sürer.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kayın hısımı mirasçı olmaz; (E) payı (O)'nun mirasçısı olarak alır."
+    },
+    {
+     "x": "Yerinde değildir. İkisi aynı olayda ölmüştür. [[Aynı olayda ölenler TMK 29/II gereği aynı anda ölmüş sayılır]] ve birbirine mirasçı olamaz. (O)'ya babasından pay geçmediği için (E) de bir şey alamaz.",
+     "d": false,
+     "n": "29/II yalnız ölüm sırası ispatlanamıyorsa uygulanır; burada sıra bellidir."
+    },
+    {
+     "x": "Yerindedir. TMK 29/II, yalnız kimin önce öldüğü ispatlanamazsa uygulanır; burada sıra bellidir. (O), (B) öldüğünde sağ olduğundan ona mirasçı olmuştur. Bu pay, (O) ölünce eşi (E)'nin de bulunduğu mirasçılarına geçer.",
+     "d": true,
+     "n": "Karinenin şartını ve iki ayrı miras geçişini sırayla yazar."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İlân sürerken gelen mektup",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Pazarlamacı (T)'den altı yıldır ses çıkmaz. Eşinin istemi üzerine mahkeme gaiplik ilânı yapar. İlk ilândan dört ay sonra (T)'nin yurt dışından yazdığı ve ondan geldiği kesin olan yeni tarihli bir mektup dosyaya girer. Eşi yine de karar verilmesini ister.",
+   "s": "Mahkeme (T)'nin gaipliğine karar verebilir mi?",
+   "c": [
+    {
+     "x": "Veremez. Gaiplik, ölümü çok muhtemel olan kişi içindir; mektup (T)'nin yaşadığını göstermiştir. İlân sürerken haber gelince eşin istemi düşer (TMK 34). Altı yılın dolmuş olması bunu değiştirmez.",
+     "d": true,
+     "n": "Haberin istemi düşürdüğünü ve sürenin dolmasının yetmediğini yazar."
+    },
+    {
+     "x": "Verebilir. Son haberden beş yıl geçtikten sonra başvurulmuş ve ilân yapılmıştır. [[Başvurudan sonra gelen haber davayı etkilemez]]; (T) dönerse gaiplik kararının kaldırılmasını ayrıca isteyebilir.",
+     "d": false,
+     "n": "Karardan önce gelen haber istemi düşürür; kaldırma yalnız verilmiş karar içindir."
+    },
+    {
+     "x": "Şimdilik veremez. İlk ilândan sonra en az altı ay beklenmesi gerekir, oysa dört ay geçmiştir. [[Mahkeme iki ay daha bekler, (T) bizzat dönmezse gaipliğine karar verir]]; mektup sonucu değiştirmez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: eksik süre değil, gelen haber engeldir; beklemekle karar verilemez."
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Fesihten sonra dönen dağcı",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Dağcı (S)'nin gaipliğine, eşi (N)'nin istemiyle evliliğin feshine de karar verilir. (N) sonra (T) ile evlenir. İki yıl sonra (S) sağ döner, gaiplik kararı kaldırılır. (S), “(N) hâlâ benim eşim, ikinci evlilik geçersiz” der.",
+   "s": "(S) haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklıdır. (S)'nin sağ olduğu anlaşılınca gaiplik kararı kaldırılmıştır. [[Gaipliğe dayanan fesih kararı da onunla birlikte düşer]]; ilk evlilik canlanır ve (N)'nin ikinci evliliği mutlak butlanla sakat olur.",
+     "d": false,
+     "n": "Fesihten sonra gaibin dönmesi eski evliliği canlandırmaz."
+    },
+    {
+     "x": "Haklı değildir. [[Gaiplik kararı verilince ilk evlilik kendiliğinden sona ermiştir]]; fesih kararına gerek bile yoktu. (N), (T) ile gaiplik kararına dayanarak evlenebilirdi. (S)'nin dönmesi bunu değiştirmez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: gaiplik evliliği bitirmez, bitiren fesih kararıdır (TMK 131)."
+    },
+    {
+     "x": "Haklı değildir. Fesih kararı dağcıyla evliliği bitirmişti (TMK 131). (N), (T) ile nikâhlandığında artık evli değildi; bu nikâh geçerliliğini korur. Gaiplik kararının kaldırılması biten evliliği geri getirmez.",
+     "d": true,
+     "n": "Evliliği neyin bitirdiğini ve dönüşün etkisini yazar."
+    }
+   ]
   }
  ],
  "kartlar": [

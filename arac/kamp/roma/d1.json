@@ -1245,6 +1245,110 @@
     }
    ],
    "tip": "degis"
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Censorun kararı ve veto",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Cumhuriyet döneminde censor, ahlaksız bulduğu bir üyeyi senatus listesinden siler. Üyenin dostu olan tribunus plebis bu kararı veto eder.",
+   "s": "Veto sonuç doğurur mu?",
+   "c": [
+    {
+     "x": "Doğurmaz. Tribunus plebisin imperium’u yoktur. [[Bu yüzden hiçbir magistranın kararını veto edemez; işi yalnız plebleri toplamaktır]]. Silme kararı ayakta kalır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: tribunus plebisin imperium’u yoktur ama veto yetkisi vardır; burada engel, kararın censora ait olmasıdır."
+    },
+    {
+     "x": "Doğurmaz. Senatus listesini yapmak ve ahlakı denetlemek censorun işidir. Tribunus plebisin veto yetkisi vardır, ama censorun kararları bu yetkinin dışındadır. Silme kararı geçerli kalır.",
+     "d": true,
+     "n": "Kararın kimden çıktığını ve vetonun sınırını birlikte gösteriyor."
+    },
+    {
+     "x": "Doğurur. Tribunus plebis halkı magistralara karşı korur ve elindeki araç vetodur. [[Veto bütün magistraların kararlarına karşı kullanılabilir]]; censor da magistra olduğundan üye listede kalır.",
+     "d": false,
+     "n": "Veto sınırsız değildir: censorun kararlarını ve Roma dışındaki işlemleri kapsamaz."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Dictatorun süresi",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Consul, savaş tehlikesi yüzünden (D)’yi dictator tayin eder. Öteki consul (D)’nin bir emrini veto eder. Altı ay dolduğunda savaş bitmemiştir; (D) görevde kalmak ister.",
+   "s": "Veto etkili midir, (D) görevde kalabilir mi?",
+   "c": [
+    {
+     "x": "Veto etkisizdir: öteki consul dictatorun kararını veto edemez. (D) görevde de kalamaz, çünkü dictatorluk en çok altı ay sürer. Savaşın bitmemiş olması bu sınırı kaldırmaz.",
+     "d": true,
+     "n": "İki soruya da kuralıyla cevap veriyor: veto yok, süre en çok altı ay."
+    },
+    {
+     "x": "(D) görevde kalamaz, çünkü dictatorluk en çok altı ay sürer. Veto ise etkilidir: [[magistralar çift olduğundan consul, dictatorun kararını da durdurabilir]]. Emir bu yüzden uygulanmaz.",
+     "d": false,
+     "n": "Dictator tektir; consul onun kararını veto edemez."
+    },
+    {
+     "x": "Veto etkisizdir, çünkü dictatorun kararına consul karşı çıkamaz. (D) görevde de kalır: dictator kriz için tayin edilir, [[kriz sürdükçe görevi de kendiliğinden uzar]].",
+     "d": false,
+     "n": "Krizin sürmesi süreyi uzatmaz; üst sınır altı aydır."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Mecliste değişiklik önerisi",
+   "b": "b10",
+   "zor": 2,
+   "olay": "Consul, comitia centuriata’ya bir savaş kararı teklifi sunar. Yurttaş (A) “Kabul edelim, ama savaş iki yılla sınırlansın” diyerek metnin değiştirilmesini ister.",
+   "s": "Meclis metni bu şekilde değiştirebilir mi?",
+   "c": [
+    {
+     "x": "Değiştirebilir. Cumhuriyette yasama halk meclislerindedir ve savaşa bu meclis karar verir. [[Karar veren organ önüne gelen metni tartışıp düzeltebilir]]; consul da çıkan metne uyar.",
+     "d": false,
+     "n": "Meclis karar verir ama müzakere edemez ve metni değiştiremez."
+    },
+    {
+     "x": "Değiştiremez. [[Savaş ve barışa karar vermek senatusun yetkisidir; comitia centuriata yalnız magistra seçer]]. Bu yüzden (A)’nın önerisi de consulün teklifi de mecliste görüşülemez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: savaş ve barış comitia centuriata’nın işidir."
+    },
+    {
+     "x": "Değiştiremez. Savaş kararı comitia centuriata’nın yetkisindedir, ama meclis teklifi müzakere edemez ve değiştiremez. Yurttaşlar consulün metnine yalnız evet ya da hayır der.",
+     "d": true,
+     "n": "Meclisin yetkisini de bu yetkinin sınırını da doğru kuruyor."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Princeps’in halefi",
+   "b": "b12",
+   "zor": 3,
+   "olay": "İlk İmparatorluk döneminde princeps, başarılı bir komutanı evlat edinir ve ölür. Komutan “Evlat edinildiğime göre makam hukuken bana geçti” der.",
+   "s": "Komutan haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklı değildir. Princeps’in evlat edinmesi halef bakımından anlam taşımaz. [[Yeni princeps’i bu dönem boyunca halk meclisi seçer]]; komutan ancak meclisin oyuyla başa geçebilir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: meclisler seçim yetkisini Augustus’tan sonra yitirdi; sorun, halefiyet kuralının hiç olmamasıdır."
+    },
+    {
+     "x": "Haklı değildir. Bu dönemde makamın kime geçeceğini gösteren bir halefiyet kuralı yoktur. Evlat edinme, princeps’in kimi istediğini gösterir ama bağlayıcı değildir.",
+     "d": true,
+     "n": "Evlat edinmenin anlamını ve halefiyet kuralının yokluğunu birlikte yazıyor."
+    },
+    {
+     "x": "Haklıdır. Principatus’ta baştaki kişi ömür boyu görevdedir ve halefini evlat edinerek gösterir. [[Evlat edinme makamı hukuken geçirir]]; başka bir işleme gerek kalmaz.",
+     "d": false,
+     "n": "Evlat edinme yalnız işarettir, bağlayıcı değildir."
+    }
+   ]
   }
  ],
  "kartlar": [

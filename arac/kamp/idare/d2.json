@@ -1392,6 +1392,84 @@
      "n": "Yer bakımından yerinden yönetim sınırlı sayıdadır: il özel idaresi, belediye, büyükşehir belediyesi, köy."
     }
    ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Bakanlık ve özerk kurum",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Bir Bakanlık, TRT'nin personel yönergesini beğenmez ve “kurumunuz emrimiz altındadır” diyerek yönergeyi kendisi kaldırır. Hiçbir kanunda Bakanlığa bu yönergeyi kaldırma yetkisi verilmemiştir.",
+   "s": "Kaldırma işlemi hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Uygun değildir. TRT [[bir mahalli idaredir]] ve kendi halkının seçtiği organlarca yönetilir. Bakanlığın mahalli idare üzerindeki yetkisi kanunda yazanla sınırlıdır, burada böyle bir yetki yoktur.",
+     "d": false,
+     "n": "Sonuç doğru, nitelendirme yanlış: TRT yer değil hizmet bakımından yerinden yönetim kuruluşudur."
+    },
+    {
+     "x": "Uygundur. TRT merkezin bir kamu hizmetini yürütür, bu yüzden [[Bakanlığın hiyerarşisi içindedir]]. Hiyerarşik üst astının düzenlemesini kaldırabilir, bunun için ayrıca kanun hükmü aranmaz.",
+     "d": false,
+     "n": "TRT'nin ayrı tüzel kişiliği vardır; aradaki bağ hiyerarşi değil vesayettir."
+    },
+    {
+     "x": "Uygun değildir. TRT hizmet bakımından yerinden yönetim kuruluşudur ve ayrı tüzel kişidir. Merkezle bağı idari vesayettir; vesayet istisnaidir, kanunda yazmayan kaldırma yetkisi kullanılamaz.",
+     "d": true,
+     "n": "Yeri, bağı ve vesayetin kanuni dayanak istediğini sırayla yazdığı için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Valinin kararını merkez değiştirirse",
+   "b": "b2",
+   "zor": 2,
+   "olay": "Vali, merkeze danışmadan ildeki kamu kurumlarının mesai saatini geçici olarak değiştirir. Yetkili Bakanlık kararı yerinde bulmayıp düzeltir. Vali “Anayasa illere yetki genişliği tanıdı, merkez kararıma karışamaz” der.",
+   "s": "Vali haklı mı?",
+   "c": [
+    {
+     "x": "Haklı değildir. Vali mesai saatini Bakanlığa sormadan değiştirebilirdi, ama bunu merkez adına yaptı. İl ayrı bir tüzel kişi değildir; Bakanlık hiyerarşik üst sıfatıyla saatleri düzeltebilir.",
+     "d": true,
+     "n": "Yetki genişliğinin hiyerarşiyi kaldırmadığını gösterdiği için tam puan."
+    },
+    {
+     "x": "Haklıdır. Yetki genişliği, [[valiye merkezden bağımsız, kendi adına karar alma yetkisi verir]]. Merkez bu kararı ancak kanunda açıkça yazan bir vesayet yetkisi varsa denetleyebilir.",
+     "d": false,
+     "n": "Kendi adına karar almak yerinden yönetimin özelliğidir; vali merkez adına davranır."
+    },
+    {
+     "x": "Haklı değildir. Vali kararı almadan önce [[Bakanlığın iznini almak zorundaydı]]; izinsiz alınan karar baştan yetkisizdir. Bakanlık da bu yetkisizliği gidermek için kararı düzeltmiştir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: yetki genişliğinin anlamı merkeze danışmadan karar alabilmektir."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İlçenin kaldırılması",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Nüfusu azalan bir ilçe, Cumhurbaşkanlığı kararnamesiyle kaldırılır ve komşu ilçeye katılır. Gerekçede “bakanlıklar kararnameyle kurulup kaldırılabildiğine göre ilçeler de kaldırılabilir” yazar.",
+   "s": "İşlem hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Uygundur. Anayasa idari teşkilatı düzenleme işini yürütmeye bırakmıştır; [[bakanlıklar gibi il ve ilçeler de kararnameyle kurulur ve kaldırılır]]. Nüfusun azalması da yeterli bir sebeptir.",
+     "d": false,
+     "n": "Kararnameyle düzenlenebilen bakanlık teşkilatıdır; il ve ilçenin kurulması, kaldırılması kanunla olur."
+    },
+    {
+     "x": "Uygun değildir. İlçe merkezin taşra teşkilatına ait bir mülki birimdir; kurulması da kaldırılması da kanunla olur. Bakanlıkların kararnameyle düzenlenmesi ilçeler için örnek alınamaz.",
+     "d": true,
+     "n": "İlçenin yerini ve kanun şartını doğru yazıp bakanlık benzetmesini çürüttüğü için tam puan."
+    },
+    {
+     "x": "Uygun değildir. İlçe, [[seçimle gelen organları olan ayrı bir kamu tüzel kişisidir]]. Yerinden yönetim kuruluşu olduğundan merkez onu kararnameyle kaldıramaz, bunun için kanun çıkarılması gerekir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: ilçe mahalli idare değil, merkezin taşradaki mülki birimidir."
+    }
+   ]
   }
  ],
  "kartlar": [

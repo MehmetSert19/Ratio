@@ -488,7 +488,7 @@
     {
      "m": "AY 124",
      "b": "Yönetmelik",
-     "x": "İdareler görev alanlarını ilgilendiren kanunların uygulanmasını sağlamak için ve onlara aykırı olmamak şartıyla yönetmelik çıkarır."
+     "x": "Cumhurbaşkanı, bakanlıklar ve kamu tüzel kişileri, görev alanlarını ilgilendiren kanunların ve CBK'ların uygulanmasını sağlamak için ve onlara aykırı olmamak şartıyla yönetmelik çıkarır."
     },
     {
      "m": "5393 m. 18/1-m",
@@ -1770,6 +1770,84 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Süreli vesayet onayı",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Kanun, belediye meclisinin borçlanma kararını Bakanlığın onayına bağlar ve onay için 30 gün süre koyar; sürenin geçmesine ya da kararın değiştirilmesine dair başka hüküm yoktur. Bakanlık 45 gün susar, sonra tutarı yarıya indirip “bu hâliyle onayladım” der.",
+   "s": "Borçlanma kararının durumu nedir?",
+   "c": [
+    {
+     "x": "Karar ilk hâliyle yürürlüktedir. Çünkü [[belediye özerk olduğundan merkez onun kararlarını hiçbir şekilde onaya bağlayamaz]]. Bakanlığın 45. gündeki yazısı da bu nedenle sonuç doğurmaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kanun açıkça öngörürse onay bir vesayet yetkisidir; belirleyici olan sürenin geçmesidir."
+    },
+    {
+     "x": "Karar ilk hâliyle yürürlüktedir. Onay bir vesayet yetkisidir, ama 30 günlük süre aksine hüküm olmadan geçmiştir. Kanun yetki vermediği için Bakanlık tutarı kendisi de değiştiremez.",
+     "d": true,
+     "n": "Sürenin geçmesini ve vesayet makamının kural olarak değiştirme yetkisi olmamasını birlikte yazdığı için tam puan."
+    },
+    {
+     "x": "Karar yarı tutarla yürürlüktedir. Bakanlık vesayet makamıdır ve [[onay yetkisi, kararı uygun gördüğü biçimde değiştirmeyi de kendiliğinden içerir]]. Sürenin geçmesi yalnız bir gecikmedir.",
+     "d": false,
+     "n": "Vesayet makamı işlemi kural olarak değiştiremez; değiştirerek onaylama için kanun hükmü gerekir."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Üstün yerindelik denetimi",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir bakanlığın ilçe müdürü, kurs merkezini ilçenin doğusunda açmaya karar verir. Karar kanuna uygundur. Aynı bakanlığın il müdürü “batıda açılması daha isabetli” diyerek kararı kaldırır. Kanunda il müdürüne bu konuda ayrıca yetki veren bir hüküm yoktur.",
+   "s": "İl müdürü kararı kaldırabilir mi?",
+   "c": [
+    {
+     "x": "Kaldırabilir. İkisi aynı tüzel kişi içinde ast ve üsttür; aradaki bağ hiyerarşidir. Bu yetki genel olduğundan kanunda ayrıca yazması gerekmez ve yerindelik denetimini de kapsar.",
+     "d": true,
+     "n": "Hiyerarşinin hem kanunda ayrıca yazmadığını hem yerindeliği kapsadığını söylediği için tam puan."
+    },
+    {
+     "x": "Kaldıramaz. Karar kanuna uygundur ve üst makam [[astının işlemini yalnız hukuka aykırılık nedeniyle kaldırabilir]]. Yer seçimi ilçe müdürünün takdirindedir, bu takdir üstü de bağlar.",
+     "d": false,
+     "n": "Hiyerarşik denetim hukukilikle sınırlı değildir; yerindelik denetimi yapamayan yargıdır."
+    },
+    {
+     "x": "Kaldırabilir. İl müdürü ilçe müdürlüğü üzerinde [[idari vesayet yetkisine sahiptir]]. Vesayet, merkezin idarenin bütünlüğünü sağlamasına yarar ve alt birimin kararını kaldırmayı da içerir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: tek tüzel kişi içinde vesayet olmaz, bağ hiyerarşidir."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · OHAL kararnamesinin akıbeti",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Olağanüstü hâlde, hâlin gerekli kıldığı bir konuda, ölçülü bir süre için toplantıları sınırlayan bir kararname çıkarılır. Resmî Gazete'de yayımlanır ve aynı gün Meclise sunulur. Dört ay geçer, Meclis kararnameyi görüşüp karara bağlamaz.",
+   "s": "Dördüncü ayın sonunda kararname yürürlükte midir?",
+   "c": [
+    {
+     "x": "Yürürlükte değildir. Çünkü [[kararnameyle temel haklara hiçbir dönemde dokunulamaz]]; toplantı hakkını sınırladığı için baştan geçersizdi. Meclisin susması sonucu değiştirmez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: 104/17'deki hak yasağı OHAL kararnamesini bağlamaz; onu kaldıran üç aylık sürenin dolmasıdır."
+    },
+    {
+     "x": "Yürürlüktedir. Aynı gün Meclise sunulması yeterlidir; [[Meclis açıkça reddetmedikçe kararname OHAL boyunca uygulanır]]. Konusu da olağanüstü hâlin gerektirdiği bir konudur.",
+     "d": false,
+     "n": "Meclisin susması kararnameyi ayakta tutmaz; üç ayda karara bağlanmayan kararname kendiliğinden kalkar."
+    },
+    {
+     "x": "Yürürlükte değildir. OHAL kararnamesi toplantı hakkını sınırlayabilir, konu sorunu yoktur. Ama üç ay içinde Mecliste görüşülüp karara bağlanmadığı için kendiliğinden kalkmıştır.",
+     "d": true,
+     "n": "Konu yönünden geçerliliği ve AY 119'daki üç aylık süreyi ayırdığı için tam puan."
+    }
+   ]
   }
  ],
  "kartlar": [

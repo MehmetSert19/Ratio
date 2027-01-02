@@ -1100,6 +1100,84 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Praetor kendi beyannamesine uymuyor",
+   "b": "b5",
+   "zor": 3,
+   "olay": "MÖ 60’ta bir praetor, beyannamesinde belli bir durumda dava vereceğini ilan eder. Aynı yıl (A) tam bu durumla gelir. Praetor onunla arası kötü olduğu için davayı vermez.",
+   "s": "Praetor beyannamesinden bu şekilde ayrılabilir mi?",
+   "c": [
+    {
+     "x": "Ayrılamaz. Praetorun beyannamesi [[halk meclisinin oyladığı bir kanundur]] ve kanun herkes gibi praetoru da bağlar. Bu yüzden (A)’ya ilan ettiği davayı vermek zorundadır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: beyanname kanun değildir, praetor kanun koyamaz; onu bağlayan Lex Cornelia’dır."
+    },
+    {
+     "x": "Ayrılabilir. Praetor iurisdictio sahibidir; dava verebilir ya da vermeyebilir. [[Beyanname yalnız bir program olduğundan kendisini bağlamaz]], (A) ertesi yılın praetorunu bekler.",
+     "d": false,
+     "n": "MÖ 67 tarihli Lex Cornelia’dan sonra praetor kendi beyannamesiyle bağlıdır."
+    },
+    {
+     "x": "Ayrılamaz. Praetorun dava verme ya da vermeme yetkisi vardır; ama MÖ 67 tarihli Lex Cornelia de iurisdictione onu kendi beyannamesiyle bağlar. (A)’ya davayı vermelidir.",
+     "d": true,
+     "n": "Bağlılığın kaynağını ve olayın bu kanundan sonra geçtiğini görüyor."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Lex Aebutia’dan sonra eski usul",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Lex Aebutia yeni çıkmıştır. Roma vatandaşı (A), yine Roma vatandaşı (B)’ye karşı legis actio ile dava açar. (B) “Bu usul artık yok, yalnız formula var” diye itiraz eder.",
+   "s": "(B)’nin itirazı yerinde midir?",
+   "c": [
+    {
+     "x": "Yerinde değildir. Lex Aebutia formula usulünü kanunileştirdi, ama legis actio’ları kaldırmadı. İki usul vatandaşlar arasında yan yana uygulandı; (A) eski yolu seçebilir.",
+     "d": true,
+     "n": "Kanunun neyi getirdiğini ve neyi kaldırmadığını ayırıyor."
+    },
+    {
+     "x": "Yerinde değildir. Lex Aebutia’dan sonra da [[formula usulü yalnız yabancıların davalarında uygulanır]]. İki taraf da Roma vatandaşı olduğu için tek yol legis actio’dur ve (A) doğru usulü seçmiştir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: formula usulü bu kanunla vatandaşlar arasında da uygulandı."
+    },
+    {
+     "x": "Yerindedir. Lex Aebutia, çok şekilci olan eski usulün yerine formula usulünü koydu. [[Kanunla birlikte legis actio’lar yürürlükten kalktı]]; (A) davasını formula ile açmalıdır.",
+     "d": false,
+     "n": "Legis actio’lar kaldırılmadı, formula onların yanına geldi."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Köydeki ekmek geleneği",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Eski hukuk devrinde bir köyün halkı, kuşaklardır hasat sonunda komşusuna ekmek götürür. Kimse bunu zorunlu saymaz; götürmeyene de hiçbir şey yapılmaz.",
+   "s": "Bu uygulama mores maiorum anlamında bir hukuk kuralı mıdır?",
+   "c": [
+    {
+     "x": "Hukuk kuralıdır. Mores maiorum ataların âdetidir ve eski hukuk devrinin başlıca kaynağıdır. [[Kuşaklar boyu tekrarlanan uygulama kendiliğinden bağlayıcı olur]]; burada tekrar açıkça vardır.",
+     "d": false,
+     "n": "Tekrar üç şarttan yalnız biridir; zorunluluk fikri ve müeyyide eksik."
+    },
+    {
+     "x": "Hukuk kuralı değildir. Uzun süreli tekrar vardır, ama yetmez. Uygulamanın zorunlu olduğu fikri ve aykırı davranana bir müeyyide de aranır; olayda bu ikisi yoktur.",
+     "d": true,
+     "n": "Üç şartı sayıyor ve hangilerinin eksik olduğunu olaydan gösteriyor."
+    },
+    {
+     "x": "Hukuk kuralı değildir. Eski hukuk devrinde [[bir âdet ancak 12 Levha’ya yazılınca hukuk kuralı olur]]. Ekmek götürme geleneği levhalarda yer almadığı için yalnız bir nezaket olarak kalır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: örf ve âdet yazılı olmadan da kaynaktır; eksik olan zorunluluk fikri ve müeyyidedir."
+    }
+   ]
   }
  ],
  "kartlar": [

@@ -1928,6 +1928,84 @@
     "(B), yararlı gider olan boyanın bedelini isteyebilir.",
     "Kılıfın karşılığı önerilmezse (B), zararsızca ayrılıyorsa kılıfı söküp alabilir."
    ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Eski borcun ödenmesi",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(A)'nın (B)'ye olan borcu zamanaşımına uğramıştır. Bunu bilmeyen (A), hâlâ dava edilebileceğini sanıp borcu kendi isteğiyle öder. Bir ay sonra sürenin dolmuş olduğunu öğrenir ve parasını sebepsiz zenginleşmeye dayanarak geri ister.",
+   "s": "(A) parasını geri alabilir mi?",
+   "c": [
+    {
+     "x": "Alabilir. (A), dava edilebileceğini sanarak ödemiştir. [[Zamanaşımı dolunca borç sona erdiği için]] borçlanılmamış bir edim ifa edilmiştir; yanılmasını ispatlayan (A), TBK 78/1'e göre parasını geri ister.",
+     "d": false,
+     "n": "Zamanaşımı borcu sona erdirmez, yalnız def'i hakkı verir; 78/2 iadeyi kapatır."
+    },
+    {
+     "x": "Alamaz. Süreyi araştırmadan ödeyen (A) kendi dikkatsizliğiyle yanılmıştır. [[Kusurlu yanılma, ödenenin geri istenmesine engeldir]]; sürenin dolduğunu araştırmış olsaydı parayı geri alabilirdi.",
+     "d": false,
+     "n": "Sonuç doğru ama kusurlu yanılma iadeye engel değildir; engel TBK 78/2'dir."
+    },
+    {
+     "x": "Alamaz. Zamanaşımı borcu ortadan kaldırmaz, borçluya yalnız ödemekten kaçınma imkânı verir. Var olan bir borç ödenmiştir; (A)'nın süreyi bilmemesi sonucu değiştirmez (TBK 78/2).",
+     "d": true,
+     "n": "Zamanaşımının etkisi ve özel iade yasağı doğru."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kiraya giden yanlış havale",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(A)'nın yanlış havalesiyle (B)'nin hesabına 15.000 TL gelir. (B) bunu beklediği bir ödeme sanmakta haklıdır. Parayla, zaten ödemek zorunda olduğu o ayın ev kirasını öder; kendi birikimine bu sayede dokunmaz. Sonra (A) parayı ister.",
+   "s": "(B), “iyiniyetliydim, para elimden çıktı” diyerek iadeden kurtulur mu?",
+   "c": [
+    {
+     "x": "Kurtulmaz. (B) iyiniyetlidir ve yalnız elinde kalanla sorumludur. Ancak parayla kaçınılmaz bir gideri karşılayıp kendi parasını korumuştur; masraftan kurtulduğu için zenginleşmesi sürer.",
+     "d": true,
+     "n": "İyiniyet kabul edilmiş, zenginleşmenin hâlâ sürdüğü gösterilmiş."
+    },
+    {
+     "x": "Kurtulur. TBK 79/1'e göre iyiniyetli kişi yalnız geri isteme anında elinde kalanı verir. [[Para hesaptan çıktığı anda zenginleşme de biter]]; neye harcandığı önemli olmadığı için (B) bir şey ödemez.",
+     "d": false,
+     "n": "İhtiyaca harcanan para masraftan kurtarır; zenginleşme bitmiş sayılmaz."
+    },
+    {
+     "x": "Kurtulmaz. Hesabına gelen paranın kaynağını sormadan harcadığı için [[(B) kötüniyetli sayılır]] ve TBK 79/2'ye göre paranın tamamını verir. İyiniyetli olsaydı, kiraya harcanan parayı ödemezdi.",
+     "d": false,
+     "n": "Sonuç doğru ama (B) iyiniyetlidir; iade borcu masraftan kurtulmasından doğar."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Vitrin kırdırma parası",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Esnaf (A), rakibinin vitrinini gece kırması için (B)'ye 30.000 TL verir. (B) parayı alır, sonra vazgeçer ve hiçbir şey yapmaz. (A), “iş yapılmadı, anlaşma da zaten geçersiz” diyerek parasını geri ister.",
+   "s": "(A) parasını geri alabilir mi?",
+   "c": [
+    {
+     "x": "Alabilir. Suç işleme anlaşması TBK 27'ye göre kesin hükümsüzdür. [[Hükümsüz sözleşmeye dayanarak verilen her şey geri istenir]]; (B) işi de yapmadığına göre 30.000 TL'yi elinde tutması için bir sebep yoktur.",
+     "d": false,
+     "n": "Sözleşmenin batıl olması yetmez; verenin amacı aykırıysa TBK 81 iadeyi engeller."
+    },
+    {
+     "x": "Alamaz. Para, hukuka aykırı bir sonucun gerçekleşmesi için verilmiştir; böyle verilen geri istenemez (TBK 81). Vitrinin kırılmamış olması sonucu değiştirmez. Hâkim paranın Devlete mal edilmesine karar verebilir.",
+     "d": true,
+     "n": "Verenin amacı, iade yasağı ve hâkimin yetkisi tam."
+    },
+    {
+     "x": "Alamaz. Anlaşma geçersiz olsa da (A) parayı kendi isteğiyle vermiştir. [[Parası geri istenemeyeceği için (B)'nin 30.000 TL'yi her durumda elinde tutma hakkı doğar]]; hâkimin bu konuda yapabileceği bir şey yoktur.",
+     "d": false,
+     "n": "İade olmaz ama engel TBK 81'dir ve hâkim parayı Devlete mal edebilir."
+    }
+   ]
   }
  ],
  "kartlar": [

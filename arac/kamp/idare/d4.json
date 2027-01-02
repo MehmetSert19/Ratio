@@ -1457,6 +1457,110 @@
     }
    ],
    "tip": "hata"
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İstisnai memurluk ve liyakat",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Bir kurum, istisnai memur kadrosuna sınav yapmadan dışarıdan (A)'yı atar. (A) görevin gerektirdiği niteliklerin hiçbirini taşımaz; kurum bunu bilir ve “istisnai memurlukta hiçbir ölçüt aranmaz” der.",
+   "s": "Kurumun savunması yerinde mi?",
+   "c": [
+    {
+     "x": "Yerinde değildir. İstisnai memurluk da memurluktur ve [[her memur gibi istisnai memur da yarışma sınavıyla alınmak zorundadır]]. Sınav yapılmadığı için atama baştan hukuka aykırıdır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: istisnai memur sınavsız atanabilir; sorun liyakatin yok sayılmasıdır."
+    },
+    {
+     "x": "Yerinde değildir. İstisnai memur sınava, kademe ve derece hükümlerine bağlı olmadan atanabilir. Ama yine memurdur ve liyakat zorunludur; görevin niteliklerini taşımayan kişi atanamaz.",
+     "d": true,
+     "n": "İstisnanın sınırını (sınav, kademe, derece) ve liyakatin sürdüğünü ayırdığı için tam puan."
+    },
+    {
+     "x": "Yerindedir. İstisnai memur dışarıdan ve yüksek dereceden atanabilir. Bu kadrolarda [[liyakat ilkesi uygulanmaz]], seçim tümüyle atayan makamın takdirine bırakılmıştır; nitelik eksikliği sonucu etkilemez.",
+     "d": false,
+     "n": "İstisna sınav ve ilerleme hükümlerindedir; liyakat istisnai memurda da aranır."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Eski fiil, yeni soruşturma",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Amir, bir memurun 26 ay önce kınamayı gerektiren bir fiil işlediğini bugün öğrenir. On gün sonra soruşturma başlatır, savunma için 8 gün verir ve soruşturma bitince 15 gün içinde kınama cezası verir.",
+   "s": "Ceza süre yönünden hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Uygundur. Süreler [[öğrenme gününden hesaplanır]]: soruşturma bir ay içinde başlamış, savunma için yedi günden fazla verilmiş, ceza on beş gün içinde çıkmıştır. Fiilin eski olması önem taşımaz.",
+     "d": false,
+     "n": "Bir aylık süre öğrenmeden, iki yıllık ceza verme süresi ise fiilden işler."
+    },
+    {
+     "x": "Uygun değildir. Amir soruşturmayı öğrendiği gün başlatmalıydı; [[on gün beklemekle soruşturma süresini kaçırmıştır]]. Savunma süresi ve cezanın verildiği tarih ise kurallara uygundur.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kınamada soruşturmaya öğrenmeden itibaren bir ay içinde başlanabilir."
+    },
+    {
+     "x": "Uygun değildir. Soruşturmaya bir ay içinde başlanmış, savunma süresi de yeterli verilmiştir. Ancak fiilin üzerinden iki yıl geçtiği için ceza verme yetkisi, soruşturma açılmadan düşmüştür.",
+     "d": true,
+     "n": "Öğrenmeden işleyen süre ile fiilden işleyen iki yıllık süreyi ayırdığı için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Fiilin hiç olmadığını saptayan beraat",
+   "b": "b7",
+   "zor": 2,
+   "olay": "(A), kurum kasasından para aldığı gerekçesiyle memurluktan çıkarılır. Ceza mahkemesi kamera ve kasa kayıtlarını inceler, paranın hiç eksilmediğini saptar ve fiil gerçekleşmediği için beraat kararı verir. İdare “iki süreç bağımsızdır” der.",
+   "s": "Beraat disiplin cezasını etkiler mi?",
+   "c": [
+    {
+     "x": "Etkiler. Ceza yargılamasında [[verilen her beraat kararı, gerekçesi ne olursa olsun disiplin makamını bağlar]]. Mahkeme (A)'yı beraat ettirdiğine göre çıkarma cezasının dayanağı kalmamıştır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: delil yetersizliğinden beraat bağlamaz; bağlayan, fiilin olmadığını saptayan beraattir."
+    },
+    {
+     "x": "Etkiler. Soruşturmalar kural olarak bağımsızdır, ama mahkeme fiilin hiç gerçekleşmediğini saptamıştır. Esastan verilen bu beraat disiplin makamını bağlar ve cezanın dayanağını kaldırır.",
+     "d": true,
+     "n": "Bağımsızlık kuralını ve esastan beraat istisnasını birlikte yazdığı için tam puan."
+    },
+    {
+     "x": "Etkilemez. Disiplin ve ceza soruşturması birbirinden bağımsızdır. [[Ceza mahkemesinin kararı hiçbir durumda disiplin cezasına tesir etmez]], idare fiili kendi delilleriyle değerlendirir.",
+     "d": false,
+     "n": "Bağımsızlığın istisnası vardır: fiilin gerçekleşmediğini saptayan beraat bağlar."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kurulun kendi cezası",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Arşiv görevlisi (A)'nın önemli bir dosyayı kaybettiği ileri sürülür. Amir, kademe ilerlemesinin durdurulmasını önerir. Disiplin kurulu savunmayı okur, öneriyi ağır bulup reddeder ve aynı toplantıda (A)'ya kınama verir.",
+   "s": "Kurulun verdiği kınama hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Uygun değildir. Kurul önüne gelen öneriyi ya benimser ya geri çevirir; daha hafif de olsa yeni bir ceza seçemez. Kınamayı, retten sonraki 15 gün içinde amirin kendisi verebilirdi.",
+     "d": true,
+     "n": "Kurulun yetki sınırını ve retten sonraki yolu birlikte gösterdiği için tam puan."
+    },
+    {
+     "x": "Uygundur. Kurul savunmayı ve dosyayı incelemiştir. [[Teklif edilen cezadan daha hafif bir cezayı kendisi verebilir]], çünkü çoğu yapmaya yetkili olan azını da yapar ve bu memurun lehinedir.",
+     "d": false,
+     "n": "Kurul ayrı bir ceza belirleyemez; yetkisi kabul ya da retten ibarettir."
+    },
+    {
+     "x": "Uygun değildir. Kınama cezasını [[yalnız yüksek disiplin kurulu verebilir]]; disiplin kurulu dosyayı oraya göndermeliydi. Kurulun teklifi reddetmesinde ise hukuka aykırı bir yön bulunmamaktadır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kınamayı disiplin amiri verir; yüksek disiplin kurulu memurluktan çıkarmaya bakar."
+    }
+   ]
   }
  ],
  "kartlar": [

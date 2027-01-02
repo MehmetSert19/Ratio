@@ -1198,6 +1198,110 @@
      "n": "278'in faili herkestir; kamu görevlisi için ayrıca 279 vardır."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Sertifikalı yolcu",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(Y), trende hiç tanımadığı (H)'nin kalp krizi geçirip yere yığıldığını görür. (Y)'nin ilk yardım sertifikası vardır, ama trende görevli değildir. Ölümü kabullenerek hiçbir şey yapmaz, kimseye haber vermez. Bu yüzden (H) ölür.",
+   "s": "(Y) hangi hükümden sorumludur?",
+   "c": [
+    {
+     "x": "TCK 98/2'den sorumludur. Sertifika kanundan ya da sözleşmeden doğan bir yükümlülük yaratmaz; (Y) garantör değildir. Ölümü kabullenmesi de onu TCK 83'e taşımaz, herkes gibi 98'de kalır.",
+     "d": true,
+     "n": "Garantörlüğün bulunmadığını ve kabullenmenin maddeyi değiştirmediğini yazdığı için tam puan."
+    },
+    {
+     "x": "TCK 83'ten sorumludur. [[İlk yardım sertifikası onu garantör yapar]], çünkü ne yapacağını bilen kişiden müdahale beklenir. Ölümü de kabullendiğine göre ihmali davranışla öldürme oluşur.",
+     "d": false,
+     "n": "Garantörlük kanun, sözleşme ya da önceki tehlikeli davranıştan doğar; sertifika bunlardan değildir."
+    },
+    {
+     "x": "TCK 98/2'den sorumludur. (Y) sertifikası nedeniyle garantördür, ancak [[garantör ölümü doğrudan istememişse 83 değil 98 uygulanır]]. Kabullenme öldürme kastı için yeterli değildir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: (Y) garantör değildir; garantör olsaydı olası kast 83 için yeterdi."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kurtarılamayacak çocuk",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Baba (B), küçük çocuğunun böcek ilacı içtiğini görür, ölmesini isteyerek hastaneye götürmez. Çocuk ölür. Bilirkişi, hemen götürülseydi bile çocuğun büyük olasılıkla kurtarılamayacağını saptar.",
+   "s": "(B), tamamlanmış ihmali öldürmeden (TCK 83) sorumlu tutulabilir mi?",
+   "c": [
+    {
+     "x": "Tutulabilir. Baba velayet nedeniyle garantördür ve ölümü istemiştir. [[Garantörlük ile kast varsa yapılmayan yardımın ölümü önleyip önlemeyeceği araştırılmaz]], ihmal icraya eşdeğer sayılır.",
+     "d": false,
+     "n": "Varsayımsal nedensellik de şarttır: beklenen hareket ölümü büyük olasılıkla önleyecek olmalıydı."
+    },
+    {
+     "x": "Tutulamaz. Çocuğu zehirleyen (B) olmadığı için [[babanın garantörlüğünden söz edilemez]]. Garantörlük ancak tehlikeyi kendisi yaratan kişide doğar; (B) olsa olsa yardım etmemekten sorumludur.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: baba velayet nedeniyle garantördür; eksik olan varsayımsal nedenselliktir."
+    },
+    {
+     "x": "Tutulamaz. (B) velayet nedeniyle garantördür ve kastı da vardır. Ama beklenen hareket yapılsaydı ölüm büyük olasılıkla önlenmeyecekti; varsayımsal nedensellik şartı gerçekleşmemiştir.",
+     "d": true,
+     "n": "Garantörlük ve kastı kabul edip eksik şartı doğru gösterdiği için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Haksız itme ve terk",
+   "b": "b4",
+   "zor": 3,
+   "olay": "(A), park yeri tartışmasında kendisine saldırmayan (B)'yi haksız yere iter. (B) düşüp başını vurur, bilincini yitirir ama yaşar. (A) öleceğini öngörür, “ölürse ölsün” diyerek gider. Ambulans çağrılsaydı (B) büyük olasılıkla kurtulacaktı; ölür.",
+   "s": "(A)'nın terk sonrasındaki sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "TCK 98/2'den sorumludur. (A) ile (B) arasında [[kanundan ya da sözleşmeden doğan bir yükümlülük bulunmadığı için garantörlük yoktur]]. Herkes gibi yardım ve bildirim yükümlülüğünü ihlal etmiş, bu yüzden ölüm gerçekleşmiştir.",
+     "d": false,
+     "n": "Garantörlüğün üçüncü kaynağı unutulmuş: önceki haksız ve tehlikeli davranış (83/2-b)."
+    },
+    {
+     "x": "TCK 83'ten, olası kastla sorumludur. Haksız itmesi (B)'nin hayatını tehlikeye sokmuş, (A)'yı garantör yapmıştır. Ölümü öngörüp kabullenmiştir ve çağrılacak ambulans ölümü büyük olasılıkla önleyecekti.",
+     "d": true,
+     "n": "Önceki haksız davranışı, olası kastı ve varsayımsal nedenselliği birlikte kurduğu için tam puan."
+    },
+    {
+     "x": "TCK 83'ten, olası kastla sorumludur. Çünkü [[yaralı bir kişiyi gören herkes onun hayatı için garantör olur]] ve (A) ölümü kabullenmiştir. Tartışmayı kimin başlattığı, itmenin haksız olup olmadığı ise önemsizdir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: herkes garantör değildir; (A)'yı garantör yapan önceki haksız davranışıdır."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Bakıcının seyrettiği yanık",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Sözleşmeyle yatalak (Y)'ye bakan (B), (Y)'nin elinin kızgın sobaya değmek üzere olduğunu görür. Kolayca çekebilecekken yaralanmasını istediği için seyreder. (Y)'nin eli yanar, hayati tehlikesi yoktur.",
+   "s": "(B)'nin sorumluluğu nedir?",
+   "c": [
+    {
+     "x": "Kasten yaralamadan sorumludur, ama bu [[gerçek ihmali suçtur]]. Kanun yardım etmemeyi doğrudan yasakladığından (B)'nin bakıcı olması aranmaz; odadaki herhangi biri de aynı suçtan cezalandırılırdı.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: TCK 88 görünüşte ihmali suçtur ve yalnız garantör işleyebilir."
+    },
+    {
+     "x": "Yalnız TCK 98'den sorumludur. (B) hiçbir hareket yapmamıştır ve [[kasten yaralama yalnız icrai davranışla işlenebilir]]. Bakıcılık sözleşmesine aykırılığın ise ancak tazminat bakımından sonucu olur.",
+     "d": false,
+     "n": "Kanun yaralamanın ihmalle işlenmesini açıkça öngörür (TCK 88)."
+    },
+    {
+     "x": "İhmali davranışla kasten yaralamadan (TCK 88) sorumludur. Sözleşme nedeniyle garantördür, yaralanmayı önleyebilecekken bilerek önlememiştir. Kanun bu suçun ihmalle işlenmesini kabul eder.",
+     "d": true,
+     "n": "Garantörlüğü, kastı ve kanunun bu suçta ihmali kabul ettiğini yazdığı için tam puan."
+    }
+   ]
   }
  ],
  "kartlar": [

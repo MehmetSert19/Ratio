@@ -1597,6 +1597,58 @@
      "n": "Peculium haksız fiilde değil, sözleşme borcunda ölçüdür."
     }
    ]
+  },
+  {
+   "id": "t20",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Babası sağ olan consul",
+   "b": "b8",
+   "zor": 2,
+   "olay": "Decimus 45 yaşındadır ve consul seçilmiştir. Babası hayattadır, Decimus hâkimiyetten çıkarılmamıştır. Aile dükkânının kazancıyla bir tarla alır ve “Tarla benim” der.",
+   "s": "Tarla kimin olur?",
+   "c": [
+    {
+     "x": "Tarla Decimus’un olur. Babası hayatta olsa da yaşı ve görevi önemlidir: [[consul seçilen kişi sui iuris sayılır]] ve kendi malvarlığı olur. Baba tarla üzerinde hak ileri süremez.",
+     "d": false,
+     "n": "Yaş ve makam aile durumunu değiştirmez; Decimus alieni iuris kalır."
+    },
+    {
+     "x": "Tarla babasının olur. Decimus hâkimiyet altındadır ve aile evladının malvarlığı yoktur. Aslında [[alieni iuris olduğu için consul de seçilemezdi]]; kamu hakları da babasına aittir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: aile evladının kamu hakları tamdır, consul olabilir."
+    },
+    {
+     "x": "Tarla babasının olur. Decimus alieni iuris’tir; kazandığı, pater familias’ındır. Consul olması bunu değiştirmez: kamu hakları tamdır, ama özel hukukta malvarlığı yoktur.",
+     "d": true,
+     "n": "Kamu hakları ile malvarlığını ayırıyor."
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Esarette ölenin vasiyeti",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Roma vatandaşı Quintus vasiyetname yapar, sonra savaşta esir düşer ve Roma’ya dönemeden ölür. Kardeşi “Köle olarak öldü, vasiyetnamesi hükümsüz” der.",
+   "s": "Vasiyetname geçerli midir?",
+   "c": [
+    {
+     "x": "Geçerlidir. Esir düşen kişi hürriyetini yitirir, ama [[ius postliminii sayesinde ölünce bütün haklarına kavuşur]]. Quintus’un vasiyetnamesi de bu kuralla yeniden geçerlilik kazanır.",
+     "d": false,
+     "n": "Sonuç doğru, kurum yanlış: ius postliminii esaretten dönenler içindir; Quintus dönmedi."
+    },
+    {
+     "x": "Geçerlidir. Esaret hürriyeti götürür, ama fictio legis Corneliae’ye göre esarette ölen, esir düştüğü anda hür olarak ölmüş sayılır. Vasiyetnamesi bu yüzden ayakta kalır.",
+     "d": true,
+     "n": "Dönen ile dönemeyeni ayırıp doğru kurumu kullanıyor."
+    },
+    {
+     "x": "Geçersizdir. Esaret capitis deminutio maxima’dır; kişi hürriyetini ve bütün statuslarını yitirir. [[Köle olarak ölenin önceden yaptığı vasiyetname de düşer]], kardeşi haklıdır.",
+     "d": false,
+     "n": "Roma bu sonucu bir varsayımla önledi: esir düştüğü anda hür ölmüş sayılır."
+    }
+   ]
   }
  ],
  "kartlar": [

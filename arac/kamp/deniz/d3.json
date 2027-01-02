@@ -1392,6 +1392,84 @@
      "n": "Kararın ölçütünü ve olaya uygulanışını doğru verdi."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Hafif itişme ve konsolosun itirazı",
+   "b": "b1",
+   "zor": 3,
+   "olay": "A limanındaki B bayraklı yük gemisinde iki tayfa itişir; yaralanan yoktur, liman huzuru bozulmaz. A savcısı yine de soruşturma açar. B konsolosu “Örf ve adet hukuku bunu yasaklar” der.",
+   "s": "Konsolosun itirazı hukuken yerinde midir?",
+   "c": [
+    {
+     "x": "Yerinde değildir. A, [[BMDHS m.27/1’deki istisnalardan birine dayanarak]] soruşturma açabilir: gemideki itişme, karasularının düzenini bozan bir olaydır. Konsolosun onayı aranmaz.",
+     "d": false,
+     "n": "Sonuç doğru, dayanak yanlış: gemi limanda, yani içsudadır; m.27 karasularından geçen gemi içindir."
+    },
+    {
+     "x": "Yerinde değildir. Liman içsudur ve A’nın yetkisi tamdır. Böyle hafif olaylara karışmamak nezaket gereğidir; zorunluluk inancı bulunmadığı için örf ve adet kuralı oluşmamıştır.",
+     "d": true,
+     "n": "Tam yetki ile nezaketi ayırıyor, opinio juris eksikliğini gösteriyor."
+    },
+    {
+     "x": "Yerindedir. Devletler gemi içindeki hafif olaylara uzun süredir karışmıyor. [[Bu yerleşik uygulama örf ve adet kuralına dönüşmüştür]]; A soruşturmayı kapatmalı, işi B’ye bırakmalıdır.",
+     "d": false,
+     "n": "Uygulama var ama opinio juris yok; karışmama yükümlülük değil tercihtir."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Gecikmiş infaz istemi",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Bir onarım şirketi, Mersin’e uğrayan yabancı gemi hakkında ihtiyati haciz kararı alır. Kararın infazını ancak sekiz iş günü sonra ister.",
+   "s": "Karar hâlâ infaz edilebilir mi?",
+   "c": [
+    {
+     "x": "Edilebilir. Mahkeme haczi kabul etmiş, alacaklı da kararı almıştır. [[Karar, mahkeme kaldırmadıkça geçerli kalır]]; infazın birkaç gün geç istenmesi yalnız yargılama giderini etkiler.",
+     "d": false,
+     "n": "Süre geçince karar için ayrıca mahkeme kararı gerekmez; kendiliğinden kalkar."
+    },
+    {
+     "x": "Edilemez. Haciz kararı baştan yetkisiz verilmiştir, çünkü [[yabancı gemi yalnız bağlama limanında haczedilebilir]]. Bu yüzden infazın hangi gün istendiği de sonucu değiştirmez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: yabancı gemide uğradığı yer mahkemesi yetkilidir; sorun sürenin kaçmasıdır."
+    },
+    {
+     "x": "Edilemez. Mersin’e uğradığı için yetkili mahkeme oradadır ve karar usulüne uygundur. Ama alacaklı infazı üç iş günü içinde istemelidir; istemezse karar kendiliğinden kalkar.",
+     "d": true,
+     "n": "Yetkiyi geçip asıl soruna, üç iş günlük süreye varıyor."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Sahte arıza",
+   "b": "b3",
+   "zor": 2,
+   "olay": "B bayraklı teknenin kaptanı, sakin havada ucuz yakıt almak için A’nın esas hattının gerisindeki koya izinsiz girer ve “Motor arızalı” der. A görevlileri tekneye çıkıp bakar; arıza yoktur. A ceza keser.",
+   "s": "A’nın cezası hukuka uygun mudur?",
+   "c": [
+    {
+     "x": "Uygundur. Sığınma korumasının şartı tehlikenin gerçek olmasıdır ve A bunu tekneye çıkıp denetleyebilir. Tehlike yoksa koya izinsiz girilmiştir; ceza verilebilir.",
+     "d": true,
+     "n": "Korumanın şartını ve kıyı devletinin denetim yetkisini birlikte gösteriyor."
+    },
+    {
+     "x": "Uygundur. Koy içsudur ve içsuya izinsiz girilemez. [[Arıza gerçek olsaydı da ceza verilebilirdi]], çünkü tehlike yalnız karasularındaki durmayı haklı kılar; koya girişi haklı kılmaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: gerçek tehlikede örf ve adet hukuku koya sığınmayı korur, giriş cezası verilemez."
+    },
+    {
+     "x": "Uygun değildir. Kaptan mücbir sebep bildirdiği için m.18/2 uygulanır. [[Kaptanın beyanı A’yı bağlar]]; A tekneye çıkıp arızayı araştıramaz ve giriş yüzünden ceza kesemez.",
+     "d": false,
+     "n": "Tehlike gerçek olmalıdır; kıyı devleti inceleyebilir."
+    }
+   ]
   }
  ],
  "kartlar": [

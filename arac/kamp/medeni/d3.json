@@ -527,7 +527,7 @@
     },
     {
      "t": "p",
-     "x": "Ayni haklar kural olarak tapuya tescille doğar; tescil edilmedikçe varlık kazanamaz (TMK 1021, 1022)."
+     "x": "Taşınmazda ayni haklar kural olarak tapuya tescille doğar; tescil edilmedikçe varlık kazanamaz (TMK 1021, 1022)."
     },
     {
      "t": "p",
@@ -2161,6 +2161,136 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Yeni malik ve oturma hakkı",
+   "b": "b3",
+   "zor": 2,
+   "olay": "(A), evinin alt katında teyzesi (N) lehine tapuda oturma hakkı kurar. Bir yıl sonra evi (M)'ye satar ve devreder. (M), teyzeye “Seninle ben anlaşmadım, çık” der.",
+   "s": "(M) haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklı değildir. [[Oturma hakkı kişisel bir haktır, ama evi alan kişi eski malikin sözleşmesine kendiliğinden taraf olur]]. (N), yeni malikten kiracı gibi sözleşmenin sürdürülmesini ister; tescil yalnız ispat içindir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: oturma hakkı ayni haktır, gücünü sözleşmeden değil bu nitelikten alır."
+    },
+    {
+     "x": "Haklı değildir. Oturma hakkı sınırlı ayni haktır ve tescille doğmuştur. Ayni haklar mutlaktır, yalnız hakkı kurana değil herkese karşı ileri sürülür. Bu yüzden (M) evi bu yükle almıştır ve katlanır.",
+     "d": true,
+     "n": "Hakkı nitelendirir, sonucu mutlak olmasından çıkarır."
+    },
+    {
+     "x": "Haklıdır. Oturma hakkı (A) ile (N) arasındaki anlaşmadan doğar. Bu hak [[nisbi olduğundan yalnız (A)'ya karşı ileri sürülebilir]]. (M) anlaşmanın tarafı değildir; (N) evi boşaltır ve zararını ancak (A)'dan ister.",
+     "d": false,
+     "n": "Oturma hakkı alacak hakkı değil ayni haktır."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Mirasçıya kalan üst hakkı",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Seramikçi (Ü), (A)'nın arsasında kendi lehine tescilli üst hakkına dayanarak bir atölye işletir. Sözleşmede devir ve miras hakkında hüküm yoktur. (Ü) süre dolmadan ölür; tek mirasçısı kızı (K)'dır. (A), “Hak sahibiyle birlikte öldü” der.",
+   "s": "(A) haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklı değildir. Üst hakkı, aksi kararlaştırılmadıkça devredilir ve mirasçıya geçer (TMK 826). Sözleşmede aksine hüküm olmadığından hak (K)'ya geçer; atölye de üst hakkından ayrılmaz.",
+     "d": true,
+     "n": "Üst hakkındaki kuralı ve aksine anlaşma olmadığını yazar."
+    },
+    {
+     "x": "Haklıdır. Hak (Ü)'nün kişiliği lehine kurulmuştur. [[TMK 838'e göre aksi kararlaştırılmadıkça devredilmez ve mirasçıya geçmez]]. Sözleşme bu konuda sustuğundan üst hakkı ölümle sona ermiştir.",
+     "d": false,
+     "n": "838 geçit gibi diğer irtifaklar içindir; üst hakkında kural tersidir."
+    },
+    {
+     "x": "Haklı değildir. [[Kişi lehine kurulan bütün irtifaklar, aksi yazılmadıkça mirasçıya geçer]]. İntifa ve geçit hakkında da kural budur. Sözleşme sustuğu için üst hakkı (K)'ya kalır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: intifa ölümle biter, kişi lehine geçit de kural olarak geçmez."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İhtarla önalım",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(P) ile (R) bir bağın paylı malikidir. (P), payını üçüncü kişi (Ü)'ye satar. (R), yasal önalım hakkına dayanır; (Ü)'ye noterden “Hakkımı kullandım, pay artık benimdir” diye ihtar çeker ve başka bir şey yapmaz.",
+   "s": "Pay bu ihtarla (R)'ye geçer mi?",
+   "c": [
+    {
+     "x": "Geçmez. Önalım hakkı (R)'ye yalnız (P)'den payın devrini isteme yetkisi veren bir [[alacak hakkıdır]]. (R) ihtarı payı alan (Ü)'ye değil, borçlusu olan satıcı (P)'ye çekmeliydi.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: önalım kurucu yenilik doğuran haktır; eksik olan davadır."
+    },
+    {
+     "x": "Geçer. Önalım kurucu yenilik doğuran haktır. Bu haklar tek taraflı beyanla kullanılır ve beyan karşı tarafa varınca sonuç doğar. İhtar (Ü)'ye ulaştığı anda pay (R)'nin olmuştur; [[dava gerekmez]].",
+     "d": false,
+     "n": "Bu alım hakkı için doğrudur; yasal önalım hakkı dava açılarak kullanılır."
+    },
+    {
+     "x": "Geçmez. Önalım kurucu yenilik doğuran haktır, ama her yenilik doğuran hak beyanla kullanılmaz. Yasal önalım hakkı dava yoluyla kullanılır (TMK 732–734). (R), (Ü)'ye dava açmalıdır.",
+     "d": true,
+     "n": "Hakkı nitelendirir ve kullanılış tarzındaki istisnayı yazar."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Azilden dönmek",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(A), arabasını satması için vekâlet verdiği (V)'yi bir mesajla azleder. (V) mesajı okur ve işi bırakır. Ertesi sabah (A), “Azli geri aldım, vekilim olarak devam ediyorsun” yazar. (V) bunu kabul etmez.",
+   "s": "(A), azli tek taraflı olarak geri alabilir mi?",
+   "c": [
+    {
+     "x": "Alabilir. Azil hakkı (A)'ya tanınmış tek taraflı bir yetkidir. [[Hakkı tek başına kullanan, ondan tek başına da dönebilir]]. (V)'nin kabulü aranmaz; vekâlet ilişkisi ikinci mesajla kaldığı yerden sürer.",
+     "d": false,
+     "n": "Yenilik doğuran hak kullanılınca tükenir; kullanımdan tek taraflı dönülemez."
+    },
+    {
+     "x": "Alamaz. Azil bozucu yenilik doğuran haktır. Beyan (V)'ye varınca vekâlet sona ermiş, hak da kullanılmakla tükenmiştir. Bundan tek taraflı dönülemez; yeniden vekâlet için (V) ile anlaşmak gerekir.",
+     "d": true,
+     "n": "Hakkın türünü, sonucun doğduğu anı ve geri dönülemezliği yazar."
+    },
+    {
+     "x": "Alamaz. [[Azil ancak (V) kabul edince sonuç doğuran bir sözleşmedir]]. (V) işi bırakarak azli kabul ettiği için ortada iki taraflı bir anlaşma vardır; anlaşmayı da (A) tek başına bozamaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: azil kabul gerektirmeyen tek taraflı beyandır."
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Nikâhta vekil",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Gemide çalışan (A), (B) ile evlenmeye kendisi karar verir. Nikâh günü karaya çıkamayacağı için kardeşi (K)'ya noterden “Nikâhta benim adıma evet de” diye vekâlet verir.",
+   "s": "(K), (A) adına evlenme beyanında bulunabilir mi?",
+   "c": [
+    {
+     "x": "Bulunabilir. Kişiye sıkı bağlı haklarda önemli olan kararı hak sahibinin vermesidir. (A) kararını kendisi verdiğinden [[evlenme işlemini de temsilci yapabilir]]; (K) yalnız bu kararı açıklar.",
+     "d": false,
+     "n": "Kural öteki sıkı bağlı haklar için doğrudur; evlenme ve vasiyet bunun dışındadır."
+    },
+    {
+     "x": "Bulunamaz. Evlenme kişiye sıkı bağlı haktır. [[Bu haklarda karar verildikten sonra bile hiçbir işlem için temsilci kullanılamaz]]; örneğin boşanma davası da avukatla açılamaz. Bu yüzden vekâlet hiçbir sonuç doğurmaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: karardan sonra temsilci kural olarak olabilir; boşanma davası avukatla açılır."
+    },
+    {
+     "x": "Bulunamaz. Kararı (A)'nın vermiş olması, örneğin boşanma davasını avukatla açarken yeterdi. Evlenme ve vasiyette ise karar kesin olsa bile temsilci hiç kullanılamaz. Noterdeki vekâlet (K)'ya bu yetkiyi vermez.",
+     "d": true,
+     "n": "Kuralı ve iki istisnasını ayırır."
+    }
+   ]
   }
  ],
  "kartlar": [

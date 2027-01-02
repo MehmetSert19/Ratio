@@ -1669,6 +1669,32 @@
      "n": "Hakanlık kurucu aile içinde irsidir."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kusursuz boşanma",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Eski Türk hukukuna göre evlenen eşler geçinemez ve boşanır; ikisinin de kusuru yoktur. Koca kalını geri ister, kadın da getirdiği çeyizi ister.",
+   "s": "Kalın ve çeyiz ne olur?",
+   "c": [
+    {
+     "x": "Kalın kocaya, çeyiz kadına döner. Çünkü eski Türk hukukunda [[boşanmada kusura hiç bakılmaz]]; evlilik hangi sebeple biterse bitsin iki taraf aldığını geri vermek zorundadır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kusur belirleyicidir; koca kusurlu olsaydı kalın geri verilmezdi."
+    },
+    {
+     "x": "Çeyiz kadına döner, kalın ise kadının ailesinde kalır. [[Kalın ancak kadın kusurluysa iade edilir]]; burada kadının kusuru olmadığı için koca verdiğini geri isteyemez.",
+     "d": false,
+     "n": "Kimse kusurlu değilse de kalın iade edilir; iade edilmeyen hâl kocanın kusurudur."
+    },
+    {
+     "x": "Kalın kocaya, çeyiz kadına döner. Boşanmada kusura bakılır: kimse kusurlu değilse kadının ailesi kalını iade eder, erkek de çeyizi geri verir. İki istek de yerindedir.",
+     "d": true,
+     "n": "Kusursuz boşanmanın iki sonucunu da doğru yazıyor."
+    }
+   ]
   }
  ],
  "kartlar": [

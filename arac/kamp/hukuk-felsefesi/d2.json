@@ -1218,6 +1218,84 @@
      "n": "Kant’ta değeri sonuç değil, ödeve saygı belirler. Sonuca bakan faydacılıktır."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kısaltılan zamanaşımı",
+   "b": "b1",
+   "zor": 2,
+   "olay": "(A) ile (B) satış sözleşmesine “Bu sözleşmeden doğan alacaklar bir yılda zamanaşımına uğrar” diye yazar. Kanundaki süre daha uzundur. İkisi de maddeyi isteyerek imzalamıştır.",
+   "s": "Bu madde geçerli midir?",
+   "c": [
+    {
+     "x": "Geçerli değildir. Zamanaşımı sürelerinin sözleşmeyle değiştirilemeyeceğini söyleyen TBK 148 emredicidir. Buna aykırı madde kesin hükümsüzdür; iki tarafın istemesi sonucu değiştirmez.",
+     "d": true,
+     "n": "Kuralın türünü, dayanağını ve aykırılığın sonucunu yazıyor."
+    },
+    {
+     "x": "Geçerli değildir. TBK 148 süreyi değiştirmeye izin vermez. Ama aykırılığın sonucu [[iptal edilebilirliktir: madde, taraflardan biri iptal edinceye kadar hüküm doğurur]], sonra düşer.",
+     "d": false,
+     "n": "Emredici kurala aykırılığın sonucu kesin hükümsüzlüktür; madde baştan geçersizdir."
+    },
+    {
+     "x": "Geçerlidir. Zamanaşımı süreleri [[yalnız taraflar susmuşsa uygulanan tamamlayıcı kurallardır]]. (A) ile (B) konuyu açıkça düzenlediği için kanundaki süre değil sözleşmedeki süre işler.",
+     "d": false,
+     "n": "TBK 148 emredicidir; süre sözleşmeyle değiştirilemez."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Aldatılan alıcı saati tutuyor",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Satıcı, tamir görmüş saati “hiç açılmadı” diyerek satar. Alıcı aldatıldığını öğrenir, ama saati sevdiği için sözleşmeyi iptal etmemeye karar verir.",
+   "s": "Sözleşme ayakta kalır mı?",
+   "c": [
+    {
+     "x": "Kalmaz. Aldatma dürüstlüğe aykırıdır ve [[aldatmayla yapılan sözleşme kesin hükümsüzdür]]. Alıcı istese de sözleşme baştan geçersizdir; saat geri verilir, bedel iade edilir.",
+     "d": false,
+     "n": "Aldatmanın sonucu kesin hükümsüzlük değil iptal edilebilirliktir."
+    },
+    {
+     "x": "Kalır. Aldatma sözleşmeyi iptal edilebilir kılar: sözleşme geçerli doğar ve ancak iptalle düşer. Alıcı iptal yoluna gitmediği için satış hüküm doğurmaya devam eder.",
+     "d": true,
+     "n": "İptal edilebilirliğin mantığını doğru kuruyor: geçerli doğar, iptalle düşer."
+    },
+    {
+     "x": "Kalır. Aldatma yüzünden sözleşme [[askıda hükümsüzdür ve alıcının onayını bekler]]. Alıcı saati tutmakla onay vermiş olur; böylece sözleşme baştan geçerli hâle gelir.",
+     "d": false,
+     "n": "Sonuç doğru, tür yanlış: askıda hükümsüzlük izin ya da onay eksikliğinde olur; aldatmada sözleşme zaten geçerli doğar."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Anketle yasak",
+   "b": "b6",
+   "zor": 3,
+   "olay": "Yetişkinler evlerinde, kendi rızalarıyla ve kimseye zarar vermeden garip bir tören yapıyor. Yasak isteyen bir tasarının tek gerekçesi, halkın yüzde doksanının törenden tiksindiğini gösteren bir ankettir.",
+   "s": "Hart’a göre bu gerekçe yasak için yeterli midir?",
+   "c": [
+    {
+     "x": "Yeterlidir. Hart’a göre toplumu bir arada tutan, ortak ahlaktır. [[Çoğunluğun güçlü tiksintisi bu ahlakın tehlikede olduğunu gösterir]]; yasa koyucu özel alana da girebilir.",
+     "d": false,
+     "n": "Bu görüş Devlin’indir; Hart dağılma tezini kanıtsız bulur."
+    },
+    {
+     "x": "Yeterli değildir. [[Hart, ahlakın hukukla korunmasına ilke olarak karşı çıkmaz. Onun itirazı ölçüyedir: anket yerine sıradan makul kişinin yargısına bakılmalıdır]]; o da tiksiniyorsa yasak haklıdır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: sıradan makul kişi Devlin’in ölçüsüdür; Hart zarar arar."
+    },
+    {
+     "x": "Yeterli değildir. Anket yalnız pozitif ahlakı, yani çoğunluğun ne düşündüğünü gösterir; bunun doğru olduğunu göstermez. Hart zor için başkasına zarar arar; törende zarar yoktur.",
+     "d": true,
+     "n": "Pozitif ahlakı ve zarar ilkesini birlikte kullanıyor."
+    }
+   ]
   }
  ],
  "kartlar": [

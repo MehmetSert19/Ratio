@@ -142,3 +142,10 @@ Kullanıcının gönderdiği işaretli madde listesinden. İsteğe bağlı üç 
 - `genel.hoca`: `{"not","sat":[{"ad","m","dk":"d5/b9","sor","neden"}],"son"}`. Ders sayfasında kapalı kutu, sınav sabahında ilk başlık. Sıra tahmindir; `not` bunu söyler.
 - `genel.sinavNot`: “Sınav testleri” sayfasının üst yazısı (yoksa genel cümle).
 Bu maddelerden yazılan soru, kart ve olaylar `tur: cikabilir`, `kaynak: "Çıkabilir · BMDHS m.…"`; ekleme dalgası `yeni: 4`. Maddeler kendi cümlemizle yazılır, listenin çevirisi depoya girmez.
+
+## Adımların ayrı işi, Hızlı tekrar ve Dene turları (2 Oca 2027)
+Kullanıcı: "Hap, dene ve kartlar neredeyse aynı." ve "her konuya hızlı tekrar butonu". Ölçüm: `python3 arac/kamp/tekrar.py [ders]`.
+- **Hızlı tekrar:** `arac/kamp/<ders>/hizli.txt` (biçim ve ölçü HIZLI.md, doğrulama `hizli.py`). derle.py durağa `hizli` olarak ekler; Tekrar adımındaki düğme açar (`u.hh`). Şemalar yinelenmez, `~b3.0` gibi gönderilir. Durağın konusu değişirse hizli.txt de güncellenir.
+- **Hap:** olayı ve tam çözümü öğretir. Sonunda "Bu olayın konusu" kutusu (bölümün özü, ilk şeması, karıştırılan yer) motorca kurulur; `h.ck` varsa tam puanlık kart bağlanır.
+- **Kendini dene:** turlar: Üç kâğıt (`uc`, kullanıcının sevdiği ana tur), Test, Şöyle olsaydı (`degis` + Pratikler kartlarının `ya` soruları, durak başına en çok 6), Hatayı bul, Hap olayları (isteğe bağlı). derle.py hap'la aynı olayı soran üç kâğıda `hy` koyar; yeni `uc` başka olay üzerine yazılır. `P.dt`: test sorulan derste (medeni, borclar: `sinav`; maliye: `test`) Test turuna durağın şıklı soruları gelir. Adım, asıl soruların hepsi ya da 15'i çözülünce biter.
+- **Kartlar:** hap ya da dene'de aynısı geçen kart `tk` alır: ilk turda çıkmaz, tur bitince ertesi güne tekrar kartı olarak yazılır (`kartTur`). İşaretler derlemede hesaplanır, dN.json'a yazılmaz.

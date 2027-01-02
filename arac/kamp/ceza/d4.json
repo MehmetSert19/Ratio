@@ -902,7 +902,7 @@
     {
      "t": "ul",
      "items": [
-      "**Düşme**: yalnız seçilmeye engel hükümle (**AY 84/2 + 76/2**). 76/2'deki **bir yıl** sınırı **taksirli suçları** dışarıda bırakır.",
+      "**Mahkûmiyetle düşme**: yalnız seçilmeye engel kesin hükümle (**AY 84/2 + 76/2**); istifa, bağdaşmazlık ve devamsızlık ayrı düşme hâlleridir (AY 84). 76/2'deki **bir yıl** sınırı **taksirli suçları** dışarıda bırakır.",
       "**İnfaz**: üyelik sona erene kadar ertelenir (**AY 83/3**).",
       "**Zamanaşımı**: üyelik süresince işlemez. AYM ve Yargıtay: dava ve ceza zamanaşımı kendiliğinden durur. Yazar: ikisi de durur, ama **kaldırma başvurusuyla**."
      ]
@@ -1552,6 +1552,136 @@
      "x": "Yargılanabilir. Yabancı, yurt dışında bir Türk'ün zararına suç işlemiştir (TCK 12/2). Alt sınır en az 1 yıldır, fail Türkiye'dedir, yurt dışında hüküm yoktur ve zarar gören şikâyetçidir.",
      "d": true,
      "n": "Sistemi doğru seçiyor ve bütün şartları olaya uyguluyor."
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Yurt dışından yardım eden",
+   "b": "b1",
+   "zor": 3,
+   "olay": "(F), İzmir'de bir kuyumcuyu silahla yağmalar. Yunan vatandaşı (Y), Atina'dan ayrılmadan ona dükkânın alarm planını göndererek yardım etmiştir. (Y) “Türkiye'ye adım atmadım” der.",
+   "s": "(Y)'ye Türk kanunu hangi temelde uygulanır?",
+   "c": [
+    {
+     "x": "Türk kanunu uygulanır, ama dayanak [[mağdura göre şahsiliktir]]. Yardım Atina'da yapıldığından (Y)'nin fiili yurt dışındadır; yargılama için mağdurun şikâyeti ve (Y)'nin Türkiye'de bulunması aranır.",
+     "d": false,
+     "n": "Sonuç doğru, temel yanlış: suç Türkiye'de işlendiği için şerike de mülkilik uygulanır."
+    },
+    {
+     "x": "Mülkilik temelinde uygulanır. Fail suçu Türkiye'de işlemiştir; şerikler yurt dışında olsa da suç Türkiye'de işlenmiş sayılır. (Y)'nin yabancı olması ve Türkiye'ye gelmemesi bunu değiştirmez.",
+     "d": true,
+     "n": "Suçun yerini failin fiiline göre belirleyip şeriki aynı kurala bağladığı için tam puan."
+    },
+    {
+     "x": "Uygulanamaz. Her suç ortağı için suçun yeri, [[kendi hareketini yaptığı yere göre ayrı belirlenir]]. (Y) yabancıdır ve Atina'da davranmıştır; Türk kanunu yalnız İzmir'deki (F)'ye uygulanır.",
+     "d": false,
+     "n": "Fail Türkiye'deyse suç Türkiye'de işlenmiştir; yurt dışındaki şeriklere de TCK uygulanır."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Çarşıda yaralayan asker",
+   "b": "b2",
+   "zor": 3,
+   "olay": "NATO kapsamında Türkiye'de görevli Amerikan askeri (E), izin gününde çarşıda tartıştığı Türk esnafı (T)'yi yaralar. Fiil Amerikan askerî kanunlarına göre de suçtur. ABD makamları yargılama önceliği ister.",
+   "s": "Yargılama yetkisi kimdedir?",
+   "c": [
+    {
+     "x": "Öncelik ABD'dedir. (E) kuvvet mensubudur ve [[kuvvet mensubunun işlediği her suçta gönderen devlet önceliklidir]]. Türkiye ancak ABD yargılamaktan vazgeçerse davayı görebilir; mağdurun uyruğu önemsizdir.",
+     "d": false,
+     "n": "Gönderen devletin önceliği suç kendi mensubuna karşı ya da görevdeyse doğar; burada ikisi de yok."
+    },
+    {
+     "x": "Yetki Türkiye'dedir ve [[kesin yetkidir]]. Suç Türkiye'de ve bir Türk'e karşı işlendiği için ABD'nin hiçbir yargı yetkisi doğmaz. (E)'nin asker olması bu sonucu değiştirmez, çünkü izinlidir.",
+     "d": false,
+     "n": "Türkiye'nin önde olduğu doğru, ama yetki kesin değil önceliklidir: (E) ABD askerî kanunlarına da tabidir."
+    },
+    {
+     "x": "Öncelik Türkiye'dedir. (E) askerî kanunlara tabi olduğundan iki devlet de yetkilidir. Ama suç görevde ya da ABD mensubuna karşı işlenmemiştir; bu yüzden öncelikli yetki VII/3-b uyarınca Türkiye'nindir.",
+     "d": true,
+     "n": "Yetki çakışmasını kurup önceliği doğru bende bağladığı için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Türkiye'ye hiç gelmeyen işkenceci",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Peru'da polis olarak görev yapan Brezilyalı (B), gözaltındaki Bolivyalı (C)'ye işkence yapar. Yurt dışında hüküm verilmemiştir ve (B) Türkiye'ye hiç gelmemiştir. Adalet Bakanı yargılama yapılmasını ister.",
+   "s": "Türkiye'de yargılama yapılabilir mi?",
+   "c": [
+    {
+     "x": "Yapılabilir. İşkence TCK 13'teki katalog suçlardandır ve evrensellik uygulanır. Bu sistemde failin uyruğuna, suçun yerine ve Türkiye'de bulunmasına bakılmaz; Bakanın talebi de vardır.",
+     "d": true,
+     "n": "Katalog suçu tanıyıp failin Türkiye'de bulunmasının aranmadığını yazdığı için tam puan."
+    },
+    {
+     "x": "Yapılamaz. Bir yabancının yabancıya karşı yurt dışında işlediği suçta [[failin Türkiye'de bulunması her durumda şarttır]]. (B) gelmedikçe Bakanın talebi de yargılama için yeterli olmaz.",
+     "d": false,
+     "n": "Bu şart ikame yargıdadır (12/3); katalog suçta fail Türkiye'de aranmaz."
+    },
+    {
+     "x": "Yapılabilir. Dayanak [[ikame yargıdır]]: yabancı, yabancıya karşı suç işlemiştir ve alt sınır yeterlidir. Bakanın istemi bulunduğundan (B)'nin Türkiye'ye gelmemiş olması engel sayılmaz.",
+     "d": false,
+     "n": "Sonuç doğru, dayanak yanlış: ikame yargı failin Türkiye'de bulunmasını ister; burada evrensellik uygulanır."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Sonradan kazanılan vatandaşlık",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(X), ülkesinde dolandırıcılık yaptığında yabancıdır. Türkiye'ye yerleşir ve Türk vatandaşlığını kazanır. Bir yıl sonra ülkesi iadesini ister. Dolandırıcılık Türk kanununa göre de suçtur ve Uluslararası Ceza Divanı ile ilgisi yoktur.",
+   "s": "(X) iade edilebilir mi?",
+   "c": [
+    {
+     "x": "Edilebilir. Vatandaşın iade edilmemesi kuralında [[suçun işlendiği andaki vatandaşlığa bakılır]]. (X) o sırada yabancıydı; fiil iki ülkede de suç olduğundan mahkeme iadeyi kabul edebilir.",
+     "d": false,
+     "n": "Esas alınan suç anındaki değil, geri verme anındaki vatandaşlıktır."
+    },
+    {
+     "x": "Edilemez. Çünkü [[dolandırıcılık iadeye elverişli bir suç değildir]]; iade yalnız kişilere karşı ağır suçlarda mümkündür. (X)'in sonradan vatandaş olması ise bu değerlendirmede önem taşımaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: böyle bir iade engeli yoktur; engel (X)'in vatandaş olmasıdır."
+    },
+    {
+     "x": "Edilemez. Vatandaş suç sebebiyle yabancı ülkeye verilmez ve bunda geri verme anındaki vatandaşlık esas alınır. (X) talep sırasında Türk'tür; suç anında yabancı olması önemsizdir.",
+     "d": true,
+     "n": "Kuralı ve vatandaşlığın hangi ana göre belirlendiğini yazdığı için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Seçimden önceki dolandırıcılık",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(M), seçimden önce dolandırıcılık yapar; suçüstü yakalanmamıştır, fiil Anayasa 14'teki hâllerden değildir. Milletvekili seçildikten sonra savcı onu sorguya çekmek, evinde de arama yaptırmak ister. Meclisin bir kararı yoktur.",
+   "s": "Savcının iki istemi yerinde mi?",
+   "c": [
+    {
+     "x": "İkisi de yerindedir. Dokunulmazlık [[yalnız seçildikten sonra işlenen suçları kapsar]]. Dolandırıcılık seçimden önce işlendiği için (M) hakkında sorgu da arama da Meclis kararı beklenmeden yapılabilir.",
+     "d": false,
+     "n": "Dokunulmazlık seçimden önce işlenen suçları da kapsar; sorgu için Meclis kararı gerekir."
+    },
+    {
+     "x": "Sorgu yerinde değil, arama yerindedir. Dokunulmazlık seçimden önceki suçları da kapsar; Meclis kararı olmadan (M) sorguya çekilemez. Ancak arama, yasaklanan işlemler arasında değildir.",
+     "d": true,
+     "n": "Dokunulmazlığın suç bakımından kapsamını ve yasaklanan işlemleri doğru ayırdığı için tam puan."
+    },
+    {
+     "x": "Sorgu yerinde değil, arama yerindedir. Çünkü (M) [[yasama sorumsuzluğundan yararlanır]] ve bu suçtan hiçbir zaman sorgulanamaz. Arama ise kişiye değil konuta yönelik olduğundan yapılabilir.",
+     "d": false,
+     "n": "Sonuç doğru, kurum yanlış: sorumsuzluk Meclisteki söz ve oy içindir; burada geçici dokunulmazlık vardır."
     }
    ]
   }

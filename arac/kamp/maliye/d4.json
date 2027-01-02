@@ -1197,6 +1197,84 @@
     "Özel bütçe",
     "Düzenleyici ve denetleyici kurum bütçeleri"
    ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Rakipsiz yük treni",
+   "b": "b5",
+   "zor": 2,
+   "olay": "Devlet, bütün sermayesini kendisinin koyduğu bir iktisadi kamu kurumuna yük trenlerini işletme işini veriyor. Ülkede bu taşımayı başka kimse yapamıyor; kurum tekel olarak çalışıyor ve taşıma karşılığında ücret alıyor.",
+   "s": "Yük trenlerini işleten kurum İDT mi, KİK mi?",
+   "c": [
+    {
+     "x": "KİK'tir. Ayırt edici nokta paranın kaynağıdır: [[KİK'te sermayenin tamamı devletindir, İDT'de ise özel kişiler de sermayeye ortak olur]]. Trenleri işleten kurumun bütün sermayesini devlet koyduğu için sonuç bellidir.",
+     "d": false,
+     "n": "Sonuç doğru ama ikisinde de sermayenin tamamı devletindir; ayıran çalışma biçimidir."
+    },
+    {
+     "x": "KİK'tir. Yük trenini ülkede yalnız bu kurum yürütür; karşısında rakip bulunmaması, yani tekel oluşu adını belirler. Paranın tümünün devletten gelmesi ipucu vermez, çünkü İDT'de de durum aynıdır.",
+     "d": true,
+     "n": "Ortak yan ile ayırt edici yan doğru yerde."
+    },
+    {
+     "x": "İDT'dir. Trenlerin bütün sermayesini devlet koymuştur ve taşıma ücret karşılığında yapılır. [[Ücret alan her kuruluş ticari esaslara göre çalışan İDT sayılır]]; rakibinin bulunmaması türünü değiştirmez.",
+     "d": false,
+     "n": "Tekel niteliğinde çalışmak KİK'in ayırt edici özelliğidir."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Yüzde on ikilik pay",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Bir KİK, özel kişilerin kurduğu bir anonim şirketin sermayesinin %12'sini satın alıyor. Basın bülteninde şirket için “KİK'in yeni iştiraki” yazılıyor.",
+   "s": "Ders notundaki tanımlara göre bülten doğru mu?",
+   "c": [
+    {
+     "x": "Doğru değil. Şirkette KİK'in payı düşüktür. [[İştirak sayılabilmesi için KİK'in sermayenin %50'sinden fazlasına sahip olması gerekir]]; pay %12'de kaldığı için şirket iştirak adını alamaz.",
+     "d": false,
+     "n": "Sonuç doğru ama %50'den fazlası bağlı ortaklığın ölçüsüdür; iştirakte alt sınır %15'tir."
+    },
+    {
+     "x": "Doğru. KİK'in payı sermayenin yarısını aşmadığı için şirket bağlı ortaklık değildir. [[Payın %50 ya da daha az olduğu her anonim şirket iştirak sayılır]]; bunun için ayrıca bir alt sınır aranmaz.",
+     "d": false,
+     "n": "İştirakte alt sınır vardır: pay en az %15 olmalıdır."
+    },
+    {
+     "x": "Doğru değil. İştirak için payın en az %15, en çok %50 olması gerekir; %12 alt sınırın altındadır. Pay %50'yi aşmadığı için şirket bağlı ortaklık da değildir, tanımlardan hiçbirine girmez.",
+     "d": true,
+     "n": "Alt ve üst sınır birlikte denenmiş."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Döner sermaye hangi toplamda?",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Bir araştırmacı ülkenin kamu harcamasını iki ayrı toplamla gösteriyor: dar anlamda ve geniş anlamda kamu kesimi. Elinde döner sermayeli bir kuruluşun 40 milyon TL'lik harcaması kalıyor.",
+   "s": "Araştırmacı bu 40 milyonu hangi toplama yazmalı?",
+   "c": [
+    {
+     "x": "Yalnız geniş toplama yazmalı. Dar toplam genel bütçe, özel bütçe ve düzenleyici kurum bütçeleriyle biter; 40 milyon oraya eklenirse rakam şişer. Döner sermaye, fonlar gibi ikinci toplamın kalemidir.",
+     "d": true,
+     "n": "İki tanımın sınırı ve kuruluşun yeri doğru."
+    },
+    {
+     "x": "Yalnız geniş toplama yazmalı. Dar anlamda kamu kesimi [[yalnız genel bütçeden oluşur; özel bütçe geniş anlamın parçasıdır]]. 40 milyon da özel bütçe harcaması gibi dar toplamın dışında kalır ve ikinci toplama eklenir.",
+     "d": false,
+     "n": "Sonuç doğru ama özel bütçe merkezi yönetimin, yani dar anlamın içindedir."
+    },
+    {
+     "x": "İki toplama da yazmalı. Döner sermayeli kuruluş kamu hizmeti yürütür ve devlete bağlıdır. [[Devlete bağlı her kuruluş merkezi yönetim bütçesinin bir parçasıdır]]; 40 milyon bu yüzden önce dar toplama girer.",
+     "d": false,
+     "n": "Merkezi yönetim bütçesi üç parçadır ve döner sermaye bunların arasında yoktur."
+    }
+   ]
   }
  ],
  "kartlar": [

@@ -1822,6 +1822,110 @@
      "n": "Her mağdur zarar görendir, ama her zarar gören mağdur değildir."
     }
    ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Zimmete azmettiren arkadaş",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Belediye veznedarı (V), görevi gereği kendisine teslim edilen parayı mal edinir. Onu buna, belediyede hiçbir görevi olmayan arkadaşı (A) ikna etmiştir. (A) paraya dokunmaz.",
+   "s": "(A) hangi suçtan, hangi sıfatla sorumludur?",
+   "c": [
+    {
+     "x": "Sorumlu değildir. Zimmet özgü suçtur ve [[kamu görevlisi olmayan kişi bu suça hiçbir biçimde katılamaz]]. Parayı alan da (V) olduğundan (A)'nın ikna etmesi ceza hukuku bakımından sonuç doğurmaz.",
+     "d": false,
+     "n": "Niteliği olmayan kişi fail olamaz, ama azmettiren ya da yardım eden olarak sorumlu olur."
+    },
+    {
+     "x": "Zimmetten sorumludur. (A) olmasaydı suç işlenmeyecekti; [[bu yüzden (V) ile birlikte müşterek faildir]]. Kamu görevlisi olmaması yalnız cezanın belirlenmesinde dikkate alınacak bir husustur.",
+     "d": false,
+     "n": "Suç doğru, sıfat yanlış: özgü suçta nitelik taşımayan kişi fail olamaz, şerik olur."
+    },
+    {
+     "x": "Zimmetten, azmettiren olarak sorumludur. Zimmet özgü suçtur; yalnız kamu görevlisi (V) fail olabilir. Niteliği taşımayan (A) fail değil şeriktir ve suç kararını aldırdığı için azmettirendir.",
+     "d": true,
+     "n": "Suçu, özgü suç kuralını ve şeriklik türünü doğru kurduğu için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Vitrine düşen müşteri",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Daha önce hiç rahatsızlığı olmayan (A), mağazada gezerken ansızın bayılır ve vitrinin üstüne düşer. Cam kırılır. Mağaza sahibi mala zarar vermeden şikâyetçi olur.",
+   "s": "(A)'nın ceza sorumluluğu var mı?",
+   "c": [
+    {
+     "x": "Yoktur. Hareket iradeye dayanan davranıştır; bayılan kişinin düşmesinde irade bulunmaz. Fiil olmadığından tipikliğin ilk basamağı çöker, kast ya da kusur incelemesine hiç geçilmez.",
+     "d": true,
+     "n": "Hareketin yokluğunu doğru basamağa, yani tipikliğe yerleştirdiği için tam puan."
+    },
+    {
+     "x": "Yoktur. Camı kıran (A)'nın hareketidir ve tipiklik gerçekleşmiştir. Ancak [[bayıldığı için kınanamaz, yani kusuru kalkar]]; bu nedenle mala zarar vermekten ceza verilmesine yer yoktur.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kusura gelinmez, çünkü bayılmada hareketin kendisi yoktur."
+    },
+    {
+     "x": "Vardır. (A) camı bilerek kırmamıştır, ama [[dikkatsiz davrandığı için taksirle mala zarar vermekten sorumludur]]. Zararı ödemesi cezayı azaltabilir, ancak suçun oluşmasını engellemez.",
+     "d": false,
+     "n": "İradi hareket yoktur; ayrıca taksirle mala zarar verme kanunda suç değildir."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Dolaptaki sahte diploma",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(N), resmî belge olan bir üniversite diplomasını aldatıcı biçimde sahte olarak düzenler ve dolabında saklar. Kimseye göstermeden evinde yapılan aramada yakalanır.",
+   "s": "TCK 204 bakımından sonuç nedir?",
+   "c": [
+    {
+     "x": "Suç tamamlanmıştır. Çünkü [[hazırlık hareketleri de kural olarak tamamlanmış suç gibi cezalandırılır]]. Belgeyi düzenlemek kullanmaya hazırlıktır ve (N) bu hazırlığı bitirmiştir; kullanması aranmaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: hazırlık cezasızdır; burada düzenleme, 204'teki tipik hareketin kendisidir."
+    },
+    {
+     "x": "Suç tamamlanmıştır. Diploma resmî belgedir ve TCK 204 seçimlik hareketlidir: sahtesini düzenlemek yeter, birine göstermek gerekmez. Özel bir sözleşme olsaydı kullanılması da aranırdı.",
+     "d": true,
+     "n": "Seçimlik hareketi görüp özel belgeden farkını da gösterdiği için tam puan."
+    },
+    {
+     "x": "Suç oluşmamıştır. Belgede sahtecilik [[düzenleme ve kullanmanın birlikte gerçekleşmesini arar]]. Dolapta kalan diploma kimseyi aldatmamıştır; (N)'nin yaptığı yalnızca cezasız bir hazırlık hareketidir.",
+     "d": false,
+     "n": "Bu kural özel belge içindir (207); resmî belgede (204) düzenlemek yeter."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Boş yolda alkollü sürücü",
+   "b": "b7",
+   "zor": 2,
+   "olay": "(A), gece yarısı bomboş bir yolda alkollü araç kullanır. Yolda ne yaya ne başka araç vardır. Kanunun aradığı alkol düzeyine ulaştığı kesindir. (A) “kimseyi tehlikeye atmadım ki” der.",
+   "s": "Savunma, tehlike suçları ayrımı bakımından yerinde mi?",
+   "c": [
+    {
+     "x": "Yerindedir. Tehlike suçlarında [[hâkim her olayda gerçekten bir tehlike doğduğunu ispatlamalıdır]]. Yol boş olduğundan kimsenin hayatı ya da malı tehlikeye girmemiştir ve suç oluşmamıştır.",
+     "d": false,
+     "n": "Bu somut tehlike suçunun ölçütüdür; alkollü araç kullanma soyut tehlike suçudur."
+    },
+    {
+     "x": "Yerinde değildir. Alkollü araç kullanma [[zarar suçudur]] ve zararın sonradan doğma ihtimali yeterlidir. Yolun boş olması yalnız cezanın belirlenmesinde, (A) lehine değerlendirilebilir.",
+     "d": false,
+     "n": "Sonuç doğru, nitelendirme yanlış: zarar aranmaz; tehlikeyi kanunun varsaydığı soyut tehlike suçudur."
+    },
+    {
+     "x": "Yerinde değildir. Alkollü araç kullanma soyut tehlike suçudur; tehlikeyi kanun varsayar. Yolun boş olması önemsizdir, çünkü o olayda gerçekten tehlike doğduğunun ispatı aranmaz.",
+     "d": true,
+     "n": "Soyut tehlikeyi tanıyıp olayda ispat aranmadığını yazdığı için tam puan."
+    }
+   ]
   }
  ],
  "kartlar": [

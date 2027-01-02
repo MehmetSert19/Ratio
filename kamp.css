@@ -875,3 +875,25 @@ details.km-cne{margin-top:14px;border-top:1px solid var(--rule)}details.km-cne s
 .km-hock{margin:0 0 16px;border-color:var(--accent-line)}.km-hock summary span{display:flex;flex-direction:column;padding:10px 0;line-height:1.35}.km-hock summary b{font-size:16.5px}.km-hock summary small{font-size:14px;font-weight:400;color:var(--ink-2)}.km-hock>div{padding:0 14px 14px}
 .km-hocl{margin-top:10px;list-style:none}.km-str ol.km-hocl{padding:0}.km-str .km-hocl li+li{margin-top:0}.km-hocl .km-hocmd{font-size:15px;font-weight:600;color:var(--accent)}.km-hocl small{margin-top:3px;font-size:14px;line-height:1.4;color:var(--ink-2)}
 .km-hocs{margin-top:12px;font-size:15.5px;line-height:1.5}
+/* Hızlı tekrar, hap'ın konusu, Dene turları (2 Oca 2027) */
+.km-hhd{border-color:var(--accent-line);color:var(--accent);font-weight:600}
+.km-hhd[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.km-hhm{margin-top:10px}
+.km-hh.km-b{padding-top:20px}
+.km-hh h2{display:flex;gap:10px;align-items:baseline}
+.km-hh h2 .km-sn{flex:none;align-self:flex-start;margin-top:2px}
+.km-hh .sec-body>*+*{margin-top:13px}
+.km-hh :is(ul,ol)>li+li{margin-top:7px}
+.km-hhb{margin-top:10px}.km-hhb .km-link,.km-konb .km-link{min-height:44px}
+.km-kon{margin-top:16px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--sheet);padding:0 15px}
+.km-kon summary{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;cursor:pointer;font-size:15px;font-weight:600;list-style:none}
+.km-kon summary::-webkit-details-marker{display:none}
+.km-kon summary small{display:block;font-size:13px;font-weight:500;color:var(--ink-2)}
+.km-kon summary .ic{flex:none;width:18px;height:18px;transition:transform .2s}.km-kon[open] summary .ic{transform:rotate(180deg)}
+.km-kon>*:not(summary){margin-bottom:14px}.km-kon>p{font-size:calc(16.5px*var(--ok));line-height:calc(1.55*var(--olh))}
+.km-konb{display:flex;flex-wrap:wrap;gap:4px 18px}
+.km-dtr{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 8px;margin-bottom:6px}
+.km-dtr button{flex:none;min-height:44px;padding:0 13px;border:1px solid var(--line);border-radius:999px;background:var(--sheet);color:var(--ink);font-size:15px;display:flex;align-items:center;gap:7px}
+.km-dtr b{font-weight:600}.km-dtr .tnum{color:var(--ink-2);font-size:13.5px}
+.km-dtr [aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.km-dta{margin:0 0 6px}

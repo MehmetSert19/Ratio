@@ -2,7 +2,7 @@
 """Vize Kampı: arac/kamp/<ders>/*.json doğrular ve paket/kamp-<ders>.json + paket/kamp.json yazar.
 Kullanım: python3 arac/kamp/derle.py [--kuru] [ders ...]   (--kuru: yalnız doğrula)
 Kurallar: arac/kamp/KAMP.md. Hata varsa o dersin paketi yazılmaz, çıkış kodu 1."""
-import json, sys, os, re, glob, collections
+import hizli, json, sys, os, re, glob, collections
 import xml.etree.ElementTree as ET
 KOK = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 BURA = os.path.join(KOK, 'arac', 'kamp')
@@ -229,6 +229,29 @@ def sadeBirlestir(d, DR, Z):
             if not 3 <= len(L) <= 5 or len(set(L)) != len(L) or eks: d.hata(y, f'{a} listesi (3–5 kimlik): {eks or len(L)}')
         o['dk'] = z['dk']; o['sade'] = {k: z[k] for k in ('kart', 'isinma', 'hap', 'dene', 'sayfa', 'resim') if z.get(k)}
 
+KOKLER = set('ve ile bir bu için mi mı mu mü ne da de ki olan olarak göre en çok hangi nedir neden kim ise veya ya değil var yok her o'.split())
+def kok(s): return {w[:6] for w in re.findall(r'[a-zçğıöşüâî0-9]+', re.sub(r'\*|\[\[|\]\]', '', s or '').replace('İ', 'i').lower()) if len(w) > 2 and w not in KOKLER}
+def metinler(x):
+    if isinstance(x, str): return x + ' '
+    if isinstance(x, dict): return ''.join(metinler(v) for k, v in x.items() if k not in ('id', 'b', 'kaynak', 'dk', 'tur', 't', 'm', 'tip', 'kartEski'))
+    return ''.join(map(metinler, x)) if isinstance(x, list) else ''
+def tekrarIsaret(DR, CK):
+    """Adımlar birbirini yinelemesin: dene'de hap'ın aynısı (hy), kartta hap ya da dene'nin aynısı (tk), hap'ın tam puanlık kartı (ck)"""
+    ben = lambda a, b: len(a & b) / max(1, len(a)); kay = lambda x: re.sub(r'\s*\(.*?\)', '', x.get('kaynak') or '') if x.get('tur') in ('okul', 'cikmis', 'kitap') else ''
+    for o in DR:
+        H = [(kok(metinler(h)), kok(h.get('olay')), h) for h in o['hap']]; D = [(kok(metinler(t)), t) for t in o['dene']]
+        for t in o['dene']:
+            if t.get('tip'): continue
+            ol = kok(t.get('olay')); oz = kok(t['s'] + ' ' + ' '.join(c['x'] for c in t['c'] if c['d']))
+            if (len(ol) > 5 and any(ben(ol, h) >= .5 for _, h, _ in H)) or any(ben(oz, h) >= .6 for h, _, _ in H): t['hy'] = 1
+        for k in o['kartlar']:
+            if k.get('tur') == 'iskelet': continue
+            m = kok(metinler({a: k[a] for a in ('on', 'arka')}))
+            if any(ben(m, x) >= .6 for x, *_ in H + D) or any(kay(k) and kay(k) == kay(h) and ben(m, x) >= .4 for x, _, h in H): k['tk'] = 1
+        for _, ol, h in H:
+            L = [(ben(ol, kok(c.get('olay'))), c['id']) for c in (CK or {}).get('kartlar') or [] if c['dk'].split('/')[0] == o['id'] and c.get('olay') and not c.get('as')] if len(ol) > 5 else []
+            if L and max(L)[0] >= .55: h['ck'] = max(L)[1]
+
 def ders(d, yaz, kesin):
     kls = os.path.join(BURA, d.ders)
     try:
@@ -300,6 +323,13 @@ def ders(d, yaz, kesin):
     if d.h: return None
     if yarim: return dz
     P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'sinav': SN} if SN else {}), **{k: G[k] for k in ('hoca', 'sinavNot') if G.get(k)}, **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), **({'sade': {k: SD[k] for k in ('kapsam', 'kisim')}, 'tez': SD.get('tez') or []} if SD else {}), 'duraklar': DR}
+    HZ, he, _ = hizli.oku(d.ders, DR=DR)                  # hızlı tekrar: hizli.txt
+    for x in he: print('  HATA  hizli', x)
+    if he: return None
+    for o in P['duraklar']:
+        if o['id'] in HZ: o['hizli'] = HZ[o['id']]
+    if d.ders != 'ornek': tekrarIsaret(P['duraklar'], P.get('cikmis'))
+    if d.ders in ('medeni', 'borclar', 'maliye'): P['dt'] = 'sinav' if SN else 'test' if d.ders == 'maliye' else ''   # sınavında test olan ders: Dene'nin ilk turu
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return dz

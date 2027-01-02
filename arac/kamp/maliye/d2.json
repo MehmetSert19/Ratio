@@ -1346,6 +1346,32 @@
     "Brüt büyüme %6, nüfus artışı %2 ise net büyüme %8'dir.",
     "Kalkınmada gelir artışına yapısal değişim eklenir."
    ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Vergiyle aktarılan gelir",
+   "b": "b3",
+   "zor": 2,
+   "olay": "Devlet, geliri yüksek Deniz'den ek vergi alıp aynı tutarı geliri düşük Ege'ye aktarıyor. Ege'nin refahı artıyor, Deniz'in refahı azalıyor; başka kimse etkilenmiyor.",
+   "s": "Bu değişiklik Pareto iyileştirmesi midir?",
+   "c": [
+    {
+     "x": "Değildir. Pareto iyileştirmesi [[toplumdaki herkesin refahının aynı anda artmasını gerektirir]]. Burada yalnız Ege'nin durumu düzelmiş, öteki kişilerin refahı artmamıştır; bu nedenle koşul sağlanmaz.",
+     "d": false,
+     "n": "Sonuç doğru ama ötekilerin refahının artması gerekmez, değişmemesi yeter."
+    },
+    {
+     "x": "Pareto iyileştirmesidir. Geliri düşük olan Ege'nin kazancı, Deniz'in kaybından daha önemlidir. [[Toplam refah arttığı sürece bir kişinin durumunun kötüleşmesi sonucu etkilemez]].",
+     "d": false,
+     "n": "Bir kişinin bile refahı azalırsa Pareto iyileştirmesi olmaz; toplam refaha bakılmaz."
+    },
+    {
+     "x": "Değildir. Pareto iyileştirmesinde bir kişinin refahı artarken ötekilerinki değişmez. Ege'nin durumu düzelmiştir, ama bu Deniz'in kötüleşmesi pahasına olmuştur.",
+     "d": true,
+     "n": "Ölçüt doğru: kimse kötüleşmemeli."
+    }
+   ]
   }
  ],
  "kartlar": [

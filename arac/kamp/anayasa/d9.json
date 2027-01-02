@@ -647,7 +647,7 @@
     },
     {
      "t": "p",
-     "x": "**Sebepler**: savaş ve seferberlik; ayaklanma, kalkışma; bölünmezliği ya da anayasal düzeni hedef alan **yaygın şiddet**; kamu düzeninin **ciddi bozulması**; **tabii afet**, **salgın**; ağır **ekonomik bunalım**."
+     "x": "**Sebepler** (md. 119): savaş, savaşı gerektirecek durum, seferberlik; ayaklanma, kalkışma; bölünmezliği ya da anayasal düzeni hedef alan **yaygın şiddet**; kamu düzeninin **ciddi bozulması**; **tabii afet**, **salgın**; ağır **ekonomik bunalım**."
     },
     {
      "t": "p",
@@ -658,7 +658,7 @@
      "items": [
       "**Yaşama hakkı** (savaş hukukuna uygun ölümler hariç)",
       "**Maddi ve manevi bütünlük**",
-      "Din, vicdan, düşünce **açıklamaya zorlanmama**",
+      "Din, vicdan, düşünce **açıklamaya zorlanmama** ve bunlardan **suçlanmama**",
       "Suç ve cezaların **geriye yürümemesi**",
       "**Masumiyet karinesi**"
      ]
@@ -2532,6 +2532,84 @@
     }
    ],
    "tip": "hata"
+  },
+  {
+   "id": "t20",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Komisyondaki usul hatası",
+   "b": "b1",
+   "zor": 3,
+   "olay": "Bir kanun teklifi komisyonda İçtüzüğe aykırı biçimde görüşülür. Genel Kurulda son oylamaya 290 üye katılır, 170 kabul çıkar ve kanun yayımlanır. İptal davasında yalnız komisyondaki hata ileri sürülür.",
+   "s": "AYM kanunu bu nedenle iptal edebilir mi?",
+   "c": [
+    {
+     "x": "İptal edemez. Çünkü [[kanunlar yalnız esas bakımından denetlenir]]; şekle ilişkin hiçbir eksiklik AYM önüne götürülemez. Genel Kurul kabulü 170 oyla gerçekleştiğine göre dava ancak içerik aykırılığı varsa sonuç verir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kanun şekil bakımından da denetlenir, ama yalnız son oylama çoğunluğu yönünden."
+    },
+    {
+     "x": "İptal edemez. Kanunda şekil denetimi son oylamanın öngörülen çoğunlukla yapılıp yapılmadığıyla sınırlıdır (md. 148/2). 170 oy hem 290'ın yarısını hem 151'i aşar; komisyon hatası bu denetime girmez.",
+     "d": true,
+     "n": "Denetimin konusunu bulur, çoğunluğu da hesaplar."
+    },
+    {
+     "x": "İptal edebilir. AYM kanunları şekil ve esas bakımından denetler. [[Komisyon aşaması da şeklin parçası olduğundan]] İçtüzüğe aykırı görüşme kanunu baştan sakatlar; 170 oyla kabul edilmiş olması bu eksikliği sonradan gidermez.",
+     "d": false,
+     "n": "Md. 148/2 şekil denetimini son oylamanın çoğunluğuyla sınırlar."
+    }
+   ]
+  },
+  {
+   "id": "t21",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kararname ile kurulan bakanlık",
+   "b": "b7",
+   "zor": 2,
+   "olay": "Cumhurbaşkanı olağan dönemde bir kararnameyle yeni bir bakanlık kurar ve teşkilatını düzenler. Konuda açık bir kanun hükmü yoktur. Muhalefet, yetki kanunu çıkarılmadığını ve metnin Meclis onayına sunulmadığını söyler.",
+   "s": "Bu iki gerekçe CBK'yi Anayasaya aykırı kılar mı?",
+   "c": [
+    {
+     "x": "Kılmaz. Olağan CBK doğrudan Anayasaya dayanır; yetki kanunu da Meclis onayı da aranmaz. Bakanlıkların kurulması md. 106/son'da CBK'ye bırakılmış bir konudur. Aykırılık savı varsa AYM'de dava açılabilir.",
+     "d": true,
+     "n": "Aranmayan iki şartı eler ve konunun dayanağını gösterir."
+    },
+    {
+     "x": "Kılmaz. Çünkü muhalefetin saydığı şartlardan yetki kanunu yalnız eski KHK'lerde vardı; [[Meclis onayı ise üç ay içinde tamamlanabilir]]. Onay gelene kadar kararname kanun hükmünde sayılır ve AYM denetimine kapalıdır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: onay ve üç ay kuralı OHAL CBK'sine aittir."
+    },
+    {
+     "x": "Kılar. Kararname çıkarabilmek için Meclisin [[amaç, kapsam, ilke ve süreyi gösteren bir yetki kanunu]] çıkarması gerekir. Bakanlık kurmak da münhasır kanun alanındadır; yetki kanunu olmadan yapılan düzenleme geçersizdir.",
+     "d": false,
+     "n": "Yetki kanunu 2017 öncesi olağan KHK'nin şartıdır; bakanlık kuruluşu CBK ile düzenlenir."
+    }
+   ]
+  },
+  {
+   "id": "t22",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Toplantı yasağı ve geçmişe ceza",
+   "b": "b4",
+   "zor": 3,
+   "olay": "OHAL'de çıkarılan kararnamenin 1. maddesi OHAL'in gerektirdiği ölçüde bazı meydanlarda toplantıyı geçici olarak yasaklar. 2. maddesi, yasaktan önce serbestken yapılmış toplantılara katılanlara ceza öngörür.",
+   "s": "İki hüküm md. 15 bakımından nasıl değerlendirilir?",
+   "c": [
+    {
+     "x": "Yalnız 2. madde aykırıdır. Nedeni [[toplantı hakkının md. 15'teki çekirdek haklardan biri olmasıdır]]; geçmişteki toplantılar bu nedenle cezalandırılamaz. 1. madde ise geleceğe ilişkin olduğu için bu korumanın dışında kalır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: çekirdekte olan toplantı hakkı değil, cezaların geriye yürümemesidir."
+    },
+    {
+     "x": "İkisi de uygundur. OHAL kararnamesi kanun hükmünde olduğundan [[bütün haklar gereken ölçüde durdurulabilir]]; suç ve cezalara ilişkin güvenceler de buna dahildir. Ölçülülük sağlandığı sürece ayrıca bir sınır aranmaz.",
+     "d": false,
+     "n": "Md. 15'teki beş çekirdek hakka OHAL'de de dokunulamaz; geriye yürümezlik bunlardandır."
+    },
+    {
+     "x": "1. madde uygundur: toplantı hakkı çekirdek alanda değildir, OHAL'de durumun gerektirdiği ölçüde sınırlanabilir. 2. madde aykırıdır: suç ve cezaların geriye yürümemesi OHAL'de bile dokunulamayan güvencedir.",
+     "d": true,
+     "n": "Ölçülülüğe bağlı hak ile dokunulamaz çekirdeği iki maddede ayırır."
+    }
+   ]
   }
  ],
  "kartlar": [

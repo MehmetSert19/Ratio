@@ -1755,6 +1755,110 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Önerinin geri alınması",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Saatçi (A), koleksiyoncu (B)'ye mektupla bir cep saatini 90.000 TL'ye önerir. Mektup salı günü (B)'nin posta kutusuna konur; (B) şehir dışındadır. Çarşamba (A) telefon edip önerisinden vazgeçtiğini (B)'ye söyler. (B) cuma eve döner, mektubu okur ve hemen kabul yazısı yollar.",
+   "s": "Satış kuruldu mu?",
+   "c": [
+    {
+     "x": "Satış kuruldu. Öneri salı günü posta kutusuna konmakla (B)'ye ulaştı ve (A)'yı bağladı. [[Geri alma öneriden sonra ulaştığı için sonuç doğurmaz]]; (B)'nin cuma günkü kabulü sözleşmeyi kurar.",
+     "d": false,
+     "n": "Geç ulaşan geri alma da muhatap onu öneriden önce öğrenirse etkilidir (TBK 10)."
+    },
+    {
+     "x": "Satış kurulmadı. Geri alma mektuptan sonra ulaştı, ama (B) onu mektubu okumadan önce öğrendi. TBK 10'a göre öneri yapılmamış sayılır; ortada kabul edilecek bir öneri kalmamıştır.",
+     "d": true,
+     "n": "TBK 10'un ikinci ihtimali: sonra ulaşan ama önce öğrenilen geri alma."
+    },
+    {
+     "x": "Satış kurulmadı. [[Öneren, kabul kendisine ulaşıncaya kadar önerisinden her zaman dönebilir]]. (B)'nin kabulü cuma günü yollandığına göre (A) çarşamba günü önerisini geçerli olarak geri almıştır.",
+     "d": false,
+     "n": "Sonuç doğru ama öneri bağlayıcıdır; dönmeyi sağlayan, geri almanın önce öğrenilmesidir."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Telefonda süresiz öneri",
+   "b": "b5",
+   "zor": 2,
+   "olay": "(A), telefonda (B)'ye kanosunu 25.000 TL'ye satmayı önerir; süre belirtmez. (B) “bir düşüneyim” der ve görüşme biter. (B) ertesi sabah e-postayla “kabul ediyorum” yazar. (A) kanoyu artık satmak istememektedir.",
+   "s": "(A) önerisiyle bağlı mı?",
+   "c": [
+    {
+     "x": "Bağlı değildir. Telefon görüşmesi hazırlar arası sayılır; süresiz öneri görüşme sürerken hemen kabul edilmeliydi (TBK 4). Görüşme kabul olmadan bittiği için öneri (A)'yı artık bağlamaz.",
+     "d": true,
+     "n": "Hazıra yapılan süresiz öneri, görüşme kesilince bağlayıcılığını yitirir."
+    },
+    {
+     "x": "Bağlıdır. Taraflar aynı yerde bulunmadığı için [[öneri hazır olmayana yapılmıştır]]. (B)'nin düşünmesi ve cevabının ulaşması için gereken uygun süre ertesi sabah dolmamıştır; kabul zamanındadır.",
+     "d": false,
+     "n": "Telefon TBK 4 bakımından hazırlar arasıdır; düşünme süresi tanınmaz."
+    },
+    {
+     "x": "Bağlı değildir. (B) kabulünü e-postayla bildirmiştir; oysa [[öneri hangi yolla yapıldıysa kabul de aynı yolla bildirilmelidir]]. Telefonda yapılan öneri ancak telefonla kabul edilebilirdi.",
+     "d": false,
+     "n": "Kabul şekilsizdir; sorun kabulün yolu değil, görüşme bittikten sonra gelmesidir."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Vitrindeki etiket",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Mağaza sahibi (S), vitrine üzerinde 12.000 TL etiketi bulunan bir bisiklet koyar; başka bir not yoktur. İçeri giren (M), “vitrindekini etiketteki fiyata alıyorum” der. (S), “15.000'den aşağı vermem, etiket yalnızca müşteriyi içeri çağırmak için” diye karşılık verir.",
+   "s": "12.000 TL üzerinden satış kuruldu mu?",
+   "c": [
+    {
+     "x": "Kurulmadı. [[Etiketli mal sergilemek öneriye davettir]]; asıl öneriyi “alıyorum” diyen (M) yapmıştır. (S) bu öneriyi reddedip 15.000 TL'lik yeni bir öneride bulunduğu için satış oluşmamıştır.",
+     "d": false,
+     "n": "TBK 8/2'ye göre fiyatlı sergileme, aksi açıkça anlaşılmadıkça öneridir."
+    },
+    {
+     "x": "Kuruldu. Çünkü [[satıcı malı sergilediği anda sözleşme oluşmuştur]]; (M)'nin sözü yalnız bedeli ödeyeceğini bildirir. Bu yüzden (S), 12.000 TL karşılığında bisikleti teslim etmek zorundadır.",
+     "d": false,
+     "n": "Sonuç doğru ama sergileme yalnız öneridir; sözleşmeyi (M)'nin kabulü kurar."
+    },
+    {
+     "x": "Kuruldu. Fiyatıyla sergilenen mal, aksi açıkça ve kolayca anlaşılmadıkça öneridir (TBK 8/2). (S) bağlanmak istemediğini gösteren bir kayıt koymamıştır; (M)'nin “alıyorum” sözü kabuldür.",
+     "d": true,
+     "n": "Karine, uygulanması ve kabul anı tam."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Susan avukat",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(M), kira alacağı davasını yürütmesi için avukat (V)'ye dosyasını ve açık bir vekâlet önerisi gönderir. (V) yazıyı alır, işi istemediği hâlde hiçbir cevap vermez. Haftalar sonra (M) davayı sorunca (V), “ben kabul etmedim ki” der.",
+   "s": "Vekâlet sözleşmesi kuruldu mu?",
+   "c": [
+    {
+     "x": "Kurulmadı. Kabul açık ya da örtülü bir irade beyanıdır. [[Susma hiçbir durumda kabul sayılmaz]]; (V) işe başlamadığı ve dosya için bir adım atmadığı için örtülü kabulden de söz edilemez.",
+     "d": false,
+     "n": "Kural doğru, ama TBK 503 meslek gereği vekâlette bu kuralın istisnasıdır."
+    },
+    {
+     "x": "Kuruldu. Önerilen işi görmek (V)'nin mesleğinin gereğidir; böyle bir öneri hemen reddedilmezse vekâlet kurulmuş sayılır (TBK 503). Genel kuralın aksine burada susmak (V)'yi bağlar.",
+     "d": true,
+     "n": "İstisnanın şartı (meslek) ve eksik olan davranış (hemen ret) gösterilmiş."
+    },
+    {
+     "x": "Kuruldu. (M) yazılı ve açık bir öneri göndermiştir. [[Kendisine yazılı öneri gelen herkes, uygun sürede reddetmezse öneriyi kabul etmiş sayılır]]; (V) de haftalarca susarak sözleşmeyi kurmuştur.",
+     "d": false,
+     "n": "Sonuç doğru ama dayanak yazılı öneri değil, işin (V)'nin mesleği gereği olmasıdır."
+    }
+   ]
   }
  ],
  "kartlar": [

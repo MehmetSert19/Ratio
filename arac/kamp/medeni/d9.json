@@ -2235,6 +2235,84 @@
      "n": "Devlet doğrudan sorumludur ve dava sicilin tutulduğu yerde açılır."
     }
    ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Doğmuş alacaktan vazgeçmek",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(B), dikkatsizliği yüzünden komşusu (A)'nın halılarını su altında bırakır. (A), zararını bilerek ve özgürce, (B) ile yazılı ibra sözleşmesi yapıp bu alacağından vazgeçer. Bir ay sonra “TMK 23'e göre kimse haklarından vazgeçemez” diyerek parayı ister.",
+   "s": "(A)'nın TMK 23'e dayanması yerinde midir?",
+   "c": [
+    {
+     "x": "Yerindedir. TMK 23 kişiyi kendi işlemlerine karşı da korur. [[Kimse haklarından kısmen de olsa vazgeçemeyeceği için]] ibra sözleşmesi kesin hükümsüzdür. (A), halılarının bedelini (B)'den isteyebilir.",
+     "d": false,
+     "n": "23 hak ve fiil ehliyetinden vazgeçmeyi yasaklar, doğmuş tek bir haktan vazgeçmeyi değil."
+    },
+    {
+     "x": "Yerinde değildir. TMK 23, hak ve fiil ehliyetinden vazgeçmeyi yasaklar; doğmuş belirli bir haktan vazgeçmeyi yasaklamaz. (A) ehliyetini değil, var olan bir alacağını bırakmıştır. İbra geçerlidir.",
+     "d": true,
+     "n": "Ehliyetten vazgeçme ile doğmuş haktan vazgeçmeyi ayırır."
+    },
+    {
+     "x": "Yerinde değildir. [[TMK 23 yalnız üçüncü kişilerin saldırılarına karşı koruma sağlar]], kişiyi kendi sözleşmesine karşı korumaz. (A) ibrayı kendi isteğiyle imzaladığından TMK 23'e hiçbir sözleşmede dayanamaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: saldırıya karşı koruyan 24'tür; 23 kişiyi kendi işlemine karşı korur."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Manevi tazminat istemini devretmek",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(B), (A)'nın özel mektuplarını izinsiz yayımlar. (A) uğraşmak istemez; manevi tazminat istemini yazılı olarak kardeşi (K)'ya devreder. (B) bu istemi hiçbir aşamada kabul etmemiştir. (K), (B)'ye dava açar.",
+   "s": "(K), devraldığı istemle manevi tazminat alabilir mi?",
+   "c": [
+    {
+     "x": "Alamaz. Manevi tazminat kişilik hakkına sıkı sıkıya bağlıdır. [[Bu istem, karşı taraf kabul etmiş olsa bile hiçbir zaman devredilemez]] ve mirasçılara da geçmez. Davayı ancak (A) açabilir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: karşı taraf kabul ederse devredilir, ileri sürülmüşse mirasçıya geçer."
+    },
+    {
+     "x": "Alabilir. Saldırı gerçekleşince (A) lehine bir para alacağı doğmuştur. [[Manevi tazminat da her alacak gibi yazılı sözleşmeyle devredilir]]; (B)'nin kabulü aranmaz. (K) yeni alacaklı olarak dava açabilir.",
+     "d": false,
+     "n": "TMK 25/IV bu alacağa özel bir şart koyar: karşı tarafın kabulü."
+    },
+    {
+     "x": "Alamaz. Manevi tazminat istemi, karşı taraf kabul etmedikçe devredilemez (TMK 25/IV). (B) istemi kabul etmediğinden devir sonuç doğurmaz. Hak (A)'da kalır; davayı (A)'nın kendisi açmalıdır.",
+     "d": true,
+     "n": "Devir şartını ve şart yokken davacının kim olduğunu yazar."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Boşanan doktorun soyadı",
+   "b": "b4",
+   "zor": 2,
+   "olay": "Göz doktoru (D), yirmi yıldır evlilikte aldığı soyadıyla tanınır, kliniği de bu adı taşır. Boşanınca bu soyadını kullanmak için izin ister. Eski kocasına bir zarar doğmayacağı anlaşılır. Hâkim yine de “Takdir bana aittir” diyerek istemi reddeder.",
+   "s": "Ret kararı doğru mudur?",
+   "c": [
+    {
+     "x": "Doğru değildir. Boşanan kadın kural olarak önceki soyadına döner. Ama kullanmakta menfaati varsa ve eski kocaya zarar vermeyecekse hâkim izin vermek zorundadır (TMK 173). İki şart da gerçekleşmiştir.",
+     "d": true,
+     "n": "İki şartı sayar ve iznin zorunlu olduğunu yazar."
+    },
+    {
+     "x": "Doğrudur. Boşanan kadın önceki soyadına döner. TMK 173'teki şartlar gerçekleşse de [[izin verip vermemek hâkimin serbest takdirindedir]]. Hâkim bu yetkisini kullandığı için karar hukuka uygundur ve (D) önceki soyadını kullanır.",
+     "d": false,
+     "n": "Menfaat var ve zarar yoksa hâkim izin vermek zorundadır."
+    },
+    {
+     "x": "Doğru değildir. Evlenmeyle alınan soyadı boşanmadan sonra da sürer. [[(D) bu soyadını hâkimden izin almadan kullanmaya devam edebilir]]; hâkimin istemi reddetmesi bu yüzden sonuç doğurmaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kural önceki soyadına dönüştür, kullanmak için izin şarttır."
+    }
+   ]
   }
  ],
  "kartlar": [

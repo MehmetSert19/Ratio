@@ -1254,6 +1254,58 @@
      "n": "Sonraki kanun lehe ise geçmişe yürür (TCK 7/2)."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Süresi dolan salgın kanunu",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Bir kanun, yalnız 1 Mart–1 Eylül arasında yürürlükte kalacağını baştan yazarak bazı malların stoklanmasını suç sayar. (A) Mayısta stok yapar, Ekimde yakalanır. Yargılandığı sırada kanunun süresi dolmuştur ve fiil başka kanunda suç değildir.",
+   "s": "(A) cezalandırılabilir mi?",
+   "c": [
+    {
+     "x": "Cezalandırılabilir. Bu süreli bir kanundur ve süresi dolsa da yürürlükte olduğu dönemde işlenen suçlara uygulanmaya devam eder (TCK 7/4). Lehe kanun kuralı burada (A)'yı kurtarmaz.",
+     "d": true,
+     "n": "Süreli kanunun ileriye yürümesini lehe kanun kuralından ayırdığı için tam puan."
+    },
+    {
+     "x": "Cezalandırılamaz. Hüküm verilirken fiil artık suç değildir. [[Suç olmaktan çıkan fiile ceza verilmemesi kuralı süreli kanunlar için de aynen geçerlidir]]; bu yüzden lehe olan yeni durum uygulanır.",
+     "d": false,
+     "n": "TCK 7/4 süreli kanunu bu kuraldan ayırır: kendi döneminin suçlarına uygulanmaya devam eder."
+    },
+    {
+     "x": "Cezalandırılabilir. Lehe kanun yalnız [[hüküm kesinleştikten sonra çıkarsa dikkate alınır]]; burada yargılama henüz sürdüğünden Mayıstaki kanun uygulanır. Sürenin dolması da önemsizdir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: lehe kanun yargılamada da uygulanır; sonucu veren süreli kanun kuralıdır."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Aylara yayılan zincirleme suç",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(A), aynı işyerinden tek bir suç işleme kararıyla Ocak, Şubat ve Mart aylarında hırsızlık yapar; fiiller zincirleme suç oluşturur. Hırsızlığın cezası 1 Martta ağırlaştırılır. Son hırsızlık 10 Marttadır.",
+   "s": "Hangi kanun uygulanır?",
+   "c": [
+    {
+     "x": "Ağırlaştırılmış kanun uygulanır. Çünkü [[yargılama sırasında yürürlükte olan kanun esas alınır]] ve hâkim hüküm verdiği gün geçerli olan metne bakar. Fiillerin hangi ayda işlendiği ise önemsizdir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: belirleyici olan yargılama günü değil, son suçun işlendiği gündür."
+    },
+    {
+     "x": "Önceki, hafif kanun uygulanır. Zincirleme suçta [[ilk suçun işlendiği an suç tarihi sayılır]]. Cezayı ağırlaştıran kanun Ocakta yoktu; uygulanması aleyhe kanunun geçmişe yürütülmesi olur.",
+     "d": false,
+     "n": "Zincirleme suçta suç tarihi son suçun işlendiği andır."
+    },
+    {
+     "x": "Ağırlaştırılmış kanun uygulanır. Zincirleme suçta suç tarihi son suçun işlendiği andır, o da 10 Marttır. Yeni kanun o gün yürürlükte olduğu için bu, aleyhe kanunun geçmişe yürütülmesi değildir.",
+     "d": true,
+     "n": "Suç tarihini doğru bulup geçmişe yürüme itirazını karşıladığı için tam puan."
+    }
+   ]
   }
  ],
  "kartlar": [

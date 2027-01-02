@@ -84,7 +84,7 @@ for i, Y in D.items():
             var.add(a)
             if alan == 'kartlar' and (not x['on'] or not 1 <= len(x['arka']) <= 4): hata.append(f"{i} {x['id']}: kart eksik ya da 4 satırdan uzun")
             if x.get('tip') != 'hata' and alan == 'dene' and not x['s']: hata.append(f"{i} {x['id']}: s yok")
-        if len(eski) + len(Y[alan]) < (20 if alan == 'kartlar' else 0): hata.append(f'{i}: kart {len(eski) + len(Y[alan])} < 20')
+        if len(eski) + len(Y[alan]) < (20 if alan == 'kartlar' and Y[alan] else 0): hata.append(f'{i}: kart {len(eski) + len(Y[alan])} < 20')
         o[alan] = eski + Y[alan]
     D[i] = o
 if hata: print('YAZILMADI\n' + '\n'.join(hata)); sys.exit(1)

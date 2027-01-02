@@ -2413,6 +2413,32 @@
      "n": "Bağışık gemide bu işlemler yapılamaz; muhatap bayrak devletidir."
     }
    ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Girişten önce işlenen suç",
+   "b": "b6",
+   "zor": 3,
+   "olay": "B bayraklı gemide açık denizde bir tayfa öldürülür. Gemi ertesi gün A’nın karasularından, hiçbir limana ya da içsuya uğramadan geçer. Kimse A’dan yardım istemez.",
+   "s": "A bu öldürme yüzünden gemiyi durdurup şüpheliyi tutuklayabilir mi?",
+   "c": [
+    {
+     "x": "Tutuklayabilir. Öldürme ağır bir suçtur ve gemi artık A’nın egemenlik alanındadır. [[m.27/2 karasularına giren gemide her önlemi alma yetkisi verir]]; suçun açık denizde işlenmesi önemsizdir.",
+     "d": false,
+     "n": "m.27/2 yalnız içsudan çıkıp geçen gemi içindir; bu gemi içsuya hiç girmemiştir."
+    },
+    {
+     "x": "Tutuklayamaz. Suç, gemi karasularına girmeden önce işlenmiştir ve gemi içsuya uğramadan geçmektedir. m.27/5’e göre A bu suç için önlem alamaz; suçun ağırlığı bunu değiştirmez.",
+     "d": true,
+     "n": "Suçun nerede işlendiğini ve geminin yolunu birlikte değerlendirip doğru fıkrayı buluyor."
+    },
+    {
+     "x": "Tutuklayamaz. Karasularından geçen yabancı gemi bayrak devletinin ülkesi gibidir. [[Kıyı devleti geçen gemide hiçbir hâlde ceza yetkisi kullanamaz]]; yetki her durumda yalnız B’dedir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: m.27/1’de dört istisna vardır; burada engel m.27/5’tir."
+    }
+   ]
   }
  ],
  "kartlar": [

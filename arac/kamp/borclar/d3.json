@@ -1027,7 +1027,7 @@
    "blocks": [
     {
      "t": "p",
-     "x": "**Hangi norm?** Tüketicide TKHK 5 (haksız şart), tacirler arasında TTK, diğerlerinde TBK 20–25. Metinlerin **özdeş olması gerekmez**; “**tartışılarak kabul edildi**” kaydı tek başına GİK olmaktan çıkarmaz; izinle hizmet verenlere ve kamu kurumlarına da uygulanır."
+     "x": "**Hangi norm?** Tüketicide TKHK 5 (haksız şart), tacirler arasında önce TTK 55/1-f; boşlukta ve diğerlerinde TBK 20–25. Metinlerin **özdeş olması gerekmez**; “**tartışılarak kabul edildi**” kaydı tek başına GİK olmaktan çıkarmaz; izinle hizmet verenlere ve kamu kurumlarına da uygulanır."
     },
     {
      "t": "tablo",
@@ -1987,6 +1987,136 @@
     }
    ],
    "tip": "test"
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Değerini kimse bilmiyordu",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Deneyimsiz (A), dedesinden kalan pulu (B)'ye 2.000 TL'ye satar. Pulun o günkü gerçek değeri 90.000 TL'dir. Pul merakı yeni olan (B) de değeri bilmemekte, (A)'nın bu konudaki deneyimsizliğini fark etmemektedir; biraz araştırsa öğrenebilirdi.",
+   "s": "(A), aşırı yararlanma hükmüne (TBK 28) dayanabilir mi?",
+   "c": [
+    {
+     "x": "Dayanabilir. Edimler arasında açık oransızlık vardır ve (A) deneyimsizdir. (B) araştırsa değeri öğrenebilirdi; [[istismar için karşı tarafın durumu bilmesi gerekmesi yeterlidir]], ayrıca bilmesi aranmaz.",
+     "d": false,
+     "n": "İstismar bilerek yararlanmadır; “bilmesi gerekirdi” TBK 28 için yetmez."
+    },
+    {
+     "x": "Dayanamaz. Açık oransızlık ve deneyimsizlik vardır, ama üçüncü şart eksiktir: (B) bu durumdan bilerek yararlanmamıştır. Araştırsa öğrenebilecek olması istismar sayılmaz.",
+     "d": true,
+     "n": "Üç şart tek tek denenmiş, eksik olan gösterilmiş."
+    },
+    {
+     "x": "Dayanamaz. TBK 28 yalnız zor durumda kalanı korur. [[Deneyimsizlik tek başına bu hükmün kapsamına girmez]]; (A) ise ne paraya sıkışmış ne de satışa zorlanmıştır, bu yüzden hüküm ona yardım etmez.",
+     "d": false,
+     "n": "Sonuç doğru ama deneyimsizlik de sayılan hâllerdendir; eksik olan istismardır."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Tek imzalı bağış sözü",
+   "b": "b6",
+   "zor": 2,
+   "olay": "(A), yeğeni (Y)'ye “piyanomu gelecek ay sana bağışlayacağım” diye bir metin yazıp imzalar ve verir. (Y) sevinerek kabul eder ama metni imzalamaz. (A) vazgeçer ve metinde (Y)'nin imzası bulunmadığını söyler.",
+   "s": "Bağışlama vaadi şekil bakımından geçerli mi?",
+   "c": [
+    {
+     "x": "Geçerli değildir. Taşınır bağışlama vaadi yazılı şekle bağlıdır. [[Yazılı şekil için metinde iki tarafın da imzası bulunmalıdır]]; (Y)'nin imzası eksik olduğu için vaat kesin hükümsüzdür.",
+     "d": false,
+     "n": "İmza yalnız borç altına girenden aranır (TBK 14); (Y) borçlanmıyor."
+    },
+    {
+     "x": "Geçerlidir. [[Taşınır bir malı bağışlama sözü hiçbir şekle bağlı değildir]]; (A)'nın sözü ve (Y)'nin kabulü yeterlidir. Metin yalnız ispatı kolaylaştırır, imzaların tam olup olmaması önemsizdir.",
+     "d": false,
+     "n": "Sonuç doğru ama taşınır bağışlama vaadi adi yazılı şekle bağlıdır (TBK 288/1)."
+    },
+    {
+     "x": "Geçerlidir. Taşınır bağışlama vaadi adi yazılı şekle bağlıdır ve bu şekil sağlanmıştır. İmza yalnız borç altına girenden istenir; burada borçlanan tek kişi (A)'dır ve o imzalamıştır.",
+     "d": true,
+     "n": "Şekil ile imzayı kimin atacağı doğru saptanmış."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kaparo verilmiş bahçe",
+   "b": "b7",
+   "zor": 3,
+   "olay": "(A) ile (B), bir zeytinliğin satışı için kendi aralarında bir kâğıt imzalar; resmi şekil gerektiğini ikisi de ihmalle atlar. (B) küçük bir kaparo verir; zeytinlik teslim edilmez, kalan bedel ödenmez. (A) bir hafta sonra satıştan vazgeçer.",
+   "s": "(B), (A)'nın şekil eksikliğine dayanmasını hakkın kötüye kullanılması sayıp devri isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyemez. Resmi şekle uyulmayan satış kesin hükümsüzdür. Kötüye kullanma, edimler bilerek ve serbestçe ifa edildikten sonra gündeme gelir; burada iki taraf da ihmalkârdır ve ifa tamamlanmamıştır.",
+     "d": true,
+     "n": "Hakkın kötüye kullanılmasını doğuran olguların hiçbiri yok."
+    },
+    {
+     "x": "İsteyebilir. (A) kaparoyu kabul ederek sözleşmeye güven yaratmıştır. [[Bedelin bir bölümünün alınması şekil eksikliğini gidermeye yeter]]; sonradan geçersizliği ileri sürmek TMK 2/2'ye aykırıdır.",
+     "d": false,
+     "n": "Küçük bir kaparo yetmez; edimlerin bilerek ve serbestçe ifa edilmiş olması aranır."
+    },
+    {
+     "x": "İsteyemez. Taşınmaz satışında şekil kamu düzenindendir. [[Bu yüzden hakkın kötüye kullanılması itirazı taşınmaz satışında hiçbir zaman dinlenmez]]; bedelin tümü ödenseydi de sonuç aynı olurdu.",
+     "d": false,
+     "n": "Sonuç doğru ama bilerek tam ifa hâlinde bu itiraz dinlenir ve hâkim tescile karar verebilir."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Satış gösterilen tablo",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(D), yağlıboya tablosunu arkadaşı (F)'ye bağışlamak ister. Kardeşleri gücenmesin diye (F) ile anlaşıp 50.000 TL bedelli bir satış belgesi düzenler; bedel ödenmeyecektir. Tabloyu o gün (F)'ye bağış olarak teslim eder.",
+   "s": "Tablonun maliki kimdir?",
+   "c": [
+    {
+     "x": "(D) malik kalır. Satış muvazaalı olduğu için hükümsüzdür. [[Gizlenen bağışlama da muvazaa yüzünden hükümsüz olur]]; tablonun teslimi geçerli bir sebebe dayanmadığından mülkiyet (F)'ye geçmemiştir.",
+     "d": false,
+     "n": "Gizli işlem muvazaadan düşmez; kendi şartlarını taşıyorsa geçerlidir."
+    },
+    {
+     "x": "(F) maliktir. Tablo teslim edilmiştir ve [[ortada geçerli bir satış vardır]]. Bedelin ödenmemiş olması mülkiyetin geçmesine engel değildir; (D) yalnızca 50.000 TL'lik bedeli (F)'den isteyebilir.",
+     "d": false,
+     "n": "Sonuç doğru ama satış hiç istenmediği için hükümsüzdür; (F) bağışlamayla malik olur."
+    },
+    {
+     "x": "(F) maliktir. Görünüşteki satış muvazaa nedeniyle hükümsüzdür. Gizli bağışlama ise geçerlidir: konu taşınırdır ve tablo bağışlama iradesiyle elden teslim edilmiştir; resmi şekil gerekmez.",
+     "d": true,
+     "n": "Taşınmazdakinin tersine gizli işlem kendi şartlarını taşır."
+    }
+   ]
+  },
+  {
+   "id": "t20",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Olmasaydı yapmazdım",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Bir çeviri bürosu, bütün serbest çevirmenlere sunduğu matbu sözleşmeye “büro, çeviri ücretini tek başına düşürebilir” kaydını koyar. (Ç), kaydı okuyup imzalar. Kayıt uygulanmayınca büro, “bu madde olmasaydı sözleşmeyi yapmazdım, hepsi geçersizdir” der.",
+   "s": "Büronun savunması kabul edilir mi? (Uyuşmazlığa TBK 20–25 uygulanacaktır.)",
+   "c": [
+    {
+     "x": "Edilmez. Aleyhe tek yanlı değiştirme yetkisi yazılmamış sayılır (TBK 24); (Ç)'nin okuyup imzalaması bunu değiştirmez. Kalan hükümler geçerliliğini korur ve düzenleyen, o koşul olmasaydı sözleşmeyi yapmayacağını ileri süremez (TBK 22).",
+     "d": true,
+     "n": "Kaydın yaptırımı ile savunmayı kapatan hüküm birlikte yazılmış."
+    },
+    {
+     "x": "Edilmez. (Ç) kaydı okuyup imzaladığına göre [[değiştirme yetkisi sözleşmeye girmiştir ve büro ücreti düşürebilir]]. Madde geçerli olduğu için sözleşmenin bütünüyle geçersiz olduğu iddiası da dayanaksız kalır.",
+     "d": false,
+     "n": "Sonuç doğru ama TBK 24'teki yetki, okunup imzalansa da yazılmamış sayılır."
+    },
+    {
+     "x": "Edilir. Ücret, tarafların en önemli konusudur ve büro bu kayda güvenmiştir. [[Düzenleyen, koşul olmadan sözleşmeyi yapmayacağını kanıtlarsa sözleşmenin tamamı hükümsüz olur]]; taraflar verdiklerini geri alır.",
+     "d": false,
+     "n": "TBK 22 düzenleyene bu savunmayı açıkça kapatır."
+    }
+   ]
   }
  ],
  "kartlar": [

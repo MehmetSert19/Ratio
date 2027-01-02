@@ -1328,7 +1328,7 @@
      "kural": "989 süresi kaybolma günü başlar. 777 için 5 yıl iyiniyetli zilyetlik gerekir; iyiniyetli önceki zilyedin süresi eklenir.",
      "uygula": "Kayıptan bu yana 1 + 2 + 1 = 4 yıl geçti. İyiniyetli zilyetlik (A) 2 + (B) 1 = 3 yıldır.",
      "sonuc": "(S)’nin 1 yılı kalmıştır; (B)’nin malik olması için 2 yıl daha gerekir. (B) satın aldığı anda malik olmamıştır.",
-     "dikkat": "Kolye (A)’da kalsaydı (S), kuyumcuya ödenen bedeli vererek isterdi. Bulan (D) hiçbir zaman malik olamaz."
+     "dikkat": "Kolye (A)’da kalsaydı (S), kuyumcuya ödenen bedeli vererek isterdi. Bulan (D) zamanaşımıyla malik olamaz."
     }
    ],
    "akil": "Dava saati kayıptan, mülkiyet saati iyiniyetten işler."
@@ -1778,7 +1778,7 @@
    "s": "Aşağıdakilerden hangisi yanlıştır?",
    "c": [
     {
-     "x": "Kolye (D)'de kalsaydı (D) hiçbir zaman malik olamazdı.",
+     "x": "Kolye (D)'de kalsaydı (D) zamanaşımıyla malik olamazdı.",
      "d": false,
      "n": "Doğru; bulan kişi iyiniyetli değildir, TMK 777 işlemez."
     },
@@ -1945,6 +1945,136 @@
      "x": "Haklı değildir. (M) malik olduğundan intifa, [[malikin satışıyla kendiliğinden sona erer]]; (Ü)'nün iyiniyetli olup olmaması önemsizdir.",
      "d": false,
      "n": "Kural olarak alıcı yüklü mülkiyet kazanır; yükü iyiniyet siler."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Çalıntı para olduğunu bilen",
+   "b": "b2",
+   "zor": 2,
+   "olay": "(H), (A)'nın çekmecesinden içinde 80.000 TL bulunan mühürlü zarfı çalar. Zarfı hiç açmadan, olanı anlattığı arkadaşı (K)'ya borcuna karşılık verir. (A) aynı zarfı bir ay sonra (K)'nın evinde bulur.",
+   "s": "(A), zarftaki parayı (K)'dan geri isteyebilir mi?",
+   "c": [
+    {
+     "x": "İsteyebilir. Para (A)'nın elinden rızası dışında çıkmıştır. [[Çalınan para, iyiniyetli edinenden bile beş yıl içinde istenir (TMK 989/I)]]. Henüz bir ay geçtiği için (K)'nın hırsızlığı bilmesi sonucu etkilemez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: para iyiniyetliden istenemez (TMK 990); belirleyici olan (K)'nın bilmesidir."
+    },
+    {
+     "x": "İsteyebilir. TMK 990 çalınmış parada da korur, ama yalnız iyiniyetli edineni. (K) hırsızlığı bildiği için bu korumadan yararlanamaz. Kötüniyetli zilyetten eşya her zaman geri istenir (TMK 991/I).",
+     "d": true,
+     "n": "990'ın iyiniyet şartını ve kötüniyetlinin durumunu yazar."
+    },
+    {
+     "x": "İsteyemez. Para, taşınırlardan farklı bir kurala bağlıdır. TMK 990'a göre [[parayı eline geçiren, çalındığını bilse de derhal kazanır]]. (A) zararını ancak parayı çalan (H)'den isteyebilir.",
+     "d": false,
+     "n": "990 iyiniyet arar; çalındığını bilen korunmaz."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İstenmeyen bedel",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A)'nın antika halısı çalınır. İki yıl sonra (Ü) halıyı açık artırmadan iyiniyetle 90.000 TL'ye alır. (A) hemen dava açar. (Ü) yalnız “İyiniyetliyim, halıyı vermem” der; ödediği bedelden hiç söz etmez.",
+   "s": "Hâkim nasıl karar verir?",
+   "c": [
+    {
+     "x": "Halının geri verilmesine karar verir; bedel ödetmez. Çünkü [[bedel yalnız benzeri eşya satan bir dükkândan alana ödenir, açık artırma bunun dışındadır]]. (Ü) bedeli isteseydi de sonuç aynı olurdu.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: 989/II açık artırmayı da sayar; (Ü) istese bedelini alırdı."
+    },
+    {
+     "x": "Halının, 90.000 TL ödenmesi karşılığında geri verilmesine karar verir. (Ü) açık artırmadan iyiniyetle aldığı için [[hâkim bedeli istem olmasa da kendiliğinden gözetir]]; (A) ödemezse halıyı alamaz.",
+     "d": false,
+     "n": "Bedeli edinen istemelidir; hâkim re'sen dikkate almaz."
+    },
+    {
+     "x": "Halının geri verilmesine karar verir. Çalınmanın üzerinden beş yıl geçmemiştir. Açık artırmadan alan (Ü) bedeli isteyebilirdi (TMK 989/II), ama istememiştir; hâkim bunu re'sen dikkate almaz.",
+     "d": true,
+     "n": "Süreyi, bedel hakkını ve istem şartını birlikte yazar."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Yedi yıl takılan kayıp yüzük",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(B), plajda içinde (A)'nın adı ve telefonu kazılı bir yüzük bulur. Kimseye haber vermez, yedi yıl boyunca kendi malı gibi takar. (A) yüzüğü bir fotoğrafta tanır ve geri ister.",
+   "s": "(A) yüzüğü geri alabilir mi?",
+   "c": [
+    {
+     "x": "Alabilir. (B) yüzüğün başkasına ait olduğunu bilir, yani kötüniyetlidir. TMK 777 iyiniyetli zilyetlik aradığından malik olamaz. Kötüniyetli zilyede karşı beş yıllık süre de işlemez (TMK 991/I).",
+     "d": true,
+     "n": "Hem kazandırıcı zamanaşımını hem dava süresini kötüniyete bağlar."
+    },
+    {
+     "x": "Alabilir. TMK 989'daki beş yıllık süre [[malikin yüzüğün yerini öğrendiği gün başlar]]. (A) yüzüğü yeni gördüğünden süre dolmamıştır. Süre dolana kadar (B) zamanaşımıyla da malik olamaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: 989 süresi elden çıkınca başlar; (B)'ye karşı ise süre hiç yoktur."
+    },
+    {
+     "x": "Alamaz. (B) yüzüğü yedi yıl davasız, aralıksız ve malik sıfatıyla elinde tutmuştur. [[TMK 777'deki beş yıl dolduğu için malik olmuştur]]. (A)'nın TMK 989'a dayanan beş yıllık dava süresi de çoktan geçmiştir.",
+     "d": false,
+     "n": "777 iyiniyet de arar; eşyayı bulup saklayan zamanaşımıyla kazanamaz."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Önce bilen, sonra bilmeyen alıcı",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(A)'nın yazlığı, geçersiz bir sözleşmeyle (Y) adına tescil edilir. Geçersizliği bilen (K), yazlığı (Y)'den satın alır ve tapuya yazılır. (K) de bir ay sonra, hiçbir şey bilmeyen ve bilmesi gerekmeyen (L)'ye satar; (L) adına tescil yapılır.",
+   "s": "Yazlığın maliki kimdir?",
+   "c": [
+    {
+     "x": "(L)'dir. [[(K) adına tescil yapılınca mülkiyet (K)'ya geçmiştir]]; tapuya yazılan kişi maliktir. (L) de yazlığı gerçek malikten satın aldığı için iyiniyetine bakmaya gerek kalmadan kazanmıştır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: (K) kötüniyetlidir, malik olmadı; (L) iyiniyeti sayesinde kazandı."
+    },
+    {
+     "x": "(L)'dir. (Y) adına tescil yolsuzdur; bunu bilen (K) tescile dayanamaz (TMK 1024) ve malik olmaz. Kayıt (K) üzerindeyken de yolsuzdur. (L) ise bu kayda iyiniyetle güvenmiş, TMK 1023 ile derhal kazanmıştır.",
+     "d": true,
+     "n": "Zincirin her halkasında tescilin durumunu ve iyiniyeti ayrı inceler."
+    },
+    {
+     "x": "(A)'dır. (K) geçersizliği bildiği için malik olmamıştır. [[Zincire kötüniyetli biri girince ondan sonra alanlar da korunmaz]]. (L) ancak on yıl iyiniyetle zilyet kalırsa zamanaşımıyla malik olabilir.",
+     "d": false,
+     "n": "1023 için kazanan kişinin kendi iyiniyeti aranır; öncekinin kötüniyeti (L)'yi etkilemez."
+    }
+   ]
+  },
+  {
+   "id": "t19",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İyiniyeti kim ispatlar?",
+   "b": "b1",
+   "zor": 2,
+   "olay": "(A), çadırını bir haftalığına (B)'ye kiralar. (B) çadırı olağan fiyatına (C)'ye satıp teslim eder. Davada (A), “(C) iyiniyetli olduğunu ispatlasın” der; (C)'nin durumu bildiğini ya da özensiz davrandığını gösteren hiçbir delil yoktur.",
+   "s": "(A)'nın davası nasıl sonuçlanır?",
+   "c": [
+    {
+     "x": "Reddedilir. [[(C)'nin iyiniyeti kesin kabul edilir; aksi hiçbir delille ispatlanamaz]]. (A), (C)'nin durumu bildiğini gösterseydi bile sonuç değişmezdi; çünkü çadırı (B)'ye kendi rızasıyla bırakmıştır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: aksi ispatlanabilir; kötüniyetli alıcı 988'den yararlanamaz."
+    },
+    {
+     "x": "Kabul edilir. İyiniyetten yararlanmak isteyen onu ispatlamalıdır. [[(C) iyiniyetini ispatlayamadığı için kötüniyetli sayılır]] ve TMK 988'e dayanamaz. Çadır, kiraya veren malik (A)'ya geri verilir.",
+     "d": false,
+     "n": "İyiniyet asıldır; ispat yükü aksini iddia eden (A)'dadır."
+    },
+    {
+     "x": "Reddedilir. İyiniyet asıldır (TMK 3/I); aksini (A) ispatlamalıydı, ispatlayamadı. (B) çadırı (A)'nın rızasıyla aldığından emin sıfatıyla zilyettir. (C) de teslimle derhal malik olmuştur (TMK 988).",
+     "d": true,
+     "n": "İspat yükünü doğru kişiye yükler, sonra 988'i uygular."
     }
    ]
   }

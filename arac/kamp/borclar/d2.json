@@ -1501,6 +1501,110 @@
      "n": "Şart, ölçü ve rücu birlikte yazılmış."
     }
    ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Yanlış toplanan bedel",
+   "b": "b1",
+   "zor": 2,
+   "olay": "(S), (B)'ye tanesi 1.500 TL'den 40 sandalye satar. Birim fiyat ve adet sözleşmede doğru yazılıdır; toplam ise çarpma hatasıyla 60.000 yerine 50.000 TL gösterilir. (B), (S) için tek yolun sözleşmeyi iptal etmek olduğunu söyler.",
+   "s": "Bu hata sözleşmeyi nasıl etkiler?",
+   "c": [
+    {
+     "x": "(S) bir yıl içinde sözleşmeyi iptal edebilir. Bedelin 10.000 TL eksik yazılması [[miktarda yanılmadır ve esaslıdır]]. İptal edilmezse (B) yalnız sözleşmede yazan 50.000 TL'yi öder.",
+     "d": false,
+     "n": "Ortada miktar yanılması değil, basit hesap yanlışlığı var; iptal değil düzeltme gerekir."
+    },
+    {
+     "x": "Hata düzeltilir, bedel 60.000 TL'dir. Çünkü [[(B) yanılmayı bilebilecek durumdaysa sözleşme (S)'nin istediği gibi kurulur]]; (B) bunu fark edemeyecek olsaydı (S)'nin elinde yalnız iptal hakkı kalırdı.",
+     "d": false,
+     "n": "Sonuç doğru ama basit hesap yanlışlığı, karşı tarafın bilmesine bakılmadan düzeltilir."
+    },
+    {
+     "x": "Sözleşme ayakta kalır, toplam 60.000 TL olarak düzeltilir. Birim fiyat ve adette iki tarafın iradesi uyuşmuştur; yalnız çarpım yanlıştır. Basit hesap yanlışlığı iptal hakkı vermez (TBK 31).",
+     "d": true,
+     "n": "Hesap hatası ile miktarda yanılma doğru ayrılmış."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Söylenmeyen tayin",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Öğretmen (A), İzmir'e tayin edildiğini sanarak orada bir daire satın alır. Tayin listesini yanlış okumuştur. Görüşmelerde satıcı (S)'ye ne mesleğinden ne taşınma nedeninden söz etmiştir; (S)'nin bunu anlayabileceği bir belirti de yoktur.",
+   "s": "(A), temel yanılmasına dayanarak satışı iptal edebilir mi?",
+   "c": [
+    {
+     "x": "İptal edemez. Tayin (A) için belirleyici bir saiktir, ama (S) dairenin bu yüzden alındığını bilmiyordu ve bilebilecek durumda değildi. Saik yanılması bu bilinebilirlik olmadan esaslı sayılmaz (TBK 32).",
+     "d": true,
+     "n": "Eksik olan şart, saikin temel olduğunun bilinebilmesidir."
+    },
+    {
+     "x": "İptal edemez. Listeyi yanlış okuyan (A) kendi dikkatsizliğiyle yanılmıştır. [[Yanılmasında kusurlu olan taraf iptal hakkını kullanamaz]]; bu yüzden satış her iki taraf için de bağlayıcı kalır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: kusur iptali engellemez, tazminat doğurur (TBK 35)."
+    },
+    {
+     "x": "İptal edebilir. Tayin, sözleşme yapılırken var sanılan bir olgudur ve (A) gerçeği bilseydi daireyi almazdı. [[Saikin yanılan için vazgeçilmez olması yeterlidir]]; (S)'nin durumu aranmaz.",
+     "d": false,
+     "n": "Sübjektif esaslılık yetmez; karşı tarafın saiki bilebilmesi de gerekir."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Gerçek borç ve icra uyarısı",
+   "b": "b5",
+   "zor": 3,
+   "olay": "(A), (B)'ye 80.000 TL muaccel borcunu ödemez. (B), “borcunu gösteren bir belge imzalamazsan yarın icra takibi başlatırım” der. (A) yalnız 80.000 TL borçlu olduğunu yazan belgeyi imzalar; belgede ek faiz ya da başka bir yarar yoktur. (A) sonra korkutmaya dayanır.",
+   "s": "(A) belgeyi korkutma nedeniyle geçersiz kılabilir mi?",
+   "c": [
+    {
+     "x": "Evet. İcra takibi (A)'nın malvarlığı için ağır ve yakın bir tehlikedir, imza da bu yüzden atılmıştır. [[Hakkın kullanılacağı tehdidi de her durumda korkutma sayılır]]; (A) bir yıl içinde bağlı olmadığını bildirebilir.",
+     "d": false,
+     "n": "Hakkın kullanılacağı tehdidi ancak aşırı menfaat sağlanırsa korkutmadır (TBK 38)."
+    },
+    {
+     "x": "Hayır. Korkutmadan söz etmek için tehdidin kişiliğe yönelmesi gerekir. [[Yalnız malvarlığını hedef alan bir uyarı korkutma oluşturmaz]]; icra takibi de (A)'nın yalnızca mallarını etkileyecektir.",
+     "d": false,
+     "n": "Sonuç doğru ama malvarlığına yönelik tehlike de korkutma için yeter; eksik olan aşırı menfaattir."
+    },
+    {
+     "x": "Hayır. (B), kanunun verdiği takip hakkını kullanacağını söylemiştir. Bu ancak aşırı menfaat sağlamak için kullanılırsa korkutma olur (TBK 38). Belge yalnız gerçek borcu gösterdiği için böyle bir menfaat yoktur.",
+     "d": true,
+     "n": "Hakkın kullanılması tehdidinde belirleyici ölçüt aşırı menfaattir."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Süre geçti, bedel ödenmedi",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(S), motorunun değiştirildiğini bilerek gizlediği tekneyi (A)'ya satar. Ne tekne teslim edilmiş ne bedel ödenmiştir. (A) aldatıldığını öğrenir, ama on dört ay boyunca hiçbir bildirimde bulunmaz. Sonra (S) bedeli ister.",
+   "s": "Ders notundaki yazarların görüşüne göre (A) bedeli ödemekten kaçınabilir mi?",
+   "c": [
+    {
+     "x": "Kaçınabilir. Aldatma çok ağır bir sakatlıktır; bu yüzden [[bir yıllık iptal süresi aldatmada uygulanmaz]]. (A) on dört ay sonra da sözleşmeyi iptal edebilir ve bedel borcu baştan ortadan kalkar.",
+     "d": false,
+     "n": "Sonuç doğru ama iptal süresi aldatmada da bir yıldır; (A)'yı koruyan def'idir."
+    },
+    {
+     "x": "Kaçınabilir. Öğrenmeden başlayan bir yıl dolduğu için artık iptal edemez. Ancak haksız fiille borç altına sokulan kişi, süre geçse de ifadan her zaman kaçınabilir (TBK 72/2); (A) henüz ödememiştir.",
+     "d": true,
+     "n": "İptal hakkı ile daimi def'i doğru ayrılmış."
+    },
+    {
+     "x": "Kaçınamaz. TBK 39'daki bir yıl öğrenmeyle başlamış ve dolmuştur; (A) sözleşmeyi onamış sayılır. [[Onamayla birlikte aldatmadan doğan bütün savunmalar da düşer]], yalnız bedeli ödemek kalır.",
+     "d": false,
+     "n": "İptal süresi geçse de TBK 72/2'deki ifadan kaçınma def'i sürer."
+    }
+   ]
   }
  ],
  "kartlar": [

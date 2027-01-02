@@ -1651,6 +1651,110 @@
      "n": "Öngörülemezlikte yalnız hizmeti sürdürmeye yetecek kısım karşılanır."
     }
    ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Pazarcının tezgâhı",
+   "b": "b4",
+   "zor": 2,
+   "olay": "(P), belediyenin pazar yerinde izinle ve bedel ödeyerek on iki yıldır tezgâh açar. Belediye izin süresi bitince, pazarı yeniden düzenlediği için izni yenilemez. (P) “on iki yılda bu yer hakkım oldu” der.",
+   "s": "Yararlanmanın türü nedir, (P) haklı mı?",
+   "c": [
+    {
+     "x": "Özel yararlanmadır, çünkü izin ve bedel vardır. Pazar yeri bu iş için ayrıldığından özel-kural türündedir. (P) haklıdır: [[uzun süre bedel ödeyen kişi kazanılmış hak elde eder]] ve izni yenilenir.",
+     "d": false,
+     "n": "Özel yararlanma geçicidir; ne süre ne bedel kazanılmış hak doğurur."
+    },
+    {
+     "x": "Özel yararlanmadır ve [[pazar tezgâhı tahsis için zorunlu olmadığından özel-istisnai türdendir]]. (P) haklı değildir; izin geçicidir, yıllarca yenilenmiş olması kazanılmış hak doğurmaz.",
+     "d": false,
+     "n": "Sonuç doğru, nitelendirme yanlış: pazar yerinde tezgâh tahsisin gereğidir, yani özel-kural yararlanmadır."
+    },
+    {
+     "x": "Özel-kural yararlanmadır: pazar yerinin tahsisi ancak tezgâh açılarak hayata geçer. İzinli ve bedellidir, ama geçicidir. (P) haklı değildir; yıllarca kullanmak kazanılmış hak doğurmaz.",
+     "d": true,
+     "n": "Özel-kural ölçütünü ve geçiciliği doğru bağladığı için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t16",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Belediyenin teleferiği",
+   "b": "b6",
+   "zor": 2,
+   "olay": "Belediye, tepedeki mahalleye çıkan teleferiği kendi teknisyenleri, kendi kabinleri ve kendi bütçesiyle çalıştırır. Yolculardan, kanuni dayanağı olan bir bilet ücreti alır. Bir öğrenci ücret alındığı için faaliyetin niteliğinden kuşku duyar.",
+   "s": "Faaliyet nedir ve hangi usulle görülmektedir?",
+   "c": [
+    {
+     "x": "Kamu hizmetidir; tepe mahallesine ulaşım genel ve sürekli bir ihtiyaçtır. Teleferiği belediye kendi teknisyeni, kabini ve parasıyla çalıştırdığı için usul emanettir. Bilet bunu etkilemez.",
+     "d": true,
+     "n": "Faaliyeti ve usulü gerekçesiyle yazıp bedelin etkisizliğini de gösterdiği için tam puan."
+    },
+    {
+     "x": "Kamu hizmetidir; genel ve sürekli bir ihtiyacı karşılar. Ancak [[gelir yararlanandan alındığı için usul imtiyazdır]]. İmtiyazda da hizmetin bedelini hizmetten yararlanan kişiler bilet yoluyla öder.",
+     "d": false,
+     "n": "İmtiyaz özel kişiyle sözleşme ister; burada hizmeti idare kendisi görüyor, usul emanettir."
+    },
+    {
+     "x": "Emanet usulüyle görülür, çünkü teknisyen, kabin ve bütçe belediyenindir. Ama [[bilet ücreti alındığı için faaliyet kamu hizmeti değil, gelir amaçlı özel faaliyettir]].",
+     "d": false,
+     "n": "Usul doğru, nitelik yanlış: bedelsizlik kamu hizmetinin unsuru değildir."
+    }
+   ]
+  },
+  {
+   "id": "t17",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İtfaiyenin faturası",
+   "b": "b7",
+   "zor": 3,
+   "olay": "Belediye, yangın söndürdüğü evlerin sahiplerine hizmet bedeli faturası gönderir. Hiçbir kanunda bu bedele dayanak yoktur; belediye “giderimiz arttı, ayrıca herkesten aynı tutarı alıyoruz” der.",
+   "s": "Bedel alınması hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Uygun değildir. [[Kamu hizmeti mutlak olarak bedelsizdir]]; idare kanun izin verse bile yararlanandan para isteyemez. Giderin artması ya da herkesten aynı tutarın alınması da bu sonucu değiştirmez.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: bedelsizlik mutlak değildir, kanuni dayanak varsa bedel alınabilir."
+    },
+    {
+     "x": "Uygundur. Bedelsizlik mutlak bir ilke değildir. [[Gider arttığında ve herkese aynı tutar uygulandığında idare kendi kararıyla bedel koyabilir]]; burada eşitlik ilkesine de uyulmuştur.",
+     "d": false,
+     "n": "Eşit uygulamak yetmez; bedel için kanuni dayanak gerekir."
+    },
+    {
+     "x": "Uygun değildir. Bedelsizlik mutlak değildir, ama bedel ancak kanuni dayanakla istenebilir ve burada dayanak yoktur. Giderin artması ya da eşit tutar bunu gidermez.",
+     "d": true,
+     "n": "Bedelin mümkün olduğunu ama kanuni dayanak istediğini yazdığı için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · İmtiyazcıya ek sefer",
+   "b": "b8",
+   "zor": 3,
+   "olay": "Belediyeyle imtiyaz sözleşmesi yapan şirket vapur işletir. Belediye, artan ihtiyaç nedeniyle tarifeye gece seferleri eklenmesini tek taraflı kararla zorunlu kılar. Şirketin gideri çok artar ve sözleşmenin mali dengesi bozulur.",
+   "s": "Şirket ne isteyebilir?",
+   "c": [
+    {
+     "x": "Zararını isteyebilir. Gece seferi zorunluluğu şirket için beklenmedik olduğundan [[öngörülemezlik (emprevizyon) uygulanır]]; zarar paylaşılır ve hizmetin devamına yetecek kadar ödeme yapılır.",
+     "d": false,
+     "n": "Dengeyi sözleşmenin tarafı olan idare bozmuştur; idarenin eylemi (fait du prince) uygulanır."
+    },
+    {
+     "x": "Seferlerin kaldırılmasını isteyemez; idare düzenleyici hükümleri tek taraflı değiştirebilir. Ama dengeyi sözleşmenin tarafı olan belediye bozduğu için kural olarak zararının tamamını isteyebilir.",
+     "d": true,
+     "n": "Değiştirme yetkisini ve idarenin eylemi kuramının tam tazmin sonucunu birlikte yazdığı için tam puan."
+    },
+    {
+     "x": "Zararının tamamını isteyebilir, çünkü dengeyi sözleşmenin tarafı olan belediye bozmuştur. Ayrıca [[sözleşme tek taraflı değiştirilemeyeceğinden seferlerin iptalini de sağlar]].",
+     "d": false,
+     "n": "Tazmin doğru, gerisi yanlış: imtiyazcı değişmezlik isteyemez, yalnız mali dengeyi ister."
+    }
+   ]
   }
  ],
  "kartlar": [

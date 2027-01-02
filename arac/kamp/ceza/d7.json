@@ -1437,6 +1437,110 @@
      "n": "Bağ ile isnadı ayırıyor ve kalan suçu yazıyor."
     }
    ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Anlaşmalı iki atıcı",
+   "b": "b2",
+   "zor": 3,
+   "olay": "(A) ile (B), (C)'yi birlikte öldürmeye karar verir ve aynı anda ateş ederler. (C) tek kurşunla ölür. Kurşunun hangi silahtan çıktığı hiçbir biçimde belirlenemez.",
+   "s": "(A) ile (B) neden sorumludur?",
+   "c": [
+    {
+     "x": "İkisi de öldürmeye teşebbüsten sorumludur. [[Öldüren kurşunun sahibi bilinmediğinden şüpheden sanık yararlanır]]; hiçbirinin ölüme neden olduğu ispatlanamamıştır. Kararın ortak olması bu ispat eksiğini gidermez.",
+     "d": false,
+     "n": "Bu çözüm birbirinden habersiz failler içindir; ortak karar varsa fiil ikisine birlikte yüklenir."
+    },
+    {
+     "x": "İkisi de tamamlanmış kasten öldürmenin müşterek failidir. Ortak kararla fiili birlikte gerçekleştirmişlerdir; bu yüzden ölümcül kurşunun hangisinden çıktığının belirlenmesine gerek yoktur.",
+     "d": true,
+     "n": "Ortak kararın ispat sorununu önemsiz kıldığını gösterdiği için tam puan."
+    },
+    {
+     "x": "İkisi de tamamlanmış kasten öldürmeden sorumludur. Çünkü [[her kurşun tek başına ölümün nedeni sayılır ve düzeltilmiş formül uygulanır]]; iki atış birlikte düşünülmediğinde ölüm gerçekleşmeyecekti.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: yalnız bir kurşun öldürmüştür; sonucu veren müşterek failliktir (TCK 37)."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Mutfak bıçağı satan züccaciyeci",
+   "b": "b1",
+   "zor": 2,
+   "olay": "Züccaciyeci (Z), kurallara uygun biçimde (A)'ya mutfak bıçağı satar; kuşkulanacağı hiçbir şey yoktur. (A) üç ay sonra bu bıçakla (B)'yi öldürür.",
+   "s": "Satış şart teorisine göre ölümün nedeni midir, (Z) sorumlu mudur?",
+   "c": [
+    {
+     "x": "Şart teorisine göre nedendir: satış olmasaydı somut ölüm bu biçimde gerçekleşmezdi. Ama (Z) izin verilen riski aşmamıştır, netice ona isnat edilemez; öldürmeden sorumlu değildir.",
+     "d": true,
+     "n": "Nedenselliği kabul edip sorumluluğu isnatla sınırladığı için tam puan."
+    },
+    {
+     "x": "Neden değildir ve (Z) sorumlu değildir. Satışla ölüm arasına (A)'nın fiili girdiğinden [[şart teorisine göre nedensellik bağı yoktur]]. Olağan bir satış ölümün uzak bir koşuludur, şartı sayılmaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: şart teorisinde her şart nedendir; eksik olan isnattır."
+    },
+    {
+     "x": "Şart teorisine göre nedendir. Bu teoride bütün şartlar eşit değerdedir; [[öyleyse (Z) de ölümden (A) ile aynı ölçüde sorumludur]]. Kuşkulanmamış olması yalnız cezanın miktarını etkiler.",
+     "d": false,
+     "n": "Nedensellik sorumluluk için yetmez; objektif isnat ve manevi unsur da aranır."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Uyarılan sürücünün freni",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Servis, (S)'ye freninin her an tutmayabileceğini söyler ve aracı kullanmamasını ister. (S) yine yola çıkar. Hız sınırına uyduğu hâlde fren tutmaz ve yaya geçidindeki (Y) yaralanır.",
+   "s": "Yaralanma (S)'ye objektif olarak isnat edilir mi?",
+   "c": [
+    {
+     "x": "Edilmez. (S) hız sınırına uymuştur ve [[frenin tutmaması teknik bir arıza olduğundan izin verilen risk içindedir]]. Trafikte araç kullanan herkes bu tür ani arızalarla karşılaşabilir, sonuç rastlantıdır.",
+     "d": false,
+     "n": "Arıza bilinmiyor olsaydı doğruydu; uyarıya rağmen yola çıkmak izin verilen riski aşar."
+    },
+    {
+     "x": "Edilir. Objektif isnat için [[(S)'nin kullandığı aracın yaralanmaya neden olması yeterlidir]]. Araç yola çıkmasaydı kaza olmayacaktı; servisin uyarısı ise yalnız ceza miktarını belirlerken önem taşır.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: nedensellik isnat için yetmez; belirleyici olan uyarıya rağmen riskin aşılmasıdır."
+    },
+    {
+     "x": "Edilir. Bozuk frenli araçla yola çıkmak izin verilen riski aşar; (S) arızayı biliyordu. Yaralanma da tam bu riskin gerçekleşmesidir. Hız sınırına uyması, yarattığı tehlikeyi ortadan kaldırmaz.",
+     "d": true,
+     "n": "Riskin yaratılması ve gerçekleşmesi sorularının ikisini de yanıtladığı için tam puan."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Öldüreceğini söyleyen misafir",
+   "b": "b6",
+   "zor": 3,
+   "olay": "(M), silah isterken (A)'ya “şimdi gidip (C)'yi vuracağım” der. (A) bu niyeti açıkça görür, yine de dolu silahını onun önüne bırakıp odadan çıkar. (M) silahı alıp (C)'yi öldürür.",
+   "s": "Ölüm (A)'ya objektif olarak isnat edilebilir mi?",
+   "c": [
+    {
+     "x": "Edilemez. Silahı (M) kullanmıştır; [[üçüncü kişinin özgür ve kasıtlı fiili, koşulları ne olursa olsun isnadı keser]]. (A)'nın bıraktığı silah ölümün şartı olabilir, ama netice yalnız (M)'nin eseridir.",
+     "d": false,
+     "n": "Kuralın istisnası vardır: suç eğilimi açıkça görünüyorsa isnat kesilmez."
+    },
+    {
+     "x": "Edilebilir. Kural olarak üçüncü kişinin özgür ve kasıtlı fiili isnadı keser. Ancak (M)'nin suç eğilimi açıkça görünmektedir; (A) bu durumda silahı önüne bırakarak tam bu riski yaratmıştır.",
+     "d": true,
+     "n": "Kuralı ve görünür suç eğilimi istisnasını birlikte uyguladığı için tam puan."
+    },
+    {
+     "x": "Edilebilir. [[Ateş eden kim olursa olsun, ölümde kullanılan silahın sahibi her zaman neticeden sorumludur]]. Üçüncü kişinin fiili isnadı hiç etkilemez; (M)'nin niyetini açıklamış olması da önemsizdir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: üçüncü kişinin fiili kural olarak isnadı keser; farkı görünür suç eğilimi yaratır."
+    }
+   ]
   }
  ],
  "kartlar": [

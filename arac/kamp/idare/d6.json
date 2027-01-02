@@ -1775,6 +1775,32 @@
      "n": "İki görüşü sırayla yazdı, ölçülülüğü ikinci görüşe bağladı ve birini seçti."
     }
    ]
+  },
+  {
+   "id": "t18",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Kumar oynatılan lokal",
+   "b": "b4",
+   "zor": 3,
+   "olay": "Polis, umuma açık bir lokalde kumar oynatıldığını baskında kesin delillerle saptar. İlçenin en büyük mülki amiri olan kaymakam lokali 20 gün süreyle faaliyetten men eder. İşletmeci “geçmişte ceza almadım, mahkeme kararı da yok” der.",
+   "s": "Men kararı hukuka uygun mu?",
+   "c": [
+    {
+     "x": "Uygundur. Kaymakam kamu düzeni için [[gerekli gördüğü her işyerini, sebep ve süre sınırı olmadan kapatabilir]]. Kumar da kamu düzenini bozan bir davranıştır; ayrıca mahkeme kararı aranmaz.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: PVSK 8 sayılan hâli, kesin delili ve en çok 30 günü şart koşar."
+    },
+    {
+     "x": "Uygun değildir. Kumar bir suç konusudur ve işyerinin kapatılması [[ancak ceza mahkemesi kararıyla mümkündür]]. Kaymakam delilleri savcıya göndermekle yetinmeli, men kararı vermemeliydi.",
+     "d": false,
+     "n": "PVSK 8 mülki amire geçici men yetkisi verir; bu önleyici bir idari tedbirdir, mahkeme kararı istemez."
+    },
+    {
+     "x": "Uygundur. Kumar PVSK 8'de sayılan hâllerdendir ve kesin delil vardır. Kararı mahallin en büyük mülki amiri vermiş, süre de 30 günü aşmamıştır. Mahkeme kararı ya da eski ceza aranmaz.",
+     "d": true,
+     "n": "Hâl, delil, makam ve süre şartlarının dördünü de denetlediği için tam puan."
+    }
+   ]
   }
  ],
  "kartlar": [

@@ -849,6 +849,84 @@
      "n": "Halefiyet kefalete özgüdür; üstlenmede yoktur."
     }
    ]
+  },
+  {
+   "id": "t7",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Elektrikçinin çalışanı",
+   "b": "b1",
+   "zor": 3,
+   "olay": "(A), evindeki prizleri yeniletmek için elektrikçi (E) ile anlaşır. (E), işi çalışanı (Ç)'ye yaptırır. (Ç) prizleri kusursuz değiştirir; giderken konsolun üstündeki kol saatini çalar. (A), saatin bedelini TBK 116'ya dayanarak (E)'den ister.",
+   "s": "(E), TBK 116'ya göre sorumlu mu?",
+   "c": [
+    {
+     "x": "Sorumludur. (Ç), (E)'nin rızasıyla işi yapan ifa yardımcısıdır ve eve iş için girmiştir. [[Yardımcının iş sırasında fırsat bulup verdiği her zarar TBK 116'ya girer]]; (E) kurtuluş kanıtı da getiremez.",
+     "d": false,
+     "n": "Zarar işin yürütülmesiyle işlevsel bağ içinde olmalı; yalnız ifa vesilesiyle verilen zarar yetmez."
+    },
+    {
+     "x": "Sorumlu değildir. (E), çalışanını özenle seçmiş ve işi nasıl yapacağını anlatmışsa kurtulur. [[TBK 116'da da borçlu, seçme ve gözetimde özen gösterdiğini ispatlayarak sorumluluktan çıkabilir]].",
+     "d": false,
+     "n": "Sonuç doğru ama 116'da kurtuluş kanıtı yoktur; eksik olan işle işlevsel bağdır."
+    },
+    {
+     "x": "Sorumlu değildir. (Ç) yardımcı kişidir, ama hırsızlık priz işinin yürütülmesiyle işlevsel bağ içinde değildir; iş yalnız fırsat yaratmıştır. Prizleri yaparken saati kırsaydı (E) 116'ya göre öderdi.",
+     "d": true,
+     "n": "İşi yürütürken verilen zarar ile ifa vesilesiyle verilen zarar ayrılmış."
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Boyacının sorumsuzluk kaydı",
+   "b": "b3",
+   "zor": 3,
+   "olay": "(A) ile boyacı (B), maddeleri tek tek görüşerek bir sözleşme yapar: “(B), çalışanlarının vereceği zararlardan sorumlu değildir.” Boyacılık burada izne bağlı bir uzmanlık işi değildir. Çalışan (Ç), boya yaparken dikkatsizliğiyle (A)'nın halısını boyar.",
+   "s": "(A) halının bedelini TBK 116'ya göre isteyince (B) bu maddeyi öne sürüp ödemeden kaçınabilir mi?",
+   "c": [
+    {
+     "x": "Kaçınabilir. Halı boyanmadan önce kararlaştırılan bu madde, çalışanın dikkatsizliğinin yükünü boyacıdan alır (TBK 116/2). Boya ustalığı izin gerektirmediği için hekim ve bankaya konan yasak (B)'yi bağlamaz.",
+     "d": true,
+     "n": "Önce kural, sonra istisnanın uygulanmadığı yazılmış."
+    },
+    {
+     "x": "Kaçınamaz. Madde, halı boyanmadan önce kabul edilmiştir. [[Yardımcının fiilinden sorumluluğu önceden kaldıran anlaşmalar her meslekte kesin hükümsüzdür]]; (A) ancak zarar doğduktan sonra (B)'yi ibra edebilirdi.",
+     "d": false,
+     "n": "Hükümsüzlük yalnız izinle yürütülen uzmanlık işleri içindir (116/3); kural geçerliliktir."
+    },
+    {
+     "x": "Kaçınabilir. Halıyı boyayan (Ç)'dir, (B)'nin kendisi bir hata yapmamıştır. [[Borçlu, kendi kusuru yoksa yardımcısının verdiği zarardan sorumlu olmaz]]; sözleşmede bu madde bulunmasaydı da sonuç değişmezdi.",
+     "d": false,
+     "n": "Sonuç doğru ama madde olmasaydı (B), kusuru aranmadan 116/1'e göre öderdi."
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Torunun kurs hakkı",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Büyükanne (A), bir dil kursuyla kendi adına sözleşme yapar; dersler torunu (T)'ye verilecektir. Sözleşmede (T)'nin dersleri kurstan doğrudan isteyebileceği yazılıdır. (T), derslere başlamak istediğini kursa bildirir. Bir hafta sonra (A), (T)'ye sormadan kursu borcundan ibra eder.",
+   "s": "Kurs, derse gelen (T)'yi “büyükannen bizi ibra etti” diyerek geri çevirebilir mi?",
+   "c": [
+    {
+     "x": "Çevirebilir. Kursla sözleşmeyi yapan (A)'dır, (T) taraf değildir. [[Alacaklı, yararlananın bildiriminden sonra da borçluyu her zaman ibra edebilir]]; ibrayla kursun ders verme borcu sona ermiştir.",
+     "d": false,
+     "n": "Bu, eksik üçüncü kişi yararına sözleşmede geçerlidir; burada sözleşme tamdır."
+    },
+    {
+     "x": "Çeviremez. [[(T), derslere başlamak istediğini bildirince sözleşmenin tarafı olmuştur]] ve (A)'nın yerine geçmiştir. Artık kurs ücretini ödeme borcu da (T)'nindir; ibra bu yüzden sonuç doğurmaz.",
+     "d": false,
+     "n": "Sonuç doğru ama yararlanan taraf olmaz ve borçlu yapılamaz; yalnız talep hakkı vardır."
+    },
+    {
+     "x": "Çeviremez. Sözleşme, dersleri doğrudan isteme yetkisini toruna tanıdığı için tamdır. (T) kursa başvurduktan sonra büyükannenin tek başına yaptığı ibra derslere engel olmaz (TBK 129/2).",
+     "d": true,
+     "n": "Tam sözleşme ve bildirimin etkisi doğru."
+    }
+   ]
   }
  ],
  "kartlar": [

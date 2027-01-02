@@ -1238,6 +1238,58 @@
      "n": "Tam puan: tanım, ayırt edici özellik ve hukuki sonuç var."
     }
    ]
+  },
+  {
+   "id": "t11",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Tacirlerin dışladığı satıcı",
+   "b": "b3",
+   "zor": 3,
+   "olay": "Sözünde durmayan (C) ile çarşıdaki tacirler iş yapmamaya başlar. Ortada bir kurul, yazılı kural ya da önceden belirlenmiş bir ceza yoktur. (C) müşteri kaybeder ve “Bana hukuki yaptırım uygulandı” der.",
+   "s": "(C) haklı mıdır?",
+   "c": [
+    {
+     "x": "Haklı değildir. Çarşıdaki tepki ahlaktan ve ticaret alışkanlığından doğar. [[Hukuk dışındaki sosyal düzen kurallarının yaptırımı yoktur]]; bu yüzden ortada hiçbir türden yaptırım da yoktur.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: bütün sosyal düzen kurallarının yaptırımı vardır; fark yaptırımın niteliğindedir."
+    },
+    {
+     "x": "Haklı değildir. Dışlanma bir yaptırımdır, ama çevreye yayılmış ve örgütsüzdür. Hukuk yaptırımı önceden belirli ve örgütlü olmalıdır; olayda ne kural ne de uygulayan bir organ var.",
+     "d": true,
+     "n": "Yaptırımın varlığını kabul edip niteliğine bakıyor."
+    },
+    {
+     "x": "Haklıdır. Hukuku öteki kurallardan ayıran, yaptırımın maddi olmasıdır. (C) para kaybettiğine göre [[maddi sonuç doğuran bu tepki hukuk yaptırımıdır]]; kimin uyguladığı önem taşımaz.",
+     "d": false,
+     "n": "Maddi sonuç tek başına yetmez; yaptırım önceden belirli ve örgütlü de olmalıdır."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Yayla kurulu",
+   "b": "b5",
+   "zor": 3,
+   "olay": "Bir yaylada çobanlar kendi kurullarını kurar. Kurul otlatma sırasını belirler, sırayı bozanı üç gün otlaktan uzak tutar. Devletin bu konuda bir kuralı yoktur, kurula yetki de vermemiştir.",
+   "s": "Bu düzen Ehrlich’e ve Austin’e göre hukuk mudur?",
+   "c": [
+    {
+     "x": "Ehrlich’e göre hukuktur, Austin’e göre değildir. Ehrlich topluluğun kendi düzenine bakar. Austin ise [[otlatma sırasını ancak adilse hukuk sayar]]; kurulun adil olduğu gösterilmemiştir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: Austin adalete değil, egemenin yaptırımlı buyruğuna bakar."
+    },
+    {
+     "x": "İkisine göre de hukuk değildir. Austin egemenin buyruğunu arar. Ehrlich de [[yaşayan hukuk için devletin topluluğa yetki vermesini şart koşar]]; olayda böyle bir yetki bulunmuyor.",
+     "d": false,
+     "n": "Ehrlich’te hukuku devlet değil, örgütlü topluluk üretir; yetki gerekmez."
+    },
+    {
+     "x": "Ehrlich’e göre hukuktur: örgütlü topluluk kendi yaşayan hukukunu üretir, devlete gerek yoktur. Austin’e göre sıkı anlamda hukuk değildir, çünkü kural egemenin buyruğu değildir.",
+     "d": true,
+     "n": "İki görüşü de kendi ölçütüyle olaya uyguluyor."
+    }
+   ]
   }
  ],
  "kartlar": [

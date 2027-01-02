@@ -1654,6 +1654,84 @@
      "n": "Yavaşlık çift meclisin aleyhine söylenen bir gerekçedir; amaç hız değil sınırlamadır."
     }
    ]
+  },
+  {
+   "id": "t12",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Eyalet ayrı vatandaşlık isterse",
+   "b": "b5",
+   "zor": 3,
+   "olay": "K Federasyonu'na bağlı bir eyaletin kendi anayasası, meclisi, hükümeti ve mahkemeleri vardır. Eyalet, buna dayanarak ayrı vatandaşlık tanımak ve uluslararası alanda ayrı devlet sayılmak ister.",
+   "s": "Eyaletin isteği federal devletin özellikleriyle bağdaşır mı?",
+   "c": [
+    {
+     "x": "Bağdaşmaz. Federal sistemde [[anayasa ve yargı tektir; eyalet yalnız bir statüye sahiptir]]. Bu yüzden eyaletin kendi vatandaşlarını belirlemesi ve dışarıda ayrı bir devlet gibi davranması mümkün değildir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: statü ve tek yargı bölgeli devletin özelliğidir."
+    },
+    {
+     "x": "Bağdaşmaz. Federe devletin anayasası ve üç organı vardır ama egemen değildir. Ayrı vatandaşlığı da uluslararası kişiliği de bulunmaz; özerkliği, üstün olan federal anayasanın çizdiği alanla sınırlıdır.",
+     "d": true,
+     "n": "Özerklik ile egemenliği ayırır, iki eksik unsuru adıyla söyler."
+    },
+    {
+     "x": "Bağdaşır. Kendi anayasası olan her birim [[egemen devlettir ve ortaklıktan çekilebilir]]. Federasyon bu egemen devletlerin sözleşmeyle kurduğu birliktir; ortak organ yalnız onların oybirliğiyle karar alır.",
+     "d": false,
+     "n": "Sözleşme, egemen üye ve oybirliği konfederasyonu anlatır; federe devlet egemen değildir."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Valinin değiştirdiği park kararı",
+   "b": "b2",
+   "zor": 3,
+   "olay": "Belediye meclisi bir arsayı park yapmaya karar verir. Vali, kanunda kendisine böyle bir yetki tanınmadığı hâlde arsayı otoparka çevirir ve “İlde en üst amir benim, belediye bana bağlıdır” der.",
+   "s": "Valinin gerekçesi Anayasaya uygun mudur?",
+   "c": [
+    {
+     "x": "Uygun değildir. Belediye seçilmiş organı olan ayrı bir kamu tüzel kişisidir; valiyle arasında hiyerarşi yoktur. Merkez ancak idari vesayet kullanabilir, onun da esaslarını kanun gösterir. Burada kanuni dayanak yoktur.",
+     "d": true,
+     "n": "Hiyerarşi ile vesayeti ayırır, vesayetin kanuna bağlı olduğunu yazar."
+    },
+    {
+     "x": "Uygun değildir. Yerinden yönetim ilkesi gereği [[merkezin belediyeler üzerinde hiçbir denetim yetkisi bulunmaz]]. Kanun valiye açıkça yetki verse bile belediye meclisinin kararına dokunulamaz; çünkü karar organı seçimle gelmiştir.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: md. 127 merkeze kanundaki esaslarla idari vesayet yetkisi verir."
+    },
+    {
+     "x": "Uygundur. İllerin yönetimi yetki genişliğine dayanır ve [[belediye de valinin hiyerarşisi altındaki bir taşra birimidir]]. Vali merkez adına karar aldığından alt birimin işlemini kanunda ayrıca yazmasa da değiştirebilir.",
+     "d": false,
+     "n": "Yetki genişliği merkezin kendi taşra örgütüne ilişkindir; belediye ayrı tüzel kişidir."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "yeni": 12,
+   "kaynak": "Yeni olay · Bölge meclisi ceza yasası çıkarırsa",
+   "b": "b4",
+   "zor": 3,
+   "olay": "M ülkesinde tek anayasa ve tek yargı düzeni vardır. Anayasa kültür ve eğitimi bölge meclislerine bırakır. Bir bölge meclisi önce okul dili hakkında, sonra hırsızlığın cezasını artırmak için yasa çıkarır.",
+   "s": "İki yasadan hangisi yetki içindedir, çekişmeyi kim çözer?",
+   "c": [
+    {
+     "x": "Yalnız okul dili yasası yetki içindedir. Çünkü bölge meclisinin kararları [[kanundan doğan idari yetkiye dayanır]]; ceza gibi ağır konular bu yetkiye girmez. Çekişmeyi anayasa yargısı inceleyip karara bağlar.",
+     "d": false,
+     "n": "Sonuç doğru, gerekçe yanlış: bölgenin yetkisi idari değil, anayasada tanınan yasama yetkisidir."
+    },
+    {
+     "x": "İkisi de yetki içindedir. Bölgeli devlette [[sayılmayan konular da bölgelere kalır]]; ceza hukuku bu yüzden bölge meclisine aittir. Merkez karşı çıkarsa çekişmeyi bölgenin kendi yüksek mahkemesi kesin olarak çözer.",
+     "d": false,
+     "n": "Bölge yalnız sayılan konularda yasa yapar; yargı da tektir, bölgenin ayrı yüksek mahkemesi yoktur."
+    },
+    {
+     "x": "Okul dili yasası yetki içindedir, ceza yasası değildir. Bölge meclisi anayasada sayılan konularda yasa yapabilir; eğitim sayılmıştır, ceza hukuku ise merkeze aittir. Çekişmeyi anayasa yargısı çözer.",
+     "d": true,
+     "n": "Sayılan konu ölçütünü iki yasaya da uygular, doğru yargı yerini gösterir."
+    }
+   ]
   }
  ],
  "kartlar": [
