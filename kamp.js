@@ -1201,10 +1201,9 @@ function vKlasik(e, p, g0) {
     ${p.duraklar.map(o => { const M = L.filter(q => q.dk.startsWith(o.id + '/')); return M.length ? `<h2 class="km-ah">${o.no}. ${mt(o.ad)}</h2><ul class="km-ylist">${M.map(q => klkSatir(e.id, q)).join('')}</ul>` : ''; }).join('')}${(M => ekKutu(p, M.length + ' klasik soru', M.length && `<ul class="km-ylist">${M.map(q => klkSatir(e.id, q)).join('')}</ul>`))(kapD(p, p.klasik))}</section>`;
 }
 /* Çıkmışlar (cikmis.json): konu sırasıyla kart; arkada tam puan listesi. Söylenmeyen adım kayda geçer, sonraki turda işaretli gelir */
-/* katman (cikmis.katman: Anayasa): çalışma listesi yalnız temel kartlar; bz = temel kartın kimliği (benzer soru, onun altında kapalı); okul pratikleri kendi bölümünde.
+/* katman (cikmis.katman): çalışma listesi yalnız temel kartlar. bz = temel kartın kimliği (benzer soru, onun altında kapalı); ay = ayrı bölümdeki kutusu (cikmis.ayri: {ad, x, kutu: [{id, ad}]}).
    ayr = [{b, x, k}]: benzer kartta olup temelde olmayan puan öğeleri, temel kartın arkasında ayrı kutu. */
-const katT = (p, x) => !p.cikmis.katman || (!x.bz && x.tur !== 'okul'), ckT = p => ckL(p).filter(x => katT(p, x)), opNo = x => (/Okul Pratiği ([IVX]+)/.exec(x.kaynak) || [])[1] || '', opL = p => [...new Set(ckL(p).filter(x => x.tur === 'okul').map(opNo))].filter(Boolean).sort((a, b) => ROMA.indexOf(a) - ROMA.indexOf(b));
-const ROMA = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
+const katT = (p, x) => !p.cikmis.katman || (!x.bz && !x.ay), ckT = p => ckL(p).filter(x => katT(p, x));
 const cikKey = (d, id) => `${d}/cikmis/${id}`, cikR = (d, id) => R.o[cikKey(d, id)], cikEk = (d, id) => String((cikR(d, id) || {}).e || '').split(',').filter(Boolean).map(Number);
 /* ikinci sekme: kart destesi varsa o; test beklenen derste testler; yoksa klasik sorular */
 const sekmeT = (e, p) => p.cikmis ? ['cikmis', p.cikmis.ad || 'Çıkmışlar', ckT(p).length] : p.sekme === 'test' ? ['test', 'Testler', arr(p.test).length] : arr(p.klasik).length ? ['klasik', 'Klasik sorular', p.klasik.length] : null;
@@ -1221,7 +1220,7 @@ const cikDeste = (e, p, v) => {
   if (v === 'okul') return p.cikmis.ad === 'Pratikler' ? [] : L.filter(x => x.tur === 'okul').map(id);
   if (v === 'cikabilir') return ckF(p).map(id);
   if (v === 'yeni') return ckT(p).filter(x => !r(x)).map(id);
-  if (/^op-/.test(v)) return L.filter(x => x.tur === 'okul' && opNo(x) === v.slice(3)).map(id);
+  if (/^op-/.test(v)) return L.filter(x => x.ay === v.slice(3)).map(id);
   if (/^yil\d$/.test(v)) return (arr(p.cikmis.yil)[+v[3]] || { k: [] }).k;   // geçen yılın sınavı, soru sırasıyla
   return p.cikmis.kartlar.filter(x => x.ko === v && !x.dis && katT(p, x) && !(x.tur === 'cikabilir' && !ekDk(p, x.dk))).map(id);
 };
@@ -1241,7 +1240,7 @@ function vKatman(p, u, satir, A, tam) {
   const kutu = (v, ad, alt, L, ic) => `<details class="km-str km-ekl km-kat"${u.ak === v ? ' open' : ''}><summary><span><b>${ad}</b><span class="tnum">${alt}</span></span>${ik('asagi')}</summary><p><button class="btn sm" data-act="km-c-tur" data-v="${v}">Sırayla çöz</button></p><ul class="km-ylist">${ic}</ul></details>`, say1 = L => `${L.length} kart${say(tam, L) ? ` · ${say(tam, L)} tam puan` : ''}`;
   const aile = x => { const B = p.cikmis.kartlar.filter(z => z.bz === x.id); return B.length ? satir(x).replace(/<\/li>$/, '') + `<details class="km-bnz"${u.ab === x.id ? ' open' : ''}><summary>Benzer ${B.length} soru${ik('asagi')}</summary><ul class="km-ylist">${B.map(satir).join('')}</ul></details></li>` : satir(x); };
   return `<h2 class="km-kath">Önce bunlar</h2><div class="km-cko km-katl">${p.cikmis.konular.map((k, i) => { const L = A.filter(x => x.ko === k.id); return L.length ? kutu(k.id, `${i + 1}. ${esc(k.ad)}`, say1(L), L, L.map(aile).join('')) : ''; }).join('')}</div>
-    <h2 class="km-kath">Okul pratikleri</h2><div class="km-cko km-katl">${opL(p).map(n => { const L = ckL(p).filter(x => x.tur === 'okul' && opNo(x) === n); return kutu('op-' + n, `${n}. ${esc((p.cikmis.op || {})[n] || 'Okul pratiği')}`, say1(L), L, L.map(satir).join('')); }).join('')}</div>`;
+    ${p.cikmis.ayri ? `<h2 class="km-kath">${esc(p.cikmis.ayri.ad)}</h2>${p.cikmis.ayri.x ? `<p class="muted small">${esc(p.cikmis.ayri.x)}</p>` : ''}<div class="km-cko km-katl">${p.cikmis.ayri.kutu.map(k => { const L = ckL(p).filter(x => x.ay === k.id); return L.length ? kutu('op-' + k.id, esc(k.ad), say1(L), L, L.map(satir).join('')) : ''; }).join('')}</div>` : ''}`;
 }
 function vCikKart(e, p, u) {
   const d = e.id, C = p.cikmis, g0 = u.don ? `<a class="back" href="${u.don.h || `#kamp-${d}-${u.don.split('/')[1]}`}" data-act="km-c-don">${IC('geri')}${u.don.h ? 'Kaldığın yere dön' : 'Konuya dön'}</a>` : `<a class="back" href="#kamp-${d}-cikmis" data-act="km-c-cik">${IC('geri')}${esc(C.ad || 'Çıkmışlar')}</a>`, x = C.kartlar.find(z => z.id === u.q[u.i]);
@@ -1542,7 +1541,7 @@ Object.assign(ACT, {
   'km-ne-yeni': () => { uD().q = null; ciz(true); },
   'km-g-kart': el => kartAc(Y.ders, el.dataset.v, [el.dataset.v]),
   'km-c-don': () => { const u = uD(), k = u.don; if (k.h) return kartDon(u, k); u.q = null; u.don = 0; bolumeGit(k); },
-  'km-c-ac': el => { const L = P[Y.ders].cikmis.kartlar, x = L.find(z => z.id === el.dataset.v), pk = P[Y.ders], kt = pk.cikmis.katman, op = kt && x.tur === 'okul', q = L.filter(z => op ? z.tur === 'okul' && opNo(z) === opNo(x) : kt ? z.ko === x.ko && (x.bz ? z.bz === x.bz : katT(pk, z)) : z.ko === x.ko && (!z.dis || z === x) && (z.tur === 'cikabilir') === (x.tur === 'cikabilir')).map(z => z.id); Object.assign(uD(), { ak: op ? 'op-' + opNo(x) : x.ko, ab: x.bz || 0, don: 0, q, i: q.indexOf(x.id), n: 0, c: {}, son: {} }); ciz(true); },
+  'km-c-ac': el => { const L = P[Y.ders].cikmis.kartlar, x = L.find(z => z.id === el.dataset.v), pk = P[Y.ders], kt = pk.cikmis.katman, op = kt && x.ay, q = L.filter(z => op ? z.ay === x.ay : kt && x.tur !== 'cikabilir' && !x.dis ? z.ko === x.ko && (x.bz ? z.bz === x.bz : katT(pk, z) && !z.dis && z.tur !== 'cikabilir') : z.ko === x.ko && (!z.dis || z === x) && (z.tur === 'cikabilir') === (x.tur === 'cikabilir')).map(z => z.id); Object.assign(uD(), { ak: op ? 'op-' + x.ay : x.ko, ab: x.bz || 0, don: 0, q, i: q.indexOf(x.id), n: 0, c: {}, son: {} }); ciz(true); },
   'km-c-tur': el => { const q = cikDeste(dersE(Y.ders), P[Y.ders], el.dataset.v); if (!q.length) return; Object.assign(uD(), { ...(/^(op-|c\d|d\d)/.test(el.dataset.v) ? { ak: el.dataset.v, ab: 0 } : {}), don: 0, q, i: 0, n: 0, c: {}, son: {} }); ciz(true); },
   'km-c-cik': () => { uD().q = null; uD().don = 0; ciz(true); },
   'km-iz': el => { const o = el.closest('.km-olay'), a = o.dataset.iz === '1' ? 0 : 1; uD().iz = (a ? '' : '-') + el.dataset.v; uiYaz(); o.dataset.iz = a; el.setAttribute('aria-pressed', !!a); },

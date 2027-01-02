@@ -933,7 +933,8 @@
      "Taşınmaz yükü",
      "İpotek"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p3_04",
@@ -1287,7 +1288,8 @@
      "Hapis hakkı",
      "Kat irtifakı"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p3_06",
@@ -1456,7 +1458,8 @@
      "İntifa hakkı",
      "Önalım hakkı"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p3_07",
@@ -1613,7 +1616,8 @@
      "Kiracılık hakkının şerhi",
      "Takas"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p3_08",
@@ -1774,7 +1778,8 @@
      "Taşınmaz yükü",
      "Zorunlu mecra"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p4_01",
@@ -2924,7 +2929,8 @@
      "Sahipsiz eşyada işgal",
      "Hapis hakkı"
     ]
-   }
+   },
+   "bz": "p5_07"
   },
   {
    "id": "p5_04",
@@ -3083,7 +3089,8 @@
      "Hapis hakkı",
      "Mülkiyeti saklı tutma"
     ]
-   }
+   },
+   "bz": "p5_07"
   },
   {
    "id": "p5_05",
@@ -3600,7 +3607,29 @@
      "Mülkiyeti saklı tutma",
      "Hapis hakkı"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Ayrıcalıklı satış yerleri",
+     "x": "Bedel güvencesi açık artırmadan, pazardan ya da benzeri eşya satandan iyiniyetle alana tanınır (TMK 989/II). İnternet ilanıyla hırsızdan alan bundan yararlanamaz.",
+     "k": "p5_04"
+    },
+    {
+     "b": "Bedeli edinen istemelidir",
+     "x": "Kitaba göre edinen, bedelin iadesini kendisi ileri sürer. İstemezse hâkim bunu kendiliğinden gözetmez.",
+     "k": "p5_04"
+    },
+    {
+     "b": "Çok ucuza alan iyiniyetli sayılmaz",
+     "x": "Fiyat piyasanın çok altındaysa ve edinen araştırmadıysa iyiniyetli sayılmaz (TMK 3/II). Malik eşyayı her zaman ve bedelsiz ister (TMK 991/I).",
+     "k": "p5_04"
+    },
+    {
+     "b": "Kötüniyetli zilyet tazminat da öder",
+     "x": "Kötüniyetli zilyet eşyayı bedelsiz geri verir, TMK 995'e göre ayrıca tazminat öder.",
+     "k": "p5_03"
+    }
+   ]
   },
   {
    "id": "p5_08",
@@ -3748,7 +3777,8 @@
      "Muvazaa",
      "Satış vaadinin şerhi"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p5_a1",
@@ -4039,8 +4069,8 @@
      "o": 1
     },
     {
-     "b": "Zamanaşımı da dolmamış",
-     "x": "Alacak, muaccel olduğu günden başlayarak on yılda zamanaşımına uğrar (TBK 146). 2017'den bu yana on yıl geçmemiştir. (B) yalnız geçen süreye dayanamaz.",
+     "b": "Zamanaşımı: on yıl, tarihe bak",
+     "x": "Alacak, muaccel olduğu günden başlayarak on yılda zamanaşımına uğrar (TBK 146). Pratik 2026'da sorulduğunda on yıl dolmamıştı; 2017 alacağı ise 2027'de, muaccel olduğu gün dolar.",
      "o": 1
     },
     {
@@ -4537,7 +4567,8 @@
      "Boşanma sebepleri",
      "Kısıtlama"
     ]
-   }
+   },
+   "bz": "p7_08"
   },
   {
    "id": "p7_03",
@@ -4894,7 +4925,8 @@
      "Boşanma sebepleri",
      "Kısıtlama"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p7_05",
@@ -5083,7 +5115,8 @@
      "Babalık",
      "Hakkın kötüye kullanılması"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p7_06",
@@ -5397,7 +5430,8 @@
      "Haksız fiil",
      "Ergin kılınma"
     ]
-   }
+   },
+   "bz": "p7_08"
   },
   {
    "id": "p7_08",
@@ -5544,7 +5578,29 @@
      "Vesayet",
      "Evlat edinme"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Ölüm tehlikesi yoksa beş yıl",
+     "x": "Kişiden yalnız uzun süredir haber alınamıyorsa gaiplik için son haberden en az beş yıl geçmelidir (TMK 33).",
+     "k": "p7_02"
+    },
+    {
+     "b": "Fesihsiz yeniden evlenme: mutlak butlan",
+     "x": "Eş, evliliğin feshine karar verilmeden yeniden evlenirse ikinci evlilik mutlak butlanla sakat olur (TMK 145/b.1).",
+     "k": "p7_02"
+    },
+    {
+     "b": "Fesih nasıl istenir?",
+     "x": "Eş, feshi gaiplik istemiyle birlikte ya da ayrı davayla ister. Mahkeme feshe kendiliğinden karar vermez (TMK 131).",
+     "k": "p7_07"
+    },
+    {
+     "b": "Haber alınamamada güvence on beş yıl",
+     "x": "Uzun süre haber alınamama hâlinde güvence son haberden başlayarak on beş yıl, en çok gaibin yüz yaşına kadar sürer (TMK 584).",
+     "k": "p7_09"
+    }
+   ]
   },
   {
    "id": "p7_09",
@@ -5714,7 +5770,8 @@
      "Yerleşim yeri değişikliği",
      "Vatandaşlığın kaybı"
     ]
-   }
+   },
+   "bz": "p7_08"
   },
   {
    "id": "p7_a1",
@@ -5994,7 +6051,8 @@
      "Zorunluluk hâli",
      "Meşru savunma"
     ]
-   }
+   },
+   "bz": "p8_09"
   },
   {
    "id": "p8_02",
@@ -6310,7 +6368,8 @@
      "Aşırı yararlanma",
      "Buluntu eşya"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p8_04",
@@ -6651,7 +6710,8 @@
      "Yasal danışmanlık",
      "Yasak işlemler"
     ]
-   }
+   },
+   "ay": "kitap"
   },
   {
    "id": "p8_06",
@@ -7308,7 +7368,14 @@
      "Zorunluluk hâli",
      "Adam çalıştıranın sorumluluğu"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Hakkaniyetin üç ölçüsü (TBK 65)",
+     "x": "Zarar verenin ekonomik durumuna, zararın mağdura etkisine ve olayın oluşuna bakılır. Hâkim takdirini TMK 4'e göre kullanır.",
+     "k": "p8_01"
+    }
+   ]
   },
   {
    "id": "p8_a1",
@@ -8827,5 +8894,17 @@
    "ad": "Kişisel varlıklar: vücut, özel hayat, resim, şeref",
    "alt": "Bir saldırıda hangi kişisel varlığın zedelendiğini bulacak, uygunluk sebebini sınırıyla denetleyecek ve davayı, mahkemeyi, süreyi doğru yazacaksın."
   }
- ]
+ ],
+ "katman": 1,
+ "alt": "Okul pratikleri, çıkmış sorular ve kuralı başka yerde geçmeyen kitap olayları. Benzer sorular altında kapalı duruyor.",
+ "ayri": {
+  "ad": "Sonra bunlar",
+  "x": "Kuralı yukarıdaki kartlarda işlenen kitap olayları. Vaktin kalırsa çöz.",
+  "kutu": [
+   {
+    "id": "kitap",
+    "ad": "Pratik kitabı"
+   }
+  ]
+ }
 }

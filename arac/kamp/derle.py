@@ -308,7 +308,8 @@ def ders(d, yaz, kesin):
             gor.add(k['id'])
             if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {k['dk']}")
         for k in CK['kartlar']:                            # benzer soru: temel kart var mı, kendisi benzer ya da okul kartı mı?
-            if k.get('bz') and not any(z['id'] == k['bz'] and z['ko'] == k['ko'] and not z.get('bz') and z.get('tur') != 'okul' for z in CK['kartlar']): d.hata(f"cikmis {k['id']}", f"bz geçersiz: {k['bz']}")
+            if k.get('bz') and not any(z['id'] == k['bz'] and z['ko'] == k['ko'] and not z.get('bz') and not z.get('ay') for z in CK['kartlar']): d.hata(f"cikmis {k['id']}", f"bz geçersiz: {k['bz']}")
+            if k.get('ay') and (k.get('bz') or k['ay'] not in {z['id'] for z in (CK.get('ayri') or {}).get('kutu', [])}): d.hata(f"cikmis {k['id']}", f"ay geçersiz: {k['ay']}")
         for z in CK.get('yil') or []:                      # bir sınavın soruları, sınavdaki sırayla
             if set(z['k']) - gor: d.hata('cikmis yil', f"kart yok: {set(z['k']) - gor}")
         if not CK['kartlar']: CK = None
@@ -326,7 +327,7 @@ def ders(d, yaz, kesin):
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
     if yarim: return dz
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'sinav': SN} if SN else {}), **{k: G[k] for k in ('hoca', 'sinavNot') if G.get(k)}, **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'katman', 'op', 'yil', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), **({'sade': {k: SD[k] for k in ('kapsam', 'kisim')}, 'tez': SD.get('tez') or []} if SD else {}), 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'sinav': SN} if SN else {}), **{k: G[k] for k in ('hoca', 'sinavNot') if G.get(k)}, **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'katman', 'ayri', 'yil', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), **({'sade': {k: SD[k] for k in ('kapsam', 'kisim')}, 'tez': SD.get('tez') or []} if SD else {}), 'duraklar': DR}
     HZ, he, _ = hizli.oku(d.ders, DR=DR)                  # hızlı tekrar: hizli.txt
     for x in he: print('  HATA  hizli', x)
     if he: return None
@@ -356,11 +357,11 @@ if __name__ == '__main__':
             e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
-                P = json.load(open(f, encoding='utf-8')); EK = {o['id'] for o in P['duraklar'] if o.get('ek')}; kat = (P.get('cikmis') or {}).get('katman'); ic = lambda L: sum(not x.get('ek') and not x.get('dis') and x.get('tur') != 'cikabilir' and not x.get('bz') and not (kat and x.get('tur') == 'okul') and (x.get('dk') or '').split('/')[0] not in EK for x in L or [])   # kapsam dışı (ek) olanlar sayılmaz
+                P = json.load(open(f, encoding='utf-8')); EK = {o['id'] for o in P['duraklar'] if o.get('ek')}; ic = lambda L: sum(not x.get('ek') and not x.get('dis') and x.get('tur') != 'cikabilir' and not x.get('bz') and not x.get('ay') and (x.get('dk') or '').split('/')[0] not in EK for x in L or [])   # kapsam dışı (ek) olanlar sayılmaz
                 e.update(hazir=True, kisa=P['kisa'], test=ic(P['test']), **({'klasik': ic(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': ic(P['cikmis']['kartlar']), 'cikAd': P['cikmis'].get('ad') or 'Çıkmışlar'} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
             esk = {o['id']: o['kartEski'] for o in P['duraklar'] if o.get('kartEski')} if os.path.exists(f) else {}
             if os.path.exists(f) and P.get('sade'):   # sade ders: ana destede olmayan kartın vadesi sayılmaz; çıkabilir olaylar sayıya girmez
-                e['sade'] = 1; e['cikmis'] = sum(x.get('tur') != 'cikabilir' and x['dk'].split('/')[0] not in EK for x in P['cikmis']['kartlar'])
+                e['sade'] = 1; e['cikmis'] = sum(x.get('tur') != 'cikabilir' and not x.get('bz') and not x.get('ay') and x['dk'].split('/')[0] not in EK for x in P['cikmis']['kartlar'])
                 for o in P['duraklar']:
                     if o.get('sade'): ana = set(o['sade']['kart'].split()); esk[o['id']] = ' '.join((o.get('kartEski') or '').split() + [k['id'] for k in o['kartlar'] if k['id'] not in ana])
             if esk: e['esk'] = esk

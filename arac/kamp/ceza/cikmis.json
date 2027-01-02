@@ -167,7 +167,8 @@
      "Mülkilik ilkesi",
      "Şahsilik ilkesi"
     ]
-   }
+   },
+   "ay": "cift"
   },
   {
    "id": "p1_02",
@@ -333,7 +334,8 @@
      "Mülkilik ilkesi",
      "Zamanaşımı"
     ]
-   }
+   },
+   "bz": "p1_a1"
   },
   {
    "id": "p1_03",
@@ -602,6 +604,28 @@
     "kıyas yasağı",
     "geçmişe yürüme yasağı",
     "öngörülebilirlik"
+   ],
+   "ayr": [
+    {
+     "b": "Genelge yönetmeliğin yerini tutmaz",
+     "x": "Kanun teknik ayrıntıyı açıkça “yönetmelik”e bırakmışsa suç tanımı genelgeyle tamamlanamaz.",
+     "k": "p1_02"
+    },
+    {
+     "b": "Genelge hâkimi bağlamaz: AY 138/2",
+     "x": "Mahkemelere genelge gönderilemez. Genelge yalnız idareye seslenir.",
+     "k": "p1_02"
+    },
+    {
+     "b": "Kanunu aşan genelge: suç doğmaz",
+     "x": "Genelgeye uymamak suç oluşturmaz. Genelgenin iptali idari yargıda istenebilir.",
+     "k": "p1_02"
+    },
+    {
+     "b": "Kabahat sonradan suç olduysa",
+     "x": "Yeni kanundan önceki fiile yalnız fiil tarihindeki idari para cezası uygulanır.",
+     "k": "p1_02"
+    }
    ]
   },
   {
@@ -1089,7 +1113,8 @@
      "Kıyas yasağı",
      "Mülkilik ilkesi"
     ]
-   }
+   },
+   "bz": "p3_a1"
   },
   {
    "id": "p3_02",
@@ -1518,6 +1543,13 @@
     "karma uygulama yasağı",
     "derhal uygulama",
     "süreli kanun"
+   ],
+   "ayr": [
+    {
+     "b": "Kalkmış kanun da lehe olabilir",
+     "x": "Suç tarihindeki kanun lehe ise sonradan kaldırılmış olsa da uygulanır.",
+     "k": "p3_01"
+    }
    ]
   },
   {
@@ -2846,7 +2878,34 @@
      "Terk suçu",
      "Zincirleme suç"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Hayvanın hareketi fiil değildir",
+     "x": "Fiil iradi insan davranışıdır. Hayvanın hareketi ve iradenin hiç bulunmadığı davranış fiil sayılmaz.",
+     "k": "p5_08"
+    },
+    {
+     "b": "Tüzel kişiye ceza verilemez: TCK 20",
+     "x": "Tüzel kişinin hareket yeteneği yoktur, ona ceza yaptırımı uygulanamaz.",
+     "k": "p5_08"
+    },
+    {
+     "b": "Hayvanın verdiği zarar: tazminat",
+     "x": "Ceza sorumluluğu doğmasa da zarar TBK 66–67'ye göre karşılanır.",
+     "k": "p5_08"
+    },
+    {
+     "b": "Mutlak cebir mi, zorlayıcı tehdit mi?",
+     "x": "Mutlak cebirde kişi araç gibi kullanılır ve hareket yoktur. Zorlayıcı tehditte seçim zorlanmıştır ama irade vardır.",
+     "k": "p5_08"
+    },
+    {
+     "b": "Zorlayıcı tehditte kalkan şey kusurdur: 28/1",
+     "x": "Ağır ve karşı konulamaz tehdit altında hareket edene ceza verilmez. Tehdidi kullanan kişi fail sayılır.",
+     "k": "p5_08"
+    }
+   ]
   },
   {
    "id": "p5_05",
@@ -3163,7 +3222,8 @@
      "k": "tipikliğin maddi unsurları",
      "x": "Fail, mağdur, konu, hareket, netice, nedensellik; manevi unsur dışarıda"
     }
-   ]
+   ],
+   "ay": "cift"
   },
   {
    "id": "p5_07",
@@ -3514,7 +3574,8 @@
      "Yaş küçüklüğü",
      "Gönüllü vazgeçme"
     ]
-   }
+   },
+   "bz": "p5_04"
   },
   {
    "id": "p5_09",
@@ -4008,7 +4069,34 @@
      "Gönüllü vazgeçme",
      "İşlenemez suç"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Garantörlüğün üç kaynağı: 83/2",
+     "x": "Yükümlülük kanundan, sözleşmeden ya da önceki tehlikeli davranıştan doğar.",
+     "k": "p6_02"
+    },
+    {
+     "b": "Garantör ölümü kabullendiyse: 83 + 21/2",
+     "x": "Önleyebileceği ölümü öngörüp kabullenen garantör, olası kastla ihmali davranışla öldürmeden sorumludur.",
+     "k": "p6_02"
+    },
+    {
+     "b": "Görevli güvenerek geciktiyse: bilinçli taksir",
+     "x": "Kurtarmakla görevli kişi ölümü öngörmüş ama “bir şey olmaz” diye güvenerek gecikmişse 85/1 ve 22/3 uygulanır.",
+     "k": "p6_02"
+    },
+    {
+     "b": "Taksirle birden çok ölüm: 85/2",
+     "x": "Dikkat ve özen yükümlülüğüne aykırı davranış öngörülebilir ölümlere yol açarsa taksirle öldürme vardır (22/2). Birden çok kişi ölürse 85/2 uygulanır.",
+     "k": "p6_02"
+    },
+    {
+     "b": "Ana bebeği bırakırsa: terk değil öldürme",
+     "x": "Ana kanundan garantördür (TMK 340). Çocuğunun ölümünü kabullendiyse terk (97) değil, ihmali davranışla nitelikli öldürme vardır (82/1-d, e + 83 + 21/2).",
+     "k": "p6_02"
+    }
+   ]
   },
   {
    "id": "p6_02",
@@ -4219,7 +4307,8 @@
      "Haksız tahrik",
      "İzin verilen risk"
     ]
-   }
+   },
+   "bz": "p6_01"
   },
   {
    "id": "p6_03",
@@ -4595,7 +4684,8 @@
      "Haksız tahrik",
      "Gönüllü vazgeçme"
     ]
-   }
+   },
+   "ay": "cift"
   },
   {
    "id": "p7_01",
@@ -6021,7 +6111,29 @@
      "Haksız tahrik",
      "İşlenemez suç"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Sertifika garantör yapmaz",
+     "x": "Sağlık mesleği mensubu olmayan ve önceki tehlikeli hareketi bulunmayan kişi garantör değildir. İlk yardım sertifikası tek başına yükümlülük doğurmaz.",
+     "k": "p8_03"
+    },
+    {
+     "b": "Garantör olmayan için TCK 98",
+     "x": "Kendini idare edemeyecek yaralıya yardım etmemek ya da durumu bildirmemek suçtur. Ölüm hâlinde 98/2 uygulanır: 1–3 yıl hapis.",
+     "k": "p8_03"
+    },
+    {
+     "b": "Ölümü kabullenmek garantör yapmaz",
+     "x": "Garantör olmayan kişi ölümü öngörüp kabullense de 83 uygulanmaz. Olası kast 98/2'ye engel değildir.",
+     "k": "p8_03"
+    },
+    {
+     "b": "Ölüm yoksa: 89/1-2 ve 22/3",
+     "x": "Hayati tehlike doğuran yaralanmayı öngörüp gerçekleşmeyeceğine güvenen, bilinçli taksirle nitelikli yaralamadan sorumludur. Kast bulunmadığından öldürmeye teşebbüs tartışılmaz.",
+     "k": "p8_03"
+    }
+   ]
   },
   {
    "id": "p8_03",
@@ -6187,7 +6299,8 @@
      "İşlenemez suç",
      "Azmettirme"
     ]
-   }
+   },
+   "bz": "p8_02"
   },
   {
    "id": "p8_04",
@@ -6948,7 +7061,8 @@
      "Haksız tahrik",
      "İzin verilen risk"
     ]
-   }
+   },
+   "ay": "cift"
   },
   {
    "id": "p8_08",
@@ -7124,7 +7238,8 @@
      "Gönüllü vazgeçme",
      "Müşterek faillik"
     ]
-   }
+   },
+   "ay": "cift"
   },
   {
    "id": "p8_09",
@@ -7562,6 +7677,33 @@
      "k": "birer örnekle gösteriniz",
      "x": "Boğulanı yaralayarak kurtarmak ve batan kayık örnekleri"
     }
+   ],
+   "ayr": [
+    {
+     "b": "Rızada biçim",
+     "x": "Rıza en geç fiil anına kadar açıklanır; gereken yerde yazılı olmalıdır (26/2).",
+     "k": "p9_03"
+    },
+    {
+     "b": "Küçüğün tedaviyi reddi geçersizdir",
+     "x": "Küçük ve bilinci yarı açık hastanın rıza ehliyeti yoktur. “Kan istemiyorum” sözü müdahaleyi engellemez.",
+     "k": "p9_03"
+    },
+    {
+     "b": "Küçük adına yasal temsilci",
+     "x": "Acil hâlde rızayı yasal temsilci verebilir. Karar çocuğun yararına olmalıdır.",
+     "k": "p9_03"
+    },
+    {
+     "b": "Ameliyatın genişletilmesi",
+     "x": "Ameliyatta ani ve hayati bir durum çıkarsa varsayılan rızaya dayanılır. Hasta Hakları Yönetmeliği de tıbbi zarurette rızasız genişletmeye izin verir (24/1).",
+     "k": "p9_03"
+    },
+    {
+     "b": "Komplikasyon tek başına taksir değildir",
+     "x": "Komplikasyon, kurallara uygun müdahalede de çıkabilir. Hekim hatası yoksa 85 uygulanmaz.",
+     "k": "p9_03"
+    }
    ]
   },
   {
@@ -7894,7 +8036,8 @@
      "Haksız tahrik",
      "İhmali öldürme"
     ]
-   }
+   },
+   "bz": "p9_01"
   },
   {
    "id": "p10_01",
@@ -8598,5 +8741,17 @@
    "ad": "Meşru savunma",
    "alt": "Bir kavgada kimin meşru savunmada olduğunu beş şartla gösterecek, sınır aşıldıysa doğru fıkrayı seçeceksin."
   }
- ]
+ ],
+ "katman": 1,
+ "alt": "Okul pratiklerin, konu konu. Benzer sorular altında kapalı duruyor; çift sınıfın pratikleri ayrı bölümde.",
+ "ayri": {
+  "ad": "Çift sınıfın pratikleri",
+  "x": "Senin sınıfının pratiklerinden sonra çöz.",
+  "kutu": [
+   {
+    "id": "cift",
+    "ad": "Çift sınıf pratikleri"
+   }
+  ]
+ }
 }
