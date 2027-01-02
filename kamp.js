@@ -881,8 +881,8 @@ function bugunKart() {
 }
 
 /* Hocanın üzerinde durduğu maddeler (genel.json › hoca): ders sayfasında kapalı kutu, sınav sabahında açık liste; satır bölüme götürür */
-const hocaL = (e, p) => `<p class="muted small">${mt(p.hoca.not)}</p><ol class="km-ylist km-hl">${p.hoca.sat.map((x, i) => `<li><button data-act="km-bolum" data-k="${e.id}/${x.dk}"><span><b>${i + 1}. ${mt(x.ad)}</b><span class="km-hmd">${esc(x.m)}</span><span>${mt(x.sor)}</span><small>${mt(x.neden)}</small></span>${IC('ileri')}</button></li>`).join('')}</ol>${p.hoca.son ? `<p class="km-hs">${mt(p.hoca.son)}</p>` : ''}`;
-const hocaV = (e, p) => p.hoca ? `<details class="km-str km-hc"><summary><span><b>Hocanın durduğu maddeler</b><small>${p.hoca.sat.length} başlık, en olasıdan başlayarak</small></span>${ik('asagi')}</summary><div>${hocaL(e, p)}</div></details>` : '';
+const hocaL = (e, p) => `<p class="muted small">${mt(p.hoca.not)}</p><ol class="km-ylist km-hocl">${p.hoca.sat.map((x, i) => `<li><button data-act="km-bolum" data-k="${e.id}/${x.dk}"><span><b>${i + 1}. ${mt(x.ad)}</b><span class="km-hocmd">${esc(x.m)}</span><span>${mt(x.sor)}</span><small>${mt(x.neden)}</small></span>${IC('ileri')}</button></li>`).join('')}</ol>${p.hoca.son ? `<p class="km-hocs">${mt(p.hoca.son)}</p>` : ''}`;
+const hocaV = (e, p) => p.hoca ? `<details class="km-str km-hock"><summary><span><b>Hocanın durduğu maddeler</b><small>${p.hoca.sat.length} başlık, en olasıdan başlayarak</small></span>${ik('asagi')}</summary><div>${hocaL(e, p)}</div></details>` : '';
 function vDers(e, p) {
   const nd = defterKeys(e.id).length, nk = asil(p).reduce((s, o) => s + o.kartlar.length, 0), nv = vadeliler(e.id).length, sr = asil(p).find(o => durakN(e.id, o.id) < 5), yz = kap(p, p.deneme).length;
   const yr = kap(p, p.deneme).map(x => (R.o[`${e.id}/yazili/${x.id}`] || {}).p).filter(x => x != null), tr = kap(p, p.test).map(x => (R.o[`${e.id}/test/${x.id}`] || {}).p).filter(x => x != null);
@@ -1003,7 +1003,7 @@ function aTekrar(e, p, o, k, u) {
   const bol = b => {
     const key = k + '/' + b.id;
     return `<article class="sec km-b" id="sec-${esc(b.id)}"><header><p class="km-bu"><span class="km-sn">${o.tekrar.indexOf(b) + 1}</span>${agirlik(b.onem)}${b.onem === 3 ? '<span>Öncelikli</span>' : ''}${kac(b.id) ? '<span class="pill warn">Isınmada kaçırdın</span>' : ''}</p><h2>${mt(b.ad)}</h2>${b.et === 'tamamlama' ? '<p class="km-tam">Notunda yok, genel bilgi</p>' : ''}</header>
-      ${b.hoca ? `<p class="km-hm">${ik('goz')}<span><b>Hoca bunun üzerinde duruyor:</b> ${mt(b.hoca)}</span></p>` : ''}<p class="km-oz" data-bi="oz">${mt(b.oz)}</p>${sorulduV(p, o, b)}<div class="sec-body">${b.blocks.map(blok).join('')}
+      ${b.hoca ? `<p class="km-hocm">${ik('goz')}<span><b>Hoca bunun üzerinde duruyor:</b> ${mt(b.hoca)}</span></p>` : ''}<p class="km-oz" data-bi="oz">${mt(b.oz)}</p>${sorulduV(p, o, b)}<div class="sec-body">${b.blocks.map(blok).join('')}
       ${arr(b.kanun).length ? `<div class="km-kanun" data-bi="kn"><span class="km-et">Kanun</span><div class="km-mc">${b.kanun.map((m, i) => `<button data-act="km-madde" aria-expanded="false" data-i="${i}">${esc(m.m)}</button>`).join('')}</div>${b.kanun.map(m => `<div class="km-mx" hidden><b>${esc(m.m)} · ${mt(m.b)}</b><p>${mt(m.x)}</p></div>`).join('')}</div>` : ''}
       ${arr(b.karistirma).length ? `<div class="km-kr1" data-bi="kr"><span class="km-et">Karıştırma</span>${b.karistirma.length > 1 ? `<ul>${b.karistirma.map(x => `<li>${mt(x)}</li>`).join('')}</ul>` : `<p>${mt(b.karistirma[0])}</p>`}</div>` : ''}
       ${b.kanca ? `<div class="km-ka1" data-bi="ka"><span class="km-et">Kanca</span><p>${mt(b.kanca)}</p></div>` : ''}
