@@ -354,7 +354,7 @@ if __name__ == '__main__':
             e = {'id': k, 'ad': AD[k], 'sinav': t, 'hazir': False}
             f = os.path.join(KOK, 'paket', f'kamp-{k}.json')
             if os.path.exists(f):
-                P = json.load(open(f, encoding='utf-8')); EK = {o['id'] for o in P['duraklar'] if o.get('ek')}; ic = lambda L: sum(not x.get('ek') and (x.get('dk') or '').split('/')[0] not in EK for x in L or [])   # kapsam dışı (ek) olanlar sayılmaz
+                P = json.load(open(f, encoding='utf-8')); EK = {o['id'] for o in P['duraklar'] if o.get('ek')}; ic = lambda L: sum(not x.get('ek') and not x.get('dis') and (x.get('dk') or '').split('/')[0] not in EK for x in L or [])   # kapsam dışı (ek) olanlar sayılmaz
                 e.update(hazir=True, kisa=P['kisa'], test=ic(P['test']), **({'klasik': ic(P['klasik'])} if P.get('klasik') else {}), **({'cikmis': ic(P['cikmis']['kartlar']), 'cikAd': P['cikmis'].get('ad') or 'Çıkmışlar'} if P.get('cikmis') else {}), duraklar=[{'id': o['id'], 'no': o['no'], 'ad': o['ad'], 'dk': o['dk'], 'agirlik': o['agirlik'], 'n': [len(o['isinma']['sorular']), len(o['tekrar']), len(o['hap']), len(o['dene']), len(o['kartlar'])]} for o in P['duraklar'] if not o.get('ek')], **({'ek': [o['id'] for o in P['duraklar'] if o.get('ek')]} if any(o.get('ek') for o in P['duraklar']) else {}))
             esk = {o['id']: o['kartEski'] for o in P['duraklar'] if o.get('kartEski')} if os.path.exists(f) else {}
             if os.path.exists(f) and P.get('sade'):   # sade ders: ana destede olmayan kartın vadesi sayılmaz; çıkabilir olaylar sayıya girmez
