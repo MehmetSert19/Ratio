@@ -128,7 +128,7 @@ Var olan gerekçe iyiyse satıra `.` yazılır; `neden.py` ilk cümleyi korur, y
 
 ## Sade ders (1 Oca 2027, ilk kullanan: umumi)
 Dersin kısa yolu. `arac/kamp/<ders>/sade.json` varsa `derle.py` duraklara ekler, kamp.js dersi sade gösterir; dosya yoksa ders aynen eskisi gibidir.
-- **Durak iki adımdır:** Konu (`sade.sayfa`: kısa sayfalar; kayıt `~2`) ve Sorular (`sade.kart`: 8–13 kartlık ana deste; kayıt `~5`). Isınma, uzun tekrar, hap, dene ve öteki kartlar "Ayrıntılı anlatımı aç" düğmesinin arkasında aynen durur (`u.tam`). Kimlikler değişmez.
+- **Durak yine beş adımdır, ama kısadır:** Isınma (4), Tekrar (`sade.sayfa`: kısa konu sayfaları), Hap (3–4), Dene (4), Kartlar (`sade.kart`: 8–13 kartlık ana deste). `sade.isinma`, `sade.hap`, `sade.dene` var olan kimliklerden boşlukla ayrılmış seçmedir (3–5 tane); farazi olayı olmayanlar yeğlenir. Kayıtlar öteki dersler gibi `~1`…`~5`. Uzun tekrar ve kalan sorular "Ayrıntılı anlatımı aç" düğmesinin arkasında durur (`u.tam`). Motor kısa listeyi `kisaO(o, u)` ile alır. Kimlikler değişmez.
 - `sayfa`: `id` (s1…), `ad`, `oz`, `neden`, `blocks` (p, h, ul, ol, tablo, sema), `b` (bu sayfanın karşıladığı tekrar bölümleri; "Konusuna dön" buraya gelir, her bölüm tam bir kez), isteğe bağlı `tez` (hocanın tez numaraları), `karistirma`, `kanca`, `madde` (kapalı gelen madde tabloları). `resim: 1` ısınmadaki büyük resmi başa koyar.
 - `tez`: tek sayfalık tez listesi (`#kamp-<ders>-tez`). `kapsam`: derste var / yok kutusu. `kisim`: durakların başlıkları.
 - **Farazi olaylar ana yolda yok:** `tur: cikabilir` kartlar sayılara, turlara ve plana girmez; Pratikler sayfasının altında kapalı durur. Testte `istege: 1` aynı işi görür.
