@@ -135,3 +135,10 @@ Dersin kısa yolu. `arac/kamp/<ders>/sade.json` varsa `derle.py` duraklara ekler
 - Ana destede olmayan kartın vadesi sayılmaz (`esk`, derle.py kendisi yazar).
 - `genel.sabah.fazla`: sınav sabahında kapalı duran kalan satırlar.
 - Küçük `ek` durak için durakta `az: true` alt sınırları kaldırır.
+
+## Hocanın üzerinde durduğu maddeler (1 Oca 2027, ilk kullanan: deniz)
+Kullanıcının gönderdiği işaretli madde listesinden. İsteğe bağlı üç alan:
+- Tekrar bölümünde `"hoca": "m.39, 40"`: başlığın altında “Hoca bunun üzerinde duruyor” satırı.
+- `genel.hoca`: `{"not","sat":[{"ad","m","dk":"d5/b9","sor","neden"}],"son"}`. Ders sayfasında kapalı kutu, sınav sabahında ilk başlık. Sıra tahmindir; `not` bunu söyler.
+- `genel.sinavNot`: “Sınav testleri” sayfasının üst yazısı (yoksa genel cümle).
+Bu maddelerden yazılan soru, kart ve olaylar `tur: cikabilir`, `kaynak: "Çıkabilir · BMDHS m.…"`; ekleme dalgası `yeni: 4`. Maddeler kendi cümlemizle yazılır, listenin çevirisi depoya girmez.
