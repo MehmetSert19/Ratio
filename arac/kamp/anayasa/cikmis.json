@@ -1,7 +1,7 @@
 {
  "v": 1,
  "ad": "Çıkmışlar",
- "alt": "Gerçek sınav soruları ve okul pratikleri, ilk konudan son konuya.",
+ "alt": "Her soru ailesinden bir temel kart. Aynı sorunun öteki yıllardaki hâlleri altında kapalı duruyor; okul pratikleri ayrı bölümde.",
  "konular": [
   {
    "id": "c1",
@@ -346,7 +346,8 @@
      "Yasama dokunulmazlığı",
      "Anayasa yorum yöntemleri"
     ]
-   }
+   },
+   "bz": "c104"
   },
   {
    "id": "c103",
@@ -496,7 +497,8 @@
      "Kurucu iktidar",
      "Kuvvetler ayrılığı"
     ]
-   }
+   },
+   "bz": "c104"
   },
   {
    "id": "c104",
@@ -685,7 +687,34 @@
      "Kurucu güvensizlik oyu",
      "Anayasa yargısı"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Millet soyut, halk somut",
+     "x": "Millet yalnız bugün yaşayanları değil, geçmiş ve gelecek nesilleri de kapsayan **soyut** bir varlıktır. Halk, belli bir dönemde yaşayan bireylerden oluşan **somut** bir varlıktır.",
+     "k": "c103"
+    },
+    {
+     "b": "Millet: egemenlik devredilemez",
+     "x": "Millet egemenliğinde egemenlik devredilemez. Bu nedenle temsilcinin iradesi kayda ve şarta bağlanamaz.",
+     "k": "c103"
+    },
+    {
+     "b": "Temsili vekâlet: süre sonuna kadar görev",
+     "x": "Temsilci, görev süresi bitene kadar görevini sürdürür.",
+     "k": "c102"
+    },
+    {
+     "b": "Temsili vekâlet: bağ daha gevşektir",
+     "x": "Seçmen ile temsilci arasındaki bağ, **emredici vekâlete** göre daha gevşektir.",
+     "k": "c102"
+    },
+    {
+     "b": "Seçim çevresi yalnız araçtır",
+     "x": "Seçim çevresi seçimi uygulamayı kolaylaştırır; temsil ilişkisini o bölgeyle sınırlamaz.",
+     "k": "c102"
+    }
+   ]
   },
   {
    "id": "c105",
@@ -1671,6 +1700,18 @@
      "k": "devletin örgütlenmesi arasındaki ilişkiler",
      "x": "Kaynakların çoğulculuğu: yapan, uygulayan, denetleyen ayrı; kaynak anayasa"
     }
+   ],
+   "ayr": [
+    {
+     "b": "Anayasanın dayanağı: Grundnorm",
+     "x": "En üstteki anayasa geçerliliğini varsayımsal **Grundnorm**'dan alır.",
+     "k": "c203"
+    },
+    {
+     "b": "Yürütme alt basamakları üretir",
+     "x": "Yürütme, kanunların uygulanması için hiyerarşinin alt basamağındaki işlemleri yapar. Bunlar geçerliliklerini yasama işlemlerinden alır.",
+     "k": "c203"
+    }
    ]
   },
   {
@@ -1885,7 +1926,8 @@
      "k": "kuvvetler ayrılığı",
      "x": "Koyan yasama, uygulayan yürütme, denetleyen yargı ayrıdır"
     }
-   ]
+   ],
+   "bz": "c201"
   },
   {
    "id": "c204",
@@ -2015,6 +2057,33 @@
      "a": "örnek sayısı",
      "k": "en az 2 örnekle açıklayınız",
      "x": "Oranlı yaz: 1/3 teklif, 3/5 ve 2/3 kabul, iki görüşme"
+    }
+   ],
+   "ayr": [
+    {
+     "b": "Esnek anayasa",
+     "x": "Kanunlarla aynı usulle ve aynı organlarca değiştirilebilen anayasadır.",
+     "k": "c205"
+    },
+    {
+     "b": "Özel meclis (konvansiyon)",
+     "x": "Değişiklik için özel meclis öngörülmesi de anayasayı katı yapar. ABD Anayasası md. 5, teklif ve kabul için konvansiyon usulünü öngörür.",
+     "k": "c205"
+    },
+    {
+     "b": "ABD: 2/3 teklif, 3/4 onay",
+     "x": "Teklif için Kongrenin iki meclisinde ya da eyaletlerde **2/3**, kabul için eyaletlerin **3/4**'ünün onayı gerekir.",
+     "k": "c205"
+    },
+    {
+     "b": "ABD: 1808 süre yasağı",
+     "x": "ABD Anayasasının bazı hükümleri **1808 yılından** önce değiştirilemezdi; bu bir zaman sınırıdır.",
+     "k": "c205"
+    },
+    {
+     "b": "ABD: Senato'da eşit oy",
+     "x": "Hiçbir federe devlet, rızası olmadan Senato'daki eşit oy hakkından yoksun bırakılamaz; bu maddi sınırdır.",
+     "k": "c205"
     }
    ]
   },
@@ -2202,7 +2271,8 @@
      "Anayasa yorum yöntemleri",
      "Yasama dokunulmazlığı"
     ]
-   }
+   },
+   "bz": "c204"
   },
   {
    "id": "c206",
@@ -2974,7 +3044,8 @@
      "Siyasi parti özgürlüğü",
      "Yasama yetkisinin devredilmezliği"
     ]
-   }
+   },
+   "bz": "c311"
   },
   {
    "id": "c302",
@@ -3100,7 +3171,8 @@
      "Meclis soruşturması",
      "Olağan kanunun geri gönderilmesi"
     ]
-   }
+   },
+   "bz": "c3a1"
   },
   {
    "id": "c303",
@@ -3279,7 +3351,8 @@
      "Meclis soruşturması",
      "Cumhurbaşkanlığı kararnamesi"
     ]
-   }
+   },
+   "bz": "c3a2"
   },
   {
    "id": "c304",
@@ -3411,7 +3484,8 @@
      "x": "Maddi sınır ilk üç madde; usul sınırı md. 175",
      "m": "md. 4"
     }
-   ]
+   ],
+   "bz": "c3a1"
   },
   {
    "id": "c305",
@@ -3535,7 +3609,8 @@
      "x": "Usul denetimi kesin; maddi sınır 2008'den beri dolaylı",
      "m": "md. 4"
     }
-   ]
+   ],
+   "bz": "c3a2"
   },
   {
    "id": "c306",
@@ -3841,6 +3916,23 @@
      "k": "kurulu iktidar kavramlarını",
      "x": "Yetkisini anayasadan alır: yasama, yürütme, yargı"
     }
+   ],
+   "ayr": [
+    {
+     "b": "Kurucu iktidar: genel tanım",
+     "x": "**Kurucu iktidar**, **anayasayı yaparak** ya da değiştirerek devletin temel siyasal yapısını belirleyen iktidardır.",
+     "k": "c308"
+    },
+    {
+     "b": "TBMM: iki sıfat",
+     "x": "Kurulu iktidara anayasayı değiştirme yetkisi verilirse kurucu sıfatını da taşır. TBMM kanun yaparken kurulu iktidardır, anayasayı değiştirirken tali (türev) kurucu iktidarın bir parçası olur.",
+     "k": "c309"
+    },
+    {
+     "b": "TBMM asli kurucu olabilir mi?",
+     "x": "TBMM'nin asli kurucu işlevi de üstlenebileceği görüşü vardır; yanıt anahtarı bu cevaba da puan vermiştir.",
+     "k": "c309"
+    }
    ]
   },
   {
@@ -3920,7 +4012,8 @@
    "hap": [
     "Anayasayı **yapan ya da değiştiren** ve devletin temel yapısını belirleyen iktidardır.",
     "**Asli**: baştan yapar. **Türev**: aslinin sınırları içinde değiştirir."
-   ]
+   ],
+   "bz": "c307"
   },
   {
    "id": "c309",
@@ -4028,7 +4121,8 @@
      "k": "kurulu iktidar",
      "x": "Anayasada yer alan organlar: yasama, yürütme, yargı"
     }
-   ]
+   ],
+   "bz": "c307"
   },
   {
    "id": "c310",
@@ -4452,7 +4546,29 @@
      "Yorumlu ret kararı",
      "Yasama sorumsuzluğu"
     ]
-   }
+   },
+   "ayr": [
+    {
+     "b": "Md. 4: teklif bile edilemez",
+     "x": "İlk üç maddenin **değiştirilmesi teklif edilemez**. Doktrinde bunlar üstün anayasal norm olarak nitelendirilir.",
+     "k": "c301"
+    },
+    {
+     "b": "Türev kurucu: sınırlı değiştirme yetkisi",
+     "x": "**Türev kurucu iktidar**, asli kurucu iktidarın çizdiği hukuki sınırlar içinde anayasayı değiştirir.",
+     "k": "c301"
+    },
+    {
+     "b": "Türev kurucunun sınırları: içerik, usul, zaman",
+     "x": "Sınırlar içeriğe ya da usule ilişkin olabilir; olağanüstü dönemlerde veya belli sürelerde değişiklik de yasaklanabilir.",
+     "k": "c301"
+    },
+    {
+     "b": "Md. 2: yargı yolunu kapatan değişiklik",
+     "x": "Hukuk devleti, idarenin eylem ve işlemlerinin yargı denetimine açık olmasını zorunlu kılar. AYM'nin görüşüne göre bu ilkeyi kaldıran değişiklik md. 4'e aykırıdır.",
+     "k": "c301"
+    }
+   ]
   },
   {
    "id": "c312",
@@ -5032,6 +5148,18 @@
     "CB iade ederse Meclis **400** oyla aynen kabul eder.",
     "360–399 **zorunlu**, 400 ve üstü **ihtiyari** halkoylaması; geçerli oyların yarısından çoğu.",
     "Yayımdan sonra **10 gün** içinde AYM'de şekil denetimi."
+   ],
+   "ayr": [
+    {
+     "b": "İlk üç maddede ne var?",
+     "x": "Md. 1: devlet şeklinin Cumhuriyet olduğu. Md. 2: Cumhuriyetin nitelikleri. Md. 3 hükümleri. Bunlar **değiştirilemez** ve **değiştirilmesi teklif edilemez**.",
+     "k": "c304"
+    },
+    {
+     "b": "Türev kurucunun sınırları: maddi ve usuli",
+     "x": "1982 Anayasası **türev kurucu iktidarı** iki yönden sınırlar. Maddi sınır md. 4'te, usul sınırı md. 175'tedir. Zaman sınırı yoktur.",
+     "k": "c304"
+    }
    ]
   },
   {
@@ -5486,6 +5614,33 @@
      "k": "karşılaştırarak açıklayınız",
      "x": "Her birine kanıt; 1921'de metin ile uygulamayı ayır"
     }
+   ],
+   "ayr": [
+    {
+     "b": "1924: birlik var, fonksiyonlar ayrı",
+     "x": "1924 Anayasası **erkler birliğini** ama **fonksiyonlar ayrılığını** öngörür.",
+     "k": "c403"
+    },
+    {
+     "b": "1961: ılımlı erkler ayrılığı",
+     "x": "1961'deki parlamenter rejimin esas aldığı ilke **ılımlı (yumuşak) erkler ayrılığıdır**.",
+     "k": "c403"
+    },
+    {
+     "b": "1961: karşı imza kuralı",
+     "x": "Sorumsuz Cumhurbaşkanı yetkilerini kural olarak tek başına kullanamaz. Başbakan ve ilgili bakanın imzası gerekir (**karşı imza**).",
+     "k": "c403"
+    },
+    {
+     "b": "1961: iki kanatlı yürütme",
+     "x": "Yürütme düalisttir: Cumhurbaşkanı (devlet başkanı) ve bakanlar kurulu.",
+     "k": "c403"
+    },
+    {
+     "b": "1961: sorumsuz Cumhurbaşkanı",
+     "x": "Cumhurbaşkanını parlamento seçer ama görevden alamaz. Cumhurbaşkanı Meclise karşı siyaseten sorumsuzdur; tek istisna **vatana ihanet** suçudur.",
+     "k": "c403"
+    }
    ]
   },
   {
@@ -5622,7 +5777,8 @@
      "k": "Karşılaştırarak açıklayınız",
      "x": "1924'te fesih yok ama Başbakan ve güvenoyu var"
     }
-   ]
+   ],
+   "bz": "c402"
   },
   {
    "id": "c404",
@@ -7962,7 +8118,8 @@
      "k": "bir devletin yönetimine ve örgütlenişine ilişkin",
      "x": "Yataydan siyasal rejim, düşeyden devlet biçimi; ABD örneği"
     }
-   ]
+   ],
+   "bz": "c504"
   },
   {
    "id": "c502",
@@ -8095,7 +8252,8 @@
      "Başkanlık rejimi",
      "Halk egemenliği"
     ]
-   }
+   },
+   "bz": "c509"
   },
   {
    "id": "c503",
@@ -8353,6 +8511,38 @@
      "k": "İspanya devletlerinden farklarını",
      "x": "Bölge yasaması, yürütmesi, statüsü; yargı bizdeki gibi tek"
     }
+   ],
+   "ayr": [
+    {
+     "b": "Düşey: iktidarın ülkeye dağılımı",
+     "x": "**Düşey erkler ayrılığı**, siyasi iktidarın ülke genelinde nasıl örgütlendiğini gösterir ve devlet biçimlerini ortaya çıkarır.",
+     "k": "c501"
+    },
+    {
+     "b": "Yatay ayrılık: siyasal rejimi gösterir",
+     "x": "**Yatay erkler ayrılığında** üç erki ayrı ve bağımsız organlar kullanır; düzenlenişi siyasal rejimi gösterir. ABD'de federal yapı, başkanlık sisteminde ek denge mekanizması sayılır.",
+     "k": "c501"
+    },
+    {
+     "b": "Bölgeli devlet: ünitere yakın ara form",
+     "x": "Bölgeli devlet üniter ile federal arasındadır, ünitere daha yakındır. Bölgelerin merkezle yetki uyuşmazlığını anayasa mahkemesi çözer.",
+     "k": "c507"
+    },
+    {
+     "b": "Üniter devletin iki türü",
+     "x": "Merkeziyetçi üniterde özerk mahalli idare yoktur. Ademi merkeziyetçi üniterde yerel seçimle yönetilen mahalli idareler vardır (örnek: Fransa); bunların özerkliği siyasi değil **idaridir**.",
+     "k": "c510"
+    },
+    {
+     "b": "ABD: federe yetki çok geniştir",
+     "x": "Dışişleri, para basma, yurt savunması, vatandaşlık ve federal vergiler gibi temel konular dışında federe yönetimler geniş alanda yetkilidir.",
+     "k": "c510"
+    },
+    {
+     "b": "İspanya: yetkiler tek tek sayılı",
+     "x": "Bölge yetkileri daha çok kültür, eğitim, ticaret ve yerel güvenlik gibi konulardır. Bunları merkezî Anayasa tek tek sayar.",
+     "k": "c510"
+    }
    ]
   },
   {
@@ -8481,7 +8671,8 @@
      "k": "hangi devlet biçimini yansıtır",
      "x": "Bölgeli devlet; siyasal adem-i merkeziyet"
     }
-   ]
+   ],
+   "bz": "c509"
   },
   {
    "id": "c506",
@@ -8629,7 +8820,8 @@
      "Yarı başkanlık rejimi",
      "Halk egemenliği"
     ]
-   }
+   },
+   "bz": "c509"
   },
   {
    "id": "c507",
@@ -8780,7 +8972,8 @@
      "Başkanlık rejimi",
      "Yarı doğrudan demokrasi"
     ]
-   }
+   },
+   "bz": "c504"
   },
   {
    "id": "c508",
@@ -9077,6 +9270,38 @@
      "k": "farklar nelerdir",
      "x": "Yargı, güvence, merkeze katılma, egemenlik; ortak nokta yargısal hakem"
     }
+   ],
+   "ayr": [
+    {
+     "b": "Bölgeli devletin üniterden farkı",
+     "x": "Bölgeli devlet **üniter** devletten, yasama erkinin merkez ile özerk bölgeler arasında paylaşılmasıyla ayrılır.",
+     "k": "c502"
+    },
+    {
+     "b": "İspanya md. 2: üç ilke",
+     "x": "Bölgeli devletin temeli olan İspanya Anayasası md. 2 bütünlük, **özerklik** ve dayanışma ilkelerini vurgular.",
+     "k": "c505"
+    },
+    {
+     "b": "Bölgeli devlet: siyasal adem-i merkeziyet",
+     "x": "Bölgeli devlet tekil yapısını korur, yasama yetkisinin bir kısmını özerk topluluklara geçirir. Bu ölçüde siyasal **adem-i merkeziyetçilik** uygular.",
+     "k": "c505"
+    },
+    {
+     "b": "İspanya: anayasa yok, statü var",
+     "x": "Özerk toplulukların anayasallık blokuna giren kuruluş statüleri vardır. Statü merkezî devletin yasasıdır ama bir tür anayasa gibi görülür.",
+     "k": "c505"
+    },
+    {
+     "b": "Federal hukuk üstündür, yaptırım mümkündür",
+     "x": "Federe devletler ortak ve üstün bir anayasa altındadır. Federal hukuk federe hukukun üstündedir; federal yönetim, anayasa çerçevesinde federe yönetimlere yaptırım uygulayabilir.",
+     "k": "c506"
+    },
+    {
+     "b": "Federe devlet: ayrı vatandaşlık ve kişilik yok",
+     "x": "Federe devletlerin ayrı vatandaşlığı yoktur. Uluslararası hukukta kişilikleri de yoktur.",
+     "k": "c506"
+    }
    ]
   },
   {
@@ -9205,7 +9430,8 @@
      "k": "Türkiye / İspanya / ABD",
      "x": "Üniter, bölgeli, federal; idari ve siyasi özerklik farkı"
     }
-   ]
+   ],
+   "bz": "c504"
   },
   {
    "id": "c511",
@@ -10370,6 +10596,23 @@
      "k": "buna karşı başvuru sürecini anlatınız",
      "x": "İlgili ya da başka vekil: 7 günde AYM, 15 günde karar"
     }
+   ],
+   "ayr": [
+    {
+     "b": "Bağışıklık: statü güvencesi",
+     "x": "**Yasama bağışıklığı**, parlamento üyelerinin yasama faaliyetini yürütürken yararlandığı statü güvenceleridir.",
+     "k": "c604"
+    },
+    {
+     "b": "Dokunulmazlık: fiilin türü ve sonucu",
+     "x": "Dokunulmazlık yasama faaliyetiyle ilgili olmayan fiillerde koruma sağlar. Cezasızlık değil, cezanın ertelenmesi sonucunu doğurur.",
+     "k": "c604"
+    },
+    {
+     "b": "Ortak özellik: kamu düzeni",
+     "x": "İkisi de **kamu düzenindendir**.",
+     "k": "c604"
+    }
    ]
   },
   {
@@ -10544,7 +10787,8 @@
      "Yüce Divan yargılaması",
      "Meclis soruşturması"
     ]
-   }
+   },
+   "bz": "c601"
   },
   {
    "id": "c603",
@@ -10709,7 +10953,8 @@
      "Meclis soruşturması",
      "Yüce Divan yargılaması"
     ]
-   }
+   },
+   "bz": "c6a1"
   },
   {
    "id": "c604",
@@ -10849,7 +11094,8 @@
      "k": "karşılaştırarak açıklayınız",
      "x": "Ortak yan da yaz: statü güvencesi, kamu yararı, kamu düzeni"
     }
-   ]
+   ],
+   "bz": "c601"
   },
   {
    "id": "c605",
@@ -11303,7 +11549,8 @@
      "x": "Tartışmalı: iki görüşü 84, 67 ve 76 ile yaz",
      "m": "md. 76"
     }
-   ]
+   ],
+   "bz": "c6a2"
   },
   {
    "id": "c608",
@@ -12871,6 +13118,18 @@
     "Parti grupları görüşme yapamaz, karar alamaz.",
     "**7 günde AYM**, 15 günde kesin karar; sonra yargılama başlar.",
     "Meclis kararı aranmayan iki hâl: ağır cezalık **suçüstü**, **md. 14**."
+   ],
+   "ayr": [
+    {
+     "b": "Sorumsuzluk kalkmaz, tek istisnası var",
+     "x": "**Yasama sorumsuzluğunda** Meclisteki düşünceyi dışarıda tekrarlamak da korunur. Oturumdaki Başkanlık Divanının teklifiyle Meclis aksine karar alırsa, karara aykırı davranan vekil bu korumadan yararlanamaz.",
+     "k": "c603"
+    },
+    {
+     "b": "Örnek: 1988 Eren kararı",
+     "x": "Mehmet Ali Eren'in konuşmasını Meclis dışında tekrarlamaması için Divan teklif etti, Genel Kurul karar aldı. Sorumsuzluk bu ölçüde geçersiz kılındı; karar Anayasaya uygundur.",
+     "k": "c603"
+    }
    ]
   },
   {
@@ -12994,6 +13253,23 @@
     "**Kesin hükümde oylama yok**, Genel Kurula bildirilir. Ötekilerde Genel Kurul karar verir.",
     "Bağdaşmayan görevde **gizli oy**; devamsızlıkta bir ayda beş birleşim, **301 oy**.",
     "**7 günde AYM**; kesin hükümde bu yol kapalı."
+   ],
+   "ayr": [
+    {
+     "b": "Vatandaşlık kaybı: md. 66 ve 84",
+     "x": "Vatandaşlığa ancak **vatana bağlılıkla bağdaşmayan** eylem nedeniyle son verilebilir. Yanıt anahtarına göre eylemi sabit kılan mahkeme kararı md. 84'teki düşme nedenlerindendir; düşürme süreci bununla başlayabilir.",
+     "k": "c607"
+    },
+    {
+     "b": "Vatandaşlık, düşürmez görüşü: md. 67",
+     "x": "Md. 67'de olmayan bir sebep yorumla yaratılıp seçilme hakkı olanaksızlaştırılamaz. Seçilen kişinin milletvekili sıfatını sürdürmesi kazanılmış haktır.",
+     "k": "c607"
+    },
+    {
+     "b": "Vatandaşlık, düşürür görüşü: siyasi hak",
+     "x": "Seçilme siyasi bir haktır. Anayasa bu haktan yalnız vatandaşların yararlanacağını düzenler.",
+     "k": "c607"
+    }
    ]
   },
   {
@@ -13511,7 +13787,8 @@
     "Parlamenter rejimde devlet başkanının işlemini **ilgili bakanın da imzalamasıdır**.",
     "Neden: başkan **sorumsuzdur**, sorumsuza yetki verilmez.",
     "Sonuç: işlemin siyasi **sorumlusu bakan** olur."
-   ]
+   ],
+   "bz": "c705"
   },
   {
    "id": "c705",
@@ -13670,6 +13947,33 @@
      "k": "devlet başkanının yetki ve sorumlulukları",
      "x": "Karşı imza; siyasi, cezai, hukuki sorumluluk ayrı ayrı"
     }
+   ],
+   "ayr": [
+    {
+     "b": "Parlamenter: ılımlı erkler ayrılığı ve işbirliği",
+     "x": "Parlamenter rejim **ılımlı erkler ayrılığına** dayanır; erkler birbirinden tam kopmaz. Yasama ile yürütme arasında karşılıklı **işbirliği** vardır.",
+     "k": "c706"
+    },
+    {
+     "b": "Karşı imza: geçerlilik şartı ve ilkesi",
+     "x": "Karşı imza, yürütme işleminin geçerlilik şartıdır. \"Sorumsuz makama yetki verilmez\" ilkesinin yansımasıdır; böylece işlemden dolayı sorumluluk yoluna gidilebilir.",
+     "k": "c704"
+    },
+    {
+     "b": "Parlamenter rejimde yürütmenin denetimi neden zayıf?",
+     "x": "Hükümet meclis çoğunluğunun desteğiyle çalışır, başbakan iktidar partisine nüfuz eder, tasarılar hızla yasalaşır. Bu yüzden yasamanın denetimi zayıf kalabilir; parti içi demokrasi bunu dengeleyebilir.",
+     "k": "c707"
+    },
+    {
+     "b": "ABD: başkan da feshedemez",
+     "x": "Başkanın parlamentoyu feshetme yetkisi yoktur. Parlamento da başkanı ve bakanları yalnız impeachment usulüyle görevden alabilir.",
+     "k": "c711"
+    },
+    {
+     "b": "ABD: tasarı sunamaz, çalışmalara katılamaz",
+     "x": "Başkan ve bakanlar parlamentoya yasa tasarısı veremez; kural olarak parlamento çalışmalarına da katılamaz.",
+     "k": "c711"
+    }
    ]
   },
   {
@@ -13827,7 +14131,8 @@
      "Meclis hükümeti sistemi",
      "Yasama dokunulmazlığı"
     ]
-   }
+   },
+   "bz": "c705"
   },
   {
    "id": "c707",
@@ -13952,7 +14257,8 @@
      "Anayasa yargısı",
      "Yasama dokunulmazlığı"
     ]
-   }
+   },
+   "bz": "c705"
   },
   {
    "id": "c708",
@@ -14140,7 +14446,8 @@
      "Yasama dokunulmazlığı",
      "Meclis hükümeti sistemi"
     ]
-   }
+   },
+   "bz": "c713"
   },
   {
    "id": "c709",
@@ -14450,7 +14757,8 @@
      "k": "ABD tipi başkanlık rejiminden ayrılan yönleri",
      "x": "ABD: ayrı seçim, impeachment, bütçe silahı, Senato onayı"
     }
-   ]
+   ],
+   "bz": "c713"
   },
   {
    "id": "c711",
@@ -14601,7 +14909,8 @@
      "Kurucu güvensizlik oyu",
      "Karşı imza kuralı"
     ]
-   }
+   },
+   "bz": "c705"
   },
   {
    "id": "c712",
@@ -14790,7 +15099,8 @@
      "Karşı imza kuralı",
      "Yasama sorumsuzluğu"
     ]
-   }
+   },
+   "bz": "c713"
   },
   {
    "id": "c713",
@@ -14935,6 +15245,33 @@
      "a": "beş fark",
      "k": "en az beş farkı",
      "x": "Seçim takvimi, yenileme, denetim, bütçe, atama; her biri iki taraflı"
+    }
+   ],
+   "ayr": [
+    {
+     "b": "Veto, ABD: 2/3 ile aşılır",
+     "x": "Başkan ve sekreterler yasama sürecinde yer almaz, ama başkan **veto** eder. İki meclis ayrı ayrı **üçte iki** ile kabul ederse yeniden veto edemez, yayımlar.",
+     "k": "c712"
+    },
+    {
+     "b": "Geri gönderme, TR: 301 yeter",
+     "x": "CB ve bakanlar **bütçe** dışında kanun teklif edemez. CB kanunu geri gönderebilir; Meclis üye tamsayısının **salt çoğunluğuyla** kabul ederse yayımlar.",
+     "k": "c712"
+    },
+    {
+     "b": "TR ve ABD benzerliği: üç ortak nokta",
+     "x": "İki ülkede de yürütme **tek başlıdır**, halk seçer ve devlet başkanı partili olabilir.",
+     "k": "c708"
+    },
+    {
+     "b": "Denetim: ABD'de daha çok araç",
+     "x": "**Kongre** sözlü soru sorar; yasama **vetosu** ve kontrol yasası gibi araçlar da başkanı frenler.",
+     "k": "c708"
+    },
+    {
+     "b": "Yargı ataması, TR: HSK",
+     "x": "CB, HSK'nin 13 üyesinden **6**'sını da belirler.",
+     "k": "c712"
     }
    ]
   },
@@ -18262,7 +18599,8 @@
      "k": "AYM kararları ışığında",
      "x": "AYM önce niteliğe bakar: konu, yer, süre, kanun değişikliği"
     }
-   ]
+   ],
+   "bz": "c804"
   },
   {
    "id": "c802",
@@ -18409,7 +18747,8 @@
      "x": "Dava yasağı; eski içtihat iptal ederdi, yenisi reddeder",
      "m": "md. 148"
     }
-   ]
+   ],
+   "bz": "c804"
   },
   {
    "id": "c803",
@@ -18568,7 +18907,8 @@
      "k": "yetki, konu, usul ve denetim bakımından",
      "x": "Yan yana yaz; ortak yan: yasak haklar, AYM denetimi"
     }
-   ]
+   ],
+   "bz": "c805"
   },
   {
    "id": "c804",
@@ -18729,6 +19069,23 @@
      "x": "CBK yazma; eski md. 91, 121, 122 rejimini anlat",
      "m": "md. 121"
     }
+   ],
+   "ayr": [
+    {
+     "b": "OHAL KHK'si hangi hâllerde çıkar?",
+     "x": "OHAL KHK'si yalnız **olağanüstü hal**, **sıkıyönetim**, **seferberlik** ve **savaş** hallerinde çıkarılır.",
+     "k": "c801"
+    },
+    {
+     "b": "OHAL KHK'si denetimi: kanun değişikliği ölçütü",
+     "x": "Eski içtihatta AYM önce kararnamenin gerçekten denetim yasağı kapsamına girip girmediğini inceler, kanunlarda değişiklik yapılıp yapılmadığına da bakardı.",
+     "k": "c801"
+    },
+    {
+     "b": "OHAL Kanunu: para, mal, çalışma yükümlülükleri",
+     "x": "Para, mal ve çalışma yükümlülükleri de OHAL Kanununda düzenlenir; kararname bu çerçevede kalır.",
+     "k": "c802"
+    }
    ]
   },
   {
@@ -18883,6 +19240,38 @@
      "x": "Md. 91, 107 ve tüzük kalktı; CBK geldi",
      "m": "md. 104"
     }
+   ],
+   "ayr": [
+    {
+     "b": "CBK'nin öteki asli yetki konuları",
+     "x": "Yanıt anahtarı şunları da sayar: Cumhurbaşkanı yardımcısı ve bakan atama (md. 104), kamu tüzel kişiliği (md. 123), Genelkurmay Başkanını atama (md. 117).",
+     "k": "c803"
+    },
+    {
+     "b": "KHK ve CBK: şekil ve esas denetimi",
+     "x": "**Anayasa Mahkemesi** hem olağan KHK'yi hem CBK'yi **hem şekil hem esas** bakımından denetler.",
+     "k": "c803"
+    },
+    {
+     "b": "OHAL CBK'si (md. 119)",
+     "x": "CB, OHAL'in gerekli kıldığı konularda temel haklara ilişkin sınıra bağlı olmadan, kanun hükmünde kararname çıkarır. **Aynı gün** Meclise sunulur; üç ayda görüşülmezse ya da reddedilirse kalkar.",
+     "k": "c806"
+    },
+    {
+     "b": "CBK ve yönetmelik: yürürlük",
+     "x": "CBK ve yönetmelikler, ileri bir tarih gösterilmemişse **Resmî Gazete**'de yayımlandıkları gün yürürlüğe girer.",
+     "k": "c803"
+    },
+    {
+     "b": "KHK konu: sosyal haklar düzenlenebilirdi",
+     "x": "**Sosyal hak ve ödevler** düzenlenebilir; esas olan **devletin olumlu edimini gerektiren** haklardır.",
+     "k": "c803"
+    },
+    {
+     "b": "KHK usul: öncelik ve ivedilik",
+     "x": "Komisyon ve Genel Kurulda **öncelikle** ve **ivedilikle** görüşülür. TBMM, aynı konudaki birden fazla KHK'yi istediği sırayla görüşür. Bakanlar Kurulu karardan önce KHK'yi kaldırabilir, değiştirebilir.",
+     "k": "c803"
+    }
    ]
   },
   {
@@ -19015,7 +19404,8 @@
      "x": "CBK giremez: haklar, münhasır kanun, kanunda açıkça düzenlenen",
      "m": "md. 104"
     }
-   ]
+   ],
+   "bz": "c805"
   },
   {
    "id": "c807",
@@ -21663,5 +22053,18 @@
     "Yetki kanunu ve Meclis onayı **aranmaz**. Denetim AYM: iptal ve itiraz."
    ]
   }
- ]
+ ],
+ "katman": 1,
+ "op": {
+  "I": "Anayasacılık ve yorum",
+  "II": "Osmanlı-Türk anayasaları",
+  "III": "Kurucu iktidar",
+  "IV": "Devlet biçimleri",
+  "V": "Yasama bağışıklıkları",
+  "VI": "Erkler ayrılığı, meclis hükümeti",
+  "VII": "Parlamenter rejim",
+  "VIII": "Başkanlık, yarı başkanlık, CBHS",
+  "IX": "Yasamanın işlemleri",
+  "X": "Yürütmenin işlemleri"
+ }
 }
