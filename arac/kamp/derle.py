@@ -258,6 +258,9 @@ def ders(d, yaz, kesin):
         if not 110 <= n <= 230: d.uyari(y, f'cevap {n} kelime (110–230)')
         dd, _, bb = (q.get('dk') or '').partition('/')
         if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata(y, f"dk bulunamadı: {q.get('dk')}")
+    for q in (G.get('hoca') or {}).get('sat') or []:      # hocanın üzerinde durduğu maddeler: her satır bir bölüme bağlı
+        d.dolu('hoca', q, 'ad', 'm', 'dk', 'sor', 'neden'); dd, _, bb = (q.get('dk') or '').partition('/')
+        if not any(o.get('id') == dd and any(b.get('id') == bb for b in o.get('tekrar') or []) for o in DR): d.hata('hoca', f"dk bulunamadı: {q.get('dk')}")
     nf = os.path.join(kls, 'sinav.json'); SN = json.load(open(nf, encoding='utf-8')) if os.path.exists(nf) else []   # sınav testleri: tek tek çözülür, cevap hemen açılır
     if SN: d.metin('sinav', SN)
     for tur, x in [('test', x) for x in G.get('test') or []] + [('sinav', x) for x in SN]:
@@ -293,7 +296,7 @@ def ders(d, yaz, kesin):
     for x in d.u[:25]: print('  uyarı', x)
     if d.h: return None
     if yarim: return dz
-    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'sinav': SN} if SN else {}), **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), **({'sade': {k: SD[k] for k in ('kapsam', 'kisim')}, 'tez': SD.get('tez') or []} if SD else {}), 'duraklar': DR}
+    P = {'v': 1, 'ders': d.ders, **{k: G[k] for k in ('ad', 'kisa', 'strateji', 'sabah', 'deneme')}, **({'uyari': G['uyari']} if G.get('uyari') else {}), 'test': G.get('test') or [], **({'sinav': SN} if SN else {}), **{k: G[k] for k in ('hoca', 'sinavNot') if G.get(k)}, **({'klasik': G['klasik'], 'kaliplar': G['kaliplar']} if G.get('klasik') else {}), **({'cikmis': {k: CK[k] for k in ('ad', 'alt', 'konular', 'kartlar') if CK.get(k)}} if CK else {}), **({'sekme': G['sekme']} if G.get('sekme') else {}), **({'sade': {k: SD[k] for k in ('kapsam', 'kisim')}, 'tez': SD.get('tez') or []} if SD else {}), 'duraklar': DR}
     if yaz:
         json.dump(P, open(os.path.join(KOK, 'paket', f'kamp-{d.ders}.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     return dz

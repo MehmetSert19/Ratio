@@ -2738,6 +2738,151 @@
    }
   },
   {
+   "id": "p5_07",
+   "ko": "d5",
+   "dk": "d5/b9",
+   "ad": "Dar Geçit: ölçüm, kirlilik, kapatma",
+   "kaynak": "Çıkabilir · BMDHS m.37–44",
+   "s": "Uygulanacak geçiş rejimini belirt; B’nin ölçümünü, C’nin zararını ve A’nın kapatmasını değerlendir.",
+   "adim": [
+    {
+     "b": "Rejim: transit geçiş",
+     "x": "Boğaz iki açık denizi bağlar ve uluslararası ulaşımda kullanılır; özel andlaşma ve ada istisnası yok (m.37, 38/1).",
+     "o": 1
+    },
+    {
+     "b": "Hak bütün gemilerin",
+     "x": "Araştırma gemisi de savaş gemisi de geçebilir; geçiş sürekli ve hızlı olmalıdır (m.38, 39/1-a)."
+    },
+    {
+     "b": "Ölçüm aykırı: m.40",
+     "x": "Transit geçişte araştırma ve hidrografik ölçüm, boğaz devletinin önceden iznine bağlıdır. B izin almamıştır.",
+     "o": 1
+    },
+    {
+     "b": "A’nın kirlilik kuralı geçerli",
+     "x": "Kirliliği önlemek m.42/1’deki dört konudan biridir; geçen gemi kurala uyar (m.42/4, 39/2)."
+    },
+    {
+     "b": "C devleti sorumlu: m.42/5",
+     "x": "Savaş gemisi bağışıktır, el konulamaz. Ama kurala aykırı davranışının zararından bayrak devleti uluslararası sorumludur.",
+     "o": 1
+    },
+    {
+     "b": "Kapatma aykırı: m.44",
+     "x": "Transit geçiş hiçbir şekilde askıya alınamaz. Geçici, ilanlı ve ayrımsız olması sonucu değiştirmez; o şartlar m.25/3’e aittir.",
+     "o": 1
+    }
+   ],
+   "tur": "cikabilir",
+   "olay": "BMDHS’ye taraf A’nın 16 millik boğazı iki açık denizi bağlar, uluslararası ulaşımda kullanılır, özel andlaşması yoktur. B’nin araştırma gemisi geçerken izin almadan deniz tabanını ölçer. C’nin savaş gemisi A’nın kirlilik kuralına aykırı olarak yakıt boşaltır, kıyıya zarar verir. A bunun üzerine boğazı bütün gemilere üç gün kapatır.",
+   "ne": "A’nın boğazından geçen iki gemiden biri izinsiz ölçüm yapıyor, öteki yakıt boşaltıp zarar veriyor. A boğazı üç gün kapatıyor. Düğüm: Aykırı davranan gemiler, boğazı herkese kapatmayı haklı kılar mı?",
+   "gor": [
+    {
+     "t": "sema",
+     "tip": "kars",
+     "ad": "Üç işlem, üç sonuç",
+     "sol": "Kural",
+     "sag": "Sonuç",
+     "sat": [
+      [
+       "B’nin ölçümü",
+       "Önceden izin (m.40)",
+       "Aykırı"
+      ],
+      [
+       "C’nin yakıtı",
+       "Kirlilik kuralı (m.42/1, 42/5)",
+       "C devleti sorumlu"
+      ],
+      [
+       "A’nın kapatması",
+       "Askıya alma yok (m.44)",
+       "Aykırı"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "Rejim **transit geçiş** (m.37–38): iki açık deniz, uluslararası ulaşım.",
+    "B’nin ölçümü **aykırı**: önceden **izin** gerekir (m.40).",
+    "C’nin zararından **bayrak devleti** sorumlu (m.42/5); gemiye el konulmaz.",
+    "Kapatma **aykırı**: transit geçiş **askıya alınamaz** (m.44)."
+   ],
+   "eksik": [
+    "Kapatmada m.25/3’ün şartlarını tartışma; boğazda o madde uygulanmaz.",
+    "Bağışıklık ile sorumluluğu ayrı cümlelerde yaz."
+   ],
+   "kelime": [
+    "transit geçiş",
+    "m.40",
+    "m.42/5",
+    "bayrak devleti",
+    "m.44",
+    "askıya alma"
+   ],
+   "iz": [
+    {
+     "a": "transit geçiş",
+     "k": "iki açık denizi bağlar, uluslararası ulaşımda kullanılır",
+     "x": "İki şart da tamam: transit geçiş uygulanır",
+     "m": "m.37"
+    },
+    {
+     "a": "özel rejim yok",
+     "k": "özel andlaşması yoktur",
+     "x": "Montrö gibi saklı tutulan bir sözleşme bulunmuyor",
+     "m": "m.35/c"
+    },
+    {
+     "a": "izinsiz ölçüm",
+     "k": "izin almadan deniz tabanını ölçer",
+     "x": "Geçişi serbest, ölçümü önceden izne bağlı",
+     "m": "m.40"
+    },
+    {
+     "a": "bağışık geminin zararı",
+     "k": "yakıt boşaltır, kıyıya zarar verir",
+     "x": "Gemiye el konulmaz, bayrak devleti sorumludur",
+     "m": "m.42/5"
+    },
+    {
+     "a": "geçici kapatma",
+     "k": "bütün gemilere üç gün kapatır",
+     "x": "Eşit ve geçici olması kurtarmaz; boğazda askıya alma yok",
+     "m": "m.44",
+     "t": 1
+    }
+   ],
+   "ya": [
+    {
+     "d": "A, boğazı kapatmak yerine yalnız tankerler için haritada ilan edilmiş bir deniz yolu belirleseydi, bu önlem de aykırı olur muydu?",
+     "e": 1,
+     "c": "Trafik düzeni kurmak boğaz devletinin yetkisidir; öneri yetkili örgüte sunulur, ilan edilir ve geçişi engellemezse uygundur.",
+     "m": "BMDHS m.41"
+    },
+    {
+     "d": "Yakıt boşaltan gemi savaş gemisi değil de C devletinin araştırma gemisi olsaydı, A boğazı kapatabilir miydi?",
+     "e": 0,
+     "c": "Kapatma yine aykırıdır; geminin türü, transit geçişin askıya alınamayacağı kuralını etkilemez.",
+     "m": "BMDHS m.44"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Transit geçiş",
+     "İzinsiz ölçüm yasağı",
+     "Bayrak devletinin sorumluluğu",
+     "Askıya alma yasağı"
+    ],
+    "y": [
+     "Takımada yolundan geçiş",
+     "Montrö’de tonaj sınırı",
+     "Sıcak takip"
+    ]
+   }
+  },
+  {
    "id": "p5_a1",
    "ko": "d5",
    "dk": "d5/b1",
@@ -4667,6 +4812,168 @@
      "x": "1958 m.6 bağlamaz, özel durum, hakça ilkelerle anlaşma"
     }
    ]
+  },
+  {
+   "id": "p6_05",
+   "ko": "d6",
+   "dk": "d6/b9",
+   "ad": "Sahanlıkta dört iş: kablo, boru, sondaj, petrol",
+   "kaynak": "Çıkabilir · BMDHS m.76–82",
+   "s": "B, C ve D’nin faaliyetlerini ve A’nın ödeme yükümlülüğünü değerlendir.",
+   "adim": [
+    {
+     "b": "A’nın sahanlığı 300 mil",
+     "x": "Kıta kenarı 200 mili aşıyor; 350 mil sınırı aşılmamış. Tavsiyeye göre çizilen sınır kesin ve bağlayıcıdır (m.76/5, 76/8)."
+    },
+    {
+     "b": "MEB’in olmaması önemsiz",
+     "x": "Kıta sahanlığı hakları ilana bağlı değildir (m.77/3). Üstteki suyun statüsü değişmez (m.78)."
+    },
+    {
+     "b": "B’nin kablosu uygun: m.79",
+     "x": "Bütün devletler kablo döşeyebilir; güzergâh rızası aranmaz. A yalnız makul önlem alabilir.",
+     "o": 1
+    },
+    {
+     "b": "C’nin borusu: güzergâh rızası yok",
+     "x": "Boru hattı döşemek serbesttir, ama güzergâhı kıyı devletinin rızasına bağlıdır (m.79/3). C sormadığı için aykırıdır.",
+     "o": 1
+    },
+    {
+     "b": "D’nin sondajı aykırı: m.81",
+     "x": "Her amaçlı sondaj A’nın münhasır iznine bağlıdır; bilimsel amaç bunu değiştirmez.",
+     "o": 1
+    },
+    {
+     "b": "A pay ödemeli: m.82",
+     "x": "Saha 200 milin ötesinde, kaynak cansız, ilk beş yıl dolmuş. Yedinci yılda oran üretimin %2’sidir.",
+     "o": 1
+    },
+    {
+     "b": "Ödemenin yolu",
+     "x": "Ödeme Uluslararası Deniz Yatağı Otoritesi aracılığıyla yapılır (m.82/4). A gelişmiş ihracatçı olduğundan muaf değildir (m.82/3)."
+    }
+   ],
+   "tur": "cikabilir",
+   "olay": "BMDHS’ye taraf A’nın kıta sahanlığı 300 mile uzanır, sınırı Komisyonun tavsiyesine göre çizilmiştir. A, MEB ilan etmemiştir. 150. milde B internet kablosu, C ise A’ya sormadan seçtiği güzergâhta gaz borusu döşer. D aynı yerde bilimsel amaçla sondaja başlar. A da 250. mildeki sahasında yedinci yıldır petrol çıkarır, hiç ödeme yapmaz. A gelişmiş bir petrol ihracatçısıdır.",
+   "ne": "Üç devlet A’nın kıta sahanlığında A’ya sormadan iş yapıyor: kablo, gaz borusu, bilimsel sondaj. A da 200 milin ötesinden petrol çıkarıyor. Soru şu: Hangisi izne bağlı, A’nın bir borcu var mı?",
+   "gor": [
+    {
+     "t": "tablo",
+     "bas": [
+      "İş",
+      "Sonuç",
+      "Dayanak"
+     ],
+     "sat": [
+      [
+       "B: kablo",
+       "Uygun",
+       "m.79/1–2"
+      ],
+      [
+       "C: gaz borusu",
+       "Güzergâh rızası eksik",
+       "m.79/3"
+      ],
+      [
+       "D: bilimsel sondaj",
+       "Aykırı",
+       "m.81"
+      ],
+      [
+       "A: 250. milde petrol",
+       "%2 ödemeli",
+       "m.82"
+      ]
+     ]
+    }
+   ],
+   "hap": [
+    "B’nin **kablosu uygun**; güzergâh rızası aranmaz (m.79).",
+    "C’nin **borusu aykırı**: güzergâh **rızaya** bağlı (m.79/3).",
+    "D’nin **sondajı aykırı**: amacı önemli değil (m.81).",
+    "A, yedinci yılda üretimin **%2’sini** öder (m.82); MEB ilanı hiçbirini değiştirmez."
+   ],
+   "eksik": [
+    "Kablo ile boru hattını aynı cümlede geçme; rıza yalnız boruda aranır.",
+    "%1 altıncı yılın oranıdır, yedinci yılda %2 olur."
+   ],
+   "kelime": [
+    "m.79/3",
+    "güzergâh",
+    "rıza",
+    "m.81",
+    "münhasır",
+    "m.82",
+    "Otorite"
+   ],
+   "iz": [
+    {
+     "a": "kesinleşmiş sınır",
+     "k": "Komisyonun tavsiyesine göre çizilmiştir",
+     "x": "200 mili aşan sınır kesin ve bağlayıcı",
+     "m": "m.76/8"
+    },
+    {
+     "a": "MEB yokluğu",
+     "k": "MEB ilan etmemiştir",
+     "x": "Sahanlık hakkı ilana bağlı değil, sonuç değişmez",
+     "m": "m.77/3",
+     "t": 1
+    },
+    {
+     "a": "kablo",
+     "k": "B internet kablosu",
+     "x": "Bütün devletler döşer, güzergâh rızası aranmaz",
+     "m": "m.79/1"
+    },
+    {
+     "a": "boru güzergâhı",
+     "k": "A’ya sormadan seçtiği güzergâhta gaz borusu döşer",
+     "x": "Boruda güzergâh kıyı devletinin rızasına bağlı",
+     "m": "m.79/3"
+    },
+    {
+     "a": "bilimsel sondaj",
+     "k": "bilimsel amaçla sondaja başlar",
+     "x": "Amaç önemli değil, her sondaj izne bağlı",
+     "m": "m.81",
+     "t": 1
+    },
+    {
+     "a": "ödeme yılı",
+     "k": "yedinci yıldır petrol çıkarır",
+     "x": "İlk beş yıl doldu; oran bu yıl %2",
+     "m": "m.82/2"
+    }
+   ],
+   "ya": [
+    {
+     "d": "A olaydan önce MEB ilan etmiş olsaydı, B’nin kablo döşemesi hukuka aykırı hâle gelir miydi?",
+     "e": 0,
+     "c": "Kablo döşeme MEB’de de bütün devletlerin serbestliğidir; kıyı devleti yalnız makul önlem alabilir.",
+     "m": "BMDHS m.58"
+    },
+    {
+     "d": "Petrol sahası 250. milde değil 180. milde olsaydı, A’nın ödeme yükümlülüğü yine doğar mıydı?",
+     "e": 1,
+     "c": "Yükümlülük doğmazdı; pay yalnız 200 milin ötesindeki kıta sahanlığının cansız kaynakları için ödenir.",
+     "m": "BMDHS m.82"
+    }
+   ],
+   "kur": {
+    "d": [
+     "Boru hattında güzergâh rızası",
+     "Her amaçlı sondajda izin",
+     "200 mil ötesinde pay ödeme"
+    ],
+    "y": [
+     "Bitişik bölgede denetim",
+     "Kesintisiz takip",
+     "Zararsız geçişin askıya alınması"
+    ]
+   }
   }
  ],
  "konular": [
