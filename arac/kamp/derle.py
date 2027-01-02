@@ -202,7 +202,7 @@ def durak(d, o, konular, sayac):
             'n': {'w': len(S), 'b': len(o.get('tekrar') or []), 'h': len(H), 't': len(T), 'k': len(K)}}
 
 def sadeBirlestir(d, DR, Z):
-    """sade.json (isteğe bağlı): dersin kısa yolu. Her durağa sade.sayfa (kısa konu anlatımı), sade.kart (ana deste), dk gelir; eski anlatım ve kartlar "daha fazlası"nda kalır."""
+    """sade.json (isteğe bağlı): dersin kısa yolu. Her durağa sade.sayfa (kısa konu anlatımı), sade.kart (ana deste), sade.isinma/hap/dene (kısa listeler), dk gelir; eski anlatım ve kartlar "daha fazlası"nda kalır."""
     d.metin('sade', Z); dz = Z.get('duraklar') or {}; asil = [o for o in DR if not o.get('ek')]
     if sorted(x for k in Z.get('kisim') or [] for x in k['d']) != sorted(o['id'] for o in asil): d.hata('sade', 'kisim her durağı bir kez içermeli')
     for o in asil:
@@ -224,7 +224,10 @@ def sadeBirlestir(d, DR, Z):
             for n in s.get('tez') or []:
                 if n not in {t['no'] for t in Z.get('tez') or []}: d.hata(ys, f'tez yok: {n}')
         if sorted(gb) != sorted(bl): d.hata(y, f'bölüm eşlemesi: {sorted(set(gb) ^ bl)}')
-        o['dk'] = z['dk']; o['sade'] = {k: z[k] for k in ('kart', 'sayfa', 'resim') if z.get(k)}
+        for a, V in (('isinma', o['isinma']['sorular']), ('hap', o['hap']), ('dene', o['dene'])):   # kısa ısınma, hap ve dene: var olanlardan seçme
+            L = (z.get(a) or '').split(); eks = [i for i in L if i not in {x['id'] for x in V}]
+            if not 3 <= len(L) <= 5 or len(set(L)) != len(L) or eks: d.hata(y, f'{a} listesi (3–5 kimlik): {eks or len(L)}')
+        o['dk'] = z['dk']; o['sade'] = {k: z[k] for k in ('kart', 'isinma', 'hap', 'dene', 'sayfa', 'resim') if z.get(k)}
 
 def ders(d, yaz, kesin):
     kls = os.path.join(BURA, d.ders)
