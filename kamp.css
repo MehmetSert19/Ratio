@@ -870,3 +870,8 @@ details.km-cne{margin-top:14px;border-top:1px solid var(--rule)}details.km-cne s
 @media (min-width:560px){.km-kps{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}.km-kps>p{grid-column:1/-1}.km-tez dl,.km-tza dl{grid-template-columns:104px minmax(0,1fr)}.km-tez dt,.km-tza dt{margin-top:8px}.km-tez dd,.km-tza dd{margin-top:5px}}
 @media (min-width:900px){.km-sade aside .km-kapi{margin-top:0}}
 @media print{.km-sdf{display:none!important}}
+/* ---------- hocanın üzerinde durduğu maddeler (genel.hoca, bölümde hoca) ---------- */
+.km-hocm{display:flex;align-items:flex-start;gap:9px;margin:10px 0 0;padding:9px 12px;border-radius:var(--r-m);background:var(--accent-soft);font-size:calc(15.5px*var(--ok));line-height:1.45}.km-hocm .ic{flex:none;width:19px;height:19px;margin-top:2px;color:var(--accent)}
+.km-hock{margin:0 0 16px;border-color:var(--accent-line)}.km-hock summary span{display:flex;flex-direction:column;padding:10px 0;line-height:1.35}.km-hock summary b{font-size:16.5px}.km-hock summary small{font-size:14px;font-weight:400;color:var(--ink-2)}.km-hock>div{padding:0 14px 14px}
+.km-hocl{margin-top:10px;list-style:none}.km-str ol.km-hocl{padding:0}.km-str .km-hocl li+li{margin-top:0}.km-hocl .km-hocmd{font-size:15px;font-weight:600;color:var(--accent)}.km-hocl small{margin-top:3px;font-size:14px;line-height:1.4;color:var(--ink-2)}
+.km-hocs{margin-top:12px;font-size:15.5px;line-height:1.5}
